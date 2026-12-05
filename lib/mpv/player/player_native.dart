@@ -125,6 +125,40 @@ class PlayerNative extends PlayerBase {
   @visibleForTesting
   static void debugResetHeapSizeCache() => _cachedHeapSizeMB = null;
 
+  /// Returns the device's available RAM in MB, or 0 if unavailable (Android only).
+  static Future<int> getAvailableMemoryMB() async {
+    try {
+      const channel = MethodChannel('com.plezy/mpv_player');
+      final result = await channel.invokeMethod<int>('getAvailableMemoryMB');
+      return result ?? 0;
+    } catch (e) {
+      return 0;
+    }
+  }
+
+  static Set<String>? _cachedPassthroughCodecs;
+
+  /// Cached set of passthrough audio codecs supported by the current Android audio route
+  /// (e.g., `{'ac3', 'eac3', 'dts', 'dts-hd', 'truehd'}`), or null if not yet queried.
+  static Set<String>? get cachedSupportedPassthroughCodecs => _cachedPassthroughCodecs;
+
+  /// Queries the Android audio route for supported passthrough codecs via `getAudioSpdifCodecs`.
+  static Future<Set<String>> getSupportedPassthroughCodecs() async {
+    try {
+      const channel = MethodChannel('com.plezy/mpv_player');
+      final raw = await channel.invokeMethod<String>('getAudioSpdifCodecs') ?? '';
+      final parsed = raw
+          .split(',')
+          .map((c) => c.trim().toLowerCase())
+          .where((c) => c.isNotEmpty)
+          .toSet();
+      _cachedPassthroughCodecs = parsed;
+      return parsed;
+    } catch (e) {
+      return const {};
+    }
+  }
+
   // Set by open() and consumed by that load's file-loaded event, so it is
   // not mistaken for a gapless advance (see _handleAudioFileLoaded).
   bool _expectOpenFileLoad = false;

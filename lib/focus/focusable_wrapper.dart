@@ -4,6 +4,7 @@ import 'package:flutter/rendering.dart';
 
 import '../widgets/clickable_cursor.dart';
 import '../utils/text_input_diagnostics.dart';
+import 'cyberpunk_focus_halo.dart';
 import 'dpad_navigator.dart';
 import 'dpad_select_long_press_controller.dart';
 import 'focus_chrome.dart';
@@ -46,6 +47,16 @@ class _RenderPaintScale extends RenderProxyBox {
     if (_scale == value) return;
     _scale = value;
     markNeedsPaint();
+  }
+
+  @override
+  void applyPaintTransform(RenderBox child, Matrix4 transform) {
+    if (_scale != 1) {
+      transform
+        ..translateByDouble((1 - _scale) * size.width / 2, (1 - _scale) * size.height / 2, 0, 1)
+        ..scaleByDouble(_scale, _scale, 1, 1);
+    }
+    super.applyPaintTransform(child, transform);
   }
 
   @override
@@ -179,6 +190,15 @@ class FocusableWrapper extends StatefulWidget {
   /// rect it wants highlighted (e.g. MediaCard's poster image).
   final bool delegateFocusBorder;
 
+  /// When true, [CardFocusScope] continues reporting `showFocus` even when
+  /// the Focus Halo overlay is active (used by [PlayerFocusDisc] and
+  /// [LiveTimelineBar] whose delegated chrome complements the halo).
+  final bool keepDelegatedFocusScopeWhenHaloActive;
+
+  /// Optional custom rect resolver for the global Focus Halo (e.g. highlighting
+  /// only a slider's circle knob rather than the full track).
+  final FocusHaloRectBuilder? haloRectBuilder;
+
   /// Whether descendants can receive focus.
   /// Set to false when the child widget has its own Focus (e.g. buttons)
   /// that would compete with this wrapper's focus handling.
@@ -221,6 +241,8 @@ class FocusableWrapper extends StatefulWidget {
     this.focusScale = FocusTheme.focusScale,
     this.useFocusGlow = false,
     this.delegateFocusBorder = false,
+    this.keepDelegatedFocusScopeWhenHaloActive = false,
+    this.haloRectBuilder,
     this.descendantsAreFocusable = true,
     this.includeFocusSemantics = true,
   });
@@ -549,6 +571,8 @@ class _FocusableWrapperState extends State<FocusableWrapper> with SingleTickerPr
           useBackgroundFocus: widget.useBackgroundFocus,
           useFocusGlow: widget.useFocusGlow,
           delegateFocusBorder: widget.delegateFocusBorder,
+          keepDelegatedFocusScopeWhenHaloActive: widget.keepDelegatedFocusScopeWhenHaloActive,
+          haloRectBuilder: widget.haloRectBuilder,
           child: widget.child,
         ),
         builder: (context, child) => _PaintScale(scale: shouldScale ? _scaleAnimation!.value : 1.0, child: child!),

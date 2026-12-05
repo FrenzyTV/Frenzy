@@ -197,17 +197,17 @@ object DoviBridge {
     val advertisedP8 = deviceSupportsDvProfile8
 
     val mode = when {
-      !displayDv -> DvConversionMode.HEVC_STRIP
+      !displayDv -> DvConversionMode.DISABLED
       advertisedP7 -> DvConversionMode.DISABLED
       advertisedP8 && bridgeReady -> DvConversionMode.DV81
-      else -> DvConversionMode.HEVC_STRIP
+      else -> DvConversionMode.DISABLED
     }
     val reason = when {
-      !displayDv -> "active display does not support Dolby Vision; stripping DV metadata for HEVC fallback"
+      !displayDv -> "active display does not support Dolby Vision; passing HEVC straight to hardware decoder (HEVC_STRIP disabled)"
       advertisedP7 -> "active display supports Dolby Vision and decoder advertises exact Profile 7; trying native DV first"
       advertisedP8 && bridgeReady -> "active display supports Dolby Vision and decoder advertises Profile 8; converting to Profile 8.1"
-      !bridgeReady -> "conversion bridge unavailable; stripping DV metadata for HEVC fallback"
-      else -> "Dolby Vision output path is unavailable; stripping DV metadata for HEVC fallback"
+      !bridgeReady -> "conversion bridge unavailable; passing HEVC straight to hardware decoder (HEVC_STRIP disabled)"
+      else -> "Dolby Vision output path is unavailable; passing HEVC straight to hardware decoder (HEVC_STRIP disabled)"
     }
     val decision = DvAutoDecision(
       mode = mode,
@@ -231,7 +231,7 @@ object DoviBridge {
     val bridgeReady = isAvailable()
     val displayDv = displaySupportsDolbyVision(context)
     val advertisedP8 = deviceSupportsDvProfile8
-    val mode = if (displayDv && advertisedP8 && bridgeReady) DvConversionMode.DV81 else DvConversionMode.HEVC_STRIP
+    val mode = if (displayDv && advertisedP8 && bridgeReady) DvConversionMode.DV81 else DvConversionMode.DISABLED
     val reason = when {
       mode == DvConversionMode.DV81 -> "display supports Dolby Vision and decoder advertises Profile 8"
       !bridgeReady -> "conversion bridge unavailable; stripping DV metadata for HEVC fallback"

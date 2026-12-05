@@ -251,6 +251,17 @@ open class MpvPlayerPlugin(
         val am = context?.getSystemService(Context.ACTIVITY_SERVICE) as? ActivityManager
         result.success(am?.largeMemoryClass ?: 0)
       }
+      "getAvailableMemoryMB" -> {
+        val context: Context? = activity ?: applicationContext
+        val am = context?.getSystemService(Context.ACTIVITY_SERVICE) as? ActivityManager
+        val info = ActivityManager.MemoryInfo()
+        if (am != null) {
+          am.getMemoryInfo(info)
+          result.success((info.availMem / (1024L * 1024L)).toInt())
+        } else {
+          result.success(0)
+        }
+      }
       "isInitialized" -> result.success(playerCore?.isInitialized ?: false)
       "setLogLevel" -> handleSetLogLevel(call, result)
       else -> result.notImplemented()

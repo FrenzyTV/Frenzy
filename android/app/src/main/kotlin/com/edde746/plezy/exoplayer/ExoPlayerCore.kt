@@ -42,9 +42,8 @@ import androidx.media3.common.util.StuckPlayerException
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.common.util.Util
 import androidx.media3.datasource.DefaultDataSource
-import androidx.media3.datasource.DefaultHttpDataSource
 import androidx.media3.datasource.HttpDataSource
-import androidx.media3.datasource.cronet.CronetDataSource
+import androidx.media3.datasource.okhttp.OkHttpDataSource
 import androidx.media3.exoplayer.DecoderReuseEvaluation
 import androidx.media3.exoplayer.DefaultLoadControl
 import androidx.media3.exoplayer.DefaultRenderersFactory
@@ -79,10 +78,10 @@ import com.edde746.plezy.shared.FlutterOverlayHelper
 import com.edde746.plezy.shared.FrameRateManager
 import com.edde746.plezy.shared.PlayerSurfaceHost
 import com.edde746.plezy.shared.SurfacePlayerCore
-import java.util.concurrent.Executors
+import java.util.concurrent.TimeUnit
 import java.util.concurrent.atomic.AtomicLong
-import org.chromium.net.CronetEngine
-import org.chromium.net.CronetProvider
+import okhttp3.ConnectionPool
+import okhttp3.OkHttpClient
 
 interface ExoPlayerDelegate : com.edde746.plezy.shared.PlayerDelegate {
 
@@ -143,44 +142,6 @@ class ExoPlayerCore(private val activity: Activity) :
     // Codec capability caches — codec support doesn't change at runtime
     private val hwAudioDecoderCache = HashMap<String, Boolean>()
     private val tunneledPlaybackCache = HashMap<String, Boolean>()
-
-    @Volatile private var cronetEngine: CronetEngine? = null
-
-    @Volatile private var cronetUnavailable = false
-    private fun getCronetEngine(context: Context): CronetEngine? {
-      cronetEngine?.let { return it }
-      if (cronetUnavailable) return null
-      return synchronized(this) {
-        cronetEngine?.let { return@synchronized it }
-        if (cronetUnavailable) return@synchronized null
-
-        val providers = try {
-          CronetProvider.getAllProviders(context.applicationContext)
-            .filter { it.isEnabled && it.name != CronetProvider.PROVIDER_NAME_FALLBACK }
-            .sortedBy { if (it.name == CronetProvider.PROVIDER_NAME_APP_PACKAGED) 0 else 1 }
-        } catch (t: Throwable) {
-          Log.w(TAG, "Cronet provider discovery failed", t)
-          cronetUnavailable = true
-          return@synchronized null
-        }
-
-        for (provider in providers) {
-          try {
-            return@synchronized provider.createBuilder()
-              .enableHttp2(true)
-              .enableQuic(true)
-              .build()
-              .also { cronetEngine = it }
-          } catch (t: Throwable) {
-            Log.w(TAG, "Cronet provider ${provider.name} failed", t)
-          }
-        }
-
-        cronetUnavailable = true
-        null
-      }
-    }
-    private val cronetExecutor by lazy { Executors.newSingleThreadExecutor() }
   }
 
   private var surfaceView: SurfaceView? = null
@@ -714,21 +675,17 @@ class ExoPlayerCore(private val activity: Activity) :
       this.renderersFactory = renderersFactory
       updateAudioDecoderPolicy("initialize")
 
-      // Prefer Cronet for HTTP/2 multiplexing; fall back when a device's provider crashes during init.
-      val cronetEngine = getCronetEngine(activity)
-      val dataSourceLabel: String
-      val httpFactory: HttpDataSource.Factory
-      if (cronetEngine != null) {
-        dataSourceLabel = "Cronet"
-        httpFactory = CronetDataSource.Factory(cronetEngine, cronetExecutor)
-          .setConnectionTimeoutMs(15_000)
-          .setReadTimeoutMs(10_000)
-      } else {
-        dataSourceLabel = "DefaultHttp"
-        httpFactory = DefaultHttpDataSource.Factory()
-          .setConnectTimeoutMs(15_000)
-          .setReadTimeoutMs(10_000)
-      }
+      // Use OkHttpDataSource (matching Wholphin) for buffered Okio I/O, HTTP/2, and fast TLS reuse.
+      val dataSourceLabel = "OkHttp"
+      val okHttpClient = OkHttpClient.Builder()
+        .connectTimeout(15, TimeUnit.SECONDS)
+        .readTimeout(30, TimeUnit.SECONDS)
+        .writeTimeout(15, TimeUnit.SECONDS)
+        .followRedirects(true)
+        .followSslRedirects(true)
+        .connectionPool(ConnectionPool(5, 5, TimeUnit.MINUTES))
+        .build()
+      val httpFactory: HttpDataSource.Factory = OkHttpDataSource.Factory(okHttpClient)
       httpDataSourceFactory = httpFactory
       dataSourceFactory = DefaultDataSource.Factory(activity, httpFactory)
       val extractorsFactory = DefaultExtractorsFactory()
@@ -1730,6 +1687,10 @@ class ExoPlayerCore(private val activity: Activity) :
     dv7RetryAttempted = true
     val fallbackDecision = DoviBridge.getDv7FallbackDecision(activity)
     val newMode = fallbackDecision.mode
+    if (newMode == DvConversionMode.DISABLED) {
+      emitLog("info", "dv-fallback", "${fallbackDecision.logMessage()}; skipping reload (HEVC_STRIP disabled)")
+      return false
+    }
     dvMode = newMode
     Log.i(TAG, "Native DV7 playback failed ($reason, ${describeVideoFormat(dv7Format)}), retrying with $newMode")
     emitLog("info", "dv-fallback", "${fallbackDecision.logMessage()}; trigger=$reason")
@@ -2668,6 +2629,14 @@ class ExoPlayerCore(private val activity: Activity) :
     if (audioOverride != null) {
       builder.setOverrideForType(audioOverride)
       selectorChanged = true
+    } else {
+      val canPassthroughTrueHd = audioPassthroughEnabled && !evaluateTrueHdDirectOutput(null).blockDirectOutput
+      val canPassthroughDtsHd = audioPassthroughEnabled && routeCanBitstreamDts(MimeTypes.AUDIO_DTS_HD)
+      if (!canPassthroughTrueHd && !canPassthroughDtsHd) {
+        builder.setPreferredAudioMimeTypes(MimeTypes.AUDIO_E_AC3_JOC, MimeTypes.AUDIO_E_AC3, MimeTypes.AUDIO_AC3)
+      } else {
+        builder.setPreferredAudioMimeTypes()
+      }
     }
     if (textOverride != null) {
       builder.setOverrideForType(textOverride)

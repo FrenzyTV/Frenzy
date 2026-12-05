@@ -1,4 +1,4 @@
-///
+﻿///
 /// Generated file. Do not edit.
 ///
 // coverage:ignore-file
@@ -102,7 +102,7 @@ class _Translations$app$ru extends Translations$app$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Plezy';
+	@override String get title => 'Frenzy';
 }
 
 // Path: appIcon
@@ -112,14 +112,14 @@ class _Translations$appIcon$ru extends Translations$appIcon$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Значок приложения';
-	@override String get defaultIcon => 'Стандартный';
-	@override String get current => 'Текущий значок';
-	@override String get locked => 'Входит в набор тем и значков';
-	@override String get lockedHint => 'Альтернативные значки входят в набор тем и значков.';
-	@override String get changeFailed => 'Не удалось сменить значок приложения';
-	@override String get launcherHint => 'Новый значок появится на главном экране, когда вы выйдете из Plezy.';
-	@override String get tvLauncherHint => 'Новый баннер появится, когда вы выйдете из Plezy. Android TV может показывать старый до перезапуска телевизора.';
+	@override String get title => 'Ð—Ð½Ð°Ñ‡Ð¾Ðº Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ';
+	@override String get defaultIcon => 'Ð¡Ñ‚Ð°Ð½Ð´Ð°Ñ€Ñ‚Ð½Ñ‹Ð¹';
+	@override String get current => 'Ð¢ÐµÐºÑƒÑ‰Ð¸Ð¹ Ð·Ð½Ð°Ñ‡Ð¾Ðº';
+	@override String get locked => 'Ð’Ñ…Ð¾Ð´Ð¸Ñ‚ Ð² Ð½Ð°Ð±Ð¾Ñ€ Ñ‚ÐµÐ¼ Ð¸ Ð·Ð½Ð°Ñ‡ÐºÐ¾Ð²';
+	@override String get lockedHint => 'ÐÐ»ÑŒÑ‚ÐµÑ€Ð½Ð°Ñ‚Ð¸Ð²Ð½Ñ‹Ðµ Ð·Ð½Ð°Ñ‡ÐºÐ¸ Ð²Ñ…Ð¾Ð´ÑÑ‚ Ð² Ð½Ð°Ð±Ð¾Ñ€ Ñ‚ÐµÐ¼ Ð¸ Ð·Ð½Ð°Ñ‡ÐºÐ¾Ð².';
+	@override String get changeFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð·Ð½Ð°Ñ‡Ð¾Ðº Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ';
+	@override String get launcherHint => 'ÐÐ¾Ð²Ñ‹Ð¹ Ð·Ð½Ð°Ñ‡Ð¾Ðº Ð¿Ð¾ÑÐ²Ð¸Ñ‚ÑÑ Ð½Ð° Ð³Ð»Ð°Ð²Ð½Ð¾Ð¼ ÑÐºÑ€Ð°Ð½Ðµ, ÐºÐ¾Ð³Ð´Ð° Ð²Ñ‹ Ð²Ñ‹Ð¹Ð´ÐµÑ‚Ðµ Ð¸Ð· Frenzy.';
+	@override String get tvLauncherHint => 'ÐÐ¾Ð²Ñ‹Ð¹ Ð±Ð°Ð½Ð½ÐµÑ€ Ð¿Ð¾ÑÐ²Ð¸Ñ‚ÑÑ, ÐºÐ¾Ð³Ð´Ð° Ð²Ñ‹ Ð²Ñ‹Ð¹Ð´ÐµÑ‚Ðµ Ð¸Ð· Frenzy. Android TV Ð¼Ð¾Ð¶ÐµÑ‚ Ð¿Ð¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ ÑÑ‚Ð°Ñ€Ñ‹Ð¹ Ð´Ð¾ Ð¿ÐµÑ€ÐµÐ·Ð°Ð¿ÑƒÑÐºÐ° Ñ‚ÐµÐ»ÐµÐ²Ð¸Ð·Ð¾Ñ€Ð°.';
 	@override late final _Translations$appIcon$names$ru names = _Translations$appIcon$names$ru._(_root);
 }
 
@@ -130,23 +130,23 @@ class _Translations$auth$ru extends Translations$auth$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get signInWithPlex => 'Войти через Plex';
-	@override String get showQRCode => 'Показать QR-код';
-	@override String get authenticate => 'Войти';
-	@override String get authenticationTimeout => 'Время аутентификации истекло. Попробуйте снова.';
-	@override String get scanQRToSignIn => 'Отсканируйте QR-код для входа';
-	@override String get waitingForAuth => 'Ожидание аутентификации...\nВыполните вход в браузере.';
-	@override String get useBrowser => 'Использовать браузер';
-	@override String get or => 'или';
-	@override String connectToMediaBrowser({required Object product}) => 'Подключиться к ${product}';
+	@override String get signInWithPlex => 'Ð’Ð¾Ð¹Ñ‚Ð¸ Ñ‡ÐµÑ€ÐµÐ· Plex';
+	@override String get showQRCode => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ QR-ÐºÐ¾Ð´';
+	@override String get authenticate => 'Ð’Ð¾Ð¹Ñ‚Ð¸';
+	@override String get authenticationTimeout => 'Ð’Ñ€ÐµÐ¼Ñ Ð°ÑƒÑ‚ÐµÐ½Ñ‚Ð¸Ñ„Ð¸ÐºÐ°Ñ†Ð¸Ð¸ Ð¸ÑÑ‚ÐµÐºÐ»Ð¾. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.';
+	@override String get scanQRToSignIn => 'ÐžÑ‚ÑÐºÐ°Ð½Ð¸Ñ€ÑƒÐ¹Ñ‚Ðµ QR-ÐºÐ¾Ð´ Ð´Ð»Ñ Ð²Ñ…Ð¾Ð´Ð°';
+	@override String get waitingForAuth => 'ÐžÐ¶Ð¸Ð´Ð°Ð½Ð¸Ðµ Ð°ÑƒÑ‚ÐµÐ½Ñ‚Ð¸Ñ„Ð¸ÐºÐ°Ñ†Ð¸Ð¸...\nÐ’Ñ‹Ð¿Ð¾Ð»Ð½Ð¸Ñ‚Ðµ Ð²Ñ…Ð¾Ð´ Ð² Ð±Ñ€Ð°ÑƒÐ·ÐµÑ€Ðµ.';
+	@override String get useBrowser => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð±Ñ€Ð°ÑƒÐ·ÐµÑ€';
+	@override String get or => 'Ð¸Ð»Ð¸';
+	@override String connectToMediaBrowser({required Object product}) => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒÑÑ Ðº ${product}';
 	@override String get quickConnect => 'Quick Connect';
-	@override String get useQuickConnect => 'Использовать Quick Connect';
-	@override String get quickConnectInstructions => 'Откройте Quick Connect в Jellyfin и введите этот код.';
-	@override String get quickConnectWaiting => 'Ожидание подтверждения…';
-	@override String get quickConnectCancel => 'Отмена';
-	@override String get quickConnectExpired => 'Срок действия Quick Connect истёк. Попробуйте снова.';
-	@override String get localDataRecoveryRequired => 'Plezy не удалось безопасно восстановить данные локального входа и несинхронизированные данные о воспроизведении. Войдите снова.';
-	@override String get pinCheckRejected => 'Проверка PIN-кода Plex была отклонена';
+	@override String get useQuickConnect => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Quick Connect';
+	@override String get quickConnectInstructions => 'ÐžÑ‚ÐºÑ€Ð¾Ð¹Ñ‚Ðµ Quick Connect Ð² Jellyfin Ð¸ Ð²Ð²ÐµÐ´Ð¸Ñ‚Ðµ ÑÑ‚Ð¾Ñ‚ ÐºÐ¾Ð´.';
+	@override String get quickConnectWaiting => 'ÐžÐ¶Ð¸Ð´Ð°Ð½Ð¸Ðµ Ð¿Ð¾Ð´Ñ‚Ð²ÐµÑ€Ð¶Ð´ÐµÐ½Ð¸Ñâ€¦';
+	@override String get quickConnectCancel => 'ÐžÑ‚Ð¼ÐµÐ½Ð°';
+	@override String get quickConnectExpired => 'Ð¡Ñ€Ð¾Ðº Ð´ÐµÐ¹ÑÑ‚Ð²Ð¸Ñ Quick Connect Ð¸ÑÑ‚Ñ‘Ðº. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.';
+	@override String get localDataRecoveryRequired => 'Frenzy Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð±ÐµÐ·Ð¾Ð¿Ð°ÑÐ½Ð¾ Ð²Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð´Ð°Ð½Ð½Ñ‹Ðµ Ð»Ð¾ÐºÐ°Ð»ÑŒÐ½Ð¾Ð³Ð¾ Ð²Ñ…Ð¾Ð´Ð° Ð¸ Ð½ÐµÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð½Ñ‹Ðµ Ð´Ð°Ð½Ð½Ñ‹Ðµ Ð¾ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ð¸. Ð’Ð¾Ð¹Ð´Ð¸Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.';
+	@override String get pinCheckRejected => 'ÐŸÑ€Ð¾Ð²ÐµÑ€ÐºÐ° PIN-ÐºÐ¾Ð´Ð° Plex Ð±Ñ‹Ð»Ð° Ð¾Ñ‚ÐºÐ»Ð¾Ð½ÐµÐ½Ð°';
 }
 
 // Path: common
@@ -156,56 +156,56 @@ class _Translations$common$ru extends Translations$common$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get cancel => 'Отмена';
-	@override String get save => 'Сохранить';
-	@override String get close => 'Закрыть';
-	@override String get clear => 'Очистить';
-	@override String get reset => 'Сбросить';
-	@override String get later => 'Позже';
-	@override String get submit => 'Отправить';
-	@override String get confirm => 'Подтвердить';
-	@override String get retry => 'Повторить';
-	@override String get logout => 'Выйти';
-	@override String get unknown => 'Неизвестно';
-	@override String get refresh => 'Обновить';
-	@override String get yes => 'Да';
-	@override String get no => 'Нет';
-	@override String get delete => 'Удалить';
-	@override String get edit => 'Редактировать';
-	@override String get shuffle => 'Перемешать';
-	@override String get addTo => 'Добавить в...';
-	@override String get createNew => 'Создать новый';
-	@override String get connect => 'Подключить';
-	@override String get disconnect => 'Отключить';
-	@override String get play => 'Воспроизвести';
-	@override String get pause => 'Пауза';
-	@override String get resume => 'Продолжить';
-	@override String get error => 'Ошибка';
-	@override String get search => 'Поиск';
-	@override String get home => 'Главная';
-	@override String get back => 'Назад';
-	@override String get settings => 'Настройки';
-	@override String get mute => 'Без звука';
+	@override String get cancel => 'ÐžÑ‚Ð¼ÐµÐ½Ð°';
+	@override String get save => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ';
+	@override String get close => 'Ð—Ð°ÐºÑ€Ñ‹Ñ‚ÑŒ';
+	@override String get clear => 'ÐžÑ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ';
+	@override String get reset => 'Ð¡Ð±Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ';
+	@override String get later => 'ÐŸÐ¾Ð·Ð¶Ðµ';
+	@override String get submit => 'ÐžÑ‚Ð¿Ñ€Ð°Ð²Ð¸Ñ‚ÑŒ';
+	@override String get confirm => 'ÐŸÐ¾Ð´Ñ‚Ð²ÐµÑ€Ð´Ð¸Ñ‚ÑŒ';
+	@override String get retry => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚ÑŒ';
+	@override String get logout => 'Ð’Ñ‹Ð¹Ñ‚Ð¸';
+	@override String get unknown => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ð¾';
+	@override String get refresh => 'ÐžÐ±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ';
+	@override String get yes => 'Ð”Ð°';
+	@override String get no => 'ÐÐµÑ‚';
+	@override String get delete => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ';
+	@override String get edit => 'Ð ÐµÐ´Ð°ÐºÑ‚Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ';
+	@override String get shuffle => 'ÐŸÐµÑ€ÐµÐ¼ÐµÑˆÐ°Ñ‚ÑŒ';
+	@override String get addTo => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð²...';
+	@override String get createNew => 'Ð¡Ð¾Ð·Ð´Ð°Ñ‚ÑŒ Ð½Ð¾Ð²Ñ‹Ð¹';
+	@override String get connect => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ';
+	@override String get disconnect => 'ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ';
+	@override String get play => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸';
+	@override String get pause => 'ÐŸÐ°ÑƒÐ·Ð°';
+	@override String get resume => 'ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ';
+	@override String get error => 'ÐžÑˆÐ¸Ð±ÐºÐ°';
+	@override String get search => 'ÐŸÐ¾Ð¸ÑÐº';
+	@override String get home => 'Ð“Ð»Ð°Ð²Ð½Ð°Ñ';
+	@override String get back => 'ÐÐ°Ð·Ð°Ð´';
+	@override String get settings => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸';
+	@override String get mute => 'Ð‘ÐµÐ· Ð·Ð²ÑƒÐºÐ°';
 	@override String get ok => 'OK';
-	@override String get off => 'Выкл.';
-	@override String get options => 'Параметры';
-	@override String seasonNumber({required Object number}) => 'Сезон ${number}';
-	@override String episodeNumberTitle({required Object number, required Object title}) => 'Эпизод ${number} - ${title}';
-	@override String chapterNumber({required Object number}) => 'Глава ${number}';
-	@override String get reconnect => 'Переподключить';
-	@override String get viewAll => 'Показать все';
-	@override String get checkingNetwork => 'Проверка сети...';
-	@override String get loadingServers => 'Загрузка серверов...';
-	@override String get connectingToServers => 'Подключение к серверам...';
-	@override String get startingOfflineMode => 'Запуск автономного режима...';
-	@override String get loading => 'Загрузка...';
-	@override String get fullscreen => 'Полноэкранный режим';
-	@override String get exitFullscreen => 'Выйти из полноэкранного режима';
-	@override String get pressBackAgainToExit => 'Нажмите ещё раз для выхода';
+	@override String get off => 'Ð’Ñ‹ÐºÐ».';
+	@override String get options => 'ÐŸÐ°Ñ€Ð°Ð¼ÐµÑ‚Ñ€Ñ‹';
+	@override String seasonNumber({required Object number}) => 'Ð¡ÐµÐ·Ð¾Ð½ ${number}';
+	@override String episodeNumberTitle({required Object number, required Object title}) => 'Ð­Ð¿Ð¸Ð·Ð¾Ð´ ${number} - ${title}';
+	@override String chapterNumber({required Object number}) => 'Ð“Ð»Ð°Ð²Ð° ${number}';
+	@override String get reconnect => 'ÐŸÐµÑ€ÐµÐ¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ';
+	@override String get viewAll => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ Ð²ÑÐµ';
+	@override String get checkingNetwork => 'ÐŸÑ€Ð¾Ð²ÐµÑ€ÐºÐ° ÑÐµÑ‚Ð¸...';
+	@override String get loadingServers => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð²...';
+	@override String get connectingToServers => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ðº ÑÐµÑ€Ð²ÐµÑ€Ð°Ð¼...';
+	@override String get startingOfflineMode => 'Ð—Ð°Ð¿ÑƒÑÐº Ð°Ð²Ñ‚Ð¾Ð½Ð¾Ð¼Ð½Ð¾Ð³Ð¾ Ñ€ÐµÐ¶Ð¸Ð¼Ð°...';
+	@override String get loading => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ°...';
+	@override String get fullscreen => 'ÐŸÐ¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ñ‹Ð¹ Ñ€ÐµÐ¶Ð¸Ð¼';
+	@override String get exitFullscreen => 'Ð’Ñ‹Ð¹Ñ‚Ð¸ Ð¸Ð· Ð¿Ð¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ð¾Ð³Ð¾ Ñ€ÐµÐ¶Ð¸Ð¼Ð°';
+	@override String get pressBackAgainToExit => 'ÐÐ°Ð¶Ð¼Ð¸Ñ‚Ðµ ÐµÑ‰Ñ‘ Ñ€Ð°Ð· Ð´Ð»Ñ Ð²Ñ‹Ñ…Ð¾Ð´Ð°';
 	@override late final _Translations$common$ratingSource$ru ratingSource = _Translations$common$ratingSource$ru._(_root);
-	@override String get notAvailable => 'Н/Д';
+	@override String get notAvailable => 'Ð/Ð”';
 	@override String get url => 'URL';
-	@override String get letterKeys => 'АБВ';
+	@override String get letterKeys => 'ÐÐ‘Ð’';
 	@override late final _Translations$common$mediaKind$ru mediaKind = _Translations$common$mediaKind$ru._(_root);
 }
 
@@ -216,11 +216,11 @@ class _Translations$screens$ru extends Translations$screens$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get licenses => 'Лицензии';
-	@override String get switchProfile => 'Сменить профиль';
-	@override String get subtitleStyling => 'Стиль субтитров';
+	@override String get licenses => 'Ð›Ð¸Ñ†ÐµÐ½Ð·Ð¸Ð¸';
+	@override String get switchProfile => 'Ð¡Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ';
+	@override String get subtitleStyling => 'Ð¡Ñ‚Ð¸Ð»ÑŒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²';
 	@override String get mpvConfig => 'mpv.conf';
-	@override String get logs => 'Логи';
+	@override String get logs => 'Ð›Ð¾Ð³Ð¸';
 }
 
 // Path: update
@@ -230,13 +230,13 @@ class _Translations$update$ru extends Translations$update$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get available => 'Доступно обновление';
-	@override String versionAvailable({required Object version}) => 'Доступна версия ${version}';
-	@override String currentVersion({required Object version}) => 'Текущая: ${version}';
-	@override String get skipVersion => 'Пропустить эту версию';
-	@override String get viewRelease => 'Посмотреть релиз';
-	@override String get latestVersion => 'У вас последняя версия';
-	@override String get checkFailed => 'Не удалось проверить обновления';
+	@override String get available => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ðµ';
+	@override String versionAvailable({required Object version}) => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð° Ð²ÐµÑ€ÑÐ¸Ñ ${version}';
+	@override String currentVersion({required Object version}) => 'Ð¢ÐµÐºÑƒÑ‰Ð°Ñ: ${version}';
+	@override String get skipVersion => 'ÐŸÑ€Ð¾Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ ÑÑ‚Ñƒ Ð²ÐµÑ€ÑÐ¸ÑŽ';
+	@override String get viewRelease => 'ÐŸÐ¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ñ€ÐµÐ»Ð¸Ð·';
+	@override String get latestVersion => 'Ð£ Ð²Ð°Ñ Ð¿Ð¾ÑÐ»ÐµÐ´Ð½ÑÑ Ð²ÐµÑ€ÑÐ¸Ñ';
+	@override String get checkFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ñ';
 }
 
 // Path: supporter
@@ -246,23 +246,23 @@ class _Translations$supporter$ru extends Translations$supporter$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Набор тем и значков';
-	@override String get intro => 'Необязательная разовая покупка, которая добавляет косметические дополнения:';
-	@override String get presetThemes => 'Готовые темы';
-	@override String get presetThemesDescription => 'Уголёк, Ледник, Лес, Слива и Бумага';
-	@override String get customTheme => 'Своя тема';
-	@override String get customThemeDescription => 'Выберите каждый цвет сами';
-	@override String get appIcons => 'Значки приложения';
-	@override String get appIconsDescription => 'Выберите альтернативный значок Plezy';
-	@override String buy({required Object price}) => 'Купить за ${price}';
-	@override String get loadingPrice => 'Загрузка цены...';
-	@override String get restore => 'Восстановить покупки';
-	@override String get pending => 'Покупка ожидает оплаты или подтверждения. Дополнения откроются, как только магазин её завершит.';
-	@override String get thankYouTitle => 'Спасибо за покупку';
-	@override String get thankYouBody => 'Набор тем и значков разблокирован.';
-	@override String get tileSubtitle => 'Откройте темы и значки приложения разовой покупкой';
-	@override String get tileSubtitleThemesOnly => 'Откройте темы разовой покупкой';
-	@override String get tileUnlocked => 'Разблокировано — спасибо за покупку';
+	@override String get title => 'ÐÐ°Ð±Ð¾Ñ€ Ñ‚ÐµÐ¼ Ð¸ Ð·Ð½Ð°Ñ‡ÐºÐ¾Ð²';
+	@override String get intro => 'ÐÐµÐ¾Ð±ÑÐ·Ð°Ñ‚ÐµÐ»ÑŒÐ½Ð°Ñ Ñ€Ð°Ð·Ð¾Ð²Ð°Ñ Ð¿Ð¾ÐºÑƒÐ¿ÐºÐ°, ÐºÐ¾Ñ‚Ð¾Ñ€Ð°Ñ Ð´Ð¾Ð±Ð°Ð²Ð»ÑÐµÑ‚ ÐºÐ¾ÑÐ¼ÐµÑ‚Ð¸Ñ‡ÐµÑÐºÐ¸Ðµ Ð´Ð¾Ð¿Ð¾Ð»Ð½ÐµÐ½Ð¸Ñ:';
+	@override String get presetThemes => 'Ð“Ð¾Ñ‚Ð¾Ð²Ñ‹Ðµ Ñ‚ÐµÐ¼Ñ‹';
+	@override String get presetThemesDescription => 'Ð£Ð³Ð¾Ð»Ñ‘Ðº, Ð›ÐµÐ´Ð½Ð¸Ðº, Ð›ÐµÑ, Ð¡Ð»Ð¸Ð²Ð° Ð¸ Ð‘ÑƒÐ¼Ð°Ð³Ð°';
+	@override String get customTheme => 'Ð¡Ð²Ð¾Ñ Ñ‚ÐµÐ¼Ð°';
+	@override String get customThemeDescription => 'Ð’Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ ÐºÐ°Ð¶Ð´Ñ‹Ð¹ Ñ†Ð²ÐµÑ‚ ÑÐ°Ð¼Ð¸';
+	@override String get appIcons => 'Ð—Ð½Ð°Ñ‡ÐºÐ¸ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ';
+	@override String get appIconsDescription => 'Ð’Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ Ð°Ð»ÑŒÑ‚ÐµÑ€Ð½Ð°Ñ‚Ð¸Ð²Ð½Ñ‹Ð¹ Ð·Ð½Ð°Ñ‡Ð¾Ðº Frenzy';
+	@override String buy({required Object price}) => 'ÐšÑƒÐ¿Ð¸Ñ‚ÑŒ Ð·Ð° ${price}';
+	@override String get loadingPrice => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ñ†ÐµÐ½Ñ‹...';
+	@override String get restore => 'Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¿Ð¾ÐºÑƒÐ¿ÐºÐ¸';
+	@override String get pending => 'ÐŸÐ¾ÐºÑƒÐ¿ÐºÐ° Ð¾Ð¶Ð¸Ð´Ð°ÐµÑ‚ Ð¾Ð¿Ð»Ð°Ñ‚Ñ‹ Ð¸Ð»Ð¸ Ð¿Ð¾Ð´Ñ‚Ð²ÐµÑ€Ð¶Ð´ÐµÐ½Ð¸Ñ. Ð”Ð¾Ð¿Ð¾Ð»Ð½ÐµÐ½Ð¸Ñ Ð¾Ñ‚ÐºÑ€Ð¾ÑŽÑ‚ÑÑ, ÐºÐ°Ðº Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð¼Ð°Ð³Ð°Ð·Ð¸Ð½ ÐµÑ‘ Ð·Ð°Ð²ÐµÑ€ÑˆÐ¸Ñ‚.';
+	@override String get thankYouTitle => 'Ð¡Ð¿Ð°ÑÐ¸Ð±Ð¾ Ð·Ð° Ð¿Ð¾ÐºÑƒÐ¿ÐºÑƒ';
+	@override String get thankYouBody => 'ÐÐ°Ð±Ð¾Ñ€ Ñ‚ÐµÐ¼ Ð¸ Ð·Ð½Ð°Ñ‡ÐºÐ¾Ð² Ñ€Ð°Ð·Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ð½.';
+	@override String get tileSubtitle => 'ÐžÑ‚ÐºÑ€Ð¾Ð¹Ñ‚Ðµ Ñ‚ÐµÐ¼Ñ‹ Ð¸ Ð·Ð½Ð°Ñ‡ÐºÐ¸ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ Ñ€Ð°Ð·Ð¾Ð²Ð¾Ð¹ Ð¿Ð¾ÐºÑƒÐ¿ÐºÐ¾Ð¹';
+	@override String get tileSubtitleThemesOnly => 'ÐžÑ‚ÐºÑ€Ð¾Ð¹Ñ‚Ðµ Ñ‚ÐµÐ¼Ñ‹ Ñ€Ð°Ð·Ð¾Ð²Ð¾Ð¹ Ð¿Ð¾ÐºÑƒÐ¿ÐºÐ¾Ð¹';
+	@override String get tileUnlocked => 'Ð Ð°Ð·Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ð½Ð¾ â€” ÑÐ¿Ð°ÑÐ¸Ð±Ð¾ Ð·Ð° Ð¿Ð¾ÐºÑƒÐ¿ÐºÑƒ';
 	@override late final _Translations$supporter$errors$ru errors = _Translations$supporter$errors$ru._(_root);
 }
 
@@ -273,342 +273,342 @@ class _Translations$settings$ru extends Translations$settings$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Настройки';
-	@override String get supportDeveloper => 'Поддержать Plezy';
-	@override String get supportDeveloperDescription => 'Пожертвуйте через Liberapay на развитие';
-	@override String get language => 'Язык';
-	@override String get theme => 'Тема';
-	@override String get appearance => 'Внешний вид';
-	@override String get videoPlayback => 'Воспроизведение видео';
-	@override String get videoPlaybackDescription => 'Настройка поведения воспроизведения';
-	@override String get advanced => 'Дополнительно';
-	@override String get episodePosterMode => 'Стиль постера эпизода';
-	@override String get seriesPoster => 'Постер сериала';
-	@override String get seasonPoster => 'Постер сезона';
-	@override String get episodeThumbnail => 'Миниатюра';
-	@override String get showHeroSectionDescription => 'Показывать карусель избранного контента на главном экране';
-	@override String get secondsLabel => 'Секунды';
-	@override String get minutesLabel => 'Минуты';
-	@override String get secondsShort => 'с';
-	@override String get minutesShort => 'м';
-	@override String durationHint({required Object min, required Object max}) => 'Введите длительность (${min}-${max})';
-	@override String get systemTheme => 'Системная';
-	@override String get lightTheme => 'Светлая';
-	@override String get darkTheme => 'Тёмная';
+	@override String get title => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸';
+	@override String get supportDeveloper => 'ÐŸÐ¾Ð´Ð´ÐµÑ€Ð¶Ð°Ñ‚ÑŒ Frenzy';
+	@override String get supportDeveloperDescription => 'ÐŸÐ¾Ð¶ÐµÑ€Ñ‚Ð²ÑƒÐ¹Ñ‚Ðµ Ñ‡ÐµÑ€ÐµÐ· Liberapay Ð½Ð° Ñ€Ð°Ð·Ð²Ð¸Ñ‚Ð¸Ðµ';
+	@override String get language => 'Ð¯Ð·Ñ‹Ðº';
+	@override String get theme => 'Ð¢ÐµÐ¼Ð°';
+	@override String get appearance => 'Ð’Ð½ÐµÑˆÐ½Ð¸Ð¹ Ð²Ð¸Ð´';
+	@override String get videoPlayback => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð²Ð¸Ð´ÐµÐ¾';
+	@override String get videoPlaybackDescription => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ° Ð¿Ð¾Ð²ÐµÐ´ÐµÐ½Ð¸Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ';
+	@override String get advanced => 'Ð”Ð¾Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾';
+	@override String get episodePosterMode => 'Ð¡Ñ‚Ð¸Ð»ÑŒ Ð¿Ð¾ÑÑ‚ÐµÑ€Ð° ÑÐ¿Ð¸Ð·Ð¾Ð´Ð°';
+	@override String get seriesPoster => 'ÐŸÐ¾ÑÑ‚ÐµÑ€ ÑÐµÑ€Ð¸Ð°Ð»Ð°';
+	@override String get seasonPoster => 'ÐŸÐ¾ÑÑ‚ÐµÑ€ ÑÐµÐ·Ð¾Ð½Ð°';
+	@override String get episodeThumbnail => 'ÐœÐ¸Ð½Ð¸Ð°Ñ‚ÑŽÑ€Ð°';
+	@override String get showHeroSectionDescription => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ ÐºÐ°Ñ€ÑƒÑÐµÐ»ÑŒ Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ð³Ð¾ ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚Ð° Ð½Ð° Ð³Ð»Ð°Ð²Ð½Ð¾Ð¼ ÑÐºÑ€Ð°Ð½Ðµ';
+	@override String get secondsLabel => 'Ð¡ÐµÐºÑƒÐ½Ð´Ñ‹';
+	@override String get minutesLabel => 'ÐœÐ¸Ð½ÑƒÑ‚Ñ‹';
+	@override String get secondsShort => 'Ñ';
+	@override String get minutesShort => 'Ð¼';
+	@override String durationHint({required Object min, required Object max}) => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð´Ð»Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚ÑŒ (${min}-${max})';
+	@override String get systemTheme => 'Ð¡Ð¸ÑÑ‚ÐµÐ¼Ð½Ð°Ñ';
+	@override String get lightTheme => 'Ð¡Ð²ÐµÑ‚Ð»Ð°Ñ';
+	@override String get darkTheme => 'Ð¢Ñ‘Ð¼Ð½Ð°Ñ';
 	@override String get oledTheme => 'OLED';
-	@override String get emberTheme => 'Уголёк';
-	@override String get glacierTheme => 'Ледник';
-	@override String get forestTheme => 'Лес';
-	@override String get plumTheme => 'Слива';
-	@override String get paperTheme => 'Бумага';
-	@override String get libraryDensity => 'Плотность библиотеки';
-	@override String get displayScale => 'Масштаб отображения';
-	@override String get compact => 'Компактный';
-	@override String get comfortable => 'Комфортный';
-	@override String get gridSpacing => 'Отступы сетки';
-	@override String get gridSpacingTight => 'Плотные';
-	@override String get gridSpacingNormal => 'Обычные';
-	@override String get gridSpacingSpacious => 'Просторные';
-	@override String get tvCornerSpotlightBackdrop => 'Фоновое изображение в углу';
-	@override String get tvCornerSpotlightBackdropDescription => 'Показывать изображение избранного материала в правом верхнем углу, а не на весь экран';
-	@override String get viewMode => 'Режим просмотра';
-	@override String get gridView => 'Сетка';
-	@override String get listView => 'Список';
-	@override String get showHeroSection => 'Показать раздел избранного';
-	@override String get continueWatchingAction => 'Действие для «Продолжить просмотр»';
-	@override String get continueWatchingPlay => 'Воспроизвести';
-	@override String get continueWatchingDetails => 'Открыть сведения';
-	@override String get episodeAction => 'Действие для эпизодов';
-	@override String get episodePlay => 'Воспроизвести';
-	@override String get episodeDetails => 'Открыть сведения';
-	@override String get useGlobalHubs => 'Использовать макет главной';
-	@override String get useGlobalHubsDescription => 'Показывать единые разделы главной. Иначе использовать рекомендации библиотек.';
-	@override String get showServerNameOnHubs => 'Показывать имя сервера в хабах';
-	@override String get showServerNameOnHubsDescription => 'Всегда показывать имена серверов в заголовках разделов.';
-	@override String get groupLibrariesByServer => 'Группировать библиотеки по серверам';
-	@override String get groupLibrariesByServerDescription => 'Группировать библиотеки боковой панели по медиасерверам.';
-	@override String get alwaysKeepSidebarOpen => 'Всегда держать боковую панель открытой';
-	@override String get alwaysKeepSidebarOpenDescription => 'Боковая панель остаётся развёрнутой, область контента подстраивается';
-	@override String get showUnwatchedCount => 'Показывать количество непросмотренных';
-	@override String get showUnwatchedCountDescription => 'Отображать количество непросмотренных эпизодов для сериалов и сезонов';
-	@override String get showWatchedIndicators => 'Показывать индикаторы просмотра';
-	@override String get showWatchedIndicatorsDescription => 'Отображать галочку на просмотренных фильмах, сериалах и эпизодах';
-	@override String get showEpisodeNumberOnCards => 'Показывать номер эпизода на карточках';
-	@override String get showEpisodeNumberOnCardsDescription => 'Показывать номер сезона и серии на карточках серий';
-	@override String get showSeasonPostersOnTabs => 'Показывать постеры сезонов на вкладках';
-	@override String get showSeasonPostersOnTabsDescription => 'Показывать постер каждого сезона над его вкладкой';
-	@override String get tvFullCardLayout => 'Полноформатные ТВ-карточки';
-	@override String get tvFullCardLayoutDescription => 'Использовать ТВ-карточки только с изображением и наложенными именами актёров';
-	@override String get focusGlow => 'Свечение при фокусе';
-	@override String get focusGlowDescription => 'Показывать мягкое свечение вокруг карточки в фокусе';
-	@override String get visualEffects => 'Визуальные эффекты';
-	@override String get visualEffectsAuto => 'Автоматически';
-	@override String get visualEffectsAutoDescription => 'Автоматически уменьшать эффекты на маломощных устройствах';
-	@override String get visualEffectsFull => 'Полные';
-	@override String get visualEffectsReduced => 'Уменьшенные';
-	@override String get visualEffectsReducedDescription => 'Меньше анимаций и графика с более низким разрешением';
-	@override String get hideSpoilers => 'Скрыть спойлеры непросмотренных эпизодов';
-	@override String get hideSpoilersDescription => 'Размывать миниатюры и описания непросмотренных серий';
-	@override String get playerBackend => 'Бэкенд плеера';
+	@override String get emberTheme => 'Ð£Ð³Ð¾Ð»Ñ‘Ðº';
+	@override String get glacierTheme => 'Ð›ÐµÐ´Ð½Ð¸Ðº';
+	@override String get forestTheme => 'Ð›ÐµÑ';
+	@override String get plumTheme => 'Ð¡Ð»Ð¸Ð²Ð°';
+	@override String get paperTheme => 'Ð‘ÑƒÐ¼Ð°Ð³Ð°';
+	@override String get libraryDensity => 'ÐŸÐ»Ð¾Ñ‚Ð½Ð¾ÑÑ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸';
+	@override String get displayScale => 'ÐœÐ°ÑÑˆÑ‚Ð°Ð± Ð¾Ñ‚Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ñ';
+	@override String get compact => 'ÐšÐ¾Ð¼Ð¿Ð°ÐºÑ‚Ð½Ñ‹Ð¹';
+	@override String get comfortable => 'ÐšÐ¾Ð¼Ñ„Ð¾Ñ€Ñ‚Ð½Ñ‹Ð¹';
+	@override String get gridSpacing => 'ÐžÑ‚ÑÑ‚ÑƒÐ¿Ñ‹ ÑÐµÑ‚ÐºÐ¸';
+	@override String get gridSpacingTight => 'ÐŸÐ»Ð¾Ñ‚Ð½Ñ‹Ðµ';
+	@override String get gridSpacingNormal => 'ÐžÐ±Ñ‹Ñ‡Ð½Ñ‹Ðµ';
+	@override String get gridSpacingSpacious => 'ÐŸÑ€Ð¾ÑÑ‚Ð¾Ñ€Ð½Ñ‹Ðµ';
+	@override String get tvCornerSpotlightBackdrop => 'Ð¤Ð¾Ð½Ð¾Ð²Ð¾Ðµ Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ Ð² ÑƒÐ³Ð»Ñƒ';
+	@override String get tvCornerSpotlightBackdropDescription => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ð³Ð¾ Ð¼Ð°Ñ‚ÐµÑ€Ð¸Ð°Ð»Ð° Ð² Ð¿Ñ€Ð°Ð²Ð¾Ð¼ Ð²ÐµÑ€Ñ…Ð½ÐµÐ¼ ÑƒÐ³Ð»Ñƒ, Ð° Ð½Ðµ Ð½Ð° Ð²ÐµÑÑŒ ÑÐºÑ€Ð°Ð½';
+	@override String get viewMode => 'Ð ÐµÐ¶Ð¸Ð¼ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°';
+	@override String get gridView => 'Ð¡ÐµÑ‚ÐºÐ°';
+	@override String get listView => 'Ð¡Ð¿Ð¸ÑÐ¾Ðº';
+	@override String get showHeroSection => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ Ñ€Ð°Ð·Ð´ÐµÐ» Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ð³Ð¾';
+	@override String get continueWatchingAction => 'Ð”ÐµÐ¹ÑÑ‚Ð²Ð¸Ðµ Ð´Ð»Ñ Â«ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Â»';
+	@override String get continueWatchingPlay => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸';
+	@override String get continueWatchingDetails => 'ÐžÑ‚ÐºÑ€Ñ‹Ñ‚ÑŒ ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ';
+	@override String get episodeAction => 'Ð”ÐµÐ¹ÑÑ‚Ð²Ð¸Ðµ Ð´Ð»Ñ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²';
+	@override String get episodePlay => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸';
+	@override String get episodeDetails => 'ÐžÑ‚ÐºÑ€Ñ‹Ñ‚ÑŒ ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ';
+	@override String get useGlobalHubs => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð¼Ð°ÐºÐµÑ‚ Ð³Ð»Ð°Ð²Ð½Ð¾Ð¹';
+	@override String get useGlobalHubsDescription => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ ÐµÐ´Ð¸Ð½Ñ‹Ðµ Ñ€Ð°Ð·Ð´ÐµÐ»Ñ‹ Ð³Ð»Ð°Ð²Ð½Ð¾Ð¹. Ð˜Ð½Ð°Ñ‡Ðµ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ñ€ÐµÐºÐ¾Ð¼ÐµÐ½Ð´Ð°Ñ†Ð¸Ð¸ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐº.';
+	@override String get showServerNameOnHubs => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¸Ð¼Ñ ÑÐµÑ€Ð²ÐµÑ€Ð° Ð² Ñ…Ð°Ð±Ð°Ñ…';
+	@override String get showServerNameOnHubsDescription => 'Ð’ÑÐµÐ³Ð´Ð° Ð¿Ð¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¸Ð¼ÐµÐ½Ð° ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð² Ð² Ð·Ð°Ð³Ð¾Ð»Ð¾Ð²ÐºÐ°Ñ… Ñ€Ð°Ð·Ð´ÐµÐ»Ð¾Ð².';
+	@override String get groupLibrariesByServer => 'Ð“Ñ€ÑƒÐ¿Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ Ð¿Ð¾ ÑÐµÑ€Ð²ÐµÑ€Ð°Ð¼';
+	@override String get groupLibrariesByServerDescription => 'Ð“Ñ€ÑƒÐ¿Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ Ð±Ð¾ÐºÐ¾Ð²Ð¾Ð¹ Ð¿Ð°Ð½ÐµÐ»Ð¸ Ð¿Ð¾ Ð¼ÐµÐ´Ð¸Ð°ÑÐµÑ€Ð²ÐµÑ€Ð°Ð¼.';
+	@override String get alwaysKeepSidebarOpen => 'Ð’ÑÐµÐ³Ð´Ð° Ð´ÐµÑ€Ð¶Ð°Ñ‚ÑŒ Ð±Ð¾ÐºÐ¾Ð²ÑƒÑŽ Ð¿Ð°Ð½ÐµÐ»ÑŒ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚Ð¾Ð¹';
+	@override String get alwaysKeepSidebarOpenDescription => 'Ð‘Ð¾ÐºÐ¾Ð²Ð°Ñ Ð¿Ð°Ð½ÐµÐ»ÑŒ Ð¾ÑÑ‚Ð°Ñ‘Ñ‚ÑÑ Ñ€Ð°Ð·Ð²Ñ‘Ñ€Ð½ÑƒÑ‚Ð¾Ð¹, Ð¾Ð±Ð»Ð°ÑÑ‚ÑŒ ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚Ð° Ð¿Ð¾Ð´ÑÑ‚Ñ€Ð°Ð¸Ð²Ð°ÐµÑ‚ÑÑ';
+	@override String get showUnwatchedCount => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ ÐºÐ¾Ð»Ð¸Ñ‡ÐµÑÑ‚Ð²Ð¾ Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ…';
+	@override String get showUnwatchedCountDescription => 'ÐžÑ‚Ð¾Ð±Ñ€Ð°Ð¶Ð°Ñ‚ÑŒ ÐºÐ¾Ð»Ð¸Ñ‡ÐµÑÑ‚Ð²Ð¾ Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ… ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð² Ð´Ð»Ñ ÑÐµÑ€Ð¸Ð°Ð»Ð¾Ð² Ð¸ ÑÐµÐ·Ð¾Ð½Ð¾Ð²';
+	@override String get showWatchedIndicators => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¸Ð½Ð´Ð¸ÐºÐ°Ñ‚Ð¾Ñ€Ñ‹ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°';
+	@override String get showWatchedIndicatorsDescription => 'ÐžÑ‚Ð¾Ð±Ñ€Ð°Ð¶Ð°Ñ‚ÑŒ Ð³Ð°Ð»Ð¾Ñ‡ÐºÑƒ Ð½Ð° Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ… Ñ„Ð¸Ð»ÑŒÐ¼Ð°Ñ…, ÑÐµÑ€Ð¸Ð°Ð»Ð°Ñ… Ð¸ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð°Ñ…';
+	@override String get showEpisodeNumberOnCards => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð½Ð¾Ð¼ÐµÑ€ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð° Ð½Ð° ÐºÐ°Ñ€Ñ‚Ð¾Ñ‡ÐºÐ°Ñ…';
+	@override String get showEpisodeNumberOnCardsDescription => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð½Ð¾Ð¼ÐµÑ€ ÑÐµÐ·Ð¾Ð½Ð° Ð¸ ÑÐµÑ€Ð¸Ð¸ Ð½Ð° ÐºÐ°Ñ€Ñ‚Ð¾Ñ‡ÐºÐ°Ñ… ÑÐµÑ€Ð¸Ð¹';
+	@override String get showSeasonPostersOnTabs => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾ÑÑ‚ÐµÑ€Ñ‹ ÑÐµÐ·Ð¾Ð½Ð¾Ð² Ð½Ð° Ð²ÐºÐ»Ð°Ð´ÐºÐ°Ñ…';
+	@override String get showSeasonPostersOnTabsDescription => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾ÑÑ‚ÐµÑ€ ÐºÐ°Ð¶Ð´Ð¾Ð³Ð¾ ÑÐµÐ·Ð¾Ð½Ð° Ð½Ð°Ð´ ÐµÐ³Ð¾ Ð²ÐºÐ»Ð°Ð´ÐºÐ¾Ð¹';
+	@override String get tvFullCardLayout => 'ÐŸÐ¾Ð»Ð½Ð¾Ñ„Ð¾Ñ€Ð¼Ð°Ñ‚Ð½Ñ‹Ðµ Ð¢Ð’-ÐºÐ°Ñ€Ñ‚Ð¾Ñ‡ÐºÐ¸';
+	@override String get tvFullCardLayoutDescription => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð¢Ð’-ÐºÐ°Ñ€Ñ‚Ð¾Ñ‡ÐºÐ¸ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ñ Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸ÐµÐ¼ Ð¸ Ð½Ð°Ð»Ð¾Ð¶ÐµÐ½Ð½Ñ‹Ð¼Ð¸ Ð¸Ð¼ÐµÐ½Ð°Ð¼Ð¸ Ð°ÐºÑ‚Ñ‘Ñ€Ð¾Ð²';
+	@override String get focusGlow => 'Ð¡Ð²ÐµÑ‡ÐµÐ½Ð¸Ðµ Ð¿Ñ€Ð¸ Ñ„Ð¾ÐºÑƒÑÐµ';
+	@override String get focusGlowDescription => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¼ÑÐ³ÐºÐ¾Ðµ ÑÐ²ÐµÑ‡ÐµÐ½Ð¸Ðµ Ð²Ð¾ÐºÑ€ÑƒÐ³ ÐºÐ°Ñ€Ñ‚Ð¾Ñ‡ÐºÐ¸ Ð² Ñ„Ð¾ÐºÑƒÑÐµ';
+	@override String get visualEffects => 'Ð’Ð¸Ð·ÑƒÐ°Ð»ÑŒÐ½Ñ‹Ðµ ÑÑ„Ñ„ÐµÐºÑ‚Ñ‹';
+	@override String get visualEffectsAuto => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸';
+	@override String get visualEffectsAutoDescription => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ ÑƒÐ¼ÐµÐ½ÑŒÑˆÐ°Ñ‚ÑŒ ÑÑ„Ñ„ÐµÐºÑ‚Ñ‹ Ð½Ð° Ð¼Ð°Ð»Ð¾Ð¼Ð¾Ñ‰Ð½Ñ‹Ñ… ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°Ñ…';
+	@override String get visualEffectsFull => 'ÐŸÐ¾Ð»Ð½Ñ‹Ðµ';
+	@override String get visualEffectsReduced => 'Ð£Ð¼ÐµÐ½ÑŒÑˆÐµÐ½Ð½Ñ‹Ðµ';
+	@override String get visualEffectsReducedDescription => 'ÐœÐµÐ½ÑŒÑˆÐµ Ð°Ð½Ð¸Ð¼Ð°Ñ†Ð¸Ð¹ Ð¸ Ð³Ñ€Ð°Ñ„Ð¸ÐºÐ° Ñ Ð±Ð¾Ð»ÐµÐµ Ð½Ð¸Ð·ÐºÐ¸Ð¼ Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸ÐµÐ¼';
+	@override String get hideSpoilers => 'Ð¡ÐºÑ€Ñ‹Ñ‚ÑŒ ÑÐ¿Ð¾Ð¹Ð»ÐµÑ€Ñ‹ Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ… ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²';
+	@override String get hideSpoilersDescription => 'Ð Ð°Ð·Ð¼Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¼Ð¸Ð½Ð¸Ð°Ñ‚ÑŽÑ€Ñ‹ Ð¸ Ð¾Ð¿Ð¸ÑÐ°Ð½Ð¸Ñ Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ… ÑÐµÑ€Ð¸Ð¹';
+	@override String get playerBackend => 'Ð‘ÑÐºÐµÐ½Ð´ Ð¿Ð»ÐµÐµÑ€Ð°';
 	@override String get exoPlayer => 'ExoPlayer';
 	@override String get mpv => 'mpv';
-	@override String get hardwareDecoding => 'Аппаратное декодирование';
-	@override String get hardwareDecodingDescription => 'Использовать аппаратное ускорение, когда доступно';
-	@override String get playbackBuffer => 'Буфер воспроизведения';
-	@override String get playbackBufferAuto => 'Авто (рекомендуется)';
-	@override String get playbackBufferLarge => 'Большой';
-	@override String get playbackBufferExtraLarge => 'Очень большой';
-	@override String get playbackBufferDescription => 'Буферизирует больше при нестабильном соединении. Также ограничено размером буфера.';
-	@override String get defaultQualityTitle => 'Качество по умолчанию';
-	@override String get cellularQualityTitle => 'Качество по умолчанию в мобильной сети';
-	@override String get cellularQualitySameAsDefault => 'Как качество по умолчанию';
-	@override String get directPlayCoveredQuality => 'Воспроизводить меньшие видео в исходном качестве';
-	@override String get directPlayCoveredQualityDescription => 'Воспроизводить напрямую видео, уже укладывающиеся в ограничение качества, вместо их транскодирования';
-	@override String get videoCodecs => 'Видеокодеки';
-	@override String get videoCodecsDescription => 'Кодеки без отметки транскодирует сервер';
-	@override String get videoCodecsAlwaysAccepted => 'Принимается всегда';
-	@override String get musicQualityTitle => 'Качество музыки';
-	@override String get subtitleStyling => 'Стиль субтитров';
-	@override String get subtitleStylingDescription => 'Настроить внешний вид субтитров';
-	@override String get smallSkipDuration => 'Малая перемотка';
-	@override String get largeSkipDuration => 'Большая перемотка';
-	@override String get rewindOnResume => 'Перемотка при возобновлении';
-	@override String secondsUnit({required Object seconds}) => '${seconds} с';
-	@override String get defaultSleepTimer => 'Таймер сна по умолчанию';
-	@override String minutesUnit({required Object minutes}) => '${minutes} мин';
-	@override String get rememberTrackSelections => 'Запоминать выбор дорожек для каждого сериала/фильма';
-	@override String get rememberTrackSelectionsDescription => 'Запоминать выбор аудиодорожки и субтитров для каждого материала';
-	@override String get rememberTrackSelectionsBackendRule => 'Plex сохраняет каждый выбор на сервере для каждого файла; Jellyfin также включает «Запоминать выбор» в учётной записи; Emby не поддерживается';
-	@override String get followServerTrackSelections => 'Использовать выбор дорожек сервера для каждой серии';
-	@override String get followServerTrackSelectionsDescription => 'При смене серии применять аудио и субтитры, выбранные на сервере, вместо переноса текущего выбора';
-	@override String get resumeMusicOnLaunch => 'Запоминать музыкальную сессию';
-	@override String get resumeMusicOnLaunchDescription => 'При запуске приложения открывать последний трек на паузе с того места, где он остановился';
-	@override String get showChapterMarkersOnTimeline => 'Показывать маркеры глав на шкале перемотки';
-	@override String get showChapterMarkersOnTimelineDescription => 'Разделять шкалу перемотки по границам глав';
-	@override String get specialsOrdering => 'Спецвыпуски в порядке эпизодов';
-	@override String get specialsOrderingDescription => 'Место спецвыпусков в порядке просмотра сериала';
-	@override String get specialsOrderingServer => 'Следовать порядку сервера';
-	@override String get specialsOrderingAirDate => 'Чередовать по дате выхода';
-	@override String get specialsOrderingLast => 'После обычных сезонов';
-	@override String get clickVideoTogglesPlayback => 'Нажатие на видео запускает или приостанавливает воспроизведение';
-	@override String get clickVideoTogglesPlaybackDescription => 'Нажатие на видео запускает или приостанавливает воспроизведение вместо показа элементов управления.';
-	@override String get videoPlayerControls => 'Элементы управления плеером';
-	@override String get keyboardShortcuts => 'Горячие клавиши';
-	@override String get keyboardShortcutsDescription => 'Настроить горячие клавиши';
-	@override String get videoPlayerNavigation => 'Навигация видеоплеера';
-	@override String get videoPlayerNavigationDescription => 'Использовать клавиши стрелок для навигации по элементам управления плеером';
-	@override String get watchTogetherRelay => 'Сервер ретрансляции для совместного просмотра';
-	@override String get watchTogetherRelayDescription => 'Публичные серверы ретрансляции Open Watch Party, если не указан свой';
+	@override String get hardwareDecoding => 'ÐÐ¿Ð¿Ð°Ñ€Ð°Ñ‚Ð½Ð¾Ðµ Ð´ÐµÐºÐ¾Ð´Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ';
+	@override String get hardwareDecodingDescription => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð°Ð¿Ð¿Ð°Ñ€Ð°Ñ‚Ð½Ð¾Ðµ ÑƒÑÐºÐ¾Ñ€ÐµÐ½Ð¸Ðµ, ÐºÐ¾Ð³Ð´Ð° Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾';
+	@override String get playbackBuffer => 'Ð‘ÑƒÑ„ÐµÑ€ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ';
+	@override String get playbackBufferAuto => 'ÐÐ²Ñ‚Ð¾ (Ñ€ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÐµÑ‚ÑÑ)';
+	@override String get playbackBufferLarge => 'Ð‘Ð¾Ð»ÑŒÑˆÐ¾Ð¹';
+	@override String get playbackBufferExtraLarge => 'ÐžÑ‡ÐµÐ½ÑŒ Ð±Ð¾Ð»ÑŒÑˆÐ¾Ð¹';
+	@override String get playbackBufferDescription => 'Ð‘ÑƒÑ„ÐµÑ€Ð¸Ð·Ð¸Ñ€ÑƒÐµÑ‚ Ð±Ð¾Ð»ÑŒÑˆÐµ Ð¿Ñ€Ð¸ Ð½ÐµÑÑ‚Ð°Ð±Ð¸Ð»ÑŒÐ½Ð¾Ð¼ ÑÐ¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ð¸. Ð¢Ð°ÐºÐ¶Ðµ Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ð¾ Ñ€Ð°Ð·Ð¼ÐµÑ€Ð¾Ð¼ Ð±ÑƒÑ„ÐµÑ€Ð°.';
+	@override String get defaultQualityTitle => 'ÐšÐ°Ñ‡ÐµÑÑ‚Ð²Ð¾ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ';
+	@override String get cellularQualityTitle => 'ÐšÐ°Ñ‡ÐµÑÑ‚Ð²Ð¾ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ Ð² Ð¼Ð¾Ð±Ð¸Ð»ÑŒÐ½Ð¾Ð¹ ÑÐµÑ‚Ð¸';
+	@override String get cellularQualitySameAsDefault => 'ÐšÐ°Ðº ÐºÐ°Ñ‡ÐµÑÑ‚Ð²Ð¾ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ';
+	@override String get directPlayCoveredQuality => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ Ð¼ÐµÐ½ÑŒÑˆÐ¸Ðµ Ð²Ð¸Ð´ÐµÐ¾ Ð² Ð¸ÑÑ…Ð¾Ð´Ð½Ð¾Ð¼ ÐºÐ°Ñ‡ÐµÑÑ‚Ð²Ðµ';
+	@override String get directPlayCoveredQualityDescription => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ Ð½Ð°Ð¿Ñ€ÑÐ¼ÑƒÑŽ Ð²Ð¸Ð´ÐµÐ¾, ÑƒÐ¶Ðµ ÑƒÐºÐ»Ð°Ð´Ñ‹Ð²Ð°ÑŽÑ‰Ð¸ÐµÑÑ Ð² Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ð¸Ðµ ÐºÐ°Ñ‡ÐµÑÑ‚Ð²Ð°, Ð²Ð¼ÐµÑÑ‚Ð¾ Ð¸Ñ… Ñ‚Ñ€Ð°Ð½ÑÐºÐ¾Ð´Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ñ';
+	@override String get videoCodecs => 'Ð’Ð¸Ð´ÐµÐ¾ÐºÐ¾Ð´ÐµÐºÐ¸';
+	@override String get videoCodecsDescription => 'ÐšÐ¾Ð´ÐµÐºÐ¸ Ð±ÐµÐ· Ð¾Ñ‚Ð¼ÐµÑ‚ÐºÐ¸ Ñ‚Ñ€Ð°Ð½ÑÐºÐ¾Ð´Ð¸Ñ€ÑƒÐµÑ‚ ÑÐµÑ€Ð²ÐµÑ€';
+	@override String get videoCodecsAlwaysAccepted => 'ÐŸÑ€Ð¸Ð½Ð¸Ð¼Ð°ÐµÑ‚ÑÑ Ð²ÑÐµÐ³Ð´Ð°';
+	@override String get musicQualityTitle => 'ÐšÐ°Ñ‡ÐµÑÑ‚Ð²Ð¾ Ð¼ÑƒÐ·Ñ‹ÐºÐ¸';
+	@override String get subtitleStyling => 'Ð¡Ñ‚Ð¸Ð»ÑŒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²';
+	@override String get subtitleStylingDescription => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¸Ñ‚ÑŒ Ð²Ð½ÐµÑˆÐ½Ð¸Ð¹ Ð²Ð¸Ð´ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²';
+	@override String get smallSkipDuration => 'ÐœÐ°Ð»Ð°Ñ Ð¿ÐµÑ€ÐµÐ¼Ð¾Ñ‚ÐºÐ°';
+	@override String get largeSkipDuration => 'Ð‘Ð¾Ð»ÑŒÑˆÐ°Ñ Ð¿ÐµÑ€ÐµÐ¼Ð¾Ñ‚ÐºÐ°';
+	@override String get rewindOnResume => 'ÐŸÐµÑ€ÐµÐ¼Ð¾Ñ‚ÐºÐ° Ð¿Ñ€Ð¸ Ð²Ð¾Ð·Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ð¸';
+	@override String secondsUnit({required Object seconds}) => '${seconds} Ñ';
+	@override String get defaultSleepTimer => 'Ð¢Ð°Ð¹Ð¼ÐµÑ€ ÑÐ½Ð° Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ';
+	@override String minutesUnit({required Object minutes}) => '${minutes} Ð¼Ð¸Ð½';
+	@override String get rememberTrackSelections => 'Ð—Ð°Ð¿Ð¾Ð¼Ð¸Ð½Ð°Ñ‚ÑŒ Ð²Ñ‹Ð±Ð¾Ñ€ Ð´Ð¾Ñ€Ð¾Ð¶ÐµÐº Ð´Ð»Ñ ÐºÐ°Ð¶Ð´Ð¾Ð³Ð¾ ÑÐµÑ€Ð¸Ð°Ð»Ð°/Ñ„Ð¸Ð»ÑŒÐ¼Ð°';
+	@override String get rememberTrackSelectionsDescription => 'Ð—Ð°Ð¿Ð¾Ð¼Ð¸Ð½Ð°Ñ‚ÑŒ Ð²Ñ‹Ð±Ð¾Ñ€ Ð°ÑƒÐ´Ð¸Ð¾Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ¸ Ð¸ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð² Ð´Ð»Ñ ÐºÐ°Ð¶Ð´Ð¾Ð³Ð¾ Ð¼Ð°Ñ‚ÐµÑ€Ð¸Ð°Ð»Ð°';
+	@override String get rememberTrackSelectionsBackendRule => 'Plex ÑÐ¾Ñ…Ñ€Ð°Ð½ÑÐµÑ‚ ÐºÐ°Ð¶Ð´Ñ‹Ð¹ Ð²Ñ‹Ð±Ð¾Ñ€ Ð½Ð° ÑÐµÑ€Ð²ÐµÑ€Ðµ Ð´Ð»Ñ ÐºÐ°Ð¶Ð´Ð¾Ð³Ð¾ Ñ„Ð°Ð¹Ð»Ð°; Jellyfin Ñ‚Ð°ÐºÐ¶Ðµ Ð²ÐºÐ»ÑŽÑ‡Ð°ÐµÑ‚ Â«Ð—Ð°Ð¿Ð¾Ð¼Ð¸Ð½Ð°Ñ‚ÑŒ Ð²Ñ‹Ð±Ð¾Ñ€Â» Ð² ÑƒÑ‡Ñ‘Ñ‚Ð½Ð¾Ð¹ Ð·Ð°Ð¿Ð¸ÑÐ¸; Emby Ð½Ðµ Ð¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÑ‚ÑÑ';
+	@override String get followServerTrackSelections => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð²Ñ‹Ð±Ð¾Ñ€ Ð´Ð¾Ñ€Ð¾Ð¶ÐµÐº ÑÐµÑ€Ð²ÐµÑ€Ð° Ð´Ð»Ñ ÐºÐ°Ð¶Ð´Ð¾Ð¹ ÑÐµÑ€Ð¸Ð¸';
+	@override String get followServerTrackSelectionsDescription => 'ÐŸÑ€Ð¸ ÑÐ¼ÐµÐ½Ðµ ÑÐµÑ€Ð¸Ð¸ Ð¿Ñ€Ð¸Ð¼ÐµÐ½ÑÑ‚ÑŒ Ð°ÑƒÐ´Ð¸Ð¾ Ð¸ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹, Ð²Ñ‹Ð±Ñ€Ð°Ð½Ð½Ñ‹Ðµ Ð½Ð° ÑÐµÑ€Ð²ÐµÑ€Ðµ, Ð²Ð¼ÐµÑÑ‚Ð¾ Ð¿ÐµÑ€ÐµÐ½Ð¾ÑÐ° Ñ‚ÐµÐºÑƒÑ‰ÐµÐ³Ð¾ Ð²Ñ‹Ð±Ð¾Ñ€Ð°';
+	@override String get resumeMusicOnLaunch => 'Ð—Ð°Ð¿Ð¾Ð¼Ð¸Ð½Ð°Ñ‚ÑŒ Ð¼ÑƒÐ·Ñ‹ÐºÐ°Ð»ÑŒÐ½ÑƒÑŽ ÑÐµÑÑÐ¸ÑŽ';
+	@override String get resumeMusicOnLaunchDescription => 'ÐŸÑ€Ð¸ Ð·Ð°Ð¿ÑƒÑÐºÐµ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ Ð¾Ñ‚ÐºÑ€Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾ÑÐ»ÐµÐ´Ð½Ð¸Ð¹ Ñ‚Ñ€ÐµÐº Ð½Ð° Ð¿Ð°ÑƒÐ·Ðµ Ñ Ñ‚Ð¾Ð³Ð¾ Ð¼ÐµÑÑ‚Ð°, Ð³Ð´Ðµ Ð¾Ð½ Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ð»ÑÑ';
+	@override String get showChapterMarkersOnTimeline => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¼Ð°Ñ€ÐºÐµÑ€Ñ‹ Ð³Ð»Ð°Ð² Ð½Ð° ÑˆÐºÐ°Ð»Ðµ Ð¿ÐµÑ€ÐµÐ¼Ð¾Ñ‚ÐºÐ¸';
+	@override String get showChapterMarkersOnTimelineDescription => 'Ð Ð°Ð·Ð´ÐµÐ»ÑÑ‚ÑŒ ÑˆÐºÐ°Ð»Ñƒ Ð¿ÐµÑ€ÐµÐ¼Ð¾Ñ‚ÐºÐ¸ Ð¿Ð¾ Ð³Ñ€Ð°Ð½Ð¸Ñ†Ð°Ð¼ Ð³Ð»Ð°Ð²';
+	@override String get specialsOrdering => 'Ð¡Ð¿ÐµÑ†Ð²Ñ‹Ð¿ÑƒÑÐºÐ¸ Ð² Ð¿Ð¾Ñ€ÑÐ´ÐºÐµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²';
+	@override String get specialsOrderingDescription => 'ÐœÐµÑÑ‚Ð¾ ÑÐ¿ÐµÑ†Ð²Ñ‹Ð¿ÑƒÑÐºÐ¾Ð² Ð² Ð¿Ð¾Ñ€ÑÐ´ÐºÐµ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð° ÑÐµÑ€Ð¸Ð°Ð»Ð°';
+	@override String get specialsOrderingServer => 'Ð¡Ð»ÐµÐ´Ð¾Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾Ñ€ÑÐ´ÐºÑƒ ÑÐµÑ€Ð²ÐµÑ€Ð°';
+	@override String get specialsOrderingAirDate => 'Ð§ÐµÑ€ÐµÐ´Ð¾Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾ Ð´Ð°Ñ‚Ðµ Ð²Ñ‹Ñ…Ð¾Ð´Ð°';
+	@override String get specialsOrderingLast => 'ÐŸÐ¾ÑÐ»Ðµ Ð¾Ð±Ñ‹Ñ‡Ð½Ñ‹Ñ… ÑÐµÐ·Ð¾Ð½Ð¾Ð²';
+	@override String get clickVideoTogglesPlayback => 'ÐÐ°Ð¶Ð°Ñ‚Ð¸Ðµ Ð½Ð° Ð²Ð¸Ð´ÐµÐ¾ Ð·Ð°Ð¿ÑƒÑÐºÐ°ÐµÑ‚ Ð¸Ð»Ð¸ Ð¿Ñ€Ð¸Ð¾ÑÑ‚Ð°Ð½Ð°Ð²Ð»Ð¸Ð²Ð°ÐµÑ‚ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ';
+	@override String get clickVideoTogglesPlaybackDescription => 'ÐÐ°Ð¶Ð°Ñ‚Ð¸Ðµ Ð½Ð° Ð²Ð¸Ð´ÐµÐ¾ Ð·Ð°Ð¿ÑƒÑÐºÐ°ÐµÑ‚ Ð¸Ð»Ð¸ Ð¿Ñ€Ð¸Ð¾ÑÑ‚Ð°Ð½Ð°Ð²Ð»Ð¸Ð²Ð°ÐµÑ‚ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð²Ð¼ÐµÑÑ‚Ð¾ Ð¿Ð¾ÐºÐ°Ð·Ð° ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð¾Ð² ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ.';
+	@override String get videoPlayerControls => 'Ð­Ð»ÐµÐ¼ÐµÐ½Ñ‚Ñ‹ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ Ð¿Ð»ÐµÐµÑ€Ð¾Ð¼';
+	@override String get keyboardShortcuts => 'Ð“Ð¾Ñ€ÑÑ‡Ð¸Ðµ ÐºÐ»Ð°Ð²Ð¸ÑˆÐ¸';
+	@override String get keyboardShortcutsDescription => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¸Ñ‚ÑŒ Ð³Ð¾Ñ€ÑÑ‡Ð¸Ðµ ÐºÐ»Ð°Ð²Ð¸ÑˆÐ¸';
+	@override String get videoPlayerNavigation => 'ÐÐ°Ð²Ð¸Ð³Ð°Ñ†Ð¸Ñ Ð²Ð¸Ð´ÐµÐ¾Ð¿Ð»ÐµÐµÑ€Ð°';
+	@override String get videoPlayerNavigationDescription => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ ÐºÐ»Ð°Ð²Ð¸ÑˆÐ¸ ÑÑ‚Ñ€ÐµÐ»Ð¾Ðº Ð´Ð»Ñ Ð½Ð°Ð²Ð¸Ð³Ð°Ñ†Ð¸Ð¸ Ð¿Ð¾ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð°Ð¼ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ Ð¿Ð»ÐµÐµÑ€Ð¾Ð¼';
+	@override String get watchTogetherRelay => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ñ€ÐµÑ‚Ñ€Ð°Ð½ÑÐ»ÑÑ†Ð¸Ð¸ Ð´Ð»Ñ ÑÐ¾Ð²Ð¼ÐµÑÑ‚Ð½Ð¾Ð³Ð¾ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°';
+	@override String get watchTogetherRelayDescription => 'ÐŸÑƒÐ±Ð»Ð¸Ñ‡Ð½Ñ‹Ðµ ÑÐµÑ€Ð²ÐµÑ€Ñ‹ Ñ€ÐµÑ‚Ñ€Ð°Ð½ÑÐ»ÑÑ†Ð¸Ð¸ Open Watch Party, ÐµÑÐ»Ð¸ Ð½Ðµ ÑƒÐºÐ°Ð·Ð°Ð½ ÑÐ²Ð¾Ð¹';
 	@override String get watchTogetherRelayHint => 'https://my-relay.example.com';
-	@override String get watchTogetherRelayInvalid => 'Введите допустимый базовый HTTP- или HTTPS-адрес сервера ретрансляции.';
-	@override String get crashReporting => 'Отчёты об ошибках';
-	@override String get crashReportingDescription => 'Отправлять отчёты об ошибках для улучшения приложения';
-	@override String get debugLogging => 'Журнал отладки';
-	@override String get debugLoggingDescription => 'Включить подробное журналирование для устранения неполадок';
-	@override String get viewLogs => 'Просмотр логов';
-	@override String get viewLogsDescription => 'Просмотр логов приложения';
-	@override String get clearImageCache => 'Очистить кэш изображений';
-	@override String get clearImageCacheDescription => 'Очистить кэшированные обложки и миниатюры. Изображения могут загружаться медленнее, пока не будут загружены снова.';
-	@override String get clearImageCacheSuccess => 'Кэш изображений успешно очищен';
-	@override String get resetSettings => 'Сбросить настройки';
-	@override String get resetSettingsDescription => 'Восстановить настройки по умолчанию. Это нельзя отменить.';
-	@override String get resetSettingsSuccess => 'Настройки успешно сброшены';
-	@override String get backup => 'Резервная копия';
-	@override String get exportSettings => 'Экспорт настроек';
-	@override String get exportSettingsDescription => 'Сохранить настройки в файл';
-	@override String get exportSettingsSuccess => 'Настройки экспортированы';
-	@override String get importSettings => 'Импорт настроек';
-	@override String get importSettingsDescription => 'Восстановить настройки из файла';
-	@override String get importSettingsConfirm => 'Это заменит ваши текущие настройки. Продолжить?';
-	@override String get importSettingsSuccess => 'Настройки импортированы';
-	@override String get importSettingsInvalidFile => 'Этот файл не является действительным экспортом настроек Plezy';
-	@override String get importSettingsNoUser => 'Войдите в систему перед импортом настроек';
-	@override String get shortcutsReset => 'Горячие клавиши сброшены по умолчанию';
-	@override String get resetShortcutsConfirm => 'Это заменит ваши горячие клавиши стандартными. Продолжить?';
-	@override String get about => 'О приложении';
-	@override String get aboutDescription => 'Информация о приложении и лицензии';
-	@override String get updates => 'Обновления';
-	@override String get updateAvailable => 'Доступно обновление';
-	@override String get checkForUpdates => 'Проверить обновления';
-	@override String get autoCheckUpdatesOnStartup => 'Автоматически проверять обновления при запуске';
-	@override String get autoCheckUpdatesOnStartupDescription => 'Уведомлять о доступном обновлении при запуске';
-	@override String get validationErrorEnterNumber => 'Введите корректное число';
-	@override String validationErrorDuration({required Object min, required Object max, required Object unit}) => 'Длительность должна быть от ${min} до ${max} ${unit}';
-	@override String shortcutAlreadyAssigned({required Object action}) => 'Сочетание клавиш уже назначено действию «${action}»';
-	@override String shortcutUpdated({required Object action}) => 'Сочетание клавиш для действия «${action}» обновлено';
-	@override String get saveFailed => 'Не удалось сохранить изменения. Попробуйте снова.';
-	@override String get autoPlayAndSkip => 'Автовоспроизведение и пропуск';
-	@override String get autoPlayNextEpisode => 'Автовоспроизведение следующего эпизода';
-	@override String get autoPlayNextEpisodeDescription => 'Автоматически запускать следующий эпизод, когда заканчивается текущий';
-	@override String get shuffleStartsFromBeginning => 'Случайный порядок начинает с начала';
-	@override String get shuffleStartsFromBeginningDescription => 'Начинать каждый эпизод с начала при случайном воспроизведении вместо продолжения';
-	@override String get playNextCountdown => 'Обратный отсчёт перед следующим';
-	@override String get playNextCountdownImmediate => 'Воспроизводить сразу';
-	@override String get skipIntroMode => 'Пропуск вступления';
-	@override String get skipIntroModeOffDescription => 'Воспроизводить вступления обычным образом, без кнопки пропуска';
-	@override String get skipIntroModeButtonDescription => 'Показывать кнопку пропуска при начале вступления';
-	@override String get skipIntroModeAutoDescription => 'Пропускать вступления автоматически после указанной ниже задержки';
-	@override String get skipCreditsMode => 'Пропуск титров';
-	@override String get skipCreditsModeOffDescription => 'Воспроизводить титры обычным образом, без кнопки пропуска';
-	@override String get skipCreditsModeButtonDescription => 'Показывать кнопку пропуска при начале титров';
-	@override String get skipCreditsModeAutoDescription => 'Пропускать титры автоматически и воспроизводить следующий эпизод';
-	@override String get skipMarkerModeOff => 'Выкл.';
-	@override String get skipMarkerModeButton => 'Показывать кнопку';
-	@override String get skipMarkerModeAuto => 'Автоматически';
-	@override String get forceSkipMarkerFallback => 'Всегда использовать резервные маркеры';
-	@override String get forceSkipMarkerFallbackDescription => 'Использовать шаблоны названий глав, даже если в Plex есть собственные маркеры';
-	@override String get autoSkipDelay => 'Задержка автопропуска';
-	@override String autoSkipDelayDescription({required Object seconds}) => 'Подождать ${seconds} секунд перед автопропуском';
-	@override String get introPattern => 'Шаблон маркера вступления';
-	@override String get introPatternDescription => 'Регулярное выражение для распознавания маркеров вступления в заголовках глав';
-	@override String get creditsPattern => 'Шаблон маркера титров';
-	@override String get creditsPatternDescription => 'Регулярное выражение для распознавания маркеров титров в заголовках глав';
-	@override String get invalidRegex => 'Недопустимое регулярное выражение';
-	@override String get regex => 'Регулярное выражение';
-	@override String get downloads => 'Загрузки';
-	@override String get downloadLocationDescription => 'Выберите место для хранения загруженного контента';
-	@override String get downloadLocationDefault => 'По умолчанию (Хранилище приложения)';
-	@override String get downloadLocationCustom => 'Другое расположение';
-	@override String get selectFolder => 'Выбрать папку';
-	@override String get resetToDefault => 'Сбросить по умолчанию';
-	@override String currentPath({required Object path}) => 'Текущий: ${path}';
-	@override String get downloadLocationChanged => 'Место загрузки изменено';
-	@override String get downloadLocationReset => 'Место загрузки сброшено по умолчанию';
-	@override String get downloadLocationInvalid => 'Выбранная папка недоступна для записи';
-	@override String get downloadLocationPickerUnavailable => 'Выбор папки недоступен на этом устройстве';
-	@override String get downloadOnWifiOnly => 'Загружать только по Wi-Fi';
-	@override String get downloadOnWifiOnlyDescription => 'Запретить загрузку по мобильным данным';
-	@override String get autoRemoveWatchedDownloads => 'Автоудаление просмотренных загрузок';
-	@override String get autoRemoveWatchedDownloadsDescription => 'Автоматически удалять просмотренные загрузки';
-	@override String get cellularDownloadBlocked => 'Загрузки через мобильную сеть заблокированы. Используйте Wi-Fi или измените настройку.';
-	@override String get maxVolume => 'Максимальная громкость';
-	@override String get maxVolumeDescription => 'Разрешить усиление громкости выше 100% для тихих медиа';
+	@override String get watchTogetherRelayInvalid => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð´Ð¾Ð¿ÑƒÑÑ‚Ð¸Ð¼Ñ‹Ð¹ Ð±Ð°Ð·Ð¾Ð²Ñ‹Ð¹ HTTP- Ð¸Ð»Ð¸ HTTPS-Ð°Ð´Ñ€ÐµÑ ÑÐµÑ€Ð²ÐµÑ€Ð° Ñ€ÐµÑ‚Ñ€Ð°Ð½ÑÐ»ÑÑ†Ð¸Ð¸.';
+	@override String get crashReporting => 'ÐžÑ‚Ñ‡Ñ‘Ñ‚Ñ‹ Ð¾Ð± Ð¾ÑˆÐ¸Ð±ÐºÐ°Ñ…';
+	@override String get crashReportingDescription => 'ÐžÑ‚Ð¿Ñ€Ð°Ð²Ð»ÑÑ‚ÑŒ Ð¾Ñ‚Ñ‡Ñ‘Ñ‚Ñ‹ Ð¾Ð± Ð¾ÑˆÐ¸Ð±ÐºÐ°Ñ… Ð´Ð»Ñ ÑƒÐ»ÑƒÑ‡ÑˆÐµÐ½Ð¸Ñ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ';
+	@override String get debugLogging => 'Ð–ÑƒÑ€Ð½Ð°Ð» Ð¾Ñ‚Ð»Ð°Ð´ÐºÐ¸';
+	@override String get debugLoggingDescription => 'Ð’ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð´Ñ€Ð¾Ð±Ð½Ð¾Ðµ Ð¶ÑƒÑ€Ð½Ð°Ð»Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð´Ð»Ñ ÑƒÑÑ‚Ñ€Ð°Ð½ÐµÐ½Ð¸Ñ Ð½ÐµÐ¿Ð¾Ð»Ð°Ð´Ð¾Ðº';
+	@override String get viewLogs => 'ÐŸÑ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ Ð»Ð¾Ð³Ð¾Ð²';
+	@override String get viewLogsDescription => 'ÐŸÑ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ Ð»Ð¾Ð³Ð¾Ð² Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ';
+	@override String get clearImageCache => 'ÐžÑ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ ÐºÑÑˆ Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ð¹';
+	@override String get clearImageCacheDescription => 'ÐžÑ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ ÐºÑÑˆÐ¸Ñ€Ð¾Ð²Ð°Ð½Ð½Ñ‹Ðµ Ð¾Ð±Ð»Ð¾Ð¶ÐºÐ¸ Ð¸ Ð¼Ð¸Ð½Ð¸Ð°Ñ‚ÑŽÑ€Ñ‹. Ð˜Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ñ Ð¼Ð¾Ð³ÑƒÑ‚ Ð·Ð°Ð³Ñ€ÑƒÐ¶Ð°Ñ‚ÑŒÑÑ Ð¼ÐµÐ´Ð»ÐµÐ½Ð½ÐµÐµ, Ð¿Ð¾ÐºÐ° Ð½Ðµ Ð±ÑƒÐ´ÑƒÑ‚ Ð·Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½Ñ‹ ÑÐ½Ð¾Ð²Ð°.';
+	@override String get clearImageCacheSuccess => 'ÐšÑÑˆ Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ð¹ ÑƒÑÐ¿ÐµÑˆÐ½Ð¾ Ð¾Ñ‡Ð¸Ñ‰ÐµÐ½';
+	@override String get resetSettings => 'Ð¡Ð±Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸';
+	@override String get resetSettingsDescription => 'Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ. Ð­Ñ‚Ð¾ Ð½ÐµÐ»ÑŒÐ·Ñ Ð¾Ñ‚Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ.';
+	@override String get resetSettingsSuccess => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ ÑƒÑÐ¿ÐµÑˆÐ½Ð¾ ÑÐ±Ñ€Ð¾ÑˆÐµÐ½Ñ‹';
+	@override String get backup => 'Ð ÐµÐ·ÐµÑ€Ð²Ð½Ð°Ñ ÐºÐ¾Ð¿Ð¸Ñ';
+	@override String get exportSettings => 'Ð­ÐºÑÐ¿Ð¾Ñ€Ñ‚ Ð½Ð°ÑÑ‚Ñ€Ð¾ÐµÐº';
+	@override String get exportSettingsDescription => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ð² Ñ„Ð°Ð¹Ð»';
+	@override String get exportSettingsSuccess => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ ÑÐºÑÐ¿Ð¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²Ð°Ð½Ñ‹';
+	@override String get importSettings => 'Ð˜Ð¼Ð¿Ð¾Ñ€Ñ‚ Ð½Ð°ÑÑ‚Ñ€Ð¾ÐµÐº';
+	@override String get importSettingsDescription => 'Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ð¸Ð· Ñ„Ð°Ð¹Ð»Ð°';
+	@override String get importSettingsConfirm => 'Ð­Ñ‚Ð¾ Ð·Ð°Ð¼ÐµÐ½Ð¸Ñ‚ Ð²Ð°ÑˆÐ¸ Ñ‚ÐµÐºÑƒÑ‰Ð¸Ðµ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸. ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ?';
+	@override String get importSettingsSuccess => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ð¸Ð¼Ð¿Ð¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²Ð°Ð½Ñ‹';
+	@override String get importSettingsInvalidFile => 'Ð­Ñ‚Ð¾Ñ‚ Ñ„Ð°Ð¹Ð» Ð½Ðµ ÑÐ²Ð»ÑÐµÑ‚ÑÑ Ð´ÐµÐ¹ÑÑ‚Ð²Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ð¼ ÑÐºÑÐ¿Ð¾Ñ€Ñ‚Ð¾Ð¼ Ð½Ð°ÑÑ‚Ñ€Ð¾ÐµÐº Frenzy';
+	@override String get importSettingsNoUser => 'Ð’Ð¾Ð¹Ð´Ð¸Ñ‚Ðµ Ð² ÑÐ¸ÑÑ‚ÐµÐ¼Ñƒ Ð¿ÐµÑ€ÐµÐ´ Ð¸Ð¼Ð¿Ð¾Ñ€Ñ‚Ð¾Ð¼ Ð½Ð°ÑÑ‚Ñ€Ð¾ÐµÐº';
+	@override String get shortcutsReset => 'Ð“Ð¾Ñ€ÑÑ‡Ð¸Ðµ ÐºÐ»Ð°Ð²Ð¸ÑˆÐ¸ ÑÐ±Ñ€Ð¾ÑˆÐµÐ½Ñ‹ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ';
+	@override String get resetShortcutsConfirm => 'Ð­Ñ‚Ð¾ Ð·Ð°Ð¼ÐµÐ½Ð¸Ñ‚ Ð²Ð°ÑˆÐ¸ Ð³Ð¾Ñ€ÑÑ‡Ð¸Ðµ ÐºÐ»Ð°Ð²Ð¸ÑˆÐ¸ ÑÑ‚Ð°Ð½Ð´Ð°Ñ€Ñ‚Ð½Ñ‹Ð¼Ð¸. ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ?';
+	@override String get about => 'Ðž Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ð¸';
+	@override String get aboutDescription => 'Ð˜Ð½Ñ„Ð¾Ñ€Ð¼Ð°Ñ†Ð¸Ñ Ð¾ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ð¸ Ð¸ Ð»Ð¸Ñ†ÐµÐ½Ð·Ð¸Ð¸';
+	@override String get updates => 'ÐžÐ±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ñ';
+	@override String get updateAvailable => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ðµ';
+	@override String get checkForUpdates => 'ÐŸÑ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ñ';
+	@override String get autoCheckUpdatesOnStartup => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ Ð¿Ñ€Ð¾Ð²ÐµÑ€ÑÑ‚ÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ñ Ð¿Ñ€Ð¸ Ð·Ð°Ð¿ÑƒÑÐºÐµ';
+	@override String get autoCheckUpdatesOnStartupDescription => 'Ð£Ð²ÐµÐ´Ð¾Ð¼Ð»ÑÑ‚ÑŒ Ð¾ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾Ð¼ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ð¸ Ð¿Ñ€Ð¸ Ð·Ð°Ð¿ÑƒÑÐºÐµ';
+	@override String get validationErrorEnterNumber => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ ÐºÐ¾Ñ€Ñ€ÐµÐºÑ‚Ð½Ð¾Ðµ Ñ‡Ð¸ÑÐ»Ð¾';
+	@override String validationErrorDuration({required Object min, required Object max, required Object unit}) => 'Ð”Ð»Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚ÑŒ Ð´Ð¾Ð»Ð¶Ð½Ð° Ð±Ñ‹Ñ‚ÑŒ Ð¾Ñ‚ ${min} Ð´Ð¾ ${max} ${unit}';
+	@override String shortcutAlreadyAssigned({required Object action}) => 'Ð¡Ð¾Ñ‡ÐµÑ‚Ð°Ð½Ð¸Ðµ ÐºÐ»Ð°Ð²Ð¸Ñˆ ÑƒÐ¶Ðµ Ð½Ð°Ð·Ð½Ð°Ñ‡ÐµÐ½Ð¾ Ð´ÐµÐ¹ÑÑ‚Ð²Ð¸ÑŽ Â«${action}Â»';
+	@override String shortcutUpdated({required Object action}) => 'Ð¡Ð¾Ñ‡ÐµÑ‚Ð°Ð½Ð¸Ðµ ÐºÐ»Ð°Ð²Ð¸Ñˆ Ð´Ð»Ñ Ð´ÐµÐ¹ÑÑ‚Ð²Ð¸Ñ Â«${action}Â» Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¾';
+	@override String get saveFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ñ. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.';
+	@override String get autoPlayAndSkip => 'ÐÐ²Ñ‚Ð¾Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð¸ Ð¿Ñ€Ð¾Ð¿ÑƒÑÐº';
+	@override String get autoPlayNextEpisode => 'ÐÐ²Ñ‚Ð¾Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ ÑÐ»ÐµÐ´ÑƒÑŽÑ‰ÐµÐ³Ð¾ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð°';
+	@override String get autoPlayNextEpisodeDescription => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ Ð·Ð°Ð¿ÑƒÑÐºÐ°Ñ‚ÑŒ ÑÐ»ÐµÐ´ÑƒÑŽÑ‰Ð¸Ð¹ ÑÐ¿Ð¸Ð·Ð¾Ð´, ÐºÐ¾Ð³Ð´Ð° Ð·Ð°ÐºÐ°Ð½Ñ‡Ð¸Ð²Ð°ÐµÑ‚ÑÑ Ñ‚ÐµÐºÑƒÑ‰Ð¸Ð¹';
+	@override String get shuffleStartsFromBeginning => 'Ð¡Ð»ÑƒÑ‡Ð°Ð¹Ð½Ñ‹Ð¹ Ð¿Ð¾Ñ€ÑÐ´Ð¾Ðº Ð½Ð°Ñ‡Ð¸Ð½Ð°ÐµÑ‚ Ñ Ð½Ð°Ñ‡Ð°Ð»Ð°';
+	@override String get shuffleStartsFromBeginningDescription => 'ÐÐ°Ñ‡Ð¸Ð½Ð°Ñ‚ÑŒ ÐºÐ°Ð¶Ð´Ñ‹Ð¹ ÑÐ¿Ð¸Ð·Ð¾Ð´ Ñ Ð½Ð°Ñ‡Ð°Ð»Ð° Ð¿Ñ€Ð¸ ÑÐ»ÑƒÑ‡Ð°Ð¹Ð½Ð¾Ð¼ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ð¸ Ð²Ð¼ÐµÑÑ‚Ð¾ Ð¿Ñ€Ð¾Ð´Ð¾Ð»Ð¶ÐµÐ½Ð¸Ñ';
+	@override String get playNextCountdown => 'ÐžÐ±Ñ€Ð°Ñ‚Ð½Ñ‹Ð¹ Ð¾Ñ‚ÑÑ‡Ñ‘Ñ‚ Ð¿ÐµÑ€ÐµÐ´ ÑÐ»ÐµÐ´ÑƒÑŽÑ‰Ð¸Ð¼';
+	@override String get playNextCountdownImmediate => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ ÑÑ€Ð°Ð·Ñƒ';
+	@override String get skipIntroMode => 'ÐŸÑ€Ð¾Ð¿ÑƒÑÐº Ð²ÑÑ‚ÑƒÐ¿Ð»ÐµÐ½Ð¸Ñ';
+	@override String get skipIntroModeOffDescription => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ Ð²ÑÑ‚ÑƒÐ¿Ð»ÐµÐ½Ð¸Ñ Ð¾Ð±Ñ‹Ñ‡Ð½Ñ‹Ð¼ Ð¾Ð±Ñ€Ð°Ð·Ð¾Ð¼, Ð±ÐµÐ· ÐºÐ½Ð¾Ð¿ÐºÐ¸ Ð¿Ñ€Ð¾Ð¿ÑƒÑÐºÐ°';
+	@override String get skipIntroModeButtonDescription => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ ÐºÐ½Ð¾Ð¿ÐºÑƒ Ð¿Ñ€Ð¾Ð¿ÑƒÑÐºÐ° Ð¿Ñ€Ð¸ Ð½Ð°Ñ‡Ð°Ð»Ðµ Ð²ÑÑ‚ÑƒÐ¿Ð»ÐµÐ½Ð¸Ñ';
+	@override String get skipIntroModeAutoDescription => 'ÐŸÑ€Ð¾Ð¿ÑƒÑÐºÐ°Ñ‚ÑŒ Ð²ÑÑ‚ÑƒÐ¿Ð»ÐµÐ½Ð¸Ñ Ð°Ð²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ Ð¿Ð¾ÑÐ»Ðµ ÑƒÐºÐ°Ð·Ð°Ð½Ð½Ð¾Ð¹ Ð½Ð¸Ð¶Ðµ Ð·Ð°Ð´ÐµÑ€Ð¶ÐºÐ¸';
+	@override String get skipCreditsMode => 'ÐŸÑ€Ð¾Ð¿ÑƒÑÐº Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²';
+	@override String get skipCreditsModeOffDescription => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð¾Ð±Ñ‹Ñ‡Ð½Ñ‹Ð¼ Ð¾Ð±Ñ€Ð°Ð·Ð¾Ð¼, Ð±ÐµÐ· ÐºÐ½Ð¾Ð¿ÐºÐ¸ Ð¿Ñ€Ð¾Ð¿ÑƒÑÐºÐ°';
+	@override String get skipCreditsModeButtonDescription => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ ÐºÐ½Ð¾Ð¿ÐºÑƒ Ð¿Ñ€Ð¾Ð¿ÑƒÑÐºÐ° Ð¿Ñ€Ð¸ Ð½Ð°Ñ‡Ð°Ð»Ðµ Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²';
+	@override String get skipCreditsModeAutoDescription => 'ÐŸÑ€Ð¾Ð¿ÑƒÑÐºÐ°Ñ‚ÑŒ Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð°Ð²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ Ð¸ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ ÑÐ»ÐµÐ´ÑƒÑŽÑ‰Ð¸Ð¹ ÑÐ¿Ð¸Ð·Ð¾Ð´';
+	@override String get skipMarkerModeOff => 'Ð’Ñ‹ÐºÐ».';
+	@override String get skipMarkerModeButton => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ ÐºÐ½Ð¾Ð¿ÐºÑƒ';
+	@override String get skipMarkerModeAuto => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸';
+	@override String get forceSkipMarkerFallback => 'Ð’ÑÐµÐ³Ð´Ð° Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ñ€ÐµÐ·ÐµÑ€Ð²Ð½Ñ‹Ðµ Ð¼Ð°Ñ€ÐºÐµÑ€Ñ‹';
+	@override String get forceSkipMarkerFallbackDescription => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ ÑˆÐ°Ð±Ð»Ð¾Ð½Ñ‹ Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ð¹ Ð³Ð»Ð°Ð², Ð´Ð°Ð¶Ðµ ÐµÑÐ»Ð¸ Ð² Plex ÐµÑÑ‚ÑŒ ÑÐ¾Ð±ÑÑ‚Ð²ÐµÐ½Ð½Ñ‹Ðµ Ð¼Ð°Ñ€ÐºÐµÑ€Ñ‹';
+	@override String get autoSkipDelay => 'Ð—Ð°Ð´ÐµÑ€Ð¶ÐºÐ° Ð°Ð²Ñ‚Ð¾Ð¿Ñ€Ð¾Ð¿ÑƒÑÐºÐ°';
+	@override String autoSkipDelayDescription({required Object seconds}) => 'ÐŸÐ¾Ð´Ð¾Ð¶Ð´Ð°Ñ‚ÑŒ ${seconds} ÑÐµÐºÑƒÐ½Ð´ Ð¿ÐµÑ€ÐµÐ´ Ð°Ð²Ñ‚Ð¾Ð¿Ñ€Ð¾Ð¿ÑƒÑÐºÐ¾Ð¼';
+	@override String get introPattern => 'Ð¨Ð°Ð±Ð»Ð¾Ð½ Ð¼Ð°Ñ€ÐºÐµÑ€Ð° Ð²ÑÑ‚ÑƒÐ¿Ð»ÐµÐ½Ð¸Ñ';
+	@override String get introPatternDescription => 'Ð ÐµÐ³ÑƒÐ»ÑÑ€Ð½Ð¾Ðµ Ð²Ñ‹Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ Ð´Ð»Ñ Ñ€Ð°ÑÐ¿Ð¾Ð·Ð½Ð°Ð²Ð°Ð½Ð¸Ñ Ð¼Ð°Ñ€ÐºÐµÑ€Ð¾Ð² Ð²ÑÑ‚ÑƒÐ¿Ð»ÐµÐ½Ð¸Ñ Ð² Ð·Ð°Ð³Ð¾Ð»Ð¾Ð²ÐºÐ°Ñ… Ð³Ð»Ð°Ð²';
+	@override String get creditsPattern => 'Ð¨Ð°Ð±Ð»Ð¾Ð½ Ð¼Ð°Ñ€ÐºÐµÑ€Ð° Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²';
+	@override String get creditsPatternDescription => 'Ð ÐµÐ³ÑƒÐ»ÑÑ€Ð½Ð¾Ðµ Ð²Ñ‹Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ Ð´Ð»Ñ Ñ€Ð°ÑÐ¿Ð¾Ð·Ð½Ð°Ð²Ð°Ð½Ð¸Ñ Ð¼Ð°Ñ€ÐºÐµÑ€Ð¾Ð² Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð² Ð² Ð·Ð°Ð³Ð¾Ð»Ð¾Ð²ÐºÐ°Ñ… Ð³Ð»Ð°Ð²';
+	@override String get invalidRegex => 'ÐÐµÐ´Ð¾Ð¿ÑƒÑÑ‚Ð¸Ð¼Ð¾Ðµ Ñ€ÐµÐ³ÑƒÐ»ÑÑ€Ð½Ð¾Ðµ Ð²Ñ‹Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ';
+	@override String get regex => 'Ð ÐµÐ³ÑƒÐ»ÑÑ€Ð½Ð¾Ðµ Ð²Ñ‹Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ';
+	@override String get downloads => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸';
+	@override String get downloadLocationDescription => 'Ð’Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ Ð¼ÐµÑÑ‚Ð¾ Ð´Ð»Ñ Ñ…Ñ€Ð°Ð½ÐµÐ½Ð¸Ñ Ð·Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½Ð½Ð¾Ð³Ð¾ ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚Ð°';
+	@override String get downloadLocationDefault => 'ÐŸÐ¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ (Ð¥Ñ€Ð°Ð½Ð¸Ð»Ð¸Ñ‰Ðµ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ)';
+	@override String get downloadLocationCustom => 'Ð”Ñ€ÑƒÐ³Ð¾Ðµ Ñ€Ð°ÑÐ¿Ð¾Ð»Ð¾Ð¶ÐµÐ½Ð¸Ðµ';
+	@override String get selectFolder => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ð¿Ð°Ð¿ÐºÑƒ';
+	@override String get resetToDefault => 'Ð¡Ð±Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ';
+	@override String currentPath({required Object path}) => 'Ð¢ÐµÐºÑƒÑ‰Ð¸Ð¹: ${path}';
+	@override String get downloadLocationChanged => 'ÐœÐµÑÑ‚Ð¾ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¾';
+	@override String get downloadLocationReset => 'ÐœÐµÑÑ‚Ð¾ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ ÑÐ±Ñ€Ð¾ÑˆÐµÐ½Ð¾ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ';
+	@override String get downloadLocationInvalid => 'Ð’Ñ‹Ð±Ñ€Ð°Ð½Ð½Ð°Ñ Ð¿Ð°Ð¿ÐºÐ° Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð° Ð´Ð»Ñ Ð·Ð°Ð¿Ð¸ÑÐ¸';
+	@override String get downloadLocationPickerUnavailable => 'Ð’Ñ‹Ð±Ð¾Ñ€ Ð¿Ð°Ð¿ÐºÐ¸ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½ Ð½Ð° ÑÑ‚Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ';
+	@override String get downloadOnWifiOnly => 'Ð—Ð°Ð³Ñ€ÑƒÐ¶Ð°Ñ‚ÑŒ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð¿Ð¾ Wi-Fi';
+	@override String get downloadOnWifiOnlyDescription => 'Ð—Ð°Ð¿Ñ€ÐµÑ‚Ð¸Ñ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ Ð¿Ð¾ Ð¼Ð¾Ð±Ð¸Ð»ÑŒÐ½Ñ‹Ð¼ Ð´Ð°Ð½Ð½Ñ‹Ð¼';
+	@override String get autoRemoveWatchedDownloads => 'ÐÐ²Ñ‚Ð¾ÑƒÐ´Ð°Ð»ÐµÐ½Ð¸Ðµ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ… Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¾Ðº';
+	@override String get autoRemoveWatchedDownloadsDescription => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ ÑƒÐ´Ð°Ð»ÑÑ‚ÑŒ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸';
+	@override String get cellularDownloadBlocked => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ñ‡ÐµÑ€ÐµÐ· Ð¼Ð¾Ð±Ð¸Ð»ÑŒÐ½ÑƒÑŽ ÑÐµÑ‚ÑŒ Ð·Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ð½Ñ‹. Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐ¹Ñ‚Ðµ Wi-Fi Ð¸Ð»Ð¸ Ð¸Ð·Ð¼ÐµÐ½Ð¸Ñ‚Ðµ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÑƒ.';
+	@override String get maxVolume => 'ÐœÐ°ÐºÑÐ¸Ð¼Ð°Ð»ÑŒÐ½Ð°Ñ Ð³Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚ÑŒ';
+	@override String get maxVolumeDescription => 'Ð Ð°Ð·Ñ€ÐµÑˆÐ¸Ñ‚ÑŒ ÑƒÑÐ¸Ð»ÐµÐ½Ð¸Ðµ Ð³Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚Ð¸ Ð²Ñ‹ÑˆÐµ 100% Ð´Ð»Ñ Ñ‚Ð¸Ñ…Ð¸Ñ… Ð¼ÐµÐ´Ð¸Ð°';
 	@override String maxVolumePercent({required Object percent}) => '${percent}%';
 	@override String get discordRichPresence => 'Discord Rich Presence';
-	@override String get discordRichPresenceDescription => 'Показывать, что вы смотрите, в Discord';
-	@override String get services => 'Сервисы';
-	@override String get servicesDescription => 'Подключите Trakt, MyAnimeList, Seerr и другие';
-	@override String get manageLibrariesDescription => 'Изменять порядок и скрывать библиотеки';
-	@override String get companionRemoteServer => 'Сервер удалённого управления';
-	@override String get companionRemoteServerDescription => 'Разрешить мобильным устройствам в сети управлять этим приложением';
-	@override String get companionRemoteServerStartFailed => 'Не удалось запустить сервер удалённого управления';
-	@override String get companionRemoteServerStopFailed => 'Не удалось остановить сервер удалённого управления';
-	@override String get autoPip => 'Автоматический режим «картинка в картинке»';
-	@override String get autoPipDescription => 'Автоматически включать режим «картинка в картинке» при выходе из приложения во время воспроизведения';
-	@override String get matchContentFrameRate => 'Соответствие частоты кадров контента';
-	@override String get matchContentFrameRateDescription => 'Подстраивать частоту обновления экрана под видео';
-	@override String get matchContentResolution => 'Подстраивать под разрешение контента';
-	@override String get matchContentResolutionDescription => 'Переключает экран на исходное разрешение видео, чтобы масштабированием занимался телевизор. Во время воспроизведения меню и субтитры тоже масштабируются';
-	@override String get matchRefreshRate => 'Соответствие частоты обновления';
-	@override String get matchRefreshRateDescription => 'Подстраивать частоту обновления в полноэкранном режиме';
-	@override String get matchDynamicRange => 'Соответствие динамического диапазона';
-	@override String get matchDynamicRangeDescription => 'Включать HDR для HDR-контента, затем возвращаться к SDR';
-	@override String get displaySwitchDelay => 'Задержка переключения дисплея';
-	@override String get tunneledPlayback => 'Туннельное воспроизведение';
-	@override String get tunneledPlaybackDescription => 'Использовать видеотуннелирование. Отключите, если при воспроизведении HDR отображается чёрный экран или движение прерывается.';
-	@override String get audioPassthrough => 'Сквозной вывод аудио';
-	@override String get audioPassthroughDescription => 'Передавать звук Dolby/DTS на ресивер или телевизор без перекодирования, сохраняя объёмный звук. Отключите, если нет звука.';
-	@override String get audioPassthroughDescriptionApple => 'Использовать встроенный декодер Dolby от Apple для Dolby Digital Plus, включая Atmos. DTS и TrueHD по-прежнему воспроизводятся как многоканальный PCM. Отключите, если звук отсутствует.';
-	@override String get audioPassthroughDescriptionAppleSpatial => 'Использовать встроенный декодер Dolby от Apple для Dolby Digital Plus, включая Atmos. В iOS, iPadOS и tvOS 26 и новее TrueHD Atmos и DTS:X воспроизводятся как пространственное аудио. Остальные дорожки DTS и TrueHD воспроизводятся как многоканальный PCM. Отключите, если звук отсутствует.';
-	@override String get audioPassthroughOverriddenByNormalization => 'Отключено при включённой нормализации громкости';
-	@override String get audioChannelLimit => 'Аудиоканалы';
-	@override String get audioChannelLimitDescription => 'Сводить декодированный звук к меньшему числу каналов для колонок, наушников или HDMI-систем, которые воспроизводят не все каналы';
-	@override String get audioChannelLimitOriginal => 'Исходные';
-	@override String get audioChannelLimitOriginalDescription => 'Воспроизводить все каналы дорожки';
-	@override String get audioChannelLimitSurround51 => 'До 5.1';
-	@override String get audioChannelLimitSurround51Description => 'Сводить 7.1 в 5.1 для телевизоров и ресиверов, принимающих только 5.1 PCM. На сквозной вывод не влияет.';
-	@override String get audioChannelLimitStereo => 'Стерео';
-	@override String get audioChannelLimitStereoDescription => 'Сводить в два канала для стереоколонок или наушников. Отключает сквозной вывод.';
-	@override String get downmixCenterBoost => 'Усиление центрального канала';
-	@override String downmixCenterBoostValue({required Object db}) => '${db} дБ';
-	@override String get downmixCenterBoostLabel => 'Усиление (дБ)';
-	@override String get downmixCenterBoostShort => 'дБ';
-	@override String get audioDownmixNormalize => 'Нормализация громкости при микшировании';
-	@override String get audioDownmixNormalizeDescription => 'Снижает уровень микса во избежание клиппинга. Отключите, чтобы сохранить исходную громкость (возможны искажения в громких сценах).';
-	@override String get dvConversionMode => 'Преобразование Dolby Vision';
-	@override String get dvConversionModeDescription => 'Выберите, как обрабатывать файлы Dolby Vision Profile 7.';
-	@override String get dvConversionAuto => 'Авто';
-	@override String get dvConversionNative => 'Нативно / отключено';
-	@override String get dvConversionDv81 => 'P7 → P8.1';
-	@override String get dvConversionHevcStrip => 'P7 → HEVC';
-	@override String get dvConversionAutoDescription => 'Использовать определение возможностей устройства и обычное резервное поведение';
-	@override String get dvConversionNativeDescription => 'Принудительно использовать нативный DV7 и не повторять DV-конвертацию';
-	@override String get dvConversionDv81Description => 'Принудительно выполнять inline-конвертацию RPU в Dolby Vision профиль 8.1';
-	@override String get dvConversionHevcStripDescription => 'Удалять слои Dolby Vision RPU/EL и передавать обычный HEVC';
-	@override String get disableDolbyVision => 'Отключить Dolby Vision';
-	@override String get disableDolbyVisionDescription => 'Воспроизводить слой HDR10 или HLG из файла вместо Dolby Vision, если он есть';
-	@override String get hdrSdrConversion => 'Преобразование HDR в SDR';
-	@override String get hdrSdrConversionDescription => 'Выберите, что преобразует HDR-видео, если дисплей не поддерживает HDR.';
-	@override String get hdrSdrConversionAuto => 'Авто';
-	@override String get hdrSdrConversionAutoDescription => 'Устройство на Android 9 и новее, проигрыватель на более старых версиях';
-	@override String get hdrSdrConversionDevice => 'Устройство';
-	@override String get hdrSdrConversionDeviceDescription => 'Преобразует видеооборудование устройства. Быстрее всего, но цвета зависят от устройства';
-	@override String get hdrSdrConversionPlayer => 'Проигрыватель';
-	@override String get hdrSdrConversionPlayerDescription => 'Преобразует проигрыватель. Одинаковые цвета, но 4K может подтормаживать на слабых ТВ-приставках';
-	@override String get deinterlace => 'Деинтерлейсинг';
-	@override String get deinterlaceDescription => 'Устранять гребёнку на чересстрочном видео (только в плеере mpv)';
-	@override String get deinterlaceOff => 'Выкл.';
-	@override String get deinterlaceOffDescription => 'Показывать чересстрочное видео как есть после декодирования';
-	@override String get deinterlaceVideo => 'Видео';
-	@override String get deinterlaceVideoDescription => 'Превращать каждое поле в полный кадр. Для видео, снятого для ТВ: спорт, новости, концерты';
-	@override String get deinterlaceFilm => 'Фильм';
-	@override String get deinterlaceFilmDescription => 'Восстанавливать исходные кадры фильмов и анимации, преобразованных телесином в 29,97 кадр/с (часто встречается на DVD формата NTSC). Видео, снятое для ТВ, будет дёргаться. В прямом эфире используется режим «Видео»';
-	@override String get requireProfileSelectionOnOpen => 'Запрашивать профиль при запуске';
-	@override String get requireProfileSelectionOnOpenDescription => 'Показывать выбор профиля при каждом открытии приложения';
-	@override String get forceTvMode => 'Принудительный режим ТВ';
-	@override String get forceTvModeDescription => 'Принудительно включить ТВ-интерфейс. Для устройств без автоопределения. Требуется перезапуск.';
-	@override String get startInFullscreen => 'Запускать в полноэкранном режиме';
-	@override String get startInFullscreenDescription => 'Открывать Plezy в полноэкранном режиме при запуске';
-	@override String get exitFullscreenOnPlayerClose => 'Выходить из полноэкранного режима при закрытии плеера';
-	@override String get exitFullscreenOnPlayerCloseDescription => 'Автоматически выходить из полноэкранного режима при закрытии видеоплеера';
-	@override String get autoHidePerformanceOverlay => 'Автоскрытие оверлея производительности';
-	@override String get autoHidePerformanceOverlayDescription => 'Скрывать оверлей производительности вместе с элементами управления воспроизведением';
-	@override String get showNavBarLabels => 'Показывать подписи панели навигации';
-	@override String get showNavBarLabelsDescription => 'Отображать текстовые подписи под иконками панели навигации';
-	@override String get startupSection => 'Начальный раздел';
-	@override String get showExploreTab => 'Показывать вкладку «Обзор»';
-	@override String get showExploreTabDescription => 'Показывать вкладку «Обзор» с контентом из Plex Discover и подключённых трекеров';
-	@override String get liveTvDefaultFavorites => 'Избранные каналы по умолчанию';
-	@override String get liveTvDefaultFavoritesDescription => 'Показывать только избранные каналы при открытии ТВ';
-	@override String get general => 'Основные';
-	@override String get generalDescription => 'Язык, запуск и поведение окна';
-	@override String get languageAndRegion => 'Язык и регион';
-	@override String get startup => 'Запуск';
-	@override String get display => 'Экран';
-	@override String get libraryAndCards => 'Библиотека и карточки';
-	@override String get homeScreen => 'Главный экран';
-	@override String get navigation => 'Навигация';
-	@override String get window => 'Окно';
-	@override String get liveTv => 'Прямой эфир';
-	@override String get player => 'Плеер';
-	@override String get videoAndDisplay => 'Видео и экран';
-	@override String get audio => 'Аудио';
-	@override String get quality => 'Качество';
-	@override String get subtitles => 'Субтитры';
-	@override String get seekAndTiming => 'Перемотка и время';
-	@override String get behavior => 'Поведение';
-	@override String get gestures => 'Жесты';
-	@override String get gestureBrightnessSwipe => 'Свайп для яркости';
-	@override String get gestureBrightnessSwipeDescription => 'Проведите вверх или вниз по левому краю, чтобы изменить яркость';
-	@override String get gestureVolumeSwipe => 'Свайп для громкости';
-	@override String get gestureVolumeSwipeDescription => 'Проведите вверх или вниз по правому краю, чтобы изменить громкость';
-	@override String get gesturePinchToZoom => 'Щипок для масштабирования';
-	@override String get gesturePinchToZoomDescription => 'Сведите или разведите пальцы на видео, чтобы изменить масштаб';
-	@override String get rememberBrightnessLevel => 'Запоминать уровень яркости';
-	@override String get rememberBrightnessLevelDescription => 'Начинать воспроизведение с яркостью, установленной последним свайпом';
-	@override String get controls => 'Элементы управления';
-	@override String get rememberPlayerChanges => 'Запоминать изменения плеера';
-	@override String get rememberPlayerChangesDescription => 'Где сохраняется и откуда повторно применяется изменение, сделанное во время воспроизведения';
-	@override String get scopePlaybackSpeed => 'Скорость воспроизведения';
-	@override String get scopeShaderPreset => 'Предустановка шейдера';
-	@override String get scopeAspectRatio => 'Соотношение сторон';
-	@override String get scopeZoom => 'Масштаб';
-	@override String get scopeSyncOffsets => 'Синхронизация аудио и субтитров';
-	@override String get playerScopeOff => 'Не сохранять';
-	@override String get playerScopeGlobal => 'Везде';
-	@override String get playerScopeLibrary => 'Для библиотеки';
-	@override String get playerScopeTitle => 'Для сериала или фильма';
-	@override String get exportDialogTitle => 'Экспорт настроек Plezy';
+	@override String get discordRichPresenceDescription => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ, Ñ‡Ñ‚Ð¾ Ð²Ñ‹ ÑÐ¼Ð¾Ñ‚Ñ€Ð¸Ñ‚Ðµ, Ð² Discord';
+	@override String get services => 'Ð¡ÐµÑ€Ð²Ð¸ÑÑ‹';
+	@override String get servicesDescription => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ Trakt, MyAnimeList, Seerr Ð¸ Ð´Ñ€ÑƒÐ³Ð¸Ðµ';
+	@override String get manageLibrariesDescription => 'Ð˜Ð·Ð¼ÐµÐ½ÑÑ‚ÑŒ Ð¿Ð¾Ñ€ÑÐ´Ð¾Ðº Ð¸ ÑÐºÑ€Ñ‹Ð²Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸';
+	@override String get companionRemoteServer => 'Ð¡ÐµÑ€Ð²ÐµÑ€ ÑƒÐ´Ð°Ð»Ñ‘Ð½Ð½Ð¾Ð³Ð¾ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ';
+	@override String get companionRemoteServerDescription => 'Ð Ð°Ð·Ñ€ÐµÑˆÐ¸Ñ‚ÑŒ Ð¼Ð¾Ð±Ð¸Ð»ÑŒÐ½Ñ‹Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°Ð¼ Ð² ÑÐµÑ‚Ð¸ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÑÑ‚ÑŒ ÑÑ‚Ð¸Ð¼ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸ÐµÐ¼';
+	@override String get companionRemoteServerStartFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ ÑÐµÑ€Ð²ÐµÑ€ ÑƒÐ´Ð°Ð»Ñ‘Ð½Ð½Ð¾Ð³Ð¾ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ';
+	@override String get companionRemoteServerStopFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ ÑÐµÑ€Ð²ÐµÑ€ ÑƒÐ´Ð°Ð»Ñ‘Ð½Ð½Ð¾Ð³Ð¾ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ';
+	@override String get autoPip => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸Ð¹ Ñ€ÐµÐ¶Ð¸Ð¼ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ° Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ»';
+	@override String get autoPipDescription => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ Ð²ÐºÐ»ÑŽÑ‡Ð°Ñ‚ÑŒ Ñ€ÐµÐ¶Ð¸Ð¼ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ° Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ» Ð¿Ñ€Ð¸ Ð²Ñ‹Ñ…Ð¾Ð´Ðµ Ð¸Ð· Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ Ð²Ð¾ Ð²Ñ€ÐµÐ¼Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ';
+	@override String get matchContentFrameRate => 'Ð¡Ð¾Ð¾Ñ‚Ð²ÐµÑ‚ÑÑ‚Ð²Ð¸Ðµ Ñ‡Ð°ÑÑ‚Ð¾Ñ‚Ñ‹ ÐºÐ°Ð´Ñ€Ð¾Ð² ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚Ð°';
+	@override String get matchContentFrameRateDescription => 'ÐŸÐ¾Ð´ÑÑ‚Ñ€Ð°Ð¸Ð²Ð°Ñ‚ÑŒ Ñ‡Ð°ÑÑ‚Ð¾Ñ‚Ñƒ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ñ ÑÐºÑ€Ð°Ð½Ð° Ð¿Ð¾Ð´ Ð²Ð¸Ð´ÐµÐ¾';
+	@override String get matchContentResolution => 'ÐŸÐ¾Ð´ÑÑ‚Ñ€Ð°Ð¸Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾Ð´ Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ðµ ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚Ð°';
+	@override String get matchContentResolutionDescription => 'ÐŸÐµÑ€ÐµÐºÐ»ÑŽÑ‡Ð°ÐµÑ‚ ÑÐºÑ€Ð°Ð½ Ð½Ð° Ð¸ÑÑ…Ð¾Ð´Ð½Ð¾Ðµ Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ðµ Ð²Ð¸Ð´ÐµÐ¾, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¼Ð°ÑÑˆÑ‚Ð°Ð±Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸ÐµÐ¼ Ð·Ð°Ð½Ð¸Ð¼Ð°Ð»ÑÑ Ñ‚ÐµÐ»ÐµÐ²Ð¸Ð·Ð¾Ñ€. Ð’Ð¾ Ð²Ñ€ÐµÐ¼Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ Ð¼ÐµÐ½ÑŽ Ð¸ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ñ‚Ð¾Ð¶Ðµ Ð¼Ð°ÑÑˆÑ‚Ð°Ð±Ð¸Ñ€ÑƒÑŽÑ‚ÑÑ';
+	@override String get matchRefreshRate => 'Ð¡Ð¾Ð¾Ñ‚Ð²ÐµÑ‚ÑÑ‚Ð²Ð¸Ðµ Ñ‡Ð°ÑÑ‚Ð¾Ñ‚Ñ‹ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ñ';
+	@override String get matchRefreshRateDescription => 'ÐŸÐ¾Ð´ÑÑ‚Ñ€Ð°Ð¸Ð²Ð°Ñ‚ÑŒ Ñ‡Ð°ÑÑ‚Ð¾Ñ‚Ñƒ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ñ Ð² Ð¿Ð¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ð¾Ð¼ Ñ€ÐµÐ¶Ð¸Ð¼Ðµ';
+	@override String get matchDynamicRange => 'Ð¡Ð¾Ð¾Ñ‚Ð²ÐµÑ‚ÑÑ‚Ð²Ð¸Ðµ Ð´Ð¸Ð½Ð°Ð¼Ð¸Ñ‡ÐµÑÐºÐ¾Ð³Ð¾ Ð´Ð¸Ð°Ð¿Ð°Ð·Ð¾Ð½Ð°';
+	@override String get matchDynamicRangeDescription => 'Ð’ÐºÐ»ÑŽÑ‡Ð°Ñ‚ÑŒ HDR Ð´Ð»Ñ HDR-ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚Ð°, Ð·Ð°Ñ‚ÐµÐ¼ Ð²Ð¾Ð·Ð²Ñ€Ð°Ñ‰Ð°Ñ‚ÑŒÑÑ Ðº SDR';
+	@override String get displaySwitchDelay => 'Ð—Ð°Ð´ÐµÑ€Ð¶ÐºÐ° Ð¿ÐµÑ€ÐµÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ Ð´Ð¸ÑÐ¿Ð»ÐµÑ';
+	@override String get tunneledPlayback => 'Ð¢ÑƒÐ½Ð½ÐµÐ»ÑŒÐ½Ð¾Ðµ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ';
+	@override String get tunneledPlaybackDescription => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð²Ð¸Ð´ÐµÐ¾Ñ‚ÑƒÐ½Ð½ÐµÐ»Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ. ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ, ÐµÑÐ»Ð¸ Ð¿Ñ€Ð¸ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ð¸ HDR Ð¾Ñ‚Ð¾Ð±Ñ€Ð°Ð¶Ð°ÐµÑ‚ÑÑ Ñ‡Ñ‘Ñ€Ð½Ñ‹Ð¹ ÑÐºÑ€Ð°Ð½ Ð¸Ð»Ð¸ Ð´Ð²Ð¸Ð¶ÐµÐ½Ð¸Ðµ Ð¿Ñ€ÐµÑ€Ñ‹Ð²Ð°ÐµÑ‚ÑÑ.';
+	@override String get audioPassthrough => 'Ð¡ÐºÐ²Ð¾Ð·Ð½Ð¾Ð¹ Ð²Ñ‹Ð²Ð¾Ð´ Ð°ÑƒÐ´Ð¸Ð¾';
+	@override String get audioPassthroughDescription => 'ÐŸÐµÑ€ÐµÐ´Ð°Ð²Ð°Ñ‚ÑŒ Ð·Ð²ÑƒÐº Dolby/DTS Ð½Ð° Ñ€ÐµÑÐ¸Ð²ÐµÑ€ Ð¸Ð»Ð¸ Ñ‚ÐµÐ»ÐµÐ²Ð¸Ð·Ð¾Ñ€ Ð±ÐµÐ· Ð¿ÐµÑ€ÐµÐºÐ¾Ð´Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ñ, ÑÐ¾Ñ…Ñ€Ð°Ð½ÑÑ Ð¾Ð±ÑŠÑ‘Ð¼Ð½Ñ‹Ð¹ Ð·Ð²ÑƒÐº. ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ, ÐµÑÐ»Ð¸ Ð½ÐµÑ‚ Ð·Ð²ÑƒÐºÐ°.';
+	@override String get audioPassthroughDescriptionApple => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð²ÑÑ‚Ñ€Ð¾ÐµÐ½Ð½Ñ‹Ð¹ Ð´ÐµÐºÐ¾Ð´ÐµÑ€ Dolby Ð¾Ñ‚ Apple Ð´Ð»Ñ Dolby Digital Plus, Ð²ÐºÐ»ÑŽÑ‡Ð°Ñ Atmos. DTS Ð¸ TrueHD Ð¿Ð¾-Ð¿Ñ€ÐµÐ¶Ð½ÐµÐ¼Ñƒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´ÑÑ‚ÑÑ ÐºÐ°Ðº Ð¼Ð½Ð¾Ð³Ð¾ÐºÐ°Ð½Ð°Ð»ÑŒÐ½Ñ‹Ð¹ PCM. ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ, ÐµÑÐ»Ð¸ Ð·Ð²ÑƒÐº Ð¾Ñ‚ÑÑƒÑ‚ÑÑ‚Ð²ÑƒÐµÑ‚.';
+	@override String get audioPassthroughDescriptionAppleSpatial => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð²ÑÑ‚Ñ€Ð¾ÐµÐ½Ð½Ñ‹Ð¹ Ð´ÐµÐºÐ¾Ð´ÐµÑ€ Dolby Ð¾Ñ‚ Apple Ð´Ð»Ñ Dolby Digital Plus, Ð²ÐºÐ»ÑŽÑ‡Ð°Ñ Atmos. Ð’ iOS, iPadOS Ð¸ tvOS 26 Ð¸ Ð½Ð¾Ð²ÐµÐµ TrueHD Atmos Ð¸ DTS:X Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´ÑÑ‚ÑÑ ÐºÐ°Ðº Ð¿Ñ€Ð¾ÑÑ‚Ñ€Ð°Ð½ÑÑ‚Ð²ÐµÐ½Ð½Ð¾Ðµ Ð°ÑƒÐ´Ð¸Ð¾. ÐžÑÑ‚Ð°Ð»ÑŒÐ½Ñ‹Ðµ Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ¸ DTS Ð¸ TrueHD Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´ÑÑ‚ÑÑ ÐºÐ°Ðº Ð¼Ð½Ð¾Ð³Ð¾ÐºÐ°Ð½Ð°Ð»ÑŒÐ½Ñ‹Ð¹ PCM. ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ, ÐµÑÐ»Ð¸ Ð·Ð²ÑƒÐº Ð¾Ñ‚ÑÑƒÑ‚ÑÑ‚Ð²ÑƒÐµÑ‚.';
+	@override String get audioPassthroughOverriddenByNormalization => 'ÐžÑ‚ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾ Ð¿Ñ€Ð¸ Ð²ÐºÐ»ÑŽÑ‡Ñ‘Ð½Ð½Ð¾Ð¹ Ð½Ð¾Ñ€Ð¼Ð°Ð»Ð¸Ð·Ð°Ñ†Ð¸Ð¸ Ð³Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚Ð¸';
+	@override String get audioChannelLimit => 'ÐÑƒÐ´Ð¸Ð¾ÐºÐ°Ð½Ð°Ð»Ñ‹';
+	@override String get audioChannelLimitDescription => 'Ð¡Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ Ð´ÐµÐºÐ¾Ð´Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð½Ñ‹Ð¹ Ð·Ð²ÑƒÐº Ðº Ð¼ÐµÐ½ÑŒÑˆÐµÐ¼Ñƒ Ñ‡Ð¸ÑÐ»Ñƒ ÐºÐ°Ð½Ð°Ð»Ð¾Ð² Ð´Ð»Ñ ÐºÐ¾Ð»Ð¾Ð½Ð¾Ðº, Ð½Ð°ÑƒÑˆÐ½Ð¸ÐºÐ¾Ð² Ð¸Ð»Ð¸ HDMI-ÑÐ¸ÑÑ‚ÐµÐ¼, ÐºÐ¾Ñ‚Ð¾Ñ€Ñ‹Ðµ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´ÑÑ‚ Ð½Ðµ Ð²ÑÐµ ÐºÐ°Ð½Ð°Ð»Ñ‹';
+	@override String get audioChannelLimitOriginal => 'Ð˜ÑÑ…Ð¾Ð´Ð½Ñ‹Ðµ';
+	@override String get audioChannelLimitOriginalDescription => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ Ð²ÑÐµ ÐºÐ°Ð½Ð°Ð»Ñ‹ Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ¸';
+	@override String get audioChannelLimitSurround51 => 'Ð”Ð¾ 5.1';
+	@override String get audioChannelLimitSurround51Description => 'Ð¡Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ 7.1 Ð² 5.1 Ð´Ð»Ñ Ñ‚ÐµÐ»ÐµÐ²Ð¸Ð·Ð¾Ñ€Ð¾Ð² Ð¸ Ñ€ÐµÑÐ¸Ð²ÐµÑ€Ð¾Ð², Ð¿Ñ€Ð¸Ð½Ð¸Ð¼Ð°ÑŽÑ‰Ð¸Ñ… Ñ‚Ð¾Ð»ÑŒÐºÐ¾ 5.1 PCM. ÐÐ° ÑÐºÐ²Ð¾Ð·Ð½Ð¾Ð¹ Ð²Ñ‹Ð²Ð¾Ð´ Ð½Ðµ Ð²Ð»Ð¸ÑÐµÑ‚.';
+	@override String get audioChannelLimitStereo => 'Ð¡Ñ‚ÐµÑ€ÐµÐ¾';
+	@override String get audioChannelLimitStereoDescription => 'Ð¡Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ Ð² Ð´Ð²Ð° ÐºÐ°Ð½Ð°Ð»Ð° Ð´Ð»Ñ ÑÑ‚ÐµÑ€ÐµÐ¾ÐºÐ¾Ð»Ð¾Ð½Ð¾Ðº Ð¸Ð»Ð¸ Ð½Ð°ÑƒÑˆÐ½Ð¸ÐºÐ¾Ð². ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð°ÐµÑ‚ ÑÐºÐ²Ð¾Ð·Ð½Ð¾Ð¹ Ð²Ñ‹Ð²Ð¾Ð´.';
+	@override String get downmixCenterBoost => 'Ð£ÑÐ¸Ð»ÐµÐ½Ð¸Ðµ Ñ†ÐµÐ½Ñ‚Ñ€Ð°Ð»ÑŒÐ½Ð¾Ð³Ð¾ ÐºÐ°Ð½Ð°Ð»Ð°';
+	@override String downmixCenterBoostValue({required Object db}) => '${db} Ð´Ð‘';
+	@override String get downmixCenterBoostLabel => 'Ð£ÑÐ¸Ð»ÐµÐ½Ð¸Ðµ (Ð´Ð‘)';
+	@override String get downmixCenterBoostShort => 'Ð´Ð‘';
+	@override String get audioDownmixNormalize => 'ÐÐ¾Ñ€Ð¼Ð°Ð»Ð¸Ð·Ð°Ñ†Ð¸Ñ Ð³Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚Ð¸ Ð¿Ñ€Ð¸ Ð¼Ð¸ÐºÑˆÐ¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ð¸';
+	@override String get audioDownmixNormalizeDescription => 'Ð¡Ð½Ð¸Ð¶Ð°ÐµÑ‚ ÑƒÑ€Ð¾Ð²ÐµÐ½ÑŒ Ð¼Ð¸ÐºÑÐ° Ð²Ð¾ Ð¸Ð·Ð±ÐµÐ¶Ð°Ð½Ð¸Ðµ ÐºÐ»Ð¸Ð¿Ð¿Ð¸Ð½Ð³Ð°. ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ, Ñ‡Ñ‚Ð¾Ð±Ñ‹ ÑÐ¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ Ð¸ÑÑ…Ð¾Ð´Ð½ÑƒÑŽ Ð³Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚ÑŒ (Ð²Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ñ‹ Ð¸ÑÐºÐ°Ð¶ÐµÐ½Ð¸Ñ Ð² Ð³Ñ€Ð¾Ð¼ÐºÐ¸Ñ… ÑÑ†ÐµÐ½Ð°Ñ…).';
+	@override String get dvConversionMode => 'ÐŸÑ€ÐµÐ¾Ð±Ñ€Ð°Ð·Ð¾Ð²Ð°Ð½Ð¸Ðµ Dolby Vision';
+	@override String get dvConversionModeDescription => 'Ð’Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ, ÐºÐ°Ðº Ð¾Ð±Ñ€Ð°Ð±Ð°Ñ‚Ñ‹Ð²Ð°Ñ‚ÑŒ Ñ„Ð°Ð¹Ð»Ñ‹ Dolby Vision Profile 7.';
+	@override String get dvConversionAuto => 'ÐÐ²Ñ‚Ð¾';
+	@override String get dvConversionNative => 'ÐÐ°Ñ‚Ð¸Ð²Ð½Ð¾ / Ð¾Ñ‚ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾';
+	@override String get dvConversionDv81 => 'P7 â†’ P8.1';
+	@override String get dvConversionHevcStrip => 'P7 â†’ HEVC';
+	@override String get dvConversionAutoDescription => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð¾Ð¿Ñ€ÐµÐ´ÐµÐ»ÐµÐ½Ð¸Ðµ Ð²Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾ÑÑ‚ÐµÐ¹ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð° Ð¸ Ð¾Ð±Ñ‹Ñ‡Ð½Ð¾Ðµ Ñ€ÐµÐ·ÐµÑ€Ð²Ð½Ð¾Ðµ Ð¿Ð¾Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ';
+	@override String get dvConversionNativeDescription => 'ÐŸÑ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð½Ð°Ñ‚Ð¸Ð²Ð½Ñ‹Ð¹ DV7 Ð¸ Ð½Ðµ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€ÑÑ‚ÑŒ DV-ÐºÐ¾Ð½Ð²ÐµÑ€Ñ‚Ð°Ñ†Ð¸ÑŽ';
+	@override String get dvConversionDv81Description => 'ÐŸÑ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ Ð²Ñ‹Ð¿Ð¾Ð»Ð½ÑÑ‚ÑŒ inline-ÐºÐ¾Ð½Ð²ÐµÑ€Ñ‚Ð°Ñ†Ð¸ÑŽ RPU Ð² Dolby Vision Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ 8.1';
+	@override String get dvConversionHevcStripDescription => 'Ð£Ð´Ð°Ð»ÑÑ‚ÑŒ ÑÐ»Ð¾Ð¸ Dolby Vision RPU/EL Ð¸ Ð¿ÐµÑ€ÐµÐ´Ð°Ð²Ð°Ñ‚ÑŒ Ð¾Ð±Ñ‹Ñ‡Ð½Ñ‹Ð¹ HEVC';
+	@override String get disableDolbyVision => 'ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Dolby Vision';
+	@override String get disableDolbyVisionDescription => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ ÑÐ»Ð¾Ð¹ HDR10 Ð¸Ð»Ð¸ HLG Ð¸Ð· Ñ„Ð°Ð¹Ð»Ð° Ð²Ð¼ÐµÑÑ‚Ð¾ Dolby Vision, ÐµÑÐ»Ð¸ Ð¾Ð½ ÐµÑÑ‚ÑŒ';
+	@override String get hdrSdrConversion => 'ÐŸÑ€ÐµÐ¾Ð±Ñ€Ð°Ð·Ð¾Ð²Ð°Ð½Ð¸Ðµ HDR Ð² SDR';
+	@override String get hdrSdrConversionDescription => 'Ð’Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ, Ñ‡Ñ‚Ð¾ Ð¿Ñ€ÐµÐ¾Ð±Ñ€Ð°Ð·ÑƒÐµÑ‚ HDR-Ð²Ð¸Ð´ÐµÐ¾, ÐµÑÐ»Ð¸ Ð´Ð¸ÑÐ¿Ð»ÐµÐ¹ Ð½Ðµ Ð¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÑ‚ HDR.';
+	@override String get hdrSdrConversionAuto => 'ÐÐ²Ñ‚Ð¾';
+	@override String get hdrSdrConversionAutoDescription => 'Ð£ÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð¾ Ð½Ð° Android 9 Ð¸ Ð½Ð¾Ð²ÐµÐµ, Ð¿Ñ€Ð¾Ð¸Ð³Ñ€Ñ‹Ð²Ð°Ñ‚ÐµÐ»ÑŒ Ð½Ð° Ð±Ð¾Ð»ÐµÐµ ÑÑ‚Ð°Ñ€Ñ‹Ñ… Ð²ÐµÑ€ÑÐ¸ÑÑ…';
+	@override String get hdrSdrConversionDevice => 'Ð£ÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð¾';
+	@override String get hdrSdrConversionDeviceDescription => 'ÐŸÑ€ÐµÐ¾Ð±Ñ€Ð°Ð·ÑƒÐµÑ‚ Ð²Ð¸Ð´ÐµÐ¾Ð¾Ð±Ð¾Ñ€ÑƒÐ´Ð¾Ð²Ð°Ð½Ð¸Ðµ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°. Ð‘Ñ‹ÑÑ‚Ñ€ÐµÐµ Ð²ÑÐµÐ³Ð¾, Ð½Ð¾ Ñ†Ð²ÐµÑ‚Ð° Ð·Ð°Ð²Ð¸ÑÑÑ‚ Ð¾Ñ‚ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°';
+	@override String get hdrSdrConversionPlayer => 'ÐŸÑ€Ð¾Ð¸Ð³Ñ€Ñ‹Ð²Ð°Ñ‚ÐµÐ»ÑŒ';
+	@override String get hdrSdrConversionPlayerDescription => 'ÐŸÑ€ÐµÐ¾Ð±Ñ€Ð°Ð·ÑƒÐµÑ‚ Ð¿Ñ€Ð¾Ð¸Ð³Ñ€Ñ‹Ð²Ð°Ñ‚ÐµÐ»ÑŒ. ÐžÐ´Ð¸Ð½Ð°ÐºÐ¾Ð²Ñ‹Ðµ Ñ†Ð²ÐµÑ‚Ð°, Ð½Ð¾ 4K Ð¼Ð¾Ð¶ÐµÑ‚ Ð¿Ð¾Ð´Ñ‚Ð¾Ñ€Ð¼Ð°Ð¶Ð¸Ð²Ð°Ñ‚ÑŒ Ð½Ð° ÑÐ»Ð°Ð±Ñ‹Ñ… Ð¢Ð’-Ð¿Ñ€Ð¸ÑÑ‚Ð°Ð²ÐºÐ°Ñ…';
+	@override String get deinterlace => 'Ð”ÐµÐ¸Ð½Ñ‚ÐµÑ€Ð»ÐµÐ¹ÑÐ¸Ð½Ð³';
+	@override String get deinterlaceDescription => 'Ð£ÑÑ‚Ñ€Ð°Ð½ÑÑ‚ÑŒ Ð³Ñ€ÐµÐ±Ñ‘Ð½ÐºÑƒ Ð½Ð° Ñ‡ÐµÑ€ÐµÑÑÑ‚Ñ€Ð¾Ñ‡Ð½Ð¾Ð¼ Ð²Ð¸Ð´ÐµÐ¾ (Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð² Ð¿Ð»ÐµÐµÑ€Ðµ mpv)';
+	@override String get deinterlaceOff => 'Ð’Ñ‹ÐºÐ».';
+	@override String get deinterlaceOffDescription => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ñ‡ÐµÑ€ÐµÑÑÑ‚Ñ€Ð¾Ñ‡Ð½Ð¾Ðµ Ð²Ð¸Ð´ÐµÐ¾ ÐºÐ°Ðº ÐµÑÑ‚ÑŒ Ð¿Ð¾ÑÐ»Ðµ Ð´ÐµÐºÐ¾Ð´Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ñ';
+	@override String get deinterlaceVideo => 'Ð’Ð¸Ð´ÐµÐ¾';
+	@override String get deinterlaceVideoDescription => 'ÐŸÑ€ÐµÐ²Ñ€Ð°Ñ‰Ð°Ñ‚ÑŒ ÐºÐ°Ð¶Ð´Ð¾Ðµ Ð¿Ð¾Ð»Ðµ Ð² Ð¿Ð¾Ð»Ð½Ñ‹Ð¹ ÐºÐ°Ð´Ñ€. Ð”Ð»Ñ Ð²Ð¸Ð´ÐµÐ¾, ÑÐ½ÑÑ‚Ð¾Ð³Ð¾ Ð´Ð»Ñ Ð¢Ð’: ÑÐ¿Ð¾Ñ€Ñ‚, Ð½Ð¾Ð²Ð¾ÑÑ‚Ð¸, ÐºÐ¾Ð½Ñ†ÐµÑ€Ñ‚Ñ‹';
+	@override String get deinterlaceFilm => 'Ð¤Ð¸Ð»ÑŒÐ¼';
+	@override String get deinterlaceFilmDescription => 'Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð°Ð²Ð»Ð¸Ð²Ð°Ñ‚ÑŒ Ð¸ÑÑ…Ð¾Ð´Ð½Ñ‹Ðµ ÐºÐ°Ð´Ñ€Ñ‹ Ñ„Ð¸Ð»ÑŒÐ¼Ð¾Ð² Ð¸ Ð°Ð½Ð¸Ð¼Ð°Ñ†Ð¸Ð¸, Ð¿Ñ€ÐµÐ¾Ð±Ñ€Ð°Ð·Ð¾Ð²Ð°Ð½Ð½Ñ‹Ñ… Ñ‚ÐµÐ»ÐµÑÐ¸Ð½Ð¾Ð¼ Ð² 29,97 ÐºÐ°Ð´Ñ€/Ñ (Ñ‡Ð°ÑÑ‚Ð¾ Ð²ÑÑ‚Ñ€ÐµÑ‡Ð°ÐµÑ‚ÑÑ Ð½Ð° DVD Ñ„Ð¾Ñ€Ð¼Ð°Ñ‚Ð° NTSC). Ð’Ð¸Ð´ÐµÐ¾, ÑÐ½ÑÑ‚Ð¾Ðµ Ð´Ð»Ñ Ð¢Ð’, Ð±ÑƒÐ´ÐµÑ‚ Ð´Ñ‘Ñ€Ð³Ð°Ñ‚ÑŒÑÑ. Ð’ Ð¿Ñ€ÑÐ¼Ð¾Ð¼ ÑÑ„Ð¸Ñ€Ðµ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐµÑ‚ÑÑ Ñ€ÐµÐ¶Ð¸Ð¼ Â«Ð’Ð¸Ð´ÐµÐ¾Â»';
+	@override String get requireProfileSelectionOnOpen => 'Ð—Ð°Ð¿Ñ€Ð°ÑˆÐ¸Ð²Ð°Ñ‚ÑŒ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ Ð¿Ñ€Ð¸ Ð·Ð°Ð¿ÑƒÑÐºÐµ';
+	@override String get requireProfileSelectionOnOpenDescription => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð²Ñ‹Ð±Ð¾Ñ€ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ Ð¿Ñ€Ð¸ ÐºÐ°Ð¶Ð´Ð¾Ð¼ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚Ð¸Ð¸ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ';
+	@override String get forceTvMode => 'ÐŸÑ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ð¹ Ñ€ÐµÐ¶Ð¸Ð¼ Ð¢Ð’';
+	@override String get forceTvModeDescription => 'ÐŸÑ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ Ð²ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Ð¢Ð’-Ð¸Ð½Ñ‚ÐµÑ€Ñ„ÐµÐ¹Ñ. Ð”Ð»Ñ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð² Ð±ÐµÐ· Ð°Ð²Ñ‚Ð¾Ð¾Ð¿Ñ€ÐµÐ´ÐµÐ»ÐµÐ½Ð¸Ñ. Ð¢Ñ€ÐµÐ±ÑƒÐµÑ‚ÑÑ Ð¿ÐµÑ€ÐµÐ·Ð°Ð¿ÑƒÑÐº.';
+	@override String get startInFullscreen => 'Ð—Ð°Ð¿ÑƒÑÐºÐ°Ñ‚ÑŒ Ð² Ð¿Ð¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ð¾Ð¼ Ñ€ÐµÐ¶Ð¸Ð¼Ðµ';
+	@override String get startInFullscreenDescription => 'ÐžÑ‚ÐºÑ€Ñ‹Ð²Ð°Ñ‚ÑŒ Frenzy Ð² Ð¿Ð¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ð¾Ð¼ Ñ€ÐµÐ¶Ð¸Ð¼Ðµ Ð¿Ñ€Ð¸ Ð·Ð°Ð¿ÑƒÑÐºÐµ';
+	@override String get exitFullscreenOnPlayerClose => 'Ð’Ñ‹Ñ…Ð¾Ð´Ð¸Ñ‚ÑŒ Ð¸Ð· Ð¿Ð¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ð¾Ð³Ð¾ Ñ€ÐµÐ¶Ð¸Ð¼Ð° Ð¿Ñ€Ð¸ Ð·Ð°ÐºÑ€Ñ‹Ñ‚Ð¸Ð¸ Ð¿Ð»ÐµÐµÑ€Ð°';
+	@override String get exitFullscreenOnPlayerCloseDescription => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ Ð²Ñ‹Ñ…Ð¾Ð´Ð¸Ñ‚ÑŒ Ð¸Ð· Ð¿Ð¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ð¾Ð³Ð¾ Ñ€ÐµÐ¶Ð¸Ð¼Ð° Ð¿Ñ€Ð¸ Ð·Ð°ÐºÑ€Ñ‹Ñ‚Ð¸Ð¸ Ð²Ð¸Ð´ÐµÐ¾Ð¿Ð»ÐµÐµÑ€Ð°';
+	@override String get autoHidePerformanceOverlay => 'ÐÐ²Ñ‚Ð¾ÑÐºÑ€Ñ‹Ñ‚Ð¸Ðµ Ð¾Ð²ÐµÑ€Ð»ÐµÑ Ð¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚Ð¸';
+	@override String get autoHidePerformanceOverlayDescription => 'Ð¡ÐºÑ€Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¾Ð²ÐµÑ€Ð»ÐµÐ¹ Ð¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚Ð¸ Ð²Ð¼ÐµÑÑ‚Ðµ Ñ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð°Ð¼Ð¸ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸ÐµÐ¼';
+	@override String get showNavBarLabels => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾Ð´Ð¿Ð¸ÑÐ¸ Ð¿Ð°Ð½ÐµÐ»Ð¸ Ð½Ð°Ð²Ð¸Ð³Ð°Ñ†Ð¸Ð¸';
+	@override String get showNavBarLabelsDescription => 'ÐžÑ‚Ð¾Ð±Ñ€Ð°Ð¶Ð°Ñ‚ÑŒ Ñ‚ÐµÐºÑÑ‚Ð¾Ð²Ñ‹Ðµ Ð¿Ð¾Ð´Ð¿Ð¸ÑÐ¸ Ð¿Ð¾Ð´ Ð¸ÐºÐ¾Ð½ÐºÐ°Ð¼Ð¸ Ð¿Ð°Ð½ÐµÐ»Ð¸ Ð½Ð°Ð²Ð¸Ð³Ð°Ñ†Ð¸Ð¸';
+	@override String get startupSection => 'ÐÐ°Ñ‡Ð°Ð»ÑŒÐ½Ñ‹Ð¹ Ñ€Ð°Ð·Ð´ÐµÐ»';
+	@override String get showExploreTab => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð²ÐºÐ»Ð°Ð´ÐºÑƒ Â«ÐžÐ±Ð·Ð¾Ñ€Â»';
+	@override String get showExploreTabDescription => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð²ÐºÐ»Ð°Ð´ÐºÑƒ Â«ÐžÐ±Ð·Ð¾Ñ€Â» Ñ ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚Ð¾Ð¼ Ð¸Ð· Plex Discover Ð¸ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ñ‘Ð½Ð½Ñ‹Ñ… Ñ‚Ñ€ÐµÐºÐµÑ€Ð¾Ð²';
+	@override String get liveTvDefaultFavorites => 'Ð˜Ð·Ð±Ñ€Ð°Ð½Ð½Ñ‹Ðµ ÐºÐ°Ð½Ð°Ð»Ñ‹ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ';
+	@override String get liveTvDefaultFavoritesDescription => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ñ‹Ðµ ÐºÐ°Ð½Ð°Ð»Ñ‹ Ð¿Ñ€Ð¸ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚Ð¸Ð¸ Ð¢Ð’';
+	@override String get general => 'ÐžÑÐ½Ð¾Ð²Ð½Ñ‹Ðµ';
+	@override String get generalDescription => 'Ð¯Ð·Ñ‹Ðº, Ð·Ð°Ð¿ÑƒÑÐº Ð¸ Ð¿Ð¾Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð¾ÐºÐ½Ð°';
+	@override String get languageAndRegion => 'Ð¯Ð·Ñ‹Ðº Ð¸ Ñ€ÐµÐ³Ð¸Ð¾Ð½';
+	@override String get startup => 'Ð—Ð°Ð¿ÑƒÑÐº';
+	@override String get display => 'Ð­ÐºÑ€Ð°Ð½';
+	@override String get libraryAndCards => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ° Ð¸ ÐºÐ°Ñ€Ñ‚Ð¾Ñ‡ÐºÐ¸';
+	@override String get homeScreen => 'Ð“Ð»Ð°Ð²Ð½Ñ‹Ð¹ ÑÐºÑ€Ð°Ð½';
+	@override String get navigation => 'ÐÐ°Ð²Ð¸Ð³Ð°Ñ†Ð¸Ñ';
+	@override String get window => 'ÐžÐºÐ½Ð¾';
+	@override String get liveTv => 'ÐŸÑ€ÑÐ¼Ð¾Ð¹ ÑÑ„Ð¸Ñ€';
+	@override String get player => 'ÐŸÐ»ÐµÐµÑ€';
+	@override String get videoAndDisplay => 'Ð’Ð¸Ð´ÐµÐ¾ Ð¸ ÑÐºÑ€Ð°Ð½';
+	@override String get audio => 'ÐÑƒÐ´Ð¸Ð¾';
+	@override String get quality => 'ÐšÐ°Ñ‡ÐµÑÑ‚Ð²Ð¾';
+	@override String get subtitles => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹';
+	@override String get seekAndTiming => 'ÐŸÐµÑ€ÐµÐ¼Ð¾Ñ‚ÐºÐ° Ð¸ Ð²Ñ€ÐµÐ¼Ñ';
+	@override String get behavior => 'ÐŸÐ¾Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ';
+	@override String get gestures => 'Ð–ÐµÑÑ‚Ñ‹';
+	@override String get gestureBrightnessSwipe => 'Ð¡Ð²Ð°Ð¹Ð¿ Ð´Ð»Ñ ÑÑ€ÐºÐ¾ÑÑ‚Ð¸';
+	@override String get gestureBrightnessSwipeDescription => 'ÐŸÑ€Ð¾Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð²Ð²ÐµÑ€Ñ… Ð¸Ð»Ð¸ Ð²Ð½Ð¸Ð· Ð¿Ð¾ Ð»ÐµÐ²Ð¾Ð¼Ñƒ ÐºÑ€Ð°ÑŽ, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¸Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ ÑÑ€ÐºÐ¾ÑÑ‚ÑŒ';
+	@override String get gestureVolumeSwipe => 'Ð¡Ð²Ð°Ð¹Ð¿ Ð´Ð»Ñ Ð³Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚Ð¸';
+	@override String get gestureVolumeSwipeDescription => 'ÐŸÑ€Ð¾Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð²Ð²ÐµÑ€Ñ… Ð¸Ð»Ð¸ Ð²Ð½Ð¸Ð· Ð¿Ð¾ Ð¿Ñ€Ð°Ð²Ð¾Ð¼Ñƒ ÐºÑ€Ð°ÑŽ, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¸Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð³Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚ÑŒ';
+	@override String get gesturePinchToZoom => 'Ð©Ð¸Ð¿Ð¾Ðº Ð´Ð»Ñ Ð¼Ð°ÑÑˆÑ‚Ð°Ð±Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ñ';
+	@override String get gesturePinchToZoomDescription => 'Ð¡Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð¸Ð»Ð¸ Ñ€Ð°Ð·Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð¿Ð°Ð»ÑŒÑ†Ñ‹ Ð½Ð° Ð²Ð¸Ð´ÐµÐ¾, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¸Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð¼Ð°ÑÑˆÑ‚Ð°Ð±';
+	@override String get rememberBrightnessLevel => 'Ð—Ð°Ð¿Ð¾Ð¼Ð¸Ð½Ð°Ñ‚ÑŒ ÑƒÑ€Ð¾Ð²ÐµÐ½ÑŒ ÑÑ€ÐºÐ¾ÑÑ‚Ð¸';
+	@override String get rememberBrightnessLevelDescription => 'ÐÐ°Ñ‡Ð¸Ð½Ð°Ñ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ñ ÑÑ€ÐºÐ¾ÑÑ‚ÑŒÑŽ, ÑƒÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð½Ð¾Ð¹ Ð¿Ð¾ÑÐ»ÐµÐ´Ð½Ð¸Ð¼ ÑÐ²Ð°Ð¹Ð¿Ð¾Ð¼';
+	@override String get controls => 'Ð­Ð»ÐµÐ¼ÐµÐ½Ñ‚Ñ‹ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ';
+	@override String get rememberPlayerChanges => 'Ð—Ð°Ð¿Ð¾Ð¼Ð¸Ð½Ð°Ñ‚ÑŒ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ñ Ð¿Ð»ÐµÐµÑ€Ð°';
+	@override String get rememberPlayerChangesDescription => 'Ð“Ð´Ðµ ÑÐ¾Ñ…Ñ€Ð°Ð½ÑÐµÑ‚ÑÑ Ð¸ Ð¾Ñ‚ÐºÑƒÐ´Ð° Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð½Ð¾ Ð¿Ñ€Ð¸Ð¼ÐµÐ½ÑÐµÑ‚ÑÑ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ðµ, ÑÐ´ÐµÐ»Ð°Ð½Ð½Ð¾Ðµ Ð²Ð¾ Ð²Ñ€ÐµÐ¼Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ';
+	@override String get scopePlaybackSpeed => 'Ð¡ÐºÐ¾Ñ€Ð¾ÑÑ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ';
+	@override String get scopeShaderPreset => 'ÐŸÑ€ÐµÐ´ÑƒÑÑ‚Ð°Ð½Ð¾Ð²ÐºÐ° ÑˆÐµÐ¹Ð´ÐµÑ€Ð°';
+	@override String get scopeAspectRatio => 'Ð¡Ð¾Ð¾Ñ‚Ð½Ð¾ÑˆÐµÐ½Ð¸Ðµ ÑÑ‚Ð¾Ñ€Ð¾Ð½';
+	@override String get scopeZoom => 'ÐœÐ°ÑÑˆÑ‚Ð°Ð±';
+	@override String get scopeSyncOffsets => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ñ Ð°ÑƒÐ´Ð¸Ð¾ Ð¸ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²';
+	@override String get playerScopeOff => 'ÐÐµ ÑÐ¾Ñ…Ñ€Ð°Ð½ÑÑ‚ÑŒ';
+	@override String get playerScopeGlobal => 'Ð’ÐµÐ·Ð´Ðµ';
+	@override String get playerScopeLibrary => 'Ð”Ð»Ñ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸';
+	@override String get playerScopeTitle => 'Ð”Ð»Ñ ÑÐµÑ€Ð¸Ð°Ð»Ð° Ð¸Ð»Ð¸ Ñ„Ð¸Ð»ÑŒÐ¼Ð°';
+	@override String get exportDialogTitle => 'Ð­ÐºÑÐ¿Ð¾Ñ€Ñ‚ Ð½Ð°ÑÑ‚Ñ€Ð¾ÐµÐº Frenzy';
 }
 
 // Path: themeEditor
@@ -618,33 +618,33 @@ class _Translations$themeEditor$ru extends Translations$themeEditor$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get builtIn => 'Встроенные';
-	@override String get presets => 'Готовые';
-	@override String get custom => 'Своя';
-	@override String get customEmpty => 'Ещё не создана';
-	@override String get editCustom => 'Изменить свою тему';
-	@override String get editCustomDescription => 'Выберите каждый цвет сами';
-	@override String get locked => 'Доступно с набором тем и значков';
-	@override String get savedLocked => 'Сохранено — станет доступно с набором тем и значков';
-	@override String get title => 'Своя тема';
-	@override String get startFrom => 'Взять за основу';
-	@override String get startFromDescription => 'Скопировать все цвета из другой темы';
-	@override String get colors => 'Цвета';
-	@override String get preview => 'Предпросмотр';
+	@override String get builtIn => 'Ð’ÑÑ‚Ñ€Ð¾ÐµÐ½Ð½Ñ‹Ðµ';
+	@override String get presets => 'Ð“Ð¾Ñ‚Ð¾Ð²Ñ‹Ðµ';
+	@override String get custom => 'Ð¡Ð²Ð¾Ñ';
+	@override String get customEmpty => 'Ð•Ñ‰Ñ‘ Ð½Ðµ ÑÐ¾Ð·Ð´Ð°Ð½Ð°';
+	@override String get editCustom => 'Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ ÑÐ²Ð¾ÑŽ Ñ‚ÐµÐ¼Ñƒ';
+	@override String get editCustomDescription => 'Ð’Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ ÐºÐ°Ð¶Ð´Ñ‹Ð¹ Ñ†Ð²ÐµÑ‚ ÑÐ°Ð¼Ð¸';
+	@override String get locked => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ Ñ Ð½Ð°Ð±Ð¾Ñ€Ð¾Ð¼ Ñ‚ÐµÐ¼ Ð¸ Ð·Ð½Ð°Ñ‡ÐºÐ¾Ð²';
+	@override String get savedLocked => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½ÐµÐ½Ð¾ â€” ÑÑ‚Ð°Ð½ÐµÑ‚ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ Ñ Ð½Ð°Ð±Ð¾Ñ€Ð¾Ð¼ Ñ‚ÐµÐ¼ Ð¸ Ð·Ð½Ð°Ñ‡ÐºÐ¾Ð²';
+	@override String get title => 'Ð¡Ð²Ð¾Ñ Ñ‚ÐµÐ¼Ð°';
+	@override String get startFrom => 'Ð’Ð·ÑÑ‚ÑŒ Ð·Ð° Ð¾ÑÐ½Ð¾Ð²Ñƒ';
+	@override String get startFromDescription => 'Ð¡ÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð²ÑÐµ Ñ†Ð²ÐµÑ‚Ð° Ð¸Ð· Ð´Ñ€ÑƒÐ³Ð¾Ð¹ Ñ‚ÐµÐ¼Ñ‹';
+	@override String get colors => 'Ð¦Ð²ÐµÑ‚Ð°';
+	@override String get preview => 'ÐŸÑ€ÐµÐ´Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€';
 	@override late final _Translations$themeEditor$slots$ru slots = _Translations$themeEditor$slots$ru._(_root);
-	@override String get opacity => 'Непрозрачность';
-	@override String get hexHint => '#RRGGBB или #AARRGGBB';
-	@override String get fromOtherThemes => 'Из других тем';
-	@override String swatchLabel({required Object color, required Object theme}) => '${color} темы «${theme}»';
+	@override String get opacity => 'ÐÐµÐ¿Ñ€Ð¾Ð·Ñ€Ð°Ñ‡Ð½Ð¾ÑÑ‚ÑŒ';
+	@override String get hexHint => '#RRGGBB Ð¸Ð»Ð¸ #AARRGGBB';
+	@override String get fromOtherThemes => 'Ð˜Ð· Ð´Ñ€ÑƒÐ³Ð¸Ñ… Ñ‚ÐµÐ¼';
+	@override String swatchLabel({required Object color, required Object theme}) => '${color} Ñ‚ÐµÐ¼Ñ‹ Â«${theme}Â»';
 	@override late final _Translations$themeEditor$contrast$ru contrast = _Translations$themeEditor$contrast$ru._(_root);
-	@override String lowContrast({required Object pair, required Object ratio, required Object minimum}) => '${pair}: ${ratio}:1, ниже рекомендуемых ${minimum}:1';
-	@override String get discardTitle => 'Не сохранять изменения?';
-	@override String get discardMessage => 'Несохранённые изменения цветов будут потеряны.';
-	@override String get discard => 'Не сохранять';
-	@override String previewCardTitle({required Object number}) => 'Эпизод ${number}';
-	@override String previewCardSubtitle({required Object minutes}) => 'Осталось ${minutes} мин';
-	@override String get previewSwitch => 'Автовоспроизведение';
-	@override String get previewMutedText => 'Так выглядит второстепенный текст';
+	@override String lowContrast({required Object pair, required Object ratio, required Object minimum}) => '${pair}: ${ratio}:1, Ð½Ð¸Ð¶Ðµ Ñ€ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÐµÐ¼Ñ‹Ñ… ${minimum}:1';
+	@override String get discardTitle => 'ÐÐµ ÑÐ¾Ñ…Ñ€Ð°Ð½ÑÑ‚ÑŒ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ñ?';
+	@override String get discardMessage => 'ÐÐµÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ðµ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ñ Ñ†Ð²ÐµÑ‚Ð¾Ð² Ð±ÑƒÐ´ÑƒÑ‚ Ð¿Ð¾Ñ‚ÐµÑ€ÑÐ½Ñ‹.';
+	@override String get discard => 'ÐÐµ ÑÐ¾Ñ…Ñ€Ð°Ð½ÑÑ‚ÑŒ';
+	@override String previewCardTitle({required Object number}) => 'Ð­Ð¿Ð¸Ð·Ð¾Ð´ ${number}';
+	@override String previewCardSubtitle({required Object minutes}) => 'ÐžÑÑ‚Ð°Ð»Ð¾ÑÑŒ ${minutes} Ð¼Ð¸Ð½';
+	@override String get previewSwitch => 'ÐÐ²Ñ‚Ð¾Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ';
+	@override String get previewMutedText => 'Ð¢Ð°Ðº Ð²Ñ‹Ð³Ð»ÑÐ´Ð¸Ñ‚ Ð²Ñ‚Ð¾Ñ€Ð¾ÑÑ‚ÐµÐ¿ÐµÐ½Ð½Ñ‹Ð¹ Ñ‚ÐµÐºÑÑ‚';
 }
 
 // Path: search
@@ -654,11 +654,11 @@ class _Translations$search$ru extends Translations$search$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get hint => 'Поиск фильмов, сериалов, музыки...';
-	@override String get tryDifferentTerm => 'Попробуйте другой запрос';
-	@override String get searchYourMedia => 'Поиск в вашей медиатеке';
-	@override String get enterTitleActorOrKeyword => 'Введите название, актёра или ключевое слово';
-	@override String get people => 'Люди';
+	@override String get hint => 'ÐŸÐ¾Ð¸ÑÐº Ñ„Ð¸Ð»ÑŒÐ¼Ð¾Ð², ÑÐµÑ€Ð¸Ð°Ð»Ð¾Ð², Ð¼ÑƒÐ·Ñ‹ÐºÐ¸...';
+	@override String get tryDifferentTerm => 'ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ Ð´Ñ€ÑƒÐ³Ð¾Ð¹ Ð·Ð°Ð¿Ñ€Ð¾Ñ';
+	@override String get searchYourMedia => 'ÐŸÐ¾Ð¸ÑÐº Ð² Ð²Ð°ÑˆÐµÐ¹ Ð¼ÐµÐ´Ð¸Ð°Ñ‚ÐµÐºÐµ';
+	@override String get enterTitleActorOrKeyword => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ðµ, Ð°ÐºÑ‚Ñ‘Ñ€Ð° Ð¸Ð»Ð¸ ÐºÐ»ÑŽÑ‡ÐµÐ²Ð¾Ðµ ÑÐ»Ð¾Ð²Ð¾';
+	@override String get people => 'Ð›ÑŽÐ´Ð¸';
 }
 
 // Path: hotkeys
@@ -668,12 +668,12 @@ class _Translations$hotkeys$ru extends Translations$hotkeys$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String setShortcutFor({required Object actionName}) => 'Назначить клавишу для ${actionName}';
-	@override String get clearShortcut => 'Очистить клавишу';
-	@override String get noShortcutSet => 'Сочетание не задано';
-	@override String get currentShortcut => 'Текущее сочетание:';
-	@override String get pressToRecord => 'Выберите, чтобы записать сочетание клавиш';
-	@override String get recordingShortcut => 'Нажмите сочетание клавиш сейчас';
+	@override String setShortcutFor({required Object actionName}) => 'ÐÐ°Ð·Ð½Ð°Ñ‡Ð¸Ñ‚ÑŒ ÐºÐ»Ð°Ð²Ð¸ÑˆÑƒ Ð´Ð»Ñ ${actionName}';
+	@override String get clearShortcut => 'ÐžÑ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ ÐºÐ»Ð°Ð²Ð¸ÑˆÑƒ';
+	@override String get noShortcutSet => 'Ð¡Ð¾Ñ‡ÐµÑ‚Ð°Ð½Ð¸Ðµ Ð½Ðµ Ð·Ð°Ð´Ð°Ð½Ð¾';
+	@override String get currentShortcut => 'Ð¢ÐµÐºÑƒÑ‰ÐµÐµ ÑÐ¾Ñ‡ÐµÑ‚Ð°Ð½Ð¸Ðµ:';
+	@override String get pressToRecord => 'Ð’Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð·Ð°Ð¿Ð¸ÑÐ°Ñ‚ÑŒ ÑÐ¾Ñ‡ÐµÑ‚Ð°Ð½Ð¸Ðµ ÐºÐ»Ð°Ð²Ð¸Ñˆ';
+	@override String get recordingShortcut => 'ÐÐ°Ð¶Ð¼Ð¸Ñ‚Ðµ ÑÐ¾Ñ‡ÐµÑ‚Ð°Ð½Ð¸Ðµ ÐºÐ»Ð°Ð²Ð¸Ñˆ ÑÐµÐ¹Ñ‡Ð°Ñ';
 	@override late final _Translations$hotkeys$actions$ru actions = _Translations$hotkeys$actions$ru._(_root);
 }
 
@@ -684,121 +684,121 @@ class _Translations$fileInfo$ru extends Translations$fileInfo$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Информация о файле';
-	@override String get overview => 'Обзор';
-	@override String get video => 'Видео';
-	@override String get audio => 'Аудио';
-	@override String get subtitles => 'Субтитры';
-	@override String get images => 'Встроенные изображения';
-	@override String get dataStreams => 'Потоки данных';
-	@override String get lyrics => 'Текст песни';
-	@override String get file => 'Файл';
-	@override String get attachments => 'Вложения';
-	@override String get delivery => 'Доставка';
-	@override String versionCounter({required Object index, required Object count}) => 'Версия ${index} из ${count}';
-	@override String fileCounter({required Object index, required Object count}) => 'Файл ${index} из ${count}';
-	@override String get noStreams => 'Сервер не сообщил о потоках для этого файла.';
-	@override String get copyPath => 'Копировать путь';
-	@override String get pathCopied => 'Путь к файлу скопирован';
-	@override String get codec => 'Кодек';
-	@override String get codecTag => 'Тег кодека';
-	@override String get resolution => 'Разрешение';
-	@override String get codedResolution => 'Кодированное разрешение';
-	@override String get bitrate => 'Битрейт';
-	@override String get frameRate => 'Частота кадров';
-	@override String get rotation => 'Поворот';
-	@override String get comment => 'Комментарий';
-	@override String get audioDescription => 'Аудиоописание';
-	@override String get headerCompression => 'Сжатие заголовков';
-	@override String get sidecarFile => 'Файл-спутник';
-	@override String get transportTimestamp => 'Метка времени транспорта';
-	@override String get displayOffset => 'Смещение отображения';
-	@override String get previewFailureCode => 'Код ошибки превью';
-	@override String get previewRetries => 'Повторные попытки превью';
-	@override String get aspectRatio => 'Соотношение сторон';
-	@override String get pixelAspectRatio => 'Попиксельное соотношение сторон';
-	@override String get profile => 'Профиль';
-	@override String get level => 'Уровень';
-	@override String get bitDepth => 'Глубина цвета';
-	@override String get pixelFormat => 'Формат пикселей';
-	@override String get colorSpace => 'Цветовое пространство';
-	@override String get colorRange => 'Цветовой диапазон';
-	@override String get colorPrimaries => 'Основные цвета';
-	@override String get colorTransfer => 'Передача цвета';
-	@override String get chromaSubsampling => 'Субдискретизация цветности';
-	@override String get chromaLocation => 'Расположение цветности';
-	@override String get scanType => 'Тип развёртки';
-	@override String get interlaced => 'Чересстрочный';
-	@override String get anamorphic => 'Анаморфный';
-	@override String get referenceFrames => 'Опорные кадры';
-	@override String get dynamicRange => 'Динамический диапазон';
+	@override String get title => 'Ð˜Ð½Ñ„Ð¾Ñ€Ð¼Ð°Ñ†Ð¸Ñ Ð¾ Ñ„Ð°Ð¹Ð»Ðµ';
+	@override String get overview => 'ÐžÐ±Ð·Ð¾Ñ€';
+	@override String get video => 'Ð’Ð¸Ð´ÐµÐ¾';
+	@override String get audio => 'ÐÑƒÐ´Ð¸Ð¾';
+	@override String get subtitles => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹';
+	@override String get images => 'Ð’ÑÑ‚Ñ€Ð¾ÐµÐ½Ð½Ñ‹Ðµ Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ñ';
+	@override String get dataStreams => 'ÐŸÐ¾Ñ‚Ð¾ÐºÐ¸ Ð´Ð°Ð½Ð½Ñ‹Ñ…';
+	@override String get lyrics => 'Ð¢ÐµÐºÑÑ‚ Ð¿ÐµÑÐ½Ð¸';
+	@override String get file => 'Ð¤Ð°Ð¹Ð»';
+	@override String get attachments => 'Ð’Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ';
+	@override String get delivery => 'Ð”Ð¾ÑÑ‚Ð°Ð²ÐºÐ°';
+	@override String versionCounter({required Object index, required Object count}) => 'Ð’ÐµÑ€ÑÐ¸Ñ ${index} Ð¸Ð· ${count}';
+	@override String fileCounter({required Object index, required Object count}) => 'Ð¤Ð°Ð¹Ð» ${index} Ð¸Ð· ${count}';
+	@override String get noStreams => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð½Ðµ ÑÐ¾Ð¾Ð±Ñ‰Ð¸Ð» Ð¾ Ð¿Ð¾Ñ‚Ð¾ÐºÐ°Ñ… Ð´Ð»Ñ ÑÑ‚Ð¾Ð³Ð¾ Ñ„Ð°Ð¹Ð»Ð°.';
+	@override String get copyPath => 'ÐšÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð¿ÑƒÑ‚ÑŒ';
+	@override String get pathCopied => 'ÐŸÑƒÑ‚ÑŒ Ðº Ñ„Ð°Ð¹Ð»Ñƒ ÑÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½';
+	@override String get codec => 'ÐšÐ¾Ð´ÐµÐº';
+	@override String get codecTag => 'Ð¢ÐµÐ³ ÐºÐ¾Ð´ÐµÐºÐ°';
+	@override String get resolution => 'Ð Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ðµ';
+	@override String get codedResolution => 'ÐšÐ¾Ð´Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð½Ð¾Ðµ Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ðµ';
+	@override String get bitrate => 'Ð‘Ð¸Ñ‚Ñ€ÐµÐ¹Ñ‚';
+	@override String get frameRate => 'Ð§Ð°ÑÑ‚Ð¾Ñ‚Ð° ÐºÐ°Ð´Ñ€Ð¾Ð²';
+	@override String get rotation => 'ÐŸÐ¾Ð²Ð¾Ñ€Ð¾Ñ‚';
+	@override String get comment => 'ÐšÐ¾Ð¼Ð¼ÐµÐ½Ñ‚Ð°Ñ€Ð¸Ð¹';
+	@override String get audioDescription => 'ÐÑƒÐ´Ð¸Ð¾Ð¾Ð¿Ð¸ÑÐ°Ð½Ð¸Ðµ';
+	@override String get headerCompression => 'Ð¡Ð¶Ð°Ñ‚Ð¸Ðµ Ð·Ð°Ð³Ð¾Ð»Ð¾Ð²ÐºÐ¾Ð²';
+	@override String get sidecarFile => 'Ð¤Ð°Ð¹Ð»-ÑÐ¿ÑƒÑ‚Ð½Ð¸Ðº';
+	@override String get transportTimestamp => 'ÐœÐµÑ‚ÐºÐ° Ð²Ñ€ÐµÐ¼ÐµÐ½Ð¸ Ñ‚Ñ€Ð°Ð½ÑÐ¿Ð¾Ñ€Ñ‚Ð°';
+	@override String get displayOffset => 'Ð¡Ð¼ÐµÑ‰ÐµÐ½Ð¸Ðµ Ð¾Ñ‚Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ñ';
+	@override String get previewFailureCode => 'ÐšÐ¾Ð´ Ð¾ÑˆÐ¸Ð±ÐºÐ¸ Ð¿Ñ€ÐµÐ²ÑŒÑŽ';
+	@override String get previewRetries => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð½Ñ‹Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÐ¸ Ð¿Ñ€ÐµÐ²ÑŒÑŽ';
+	@override String get aspectRatio => 'Ð¡Ð¾Ð¾Ñ‚Ð½Ð¾ÑˆÐµÐ½Ð¸Ðµ ÑÑ‚Ð¾Ñ€Ð¾Ð½';
+	@override String get pixelAspectRatio => 'ÐŸÐ¾Ð¿Ð¸ÐºÑÐµÐ»ÑŒÐ½Ð¾Ðµ ÑÐ¾Ð¾Ñ‚Ð½Ð¾ÑˆÐµÐ½Ð¸Ðµ ÑÑ‚Ð¾Ñ€Ð¾Ð½';
+	@override String get profile => 'ÐŸÑ€Ð¾Ñ„Ð¸Ð»ÑŒ';
+	@override String get level => 'Ð£Ñ€Ð¾Ð²ÐµÐ½ÑŒ';
+	@override String get bitDepth => 'Ð“Ð»ÑƒÐ±Ð¸Ð½Ð° Ñ†Ð²ÐµÑ‚Ð°';
+	@override String get pixelFormat => 'Ð¤Ð¾Ñ€Ð¼Ð°Ñ‚ Ð¿Ð¸ÐºÑÐµÐ»ÐµÐ¹';
+	@override String get colorSpace => 'Ð¦Ð²ÐµÑ‚Ð¾Ð²Ð¾Ðµ Ð¿Ñ€Ð¾ÑÑ‚Ñ€Ð°Ð½ÑÑ‚Ð²Ð¾';
+	@override String get colorRange => 'Ð¦Ð²ÐµÑ‚Ð¾Ð²Ð¾Ð¹ Ð´Ð¸Ð°Ð¿Ð°Ð·Ð¾Ð½';
+	@override String get colorPrimaries => 'ÐžÑÐ½Ð¾Ð²Ð½Ñ‹Ðµ Ñ†Ð²ÐµÑ‚Ð°';
+	@override String get colorTransfer => 'ÐŸÐµÑ€ÐµÐ´Ð°Ñ‡Ð° Ñ†Ð²ÐµÑ‚Ð°';
+	@override String get chromaSubsampling => 'Ð¡ÑƒÐ±Ð´Ð¸ÑÐºÑ€ÐµÑ‚Ð¸Ð·Ð°Ñ†Ð¸Ñ Ñ†Ð²ÐµÑ‚Ð½Ð¾ÑÑ‚Ð¸';
+	@override String get chromaLocation => 'Ð Ð°ÑÐ¿Ð¾Ð»Ð¾Ð¶ÐµÐ½Ð¸Ðµ Ñ†Ð²ÐµÑ‚Ð½Ð¾ÑÑ‚Ð¸';
+	@override String get scanType => 'Ð¢Ð¸Ð¿ Ñ€Ð°Ð·Ð²Ñ‘Ñ€Ñ‚ÐºÐ¸';
+	@override String get interlaced => 'Ð§ÐµÑ€ÐµÑÑÑ‚Ñ€Ð¾Ñ‡Ð½Ñ‹Ð¹';
+	@override String get anamorphic => 'ÐÐ½Ð°Ð¼Ð¾Ñ€Ñ„Ð½Ñ‹Ð¹';
+	@override String get referenceFrames => 'ÐžÐ¿Ð¾Ñ€Ð½Ñ‹Ðµ ÐºÐ°Ð´Ñ€Ñ‹';
+	@override String get dynamicRange => 'Ð”Ð¸Ð½Ð°Ð¼Ð¸Ñ‡ÐµÑÐºÐ¸Ð¹ Ð´Ð¸Ð°Ð¿Ð°Ð·Ð¾Ð½';
 	@override String get dolbyVision => 'Dolby Vision';
-	@override String get dolbyVisionLevel => 'Уровень Dolby Vision';
-	@override String get dolbyVisionVersion => 'Версия Dolby Vision';
-	@override String get dolbyVisionLayers => 'Слои Dolby Vision';
-	@override String get baseLayerCompatibility => 'Совместимость базового слоя';
-	@override String get avcBitstream => 'Битовый поток AVC';
-	@override String get nalLengthSize => 'Размер длины NAL';
-	@override String get scalingMatrix => 'Пользовательская матрица масштабирования';
-	@override String get streamIdentifier => 'Идентификатор потока';
-	@override String get streamIndex => 'Индекс потока';
-	@override String get streamId => 'ID потока';
-	@override String get language => 'Язык';
-	@override String get languageCode => 'Код языка';
-	@override String get streamTitle => 'Название дорожки';
-	@override String get channels => 'Каналы';
-	@override String get sampleRate => 'Частота дискретизации';
-	@override String get spatialAudio => 'Пространственное аудио';
-	@override String get textBased => 'Текстовый';
-	@override String get subtitleFormat => 'Формат файла-спутника';
-	@override String get provider => 'Провайдер';
-	@override String get matchScore => 'Оценка совпадения';
-	@override String get externalDelivery => 'Может передаваться отдельно';
-	@override String get sidecarPath => 'Путь к файлу-спутнику';
-	@override String get sourceStream => 'Скопировано из';
-	@override String get temporary => 'Временный';
-	@override String get timeBase => 'Временная база';
-	@override String get overallBitrate => 'Общий битрейт';
-	@override String get path => 'Путь';
-	@override String get fileName => 'Имя файла';
-	@override String get size => 'Размер';
-	@override String get totalSize => 'Общий размер';
-	@override String get container => 'Контейнер';
-	@override String get duration => 'Длительность';
-	@override String get previewThumbnails => 'Миниатюры превью';
-	@override String get previewIndex => 'Индекс превью';
-	@override String get packetLength => 'Длина пакета';
-	@override String get filePresent => 'Файл присутствует';
-	@override String get fileReadable => 'Доступен для чтения сервером';
-	@override String get streamPath => 'Путь потока';
-	@override String get optimizedForStreaming => 'Оптимизировано для потоковой передачи';
-	@override String get has64bitOffsets => '64-битные смещения';
-	@override String get protocol => 'Протокол';
-	@override String get mediaType => 'Тип медиа';
-	@override String get sourceKind => 'Тип источника';
-	@override String get optimizedVersion => 'Оптимизированная версия';
-	@override String get optimizationTarget => 'Цель оптимизации';
-	@override String get deletedAt => 'Удалено';
-	@override String get remoteSource => 'Удалённый источник';
-	@override String get infiniteStream => 'Бесконечный поток';
-	@override String get directPlay => 'Прямое воспроизведение';
-	@override String get directStream => 'Прямой поток';
-	@override String get transcoding => 'Транскодирование';
+	@override String get dolbyVisionLevel => 'Ð£Ñ€Ð¾Ð²ÐµÐ½ÑŒ Dolby Vision';
+	@override String get dolbyVisionVersion => 'Ð’ÐµÑ€ÑÐ¸Ñ Dolby Vision';
+	@override String get dolbyVisionLayers => 'Ð¡Ð»Ð¾Ð¸ Dolby Vision';
+	@override String get baseLayerCompatibility => 'Ð¡Ð¾Ð²Ð¼ÐµÑÑ‚Ð¸Ð¼Ð¾ÑÑ‚ÑŒ Ð±Ð°Ð·Ð¾Ð²Ð¾Ð³Ð¾ ÑÐ»Ð¾Ñ';
+	@override String get avcBitstream => 'Ð‘Ð¸Ñ‚Ð¾Ð²Ñ‹Ð¹ Ð¿Ð¾Ñ‚Ð¾Ðº AVC';
+	@override String get nalLengthSize => 'Ð Ð°Ð·Ð¼ÐµÑ€ Ð´Ð»Ð¸Ð½Ñ‹ NAL';
+	@override String get scalingMatrix => 'ÐŸÐ¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»ÑŒÑÐºÐ°Ñ Ð¼Ð°Ñ‚Ñ€Ð¸Ñ†Ð° Ð¼Ð°ÑÑˆÑ‚Ð°Ð±Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ñ';
+	@override String get streamIdentifier => 'Ð˜Ð´ÐµÐ½Ñ‚Ð¸Ñ„Ð¸ÐºÐ°Ñ‚Ð¾Ñ€ Ð¿Ð¾Ñ‚Ð¾ÐºÐ°';
+	@override String get streamIndex => 'Ð˜Ð½Ð´ÐµÐºÑ Ð¿Ð¾Ñ‚Ð¾ÐºÐ°';
+	@override String get streamId => 'ID Ð¿Ð¾Ñ‚Ð¾ÐºÐ°';
+	@override String get language => 'Ð¯Ð·Ñ‹Ðº';
+	@override String get languageCode => 'ÐšÐ¾Ð´ ÑÐ·Ñ‹ÐºÐ°';
+	@override String get streamTitle => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ¸';
+	@override String get channels => 'ÐšÐ°Ð½Ð°Ð»Ñ‹';
+	@override String get sampleRate => 'Ð§Ð°ÑÑ‚Ð¾Ñ‚Ð° Ð´Ð¸ÑÐºÑ€ÐµÑ‚Ð¸Ð·Ð°Ñ†Ð¸Ð¸';
+	@override String get spatialAudio => 'ÐŸÑ€Ð¾ÑÑ‚Ñ€Ð°Ð½ÑÑ‚Ð²ÐµÐ½Ð½Ð¾Ðµ Ð°ÑƒÐ´Ð¸Ð¾';
+	@override String get textBased => 'Ð¢ÐµÐºÑÑ‚Ð¾Ð²Ñ‹Ð¹';
+	@override String get subtitleFormat => 'Ð¤Ð¾Ñ€Ð¼Ð°Ñ‚ Ñ„Ð°Ð¹Ð»Ð°-ÑÐ¿ÑƒÑ‚Ð½Ð¸ÐºÐ°';
+	@override String get provider => 'ÐŸÑ€Ð¾Ð²Ð°Ð¹Ð´ÐµÑ€';
+	@override String get matchScore => 'ÐžÑ†ÐµÐ½ÐºÐ° ÑÐ¾Ð²Ð¿Ð°Ð´ÐµÐ½Ð¸Ñ';
+	@override String get externalDelivery => 'ÐœÐ¾Ð¶ÐµÑ‚ Ð¿ÐµÑ€ÐµÐ´Ð°Ð²Ð°Ñ‚ÑŒÑÑ Ð¾Ñ‚Ð´ÐµÐ»ÑŒÐ½Ð¾';
+	@override String get sidecarPath => 'ÐŸÑƒÑ‚ÑŒ Ðº Ñ„Ð°Ð¹Ð»Ñƒ-ÑÐ¿ÑƒÑ‚Ð½Ð¸ÐºÑƒ';
+	@override String get sourceStream => 'Ð¡ÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¾ Ð¸Ð·';
+	@override String get temporary => 'Ð’Ñ€ÐµÐ¼ÐµÐ½Ð½Ñ‹Ð¹';
+	@override String get timeBase => 'Ð’Ñ€ÐµÐ¼ÐµÐ½Ð½Ð°Ñ Ð±Ð°Ð·Ð°';
+	@override String get overallBitrate => 'ÐžÐ±Ñ‰Ð¸Ð¹ Ð±Ð¸Ñ‚Ñ€ÐµÐ¹Ñ‚';
+	@override String get path => 'ÐŸÑƒÑ‚ÑŒ';
+	@override String get fileName => 'Ð˜Ð¼Ñ Ñ„Ð°Ð¹Ð»Ð°';
+	@override String get size => 'Ð Ð°Ð·Ð¼ÐµÑ€';
+	@override String get totalSize => 'ÐžÐ±Ñ‰Ð¸Ð¹ Ñ€Ð°Ð·Ð¼ÐµÑ€';
+	@override String get container => 'ÐšÐ¾Ð½Ñ‚ÐµÐ¹Ð½ÐµÑ€';
+	@override String get duration => 'Ð”Ð»Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚ÑŒ';
+	@override String get previewThumbnails => 'ÐœÐ¸Ð½Ð¸Ð°Ñ‚ÑŽÑ€Ñ‹ Ð¿Ñ€ÐµÐ²ÑŒÑŽ';
+	@override String get previewIndex => 'Ð˜Ð½Ð´ÐµÐºÑ Ð¿Ñ€ÐµÐ²ÑŒÑŽ';
+	@override String get packetLength => 'Ð”Ð»Ð¸Ð½Ð° Ð¿Ð°ÐºÐµÑ‚Ð°';
+	@override String get filePresent => 'Ð¤Ð°Ð¹Ð» Ð¿Ñ€Ð¸ÑÑƒÑ‚ÑÑ‚Ð²ÑƒÐµÑ‚';
+	@override String get fileReadable => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½ Ð´Ð»Ñ Ñ‡Ñ‚ÐµÐ½Ð¸Ñ ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð¼';
+	@override String get streamPath => 'ÐŸÑƒÑ‚ÑŒ Ð¿Ð¾Ñ‚Ð¾ÐºÐ°';
+	@override String get optimizedForStreaming => 'ÐžÐ¿Ñ‚Ð¸Ð¼Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¾ Ð´Ð»Ñ Ð¿Ð¾Ñ‚Ð¾ÐºÐ¾Ð²Ð¾Ð¹ Ð¿ÐµÑ€ÐµÐ´Ð°Ñ‡Ð¸';
+	@override String get has64bitOffsets => '64-Ð±Ð¸Ñ‚Ð½Ñ‹Ðµ ÑÐ¼ÐµÑ‰ÐµÐ½Ð¸Ñ';
+	@override String get protocol => 'ÐŸÑ€Ð¾Ñ‚Ð¾ÐºÐ¾Ð»';
+	@override String get mediaType => 'Ð¢Ð¸Ð¿ Ð¼ÐµÐ´Ð¸Ð°';
+	@override String get sourceKind => 'Ð¢Ð¸Ð¿ Ð¸ÑÑ‚Ð¾Ñ‡Ð½Ð¸ÐºÐ°';
+	@override String get optimizedVersion => 'ÐžÐ¿Ñ‚Ð¸Ð¼Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð½Ð°Ñ Ð²ÐµÑ€ÑÐ¸Ñ';
+	@override String get optimizationTarget => 'Ð¦ÐµÐ»ÑŒ Ð¾Ð¿Ñ‚Ð¸Ð¼Ð¸Ð·Ð°Ñ†Ð¸Ð¸';
+	@override String get deletedAt => 'Ð£Ð´Ð°Ð»ÐµÐ½Ð¾';
+	@override String get remoteSource => 'Ð£Ð´Ð°Ð»Ñ‘Ð½Ð½Ñ‹Ð¹ Ð¸ÑÑ‚Ð¾Ñ‡Ð½Ð¸Ðº';
+	@override String get infiniteStream => 'Ð‘ÐµÑÐºÐ¾Ð½ÐµÑ‡Ð½Ñ‹Ð¹ Ð¿Ð¾Ñ‚Ð¾Ðº';
+	@override String get directPlay => 'ÐŸÑ€ÑÐ¼Ð¾Ðµ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ';
+	@override String get directStream => 'ÐŸÑ€ÑÐ¼Ð¾Ð¹ Ð¿Ð¾Ñ‚Ð¾Ðº';
+	@override String get transcoding => 'Ð¢Ñ€Ð°Ð½ÑÐºÐ¾Ð´Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ';
 	@override String get etag => 'ETag';
-	@override String get versionId => 'ID версии';
-	@override String get fileId => 'ID файла';
-	@override String get defaultAudioTrack => 'Аудиодорожка по умолчанию';
-	@override String get defaultSubtitleTrack => 'Дорожка субтитров по умолчанию';
-	@override String get subtitlesOff => 'Выкл.';
-	@override String get flagDefault => 'По умолчанию';
-	@override String get flagForced => 'Принудительная';
-	@override String get flagSelected => 'Выбрана';
-	@override String get flagExternal => 'Внешняя';
-	@override String get flagHearingImpaired => 'Для слабослышащих';
-	@override String get flagDub => 'Дубляж';
-	@override String get flagOriginal => 'Оригинал';
-	@override String get channelsMono => 'Моно';
-	@override String dolbyVisionProfile({required Object profile}) => 'Профиль ${profile}';
+	@override String get versionId => 'ID Ð²ÐµÑ€ÑÐ¸Ð¸';
+	@override String get fileId => 'ID Ñ„Ð°Ð¹Ð»Ð°';
+	@override String get defaultAudioTrack => 'ÐÑƒÐ´Ð¸Ð¾Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ° Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ';
+	@override String get defaultSubtitleTrack => 'Ð”Ð¾Ñ€Ð¾Ð¶ÐºÐ° ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð² Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ';
+	@override String get subtitlesOff => 'Ð’Ñ‹ÐºÐ».';
+	@override String get flagDefault => 'ÐŸÐ¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ';
+	@override String get flagForced => 'ÐŸÑ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð°Ñ';
+	@override String get flagSelected => 'Ð’Ñ‹Ð±Ñ€Ð°Ð½Ð°';
+	@override String get flagExternal => 'Ð’Ð½ÐµÑˆÐ½ÑÑ';
+	@override String get flagHearingImpaired => 'Ð”Ð»Ñ ÑÐ»Ð°Ð±Ð¾ÑÐ»Ñ‹ÑˆÐ°Ñ‰Ð¸Ñ…';
+	@override String get flagDub => 'Ð”ÑƒÐ±Ð»ÑÐ¶';
+	@override String get flagOriginal => 'ÐžÑ€Ð¸Ð³Ð¸Ð½Ð°Ð»';
+	@override String get channelsMono => 'ÐœÐ¾Ð½Ð¾';
+	@override String dolbyVisionProfile({required Object profile}) => 'ÐŸÑ€Ð¾Ñ„Ð¸Ð»ÑŒ ${profile}';
 }
 
 // Path: mediaMenu
@@ -808,54 +808,54 @@ class _Translations$mediaMenu$ru extends Translations$mediaMenu$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get markAsWatched => 'Отметить как просмотренное';
-	@override String get markAsUnwatched => 'Отметить как непросмотренное';
-	@override String get removeFromContinueWatching => 'Удалить из «Продолжить просмотр»';
-	@override String get viewDetails => 'Показать сведения';
-	@override String get goToSeries => 'Перейти к сериалу';
-	@override String get shufflePlay => 'Случайное воспроизведение';
-	@override String get shuffleNotAvailableOffline => 'Перемешивание недоступно офлайн';
-	@override String get fileInfo => 'Информация о файле';
-	@override String get deleteEpisodeFromServer => 'Удалить эпизод с сервера';
-	@override String get deleteSeasonFromServer => 'Удалить сезон с сервера';
-	@override String get deleteShowFromServer => 'Удалить сериал с сервера';
-	@override String get deleteMovieFromServer => 'Удалить фильм с сервера';
-	@override String get deleteEpisodeTitle => 'Удалить этот эпизод?';
-	@override String get deleteSeasonTitle => 'Удалить этот сезон?';
-	@override String get deleteShowTitle => 'Удалить этот сериал?';
-	@override String get deleteMovieTitle => 'Удалить этот фильм?';
-	@override String get deleteEpisodeConfirm => 'Удалить эпизод';
-	@override String get deleteSeasonConfirm => 'Удалить сезон';
-	@override String get deleteShowConfirm => 'Удалить сериал';
-	@override String get deleteMovieConfirm => 'Удалить фильм';
-	@override String get deleteAnyway => 'Всё равно удалить';
-	@override String confirmDeleteTarget({required Object title}) => 'Навсегда удалить ${title} с вашего сервера?';
-	@override String get deleteMultipleWarning => 'Это включает все эпизоды и их файлы.';
+	@override String get markAsWatched => 'ÐžÑ‚Ð¼ÐµÑ‚Ð¸Ñ‚ÑŒ ÐºÐ°Ðº Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ðµ';
+	@override String get markAsUnwatched => 'ÐžÑ‚Ð¼ÐµÑ‚Ð¸Ñ‚ÑŒ ÐºÐ°Ðº Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ðµ';
+	@override String get removeFromContinueWatching => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¸Ð· Â«ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Â»';
+	@override String get viewDetails => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ';
+	@override String get goToSeries => 'ÐŸÐµÑ€ÐµÐ¹Ñ‚Ð¸ Ðº ÑÐµÑ€Ð¸Ð°Ð»Ñƒ';
+	@override String get shufflePlay => 'Ð¡Ð»ÑƒÑ‡Ð°Ð¹Ð½Ð¾Ðµ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ';
+	@override String get shuffleNotAvailableOffline => 'ÐŸÐµÑ€ÐµÐ¼ÐµÑˆÐ¸Ð²Ð°Ð½Ð¸Ðµ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ Ð¾Ñ„Ð»Ð°Ð¹Ð½';
+	@override String get fileInfo => 'Ð˜Ð½Ñ„Ð¾Ñ€Ð¼Ð°Ñ†Ð¸Ñ Ð¾ Ñ„Ð°Ð¹Ð»Ðµ';
+	@override String get deleteEpisodeFromServer => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÐ¿Ð¸Ð·Ð¾Ð´ Ñ ÑÐµÑ€Ð²ÐµÑ€Ð°';
+	@override String get deleteSeasonFromServer => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÐµÐ·Ð¾Ð½ Ñ ÑÐµÑ€Ð²ÐµÑ€Ð°';
+	@override String get deleteShowFromServer => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÐµÑ€Ð¸Ð°Ð» Ñ ÑÐµÑ€Ð²ÐµÑ€Ð°';
+	@override String get deleteMovieFromServer => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ñ„Ð¸Ð»ÑŒÐ¼ Ñ ÑÐµÑ€Ð²ÐµÑ€Ð°';
+	@override String get deleteEpisodeTitle => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÑ‚Ð¾Ñ‚ ÑÐ¿Ð¸Ð·Ð¾Ð´?';
+	@override String get deleteSeasonTitle => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÑ‚Ð¾Ñ‚ ÑÐµÐ·Ð¾Ð½?';
+	@override String get deleteShowTitle => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÑ‚Ð¾Ñ‚ ÑÐµÑ€Ð¸Ð°Ð»?';
+	@override String get deleteMovieTitle => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÑ‚Ð¾Ñ‚ Ñ„Ð¸Ð»ÑŒÐ¼?';
+	@override String get deleteEpisodeConfirm => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÐ¿Ð¸Ð·Ð¾Ð´';
+	@override String get deleteSeasonConfirm => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÐµÐ·Ð¾Ð½';
+	@override String get deleteShowConfirm => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÐµÑ€Ð¸Ð°Ð»';
+	@override String get deleteMovieConfirm => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ñ„Ð¸Ð»ÑŒÐ¼';
+	@override String get deleteAnyway => 'Ð’ÑÑ‘ Ñ€Ð°Ð²Ð½Ð¾ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ';
+	@override String confirmDeleteTarget({required Object title}) => 'ÐÐ°Ð²ÑÐµÐ³Ð´Ð° ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ ${title} Ñ Ð²Ð°ÑˆÐµÐ³Ð¾ ÑÐµÑ€Ð²ÐµÑ€Ð°?';
+	@override String get deleteMultipleWarning => 'Ð­Ñ‚Ð¾ Ð²ÐºÐ»ÑŽÑ‡Ð°ÐµÑ‚ Ð²ÑÐµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹ Ð¸ Ð¸Ñ… Ñ„Ð°Ð¹Ð»Ñ‹.';
 	@override String deleteEpisodeCountWarning({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n,
-		one: 'Это удалит содержащийся в нём ${n} эпизод и его файл.',
-		few: 'Это удалит содержащиеся в нём ${n} эпизода и их файлы.',
-		many: 'Это удалит содержащиеся в нём ${n} эпизодов и их файлы.',
-		other: 'Это удалит содержащиеся в нём ${n} эпизодов и их файлы.',
+		one: 'Ð­Ñ‚Ð¾ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ ÑÐ¾Ð´ÐµÑ€Ð¶Ð°Ñ‰Ð¸Ð¹ÑÑ Ð² Ð½Ñ‘Ð¼ ${n} ÑÐ¿Ð¸Ð·Ð¾Ð´ Ð¸ ÐµÐ³Ð¾ Ñ„Ð°Ð¹Ð».',
+		few: 'Ð­Ñ‚Ð¾ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ ÑÐ¾Ð´ÐµÑ€Ð¶Ð°Ñ‰Ð¸ÐµÑÑ Ð² Ð½Ñ‘Ð¼ ${n} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð° Ð¸ Ð¸Ñ… Ñ„Ð°Ð¹Ð»Ñ‹.',
+		many: 'Ð­Ñ‚Ð¾ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ ÑÐ¾Ð´ÐµÑ€Ð¶Ð°Ñ‰Ð¸ÐµÑÑ Ð² Ð½Ñ‘Ð¼ ${n} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð² Ð¸ Ð¸Ñ… Ñ„Ð°Ð¹Ð»Ñ‹.',
+		other: 'Ð­Ñ‚Ð¾ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ ÑÐ¾Ð´ÐµÑ€Ð¶Ð°Ñ‰Ð¸ÐµÑÑ Ð² Ð½Ñ‘Ð¼ ${n} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð² Ð¸ Ð¸Ñ… Ñ„Ð°Ð¹Ð»Ñ‹.',
 	);
 	@override String deleteMultiPartWarning({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n,
-		one: 'Этот элемент хранится как ${n} файл, который будет удалён.',
-		few: 'Этот элемент хранится в ${n} файлах, и все они будут удалены.',
-		many: 'Этот элемент хранится в ${n} файлах, и все они будут удалены.',
-		other: 'Этот элемент хранится в ${n} файлах, и все они будут удалены.',
+		one: 'Ð­Ñ‚Ð¾Ñ‚ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚ Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑÑ ÐºÐ°Ðº ${n} Ñ„Ð°Ð¹Ð», ÐºÐ¾Ñ‚Ð¾Ñ€Ñ‹Ð¹ Ð±ÑƒÐ´ÐµÑ‚ ÑƒÐ´Ð°Ð»Ñ‘Ð½.',
+		few: 'Ð­Ñ‚Ð¾Ñ‚ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚ Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑÑ Ð² ${n} Ñ„Ð°Ð¹Ð»Ð°Ñ…, Ð¸ Ð²ÑÐµ Ð¾Ð½Ð¸ Ð±ÑƒÐ´ÑƒÑ‚ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹.',
+		many: 'Ð­Ñ‚Ð¾Ñ‚ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚ Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑÑ Ð² ${n} Ñ„Ð°Ð¹Ð»Ð°Ñ…, Ð¸ Ð²ÑÐµ Ð¾Ð½Ð¸ Ð±ÑƒÐ´ÑƒÑ‚ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹.',
+		other: 'Ð­Ñ‚Ð¾Ñ‚ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚ Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑÑ Ð² ${n} Ñ„Ð°Ð¹Ð»Ð°Ñ…, Ð¸ Ð²ÑÐµ Ð¾Ð½Ð¸ Ð±ÑƒÐ´ÑƒÑ‚ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹.',
 	);
 	@override String deleteSharedFileHeading({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n,
-		one: 'В этом же файле хранится ещё ${n} эпизод, и он тоже будет удалён:',
-		few: 'В этом же файле хранятся ещё ${n} эпизода, и они тоже будут удалены:',
-		many: 'В этом же файле хранятся ещё ${n} эпизодов, и они тоже будут удалены:',
-		other: 'В этом же файле хранятся ещё ${n} эпизодов, и они тоже будут удалены:',
+		one: 'Ð’ ÑÑ‚Ð¾Ð¼ Ð¶Ðµ Ñ„Ð°Ð¹Ð»Ðµ Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑÑ ÐµÑ‰Ñ‘ ${n} ÑÐ¿Ð¸Ð·Ð¾Ð´, Ð¸ Ð¾Ð½ Ñ‚Ð¾Ð¶Ðµ Ð±ÑƒÐ´ÐµÑ‚ ÑƒÐ´Ð°Ð»Ñ‘Ð½:',
+		few: 'Ð’ ÑÑ‚Ð¾Ð¼ Ð¶Ðµ Ñ„Ð°Ð¹Ð»Ðµ Ñ…Ñ€Ð°Ð½ÑÑ‚ÑÑ ÐµÑ‰Ñ‘ ${n} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð°, Ð¸ Ð¾Ð½Ð¸ Ñ‚Ð¾Ð¶Ðµ Ð±ÑƒÐ´ÑƒÑ‚ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹:',
+		many: 'Ð’ ÑÑ‚Ð¾Ð¼ Ð¶Ðµ Ñ„Ð°Ð¹Ð»Ðµ Ñ…Ñ€Ð°Ð½ÑÑ‚ÑÑ ÐµÑ‰Ñ‘ ${n} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð², Ð¸ Ð¾Ð½Ð¸ Ñ‚Ð¾Ð¶Ðµ Ð±ÑƒÐ´ÑƒÑ‚ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹:',
+		other: 'Ð’ ÑÑ‚Ð¾Ð¼ Ð¶Ðµ Ñ„Ð°Ð¹Ð»Ðµ Ñ…Ñ€Ð°Ð½ÑÑ‚ÑÑ ÐµÑ‰Ñ‘ ${n} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð², Ð¸ Ð¾Ð½Ð¸ Ñ‚Ð¾Ð¶Ðµ Ð±ÑƒÐ´ÑƒÑ‚ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹:',
 	);
-	@override String get deleteScopeUnverifiedProbeFailed => 'Plezy не смог проверить, какие файлы будут удалены, поэтому может быть удалено больше, чем указанный выше элемент. Отмените и попробуйте снова либо удалите в любом случае.';
-	@override String get deleteScopeUnverifiedNoFileInfo => 'Ваш сервер не предоставил сведения о файлах для этого элемента, поэтому Plezy не может проверить, какие файлы будут удалены. Может быть удалено больше, чем указанный выше элемент.';
-	@override String get mediaDeletedSuccessfully => 'Медиаэлемент успешно удалён';
-	@override String get mediaFailedToDelete => 'Не удалось удалить медиаэлемент';
-	@override String get rate => 'Оценить';
-	@override String get playFromBeginning => 'Воспроизвести сначала';
-	@override String get playVersion => 'Воспроизвести версию...';
+	@override String get deleteScopeUnverifiedProbeFailed => 'Frenzy Ð½Ðµ ÑÐ¼Ð¾Ð³ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ, ÐºÐ°ÐºÐ¸Ðµ Ñ„Ð°Ð¹Ð»Ñ‹ Ð±ÑƒÐ´ÑƒÑ‚ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹, Ð¿Ð¾ÑÑ‚Ð¾Ð¼Ñƒ Ð¼Ð¾Ð¶ÐµÑ‚ Ð±Ñ‹Ñ‚ÑŒ ÑƒÐ´Ð°Ð»ÐµÐ½Ð¾ Ð±Ð¾Ð»ÑŒÑˆÐµ, Ñ‡ÐµÐ¼ ÑƒÐºÐ°Ð·Ð°Ð½Ð½Ñ‹Ð¹ Ð²Ñ‹ÑˆÐµ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚. ÐžÑ‚Ð¼ÐµÐ½Ð¸Ñ‚Ðµ Ð¸ Ð¿Ð¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð° Ð»Ð¸Ð±Ð¾ ÑƒÐ´Ð°Ð»Ð¸Ñ‚Ðµ Ð² Ð»ÑŽÐ±Ð¾Ð¼ ÑÐ»ÑƒÑ‡Ð°Ðµ.';
+	@override String get deleteScopeUnverifiedNoFileInfo => 'Ð’Ð°Ñˆ ÑÐµÑ€Ð²ÐµÑ€ Ð½Ðµ Ð¿Ñ€ÐµÐ´Ð¾ÑÑ‚Ð°Ð²Ð¸Ð» ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ Ð¾ Ñ„Ð°Ð¹Ð»Ð°Ñ… Ð´Ð»Ñ ÑÑ‚Ð¾Ð³Ð¾ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð°, Ð¿Ð¾ÑÑ‚Ð¾Ð¼Ñƒ Frenzy Ð½Ðµ Ð¼Ð¾Ð¶ÐµÑ‚ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ, ÐºÐ°ÐºÐ¸Ðµ Ñ„Ð°Ð¹Ð»Ñ‹ Ð±ÑƒÐ´ÑƒÑ‚ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹. ÐœÐ¾Ð¶ÐµÑ‚ Ð±Ñ‹Ñ‚ÑŒ ÑƒÐ´Ð°Ð»ÐµÐ½Ð¾ Ð±Ð¾Ð»ÑŒÑˆÐµ, Ñ‡ÐµÐ¼ ÑƒÐºÐ°Ð·Ð°Ð½Ð½Ñ‹Ð¹ Ð²Ñ‹ÑˆÐµ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚.';
+	@override String get mediaDeletedSuccessfully => 'ÐœÐµÐ´Ð¸Ð°ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚ ÑƒÑÐ¿ÐµÑˆÐ½Ð¾ ÑƒÐ´Ð°Ð»Ñ‘Ð½';
+	@override String get mediaFailedToDelete => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¼ÐµÐ´Ð¸Ð°ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚';
+	@override String get rate => 'ÐžÑ†ÐµÐ½Ð¸Ñ‚ÑŒ';
+	@override String get playFromBeginning => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸ ÑÐ½Ð°Ñ‡Ð°Ð»Ð°';
+	@override String get playVersion => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸ Ð²ÐµÑ€ÑÐ¸ÑŽ...';
 }
 
 // Path: rateSheet
@@ -865,13 +865,13 @@ class _Translations$rateSheet$ru extends Translations$rateSheet$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Оценить';
-	@override String get server => 'Сервер';
-	@override String get favorite => 'Добавить в избранное';
-	@override String get favorited => 'Добавлено в избранное';
-	@override String get saved => 'Сохранено';
-	@override String get notAvailable => 'Совпадений не найдено';
-	@override String get noConnectedServices => 'Подключите сервис в настройках, чтобы выставлять оценки в нём.';
+	@override String get title => 'ÐžÑ†ÐµÐ½Ð¸Ñ‚ÑŒ';
+	@override String get server => 'Ð¡ÐµÑ€Ð²ÐµÑ€';
+	@override String get favorite => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð² Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ðµ';
+	@override String get favorited => 'Ð”Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¾ Ð² Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ðµ';
+	@override String get saved => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½ÐµÐ½Ð¾';
+	@override String get notAvailable => 'Ð¡Ð¾Ð²Ð¿Ð°Ð´ÐµÐ½Ð¸Ð¹ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ð¾';
+	@override String get noConnectedServices => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ ÑÐµÑ€Ð²Ð¸Ñ Ð² Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ°Ñ…, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð²Ñ‹ÑÑ‚Ð°Ð²Ð»ÑÑ‚ÑŒ Ð¾Ñ†ÐµÐ½ÐºÐ¸ Ð² Ð½Ñ‘Ð¼.';
 }
 
 // Path: accessibility
@@ -881,30 +881,30 @@ class _Translations$accessibility$ru extends Translations$accessibility$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String mediaCardMovie({required Object title}) => '${title}, фильм';
-	@override String mediaCardShow({required Object title}) => '${title}, сериал';
+	@override String mediaCardMovie({required Object title}) => '${title}, Ñ„Ð¸Ð»ÑŒÐ¼';
+	@override String mediaCardShow({required Object title}) => '${title}, ÑÐµÑ€Ð¸Ð°Ð»';
 	@override String mediaCardEpisode({required Object title, required Object episodeInfo}) => '${title}, ${episodeInfo}';
 	@override String mediaCardSeason({required Object title, required Object seasonInfo}) => '${title}, ${seasonInfo}';
-	@override String get mediaCardWatched => 'просмотрено';
-	@override String mediaCardPartiallyWatched({required Object percent}) => 'просмотрено ${percent} процентов';
-	@override String get mediaCardUnwatched => 'не просмотрено';
-	@override String get tapToPlay => 'Нажмите для воспроизведения';
-	@override String get decrease => 'Уменьшить';
-	@override String get increase => 'Увеличить';
-	@override String decreaseValue({required Object label}) => 'Уменьшить ${label}';
-	@override String increaseValue({required Object label}) => 'Увеличить ${label}';
-	@override String get hue => 'Цветовой тон';
-	@override String get saturation => 'Насыщенность';
-	@override String get brightness => 'Яркость';
-	@override String get hexColor => 'Шестнадцатеричный цвет';
-	@override String get expandText => 'Развернуть текст';
-	@override String get collapseText => 'Свернуть текст';
-	@override String get alphabetNavigation => 'Навигация по алфавиту';
-	@override String get alphabetScrollHint => 'Проведите вверх или вниз для перехода по буквам';
-	@override String rowColumnPosition({required Object row, required Object rowCount, required Object column, required Object columnCount}) => 'Строка ${row} из ${rowCount}, столбец ${column} из ${columnCount}';
-	@override String rowPosition({required Object row, required Object rowCount}) => 'Строка ${row} из ${rowCount}';
-	@override String get autoScrollPlay => 'Запустить автопрокрутку';
-	@override String get autoScrollPause => 'Приостановить автопрокрутку';
+	@override String get mediaCardWatched => 'Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð¾';
+	@override String mediaCardPartiallyWatched({required Object percent}) => 'Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð¾ ${percent} Ð¿Ñ€Ð¾Ñ†ÐµÐ½Ñ‚Ð¾Ð²';
+	@override String get mediaCardUnwatched => 'Ð½Ðµ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð¾';
+	@override String get tapToPlay => 'ÐÐ°Ð¶Ð¼Ð¸Ñ‚Ðµ Ð´Ð»Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ';
+	@override String get decrease => 'Ð£Ð¼ÐµÐ½ÑŒÑˆÐ¸Ñ‚ÑŒ';
+	@override String get increase => 'Ð£Ð²ÐµÐ»Ð¸Ñ‡Ð¸Ñ‚ÑŒ';
+	@override String decreaseValue({required Object label}) => 'Ð£Ð¼ÐµÐ½ÑŒÑˆÐ¸Ñ‚ÑŒ ${label}';
+	@override String increaseValue({required Object label}) => 'Ð£Ð²ÐµÐ»Ð¸Ñ‡Ð¸Ñ‚ÑŒ ${label}';
+	@override String get hue => 'Ð¦Ð²ÐµÑ‚Ð¾Ð²Ð¾Ð¹ Ñ‚Ð¾Ð½';
+	@override String get saturation => 'ÐÐ°ÑÑ‹Ñ‰ÐµÐ½Ð½Ð¾ÑÑ‚ÑŒ';
+	@override String get brightness => 'Ð¯Ñ€ÐºÐ¾ÑÑ‚ÑŒ';
+	@override String get hexColor => 'Ð¨ÐµÑÑ‚Ð½Ð°Ð´Ñ†Ð°Ñ‚ÐµÑ€Ð¸Ñ‡Ð½Ñ‹Ð¹ Ñ†Ð²ÐµÑ‚';
+	@override String get expandText => 'Ð Ð°Ð·Ð²ÐµÑ€Ð½ÑƒÑ‚ÑŒ Ñ‚ÐµÐºÑÑ‚';
+	@override String get collapseText => 'Ð¡Ð²ÐµÑ€Ð½ÑƒÑ‚ÑŒ Ñ‚ÐµÐºÑÑ‚';
+	@override String get alphabetNavigation => 'ÐÐ°Ð²Ð¸Ð³Ð°Ñ†Ð¸Ñ Ð¿Ð¾ Ð°Ð»Ñ„Ð°Ð²Ð¸Ñ‚Ñƒ';
+	@override String get alphabetScrollHint => 'ÐŸÑ€Ð¾Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð²Ð²ÐµÑ€Ñ… Ð¸Ð»Ð¸ Ð²Ð½Ð¸Ð· Ð´Ð»Ñ Ð¿ÐµÑ€ÐµÑ…Ð¾Ð´Ð° Ð¿Ð¾ Ð±ÑƒÐºÐ²Ð°Ð¼';
+	@override String rowColumnPosition({required Object row, required Object rowCount, required Object column, required Object columnCount}) => 'Ð¡Ñ‚Ñ€Ð¾ÐºÐ° ${row} Ð¸Ð· ${rowCount}, ÑÑ‚Ð¾Ð»Ð±ÐµÑ† ${column} Ð¸Ð· ${columnCount}';
+	@override String rowPosition({required Object row, required Object rowCount}) => 'Ð¡Ñ‚Ñ€Ð¾ÐºÐ° ${row} Ð¸Ð· ${rowCount}';
+	@override String get autoScrollPlay => 'Ð—Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ Ð°Ð²Ñ‚Ð¾Ð¿Ñ€Ð¾ÐºÑ€ÑƒÑ‚ÐºÑƒ';
+	@override String get autoScrollPause => 'ÐŸÑ€Ð¸Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð°Ð²Ñ‚Ð¾Ð¿Ñ€Ð¾ÐºÑ€ÑƒÑ‚ÐºÑƒ';
 	@override String get hueShort => 'H';
 	@override String get saturationShort => 'S';
 	@override String get valueShort => 'V';
@@ -917,10 +917,10 @@ class _Translations$tooltips$ru extends Translations$tooltips$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get shufflePlay => 'Случайное воспроизведение';
-	@override String get playTrailer => 'Воспроизвести трейлер';
-	@override String get markAsWatched => 'Отметить как просмотренное';
-	@override String get markAsUnwatched => 'Отметить как непросмотренное';
+	@override String get shufflePlay => 'Ð¡Ð»ÑƒÑ‡Ð°Ð¹Ð½Ð¾Ðµ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ';
+	@override String get playTrailer => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸ Ñ‚Ñ€ÐµÐ¹Ð»ÐµÑ€';
+	@override String get markAsWatched => 'ÐžÑ‚Ð¼ÐµÑ‚Ð¸Ñ‚ÑŒ ÐºÐ°Ðº Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ðµ';
+	@override String get markAsUnwatched => 'ÐžÑ‚Ð¼ÐµÑ‚Ð¸Ñ‚ÑŒ ÐºÐ°Ðº Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ðµ';
 }
 
 // Path: audioTracks
@@ -930,7 +930,7 @@ class _Translations$audioTracks$ru extends Translations$audioTracks$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String track({required Object n}) => 'Аудиодорожка ${n}';
+	@override String track({required Object n}) => 'ÐÑƒÐ´Ð¸Ð¾Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ° ${n}';
 }
 
 // Path: videoControls
@@ -940,91 +940,91 @@ class _Translations$videoControls$ru extends Translations$videoControls$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get audioLabel => 'Аудио';
-	@override String get subtitlesLabel => 'Субтитры';
+	@override String get audioLabel => 'ÐÑƒÐ´Ð¸Ð¾';
+	@override String get subtitlesLabel => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹';
 	@override String addTime({required Object amount, required Object unit}) => '+${amount}${unit}';
-	@override String get letterbox => 'Вписать в экран';
-	@override String get fillScreen => 'Заполнить экран';
-	@override String get stretch => 'Растянуть';
-	@override String get lockRotation => 'Заблокировать поворот';
-	@override String get unlockRotation => 'Разблокировать поворот';
-	@override String get timerActive => 'Таймер активен';
-	@override String playbackWillPauseIn({required Object duration}) => 'Воспроизведение будет приостановлено через ${duration}';
-	@override String get sleepTimerEndOfVideo => 'Конец текущего видео';
-	@override String get sleepTimerStopAtHeader => 'Остановить на';
-	@override String get sleepTimerDurationHeader => 'Таймер';
-	@override String get playbackWillPauseAtEnd => 'Воспроизведение будет приостановлено в конце этого видео';
-	@override String get stillWatching => 'Всё ещё смотрите?';
-	@override String pausingIn({required Object seconds}) => 'Пауза через ${seconds}с';
-	@override String get continueWatching => 'Продолжить';
-	@override String get autoPlayNext => 'Автовоспроизведение следующего';
-	@override String get playNext => 'Следующее';
-	@override String get playButton => 'Воспроизвести';
-	@override String get pauseButton => 'Пауза';
-	@override String get playbackPaused => 'На паузе';
-	@override String get playbackResumed => 'Воспроизведение';
-	@override String get loadingVideo => 'Загрузка видео';
-	@override String get showPlaybackControls => 'Показать элементы управления воспроизведением';
-	@override String get hidePlaybackControls => 'Скрыть элементы управления воспроизведением';
-	@override String seekBackwardButton({required Object seconds}) => 'Перемотать назад на ${seconds} с';
-	@override String seekForwardButton({required Object seconds}) => 'Перемотать вперёд на ${seconds} с';
-	@override String get previousButton => 'Предыдущий эпизод';
-	@override String get nextButton => 'Следующий эпизод';
-	@override String get previousChapterButton => 'Предыдущая глава';
-	@override String get nextChapterButton => 'Следующая глава';
-	@override String get muteButton => 'Без звука';
-	@override String get unmuteButton => 'Включить звук';
-	@override String get settingsButton => 'Настройки воспроизведения';
-	@override String get tracksButton => 'Аудио и субтитры';
-	@override String get chaptersButton => 'Главы';
-	@override String get versionQualityButton => 'Версия и качество';
-	@override String get versionColumnHeader => 'Версия';
-	@override String get qualityColumnHeader => 'Качество';
-	@override String get qualityOriginal => 'Оригинал';
-	@override String qualityPresetLabel({required Object resolution, required Object bitrate}) => '${resolution}p ${bitrate} Мбит/с';
-	@override String get transcodeUnavailableFallback => 'Транскодирование недоступно — воспроизведение в оригинальном качестве';
-	@override String get subtitleUnavailableFallback => 'Не удалось загрузить выбранные субтитры — воспроизведение продолжится без субтитров';
-	@override String get pipButton => 'Режим «картинка в картинке»';
-	@override String get aspectRatioButton => 'Соотношение сторон';
-	@override String get ambientLighting => 'Фоновая подсветка';
-	@override String get fullscreenButton => 'Полноэкранный режим';
-	@override String get exitFullscreenButton => 'Выйти из полноэкранного режима';
-	@override String get alwaysOnTopButton => 'Всегда поверх';
-	@override String get rotationLockButton => 'Блокировка поворота';
-	@override String get lockScreen => 'Заблокировать экран';
-	@override String get screenLockButton => 'Блокировка экрана';
-	@override String get timelineSlider => 'Временная шкала';
-	@override String get volumeSlider => 'Уровень громкости';
-	@override String endsAt({required Object time}) => 'Закончится в ${time}';
-	@override String get pipActive => 'Воспроизводится в режиме «картинка в картинке»';
-	@override String get pipFailed => 'Не удалось запустить режим «картинка в картинке»';
-	@override String get screenshotSaved => 'Снимок экрана сохранён';
-	@override String get screenshotFailed => 'Не удалось сделать снимок экрана';
-	@override String zoomPercent({required Object percent}) => 'Масштаб ${percent}%';
-	@override String volumePercent({required Object percent}) => 'Громкость ${percent}%';
+	@override String get letterbox => 'Ð’Ð¿Ð¸ÑÐ°Ñ‚ÑŒ Ð² ÑÐºÑ€Ð°Ð½';
+	@override String get fillScreen => 'Ð—Ð°Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÑŒ ÑÐºÑ€Ð°Ð½';
+	@override String get stretch => 'Ð Ð°ÑÑ‚ÑÐ½ÑƒÑ‚ÑŒ';
+	@override String get lockRotation => 'Ð—Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾Ð²Ð¾Ñ€Ð¾Ñ‚';
+	@override String get unlockRotation => 'Ð Ð°Ð·Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾Ð²Ð¾Ñ€Ð¾Ñ‚';
+	@override String get timerActive => 'Ð¢Ð°Ð¹Ð¼ÐµÑ€ Ð°ÐºÑ‚Ð¸Ð²ÐµÐ½';
+	@override String playbackWillPauseIn({required Object duration}) => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð±ÑƒÐ´ÐµÑ‚ Ð¿Ñ€Ð¸Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð¾ Ñ‡ÐµÑ€ÐµÐ· ${duration}';
+	@override String get sleepTimerEndOfVideo => 'ÐšÐ¾Ð½ÐµÑ† Ñ‚ÐµÐºÑƒÑ‰ÐµÐ³Ð¾ Ð²Ð¸Ð´ÐµÐ¾';
+	@override String get sleepTimerStopAtHeader => 'ÐžÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð½Ð°';
+	@override String get sleepTimerDurationHeader => 'Ð¢Ð°Ð¹Ð¼ÐµÑ€';
+	@override String get playbackWillPauseAtEnd => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð±ÑƒÐ´ÐµÑ‚ Ð¿Ñ€Ð¸Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð¾ Ð² ÐºÐ¾Ð½Ñ†Ðµ ÑÑ‚Ð¾Ð³Ð¾ Ð²Ð¸Ð´ÐµÐ¾';
+	@override String get stillWatching => 'Ð’ÑÑ‘ ÐµÑ‰Ñ‘ ÑÐ¼Ð¾Ñ‚Ñ€Ð¸Ñ‚Ðµ?';
+	@override String pausingIn({required Object seconds}) => 'ÐŸÐ°ÑƒÐ·Ð° Ñ‡ÐµÑ€ÐµÐ· ${seconds}Ñ';
+	@override String get continueWatching => 'ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ';
+	@override String get autoPlayNext => 'ÐÐ²Ñ‚Ð¾Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ ÑÐ»ÐµÐ´ÑƒÑŽÑ‰ÐµÐ³Ð¾';
+	@override String get playNext => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰ÐµÐµ';
+	@override String get playButton => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸';
+	@override String get pauseButton => 'ÐŸÐ°ÑƒÐ·Ð°';
+	@override String get playbackPaused => 'ÐÐ° Ð¿Ð°ÑƒÐ·Ðµ';
+	@override String get playbackResumed => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ';
+	@override String get loadingVideo => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ð²Ð¸Ð´ÐµÐ¾';
+	@override String get showPlaybackControls => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ñ‹ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸ÐµÐ¼';
+	@override String get hidePlaybackControls => 'Ð¡ÐºÑ€Ñ‹Ñ‚ÑŒ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ñ‹ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸ÐµÐ¼';
+	@override String seekBackwardButton({required Object seconds}) => 'ÐŸÐµÑ€ÐµÐ¼Ð¾Ñ‚Ð°Ñ‚ÑŒ Ð½Ð°Ð·Ð°Ð´ Ð½Ð° ${seconds} Ñ';
+	@override String seekForwardButton({required Object seconds}) => 'ÐŸÐµÑ€ÐµÐ¼Ð¾Ñ‚Ð°Ñ‚ÑŒ Ð²Ð¿ÐµÑ€Ñ‘Ð´ Ð½Ð° ${seconds} Ñ';
+	@override String get previousButton => 'ÐŸÑ€ÐµÐ´Ñ‹Ð´ÑƒÑ‰Ð¸Ð¹ ÑÐ¿Ð¸Ð·Ð¾Ð´';
+	@override String get nextButton => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð¸Ð¹ ÑÐ¿Ð¸Ð·Ð¾Ð´';
+	@override String get previousChapterButton => 'ÐŸÑ€ÐµÐ´Ñ‹Ð´ÑƒÑ‰Ð°Ñ Ð³Ð»Ð°Ð²Ð°';
+	@override String get nextChapterButton => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð°Ñ Ð³Ð»Ð°Ð²Ð°';
+	@override String get muteButton => 'Ð‘ÐµÐ· Ð·Ð²ÑƒÐºÐ°';
+	@override String get unmuteButton => 'Ð’ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Ð·Ð²ÑƒÐº';
+	@override String get settingsButton => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ';
+	@override String get tracksButton => 'ÐÑƒÐ´Ð¸Ð¾ Ð¸ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹';
+	@override String get chaptersButton => 'Ð“Ð»Ð°Ð²Ñ‹';
+	@override String get versionQualityButton => 'Ð’ÐµÑ€ÑÐ¸Ñ Ð¸ ÐºÐ°Ñ‡ÐµÑÑ‚Ð²Ð¾';
+	@override String get versionColumnHeader => 'Ð’ÐµÑ€ÑÐ¸Ñ';
+	@override String get qualityColumnHeader => 'ÐšÐ°Ñ‡ÐµÑÑ‚Ð²Ð¾';
+	@override String get qualityOriginal => 'ÐžÑ€Ð¸Ð³Ð¸Ð½Ð°Ð»';
+	@override String qualityPresetLabel({required Object resolution, required Object bitrate}) => '${resolution}p ${bitrate} ÐœÐ±Ð¸Ñ‚/Ñ';
+	@override String get transcodeUnavailableFallback => 'Ð¢Ñ€Ð°Ð½ÑÐºÐ¾Ð´Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ â€” Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð² Ð¾Ñ€Ð¸Ð³Ð¸Ð½Ð°Ð»ÑŒÐ½Ð¾Ð¼ ÐºÐ°Ñ‡ÐµÑÑ‚Ð²Ðµ';
+	@override String get subtitleUnavailableFallback => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð²Ñ‹Ð±Ñ€Ð°Ð½Ð½Ñ‹Ðµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ â€” Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð¿Ñ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑÑ Ð±ÐµÐ· ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²';
+	@override String get pipButton => 'Ð ÐµÐ¶Ð¸Ð¼ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ° Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ»';
+	@override String get aspectRatioButton => 'Ð¡Ð¾Ð¾Ñ‚Ð½Ð¾ÑˆÐµÐ½Ð¸Ðµ ÑÑ‚Ð¾Ñ€Ð¾Ð½';
+	@override String get ambientLighting => 'Ð¤Ð¾Ð½Ð¾Ð²Ð°Ñ Ð¿Ð¾Ð´ÑÐ²ÐµÑ‚ÐºÐ°';
+	@override String get fullscreenButton => 'ÐŸÐ¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ñ‹Ð¹ Ñ€ÐµÐ¶Ð¸Ð¼';
+	@override String get exitFullscreenButton => 'Ð’Ñ‹Ð¹Ñ‚Ð¸ Ð¸Ð· Ð¿Ð¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ð¾Ð³Ð¾ Ñ€ÐµÐ¶Ð¸Ð¼Ð°';
+	@override String get alwaysOnTopButton => 'Ð’ÑÐµÐ³Ð´Ð° Ð¿Ð¾Ð²ÐµÑ€Ñ…';
+	@override String get rotationLockButton => 'Ð‘Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²ÐºÐ° Ð¿Ð¾Ð²Ð¾Ñ€Ð¾Ñ‚Ð°';
+	@override String get lockScreen => 'Ð—Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ ÑÐºÑ€Ð°Ð½';
+	@override String get screenLockButton => 'Ð‘Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²ÐºÐ° ÑÐºÑ€Ð°Ð½Ð°';
+	@override String get timelineSlider => 'Ð’Ñ€ÐµÐ¼ÐµÐ½Ð½Ð°Ñ ÑˆÐºÐ°Ð»Ð°';
+	@override String get volumeSlider => 'Ð£Ñ€Ð¾Ð²ÐµÐ½ÑŒ Ð³Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚Ð¸';
+	@override String endsAt({required Object time}) => 'Ð—Ð°ÐºÐ¾Ð½Ñ‡Ð¸Ñ‚ÑÑ Ð² ${time}';
+	@override String get pipActive => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑÑ Ð² Ñ€ÐµÐ¶Ð¸Ð¼Ðµ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ° Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ»';
+	@override String get pipFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ Ñ€ÐµÐ¶Ð¸Ð¼ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ° Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ»';
+	@override String get screenshotSaved => 'Ð¡Ð½Ð¸Ð¼Ð¾Ðº ÑÐºÑ€Ð°Ð½Ð° ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½';
+	@override String get screenshotFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ´ÐµÐ»Ð°Ñ‚ÑŒ ÑÐ½Ð¸Ð¼Ð¾Ðº ÑÐºÑ€Ð°Ð½Ð°';
+	@override String zoomPercent({required Object percent}) => 'ÐœÐ°ÑÑˆÑ‚Ð°Ð± ${percent}%';
+	@override String volumePercent({required Object percent}) => 'Ð“Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚ÑŒ ${percent}%';
 	@override late final _Translations$videoControls$pipErrors$ru pipErrors = _Translations$videoControls$pipErrors$ru._(_root);
-	@override String get chapters => 'Главы';
-	@override String get noChaptersAvailable => 'Главы недоступны';
-	@override String get queue => 'Очередь';
-	@override String get noQueueItems => 'В очереди нет элементов';
-	@override String get noAudioDevicesAvailable => 'Нет доступных аудиоустройств';
-	@override String get searchSubtitles => 'Поиск субтитров';
-	@override String get language => 'Язык';
-	@override String get noSubtitlesFound => 'Субтитры не найдены';
-	@override String get subtitleDownloaded => 'Субтитры загружены';
-	@override String get subtitleDownloadedNotApplied => 'Субтитры загружены, но их не удалось выбрать';
-	@override String get subtitleDownloadFailed => 'Не удалось загрузить субтитры';
-	@override String get subtitleDownloadTimedOut => 'Субтитры не появились вовремя. Возможно, загрузка не удалась';
-	@override String get searchLanguages => 'Поиск языков...';
-	@override String get skipIntro => 'Пропустить заставку';
-	@override String get skipCredits => 'Пропустить титры';
-	@override String get nextEpisode => 'Следующий эпизод';
-	@override String subtitleTrack({required Object n}) => 'Дорожка ${n}';
-	@override String subtitleFile({required Object name}) => 'Субтитры ${name}';
-	@override String forcedTrack({required Object label}) => '${label} (принудительная)';
-	@override String get osdSubtitlesOff => 'Субтитры: выкл.';
-	@override String osdSubtitles({required Object track}) => 'Субтитры: ${track}';
-	@override String osdAudio({required Object track}) => 'Аудио: ${track}';
+	@override String get chapters => 'Ð“Ð»Ð°Ð²Ñ‹';
+	@override String get noChaptersAvailable => 'Ð“Ð»Ð°Ð²Ñ‹ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹';
+	@override String get queue => 'ÐžÑ‡ÐµÑ€ÐµÐ´ÑŒ';
+	@override String get noQueueItems => 'Ð’ Ð¾Ñ‡ÐµÑ€ÐµÐ´Ð¸ Ð½ÐµÑ‚ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð¾Ð²';
+	@override String get noAudioDevicesAvailable => 'ÐÐµÑ‚ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹Ñ… Ð°ÑƒÐ´Ð¸Ð¾ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²';
+	@override String get searchSubtitles => 'ÐŸÐ¾Ð¸ÑÐº ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²';
+	@override String get language => 'Ð¯Ð·Ñ‹Ðº';
+	@override String get noSubtitlesFound => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹';
+	@override String get subtitleDownloaded => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð·Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½Ñ‹';
+	@override String get subtitleDownloadedNotApplied => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð·Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½Ñ‹, Ð½Ð¾ Ð¸Ñ… Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ';
+	@override String get subtitleDownloadFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹';
+	@override String get subtitleDownloadTimedOut => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð½Ðµ Ð¿Ð¾ÑÐ²Ð¸Ð»Ð¸ÑÑŒ Ð²Ð¾Ð²Ñ€ÐµÐ¼Ñ. Ð’Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾, Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ð½Ðµ ÑƒÐ´Ð°Ð»Ð°ÑÑŒ';
+	@override String get searchLanguages => 'ÐŸÐ¾Ð¸ÑÐº ÑÐ·Ñ‹ÐºÐ¾Ð²...';
+	@override String get skipIntro => 'ÐŸÑ€Ð¾Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ Ð·Ð°ÑÑ‚Ð°Ð²ÐºÑƒ';
+	@override String get skipCredits => 'ÐŸÑ€Ð¾Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ Ñ‚Ð¸Ñ‚Ñ€Ñ‹';
+	@override String get nextEpisode => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð¸Ð¹ ÑÐ¿Ð¸Ð·Ð¾Ð´';
+	@override String subtitleTrack({required Object n}) => 'Ð”Ð¾Ñ€Ð¾Ð¶ÐºÐ° ${n}';
+	@override String subtitleFile({required Object name}) => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ ${name}';
+	@override String forcedTrack({required Object label}) => '${label} (Ð¿Ñ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð°Ñ)';
+	@override String get osdSubtitlesOff => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹: Ð²Ñ‹ÐºÐ».';
+	@override String osdSubtitles({required Object track}) => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹: ${track}';
+	@override String osdAudio({required Object track}) => 'ÐÑƒÐ´Ð¸Ð¾: ${track}';
 }
 
 // Path: messages
@@ -1034,78 +1034,78 @@ class _Translations$messages$ru extends Translations$messages$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get markedAsWatched => 'Отмечено как просмотренное';
-	@override String get markedAsUnwatched => 'Отмечено как непросмотренное';
-	@override String get markedAsWatchedOffline => 'Отмечено как просмотренное (синхронизируется при подключении)';
-	@override String get markedAsUnwatchedOffline => 'Отмечено как непросмотренное (синхронизируется при подключении)';
-	@override String autoRemovedWatchedDownload({required Object title}) => 'Автоудалено: ${title}';
+	@override String get markedAsWatched => 'ÐžÑ‚Ð¼ÐµÑ‡ÐµÐ½Ð¾ ÐºÐ°Ðº Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ðµ';
+	@override String get markedAsUnwatched => 'ÐžÑ‚Ð¼ÐµÑ‡ÐµÐ½Ð¾ ÐºÐ°Ðº Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ðµ';
+	@override String get markedAsWatchedOffline => 'ÐžÑ‚Ð¼ÐµÑ‡ÐµÐ½Ð¾ ÐºÐ°Ðº Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ðµ (ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð¸Ñ€ÑƒÐµÑ‚ÑÑ Ð¿Ñ€Ð¸ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ð¸)';
+	@override String get markedAsUnwatchedOffline => 'ÐžÑ‚Ð¼ÐµÑ‡ÐµÐ½Ð¾ ÐºÐ°Ðº Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ðµ (ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð¸Ñ€ÑƒÐµÑ‚ÑÑ Ð¿Ñ€Ð¸ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ð¸)';
+	@override String autoRemovedWatchedDownload({required Object title}) => 'ÐÐ²Ñ‚Ð¾ÑƒÐ´Ð°Ð»ÐµÐ½Ð¾: ${title}';
 	@override String autoRemovedWatchedDownloads({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n,
-		one: 'Автоматически удалена ${n} просмотренная загрузка',
-		few: 'Автоматически удалены ${n} просмотренные загрузки',
-		many: 'Автоматически удалено ${n} просмотренных загрузок',
-		other: 'Автоматически удалено ${n} просмотренной загрузки',
+		one: 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ ÑƒÐ´Ð°Ð»ÐµÐ½Ð° ${n} Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð°Ñ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ°',
+		few: 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹ ${n} Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸',
+		many: 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ ÑƒÐ´Ð°Ð»ÐµÐ½Ð¾ ${n} Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ… Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¾Ðº',
+		other: 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ ÑƒÐ´Ð°Ð»ÐµÐ½Ð¾ ${n} Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ð¹ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸',
 	);
-	@override String get removedFromContinueWatching => 'Удалено из «Продолжить просмотр»';
-	@override String errorLoading({required Object error}) => 'Ошибка: ${error}';
-	@override String get searchPartialResults => 'Поиск по некоторым медиасерверам не удался. Показываем доступные результаты.';
-	@override String get streamInterrupted => 'Поток прервался. Нажмите «Воспроизвести» или перемотайте, чтобы повторить попытку.';
-	@override String get liveStreamInterrupted => 'Прямая трансляция прервалась. Нажмите «Воспроизвести», чтобы повторить попытку.';
-	@override String get fileInfoNotAvailable => 'Информация о файле недоступна';
-	@override String get playbackAuthenticationRequired => 'Чтобы воспроизвести этот материал, снова войдите на медиасервер.';
-	@override String get playbackServerUnavailable => 'Медиасервер недоступен. Попробуйте позже.';
-	@override String get playbackDataInvalid => 'Сервер вернул некорректные сведения для воспроизведения.';
-	@override String get playbackCancelled => 'Воспроизведение отменено.';
-	@override String get playbackFailed => 'Не удалось начать воспроизведение.';
-	@override String playbackFailedDetail({required Object error}) => 'Не удалось начать воспроизведение: ${error}';
-	@override String get audioOutputFailed => 'Аудиовыход перестал отвечать. Проверьте аудиоподключение телевизора или ресивера; если в других приложениях тоже нет звука, перезагрузите устройство.';
-	@override String get mediaUnavailable => 'Этот контент больше недоступен.';
-	@override String errorLoadingFileInfo({required Object error}) => 'Ошибка загрузки информации о файле: ${error}';
-	@override String get errorLoadingSeries => 'Ошибка загрузки сериала';
-	@override String get musicNotSupported => 'Воспроизведение музыки пока не поддерживается';
-	@override String get noDescriptionAvailable => 'Описание недоступно';
-	@override String get noProfilesAvailable => 'Профили недоступны';
-	@override String get contactAdminForProfiles => 'Обратитесь к администратору сервера для добавления профилей';
-	@override String get unableToDetermineLibrarySection => 'Не удаётся определить раздел библиотеки для этого элемента';
-	@override String get logsCleared => 'Логи очищены';
-	@override String get logsCopied => 'Логи скопированы в буфер обмена';
-	@override String get noLogsAvailable => 'Логи отсутствуют';
-	@override String libraryScanning({required Object title}) => 'Сканирование "${title}"...';
-	@override String libraryScanStarted({required Object title}) => 'Сканирование библиотеки начато для "${title}"';
-	@override String libraryScanFailed({required Object error}) => 'Не удалось отсканировать библиотеку: ${error}';
-	@override String metadataRefreshing({required Object title}) => 'Обновление метаданных "${title}"...';
-	@override String metadataRefreshStarted({required Object title}) => 'Обновление метаданных начато для "${title}"';
-	@override String metadataRefreshFailed({required Object error}) => 'Не удалось обновить метаданные: ${error}';
-	@override String get logoutConfirm => 'Вы уверены, что хотите выйти?';
-	@override String get noSeasonsFound => 'Сезоны не найдены';
-	@override String get seasonsLoadFailed => 'Не удалось загрузить сезоны';
-	@override String get noEpisodesFound => 'Эпизоды в первом сезоне не найдены';
-	@override String get noEpisodesFoundGeneral => 'Эпизоды не найдены';
-	@override String get episodesLoadFailed => 'Не удалось загрузить эпизоды';
-	@override String get noResultsFound => 'Результаты не найдены';
-	@override String sleepTimerSet({required Object label}) => 'Таймер сна установлен на ${label}';
-	@override String get noItemsAvailable => 'Нет доступных элементов';
-	@override String get failedToCreatePlayQueueNoItems => 'Не удалось создать очередь воспроизведения — нет элементов';
-	@override String failedPlayback({required Object action, required Object error}) => 'Не удалось ${action}: ${error}';
-	@override String get switchingToCompatiblePlayer => 'Переключение на совместимый плеер...';
-	@override String get serverLimitTitle => 'Ошибка воспроизведения';
-	@override String get serverLimitBody => 'Ошибка сервера (HTTP 500). Лимит пропускной способности/транскодирования, вероятно, отклонил сессию. Попросите владельца изменить настройки.';
-	@override String get mediaUnreadableTitle => 'Файл недоступен';
-	@override String get mediaUnreadableBody => 'Сервер нашёл этот элемент, но не смог прочитать его файл (HTTP 404). Вероятно, файл был перемещён, удалён или его хранилище недоступно. Попросите владельца сервера проверить файл и пересканировать библиотеку.';
-	@override String get serverBusyTitle => 'Поток недоступен';
-	@override String get serverBusyBody => 'Сервер продолжает отклонять запросы на потоковую передачу этого файла (HTTP 503). Возможно, он перезапускается, перегружен или хранилище с файлом недоступно. Повторите попытку через некоторое время. Если это продолжает происходить, попросите владельца сервера проверить сервер и хранилище с файлом.';
-	@override String get playbackNotAllowedTitle => 'Воспроизведение запрещено';
-	@override String get playbackNotAllowedBody => 'Сервер отказал в потоковой передаче этого элемента (HTTP 403). Возможно, у вашей учётной записи нет разрешения на его воспроизведение или сервер разрешает воспроизведение только в своей локальной сети.';
-	@override String get logsUploaded => 'Логи загружены';
-	@override String get logsUploadFailed => 'Не удалось загрузить логи';
-	@override String get logId => 'ID лога';
-	@override String get burnedSubtitlesUseMenu => 'Субтитры встроены в этот поток. Изменить их можно в меню субтитров.';
-	@override String get noVideoUrl => 'URL видео недоступен';
-	@override String get playbackNoMediaSources => 'Сервер не вернул пригодных для воспроизведения медиаисточников';
-	@override String get playbackDataNotPrepared => 'Воспроизведение началось до того, как данные были готовы';
-	@override String get streamSelectionUnavailable => 'Выбор потоков недоступен для этого источника';
-	@override String get streamSelectionFailed => 'Не удалось применить выбранные потоки';
-	@override String get trackSelectionNotRemembered => 'Этот выбор дорожки действует только для текущего воспроизведения.';
-	@override String get serverUnavailableForProfile => 'Для активного профиля нет доступных серверов';
+	@override String get removedFromContinueWatching => 'Ð£Ð´Ð°Ð»ÐµÐ½Ð¾ Ð¸Ð· Â«ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Â»';
+	@override String errorLoading({required Object error}) => 'ÐžÑˆÐ¸Ð±ÐºÐ°: ${error}';
+	@override String get searchPartialResults => 'ÐŸÐ¾Ð¸ÑÐº Ð¿Ð¾ Ð½ÐµÐºÐ¾Ñ‚Ð¾Ñ€Ñ‹Ð¼ Ð¼ÐµÐ´Ð¸Ð°ÑÐµÑ€Ð²ÐµÑ€Ð°Ð¼ Ð½Ðµ ÑƒÐ´Ð°Ð»ÑÑ. ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°ÐµÐ¼ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹Ðµ Ñ€ÐµÐ·ÑƒÐ»ÑŒÑ‚Ð°Ñ‚Ñ‹.';
+	@override String get streamInterrupted => 'ÐŸÐ¾Ñ‚Ð¾Ðº Ð¿Ñ€ÐµÑ€Ð²Ð°Ð»ÑÑ. ÐÐ°Ð¶Ð¼Ð¸Ñ‚Ðµ Â«Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸Â» Ð¸Ð»Ð¸ Ð¿ÐµÑ€ÐµÐ¼Ð¾Ñ‚Ð°Ð¹Ñ‚Ðµ, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ.';
+	@override String get liveStreamInterrupted => 'ÐŸÑ€ÑÐ¼Ð°Ñ Ñ‚Ñ€Ð°Ð½ÑÐ»ÑÑ†Ð¸Ñ Ð¿Ñ€ÐµÑ€Ð²Ð°Ð»Ð°ÑÑŒ. ÐÐ°Ð¶Ð¼Ð¸Ñ‚Ðµ Â«Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸Â», Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ.';
+	@override String get fileInfoNotAvailable => 'Ð˜Ð½Ñ„Ð¾Ñ€Ð¼Ð°Ñ†Ð¸Ñ Ð¾ Ñ„Ð°Ð¹Ð»Ðµ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð°';
+	@override String get playbackAuthenticationRequired => 'Ð§Ñ‚Ð¾Ð±Ñ‹ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸ ÑÑ‚Ð¾Ñ‚ Ð¼Ð°Ñ‚ÐµÑ€Ð¸Ð°Ð», ÑÐ½Ð¾Ð²Ð° Ð²Ð¾Ð¹Ð´Ð¸Ñ‚Ðµ Ð½Ð° Ð¼ÐµÐ´Ð¸Ð°ÑÐµÑ€Ð²ÐµÑ€.';
+	@override String get playbackServerUnavailable => 'ÐœÐµÐ´Ð¸Ð°ÑÐµÑ€Ð²ÐµÑ€ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ Ð¿Ð¾Ð·Ð¶Ðµ.';
+	@override String get playbackDataInvalid => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð²ÐµÑ€Ð½ÑƒÐ» Ð½ÐµÐºÐ¾Ñ€Ñ€ÐµÐºÑ‚Ð½Ñ‹Ðµ ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ Ð´Ð»Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ.';
+	@override String get playbackCancelled => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð¾Ñ‚Ð¼ÐµÐ½ÐµÐ½Ð¾.';
+	@override String get playbackFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð½Ð°Ñ‡Ð°Ñ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ.';
+	@override String playbackFailedDetail({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð½Ð°Ñ‡Ð°Ñ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ: ${error}';
+	@override String get audioOutputFailed => 'ÐÑƒÐ´Ð¸Ð¾Ð²Ñ‹Ñ…Ð¾Ð´ Ð¿ÐµÑ€ÐµÑÑ‚Ð°Ð» Ð¾Ñ‚Ð²ÐµÑ‡Ð°Ñ‚ÑŒ. ÐŸÑ€Ð¾Ð²ÐµÑ€ÑŒÑ‚Ðµ Ð°ÑƒÐ´Ð¸Ð¾Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ñ‚ÐµÐ»ÐµÐ²Ð¸Ð·Ð¾Ñ€Ð° Ð¸Ð»Ð¸ Ñ€ÐµÑÐ¸Ð²ÐµÑ€Ð°; ÐµÑÐ»Ð¸ Ð² Ð´Ñ€ÑƒÐ³Ð¸Ñ… Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸ÑÑ… Ñ‚Ð¾Ð¶Ðµ Ð½ÐµÑ‚ Ð·Ð²ÑƒÐºÐ°, Ð¿ÐµÑ€ÐµÐ·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚Ðµ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð¾.';
+	@override String get mediaUnavailable => 'Ð­Ñ‚Ð¾Ñ‚ ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚ Ð±Ð¾Ð»ÑŒÑˆÐµ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½.';
+	@override String errorLoadingFileInfo({required Object error}) => 'ÐžÑˆÐ¸Ð±ÐºÐ° Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¸Ð½Ñ„Ð¾Ñ€Ð¼Ð°Ñ†Ð¸Ð¸ Ð¾ Ñ„Ð°Ð¹Ð»Ðµ: ${error}';
+	@override String get errorLoadingSeries => 'ÐžÑˆÐ¸Ð±ÐºÐ° Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ ÑÐµÑ€Ð¸Ð°Ð»Ð°';
+	@override String get musicNotSupported => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð¼ÑƒÐ·Ñ‹ÐºÐ¸ Ð¿Ð¾ÐºÐ° Ð½Ðµ Ð¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÑ‚ÑÑ';
+	@override String get noDescriptionAvailable => 'ÐžÐ¿Ð¸ÑÐ°Ð½Ð¸Ðµ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾';
+	@override String get noProfilesAvailable => 'ÐŸÑ€Ð¾Ñ„Ð¸Ð»Ð¸ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹';
+	@override String get contactAdminForProfiles => 'ÐžÐ±Ñ€Ð°Ñ‚Ð¸Ñ‚ÐµÑÑŒ Ðº Ð°Ð´Ð¼Ð¸Ð½Ð¸ÑÑ‚Ñ€Ð°Ñ‚Ð¾Ñ€Ñƒ ÑÐµÑ€Ð²ÐµÑ€Ð° Ð´Ð»Ñ Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¸Ñ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÐµÐ¹';
+	@override String get unableToDetermineLibrarySection => 'ÐÐµ ÑƒÐ´Ð°Ñ‘Ñ‚ÑÑ Ð¾Ð¿Ñ€ÐµÐ´ÐµÐ»Ð¸Ñ‚ÑŒ Ñ€Ð°Ð·Ð´ÐµÐ» Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ Ð´Ð»Ñ ÑÑ‚Ð¾Ð³Ð¾ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð°';
+	@override String get logsCleared => 'Ð›Ð¾Ð³Ð¸ Ð¾Ñ‡Ð¸Ñ‰ÐµÐ½Ñ‹';
+	@override String get logsCopied => 'Ð›Ð¾Ð³Ð¸ ÑÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½Ñ‹ Ð² Ð±ÑƒÑ„ÐµÑ€ Ð¾Ð±Ð¼ÐµÐ½Ð°';
+	@override String get noLogsAvailable => 'Ð›Ð¾Ð³Ð¸ Ð¾Ñ‚ÑÑƒÑ‚ÑÑ‚Ð²ÑƒÑŽÑ‚';
+	@override String libraryScanning({required Object title}) => 'Ð¡ÐºÐ°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ "${title}"...';
+	@override String libraryScanStarted({required Object title}) => 'Ð¡ÐºÐ°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ Ð½Ð°Ñ‡Ð°Ñ‚Ð¾ Ð´Ð»Ñ "${title}"';
+	@override String libraryScanFailed({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‚ÑÐºÐ°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÑƒ: ${error}';
+	@override String metadataRefreshing({required Object title}) => 'ÐžÐ±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ðµ Ð¼ÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ñ… "${title}"...';
+	@override String metadataRefreshStarted({required Object title}) => 'ÐžÐ±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ðµ Ð¼ÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ñ… Ð½Ð°Ñ‡Ð°Ñ‚Ð¾ Ð´Ð»Ñ "${title}"';
+	@override String metadataRefreshFailed({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¼ÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ðµ: ${error}';
+	@override String get logoutConfirm => 'Ð’Ñ‹ ÑƒÐ²ÐµÑ€ÐµÐ½Ñ‹, Ñ‡Ñ‚Ð¾ Ñ…Ð¾Ñ‚Ð¸Ñ‚Ðµ Ð²Ñ‹Ð¹Ñ‚Ð¸?';
+	@override String get noSeasonsFound => 'Ð¡ÐµÐ·Ð¾Ð½Ñ‹ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹';
+	@override String get seasonsLoadFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ ÑÐµÐ·Ð¾Ð½Ñ‹';
+	@override String get noEpisodesFound => 'Ð­Ð¿Ð¸Ð·Ð¾Ð´Ñ‹ Ð² Ð¿ÐµÑ€Ð²Ð¾Ð¼ ÑÐµÐ·Ð¾Ð½Ðµ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹';
+	@override String get noEpisodesFoundGeneral => 'Ð­Ð¿Ð¸Ð·Ð¾Ð´Ñ‹ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹';
+	@override String get episodesLoadFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹';
+	@override String get noResultsFound => 'Ð ÐµÐ·ÑƒÐ»ÑŒÑ‚Ð°Ñ‚Ñ‹ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹';
+	@override String sleepTimerSet({required Object label}) => 'Ð¢Ð°Ð¹Ð¼ÐµÑ€ ÑÐ½Ð° ÑƒÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½ Ð½Ð° ${label}';
+	@override String get noItemsAvailable => 'ÐÐµÑ‚ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹Ñ… ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð¾Ð²';
+	@override String get failedToCreatePlayQueueNoItems => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ¾Ð·Ð´Ð°Ñ‚ÑŒ Ð¾Ñ‡ÐµÑ€ÐµÐ´ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ â€” Ð½ÐµÑ‚ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð¾Ð²';
+	@override String failedPlayback({required Object action, required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ${action}: ${error}';
+	@override String get switchingToCompatiblePlayer => 'ÐŸÐµÑ€ÐµÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð½Ð° ÑÐ¾Ð²Ð¼ÐµÑÑ‚Ð¸Ð¼Ñ‹Ð¹ Ð¿Ð»ÐµÐµÑ€...';
+	@override String get serverLimitTitle => 'ÐžÑˆÐ¸Ð±ÐºÐ° Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ';
+	@override String get serverLimitBody => 'ÐžÑˆÐ¸Ð±ÐºÐ° ÑÐµÑ€Ð²ÐµÑ€Ð° (HTTP 500). Ð›Ð¸Ð¼Ð¸Ñ‚ Ð¿Ñ€Ð¾Ð¿ÑƒÑÐºÐ½Ð¾Ð¹ ÑÐ¿Ð¾ÑÐ¾Ð±Ð½Ð¾ÑÑ‚Ð¸/Ñ‚Ñ€Ð°Ð½ÑÐºÐ¾Ð´Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ñ, Ð²ÐµÑ€Ð¾ÑÑ‚Ð½Ð¾, Ð¾Ñ‚ÐºÐ»Ð¾Ð½Ð¸Ð» ÑÐµÑÑÐ¸ÑŽ. ÐŸÐ¾Ð¿Ñ€Ð¾ÑÐ¸Ñ‚Ðµ Ð²Ð»Ð°Ð´ÐµÐ»ÑŒÑ†Ð° Ð¸Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸.';
+	@override String get mediaUnreadableTitle => 'Ð¤Ð°Ð¹Ð» Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½';
+	@override String get mediaUnreadableBody => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð½Ð°ÑˆÑ‘Ð» ÑÑ‚Ð¾Ñ‚ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚, Ð½Ð¾ Ð½Ðµ ÑÐ¼Ð¾Ð³ Ð¿Ñ€Ð¾Ñ‡Ð¸Ñ‚Ð°Ñ‚ÑŒ ÐµÐ³Ð¾ Ñ„Ð°Ð¹Ð» (HTTP 404). Ð’ÐµÑ€Ð¾ÑÑ‚Ð½Ð¾, Ñ„Ð°Ð¹Ð» Ð±Ñ‹Ð» Ð¿ÐµÑ€ÐµÐ¼ÐµÑ‰Ñ‘Ð½, ÑƒÐ´Ð°Ð»Ñ‘Ð½ Ð¸Ð»Ð¸ ÐµÐ³Ð¾ Ñ…Ñ€Ð°Ð½Ð¸Ð»Ð¸Ñ‰Ðµ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾. ÐŸÐ¾Ð¿Ñ€Ð¾ÑÐ¸Ñ‚Ðµ Ð²Ð»Ð°Ð´ÐµÐ»ÑŒÑ†Ð° ÑÐµÑ€Ð²ÐµÑ€Ð° Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ Ñ„Ð°Ð¹Ð» Ð¸ Ð¿ÐµÑ€ÐµÑÐºÐ°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÑƒ.';
+	@override String get serverBusyTitle => 'ÐŸÐ¾Ñ‚Ð¾Ðº Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½';
+	@override String get serverBusyBody => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð¿Ñ€Ð¾Ð´Ð¾Ð»Ð¶Ð°ÐµÑ‚ Ð¾Ñ‚ÐºÐ»Ð¾Ð½ÑÑ‚ÑŒ Ð·Ð°Ð¿Ñ€Ð¾ÑÑ‹ Ð½Ð° Ð¿Ð¾Ñ‚Ð¾ÐºÐ¾Ð²ÑƒÑŽ Ð¿ÐµÑ€ÐµÐ´Ð°Ñ‡Ñƒ ÑÑ‚Ð¾Ð³Ð¾ Ñ„Ð°Ð¹Ð»Ð° (HTTP 503). Ð’Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾, Ð¾Ð½ Ð¿ÐµÑ€ÐµÐ·Ð°Ð¿ÑƒÑÐºÐ°ÐµÑ‚ÑÑ, Ð¿ÐµÑ€ÐµÐ³Ñ€ÑƒÐ¶ÐµÐ½ Ð¸Ð»Ð¸ Ñ…Ñ€Ð°Ð½Ð¸Ð»Ð¸Ñ‰Ðµ Ñ Ñ„Ð°Ð¹Ð»Ð¾Ð¼ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾. ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ Ñ‡ÐµÑ€ÐµÐ· Ð½ÐµÐºÐ¾Ñ‚Ð¾Ñ€Ð¾Ðµ Ð²Ñ€ÐµÐ¼Ñ. Ð•ÑÐ»Ð¸ ÑÑ‚Ð¾ Ð¿Ñ€Ð¾Ð´Ð¾Ð»Ð¶Ð°ÐµÑ‚ Ð¿Ñ€Ð¾Ð¸ÑÑ…Ð¾Ð´Ð¸Ñ‚ÑŒ, Ð¿Ð¾Ð¿Ñ€Ð¾ÑÐ¸Ñ‚Ðµ Ð²Ð»Ð°Ð´ÐµÐ»ÑŒÑ†Ð° ÑÐµÑ€Ð²ÐµÑ€Ð° Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ ÑÐµÑ€Ð²ÐµÑ€ Ð¸ Ñ…Ñ€Ð°Ð½Ð¸Ð»Ð¸Ñ‰Ðµ Ñ Ñ„Ð°Ð¹Ð»Ð¾Ð¼.';
+	@override String get playbackNotAllowedTitle => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð·Ð°Ð¿Ñ€ÐµÑ‰ÐµÐ½Ð¾';
+	@override String get playbackNotAllowedBody => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð¾Ñ‚ÐºÐ°Ð·Ð°Ð» Ð² Ð¿Ð¾Ñ‚Ð¾ÐºÐ¾Ð²Ð¾Ð¹ Ð¿ÐµÑ€ÐµÐ´Ð°Ñ‡Ðµ ÑÑ‚Ð¾Ð³Ð¾ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð° (HTTP 403). Ð’Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾, Ñƒ Ð²Ð°ÑˆÐµÐ¹ ÑƒÑ‡Ñ‘Ñ‚Ð½Ð¾Ð¹ Ð·Ð°Ð¿Ð¸ÑÐ¸ Ð½ÐµÑ‚ Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ñ Ð½Ð° ÐµÐ³Ð¾ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð¸Ð»Ð¸ ÑÐµÑ€Ð²ÐµÑ€ Ñ€Ð°Ð·Ñ€ÐµÑˆÐ°ÐµÑ‚ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð² ÑÐ²Ð¾ÐµÐ¹ Ð»Ð¾ÐºÐ°Ð»ÑŒÐ½Ð¾Ð¹ ÑÐµÑ‚Ð¸.';
+	@override String get logsUploaded => 'Ð›Ð¾Ð³Ð¸ Ð·Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½Ñ‹';
+	@override String get logsUploadFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð»Ð¾Ð³Ð¸';
+	@override String get logId => 'ID Ð»Ð¾Ð³Ð°';
+	@override String get burnedSubtitlesUseMenu => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð²ÑÑ‚Ñ€Ð¾ÐµÐ½Ñ‹ Ð² ÑÑ‚Ð¾Ñ‚ Ð¿Ð¾Ñ‚Ð¾Ðº. Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð¸Ñ… Ð¼Ð¾Ð¶Ð½Ð¾ Ð² Ð¼ÐµÐ½ÑŽ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð².';
+	@override String get noVideoUrl => 'URL Ð²Ð¸Ð´ÐµÐ¾ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½';
+	@override String get playbackNoMediaSources => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð½Ðµ Ð²ÐµÑ€Ð½ÑƒÐ» Ð¿Ñ€Ð¸Ð³Ð¾Ð´Ð½Ñ‹Ñ… Ð´Ð»Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ Ð¼ÐµÐ´Ð¸Ð°Ð¸ÑÑ‚Ð¾Ñ‡Ð½Ð¸ÐºÐ¾Ð²';
+	@override String get playbackDataNotPrepared => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð½Ð°Ñ‡Ð°Ð»Ð¾ÑÑŒ Ð´Ð¾ Ñ‚Ð¾Ð³Ð¾, ÐºÐ°Ðº Ð´Ð°Ð½Ð½Ñ‹Ðµ Ð±Ñ‹Ð»Ð¸ Ð³Ð¾Ñ‚Ð¾Ð²Ñ‹';
+	@override String get streamSelectionUnavailable => 'Ð’Ñ‹Ð±Ð¾Ñ€ Ð¿Ð¾Ñ‚Ð¾ÐºÐ¾Ð² Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½ Ð´Ð»Ñ ÑÑ‚Ð¾Ð³Ð¾ Ð¸ÑÑ‚Ð¾Ñ‡Ð½Ð¸ÐºÐ°';
+	@override String get streamSelectionFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¸Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð²Ñ‹Ð±Ñ€Ð°Ð½Ð½Ñ‹Ðµ Ð¿Ð¾Ñ‚Ð¾ÐºÐ¸';
+	@override String get trackSelectionNotRemembered => 'Ð­Ñ‚Ð¾Ñ‚ Ð²Ñ‹Ð±Ð¾Ñ€ Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ¸ Ð´ÐµÐ¹ÑÑ‚Ð²ÑƒÐµÑ‚ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð´Ð»Ñ Ñ‚ÐµÐºÑƒÑ‰ÐµÐ³Ð¾ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ.';
+	@override String get serverUnavailableForProfile => 'Ð”Ð»Ñ Ð°ÐºÑ‚Ð¸Ð²Ð½Ð¾Ð³Ð¾ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ Ð½ÐµÑ‚ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹Ñ… ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð²';
 }
 
 // Path: subtitlingStyling
@@ -1115,31 +1115,31 @@ class _Translations$subtitlingStyling$ru extends Translations$subtitlingStyling$
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get text => 'Текст';
-	@override String get border => 'Обводка';
-	@override String get background => 'Фон';
-	@override String get fontSize => 'Размер шрифта';
-	@override String get textColor => 'Цвет текста';
-	@override String get borderSize => 'Размер обводки';
-	@override String get borderColor => 'Цвет обводки';
-	@override String get backgroundOpacity => 'Прозрачность фона';
-	@override String get backgroundColor => 'Цвет фона';
-	@override String get position => 'Позиция';
-	@override String get assOverride => 'Переопределение ASS';
-	@override String get overrideScale => 'Масштаб';
-	@override String get overrideForce => 'Принудительно';
-	@override String get overrideStrip => 'Удалить стили';
-	@override String get positionTop => 'Сверху';
-	@override String get positionBottom => 'Снизу';
-	@override String get useMargins => 'Использовать поля';
-	@override String get useMarginsDescription => 'Разрешить текстовым субтитрам размещаться в области за пределами видео. Стилизованные субтитры могут сохранять исходное положение.';
-	@override String get anchorToScreen => 'Привязка к экрану';
-	@override String get anchorToScreenDescription => 'Показывать текстовые субтитры в чёрных полосах под широкоформатным видео';
-	@override String get bold => 'Жирный';
-	@override String get italic => 'Курсив';
-	@override String get renderResolution => 'Разрешение отрисовки';
-	@override String get renderResolutionScreen => 'Разрешение экрана';
-	@override String get renderResolutionVideo => 'Разрешение видео';
+	@override String get text => 'Ð¢ÐµÐºÑÑ‚';
+	@override String get border => 'ÐžÐ±Ð²Ð¾Ð´ÐºÐ°';
+	@override String get background => 'Ð¤Ð¾Ð½';
+	@override String get fontSize => 'Ð Ð°Ð·Ð¼ÐµÑ€ ÑˆÑ€Ð¸Ñ„Ñ‚Ð°';
+	@override String get textColor => 'Ð¦Ð²ÐµÑ‚ Ñ‚ÐµÐºÑÑ‚Ð°';
+	@override String get borderSize => 'Ð Ð°Ð·Ð¼ÐµÑ€ Ð¾Ð±Ð²Ð¾Ð´ÐºÐ¸';
+	@override String get borderColor => 'Ð¦Ð²ÐµÑ‚ Ð¾Ð±Ð²Ð¾Ð´ÐºÐ¸';
+	@override String get backgroundOpacity => 'ÐŸÑ€Ð¾Ð·Ñ€Ð°Ñ‡Ð½Ð¾ÑÑ‚ÑŒ Ñ„Ð¾Ð½Ð°';
+	@override String get backgroundColor => 'Ð¦Ð²ÐµÑ‚ Ñ„Ð¾Ð½Ð°';
+	@override String get position => 'ÐŸÐ¾Ð·Ð¸Ñ†Ð¸Ñ';
+	@override String get assOverride => 'ÐŸÐµÑ€ÐµÐ¾Ð¿Ñ€ÐµÐ´ÐµÐ»ÐµÐ½Ð¸Ðµ ASS';
+	@override String get overrideScale => 'ÐœÐ°ÑÑˆÑ‚Ð°Ð±';
+	@override String get overrideForce => 'ÐŸÑ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾';
+	@override String get overrideStrip => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÑ‚Ð¸Ð»Ð¸';
+	@override String get positionTop => 'Ð¡Ð²ÐµÑ€Ñ…Ñƒ';
+	@override String get positionBottom => 'Ð¡Ð½Ð¸Ð·Ñƒ';
+	@override String get useMargins => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾Ð»Ñ';
+	@override String get useMarginsDescription => 'Ð Ð°Ð·Ñ€ÐµÑˆÐ¸Ñ‚ÑŒ Ñ‚ÐµÐºÑÑ‚Ð¾Ð²Ñ‹Ð¼ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð°Ð¼ Ñ€Ð°Ð·Ð¼ÐµÑ‰Ð°Ñ‚ÑŒÑÑ Ð² Ð¾Ð±Ð»Ð°ÑÑ‚Ð¸ Ð·Ð° Ð¿Ñ€ÐµÐ´ÐµÐ»Ð°Ð¼Ð¸ Ð²Ð¸Ð´ÐµÐ¾. Ð¡Ñ‚Ð¸Ð»Ð¸Ð·Ð¾Ð²Ð°Ð½Ð½Ñ‹Ðµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð¼Ð¾Ð³ÑƒÑ‚ ÑÐ¾Ñ…Ñ€Ð°Ð½ÑÑ‚ÑŒ Ð¸ÑÑ…Ð¾Ð´Ð½Ð¾Ðµ Ð¿Ð¾Ð»Ð¾Ð¶ÐµÐ½Ð¸Ðµ.';
+	@override String get anchorToScreen => 'ÐŸÑ€Ð¸Ð²ÑÐ·ÐºÐ° Ðº ÑÐºÑ€Ð°Ð½Ñƒ';
+	@override String get anchorToScreenDescription => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ñ‚ÐµÐºÑÑ‚Ð¾Ð²Ñ‹Ðµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð² Ñ‡Ñ‘Ñ€Ð½Ñ‹Ñ… Ð¿Ð¾Ð»Ð¾ÑÐ°Ñ… Ð¿Ð¾Ð´ ÑˆÐ¸Ñ€Ð¾ÐºÐ¾Ñ„Ð¾Ñ€Ð¼Ð°Ñ‚Ð½Ñ‹Ð¼ Ð²Ð¸Ð´ÐµÐ¾';
+	@override String get bold => 'Ð–Ð¸Ñ€Ð½Ñ‹Ð¹';
+	@override String get italic => 'ÐšÑƒÑ€ÑÐ¸Ð²';
+	@override String get renderResolution => 'Ð Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ðµ Ð¾Ñ‚Ñ€Ð¸ÑÐ¾Ð²ÐºÐ¸';
+	@override String get renderResolutionScreen => 'Ð Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ðµ ÑÐºÑ€Ð°Ð½Ð°';
+	@override String get renderResolutionVideo => 'Ð Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ðµ Ð²Ð¸Ð´ÐµÐ¾';
 }
 
 // Path: mpvConfig
@@ -1150,23 +1150,23 @@ class _Translations$mpvConfig$ru extends Translations$mpvConfig$en {
 
 	// Translations
 	@override String get title => 'mpv.conf';
-	@override String get description => 'Расширенные настройки видеоплеера';
-	@override String get presets => 'Пресеты';
-	@override String get noPresets => 'Нет сохранённых пресетов';
-	@override String get saveAsPreset => 'Сохранить как пресет...';
-	@override String get presetName => 'Название пресета';
-	@override String get presetNameHint => 'Введите название для пресета';
-	@override String get loadPreset => 'Загрузить';
-	@override String get deletePreset => 'Удалить';
-	@override String get presetSaved => 'Пресет сохранён';
-	@override String get presetLoaded => 'Пресет загружен';
-	@override String get presetDeleted => 'Пресет удалён';
-	@override String get confirmDeletePreset => 'Вы уверены, что хотите удалить этот пресет?';
+	@override String get description => 'Ð Ð°ÑÑˆÐ¸Ñ€ÐµÐ½Ð½Ñ‹Ðµ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ð²Ð¸Ð´ÐµÐ¾Ð¿Ð»ÐµÐµÑ€Ð°';
+	@override String get presets => 'ÐŸÑ€ÐµÑÐµÑ‚Ñ‹';
+	@override String get noPresets => 'ÐÐµÑ‚ ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ñ… Ð¿Ñ€ÐµÑÐµÑ‚Ð¾Ð²';
+	@override String get saveAsPreset => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ ÐºÐ°Ðº Ð¿Ñ€ÐµÑÐµÑ‚...';
+	@override String get presetName => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ Ð¿Ñ€ÐµÑÐµÑ‚Ð°';
+	@override String get presetNameHint => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ðµ Ð´Ð»Ñ Ð¿Ñ€ÐµÑÐµÑ‚Ð°';
+	@override String get loadPreset => 'Ð—Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ';
+	@override String get deletePreset => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ';
+	@override String get presetSaved => 'ÐŸÑ€ÐµÑÐµÑ‚ ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½';
+	@override String get presetLoaded => 'ÐŸÑ€ÐµÑÐµÑ‚ Ð·Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½';
+	@override String get presetDeleted => 'ÐŸÑ€ÐµÑÐµÑ‚ ÑƒÐ´Ð°Ð»Ñ‘Ð½';
+	@override String get confirmDeletePreset => 'Ð’Ñ‹ ÑƒÐ²ÐµÑ€ÐµÐ½Ñ‹, Ñ‡Ñ‚Ð¾ Ñ…Ð¾Ñ‚Ð¸Ñ‚Ðµ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÑ‚Ð¾Ñ‚ Ð¿Ñ€ÐµÑÐµÑ‚?';
 	@override String get configPlaceholder => 'gpu-api=vulkan\nhwdec=auto\n# comment';
 	@override String get lineHint => 'option=value';
-	@override String get addLine => 'Добавить строку';
-	@override String get removeLine => 'Удалить строку';
-	@override String get embeddedVoHint => 'vo, gpu-context и gpu-api игнорируются в Linux: встроенное видео всегда отображается через vo=libmpv на видеоплоскости, а gpu-next (нужный для compute-шейдеров вроде ArtCNN) не может работать во встроенном режиме.';
+	@override String get addLine => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ ÑÑ‚Ñ€Ð¾ÐºÑƒ';
+	@override String get removeLine => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÑ‚Ñ€Ð¾ÐºÑƒ';
+	@override String get embeddedVoHint => 'vo, gpu-context Ð¸ gpu-api Ð¸Ð³Ð½Ð¾Ñ€Ð¸Ñ€ÑƒÑŽÑ‚ÑÑ Ð² Linux: Ð²ÑÑ‚Ñ€Ð¾ÐµÐ½Ð½Ð¾Ðµ Ð²Ð¸Ð´ÐµÐ¾ Ð²ÑÐµÐ³Ð´Ð° Ð¾Ñ‚Ð¾Ð±Ñ€Ð°Ð¶Ð°ÐµÑ‚ÑÑ Ñ‡ÐµÑ€ÐµÐ· vo=libmpv Ð½Ð° Ð²Ð¸Ð´ÐµÐ¾Ð¿Ð»Ð¾ÑÐºÐ¾ÑÑ‚Ð¸, Ð° gpu-next (Ð½ÑƒÐ¶Ð½Ñ‹Ð¹ Ð´Ð»Ñ compute-ÑˆÐµÐ¹Ð´ÐµÑ€Ð¾Ð² Ð²Ñ€Ð¾Ð´Ðµ ArtCNN) Ð½Ðµ Ð¼Ð¾Ð¶ÐµÑ‚ Ñ€Ð°Ð±Ð¾Ñ‚Ð°Ñ‚ÑŒ Ð²Ð¾ Ð²ÑÑ‚Ñ€Ð¾ÐµÐ½Ð½Ð¾Ð¼ Ñ€ÐµÐ¶Ð¸Ð¼Ðµ.';
 }
 
 // Path: dialog
@@ -1176,7 +1176,7 @@ class _Translations$dialog$ru extends Translations$dialog$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get confirmAction => 'Подтвердить действие';
+	@override String get confirmAction => 'ÐŸÐ¾Ð´Ñ‚Ð²ÐµÑ€Ð´Ð¸Ñ‚ÑŒ Ð´ÐµÐ¹ÑÑ‚Ð²Ð¸Ðµ';
 }
 
 // Path: profiles
@@ -1186,71 +1186,71 @@ class _Translations$profiles$ru extends Translations$profiles$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get addPlezyProfile => 'Добавить профиль Plezy';
-	@override String get switchingProfile => 'Переключение профиля…';
-	@override String get deleteThisProfileTitle => 'Удалить этот профиль?';
-	@override String deleteThisProfileMessage({required Object displayName}) => 'Удалить ${displayName}. Подключения не изменятся.';
-	@override String get active => 'Активный';
-	@override String get manage => 'Управление';
-	@override String get delete => 'Удалить';
-	@override String get signOut => 'Выйти';
-	@override String get signOutPlexTitle => 'Выйти из Plex?';
-	@override String signOutPlexMessage({required Object displayName}) => 'Удалить ${displayName} и всех пользователей Plex Home? Вы сможете войти снова в любое время.';
-	@override String get signOutPlexDeleteDownloads => 'Также удалить загрузки';
-	@override String get signOutPlexDeleteDownloadsDescription => 'Иначе они останутся на этом устройстве и снова появятся, когда вы опять войдёте в эту учётную запись.';
-	@override String get signedOutPlex => 'Вы вышли из Plex.';
-	@override String get signOutFailed => 'Не удалось выйти.';
-	@override String get sectionTitle => 'Профили';
-	@override String get summarySingle => 'Добавляйте профили, чтобы сочетать управляемых пользователей и локальные профили';
-	@override String summaryMultipleWithActive({required Object count, required Object activeName}) => '${count} профилей · активный: ${activeName}';
-	@override String summaryMultiple({required Object count}) => '${count} профилей';
-	@override String get removeConnectionTitle => 'Удалить соединение?';
-	@override String removeConnectionMessage({required Object displayName, required Object connectionLabel}) => 'Удалить доступ ${displayName} к ${connectionLabel}. У других профилей он останется.';
-	@override String get deleteProfileTitle => 'Удалить профиль?';
-	@override String deleteProfileMessage({required Object displayName}) => 'Удалить ${displayName} и его подключения. Серверы останутся доступны.';
-	@override String get profileNameLabel => 'Имя профиля';
-	@override String get pinProtectionLabel => 'Защита PIN-кодом';
-	@override String get pinManagedByPlex => 'PIN управляется Plex. Редактируйте на plex.tv.';
-	@override String get noPinSetEditOnPlex => 'PIN не установлен. Чтобы требовать его, отредактируйте пользователя Home на plex.tv.';
-	@override String get setPin => 'Установить PIN';
-	@override String get setPinTitle => 'Установить PIN';
-	@override String get confirmPinTitle => 'Подтвердить PIN';
-	@override String get pinSet => 'PIN установлен';
-	@override String get changePin => 'Изменить';
-	@override String get removePin => 'Удалить';
-	@override String get connectionsLabel => 'Соединения';
-	@override String get add => 'Добавить';
-	@override String get deleteProfileButton => 'Удалить профиль';
-	@override String get noConnectionsHint => 'Нет соединений — добавьте одно, чтобы использовать этот профиль.';
-	@override String get noConnections => 'Нет соединений';
-	@override String get plexHomeAccount => 'Аккаунт Plex Home';
-	@override String plexAccountChip({required Object account}) => 'Аккаунт Plex: ${account}';
-	@override String plexAccountUserChip({required Object user, required Object account}) => '${user} через ${account}';
-	@override String get connectionDefault => 'По умолчанию';
-	@override String connectionAs({required Object displayName}) => 'как ${displayName}';
-	@override String get makeDefault => 'Сделать по умолчанию';
-	@override String get removeConnection => 'Удалить';
-	@override String get profileRenamed => 'Профиль переименован.';
-	@override String borrowAddTo({required Object displayName}) => 'Добавить в ${displayName}';
-	@override String get borrowExplain => 'Используйте подключение другого профиля. Для защищённых профилей потребуется PIN.';
-	@override String get borrowEmpty => 'Пока нет доступных подключений.';
-	@override String get borrowEmptySubtitle => 'Сначала подключите Plex, Jellyfin или Emby к другому профилю.';
-	@override String get borrowLoadFailed => 'Не удалось загрузить доступные подключения. Попробуйте снова.';
-	@override String borrowFromProfile({required Object displayName}) => 'От ${displayName}';
-	@override String get borrowConnectionBorrowed => 'Подключение добавлено.';
-	@override String get borrowFailed => 'Не удалось добавить подключение.';
-	@override String get incorrectPin => 'Неверный PIN.';
-	@override String get incorrectPinTryAgain => 'Неверный PIN. Попробуйте ещё раз.';
-	@override String get sourceProfileMissingParentAccount => 'У исходного профиля отсутствует родительская учётная запись.';
-	@override String get failedToLoadHomeUsers => 'Не удалось загрузить пользователей Plex Home. Проверьте подключение и попробуйте ещё раз.';
-	@override String get failedToVerifyPin => 'Не удалось проверить PIN.';
-	@override String get newProfile => 'Новый профиль';
-	@override String get profileNameHint => 'например, Гости, Дети, Семейная комната';
-	@override String get pinProtectionOptional => 'Защита PIN-кодом (необязательно)';
-	@override String get pinExplain => 'Для переключения профилей нужен 4-значный PIN.';
-	@override String get continueButton => 'Продолжить';
-	@override String get pinsDontMatch => 'PIN-коды не совпадают';
-	@override String get tokenIdentityMismatch => 'Токен профиля Plex указал на неожиданный сервер';
+	@override String get addPlezyProfile => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ Frenzy';
+	@override String get switchingProfile => 'ÐŸÐµÑ€ÐµÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñâ€¦';
+	@override String get deleteThisProfileTitle => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÑ‚Ð¾Ñ‚ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ?';
+	@override String deleteThisProfileMessage({required Object displayName}) => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ${displayName}. ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ Ð½Ðµ Ð¸Ð·Ð¼ÐµÐ½ÑÑ‚ÑÑ.';
+	@override String get active => 'ÐÐºÑ‚Ð¸Ð²Ð½Ñ‹Ð¹';
+	@override String get manage => 'Ð£Ð¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ';
+	@override String get delete => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ';
+	@override String get signOut => 'Ð’Ñ‹Ð¹Ñ‚Ð¸';
+	@override String get signOutPlexTitle => 'Ð’Ñ‹Ð¹Ñ‚Ð¸ Ð¸Ð· Plex?';
+	@override String signOutPlexMessage({required Object displayName}) => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ${displayName} Ð¸ Ð²ÑÐµÑ… Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»ÐµÐ¹ Plex Home? Ð’Ñ‹ ÑÐ¼Ð¾Ð¶ÐµÑ‚Ðµ Ð²Ð¾Ð¹Ñ‚Ð¸ ÑÐ½Ð¾Ð²Ð° Ð² Ð»ÑŽÐ±Ð¾Ðµ Ð²Ñ€ÐµÐ¼Ñ.';
+	@override String get signOutPlexDeleteDownloads => 'Ð¢Ð°ÐºÐ¶Ðµ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸';
+	@override String get signOutPlexDeleteDownloadsDescription => 'Ð˜Ð½Ð°Ñ‡Ðµ Ð¾Ð½Ð¸ Ð¾ÑÑ‚Ð°Ð½ÑƒÑ‚ÑÑ Ð½Ð° ÑÑ‚Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ Ð¸ ÑÐ½Ð¾Ð²Ð° Ð¿Ð¾ÑÐ²ÑÑ‚ÑÑ, ÐºÐ¾Ð³Ð´Ð° Ð²Ñ‹ Ð¾Ð¿ÑÑ‚ÑŒ Ð²Ð¾Ð¹Ð´Ñ‘Ñ‚Ðµ Ð² ÑÑ‚Ñƒ ÑƒÑ‡Ñ‘Ñ‚Ð½ÑƒÑŽ Ð·Ð°Ð¿Ð¸ÑÑŒ.';
+	@override String get signedOutPlex => 'Ð’Ñ‹ Ð²Ñ‹ÑˆÐ»Ð¸ Ð¸Ð· Plex.';
+	@override String get signOutFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ñ‹Ð¹Ñ‚Ð¸.';
+	@override String get sectionTitle => 'ÐŸÑ€Ð¾Ñ„Ð¸Ð»Ð¸';
+	@override String get summarySingle => 'Ð”Ð¾Ð±Ð°Ð²Ð»ÑÐ¹Ñ‚Ðµ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ð¸, Ñ‡Ñ‚Ð¾Ð±Ñ‹ ÑÐ¾Ñ‡ÐµÑ‚Ð°Ñ‚ÑŒ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÑÐµÐ¼Ñ‹Ñ… Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»ÐµÐ¹ Ð¸ Ð»Ð¾ÐºÐ°Ð»ÑŒÐ½Ñ‹Ðµ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ð¸';
+	@override String summaryMultipleWithActive({required Object count, required Object activeName}) => '${count} Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÐµÐ¹ Â· Ð°ÐºÑ‚Ð¸Ð²Ð½Ñ‹Ð¹: ${activeName}';
+	@override String summaryMultiple({required Object count}) => '${count} Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÐµÐ¹';
+	@override String get removeConnectionTitle => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÐ¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ðµ?';
+	@override String removeConnectionMessage({required Object displayName, required Object connectionLabel}) => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð´Ð¾ÑÑ‚ÑƒÐ¿ ${displayName} Ðº ${connectionLabel}. Ð£ Ð´Ñ€ÑƒÐ³Ð¸Ñ… Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÐµÐ¹ Ð¾Ð½ Ð¾ÑÑ‚Ð°Ð½ÐµÑ‚ÑÑ.';
+	@override String get deleteProfileTitle => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ?';
+	@override String deleteProfileMessage({required Object displayName}) => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ${displayName} Ð¸ ÐµÐ³Ð¾ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ. Ð¡ÐµÑ€Ð²ÐµÑ€Ñ‹ Ð¾ÑÑ‚Ð°Ð½ÑƒÑ‚ÑÑ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹.';
+	@override String get profileNameLabel => 'Ð˜Ð¼Ñ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ';
+	@override String get pinProtectionLabel => 'Ð—Ð°Ñ‰Ð¸Ñ‚Ð° PIN-ÐºÐ¾Ð´Ð¾Ð¼';
+	@override String get pinManagedByPlex => 'PIN ÑƒÐ¿Ñ€Ð°Ð²Ð»ÑÐµÑ‚ÑÑ Plex. Ð ÐµÐ´Ð°ÐºÑ‚Ð¸Ñ€ÑƒÐ¹Ñ‚Ðµ Ð½Ð° plex.tv.';
+	@override String get noPinSetEditOnPlex => 'PIN Ð½Ðµ ÑƒÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½. Ð§Ñ‚Ð¾Ð±Ñ‹ Ñ‚Ñ€ÐµÐ±Ð¾Ð²Ð°Ñ‚ÑŒ ÐµÐ³Ð¾, Ð¾Ñ‚Ñ€ÐµÐ´Ð°ÐºÑ‚Ð¸Ñ€ÑƒÐ¹Ñ‚Ðµ Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»Ñ Home Ð½Ð° plex.tv.';
+	@override String get setPin => 'Ð£ÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ PIN';
+	@override String get setPinTitle => 'Ð£ÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ PIN';
+	@override String get confirmPinTitle => 'ÐŸÐ¾Ð´Ñ‚Ð²ÐµÑ€Ð´Ð¸Ñ‚ÑŒ PIN';
+	@override String get pinSet => 'PIN ÑƒÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½';
+	@override String get changePin => 'Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ';
+	@override String get removePin => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ';
+	@override String get connectionsLabel => 'Ð¡Ð¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ñ';
+	@override String get add => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ';
+	@override String get deleteProfileButton => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ';
+	@override String get noConnectionsHint => 'ÐÐµÑ‚ ÑÐ¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ð¹ â€” Ð´Ð¾Ð±Ð°Ð²ÑŒÑ‚Ðµ Ð¾Ð´Ð½Ð¾, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ ÑÑ‚Ð¾Ñ‚ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ.';
+	@override String get noConnections => 'ÐÐµÑ‚ ÑÐ¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ð¹';
+	@override String get plexHomeAccount => 'ÐÐºÐºÐ°ÑƒÐ½Ñ‚ Plex Home';
+	@override String plexAccountChip({required Object account}) => 'ÐÐºÐºÐ°ÑƒÐ½Ñ‚ Plex: ${account}';
+	@override String plexAccountUserChip({required Object user, required Object account}) => '${user} Ñ‡ÐµÑ€ÐµÐ· ${account}';
+	@override String get connectionDefault => 'ÐŸÐ¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ';
+	@override String connectionAs({required Object displayName}) => 'ÐºÐ°Ðº ${displayName}';
+	@override String get makeDefault => 'Ð¡Ð´ÐµÐ»Ð°Ñ‚ÑŒ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ';
+	@override String get removeConnection => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ';
+	@override String get profileRenamed => 'ÐŸÑ€Ð¾Ñ„Ð¸Ð»ÑŒ Ð¿ÐµÑ€ÐµÐ¸Ð¼ÐµÐ½Ð¾Ð²Ð°Ð½.';
+	@override String borrowAddTo({required Object displayName}) => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð² ${displayName}';
+	@override String get borrowExplain => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐ¹Ñ‚Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð´Ñ€ÑƒÐ³Ð¾Ð³Ð¾ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ. Ð”Ð»Ñ Ð·Ð°Ñ‰Ð¸Ñ‰Ñ‘Ð½Ð½Ñ‹Ñ… Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÐµÐ¹ Ð¿Ð¾Ñ‚Ñ€ÐµÐ±ÑƒÐµÑ‚ÑÑ PIN.';
+	@override String get borrowEmpty => 'ÐŸÐ¾ÐºÐ° Ð½ÐµÑ‚ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹Ñ… Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ð¹.';
+	@override String get borrowEmptySubtitle => 'Ð¡Ð½Ð°Ñ‡Ð°Ð»Ð° Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ Plex, Jellyfin Ð¸Ð»Ð¸ Emby Ðº Ð´Ñ€ÑƒÐ³Ð¾Ð¼Ñƒ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŽ.';
+	@override String get borrowLoadFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.';
+	@override String borrowFromProfile({required Object displayName}) => 'ÐžÑ‚ ${displayName}';
+	@override String get borrowConnectionBorrowed => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¾.';
+	@override String get borrowFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð´Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ.';
+	@override String get incorrectPin => 'ÐÐµÐ²ÐµÑ€Ð½Ñ‹Ð¹ PIN.';
+	@override String get incorrectPinTryAgain => 'ÐÐµÐ²ÐµÑ€Ð½Ñ‹Ð¹ PIN. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÐµÑ‰Ñ‘ Ñ€Ð°Ð·.';
+	@override String get sourceProfileMissingParentAccount => 'Ð£ Ð¸ÑÑ…Ð¾Ð´Ð½Ð¾Ð³Ð¾ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ Ð¾Ñ‚ÑÑƒÑ‚ÑÑ‚Ð²ÑƒÐµÑ‚ Ñ€Ð¾Ð´Ð¸Ñ‚ÐµÐ»ÑŒÑÐºÐ°Ñ ÑƒÑ‡Ñ‘Ñ‚Ð½Ð°Ñ Ð·Ð°Ð¿Ð¸ÑÑŒ.';
+	@override String get failedToLoadHomeUsers => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»ÐµÐ¹ Plex Home. ÐŸÑ€Ð¾Ð²ÐµÑ€ÑŒÑ‚Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð¸ Ð¿Ð¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÐµÑ‰Ñ‘ Ñ€Ð°Ð·.';
+	@override String get failedToVerifyPin => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ PIN.';
+	@override String get newProfile => 'ÐÐ¾Ð²Ñ‹Ð¹ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ';
+	@override String get profileNameHint => 'Ð½Ð°Ð¿Ñ€Ð¸Ð¼ÐµÑ€, Ð“Ð¾ÑÑ‚Ð¸, Ð”ÐµÑ‚Ð¸, Ð¡ÐµÐ¼ÐµÐ¹Ð½Ð°Ñ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ð°';
+	@override String get pinProtectionOptional => 'Ð—Ð°Ñ‰Ð¸Ñ‚Ð° PIN-ÐºÐ¾Ð´Ð¾Ð¼ (Ð½ÐµÐ¾Ð±ÑÐ·Ð°Ñ‚ÐµÐ»ÑŒÐ½Ð¾)';
+	@override String get pinExplain => 'Ð”Ð»Ñ Ð¿ÐµÑ€ÐµÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÐµÐ¹ Ð½ÑƒÐ¶ÐµÐ½ 4-Ð·Ð½Ð°Ñ‡Ð½Ñ‹Ð¹ PIN.';
+	@override String get continueButton => 'ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ';
+	@override String get pinsDontMatch => 'PIN-ÐºÐ¾Ð´Ñ‹ Ð½Ðµ ÑÐ¾Ð²Ð¿Ð°Ð´Ð°ÑŽÑ‚';
+	@override String get tokenIdentityMismatch => 'Ð¢Ð¾ÐºÐµÐ½ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ Plex ÑƒÐºÐ°Ð·Ð°Ð» Ð½Ð° Ð½ÐµÐ¾Ð¶Ð¸Ð´Ð°Ð½Ð½Ñ‹Ð¹ ÑÐµÑ€Ð²ÐµÑ€';
 }
 
 // Path: connections
@@ -1260,17 +1260,17 @@ class _Translations$connections$ru extends Translations$connections$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get sectionTitle => 'Подключения';
-	@override String get addConnection => 'Добавить подключение';
-	@override String get addConnectionSubtitleNoProfile => 'Войдите через Plex или подключите сервер Jellyfin или Emby';
-	@override String addConnectionSubtitleScoped({required Object displayName}) => 'Добавить к ${displayName}: Plex, Jellyfin, Emby или подключение другого профиля';
-	@override String sessionExpiredOne({required Object name}) => 'Сессия истекла для ${name}';
-	@override String sessionExpiredMany({required Object count}) => 'Сессия истекла для ${count} серверов';
-	@override String accessDeniedOne({required Object name}) => '${name} отказал в доступе этой учётной записи';
-	@override String accessDeniedMany({required Object count}) => 'Доступ для этой учётной записи запрещён на ${count} серверах';
-	@override String get signInAgain => 'Войти снова';
-	@override String editMediaBrowserTitle({required Object product}) => 'Изменить подключение ${product}';
-	@override String editMediaBrowserIntro({required Object serverName}) => 'Добавьте или удалите URL-адреса для ${serverName}. Plezy будет использовать доступный URL с наименьшей задержкой.';
+	@override String get sectionTitle => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ';
+	@override String get addConnection => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ';
+	@override String get addConnectionSubtitleNoProfile => 'Ð’Ð¾Ð¹Ð´Ð¸Ñ‚Ðµ Ñ‡ÐµÑ€ÐµÐ· Plex Ð¸Ð»Ð¸ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ ÑÐµÑ€Ð²ÐµÑ€ Jellyfin Ð¸Ð»Ð¸ Emby';
+	@override String addConnectionSubtitleScoped({required Object displayName}) => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ðº ${displayName}: Plex, Jellyfin, Emby Ð¸Ð»Ð¸ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð´Ñ€ÑƒÐ³Ð¾Ð³Ð¾ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ';
+	@override String sessionExpiredOne({required Object name}) => 'Ð¡ÐµÑÑÐ¸Ñ Ð¸ÑÑ‚ÐµÐºÐ»Ð° Ð´Ð»Ñ ${name}';
+	@override String sessionExpiredMany({required Object count}) => 'Ð¡ÐµÑÑÐ¸Ñ Ð¸ÑÑ‚ÐµÐºÐ»Ð° Ð´Ð»Ñ ${count} ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð²';
+	@override String accessDeniedOne({required Object name}) => '${name} Ð¾Ñ‚ÐºÐ°Ð·Ð°Ð» Ð² Ð´Ð¾ÑÑ‚ÑƒÐ¿Ðµ ÑÑ‚Ð¾Ð¹ ÑƒÑ‡Ñ‘Ñ‚Ð½Ð¾Ð¹ Ð·Ð°Ð¿Ð¸ÑÐ¸';
+	@override String accessDeniedMany({required Object count}) => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿ Ð´Ð»Ñ ÑÑ‚Ð¾Ð¹ ÑƒÑ‡Ñ‘Ñ‚Ð½Ð¾Ð¹ Ð·Ð°Ð¿Ð¸ÑÐ¸ Ð·Ð°Ð¿Ñ€ÐµÑ‰Ñ‘Ð½ Ð½Ð° ${count} ÑÐµÑ€Ð²ÐµÑ€Ð°Ñ…';
+	@override String get signInAgain => 'Ð’Ð¾Ð¹Ñ‚Ð¸ ÑÐ½Ð¾Ð²Ð°';
+	@override String editMediaBrowserTitle({required Object product}) => 'Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ ${product}';
+	@override String editMediaBrowserIntro({required Object serverName}) => 'Ð”Ð¾Ð±Ð°Ð²ÑŒÑ‚Ðµ Ð¸Ð»Ð¸ ÑƒÐ´Ð°Ð»Ð¸Ñ‚Ðµ URL-Ð°Ð´Ñ€ÐµÑÐ° Ð´Ð»Ñ ${serverName}. Frenzy Ð±ÑƒÐ´ÐµÑ‚ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹Ð¹ URL Ñ Ð½Ð°Ð¸Ð¼ÐµÐ½ÑŒÑˆÐµÐ¹ Ð·Ð°Ð´ÐµÑ€Ð¶ÐºÐ¾Ð¹.';
 }
 
 // Path: accountPreferences
@@ -1280,39 +1280,39 @@ class _Translations$accountPreferences$ru extends Translations$accountPreference
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get sectionTitle => 'Настройки аккаунта';
-	@override String hubSubtitleSingle({required Object account}) => 'Параметры аудио, субтитров и библиотеки сохранены на аккаунте ${account}';
-	@override String hubSubtitleMultiple({required Object count}) => 'Параметры аудио, субтитров и библиотеки сохранены на ${count} аккаунтах';
-	@override String get pickAccount => 'Каждый аккаунт хранит собственные настройки. Выберите, какой редактировать.';
-	@override String get storedOnAccount => 'Эти параметры сохраняются на самом аккаунте, поэтому их используют все приложения, вошедшие в него, — включая Plezy на ваших других устройствах.';
-	@override String get noAccounts => 'Нет аккаунтов для настройки';
-	@override String get noAccountsHint => 'Войдите в Plex или подключите сервер Jellyfin или Emby — и настройки, сохранённые на этом аккаунте, появятся здесь.';
-	@override String get unavailable => 'Не удаётся получить доступ к этому аккаунту';
-	@override String get loadFailed => 'Не удалось загрузить эти настройки';
-	@override String get noPreference => 'Без предпочтений';
-	@override String get notSet => 'Не задано';
+	@override String get sectionTitle => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚Ð°';
+	@override String hubSubtitleSingle({required Object account}) => 'ÐŸÐ°Ñ€Ð°Ð¼ÐµÑ‚Ñ€Ñ‹ Ð°ÑƒÐ´Ð¸Ð¾, ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð² Ð¸ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ ÑÐ¾Ñ…Ñ€Ð°Ð½ÐµÐ½Ñ‹ Ð½Ð° Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚Ðµ ${account}';
+	@override String hubSubtitleMultiple({required Object count}) => 'ÐŸÐ°Ñ€Ð°Ð¼ÐµÑ‚Ñ€Ñ‹ Ð°ÑƒÐ´Ð¸Ð¾, ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð² Ð¸ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ ÑÐ¾Ñ…Ñ€Ð°Ð½ÐµÐ½Ñ‹ Ð½Ð° ${count} Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚Ð°Ñ…';
+	@override String get pickAccount => 'ÐšÐ°Ð¶Ð´Ñ‹Ð¹ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚ Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ ÑÐ¾Ð±ÑÑ‚Ð²ÐµÐ½Ð½Ñ‹Ðµ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸. Ð’Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ, ÐºÐ°ÐºÐ¾Ð¹ Ñ€ÐµÐ´Ð°ÐºÑ‚Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ.';
+	@override String get storedOnAccount => 'Ð­Ñ‚Ð¸ Ð¿Ð°Ñ€Ð°Ð¼ÐµÑ‚Ñ€Ñ‹ ÑÐ¾Ñ…Ñ€Ð°Ð½ÑÑŽÑ‚ÑÑ Ð½Ð° ÑÐ°Ð¼Ð¾Ð¼ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚Ðµ, Ð¿Ð¾ÑÑ‚Ð¾Ð¼Ñƒ Ð¸Ñ… Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÑŽÑ‚ Ð²ÑÐµ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ, Ð²Ð¾ÑˆÐµÐ´ÑˆÐ¸Ðµ Ð² Ð½ÐµÐ³Ð¾, â€” Ð²ÐºÐ»ÑŽÑ‡Ð°Ñ Frenzy Ð½Ð° Ð²Ð°ÑˆÐ¸Ñ… Ð´Ñ€ÑƒÐ³Ð¸Ñ… ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°Ñ….';
+	@override String get noAccounts => 'ÐÐµÑ‚ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚Ð¾Ð² Ð´Ð»Ñ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸';
+	@override String get noAccountsHint => 'Ð’Ð¾Ð¹Ð´Ð¸Ñ‚Ðµ Ð² Plex Ð¸Ð»Ð¸ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ ÑÐµÑ€Ð²ÐµÑ€ Jellyfin Ð¸Ð»Ð¸ Emby â€” Ð¸ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸, ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ðµ Ð½Ð° ÑÑ‚Ð¾Ð¼ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚Ðµ, Ð¿Ð¾ÑÐ²ÑÑ‚ÑÑ Ð·Ð´ÐµÑÑŒ.';
+	@override String get unavailable => 'ÐÐµ ÑƒÐ´Ð°Ñ‘Ñ‚ÑÑ Ð¿Ð¾Ð»ÑƒÑ‡Ð¸Ñ‚ÑŒ Ð´Ð¾ÑÑ‚ÑƒÐ¿ Ðº ÑÑ‚Ð¾Ð¼Ñƒ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚Ñƒ';
+	@override String get loadFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ ÑÑ‚Ð¸ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸';
+	@override String get noPreference => 'Ð‘ÐµÐ· Ð¿Ñ€ÐµÐ´Ð¿Ð¾Ñ‡Ñ‚ÐµÐ½Ð¸Ð¹';
+	@override String get notSet => 'ÐÐµ Ð·Ð°Ð´Ð°Ð½Ð¾';
 	@override late final _Translations$accountPreferences$groups$ru groups = _Translations$accountPreferences$groups$ru._(_root);
-	@override String get preferredAudioLanguage => 'Предпочитаемый язык аудио';
-	@override String get autoSelectAudio => 'Выбирать аудиодорожку по языку';
-	@override String get autoSelectAudioDescription => 'В выключенном состоянии используется аудиодорожка, помеченная в файле как дорожка по умолчанию.';
-	@override String get preferredSubtitleLanguage => 'Предпочитаемый язык субтитров';
-	@override String get subtitleMode => 'Включать субтитры';
+	@override String get preferredAudioLanguage => 'ÐŸÑ€ÐµÐ´Ð¿Ð¾Ñ‡Ð¸Ñ‚Ð°ÐµÐ¼Ñ‹Ð¹ ÑÐ·Ñ‹Ðº Ð°ÑƒÐ´Ð¸Ð¾';
+	@override String get autoSelectAudio => 'Ð’Ñ‹Ð±Ð¸Ñ€Ð°Ñ‚ÑŒ Ð°ÑƒÐ´Ð¸Ð¾Ð´Ð¾Ñ€Ð¾Ð¶ÐºÑƒ Ð¿Ð¾ ÑÐ·Ñ‹ÐºÑƒ';
+	@override String get autoSelectAudioDescription => 'Ð’ Ð²Ñ‹ÐºÐ»ÑŽÑ‡ÐµÐ½Ð½Ð¾Ð¼ ÑÐ¾ÑÑ‚Ð¾ÑÐ½Ð¸Ð¸ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐµÑ‚ÑÑ Ð°ÑƒÐ´Ð¸Ð¾Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ°, Ð¿Ð¾Ð¼ÐµÑ‡ÐµÐ½Ð½Ð°Ñ Ð² Ñ„Ð°Ð¹Ð»Ðµ ÐºÐ°Ðº Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ° Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ.';
+	@override String get preferredSubtitleLanguage => 'ÐŸÑ€ÐµÐ´Ð¿Ð¾Ñ‡Ð¸Ñ‚Ð°ÐµÐ¼Ñ‹Ð¹ ÑÐ·Ñ‹Ðº ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²';
+	@override String get subtitleMode => 'Ð’ÐºÐ»ÑŽÑ‡Ð°Ñ‚ÑŒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹';
 	@override late final _Translations$accountPreferences$subtitleModes$ru subtitleModes = _Translations$accountPreferences$subtitleModes$ru._(_root);
-	@override String get subtitleAccessibility => 'Субтитры SDH';
+	@override String get subtitleAccessibility => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ SDH';
 	@override late final _Translations$accountPreferences$subtitleAccessibilityOptions$ru subtitleAccessibilityOptions = _Translations$accountPreferences$subtitleAccessibilityOptions$ru._(_root);
-	@override String get forcedSubtitles => 'Принудительные субтитры';
+	@override String get forcedSubtitles => 'ÐŸÑ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ðµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹';
 	@override late final _Translations$accountPreferences$forcedSubtitleOptions$ru forcedSubtitleOptions = _Translations$accountPreferences$forcedSubtitleOptions$ru._(_root);
-	@override String get displayMissingEpisodes => 'Показывать отсутствующие эпизоды';
-	@override String get displayMissingEpisodesDescription => 'Перечислять эпизоды, которые знает сервер, но для которых нет файлов.';
-	@override String get hidePlayedInLatest => 'Скрывать просмотренное в «Недавно добавленном»';
-	@override String get hidePlayedInLatestDescription => 'Исключать уже просмотренные материалы из рядов «Недавно добавленное» сервера.';
-	@override String get displayCollectionsView => 'Показывать раздел «Коллекции»';
-	@override String get displayCollectionsViewDescription => 'Показывать раздел коллекций сервера рядом с вашими библиотеками.';
-	@override String get rewatchingInNextUp => 'Сохранять пересматриваемые сериалы в «Далее»';
-	@override String get rewatchingInNextUpDescription => 'Когда вы досматриваете сериал и начинаете его заново, «Далее» продолжает отслеживать повторный просмотр, а не убирает сериал.';
-	@override String get watchedIndicator => 'Индикаторы просмотра';
+	@override String get displayMissingEpisodes => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¾Ñ‚ÑÑƒÑ‚ÑÑ‚Ð²ÑƒÑŽÑ‰Ð¸Ðµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹';
+	@override String get displayMissingEpisodesDescription => 'ÐŸÐµÑ€ÐµÑ‡Ð¸ÑÐ»ÑÑ‚ÑŒ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹, ÐºÐ¾Ñ‚Ð¾Ñ€Ñ‹Ðµ Ð·Ð½Ð°ÐµÑ‚ ÑÐµÑ€Ð²ÐµÑ€, Ð½Ð¾ Ð´Ð»Ñ ÐºÐ¾Ñ‚Ð¾Ñ€Ñ‹Ñ… Ð½ÐµÑ‚ Ñ„Ð°Ð¹Ð»Ð¾Ð².';
+	@override String get hidePlayedInLatest => 'Ð¡ÐºÑ€Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ðµ Ð² Â«ÐÐµÐ´Ð°Ð²Ð½Ð¾ Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð½Ð¾Ð¼Â»';
+	@override String get hidePlayedInLatestDescription => 'Ð˜ÑÐºÐ»ÑŽÑ‡Ð°Ñ‚ÑŒ ÑƒÐ¶Ðµ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ðµ Ð¼Ð°Ñ‚ÐµÑ€Ð¸Ð°Ð»Ñ‹ Ð¸Ð· Ñ€ÑÐ´Ð¾Ð² Â«ÐÐµÐ´Ð°Ð²Ð½Ð¾ Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð½Ð¾ÐµÂ» ÑÐµÑ€Ð²ÐµÑ€Ð°.';
+	@override String get displayCollectionsView => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ñ€Ð°Ð·Ð´ÐµÐ» Â«ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸Â»';
+	@override String get displayCollectionsViewDescription => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ñ€Ð°Ð·Ð´ÐµÐ» ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¹ ÑÐµÑ€Ð²ÐµÑ€Ð° Ñ€ÑÐ´Ð¾Ð¼ Ñ Ð²Ð°ÑˆÐ¸Ð¼Ð¸ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°Ð¼Ð¸.';
+	@override String get rewatchingInNextUp => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½ÑÑ‚ÑŒ Ð¿ÐµÑ€ÐµÑÐ¼Ð°Ñ‚Ñ€Ð¸Ð²Ð°ÐµÐ¼Ñ‹Ðµ ÑÐµÑ€Ð¸Ð°Ð»Ñ‹ Ð² Â«Ð”Ð°Ð»ÐµÐµÂ»';
+	@override String get rewatchingInNextUpDescription => 'ÐšÐ¾Ð³Ð´Ð° Ð²Ñ‹ Ð´Ð¾ÑÐ¼Ð°Ñ‚Ñ€Ð¸Ð²Ð°ÐµÑ‚Ðµ ÑÐµÑ€Ð¸Ð°Ð» Ð¸ Ð½Ð°Ñ‡Ð¸Ð½Ð°ÐµÑ‚Ðµ ÐµÐ³Ð¾ Ð·Ð°Ð½Ð¾Ð²Ð¾, Â«Ð”Ð°Ð»ÐµÐµÂ» Ð¿Ñ€Ð¾Ð´Ð¾Ð»Ð¶Ð°ÐµÑ‚ Ð¾Ñ‚ÑÐ»ÐµÐ¶Ð¸Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð½Ñ‹Ð¹ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€, Ð° Ð½Ðµ ÑƒÐ±Ð¸Ñ€Ð°ÐµÑ‚ ÑÐµÑ€Ð¸Ð°Ð».';
+	@override String get watchedIndicator => 'Ð˜Ð½Ð´Ð¸ÐºÐ°Ñ‚Ð¾Ñ€Ñ‹ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°';
 	@override late final _Translations$accountPreferences$watchedIndicatorOptions$ru watchedIndicatorOptions = _Translations$accountPreferences$watchedIndicatorOptions$ru._(_root);
-	@override String get mediaReviewsVisibility => 'Оценки и отзывы';
+	@override String get mediaReviewsVisibility => 'ÐžÑ†ÐµÐ½ÐºÐ¸ Ð¸ Ð¾Ñ‚Ð·Ñ‹Ð²Ñ‹';
 	@override late final _Translations$accountPreferences$mediaReviewsOptions$ru mediaReviewsOptions = _Translations$accountPreferences$mediaReviewsOptions$ru._(_root);
 }
 
@@ -1323,35 +1323,35 @@ class _Translations$discover$ru extends Translations$discover$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Обзор';
-	@override String get noContentAvailable => 'Контент недоступен';
-	@override String get addMediaToLibraries => 'Добавьте медиафайлы в ваши библиотеки';
-	@override String get continueWatching => 'Продолжить просмотр';
-	@override String continueWatchingIn({required Object library}) => 'Продолжить просмотр в ${library}';
-	@override String get nextUp => 'Далее';
-	@override String nextUpIn({required Object library}) => 'Далее в ${library}';
-	@override String get recentlyAdded => 'Недавно добавленное';
-	@override String recentlyAddedIn({required Object library}) => 'Недавно добавленное в ${library}';
-	@override String latestAlbumsIn({required Object library}) => 'Последние альбомы в ${library}';
-	@override String recentlyPlayedIn({required Object library}) => 'Недавно прослушанное в ${library}';
-	@override String mostPlayedIn({required Object library}) => 'Часто прослушиваемое в ${library}';
+	@override String get title => 'ÐžÐ±Ð·Ð¾Ñ€';
+	@override String get noContentAvailable => 'ÐšÐ¾Ð½Ñ‚ÐµÐ½Ñ‚ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½';
+	@override String get addMediaToLibraries => 'Ð”Ð¾Ð±Ð°Ð²ÑŒÑ‚Ðµ Ð¼ÐµÐ´Ð¸Ð°Ñ„Ð°Ð¹Ð»Ñ‹ Ð² Ð²Ð°ÑˆÐ¸ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸';
+	@override String get continueWatching => 'ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€';
+	@override String continueWatchingIn({required Object library}) => 'ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ Ð² ${library}';
+	@override String get nextUp => 'Ð”Ð°Ð»ÐµÐµ';
+	@override String nextUpIn({required Object library}) => 'Ð”Ð°Ð»ÐµÐµ Ð² ${library}';
+	@override String get recentlyAdded => 'ÐÐµÐ´Ð°Ð²Ð½Ð¾ Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð½Ð¾Ðµ';
+	@override String recentlyAddedIn({required Object library}) => 'ÐÐµÐ´Ð°Ð²Ð½Ð¾ Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð½Ð¾Ðµ Ð² ${library}';
+	@override String latestAlbumsIn({required Object library}) => 'ÐŸÐ¾ÑÐ»ÐµÐ´Ð½Ð¸Ðµ Ð°Ð»ÑŒÐ±Ð¾Ð¼Ñ‹ Ð² ${library}';
+	@override String recentlyPlayedIn({required Object library}) => 'ÐÐµÐ´Ð°Ð²Ð½Ð¾ Ð¿Ñ€Ð¾ÑÐ»ÑƒÑˆÐ°Ð½Ð½Ð¾Ðµ Ð² ${library}';
+	@override String mostPlayedIn({required Object library}) => 'Ð§Ð°ÑÑ‚Ð¾ Ð¿Ñ€Ð¾ÑÐ»ÑƒÑˆÐ¸Ð²Ð°ÐµÐ¼Ð¾Ðµ Ð² ${library}';
 	@override String playEpisode({required Object season, required Object episode}) => 'S${season}E${episode}';
-	@override String get overview => 'Обзор';
-	@override String get cast => 'В ролях';
-	@override String get extras => 'Трейлеры и доп. материалы';
-	@override String get studio => 'Студия';
-	@override String get rating => 'Рейтинг';
-	@override String get director => 'Режиссёр';
-	@override String get directors => 'Режиссёры';
-	@override String get movie => 'Фильм';
-	@override String get tvShow => 'Сериал';
-	@override String minutesLeft({required Object minutes}) => 'Осталось ${minutes} мин';
-	@override String get moreLikeThis => 'Похожее';
+	@override String get overview => 'ÐžÐ±Ð·Ð¾Ñ€';
+	@override String get cast => 'Ð’ Ñ€Ð¾Ð»ÑÑ…';
+	@override String get extras => 'Ð¢Ñ€ÐµÐ¹Ð»ÐµÑ€Ñ‹ Ð¸ Ð´Ð¾Ð¿. Ð¼Ð°Ñ‚ÐµÑ€Ð¸Ð°Ð»Ñ‹';
+	@override String get studio => 'Ð¡Ñ‚ÑƒÐ´Ð¸Ñ';
+	@override String get rating => 'Ð ÐµÐ¹Ñ‚Ð¸Ð½Ð³';
+	@override String get director => 'Ð ÐµÐ¶Ð¸ÑÑÑ‘Ñ€';
+	@override String get directors => 'Ð ÐµÐ¶Ð¸ÑÑÑ‘Ñ€Ñ‹';
+	@override String get movie => 'Ð¤Ð¸Ð»ÑŒÐ¼';
+	@override String get tvShow => 'Ð¡ÐµÑ€Ð¸Ð°Ð»';
+	@override String minutesLeft({required Object minutes}) => 'ÐžÑÑ‚Ð°Ð»Ð¾ÑÑŒ ${minutes} Ð¼Ð¸Ð½';
+	@override String get moreLikeThis => 'ÐŸÐ¾Ñ…Ð¾Ð¶ÐµÐµ';
 	@override String titleCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n,
-		one: '${n} название',
-		few: '${n} названия',
-		many: '${n} названий',
-		other: '${n} названия',
+		one: '${n} Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ðµ',
+		few: '${n} Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ñ',
+		many: '${n} Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ð¹',
+		other: '${n} Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ñ',
 	);
 	@override late final _Translations$discover$person$ru person = _Translations$discover$person$ru._(_root);
 }
@@ -1363,25 +1363,25 @@ class _Translations$errors$ru extends Translations$errors$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String searchFailed({required Object error}) => 'Ошибка поиска: ${error}';
-	@override String get searchUnavailable => 'Поиску не удалось связаться ни с одним медиасервером.';
-	@override String connectionTimeout({required Object context}) => 'Таймаут подключения при загрузке ${context}';
-	@override String get connectionFailed => 'Не удалось подключиться к медиасерверу';
-	@override String unableToLoad({required Object context}) => 'Не удалось загрузить ${context}. Повторите попытку.';
-	@override String get noClientAvailable => 'Клиент недоступен';
-	@override String get pleaseEnterToken => 'Введите токен';
-	@override String get invalidToken => 'Недействительный токен';
-	@override String failedToVerifyToken({required Object error}) => 'Не удалось проверить токен: ${error}';
-	@override String failedToSwitchProfile({required Object displayName}) => 'Не удалось переключиться на ${displayName}';
-	@override String failedToDeleteProfile({required Object displayName}) => 'Не удалось удалить ${displayName}';
-	@override String get failedToRate => 'Не удалось обновить оценку';
-	@override String get reasonTimedOut => 'истекло время ожидания подключения';
-	@override String get reasonUnreachable => 'не удалось связаться с сервером';
-	@override String get reasonRefused => 'сервер отклонил запрос';
-	@override String get reasonNotFound => 'элемента больше нет на сервере';
-	@override String get reasonServerError => 'сервер сообщил об ошибке';
-	@override String get reasonCancelled => 'запрос был отменён';
-	@override String get reasonUnexpected => 'произошла непредвиденная ошибка';
+	@override String searchFailed({required Object error}) => 'ÐžÑˆÐ¸Ð±ÐºÐ° Ð¿Ð¾Ð¸ÑÐºÐ°: ${error}';
+	@override String get searchUnavailable => 'ÐŸÐ¾Ð¸ÑÐºÑƒ Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ²ÑÐ·Ð°Ñ‚ÑŒÑÑ Ð½Ð¸ Ñ Ð¾Ð´Ð½Ð¸Ð¼ Ð¼ÐµÐ´Ð¸Ð°ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð¼.';
+	@override String connectionTimeout({required Object context}) => 'Ð¢Ð°Ð¹Ð¼Ð°ÑƒÑ‚ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ Ð¿Ñ€Ð¸ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐµ ${context}';
+	@override String get connectionFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒÑÑ Ðº Ð¼ÐµÐ´Ð¸Ð°ÑÐµÑ€Ð²ÐµÑ€Ñƒ';
+	@override String unableToLoad({required Object context}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ ${context}. ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ.';
+	@override String get noClientAvailable => 'ÐšÐ»Ð¸ÐµÐ½Ñ‚ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½';
+	@override String get pleaseEnterToken => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ñ‚Ð¾ÐºÐµÐ½';
+	@override String get invalidToken => 'ÐÐµÐ´ÐµÐ¹ÑÑ‚Ð²Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ð¹ Ñ‚Ð¾ÐºÐµÐ½';
+	@override String failedToVerifyToken({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ Ñ‚Ð¾ÐºÐµÐ½: ${error}';
+	@override String failedToSwitchProfile({required Object displayName}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿ÐµÑ€ÐµÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒÑÑ Ð½Ð° ${displayName}';
+	@override String failedToDeleteProfile({required Object displayName}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ ${displayName}';
+	@override String get failedToRate => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¾Ñ†ÐµÐ½ÐºÑƒ';
+	@override String get reasonTimedOut => 'Ð¸ÑÑ‚ÐµÐºÐ»Ð¾ Ð²Ñ€ÐµÐ¼Ñ Ð¾Ð¶Ð¸Ð´Ð°Ð½Ð¸Ñ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ';
+	@override String get reasonUnreachable => 'Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ²ÑÐ·Ð°Ñ‚ÑŒÑÑ Ñ ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð¼';
+	@override String get reasonRefused => 'ÑÐµÑ€Ð²ÐµÑ€ Ð¾Ñ‚ÐºÐ»Ð¾Ð½Ð¸Ð» Ð·Ð°Ð¿Ñ€Ð¾Ñ';
+	@override String get reasonNotFound => 'ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð° Ð±Ð¾Ð»ÑŒÑˆÐµ Ð½ÐµÑ‚ Ð½Ð° ÑÐµÑ€Ð²ÐµÑ€Ðµ';
+	@override String get reasonServerError => 'ÑÐµÑ€Ð²ÐµÑ€ ÑÐ¾Ð¾Ð±Ñ‰Ð¸Ð» Ð¾Ð± Ð¾ÑˆÐ¸Ð±ÐºÐµ';
+	@override String get reasonCancelled => 'Ð·Ð°Ð¿Ñ€Ð¾Ñ Ð±Ñ‹Ð» Ð¾Ñ‚Ð¼ÐµÐ½Ñ‘Ð½';
+	@override String get reasonUnexpected => 'Ð¿Ñ€Ð¾Ð¸Ð·Ð¾ÑˆÐ»Ð° Ð½ÐµÐ¿Ñ€ÐµÐ´Ð²Ð¸Ð´ÐµÐ½Ð½Ð°Ñ Ð¾ÑˆÐ¸Ð±ÐºÐ°';
 }
 
 // Path: libraries
@@ -1391,47 +1391,47 @@ class _Translations$libraries$ru extends Translations$libraries$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Библиотеки';
-	@override String get fallbackTitle => 'Библиотека';
-	@override String get scanLibraryFiles => 'Сканировать файлы библиотеки';
-	@override String get scanLibrary => 'Сканировать библиотеку';
-	@override String get analyze => 'Анализировать';
-	@override String get analyzeLibrary => 'Анализировать библиотеку';
-	@override String get refreshMetadata => 'Обновить метаданные';
-	@override String get emptyTrash => 'Очистить корзину';
-	@override String emptyingTrash({required Object title}) => 'Очистка корзины для "${title}"...';
-	@override String trashEmptied({required Object title}) => 'Корзина очищена для "${title}"';
-	@override String failedToEmptyTrash({required Object error}) => 'Не удалось очистить корзину: ${error}';
-	@override String analyzing({required Object title}) => 'Анализ "${title}"...';
-	@override String analysisStarted({required Object title}) => 'Анализ начат для "${title}"';
-	@override String failedToAnalyze({required Object error}) => 'Не удалось проанализировать библиотеку: ${error}';
-	@override String get noLibrariesFound => 'Библиотеки не найдены';
-	@override String get allLibrariesHidden => 'Все библиотеки скрыты';
-	@override String hiddenLibrariesCount({required Object count}) => 'Скрытые библиотеки (${count})';
-	@override String get thisLibraryIsEmpty => 'Эта библиотека пуста';
-	@override String get noItemsMatchFilters => 'Нет элементов, соответствующих активным фильтрам';
-	@override String get resetFilters => 'Сбросить фильтры';
-	@override String get all => 'Все';
-	@override String get clearAll => 'Очистить все';
-	@override String scanLibraryConfirm({required Object title}) => 'Вы уверены, что хотите сканировать "${title}"?';
-	@override String analyzeLibraryConfirm({required Object title}) => 'Вы уверены, что хотите проанализировать "${title}"?';
-	@override String refreshMetadataConfirm({required Object title}) => 'Вы уверены, что хотите обновить метаданные для "${title}"?';
-	@override String emptyTrashConfirm({required Object title}) => 'Вы уверены, что хотите очистить корзину для "${title}"?';
-	@override String get manageLibraries => 'Управление библиотеками';
-	@override String get sort => 'Сортировка';
-	@override String get sortBy => 'Сортировать по';
-	@override String get filters => 'Фильтры';
-	@override String get confirmActionMessage => 'Вы уверены, что хотите выполнить это действие?';
-	@override String get showLibrary => 'Показать библиотеку';
-	@override String get hideLibrary => 'Скрыть библиотеку';
-	@override String get libraryOptions => 'Параметры библиотеки';
-	@override String get content => 'содержимое библиотеки';
-	@override String get selectLibrary => 'Выбрать библиотеку';
-	@override String filtersWithCount({required Object count}) => 'Фильтры (${count})';
-	@override String get noRecommendations => 'Рекомендации недоступны';
-	@override String get noCollections => 'В этой библиотеке нет коллекций';
-	@override String get noFoldersFound => 'Папки не найдены';
-	@override String get folders => 'папки';
+	@override String get title => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸';
+	@override String get fallbackTitle => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°';
+	@override String get scanLibraryFiles => 'Ð¡ÐºÐ°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ñ„Ð°Ð¹Ð»Ñ‹ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸';
+	@override String get scanLibrary => 'Ð¡ÐºÐ°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÑƒ';
+	@override String get analyze => 'ÐÐ½Ð°Ð»Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ';
+	@override String get analyzeLibrary => 'ÐÐ½Ð°Ð»Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÑƒ';
+	@override String get refreshMetadata => 'ÐžÐ±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¼ÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ðµ';
+	@override String get emptyTrash => 'ÐžÑ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ ÐºÐ¾Ñ€Ð·Ð¸Ð½Ñƒ';
+	@override String emptyingTrash({required Object title}) => 'ÐžÑ‡Ð¸ÑÑ‚ÐºÐ° ÐºÐ¾Ñ€Ð·Ð¸Ð½Ñ‹ Ð´Ð»Ñ "${title}"...';
+	@override String trashEmptied({required Object title}) => 'ÐšÐ¾Ñ€Ð·Ð¸Ð½Ð° Ð¾Ñ‡Ð¸Ñ‰ÐµÐ½Ð° Ð´Ð»Ñ "${title}"';
+	@override String failedToEmptyTrash({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ ÐºÐ¾Ñ€Ð·Ð¸Ð½Ñƒ: ${error}';
+	@override String analyzing({required Object title}) => 'ÐÐ½Ð°Ð»Ð¸Ð· "${title}"...';
+	@override String analysisStarted({required Object title}) => 'ÐÐ½Ð°Ð»Ð¸Ð· Ð½Ð°Ñ‡Ð°Ñ‚ Ð´Ð»Ñ "${title}"';
+	@override String failedToAnalyze({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¾Ð°Ð½Ð°Ð»Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÑƒ: ${error}';
+	@override String get noLibrariesFound => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹';
+	@override String get allLibrariesHidden => 'Ð’ÑÐµ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ ÑÐºÑ€Ñ‹Ñ‚Ñ‹';
+	@override String hiddenLibrariesCount({required Object count}) => 'Ð¡ÐºÑ€Ñ‹Ñ‚Ñ‹Ðµ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ (${count})';
+	@override String get thisLibraryIsEmpty => 'Ð­Ñ‚Ð° Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ° Ð¿ÑƒÑÑ‚Ð°';
+	@override String get noItemsMatchFilters => 'ÐÐµÑ‚ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð¾Ð², ÑÐ¾Ð¾Ñ‚Ð²ÐµÑ‚ÑÑ‚Ð²ÑƒÑŽÑ‰Ð¸Ñ… Ð°ÐºÑ‚Ð¸Ð²Ð½Ñ‹Ð¼ Ñ„Ð¸Ð»ÑŒÑ‚Ñ€Ð°Ð¼';
+	@override String get resetFilters => 'Ð¡Ð±Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ Ñ„Ð¸Ð»ÑŒÑ‚Ñ€Ñ‹';
+	@override String get all => 'Ð’ÑÐµ';
+	@override String get clearAll => 'ÐžÑ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ Ð²ÑÐµ';
+	@override String scanLibraryConfirm({required Object title}) => 'Ð’Ñ‹ ÑƒÐ²ÐµÑ€ÐµÐ½Ñ‹, Ñ‡Ñ‚Ð¾ Ñ…Ð¾Ñ‚Ð¸Ñ‚Ðµ ÑÐºÐ°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ "${title}"?';
+	@override String analyzeLibraryConfirm({required Object title}) => 'Ð’Ñ‹ ÑƒÐ²ÐµÑ€ÐµÐ½Ñ‹, Ñ‡Ñ‚Ð¾ Ñ…Ð¾Ñ‚Ð¸Ñ‚Ðµ Ð¿Ñ€Ð¾Ð°Ð½Ð°Ð»Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ "${title}"?';
+	@override String refreshMetadataConfirm({required Object title}) => 'Ð’Ñ‹ ÑƒÐ²ÐµÑ€ÐµÐ½Ñ‹, Ñ‡Ñ‚Ð¾ Ñ…Ð¾Ñ‚Ð¸Ñ‚Ðµ Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¼ÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ðµ Ð´Ð»Ñ "${title}"?';
+	@override String emptyTrashConfirm({required Object title}) => 'Ð’Ñ‹ ÑƒÐ²ÐµÑ€ÐµÐ½Ñ‹, Ñ‡Ñ‚Ð¾ Ñ…Ð¾Ñ‚Ð¸Ñ‚Ðµ Ð¾Ñ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ ÐºÐ¾Ñ€Ð·Ð¸Ð½Ñƒ Ð´Ð»Ñ "${title}"?';
+	@override String get manageLibraries => 'Ð£Ð¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°Ð¼Ð¸';
+	@override String get sort => 'Ð¡Ð¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²ÐºÐ°';
+	@override String get sortBy => 'Ð¡Ð¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾';
+	@override String get filters => 'Ð¤Ð¸Ð»ÑŒÑ‚Ñ€Ñ‹';
+	@override String get confirmActionMessage => 'Ð’Ñ‹ ÑƒÐ²ÐµÑ€ÐµÐ½Ñ‹, Ñ‡Ñ‚Ð¾ Ñ…Ð¾Ñ‚Ð¸Ñ‚Ðµ Ð²Ñ‹Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÑŒ ÑÑ‚Ð¾ Ð´ÐµÐ¹ÑÑ‚Ð²Ð¸Ðµ?';
+	@override String get showLibrary => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÑƒ';
+	@override String get hideLibrary => 'Ð¡ÐºÑ€Ñ‹Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÑƒ';
+	@override String get libraryOptions => 'ÐŸÐ°Ñ€Ð°Ð¼ÐµÑ‚Ñ€Ñ‹ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸';
+	@override String get content => 'ÑÐ¾Ð´ÐµÑ€Ð¶Ð¸Ð¼Ð¾Ðµ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸';
+	@override String get selectLibrary => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÑƒ';
+	@override String filtersWithCount({required Object count}) => 'Ð¤Ð¸Ð»ÑŒÑ‚Ñ€Ñ‹ (${count})';
+	@override String get noRecommendations => 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´Ð°Ñ†Ð¸Ð¸ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹';
+	@override String get noCollections => 'Ð’ ÑÑ‚Ð¾Ð¹ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐµ Ð½ÐµÑ‚ ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¹';
+	@override String get noFoldersFound => 'ÐŸÐ°Ð¿ÐºÐ¸ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹';
+	@override String get folders => 'Ð¿Ð°Ð¿ÐºÐ¸';
 	@override late final _Translations$libraries$tabs$ru tabs = _Translations$libraries$tabs$ru._(_root);
 	@override late final _Translations$libraries$groupings$ru groupings = _Translations$libraries$groupings$ru._(_root);
 	@override late final _Translations$libraries$filterCategories$ru filterCategories = _Translations$libraries$filterCategories$ru._(_root);
@@ -1446,11 +1446,11 @@ class _Translations$about$ru extends Translations$about$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'О приложении';
-	@override String get openSourceLicenses => 'Лицензии открытого ПО';
-	@override String versionLabel({required Object version}) => 'Версия ${version}';
-	@override String get appDescription => 'Красивый клиент Plex, Jellyfin и Emby на Flutter';
-	@override String get viewLicensesDescription => 'Просмотр лицензий сторонних библиотек';
+	@override String get title => 'Ðž Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ð¸';
+	@override String get openSourceLicenses => 'Ð›Ð¸Ñ†ÐµÐ½Ð·Ð¸Ð¸ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚Ð¾Ð³Ð¾ ÐŸÐž';
+	@override String versionLabel({required Object version}) => 'Ð’ÐµÑ€ÑÐ¸Ñ ${version}';
+	@override String get appDescription => 'ÐšÑ€Ð°ÑÐ¸Ð²Ñ‹Ð¹ ÐºÐ»Ð¸ÐµÐ½Ñ‚ Plex, Jellyfin Ð¸ Emby Ð½Ð° Flutter';
+	@override String get viewLicensesDescription => 'ÐŸÑ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ Ð»Ð¸Ñ†ÐµÐ½Ð·Ð¸Ð¹ ÑÑ‚Ð¾Ñ€Ð¾Ð½Ð½Ð¸Ñ… Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐº';
 }
 
 // Path: serverSelection
@@ -1460,9 +1460,9 @@ class _Translations$serverSelection$ru extends Translations$serverSelection$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String noServersFoundForAccount({required Object username, required Object email}) => 'Серверы не найдены для ${username} (${email})';
-	@override String failedToLoadServers({required Object error}) => 'Не удалось загрузить серверы: ${error}';
-	@override String get noValidServers => 'В этой учётной записи не найдено пригодных серверов';
+	@override String noServersFoundForAccount({required Object username, required Object email}) => 'Ð¡ÐµÑ€Ð²ÐµÑ€Ñ‹ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹ Ð´Ð»Ñ ${username} (${email})';
+	@override String failedToLoadServers({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ ÑÐµÑ€Ð²ÐµÑ€Ñ‹: ${error}';
+	@override String get noValidServers => 'Ð’ ÑÑ‚Ð¾Ð¹ ÑƒÑ‡Ñ‘Ñ‚Ð½Ð¾Ð¹ Ð·Ð°Ð¿Ð¸ÑÐ¸ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ð¾ Ð¿Ñ€Ð¸Ð³Ð¾Ð´Ð½Ñ‹Ñ… ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð²';
 }
 
 // Path: hubDetail
@@ -1472,11 +1472,11 @@ class _Translations$hubDetail$ru extends Translations$hubDetail$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Название';
-	@override String get releaseYear => 'Год выпуска';
-	@override String get dateAdded => 'Дата добавления';
-	@override String get rating => 'Рейтинг';
-	@override String get noItemsFound => 'Элементы не найдены';
+	@override String get title => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ';
+	@override String get releaseYear => 'Ð“Ð¾Ð´ Ð²Ñ‹Ð¿ÑƒÑÐºÐ°';
+	@override String get dateAdded => 'Ð”Ð°Ñ‚Ð° Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¸Ñ';
+	@override String get rating => 'Ð ÐµÐ¹Ñ‚Ð¸Ð½Ð³';
+	@override String get noItemsFound => 'Ð­Ð»ÐµÐ¼ÐµÐ½Ñ‚Ñ‹ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹';
 }
 
 // Path: logs
@@ -1486,9 +1486,9 @@ class _Translations$logs$ru extends Translations$logs$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get clearLogs => 'Очистить логи';
-	@override String get copyLogs => 'Скопировать логи';
-	@override String get uploadLogs => 'Загрузить логи';
+	@override String get clearLogs => 'ÐžÑ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ Ð»Ð¾Ð³Ð¸';
+	@override String get copyLogs => 'Ð¡ÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð»Ð¾Ð³Ð¸';
+	@override String get uploadLogs => 'Ð—Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð»Ð¾Ð³Ð¸';
 }
 
 // Path: startup
@@ -1498,36 +1498,36 @@ class _Translations$startup$ru extends Translations$startup$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get failedTitle => 'Plezy не удалось запустить';
-	@override String get failedBody => 'Во время запуска что-то пошло не так. Сведения ниже показывают, что именно не удалось.';
-	@override String get failedBodyRepairable => 'Сохранённый файл настроек Plezy повреждён, и его необходимо пересоздать, прежде чем Plezy сможет запуститься. Повторные попытки не помогут — выберите «Восстановить хранилище».';
-	@override String get phaseLabel => 'Шаг';
-	@override String get showDetails => 'Показать сведения';
-	@override String get hideDetails => 'Скрыть сведения';
-	@override String get copyDetails => 'Копировать сведения';
-	@override String get detailsCopied => 'Сведения скопированы в буфер обмена';
-	@override String get uploadDetails => 'Отправить сведения';
-	@override String get repairStorage => 'Восстановить хранилище';
-	@override String get repairTitle => 'Восстановить сохранённые данные?';
-	@override String get repairBodyCommon => 'Файл настроек Plezy повреждён и не может быть прочитан. Восстановление сбросит все настройки к значениям по умолчанию.';
-	@override String get repairBodyOneCredential => 'Одна сохранённая учётная запись повреждена и не может быть прочитана. Восстановление удалит только её; остальные настройки не будут затронуты.';
-	@override String get repairBodySignInsKept => 'Вход в ваши серверы и профили будет сохранён.';
-	@override String get repairBodySignInsLost => 'Ключ, защищающий сохранённые входы, невозможно восстановить из этого файла, поэтому вам придётся снова войти на каждый сервер и в каждый профиль. На вашем медиасервере ничего не изменится.';
-	@override String get repairBodySessionsUncertain => 'Трекеры (MAL, AniList, Simkl, Trakt) и Seerr хранятся отдельно и могут сохраниться или нет. Plezy точно сообщит, что удалось сохранить.';
-	@override String get repairConfirm => 'Восстановить';
-	@override String get repairSucceeded => 'Хранилище восстановлено';
-	@override String get repairNeedsRestart => 'Хранилище восстановлено — требуется перезапуск';
-	@override String get restartRequiredBody => 'Ваши данные были восстановлены, но Plezy должен запуститься заново, чтобы использовать их. Закройте Plezy и откройте его снова.';
-	@override String get quitPlezy => 'Выйти из Plezy';
-	@override String get repairFailed => 'Не удалось восстановить';
-	@override String get repairKeptSignIns => 'Ваши серверы и профили по-прежнему в системе.';
-	@override String get repairLostSignIns => 'Ключ, защищающий сохранённые входы, не удалось восстановить. Вам придётся снова войти на каждый сервер и в каждый профиль.';
-	@override String get repairLostSessions => 'Потеряно как минимум одно подключение трекера или Seerr — его нужно восстановить.';
-	@override String get backupTitle => 'Сохранена копия повреждённого файла';
-	@override String get backupWarning => 'Она содержит ваши учётные данные для входа. Не загружайте и не передавайте её.';
-	@override String get deleteBackup => 'Удалить копию';
-	@override String get backupDeleted => 'Копия удалена.';
-	@override String get previousFailureTitle => 'В прошлый раз Plezy не удалось запустить';
+	@override String get failedTitle => 'Frenzy Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ';
+	@override String get failedBody => 'Ð’Ð¾ Ð²Ñ€ÐµÐ¼Ñ Ð·Ð°Ð¿ÑƒÑÐºÐ° Ñ‡Ñ‚Ð¾-Ñ‚Ð¾ Ð¿Ð¾ÑˆÐ»Ð¾ Ð½Ðµ Ñ‚Ð°Ðº. Ð¡Ð²ÐµÐ´ÐµÐ½Ð¸Ñ Ð½Ð¸Ð¶Ðµ Ð¿Ð¾ÐºÐ°Ð·Ñ‹Ð²Ð°ÑŽÑ‚, Ñ‡Ñ‚Ð¾ Ð¸Ð¼ÐµÐ½Ð½Ð¾ Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ.';
+	@override String get failedBodyRepairable => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ð¹ Ñ„Ð°Ð¹Ð» Ð½Ð°ÑÑ‚Ñ€Ð¾ÐµÐº Frenzy Ð¿Ð¾Ð²Ñ€ÐµÐ¶Ð´Ñ‘Ð½, Ð¸ ÐµÐ³Ð¾ Ð½ÐµÐ¾Ð±Ñ…Ð¾Ð´Ð¸Ð¼Ð¾ Ð¿ÐµÑ€ÐµÑÐ¾Ð·Ð´Ð°Ñ‚ÑŒ, Ð¿Ñ€ÐµÐ¶Ð´Ðµ Ñ‡ÐµÐ¼ Frenzy ÑÐ¼Ð¾Ð¶ÐµÑ‚ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒÑÑ. ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð½Ñ‹Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÐ¸ Ð½Ðµ Ð¿Ð¾Ð¼Ð¾Ð³ÑƒÑ‚ â€” Ð²Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ Â«Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ñ…Ñ€Ð°Ð½Ð¸Ð»Ð¸Ñ‰ÐµÂ».';
+	@override String get phaseLabel => 'Ð¨Ð°Ð³';
+	@override String get showDetails => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ';
+	@override String get hideDetails => 'Ð¡ÐºÑ€Ñ‹Ñ‚ÑŒ ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ';
+	@override String get copyDetails => 'ÐšÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ';
+	@override String get detailsCopied => 'Ð¡Ð²ÐµÐ´ÐµÐ½Ð¸Ñ ÑÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½Ñ‹ Ð² Ð±ÑƒÑ„ÐµÑ€ Ð¾Ð±Ð¼ÐµÐ½Ð°';
+	@override String get uploadDetails => 'ÐžÑ‚Ð¿Ñ€Ð°Ð²Ð¸Ñ‚ÑŒ ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ';
+	@override String get repairStorage => 'Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ñ…Ñ€Ð°Ð½Ð¸Ð»Ð¸Ñ‰Ðµ';
+	@override String get repairTitle => 'Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ðµ Ð´Ð°Ð½Ð½Ñ‹Ðµ?';
+	@override String get repairBodyCommon => 'Ð¤Ð°Ð¹Ð» Ð½Ð°ÑÑ‚Ñ€Ð¾ÐµÐº Frenzy Ð¿Ð¾Ð²Ñ€ÐµÐ¶Ð´Ñ‘Ð½ Ð¸ Ð½Ðµ Ð¼Ð¾Ð¶ÐµÑ‚ Ð±Ñ‹Ñ‚ÑŒ Ð¿Ñ€Ð¾Ñ‡Ð¸Ñ‚Ð°Ð½. Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ðµ ÑÐ±Ñ€Ð¾ÑÐ¸Ñ‚ Ð²ÑÐµ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ðº Ð·Ð½Ð°Ñ‡ÐµÐ½Ð¸ÑÐ¼ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ.';
+	@override String get repairBodyOneCredential => 'ÐžÐ´Ð½Ð° ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ð°Ñ ÑƒÑ‡Ñ‘Ñ‚Ð½Ð°Ñ Ð·Ð°Ð¿Ð¸ÑÑŒ Ð¿Ð¾Ð²Ñ€ÐµÐ¶Ð´ÐµÐ½Ð° Ð¸ Ð½Ðµ Ð¼Ð¾Ð¶ÐµÑ‚ Ð±Ñ‹Ñ‚ÑŒ Ð¿Ñ€Ð¾Ñ‡Ð¸Ñ‚Ð°Ð½Ð°. Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ðµ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ ÐµÑ‘; Ð¾ÑÑ‚Ð°Ð»ÑŒÐ½Ñ‹Ðµ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ð½Ðµ Ð±ÑƒÐ´ÑƒÑ‚ Ð·Ð°Ñ‚Ñ€Ð¾Ð½ÑƒÑ‚Ñ‹.';
+	@override String get repairBodySignInsKept => 'Ð’Ñ…Ð¾Ð´ Ð² Ð²Ð°ÑˆÐ¸ ÑÐµÑ€Ð²ÐµÑ€Ñ‹ Ð¸ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ð¸ Ð±ÑƒÐ´ÐµÑ‚ ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½.';
+	@override String get repairBodySignInsLost => 'ÐšÐ»ÑŽÑ‡, Ð·Ð°Ñ‰Ð¸Ñ‰Ð°ÑŽÑ‰Ð¸Ð¹ ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ðµ Ð²Ñ…Ð¾Ð´Ñ‹, Ð½ÐµÐ²Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾ Ð²Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¸Ð· ÑÑ‚Ð¾Ð³Ð¾ Ñ„Ð°Ð¹Ð»Ð°, Ð¿Ð¾ÑÑ‚Ð¾Ð¼Ñƒ Ð²Ð°Ð¼ Ð¿Ñ€Ð¸Ð´Ñ‘Ñ‚ÑÑ ÑÐ½Ð¾Ð²Ð° Ð²Ð¾Ð¹Ñ‚Ð¸ Ð½Ð° ÐºÐ°Ð¶Ð´Ñ‹Ð¹ ÑÐµÑ€Ð²ÐµÑ€ Ð¸ Ð² ÐºÐ°Ð¶Ð´Ñ‹Ð¹ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ. ÐÐ° Ð²Ð°ÑˆÐµÐ¼ Ð¼ÐµÐ´Ð¸Ð°ÑÐµÑ€Ð²ÐµÑ€Ðµ Ð½Ð¸Ñ‡ÐµÐ³Ð¾ Ð½Ðµ Ð¸Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑÑ.';
+	@override String get repairBodySessionsUncertain => 'Ð¢Ñ€ÐµÐºÐµÑ€Ñ‹ (MAL, AniList, Simkl, Trakt) Ð¸ Seerr Ñ…Ñ€Ð°Ð½ÑÑ‚ÑÑ Ð¾Ñ‚Ð´ÐµÐ»ÑŒÐ½Ð¾ Ð¸ Ð¼Ð¾Ð³ÑƒÑ‚ ÑÐ¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒÑÑ Ð¸Ð»Ð¸ Ð½ÐµÑ‚. Frenzy Ñ‚Ð¾Ñ‡Ð½Ð¾ ÑÐ¾Ð¾Ð±Ñ‰Ð¸Ñ‚, Ñ‡Ñ‚Ð¾ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ.';
+	@override String get repairConfirm => 'Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ';
+	@override String get repairSucceeded => 'Ð¥Ñ€Ð°Ð½Ð¸Ð»Ð¸Ñ‰Ðµ Ð²Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð¾';
+	@override String get repairNeedsRestart => 'Ð¥Ñ€Ð°Ð½Ð¸Ð»Ð¸Ñ‰Ðµ Ð²Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð¾ â€” Ñ‚Ñ€ÐµÐ±ÑƒÐµÑ‚ÑÑ Ð¿ÐµÑ€ÐµÐ·Ð°Ð¿ÑƒÑÐº';
+	@override String get restartRequiredBody => 'Ð’Ð°ÑˆÐ¸ Ð´Ð°Ð½Ð½Ñ‹Ðµ Ð±Ñ‹Ð»Ð¸ Ð²Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ñ‹, Ð½Ð¾ Frenzy Ð´Ð¾Ð»Ð¶ÐµÐ½ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒÑÑ Ð·Ð°Ð½Ð¾Ð²Ð¾, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð¸Ñ…. Ð—Ð°ÐºÑ€Ð¾Ð¹Ñ‚Ðµ Frenzy Ð¸ Ð¾Ñ‚ÐºÑ€Ð¾Ð¹Ñ‚Ðµ ÐµÐ³Ð¾ ÑÐ½Ð¾Ð²Ð°.';
+	@override String get quitPlezy => 'Ð’Ñ‹Ð¹Ñ‚Ð¸ Ð¸Ð· Frenzy';
+	@override String get repairFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ';
+	@override String get repairKeptSignIns => 'Ð’Ð°ÑˆÐ¸ ÑÐµÑ€Ð²ÐµÑ€Ñ‹ Ð¸ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ð¸ Ð¿Ð¾-Ð¿Ñ€ÐµÐ¶Ð½ÐµÐ¼Ñƒ Ð² ÑÐ¸ÑÑ‚ÐµÐ¼Ðµ.';
+	@override String get repairLostSignIns => 'ÐšÐ»ÑŽÑ‡, Ð·Ð°Ñ‰Ð¸Ñ‰Ð°ÑŽÑ‰Ð¸Ð¹ ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ðµ Ð²Ñ…Ð¾Ð´Ñ‹, Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ. Ð’Ð°Ð¼ Ð¿Ñ€Ð¸Ð´Ñ‘Ñ‚ÑÑ ÑÐ½Ð¾Ð²Ð° Ð²Ð¾Ð¹Ñ‚Ð¸ Ð½Ð° ÐºÐ°Ð¶Ð´Ñ‹Ð¹ ÑÐµÑ€Ð²ÐµÑ€ Ð¸ Ð² ÐºÐ°Ð¶Ð´Ñ‹Ð¹ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ.';
+	@override String get repairLostSessions => 'ÐŸÐ¾Ñ‚ÐµÑ€ÑÐ½Ð¾ ÐºÐ°Ðº Ð¼Ð¸Ð½Ð¸Ð¼ÑƒÐ¼ Ð¾Ð´Ð½Ð¾ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ñ‚Ñ€ÐµÐºÐµÑ€Ð° Ð¸Ð»Ð¸ Seerr â€” ÐµÐ³Ð¾ Ð½ÑƒÐ¶Ð½Ð¾ Ð²Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ.';
+	@override String get backupTitle => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½ÐµÐ½Ð° ÐºÐ¾Ð¿Ð¸Ñ Ð¿Ð¾Ð²Ñ€ÐµÐ¶Ð´Ñ‘Ð½Ð½Ð¾Ð³Ð¾ Ñ„Ð°Ð¹Ð»Ð°';
+	@override String get backupWarning => 'ÐžÐ½Ð° ÑÐ¾Ð´ÐµÑ€Ð¶Ð¸Ñ‚ Ð²Ð°ÑˆÐ¸ ÑƒÑ‡Ñ‘Ñ‚Ð½Ñ‹Ðµ Ð´Ð°Ð½Ð½Ñ‹Ðµ Ð´Ð»Ñ Ð²Ñ…Ð¾Ð´Ð°. ÐÐµ Ð·Ð°Ð³Ñ€ÑƒÐ¶Ð°Ð¹Ñ‚Ðµ Ð¸ Ð½Ðµ Ð¿ÐµÑ€ÐµÐ´Ð°Ð²Ð°Ð¹Ñ‚Ðµ ÐµÑ‘.';
+	@override String get deleteBackup => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÐºÐ¾Ð¿Ð¸ÑŽ';
+	@override String get backupDeleted => 'ÐšÐ¾Ð¿Ð¸Ñ ÑƒÐ´Ð°Ð»ÐµÐ½Ð°.';
+	@override String get previousFailureTitle => 'Ð’ Ð¿Ñ€Ð¾ÑˆÐ»Ñ‹Ð¹ Ñ€Ð°Ð· Frenzy Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ';
 }
 
 // Path: licenses
@@ -1537,10 +1537,10 @@ class _Translations$licenses$ru extends Translations$licenses$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get relatedPackages => 'Связанные пакеты';
-	@override String get license => 'Лицензия';
-	@override String licenseNumber({required Object number}) => 'Лицензия ${number}';
-	@override String licensesCount({required Object count}) => '${count} лицензий';
+	@override String get relatedPackages => 'Ð¡Ð²ÑÐ·Ð°Ð½Ð½Ñ‹Ðµ Ð¿Ð°ÐºÐµÑ‚Ñ‹';
+	@override String get license => 'Ð›Ð¸Ñ†ÐµÐ½Ð·Ð¸Ñ';
+	@override String licenseNumber({required Object number}) => 'Ð›Ð¸Ñ†ÐµÐ½Ð·Ð¸Ñ ${number}';
+	@override String licensesCount({required Object count}) => '${count} Ð»Ð¸Ñ†ÐµÐ½Ð·Ð¸Ð¹';
 }
 
 // Path: navigation
@@ -1550,10 +1550,10 @@ class _Translations$navigation$ru extends Translations$navigation$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get libraries => 'Библиотеки';
-	@override String get downloads => 'Загрузки';
-	@override String get liveTv => 'Прямой эфир';
-	@override String get explore => 'Обзор';
+	@override String get libraries => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸';
+	@override String get downloads => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸';
+	@override String get liveTv => 'ÐŸÑ€ÑÐ¼Ð¾Ð¹ ÑÑ„Ð¸Ñ€';
+	@override String get explore => 'ÐžÐ±Ð·Ð¾Ñ€';
 }
 
 // Path: explore
@@ -1563,39 +1563,39 @@ class _Translations$explore$ru extends Translations$explore$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Обзор';
-	@override String get selectSource => 'Выбрать источник';
+	@override String get title => 'ÐžÐ±Ð·Ð¾Ñ€';
+	@override String get selectSource => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ð¸ÑÑ‚Ð¾Ñ‡Ð½Ð¸Ðº';
 	@override late final _Translations$explore$rows$ru rows = _Translations$explore$rows$ru._(_root);
 	@override late final _Translations$explore$status$ru status = _Translations$explore$status$ru._(_root);
 	@override String episodeCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n,
-		one: '${n} эпизод',
-		few: '${n} эпизода',
-		many: '${n} эпизодов',
-		other: '${n} эпизода',
+		one: '${n} ÑÐ¿Ð¸Ð·Ð¾Ð´',
+		few: '${n} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð°',
+		many: '${n} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²',
+		other: '${n} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð°',
 	);
-	@override String get cast => 'В ролях';
-	@override String get characters => 'Персонажи';
-	@override String get addToWatchlist => 'Добавить в список для просмотра';
-	@override String get removeFromWatchlist => 'Удалить из списка для просмотра';
-	@override String get addedToWatchlist => 'Добавлено в список просмотра';
-	@override String get removedFromWatchlist => 'Удалено из списка просмотра';
-	@override String get watchlistUpdateFailed => 'Не удалось обновить список для просмотра';
-	@override String get watchlistNoMatch => 'Не удалось сопоставить этот элемент со списком просмотра';
-	@override String get notInLibrary => 'Нет в вашей библиотеке';
-	@override String get inTheseLibraries => 'В этих библиотеках';
-	@override String get checkingLibrary => 'Проверка вашей библиотеки...';
+	@override String get cast => 'Ð’ Ñ€Ð¾Ð»ÑÑ…';
+	@override String get characters => 'ÐŸÐµÑ€ÑÐ¾Ð½Ð°Ð¶Ð¸';
+	@override String get addToWatchlist => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð² ÑÐ¿Ð¸ÑÐ¾Ðº Ð´Ð»Ñ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°';
+	@override String get removeFromWatchlist => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¸Ð· ÑÐ¿Ð¸ÑÐºÐ° Ð´Ð»Ñ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°';
+	@override String get addedToWatchlist => 'Ð”Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¾ Ð² ÑÐ¿Ð¸ÑÐ¾Ðº Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°';
+	@override String get removedFromWatchlist => 'Ð£Ð´Ð°Ð»ÐµÐ½Ð¾ Ð¸Ð· ÑÐ¿Ð¸ÑÐºÐ° Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°';
+	@override String get watchlistUpdateFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ ÑÐ¿Ð¸ÑÐ¾Ðº Ð´Ð»Ñ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°';
+	@override String get watchlistNoMatch => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð¸Ñ‚ÑŒ ÑÑ‚Ð¾Ñ‚ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚ ÑÐ¾ ÑÐ¿Ð¸ÑÐºÐ¾Ð¼ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°';
+	@override String get notInLibrary => 'ÐÐµÑ‚ Ð² Ð²Ð°ÑˆÐµÐ¹ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐµ';
+	@override String get inTheseLibraries => 'Ð’ ÑÑ‚Ð¸Ñ… Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°Ñ…';
+	@override String get checkingLibrary => 'ÐŸÑ€Ð¾Ð²ÐµÑ€ÐºÐ° Ð²Ð°ÑˆÐµÐ¹ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸...';
 	@override String libraryCheckFailed({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n,
-		one: 'Не удалось проверить ${n} сервер',
-		few: 'Не удалось проверить ${n} сервера',
-		many: 'Не удалось проверить ${n} серверов',
-		other: 'Не удалось проверить ${n} сервера',
+		one: 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ ${n} ÑÐµÑ€Ð²ÐµÑ€',
+		few: 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ ${n} ÑÐµÑ€Ð²ÐµÑ€Ð°',
+		many: 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ ${n} ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð²',
+		other: 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ ${n} ÑÐµÑ€Ð²ÐµÑ€Ð°',
 	);
-	@override String get emptyTitle => 'Здесь пока ничего нет';
-	@override String emptyMessage({required Object source}) => 'Разделы из ${source} появятся здесь, когда в них появится контент.';
-	@override String searchHint({required Object source}) => 'Поиск в ${source}';
-	@override String searchEmpty({required Object query}) => 'Нет результатов по запросу "${query}"';
-	@override String searchPrompt({required Object source}) => 'Ищите фильмы и сериалы в ${source}.';
-	@override String get searchFailed => 'Ошибка поиска. Проверьте подключение и повторите попытку.';
+	@override String get emptyTitle => 'Ð—Ð´ÐµÑÑŒ Ð¿Ð¾ÐºÐ° Ð½Ð¸Ñ‡ÐµÐ³Ð¾ Ð½ÐµÑ‚';
+	@override String emptyMessage({required Object source}) => 'Ð Ð°Ð·Ð´ÐµÐ»Ñ‹ Ð¸Ð· ${source} Ð¿Ð¾ÑÐ²ÑÑ‚ÑÑ Ð·Ð´ÐµÑÑŒ, ÐºÐ¾Ð³Ð´Ð° Ð² Ð½Ð¸Ñ… Ð¿Ð¾ÑÐ²Ð¸Ñ‚ÑÑ ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚.';
+	@override String searchHint({required Object source}) => 'ÐŸÐ¾Ð¸ÑÐº Ð² ${source}';
+	@override String searchEmpty({required Object query}) => 'ÐÐµÑ‚ Ñ€ÐµÐ·ÑƒÐ»ÑŒÑ‚Ð°Ñ‚Ð¾Ð² Ð¿Ð¾ Ð·Ð°Ð¿Ñ€Ð¾ÑÑƒ "${query}"';
+	@override String searchPrompt({required Object source}) => 'Ð˜Ñ‰Ð¸Ñ‚Ðµ Ñ„Ð¸Ð»ÑŒÐ¼Ñ‹ Ð¸ ÑÐµÑ€Ð¸Ð°Ð»Ñ‹ Ð² ${source}.';
+	@override String get searchFailed => 'ÐžÑˆÐ¸Ð±ÐºÐ° Ð¿Ð¾Ð¸ÑÐºÐ°. ÐŸÑ€Ð¾Ð²ÐµÑ€ÑŒÑ‚Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð¸ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ.';
 	@override late final _Translations$explore$badge$ru badge = _Translations$explore$badge$ru._(_root);
 	@override late final _Translations$explore$stats$ru stats = _Translations$explore$stats$ru._(_root);
 	@override late final _Translations$explore$season$ru season = _Translations$explore$season$ru._(_root);
@@ -1603,14 +1603,14 @@ class _Translations$explore$ru extends Translations$explore$en {
 	@override late final _Translations$explore$sourceMaterial$ru sourceMaterial = _Translations$explore$sourceMaterial$ru._(_root);
 	@override late final _Translations$explore$creditRole$ru creditRole = _Translations$explore$creditRole$ru._(_root);
 	@override late final _Translations$explore$relation$ru relation = _Translations$explore$relation$ru._(_root);
-	@override String broadcast({required Object day, required Object time}) => 'Выходит ${day} в ${time}';
-	@override String broadcastWithZone({required Object day, required Object time, required Object timezone}) => 'Выходит ${day} в ${time} ${timezone}';
+	@override String broadcast({required Object day, required Object time}) => 'Ð’Ñ‹Ñ…Ð¾Ð´Ð¸Ñ‚ ${day} Ð² ${time}';
+	@override String broadcastWithZone({required Object day, required Object time, required Object timezone}) => 'Ð’Ñ‹Ñ…Ð¾Ð´Ð¸Ñ‚ ${day} Ð² ${time} ${timezone}';
 	@override late final _Translations$explore$detail$ru detail = _Translations$explore$detail$ru._(_root);
 	@override String totalResults({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n,
-		one: '${n} результат',
-		few: '${n} результата',
-		many: '${n} результатов',
-		other: '${n} результатов',
+		one: '${n} Ñ€ÐµÐ·ÑƒÐ»ÑŒÑ‚Ð°Ñ‚',
+		few: '${n} Ñ€ÐµÐ·ÑƒÐ»ÑŒÑ‚Ð°Ñ‚Ð°',
+		many: '${n} Ñ€ÐµÐ·ÑƒÐ»ÑŒÑ‚Ð°Ñ‚Ð¾Ð²',
+		other: '${n} Ñ€ÐµÐ·ÑƒÐ»ÑŒÑ‚Ð°Ñ‚Ð¾Ð²',
 	);
 }
 
@@ -1621,91 +1621,91 @@ class _Translations$liveTv$ru extends Translations$liveTv$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'ТВ в прямом эфире';
-	@override String get guide => 'Программа';
-	@override String get noChannels => 'Нет доступных каналов';
-	@override String get noDvr => 'DVR не настроен ни на одном сервере';
-	@override String get serverUnavailable => 'Сервер прямого эфира недоступен.';
-	@override String get serverNotConnected => 'Сервер прямого эфира не подключён.';
-	@override String get noPrograms => 'Нет данных о программах';
-	@override String get liveStreamFailed => 'Не удалось запустить прямой эфир';
-	@override String get unknownProgram => 'Неизвестная программа';
-	@override String get unknownHub => 'Неизвестно';
-	@override String get unknownError => 'Неизвестная ошибка';
-	@override String channelNumber({required Object number}) => 'Канал ${number}';
-	@override String get unknownChannel => 'Неизвестный канал';
-	@override String get live => 'ЭФИР';
-	@override String get reloadGuide => 'Перезагрузить программу';
-	@override String get searchGuide => 'Поиск в программе';
-	@override String get searchHint => 'Поиск каналов и программ';
-	@override String searchNoResults({required Object query}) => 'Нет совпадений по запросу "${query}"';
-	@override String get channelsSection => 'Каналы';
-	@override String get programsSection => 'Программы';
-	@override String get now => 'Сейчас';
-	@override String get today => 'Сегодня';
-	@override String get tomorrow => 'Завтра';
-	@override String get midnight => 'Полночь';
-	@override String get overnight => 'Ночь';
-	@override String get morning => 'Утро';
-	@override String get daytime => 'День';
-	@override String get evening => 'Вечер';
-	@override String get lateNight => 'Поздний вечер';
-	@override String get whatsOn => 'Что идёт';
-	@override String get watchChannel => 'Смотреть канал';
-	@override String get favorites => 'Избранное';
-	@override String get reorderFavorites => 'Изменить порядок избранного';
-	@override String get noFavoriteChannels => 'Нет избранных каналов';
-	@override String get noFavoriteChannelsHint => 'Покажите все каналы, затем нажмите и удерживайте канал, чтобы добавить его в избранное.';
-	@override String get showAllChannels => 'Показать все каналы';
-	@override String get favoritesLoadFailed => 'Не удалось загрузить избранное. Проверьте подключение и повторите попытку.';
-	@override String get favoritesUpdateFailed => 'Не удалось обновить избранное. Проверьте подключение и повторите попытку.';
-	@override String get joinSession => 'Присоединиться к текущему сеансу';
-	@override String watchFromStart({required Object minutes}) => 'Смотреть сначала (${minutes} мин. назад)';
-	@override String get watchLive => 'Смотреть в прямом эфире';
-	@override String get goToLive => 'К прямому эфиру';
-	@override String get record => 'Запись';
-	@override String get recordEpisode => 'Записать эпизод';
-	@override String get recordSeries => 'Записать сериал';
-	@override String get recordOptions => 'Параметры записи';
-	@override String get saveTo => 'Сохранить в';
-	@override String get recordings => 'Записи';
-	@override String get scheduledRecordings => 'Запланировано';
-	@override String get recordingRules => 'Правила записи';
-	@override String get noScheduledRecordings => 'Нет запланированных записей';
-	@override String get manageRecording => 'Управление записью';
-	@override String get cancelRecording => 'Отменить запись';
-	@override String get cancelRecordingTitle => 'Отменить эту запись?';
-	@override String cancelRecordingMessage({required Object title}) => '${title} больше не будет записываться.';
-	@override String get deleteRule => 'Удалить правило';
-	@override String get deleteRuleTitle => 'Удалить правило записи?';
-	@override String deleteRuleMessage({required Object title}) => 'Будущие эпизоды ${title} не будут записаны.';
-	@override String get recordingScheduled => 'Запись запланирована';
-	@override String get alreadyScheduled => 'Эта передача уже запланирована';
-	@override String get dvrAdminRequired => 'Настройки DVR требуют учётной записи администратора';
-	@override String get recordingFailed => 'Не удалось запланировать запись';
-	@override String get recordingTargetMissing => 'Не удалось определить библиотеку записи';
-	@override String get recordNotAvailable => 'Запись недоступна для этой передачи';
-	@override String get recordingCancelled => 'Запись отменена';
-	@override String get recordingRuleDeleted => 'Правило записи удалено';
-	@override String get processRecordingRules => 'Пересчитать правила';
-	@override String get recordingInProgress => 'Идёт запись';
-	@override String recordingsCount({required Object count}) => 'Запланировано: ${count}';
-	@override String get editRule => 'Изменить правило';
-	@override String get editRuleAction => 'Изменить';
-	@override String get recordingRuleUpdated => 'Правило записи обновлено';
-	@override String get guideReloadRequested => 'Запрошено обновление гайда';
-	@override String get guideReloadFailed => 'Не удалось обновить программу';
-	@override String get rulesProcessRequested => 'Запрошен пересчёт правил';
-	@override String get rulesProcessFailed => 'Не удалось повторно применить правила записи';
-	@override String get recordShow => 'Записать передачу';
+	@override String get title => 'Ð¢Ð’ Ð² Ð¿Ñ€ÑÐ¼Ð¾Ð¼ ÑÑ„Ð¸Ñ€Ðµ';
+	@override String get guide => 'ÐŸÑ€Ð¾Ð³Ñ€Ð°Ð¼Ð¼Ð°';
+	@override String get noChannels => 'ÐÐµÑ‚ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹Ñ… ÐºÐ°Ð½Ð°Ð»Ð¾Ð²';
+	@override String get noDvr => 'DVR Ð½Ðµ Ð½Ð°ÑÑ‚Ñ€Ð¾ÐµÐ½ Ð½Ð¸ Ð½Ð° Ð¾Ð´Ð½Ð¾Ð¼ ÑÐµÑ€Ð²ÐµÑ€Ðµ';
+	@override String get serverUnavailable => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð¿Ñ€ÑÐ¼Ð¾Ð³Ð¾ ÑÑ„Ð¸Ñ€Ð° Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½.';
+	@override String get serverNotConnected => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð¿Ñ€ÑÐ¼Ð¾Ð³Ð¾ ÑÑ„Ð¸Ñ€Ð° Ð½Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ñ‘Ð½.';
+	@override String get noPrograms => 'ÐÐµÑ‚ Ð´Ð°Ð½Ð½Ñ‹Ñ… Ð¾ Ð¿Ñ€Ð¾Ð³Ñ€Ð°Ð¼Ð¼Ð°Ñ…';
+	@override String get liveStreamFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ Ð¿Ñ€ÑÐ¼Ð¾Ð¹ ÑÑ„Ð¸Ñ€';
+	@override String get unknownProgram => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ð°Ñ Ð¿Ñ€Ð¾Ð³Ñ€Ð°Ð¼Ð¼Ð°';
+	@override String get unknownHub => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ð¾';
+	@override String get unknownError => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ð°Ñ Ð¾ÑˆÐ¸Ð±ÐºÐ°';
+	@override String channelNumber({required Object number}) => 'ÐšÐ°Ð½Ð°Ð» ${number}';
+	@override String get unknownChannel => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ñ‹Ð¹ ÐºÐ°Ð½Ð°Ð»';
+	@override String get live => 'Ð­Ð¤Ð˜Ð ';
+	@override String get reloadGuide => 'ÐŸÐµÑ€ÐµÐ·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾Ð³Ñ€Ð°Ð¼Ð¼Ñƒ';
+	@override String get searchGuide => 'ÐŸÐ¾Ð¸ÑÐº Ð² Ð¿Ñ€Ð¾Ð³Ñ€Ð°Ð¼Ð¼Ðµ';
+	@override String get searchHint => 'ÐŸÐ¾Ð¸ÑÐº ÐºÐ°Ð½Ð°Ð»Ð¾Ð² Ð¸ Ð¿Ñ€Ð¾Ð³Ñ€Ð°Ð¼Ð¼';
+	@override String searchNoResults({required Object query}) => 'ÐÐµÑ‚ ÑÐ¾Ð²Ð¿Ð°Ð´ÐµÐ½Ð¸Ð¹ Ð¿Ð¾ Ð·Ð°Ð¿Ñ€Ð¾ÑÑƒ "${query}"';
+	@override String get channelsSection => 'ÐšÐ°Ð½Ð°Ð»Ñ‹';
+	@override String get programsSection => 'ÐŸÑ€Ð¾Ð³Ñ€Ð°Ð¼Ð¼Ñ‹';
+	@override String get now => 'Ð¡ÐµÐ¹Ñ‡Ð°Ñ';
+	@override String get today => 'Ð¡ÐµÐ³Ð¾Ð´Ð½Ñ';
+	@override String get tomorrow => 'Ð—Ð°Ð²Ñ‚Ñ€Ð°';
+	@override String get midnight => 'ÐŸÐ¾Ð»Ð½Ð¾Ñ‡ÑŒ';
+	@override String get overnight => 'ÐÐ¾Ñ‡ÑŒ';
+	@override String get morning => 'Ð£Ñ‚Ñ€Ð¾';
+	@override String get daytime => 'Ð”ÐµÐ½ÑŒ';
+	@override String get evening => 'Ð’ÐµÑ‡ÐµÑ€';
+	@override String get lateNight => 'ÐŸÐ¾Ð·Ð´Ð½Ð¸Ð¹ Ð²ÐµÑ‡ÐµÑ€';
+	@override String get whatsOn => 'Ð§Ñ‚Ð¾ Ð¸Ð´Ñ‘Ñ‚';
+	@override String get watchChannel => 'Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ ÐºÐ°Ð½Ð°Ð»';
+	@override String get favorites => 'Ð˜Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ðµ';
+	@override String get reorderFavorites => 'Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð¿Ð¾Ñ€ÑÐ´Ð¾Ðº Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ð³Ð¾';
+	@override String get noFavoriteChannels => 'ÐÐµÑ‚ Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ñ‹Ñ… ÐºÐ°Ð½Ð°Ð»Ð¾Ð²';
+	@override String get noFavoriteChannelsHint => 'ÐŸÐ¾ÐºÐ°Ð¶Ð¸Ñ‚Ðµ Ð²ÑÐµ ÐºÐ°Ð½Ð°Ð»Ñ‹, Ð·Ð°Ñ‚ÐµÐ¼ Ð½Ð°Ð¶Ð¼Ð¸Ñ‚Ðµ Ð¸ ÑƒÐ´ÐµÑ€Ð¶Ð¸Ð²Ð°Ð¹Ñ‚Ðµ ÐºÐ°Ð½Ð°Ð», Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð´Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ ÐµÐ³Ð¾ Ð² Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ðµ.';
+	@override String get showAllChannels => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ Ð²ÑÐµ ÐºÐ°Ð½Ð°Ð»Ñ‹';
+	@override String get favoritesLoadFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ðµ. ÐŸÑ€Ð¾Ð²ÐµÑ€ÑŒÑ‚Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð¸ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ.';
+	@override String get favoritesUpdateFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ðµ. ÐŸÑ€Ð¾Ð²ÐµÑ€ÑŒÑ‚Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð¸ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ.';
+	@override String get joinSession => 'ÐŸÑ€Ð¸ÑÐ¾ÐµÐ´Ð¸Ð½Ð¸Ñ‚ÑŒÑÑ Ðº Ñ‚ÐµÐºÑƒÑ‰ÐµÐ¼Ñƒ ÑÐµÐ°Ð½ÑÑƒ';
+	@override String watchFromStart({required Object minutes}) => 'Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ ÑÐ½Ð°Ñ‡Ð°Ð»Ð° (${minutes} Ð¼Ð¸Ð½. Ð½Ð°Ð·Ð°Ð´)';
+	@override String get watchLive => 'Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ð² Ð¿Ñ€ÑÐ¼Ð¾Ð¼ ÑÑ„Ð¸Ñ€Ðµ';
+	@override String get goToLive => 'Ðš Ð¿Ñ€ÑÐ¼Ð¾Ð¼Ñƒ ÑÑ„Ð¸Ñ€Ñƒ';
+	@override String get record => 'Ð—Ð°Ð¿Ð¸ÑÑŒ';
+	@override String get recordEpisode => 'Ð—Ð°Ð¿Ð¸ÑÐ°Ñ‚ÑŒ ÑÐ¿Ð¸Ð·Ð¾Ð´';
+	@override String get recordSeries => 'Ð—Ð°Ð¿Ð¸ÑÐ°Ñ‚ÑŒ ÑÐµÑ€Ð¸Ð°Ð»';
+	@override String get recordOptions => 'ÐŸÐ°Ñ€Ð°Ð¼ÐµÑ‚Ñ€Ñ‹ Ð·Ð°Ð¿Ð¸ÑÐ¸';
+	@override String get saveTo => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ Ð²';
+	@override String get recordings => 'Ð—Ð°Ð¿Ð¸ÑÐ¸';
+	@override String get scheduledRecordings => 'Ð—Ð°Ð¿Ð»Ð°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¾';
+	@override String get recordingRules => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð° Ð·Ð°Ð¿Ð¸ÑÐ¸';
+	@override String get noScheduledRecordings => 'ÐÐµÑ‚ Ð·Ð°Ð¿Ð»Ð°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð½Ñ‹Ñ… Ð·Ð°Ð¿Ð¸ÑÐµÐ¹';
+	@override String get manageRecording => 'Ð£Ð¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ Ð·Ð°Ð¿Ð¸ÑÑŒÑŽ';
+	@override String get cancelRecording => 'ÐžÑ‚Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð·Ð°Ð¿Ð¸ÑÑŒ';
+	@override String get cancelRecordingTitle => 'ÐžÑ‚Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ ÑÑ‚Ñƒ Ð·Ð°Ð¿Ð¸ÑÑŒ?';
+	@override String cancelRecordingMessage({required Object title}) => '${title} Ð±Ð¾Ð»ÑŒÑˆÐµ Ð½Ðµ Ð±ÑƒÐ´ÐµÑ‚ Ð·Ð°Ð¿Ð¸ÑÑ‹Ð²Ð°Ñ‚ÑŒÑÑ.';
+	@override String get deleteRule => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð°Ð²Ð¸Ð»Ð¾';
+	@override String get deleteRuleTitle => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð°Ð²Ð¸Ð»Ð¾ Ð·Ð°Ð¿Ð¸ÑÐ¸?';
+	@override String deleteRuleMessage({required Object title}) => 'Ð‘ÑƒÐ´ÑƒÑ‰Ð¸Ðµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹ ${title} Ð½Ðµ Ð±ÑƒÐ´ÑƒÑ‚ Ð·Ð°Ð¿Ð¸ÑÐ°Ð½Ñ‹.';
+	@override String get recordingScheduled => 'Ð—Ð°Ð¿Ð¸ÑÑŒ Ð·Ð°Ð¿Ð»Ð°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð°';
+	@override String get alreadyScheduled => 'Ð­Ñ‚Ð° Ð¿ÐµÑ€ÐµÐ´Ð°Ñ‡Ð° ÑƒÐ¶Ðµ Ð·Ð°Ð¿Ð»Ð°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð°';
+	@override String get dvrAdminRequired => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ DVR Ñ‚Ñ€ÐµÐ±ÑƒÑŽÑ‚ ÑƒÑ‡Ñ‘Ñ‚Ð½Ð¾Ð¹ Ð·Ð°Ð¿Ð¸ÑÐ¸ Ð°Ð´Ð¼Ð¸Ð½Ð¸ÑÑ‚Ñ€Ð°Ñ‚Ð¾Ñ€Ð°';
+	@override String get recordingFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿Ð»Ð°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð·Ð°Ð¿Ð¸ÑÑŒ';
+	@override String get recordingTargetMissing => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ð¿Ñ€ÐµÐ´ÐµÐ»Ð¸Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÑƒ Ð·Ð°Ð¿Ð¸ÑÐ¸';
+	@override String get recordNotAvailable => 'Ð—Ð°Ð¿Ð¸ÑÑŒ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð° Ð´Ð»Ñ ÑÑ‚Ð¾Ð¹ Ð¿ÐµÑ€ÐµÐ´Ð°Ñ‡Ð¸';
+	@override String get recordingCancelled => 'Ð—Ð°Ð¿Ð¸ÑÑŒ Ð¾Ñ‚Ð¼ÐµÐ½ÐµÐ½Ð°';
+	@override String get recordingRuleDeleted => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð¾ Ð·Ð°Ð¿Ð¸ÑÐ¸ ÑƒÐ´Ð°Ð»ÐµÐ½Ð¾';
+	@override String get processRecordingRules => 'ÐŸÐµÑ€ÐµÑÑ‡Ð¸Ñ‚Ð°Ñ‚ÑŒ Ð¿Ñ€Ð°Ð²Ð¸Ð»Ð°';
+	@override String get recordingInProgress => 'Ð˜Ð´Ñ‘Ñ‚ Ð·Ð°Ð¿Ð¸ÑÑŒ';
+	@override String recordingsCount({required Object count}) => 'Ð—Ð°Ð¿Ð»Ð°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¾: ${count}';
+	@override String get editRule => 'Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð°Ð²Ð¸Ð»Ð¾';
+	@override String get editRuleAction => 'Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ';
+	@override String get recordingRuleUpdated => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð¾ Ð·Ð°Ð¿Ð¸ÑÐ¸ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¾';
+	@override String get guideReloadRequested => 'Ð—Ð°Ð¿Ñ€Ð¾ÑˆÐµÐ½Ð¾ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ðµ Ð³Ð°Ð¹Ð´Ð°';
+	@override String get guideReloadFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾Ð³Ñ€Ð°Ð¼Ð¼Ñƒ';
+	@override String get rulesProcessRequested => 'Ð—Ð°Ð¿Ñ€Ð¾ÑˆÐµÐ½ Ð¿ÐµÑ€ÐµÑÑ‡Ñ‘Ñ‚ Ð¿Ñ€Ð°Ð²Ð¸Ð»';
+	@override String get rulesProcessFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð½Ð¾ Ð¿Ñ€Ð¸Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð°Ð²Ð¸Ð»Ð° Ð·Ð°Ð¿Ð¸ÑÐ¸';
+	@override String get recordShow => 'Ð—Ð°Ð¿Ð¸ÑÐ°Ñ‚ÑŒ Ð¿ÐµÑ€ÐµÐ´Ð°Ñ‡Ñƒ';
 	@override late final _Translations$liveTv$recordSettings$ru recordSettings = _Translations$liveTv$recordSettings$ru._(_root);
-	@override String startingInMinutes({required Object minutes}) => 'Начало через ${minutes} мин';
-	@override String dayAtTime({required Object day, required Object time}) => '${day} в ${time}';
-	@override String invalidPlaybackData({required Object product}) => '${product} вернул некорректные данные для воспроизведения ТВ в прямом эфире';
-	@override String get failedToStartChannel => 'Не удалось запустить канал в прямом эфире';
-	@override String get failedToBuildStreamUrl => 'Не удалось сформировать URL потока';
-	@override String playbackStartFailed({required Object reason}) => 'Не удалось запустить канал: ${reason}';
-	@override String channelSwitchFailed({required Object reason}) => 'Не удалось переключить канал: ${reason}';
+	@override String startingInMinutes({required Object minutes}) => 'ÐÐ°Ñ‡Ð°Ð»Ð¾ Ñ‡ÐµÑ€ÐµÐ· ${minutes} Ð¼Ð¸Ð½';
+	@override String dayAtTime({required Object day, required Object time}) => '${day} Ð² ${time}';
+	@override String invalidPlaybackData({required Object product}) => '${product} Ð²ÐµÑ€Ð½ÑƒÐ» Ð½ÐµÐºÐ¾Ñ€Ñ€ÐµÐºÑ‚Ð½Ñ‹Ðµ Ð´Ð°Ð½Ð½Ñ‹Ðµ Ð´Ð»Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ Ð¢Ð’ Ð² Ð¿Ñ€ÑÐ¼Ð¾Ð¼ ÑÑ„Ð¸Ñ€Ðµ';
+	@override String get failedToStartChannel => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ ÐºÐ°Ð½Ð°Ð» Ð² Ð¿Ñ€ÑÐ¼Ð¾Ð¼ ÑÑ„Ð¸Ñ€Ðµ';
+	@override String get failedToBuildStreamUrl => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÑ„Ð¾Ñ€Ð¼Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ URL Ð¿Ð¾Ñ‚Ð¾ÐºÐ°';
+	@override String playbackStartFailed({required Object reason}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ ÐºÐ°Ð½Ð°Ð»: ${reason}';
+	@override String channelSwitchFailed({required Object reason}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿ÐµÑ€ÐµÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ ÐºÐ°Ð½Ð°Ð»: ${reason}';
 }
 
 // Path: collections
@@ -1715,26 +1715,26 @@ class _Translations$collections$ru extends Translations$collections$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Коллекции';
-	@override String get collection => 'Коллекция';
-	@override String get empty => 'Коллекция пуста';
-	@override String get deleteCollection => 'Удалить коллекцию';
-	@override String deleteConfirm({required Object title}) => 'Удалить "${title}"? Это нельзя отменить.';
-	@override String get deleted => 'Коллекция удалена';
-	@override String get deleteFailed => 'Не удалось удалить коллекцию';
-	@override String deleteFailedWithError({required Object error}) => 'Не удалось удалить коллекцию: ${error}';
-	@override String get selectCollection => 'Выбрать коллекцию';
-	@override String get collectionName => 'Название коллекции';
-	@override String get enterCollectionName => 'Введите название коллекции';
-	@override String get addedToCollection => 'Добавлено в коллекцию';
-	@override String get errorAddingToCollection => 'Не удалось добавить в коллекцию';
-	@override String get created => 'Коллекция создана';
-	@override String get removeFromCollection => 'Удалить из коллекции';
-	@override String removeFromCollectionConfirm({required Object title}) => 'Удалить "${title}" из этой коллекции?';
-	@override String get removedFromCollection => 'Удалено из коллекции';
-	@override String get removeFromCollectionFailed => 'Не удалось удалить из коллекции';
-	@override String removeFromCollectionError({required Object error}) => 'Ошибка удаления из коллекции: ${error}';
-	@override String get searchCollections => 'Поиск коллекций...';
+	@override String get title => 'ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸';
+	@override String get collection => 'ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ñ';
+	@override String get empty => 'ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ñ Ð¿ÑƒÑÑ‚Ð°';
+	@override String get deleteCollection => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸ÑŽ';
+	@override String deleteConfirm({required Object title}) => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ "${title}"? Ð­Ñ‚Ð¾ Ð½ÐµÐ»ÑŒÐ·Ñ Ð¾Ñ‚Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ.';
+	@override String get deleted => 'ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ñ ÑƒÐ´Ð°Ð»ÐµÐ½Ð°';
+	@override String get deleteFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸ÑŽ';
+	@override String deleteFailedWithError({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸ÑŽ: ${error}';
+	@override String get selectCollection => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸ÑŽ';
+	@override String get collectionName => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸';
+	@override String get enterCollectionName => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ðµ ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸';
+	@override String get addedToCollection => 'Ð”Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¾ Ð² ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸ÑŽ';
+	@override String get errorAddingToCollection => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð´Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð² ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸ÑŽ';
+	@override String get created => 'ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ñ ÑÐ¾Ð·Ð´Ð°Ð½Ð°';
+	@override String get removeFromCollection => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¸Ð· ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸';
+	@override String removeFromCollectionConfirm({required Object title}) => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ "${title}" Ð¸Ð· ÑÑ‚Ð¾Ð¹ ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸?';
+	@override String get removedFromCollection => 'Ð£Ð´Ð°Ð»ÐµÐ½Ð¾ Ð¸Ð· ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸';
+	@override String get removeFromCollectionFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¸Ð· ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸';
+	@override String removeFromCollectionError({required Object error}) => 'ÐžÑˆÐ¸Ð±ÐºÐ° ÑƒÐ´Ð°Ð»ÐµÐ½Ð¸Ñ Ð¸Ð· ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸: ${error}';
+	@override String get searchCollections => 'ÐŸÐ¾Ð¸ÑÐº ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¹...';
 }
 
 // Path: playlists
@@ -1744,32 +1744,32 @@ class _Translations$playlists$ru extends Translations$playlists$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Плейлисты';
-	@override String get playlist => 'Плейлист';
-	@override String get noPlaylists => 'Плейлисты не найдены';
-	@override String get create => 'Создать плейлист';
-	@override String get playlistName => 'Название плейлиста';
-	@override String get enterPlaylistName => 'Введите название плейлиста';
-	@override String get delete => 'Удалить плейлист';
-	@override String get removeItem => 'Удалить из плейлиста';
-	@override String get smartPlaylist => 'Умный плейлист';
-	@override String itemCount({required Object count}) => '${count} элементов';
-	@override String get oneItem => '1 элемент';
-	@override String get emptyPlaylist => 'Этот плейлист пуст';
-	@override String get deleteConfirm => 'Удалить плейлист?';
-	@override String deleteMessage({required Object name}) => 'Вы уверены, что хотите удалить "${name}"?';
-	@override String get created => 'Плейлист создан';
-	@override String get deleted => 'Плейлист удалён';
-	@override String get itemAdded => 'Добавлено в плейлист';
-	@override String get itemRemoved => 'Удалено из плейлиста';
-	@override String get selectPlaylist => 'Выбрать плейлист';
-	@override String get searchPlaylists => 'Поиск плейлистов...';
-	@override String get errorCreating => 'Не удалось создать плейлист';
-	@override String get errorDeleting => 'Не удалось удалить плейлист';
-	@override String get errorLoading => 'Не удалось загрузить плейлисты';
-	@override String get errorAdding => 'Не удалось добавить в плейлист';
-	@override String get errorReordering => 'Не удалось переупорядочить элемент плейлиста';
-	@override String get errorRemoving => 'Не удалось удалить из плейлиста';
+	@override String get title => 'ÐŸÐ»ÐµÐ¹Ð»Ð¸ÑÑ‚Ñ‹';
+	@override String get playlist => 'ÐŸÐ»ÐµÐ¹Ð»Ð¸ÑÑ‚';
+	@override String get noPlaylists => 'ÐŸÐ»ÐµÐ¹Ð»Ð¸ÑÑ‚Ñ‹ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹';
+	@override String get create => 'Ð¡Ð¾Ð·Ð´Ð°Ñ‚ÑŒ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚';
+	@override String get playlistName => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚Ð°';
+	@override String get enterPlaylistName => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ðµ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚Ð°';
+	@override String get delete => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚';
+	@override String get removeItem => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¸Ð· Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚Ð°';
+	@override String get smartPlaylist => 'Ð£Ð¼Ð½Ñ‹Ð¹ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚';
+	@override String itemCount({required Object count}) => '${count} ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð¾Ð²';
+	@override String get oneItem => '1 ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚';
+	@override String get emptyPlaylist => 'Ð­Ñ‚Ð¾Ñ‚ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚ Ð¿ÑƒÑÑ‚';
+	@override String get deleteConfirm => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚?';
+	@override String deleteMessage({required Object name}) => 'Ð’Ñ‹ ÑƒÐ²ÐµÑ€ÐµÐ½Ñ‹, Ñ‡Ñ‚Ð¾ Ñ…Ð¾Ñ‚Ð¸Ñ‚Ðµ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ "${name}"?';
+	@override String get created => 'ÐŸÐ»ÐµÐ¹Ð»Ð¸ÑÑ‚ ÑÐ¾Ð·Ð´Ð°Ð½';
+	@override String get deleted => 'ÐŸÐ»ÐµÐ¹Ð»Ð¸ÑÑ‚ ÑƒÐ´Ð°Ð»Ñ‘Ð½';
+	@override String get itemAdded => 'Ð”Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¾ Ð² Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚';
+	@override String get itemRemoved => 'Ð£Ð´Ð°Ð»ÐµÐ½Ð¾ Ð¸Ð· Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚Ð°';
+	@override String get selectPlaylist => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚';
+	@override String get searchPlaylists => 'ÐŸÐ¾Ð¸ÑÐº Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚Ð¾Ð²...';
+	@override String get errorCreating => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ¾Ð·Ð´Ð°Ñ‚ÑŒ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚';
+	@override String get errorDeleting => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚';
+	@override String get errorLoading => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚Ñ‹';
+	@override String get errorAdding => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð´Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð² Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚';
+	@override String get errorReordering => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿ÐµÑ€ÐµÑƒÐ¿Ð¾Ñ€ÑÐ´Ð¾Ñ‡Ð¸Ñ‚ÑŒ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚Ð°';
+	@override String get errorRemoving => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¸Ð· Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚Ð°';
 }
 
 // Path: music
@@ -1779,37 +1779,37 @@ class _Translations$music$ru extends Translations$music$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get goToAlbum => 'Перейти к альбому';
-	@override String get goToArtist => 'Перейти к исполнителю';
-	@override String get instantMix => 'Быстрый микс';
-	@override String get playNext => 'Воспроизвести следующим';
-	@override String get addToQueue => 'Добавить в очередь';
-	@override String discNumber({required Object n}) => 'Диск ${n}';
+	@override String get goToAlbum => 'ÐŸÐµÑ€ÐµÐ¹Ñ‚Ð¸ Ðº Ð°Ð»ÑŒÐ±Ð¾Ð¼Ñƒ';
+	@override String get goToArtist => 'ÐŸÐµÑ€ÐµÐ¹Ñ‚Ð¸ Ðº Ð¸ÑÐ¿Ð¾Ð»Ð½Ð¸Ñ‚ÐµÐ»ÑŽ';
+	@override String get instantMix => 'Ð‘Ñ‹ÑÑ‚Ñ€Ñ‹Ð¹ Ð¼Ð¸ÐºÑ';
+	@override String get playNext => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸ ÑÐ»ÐµÐ´ÑƒÑŽÑ‰Ð¸Ð¼';
+	@override String get addToQueue => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð² Ð¾Ñ‡ÐµÑ€ÐµÐ´ÑŒ';
+	@override String discNumber({required Object n}) => 'Ð”Ð¸ÑÐº ${n}';
 	@override String trackCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n,
-		one: '${n} трек',
-		few: '${n} трека',
-		many: '${n} треков',
-		other: '${n} трека',
+		one: '${n} Ñ‚Ñ€ÐµÐº',
+		few: '${n} Ñ‚Ñ€ÐµÐºÐ°',
+		many: '${n} Ñ‚Ñ€ÐµÐºÐ¾Ð²',
+		other: '${n} Ñ‚Ñ€ÐµÐºÐ°',
 	);
-	@override String get nowPlaying => 'Сейчас играет';
-	@override String playingFrom({required Object title}) => 'Воспроизведение из ${title}';
-	@override String get queue => 'Очередь';
-	@override String get clearQueue => 'Очистить очередь';
-	@override String get lyrics => 'Текст песни';
-	@override String get noLyrics => 'Текст песни недоступен';
-	@override String get sleepTimer => 'Таймер сна';
-	@override String get sleepTimerEndOfTrack => 'Конец трека';
-	@override String sleepTimerMinutes({required Object n}) => '${n} минут';
-	@override String get stopPlayback => 'Остановить воспроизведение';
-	@override String get previousTrack => 'Предыдущий трек';
-	@override String get nextTrack => 'Следующий трек';
-	@override String get repeat => 'Повтор';
-	@override String get repeatAll => 'Повторять все';
-	@override String get repeatOne => 'Повторять один';
-	@override String get instantMixNoServer => 'Нет доступного сервера для мгновенного микса';
-	@override String get instantMixFailed => 'Не удалось загрузить быстрый микс';
-	@override String get instantMixEmpty => 'Быстрый микс не нашёл ни одного трека';
-	@override String noAudioUrl({required Object track}) => 'Для трека ${track} нет доступного URL аудио';
+	@override String get nowPlaying => 'Ð¡ÐµÐ¹Ñ‡Ð°Ñ Ð¸Ð³Ñ€Ð°ÐµÑ‚';
+	@override String playingFrom({required Object title}) => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð¸Ð· ${title}';
+	@override String get queue => 'ÐžÑ‡ÐµÑ€ÐµÐ´ÑŒ';
+	@override String get clearQueue => 'ÐžÑ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ Ð¾Ñ‡ÐµÑ€ÐµÐ´ÑŒ';
+	@override String get lyrics => 'Ð¢ÐµÐºÑÑ‚ Ð¿ÐµÑÐ½Ð¸';
+	@override String get noLyrics => 'Ð¢ÐµÐºÑÑ‚ Ð¿ÐµÑÐ½Ð¸ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½';
+	@override String get sleepTimer => 'Ð¢Ð°Ð¹Ð¼ÐµÑ€ ÑÐ½Ð°';
+	@override String get sleepTimerEndOfTrack => 'ÐšÐ¾Ð½ÐµÑ† Ñ‚Ñ€ÐµÐºÐ°';
+	@override String sleepTimerMinutes({required Object n}) => '${n} Ð¼Ð¸Ð½ÑƒÑ‚';
+	@override String get stopPlayback => 'ÐžÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ';
+	@override String get previousTrack => 'ÐŸÑ€ÐµÐ´Ñ‹Ð´ÑƒÑ‰Ð¸Ð¹ Ñ‚Ñ€ÐµÐº';
+	@override String get nextTrack => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð¸Ð¹ Ñ‚Ñ€ÐµÐº';
+	@override String get repeat => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€';
+	@override String get repeatAll => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€ÑÑ‚ÑŒ Ð²ÑÐµ';
+	@override String get repeatOne => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€ÑÑ‚ÑŒ Ð¾Ð´Ð¸Ð½';
+	@override String get instantMixNoServer => 'ÐÐµÑ‚ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾Ð³Ð¾ ÑÐµÑ€Ð²ÐµÑ€Ð° Ð´Ð»Ñ Ð¼Ð³Ð½Ð¾Ð²ÐµÐ½Ð½Ð¾Ð³Ð¾ Ð¼Ð¸ÐºÑÐ°';
+	@override String get instantMixFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð±Ñ‹ÑÑ‚Ñ€Ñ‹Ð¹ Ð¼Ð¸ÐºÑ';
+	@override String get instantMixEmpty => 'Ð‘Ñ‹ÑÑ‚Ñ€Ñ‹Ð¹ Ð¼Ð¸ÐºÑ Ð½Ðµ Ð½Ð°ÑˆÑ‘Ð» Ð½Ð¸ Ð¾Ð´Ð½Ð¾Ð³Ð¾ Ñ‚Ñ€ÐµÐºÐ°';
+	@override String noAudioUrl({required Object track}) => 'Ð”Ð»Ñ Ñ‚Ñ€ÐµÐºÐ° ${track} Ð½ÐµÑ‚ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾Ð³Ð¾ URL Ð°ÑƒÐ´Ð¸Ð¾';
 	@override late final _Translations$music$discography$ru discography = _Translations$music$discography$ru._(_root);
 }
 
@@ -1820,117 +1820,117 @@ class _Translations$watchTogether$ru extends Translations$watchTogether$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Смотреть вместе';
-	@override String get description => 'Смотрите контент синхронно с друзьями и семьёй';
-	@override String get createRoom => 'Создать комнату';
-	@override String get creatingRoom => 'Создание комнаты...';
-	@override String get joinRoom => 'Войти в комнату';
-	@override String get joiningRoom => 'Вход в комнату...';
-	@override String get connecting => 'Подключение...';
-	@override String get relayPublic => 'Комнаты используют публичные серверы ретрансляции Open Watch Party.';
-	@override String relayCustom({required Object url}) => 'Комнаты используют ваш сервер ретрансляции: ${url}.';
-	@override String get recentRooms => 'Недавние комнаты';
-	@override String get roomActions => 'Действия с комнатой';
-	@override String get renameRoom => 'Переименовать комнату';
-	@override String get removeRoom => 'Удалить';
-	@override String get enterRoomCode => 'Введите код из 6 символов, полученный от организатора.';
-	@override String get roomCode => 'Код комнаты';
-	@override String get paste => 'Вставить';
-	@override String get noCodeInClipboard => 'В буфере обмена нет кода комнаты';
-	@override String get copyCode => 'Скопировать код';
-	@override String get codeCopied => 'Код комнаты скопирован';
-	@override String get shareInvite => 'Поделиться приглашением';
-	@override String get inviteCopied => 'Приглашение скопировано. Вставьте его в сообщение.';
-	@override String inviteMessage({required Object code}) => 'Присоединяйтесь к совместному просмотру в Plezy: откройте «Смотреть вместе», выберите «Войти в комнату» и введите ${code}.';
-	@override String get openSessionControls => 'Открыть управление сессией «Смотреть вместе»';
-	@override String get reconnecting => 'Переподключение...';
-	@override String get reconnectingDescription => 'Соединение прервалось. Вы автоматически вернётесь в комнату.';
-	@override String get connected => 'Подключено';
-	@override String get disconnected => 'Отключено';
-	@override String get youAreHost => 'Вы — организатор';
-	@override String hostedBy({required Object name}) => 'Организатор: ${name}';
-	@override String get hostControlsPlayback => 'Организатор управляет воспроизведением';
-	@override String get anyoneCanControl => 'Любой может управлять воспроизведением';
-	@override String get roomLocked => 'Комната заблокирована';
-	@override String get nowPlaying => 'Сейчас воспроизводится';
-	@override String get nothingPlaying => 'Ничего не воспроизводится';
-	@override String get nothingPlayingHost => 'Включите что-нибудь из любой библиотеки, чтобы показать это комнате.';
-	@override String get nothingPlayingGuest => 'Когда организатор что-нибудь включит, оно откроется здесь.';
-	@override String get notShareable => 'Для этого видео нет совпадения в каталоге, поэтому воспроизвести его смогут только те, у кого есть доступ к тому же серверу.';
-	@override String get searching => 'Поиск этого видео в ваших библиотеках...';
-	@override String get yourCopy => 'Ваша копия';
-	@override String get sharingYourCopy => 'Вы делитесь своей копией';
-	@override String playingOtherLength({required Object difference}) => 'Воспроизводится ваша копия — ${difference}';
-	@override String get mismatchTitle => 'Длительность вашей копии отличается';
-	@override String mismatchDescription({required Object difference}) => 'Наиболее подходящая из ваших копий ${difference}, чем видео в комнате. Возможно, это другая версия или монтаж.';
-	@override String get playAnyway => 'Всё равно воспроизвести';
-	@override String get chooseAnotherCopy => 'Выбрать другую копию';
-	@override String get dontPlay => 'Не воспроизводить';
-	@override String get unavailableTitle => 'У вас нет этого видео';
-	@override String get unavailableDescription => 'Plezy не удалось найти его в ваших библиотеках. Выберите копию вручную или повторите поиск.';
-	@override String get chooseCopy => 'Выбрать копию';
-	@override String get searchAgain => 'Повторить поиск';
-	@override String get noCandidates => 'В ваших библиотеках не найдено ни одной копии.';
-	@override String get choiceFailed => 'Не удалось воспроизвести эту копию для комнаты';
-	@override String lengthLonger({required Object duration}) => 'на ${duration} длиннее';
-	@override String lengthShorter({required Object duration}) => 'на ${duration} короче';
-	@override String get lengthSame => 'длительность совпадает';
-	@override String get lengthUnknown => 'длительность неизвестна';
-	@override String get joinCurrentPlayback => 'Присоединиться к текущему воспроизведению';
-	@override String get joinCurrentPlaybackDescription => 'Вернуться к материалу, который сейчас смотрит организатор';
-	@override String get stopMedia => 'Остановить видео для всех';
-	@override String get syncOffset => 'Смещение синхронизации';
-	@override String get syncOffsetDescription => 'Сдвиньте своё видео, если оно опережает комнату или отстаёт от неё.';
-	@override String offsetHint({required Object difference}) => 'Ваша копия ${difference}, чем видео в комнате.';
-	@override String applyDifference({required Object offset}) => 'Применить ${offset}';
-	@override String get offsetMinusSecond => '-1 с';
-	@override String get offsetMinusTenth => '-100 мс';
-	@override String get offsetPlusTenth => '+100 мс';
-	@override String get offsetPlusSecond => '+1 с';
-	@override String get participants => 'Участники';
+	@override String get title => 'Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ð²Ð¼ÐµÑÑ‚Ðµ';
+	@override String get description => 'Ð¡Ð¼Ð¾Ñ‚Ñ€Ð¸Ñ‚Ðµ ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð½Ð¾ Ñ Ð´Ñ€ÑƒÐ·ÑŒÑÐ¼Ð¸ Ð¸ ÑÐµÐ¼ÑŒÑ‘Ð¹';
+	@override String get createRoom => 'Ð¡Ð¾Ð·Ð´Ð°Ñ‚ÑŒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ';
+	@override String get creatingRoom => 'Ð¡Ð¾Ð·Ð´Ð°Ð½Ð¸Ðµ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹...';
+	@override String get joinRoom => 'Ð’Ð¾Ð¹Ñ‚Ð¸ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ';
+	@override String get joiningRoom => 'Ð’Ñ…Ð¾Ð´ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ...';
+	@override String get connecting => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ...';
+	@override String get relayPublic => 'ÐšÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÑŽÑ‚ Ð¿ÑƒÐ±Ð»Ð¸Ñ‡Ð½Ñ‹Ðµ ÑÐµÑ€Ð²ÐµÑ€Ñ‹ Ñ€ÐµÑ‚Ñ€Ð°Ð½ÑÐ»ÑÑ†Ð¸Ð¸ Open Watch Party.';
+	@override String relayCustom({required Object url}) => 'ÐšÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÑŽÑ‚ Ð²Ð°Ñˆ ÑÐµÑ€Ð²ÐµÑ€ Ñ€ÐµÑ‚Ñ€Ð°Ð½ÑÐ»ÑÑ†Ð¸Ð¸: ${url}.';
+	@override String get recentRooms => 'ÐÐµÐ´Ð°Ð²Ð½Ð¸Ðµ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹';
+	@override String get roomActions => 'Ð”ÐµÐ¹ÑÑ‚Ð²Ð¸Ñ Ñ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ð¾Ð¹';
+	@override String get renameRoom => 'ÐŸÐµÑ€ÐµÐ¸Ð¼ÐµÐ½Ð¾Ð²Ð°Ñ‚ÑŒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ';
+	@override String get removeRoom => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ';
+	@override String get enterRoomCode => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ ÐºÐ¾Ð´ Ð¸Ð· 6 ÑÐ¸Ð¼Ð²Ð¾Ð»Ð¾Ð², Ð¿Ð¾Ð»ÑƒÑ‡ÐµÐ½Ð½Ñ‹Ð¹ Ð¾Ñ‚ Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€Ð°.';
+	@override String get roomCode => 'ÐšÐ¾Ð´ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹';
+	@override String get paste => 'Ð’ÑÑ‚Ð°Ð²Ð¸Ñ‚ÑŒ';
+	@override String get noCodeInClipboard => 'Ð’ Ð±ÑƒÑ„ÐµÑ€Ðµ Ð¾Ð±Ð¼ÐµÐ½Ð° Ð½ÐµÑ‚ ÐºÐ¾Ð´Ð° ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹';
+	@override String get copyCode => 'Ð¡ÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ ÐºÐ¾Ð´';
+	@override String get codeCopied => 'ÐšÐ¾Ð´ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹ ÑÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½';
+	@override String get shareInvite => 'ÐŸÐ¾Ð´ÐµÐ»Ð¸Ñ‚ÑŒÑÑ Ð¿Ñ€Ð¸Ð³Ð»Ð°ÑˆÐµÐ½Ð¸ÐµÐ¼';
+	@override String get inviteCopied => 'ÐŸÑ€Ð¸Ð³Ð»Ð°ÑˆÐµÐ½Ð¸Ðµ ÑÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¾. Ð’ÑÑ‚Ð°Ð²ÑŒÑ‚Ðµ ÐµÐ³Ð¾ Ð² ÑÐ¾Ð¾Ð±Ñ‰ÐµÐ½Ð¸Ðµ.';
+	@override String inviteMessage({required Object code}) => 'ÐŸÑ€Ð¸ÑÐ¾ÐµÐ´Ð¸Ð½ÑÐ¹Ñ‚ÐµÑÑŒ Ðº ÑÐ¾Ð²Ð¼ÐµÑÑ‚Ð½Ð¾Ð¼Ñƒ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ñƒ Ð² Frenzy: Ð¾Ñ‚ÐºÑ€Ð¾Ð¹Ñ‚Ðµ Â«Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ð²Ð¼ÐµÑÑ‚ÐµÂ», Ð²Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ Â«Ð’Ð¾Ð¹Ñ‚Ð¸ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚ÑƒÂ» Ð¸ Ð²Ð²ÐµÐ´Ð¸Ñ‚Ðµ ${code}.';
+	@override String get openSessionControls => 'ÐžÑ‚ÐºÑ€Ñ‹Ñ‚ÑŒ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ ÑÐµÑÑÐ¸ÐµÐ¹ Â«Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ð²Ð¼ÐµÑÑ‚ÐµÂ»';
+	@override String get reconnecting => 'ÐŸÐµÑ€ÐµÐ¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ...';
+	@override String get reconnectingDescription => 'Ð¡Ð¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ðµ Ð¿Ñ€ÐµÑ€Ð²Ð°Ð»Ð¾ÑÑŒ. Ð’Ñ‹ Ð°Ð²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ Ð²ÐµÑ€Ð½Ñ‘Ñ‚ÐµÑÑŒ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ.';
+	@override String get connected => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾';
+	@override String get disconnected => 'ÐžÑ‚ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾';
+	@override String get youAreHost => 'Ð’Ñ‹ â€” Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€';
+	@override String hostedBy({required Object name}) => 'ÐžÑ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€: ${name}';
+	@override String get hostControlsPlayback => 'ÐžÑ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÑÐµÑ‚ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸ÐµÐ¼';
+	@override String get anyoneCanControl => 'Ð›ÑŽÐ±Ð¾Ð¹ Ð¼Ð¾Ð¶ÐµÑ‚ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÑÑ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸ÐµÐ¼';
+	@override String get roomLocked => 'ÐšÐ¾Ð¼Ð½Ð°Ñ‚Ð° Ð·Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ð½Ð°';
+	@override String get nowPlaying => 'Ð¡ÐµÐ¹Ñ‡Ð°Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑÑ';
+	@override String get nothingPlaying => 'ÐÐ¸Ñ‡ÐµÐ³Ð¾ Ð½Ðµ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑÑ';
+	@override String get nothingPlayingHost => 'Ð’ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ Ñ‡Ñ‚Ð¾-Ð½Ð¸Ð±ÑƒÐ´ÑŒ Ð¸Ð· Ð»ÑŽÐ±Ð¾Ð¹ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¿Ð¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ ÑÑ‚Ð¾ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ðµ.';
+	@override String get nothingPlayingGuest => 'ÐšÐ¾Ð³Ð´Ð° Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€ Ñ‡Ñ‚Ð¾-Ð½Ð¸Ð±ÑƒÐ´ÑŒ Ð²ÐºÐ»ÑŽÑ‡Ð¸Ñ‚, Ð¾Ð½Ð¾ Ð¾Ñ‚ÐºÑ€Ð¾ÐµÑ‚ÑÑ Ð·Ð´ÐµÑÑŒ.';
+	@override String get notShareable => 'Ð”Ð»Ñ ÑÑ‚Ð¾Ð³Ð¾ Ð²Ð¸Ð´ÐµÐ¾ Ð½ÐµÑ‚ ÑÐ¾Ð²Ð¿Ð°Ð´ÐµÐ½Ð¸Ñ Ð² ÐºÐ°Ñ‚Ð°Ð»Ð¾Ð³Ðµ, Ð¿Ð¾ÑÑ‚Ð¾Ð¼Ñƒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸ ÐµÐ³Ð¾ ÑÐ¼Ð¾Ð³ÑƒÑ‚ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ñ‚Ðµ, Ñƒ ÐºÐ¾Ð³Ð¾ ÐµÑÑ‚ÑŒ Ð´Ð¾ÑÑ‚ÑƒÐ¿ Ðº Ñ‚Ð¾Ð¼Ñƒ Ð¶Ðµ ÑÐµÑ€Ð²ÐµÑ€Ñƒ.';
+	@override String get searching => 'ÐŸÐ¾Ð¸ÑÐº ÑÑ‚Ð¾Ð³Ð¾ Ð²Ð¸Ð´ÐµÐ¾ Ð² Ð²Ð°ÑˆÐ¸Ñ… Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°Ñ…...';
+	@override String get yourCopy => 'Ð’Ð°ÑˆÐ° ÐºÐ¾Ð¿Ð¸Ñ';
+	@override String get sharingYourCopy => 'Ð’Ñ‹ Ð´ÐµÐ»Ð¸Ñ‚ÐµÑÑŒ ÑÐ²Ð¾ÐµÐ¹ ÐºÐ¾Ð¿Ð¸ÐµÐ¹';
+	@override String playingOtherLength({required Object difference}) => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑÑ Ð²Ð°ÑˆÐ° ÐºÐ¾Ð¿Ð¸Ñ â€” ${difference}';
+	@override String get mismatchTitle => 'Ð”Ð»Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚ÑŒ Ð²Ð°ÑˆÐµÐ¹ ÐºÐ¾Ð¿Ð¸Ð¸ Ð¾Ñ‚Ð»Ð¸Ñ‡Ð°ÐµÑ‚ÑÑ';
+	@override String mismatchDescription({required Object difference}) => 'ÐÐ°Ð¸Ð±Ð¾Ð»ÐµÐµ Ð¿Ð¾Ð´Ñ…Ð¾Ð´ÑÑ‰Ð°Ñ Ð¸Ð· Ð²Ð°ÑˆÐ¸Ñ… ÐºÐ¾Ð¿Ð¸Ð¹ ${difference}, Ñ‡ÐµÐ¼ Ð²Ð¸Ð´ÐµÐ¾ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ðµ. Ð’Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾, ÑÑ‚Ð¾ Ð´Ñ€ÑƒÐ³Ð°Ñ Ð²ÐµÑ€ÑÐ¸Ñ Ð¸Ð»Ð¸ Ð¼Ð¾Ð½Ñ‚Ð°Ð¶.';
+	@override String get playAnyway => 'Ð’ÑÑ‘ Ñ€Ð°Ð²Ð½Ð¾ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸';
+	@override String get chooseAnotherCopy => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ð´Ñ€ÑƒÐ³ÑƒÑŽ ÐºÐ¾Ð¿Ð¸ÑŽ';
+	@override String get dontPlay => 'ÐÐµ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ';
+	@override String get unavailableTitle => 'Ð£ Ð²Ð°Ñ Ð½ÐµÑ‚ ÑÑ‚Ð¾Ð³Ð¾ Ð²Ð¸Ð´ÐµÐ¾';
+	@override String get unavailableDescription => 'Frenzy Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð½Ð°Ð¹Ñ‚Ð¸ ÐµÐ³Ð¾ Ð² Ð²Ð°ÑˆÐ¸Ñ… Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°Ñ…. Ð’Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ ÐºÐ¾Ð¿Ð¸ÑŽ Ð²Ñ€ÑƒÑ‡Ð½ÑƒÑŽ Ð¸Ð»Ð¸ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚Ðµ Ð¿Ð¾Ð¸ÑÐº.';
+	@override String get chooseCopy => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ ÐºÐ¾Ð¿Ð¸ÑŽ';
+	@override String get searchAgain => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð¸ÑÐº';
+	@override String get noCandidates => 'Ð’ Ð²Ð°ÑˆÐ¸Ñ… Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°Ñ… Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ð¾ Ð½Ð¸ Ð¾Ð´Ð½Ð¾Ð¹ ÐºÐ¾Ð¿Ð¸Ð¸.';
+	@override String get choiceFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸ ÑÑ‚Ñƒ ÐºÐ¾Ð¿Ð¸ÑŽ Ð´Ð»Ñ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹';
+	@override String lengthLonger({required Object duration}) => 'Ð½Ð° ${duration} Ð´Ð»Ð¸Ð½Ð½ÐµÐµ';
+	@override String lengthShorter({required Object duration}) => 'Ð½Ð° ${duration} ÐºÐ¾Ñ€Ð¾Ñ‡Ðµ';
+	@override String get lengthSame => 'Ð´Ð»Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚ÑŒ ÑÐ¾Ð²Ð¿Ð°Ð´Ð°ÐµÑ‚';
+	@override String get lengthUnknown => 'Ð´Ð»Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚ÑŒ Ð½ÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ð°';
+	@override String get joinCurrentPlayback => 'ÐŸÑ€Ð¸ÑÐ¾ÐµÐ´Ð¸Ð½Ð¸Ñ‚ÑŒÑÑ Ðº Ñ‚ÐµÐºÑƒÑ‰ÐµÐ¼Ñƒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸ÑŽ';
+	@override String get joinCurrentPlaybackDescription => 'Ð’ÐµÑ€Ð½ÑƒÑ‚ÑŒÑÑ Ðº Ð¼Ð°Ñ‚ÐµÑ€Ð¸Ð°Ð»Ñƒ, ÐºÐ¾Ñ‚Ð¾Ñ€Ñ‹Ð¹ ÑÐµÐ¹Ñ‡Ð°Ñ ÑÐ¼Ð¾Ñ‚Ñ€Ð¸Ñ‚ Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€';
+	@override String get stopMedia => 'ÐžÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð²Ð¸Ð´ÐµÐ¾ Ð´Ð»Ñ Ð²ÑÐµÑ…';
+	@override String get syncOffset => 'Ð¡Ð¼ÐµÑ‰ÐµÐ½Ð¸Ðµ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸';
+	@override String get syncOffsetDescription => 'Ð¡Ð´Ð²Ð¸Ð½ÑŒÑ‚Ðµ ÑÐ²Ð¾Ñ‘ Ð²Ð¸Ð´ÐµÐ¾, ÐµÑÐ»Ð¸ Ð¾Ð½Ð¾ Ð¾Ð¿ÐµÑ€ÐµÐ¶Ð°ÐµÑ‚ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ Ð¸Ð»Ð¸ Ð¾Ñ‚ÑÑ‚Ð°Ñ‘Ñ‚ Ð¾Ñ‚ Ð½ÐµÑ‘.';
+	@override String offsetHint({required Object difference}) => 'Ð’Ð°ÑˆÐ° ÐºÐ¾Ð¿Ð¸Ñ ${difference}, Ñ‡ÐµÐ¼ Ð²Ð¸Ð´ÐµÐ¾ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ðµ.';
+	@override String applyDifference({required Object offset}) => 'ÐŸÑ€Ð¸Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ ${offset}';
+	@override String get offsetMinusSecond => '-1 Ñ';
+	@override String get offsetMinusTenth => '-100 Ð¼Ñ';
+	@override String get offsetPlusTenth => '+100 Ð¼Ñ';
+	@override String get offsetPlusSecond => '+1 Ñ';
+	@override String get participants => 'Ð£Ñ‡Ð°ÑÑ‚Ð½Ð¸ÐºÐ¸';
 	@override String participantCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n,
-		one: '${n} участник',
-		few: '${n} участника',
-		many: '${n} участников',
-		other: '${n} участника',
+		one: '${n} ÑƒÑ‡Ð°ÑÑ‚Ð½Ð¸Ðº',
+		few: '${n} ÑƒÑ‡Ð°ÑÑ‚Ð½Ð¸ÐºÐ°',
+		many: '${n} ÑƒÑ‡Ð°ÑÑ‚Ð½Ð¸ÐºÐ¾Ð²',
+		other: '${n} ÑƒÑ‡Ð°ÑÑ‚Ð½Ð¸ÐºÐ°',
 	);
-	@override String get hostBadge => 'ОРГАНИЗАТОР';
-	@override String nameYou({required Object name}) => '${name} (вы)';
-	@override String get playerIdle => 'Бездействует';
-	@override String get playerLoading => 'Загрузка';
-	@override String get playerReady => 'Готов';
-	@override String get playerBuffering => 'Буферизация';
-	@override String get matchSearching => 'Поиск';
-	@override String get matchMatched => 'Видео есть';
-	@override String get matchMismatched => 'Другая длительность';
-	@override String get matchUnavailable => 'Видео нет';
-	@override String participantOffset({required Object offset}) => 'Смещение ${offset}';
-	@override String get makeHost => 'Назначить организатором';
-	@override String get makeHostQuestion => 'Передать роль организатора?';
-	@override String makeHostConfirm({required Object name}) => '${name} будет управлять воспроизведением и вести сессию для всех.';
-	@override String get transfer => 'Передать';
-	@override String get removeParticipant => 'Исключить из комнаты';
-	@override String removeParticipantQuestion({required Object name}) => 'Исключить ${name}?';
-	@override String removeParticipantConfirm({required Object name}) => '${name} покинет комнату. Участник сможет снова войти по коду, если вы не заблокируете комнату.';
-	@override String get remove => 'Исключить';
-	@override String get roomSettings => 'Настройки комнаты';
-	@override String get letEveryoneControl => 'Разрешить всем управлять воспроизведением';
-	@override String get lockRoom => 'Заблокировать комнату';
-	@override String get lockRoomDescription => 'Новые участники не смогут войти';
-	@override String get leaveRoom => 'Покинуть комнату';
-	@override String get leaveRoomQuestion => 'Покинуть комнату?';
-	@override String get leaveRoomConfirm => 'Вы сможете вернуться по коду комнаты.';
-	@override String get leave => 'Покинуть';
-	@override String get endRoom => 'Закрыть комнату';
-	@override String get endRoomQuestion => 'Закрыть комнату?';
-	@override String get endRoomConfirm => 'Комната будет закрыта для всех.';
-	@override String get end => 'Завершить';
-	@override String get playBlockedTitle => 'Воспроизведение не началось';
-	@override String get playBlockedDescription => 'Нажмите «Воспроизвести», чтобы смотреть вместе с комнатой.';
+	@override String get hostBadge => 'ÐžÐ Ð“ÐÐÐ˜Ð—ÐÐ¢ÐžÐ ';
+	@override String nameYou({required Object name}) => '${name} (Ð²Ñ‹)';
+	@override String get playerIdle => 'Ð‘ÐµÐ·Ð´ÐµÐ¹ÑÑ‚Ð²ÑƒÐµÑ‚';
+	@override String get playerLoading => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ°';
+	@override String get playerReady => 'Ð“Ð¾Ñ‚Ð¾Ð²';
+	@override String get playerBuffering => 'Ð‘ÑƒÑ„ÐµÑ€Ð¸Ð·Ð°Ñ†Ð¸Ñ';
+	@override String get matchSearching => 'ÐŸÐ¾Ð¸ÑÐº';
+	@override String get matchMatched => 'Ð’Ð¸Ð´ÐµÐ¾ ÐµÑÑ‚ÑŒ';
+	@override String get matchMismatched => 'Ð”Ñ€ÑƒÐ³Ð°Ñ Ð´Ð»Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚ÑŒ';
+	@override String get matchUnavailable => 'Ð’Ð¸Ð´ÐµÐ¾ Ð½ÐµÑ‚';
+	@override String participantOffset({required Object offset}) => 'Ð¡Ð¼ÐµÑ‰ÐµÐ½Ð¸Ðµ ${offset}';
+	@override String get makeHost => 'ÐÐ°Ð·Ð½Ð°Ñ‡Ð¸Ñ‚ÑŒ Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€Ð¾Ð¼';
+	@override String get makeHostQuestion => 'ÐŸÐµÑ€ÐµÐ´Ð°Ñ‚ÑŒ Ñ€Ð¾Ð»ÑŒ Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€Ð°?';
+	@override String makeHostConfirm({required Object name}) => '${name} Ð±ÑƒÐ´ÐµÑ‚ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÑÑ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸ÐµÐ¼ Ð¸ Ð²ÐµÑÑ‚Ð¸ ÑÐµÑÑÐ¸ÑŽ Ð´Ð»Ñ Ð²ÑÐµÑ….';
+	@override String get transfer => 'ÐŸÐµÑ€ÐµÐ´Ð°Ñ‚ÑŒ';
+	@override String get removeParticipant => 'Ð˜ÑÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Ð¸Ð· ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹';
+	@override String removeParticipantQuestion({required Object name}) => 'Ð˜ÑÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ ${name}?';
+	@override String removeParticipantConfirm({required Object name}) => '${name} Ð¿Ð¾ÐºÐ¸Ð½ÐµÑ‚ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ. Ð£Ñ‡Ð°ÑÑ‚Ð½Ð¸Ðº ÑÐ¼Ð¾Ð¶ÐµÑ‚ ÑÐ½Ð¾Ð²Ð° Ð²Ð¾Ð¹Ñ‚Ð¸ Ð¿Ð¾ ÐºÐ¾Ð´Ñƒ, ÐµÑÐ»Ð¸ Ð²Ñ‹ Ð½Ðµ Ð·Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€ÑƒÐµÑ‚Ðµ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ.';
+	@override String get remove => 'Ð˜ÑÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ';
+	@override String get roomSettings => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹';
+	@override String get letEveryoneControl => 'Ð Ð°Ð·Ñ€ÐµÑˆÐ¸Ñ‚ÑŒ Ð²ÑÐµÐ¼ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÑÑ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸ÐµÐ¼';
+	@override String get lockRoom => 'Ð—Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ';
+	@override String get lockRoomDescription => 'ÐÐ¾Ð²Ñ‹Ðµ ÑƒÑ‡Ð°ÑÑ‚Ð½Ð¸ÐºÐ¸ Ð½Ðµ ÑÐ¼Ð¾Ð³ÑƒÑ‚ Ð²Ð¾Ð¹Ñ‚Ð¸';
+	@override String get leaveRoom => 'ÐŸÐ¾ÐºÐ¸Ð½ÑƒÑ‚ÑŒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ';
+	@override String get leaveRoomQuestion => 'ÐŸÐ¾ÐºÐ¸Ð½ÑƒÑ‚ÑŒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ?';
+	@override String get leaveRoomConfirm => 'Ð’Ñ‹ ÑÐ¼Ð¾Ð¶ÐµÑ‚Ðµ Ð²ÐµÑ€Ð½ÑƒÑ‚ÑŒÑÑ Ð¿Ð¾ ÐºÐ¾Ð´Ñƒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹.';
+	@override String get leave => 'ÐŸÐ¾ÐºÐ¸Ð½ÑƒÑ‚ÑŒ';
+	@override String get endRoom => 'Ð—Ð°ÐºÑ€Ñ‹Ñ‚ÑŒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ';
+	@override String get endRoomQuestion => 'Ð—Ð°ÐºÑ€Ñ‹Ñ‚ÑŒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ?';
+	@override String get endRoomConfirm => 'ÐšÐ¾Ð¼Ð½Ð°Ñ‚Ð° Ð±ÑƒÐ´ÐµÑ‚ Ð·Ð°ÐºÑ€Ñ‹Ñ‚Ð° Ð´Ð»Ñ Ð²ÑÐµÑ….';
+	@override String get end => 'Ð—Ð°Ð²ÐµÑ€ÑˆÐ¸Ñ‚ÑŒ';
+	@override String get playBlockedTitle => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð½Ðµ Ð½Ð°Ñ‡Ð°Ð»Ð¾ÑÑŒ';
+	@override String get playBlockedDescription => 'ÐÐ°Ð¶Ð¼Ð¸Ñ‚Ðµ Â«Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸Â», Ñ‡Ñ‚Ð¾Ð±Ñ‹ ÑÐ¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ð²Ð¼ÐµÑÑ‚Ðµ Ñ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ð¾Ð¹.';
 	@override late final _Translations$watchTogether$notices$ru notices = _Translations$watchTogether$notices$ru._(_root);
 	@override late final _Translations$watchTogether$ended$ru ended = _Translations$watchTogether$ended$ru._(_root);
 	@override late final _Translations$watchTogether$errors$ru errors = _Translations$watchTogether$errors$ru._(_root);
-	@override String untitledEpisode({required Object number}) => 'Эпизод ${number}';
+	@override String untitledEpisode({required Object number}) => 'Ð­Ð¿Ð¸Ð·Ð¾Ð´ ${number}';
 }
 
 // Path: downloads
@@ -1940,107 +1940,107 @@ class _Translations$downloads$ru extends Translations$downloads$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Загрузки';
-	@override String get manage => 'Управление';
-	@override String get tvShows => 'Сериалы';
-	@override String get movies => 'Фильмы';
-	@override String get music => 'Музыка';
-	@override String tracksQueued({required Object count}) => '${count} треков в очереди на загрузку';
-	@override String get noDownloads => 'Загрузок пока нет';
-	@override String get noDownloadsDescription => 'Загруженный контент появится здесь для просмотра офлайн';
-	@override String get downloadNow => 'Загрузить';
-	@override String get deleteDownload => 'Удалить загрузку';
-	@override String get retryDownload => 'Повторить загрузку';
-	@override String get downloadQueued => 'Загрузка поставлена в очередь';
-	@override String get downloadResumed => 'Загрузка возобновлена';
-	@override String get serverErrorBitrate => 'Ошибка сервера: файл может превышать установленное на сервере ограничение битрейта';
-	@override String get storageFull => 'Загрузки остановлены, чтобы сохранить свободное место. Освободите место или выберите другое расположение для загрузок и повторите попытку.';
-	@override String get storageUnavailable => 'Загрузки остановлены, так как не удалось проверить доступное место. Проверьте место загрузки и повторите попытку.';
-	@override String episodesQueued({required Object count}) => '${count} эпизодов поставлено в очередь загрузки';
-	@override String get downloadDeleted => 'Загрузка удалена';
-	@override String deleteConfirm({required Object title}) => 'Удалить "${title}" с этого устройства?';
-	@override String get deleteCollectionDownloads => 'Удалить загрузки';
-	@override String deleteCollectionDownloadsConfirm({required Object title}) => 'Удалить все загрузки из «${title}» с этого устройства?';
-	@override String get collectionDownloadsDeleted => 'Загрузки удалены';
-	@override String get cancelledDownloadTitle => 'Загрузка отменена';
-	@override String get cancelledDownloadMessage => 'Эта загрузка была отменена. Что вы хотите сделать?';
-	@override String get allEpisodesAlreadyDownloaded => 'Все эпизоды уже загружены';
-	@override String get resumeDownload => 'Возобновить загрузку';
-	@override String get cancelledDownload => 'Загрузка отменена';
-	@override String syncingFile({required Object file, required Object status}) => '${file} (синхронизация ${status})';
-	@override String downloadedFileClickToComplete({required Object file}) => '${file} загружен — нажмите, чтобы завершить';
-	@override String get partialDownloadClickToComplete => 'Частично загружено — нажмите, чтобы завершить';
-	@override String get deleting => 'Удаление...';
-	@override String deletingWithProgress({required Object title, required Object current, required Object total}) => 'Удаление ${title}... (${current} из ${total})';
-	@override String get queuedTooltip => 'В очереди';
-	@override String queuedFilesTooltip({required Object files}) => 'В очереди: ${files}';
-	@override String get downloadingTooltip => 'Загрузка...';
-	@override String downloadingFilesTooltip({required Object files}) => 'Загрузка ${files}';
-	@override String get noDownloadsTree => 'Нет загрузок';
-	@override String get pauseAll => 'Приостановить все';
-	@override String get resumeAll => 'Возобновить все';
-	@override String get retryAll => 'Повторить все';
-	@override String get retryFailed => 'Повторить неудачные загрузки';
-	@override String get deleteAll => 'Удалить все';
-	@override String get selectVersion => 'Выбрать версию';
-	@override String get allEpisodes => 'Все эпизоды';
-	@override String get unwatchedOnly => 'Только непросмотренные';
-	@override String nextNUnwatched({required Object count}) => 'Следующие ${count} непросмотренных';
-	@override String get customAmount => 'Указать количество...';
-	@override String get includeSpecials => 'Включить спецвыпуски';
-	@override String get howManyEpisodes => 'Сколько эпизодов?';
-	@override String get invalidEpisodeCount => 'Введите допустимое количество эпизодов.';
-	@override String get keepSynced => 'Синхронизировать';
-	@override String get downloadOnce => 'Скачать один раз';
-	@override String keepNUnwatched({required Object count}) => 'Хранить ${count} непросмотренных';
-	@override String get editSyncRule => 'Редактировать правило синхронизации';
-	@override String get removeSyncRule => 'Удалить правило синхронизации';
-	@override String removeSyncRuleConfirm({required Object title}) => 'Прекратить синхронизацию «${title}»? Скачанные эпизоды будут сохранены.';
-	@override String removeListSyncRuleConfirm({required Object title}) => 'Прекратить синхронизацию "${title}"?';
-	@override String get deleteSyncRuleDownloads => 'Также удалить связанные загрузки';
-	@override String get deleteSyncRuleDownloadsDescription => 'Загрузки, используемые другим правилом синхронизации или профилем, будут сохранены.';
-	@override String syncRuleCreated({required Object count}) => 'Правило синхронизации создано — хранится ${count} непросмотренных эпизодов';
-	@override String get syncRuleUpdated => 'Правило синхронизации обновлено';
-	@override String get syncRuleRemoved => 'Правило синхронизации удалено';
-	@override String get syncRuleAndDownloadsRemoved => 'Правило синхронизации и связанные загрузки удалены';
-	@override String get syncRuleCleanupBusy => 'Правила синхронизации сейчас обновляются. Попробуйте снова чуть позже.';
-	@override String get syncRuleCleanupUnavailable => 'Не удалось надёжно определить связанные загрузки. Переподключите сервер и повторите попытку либо удалите правило без удаления загрузок.';
-	@override String syncedNewEpisodes({required Object count, required Object title}) => 'Синхронизировано ${count} новых эпизодов для ${title}';
-	@override String get activeSyncRules => 'Правила синхронизации';
-	@override String get noSyncRules => 'Нет правил синхронизации';
-	@override String get manageSyncRule => 'Управление синхронизацией';
-	@override String get editEpisodeCount => 'Количество эпизодов';
-	@override String get editSyncFilter => 'Фильтр синхронизации';
-	@override String get syncAllItems => 'Синхронизация всех элементов';
-	@override String get syncUnwatchedItems => 'Синхронизация непросмотренных элементов';
-	@override String syncRuleServerContext({required Object server, required Object status}) => 'Сервер: ${server} • ${status}';
-	@override String get syncRuleAvailable => 'Доступен';
-	@override String get syncRuleOffline => 'Офлайн';
-	@override String get syncRuleSignInRequired => 'Требуется вход';
-	@override String get syncRuleAccessDenied => 'Доступ запрещён';
-	@override String get syncRuleNotAvailableForProfile => 'Недоступно для текущего профиля';
-	@override String get syncRuleUnknownServer => 'Неизвестный сервер';
-	@override String get syncRuleListCreated => 'Правило синхронизации создано';
+	@override String get title => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸';
+	@override String get manage => 'Ð£Ð¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ';
+	@override String get tvShows => 'Ð¡ÐµÑ€Ð¸Ð°Ð»Ñ‹';
+	@override String get movies => 'Ð¤Ð¸Ð»ÑŒÐ¼Ñ‹';
+	@override String get music => 'ÐœÑƒÐ·Ñ‹ÐºÐ°';
+	@override String tracksQueued({required Object count}) => '${count} Ñ‚Ñ€ÐµÐºÐ¾Ð² Ð² Ð¾Ñ‡ÐµÑ€ÐµÐ´Ð¸ Ð½Ð° Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ';
+	@override String get noDownloads => 'Ð—Ð°Ð³Ñ€ÑƒÐ·Ð¾Ðº Ð¿Ð¾ÐºÐ° Ð½ÐµÑ‚';
+	@override String get noDownloadsDescription => 'Ð—Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½Ð½Ñ‹Ð¹ ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚ Ð¿Ð¾ÑÐ²Ð¸Ñ‚ÑÑ Ð·Ð´ÐµÑÑŒ Ð´Ð»Ñ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð° Ð¾Ñ„Ð»Ð°Ð¹Ð½';
+	@override String get downloadNow => 'Ð—Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ';
+	@override String get deleteDownload => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ';
+	@override String get retryDownload => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ';
+	@override String get downloadQueued => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð° Ð² Ð¾Ñ‡ÐµÑ€ÐµÐ´ÑŒ';
+	@override String get downloadResumed => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ð²Ð¾Ð·Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð°';
+	@override String get serverErrorBitrate => 'ÐžÑˆÐ¸Ð±ÐºÐ° ÑÐµÑ€Ð²ÐµÑ€Ð°: Ñ„Ð°Ð¹Ð» Ð¼Ð¾Ð¶ÐµÑ‚ Ð¿Ñ€ÐµÐ²Ñ‹ÑˆÐ°Ñ‚ÑŒ ÑƒÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð½Ð¾Ðµ Ð½Ð° ÑÐµÑ€Ð²ÐµÑ€Ðµ Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ð¸Ðµ Ð±Ð¸Ñ‚Ñ€ÐµÐ¹Ñ‚Ð°';
+	@override String get storageFull => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ñ‹, Ñ‡Ñ‚Ð¾Ð±Ñ‹ ÑÐ¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ ÑÐ²Ð¾Ð±Ð¾Ð´Ð½Ð¾Ðµ Ð¼ÐµÑÑ‚Ð¾. ÐžÑÐ²Ð¾Ð±Ð¾Ð´Ð¸Ñ‚Ðµ Ð¼ÐµÑÑ‚Ð¾ Ð¸Ð»Ð¸ Ð²Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ Ð´Ñ€ÑƒÐ³Ð¾Ðµ Ñ€Ð°ÑÐ¿Ð¾Ð»Ð¾Ð¶ÐµÐ½Ð¸Ðµ Ð´Ð»Ñ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¾Ðº Ð¸ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ.';
+	@override String get storageUnavailable => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ñ‹, Ñ‚Ð°Ðº ÐºÐ°Ðº Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾Ðµ Ð¼ÐµÑÑ‚Ð¾. ÐŸÑ€Ð¾Ð²ÐµÑ€ÑŒÑ‚Ðµ Ð¼ÐµÑÑ‚Ð¾ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¸ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ.';
+	@override String episodesQueued({required Object count}) => '${count} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð² Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð¾ Ð² Ð¾Ñ‡ÐµÑ€ÐµÐ´ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸';
+	@override String get downloadDeleted => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° ÑƒÐ´Ð°Ð»ÐµÐ½Ð°';
+	@override String deleteConfirm({required Object title}) => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ "${title}" Ñ ÑÑ‚Ð¾Ð³Ð¾ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°?';
+	@override String get deleteCollectionDownloads => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸';
+	@override String deleteCollectionDownloadsConfirm({required Object title}) => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð²ÑÐµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¸Ð· Â«${title}Â» Ñ ÑÑ‚Ð¾Ð³Ð¾ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°?';
+	@override String get collectionDownloadsDeleted => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹';
+	@override String get cancelledDownloadTitle => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ð¾Ñ‚Ð¼ÐµÐ½ÐµÐ½Ð°';
+	@override String get cancelledDownloadMessage => 'Ð­Ñ‚Ð° Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ð±Ñ‹Ð»Ð° Ð¾Ñ‚Ð¼ÐµÐ½ÐµÐ½Ð°. Ð§Ñ‚Ð¾ Ð²Ñ‹ Ñ…Ð¾Ñ‚Ð¸Ñ‚Ðµ ÑÐ´ÐµÐ»Ð°Ñ‚ÑŒ?';
+	@override String get allEpisodesAlreadyDownloaded => 'Ð’ÑÐµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹ ÑƒÐ¶Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½Ñ‹';
+	@override String get resumeDownload => 'Ð’Ð¾Ð·Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ';
+	@override String get cancelledDownload => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ð¾Ñ‚Ð¼ÐµÐ½ÐµÐ½Ð°';
+	@override String syncingFile({required Object file, required Object status}) => '${file} (ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ñ ${status})';
+	@override String downloadedFileClickToComplete({required Object file}) => '${file} Ð·Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½ â€” Ð½Ð°Ð¶Ð¼Ð¸Ñ‚Ðµ, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð·Ð°Ð²ÐµÑ€ÑˆÐ¸Ñ‚ÑŒ';
+	@override String get partialDownloadClickToComplete => 'Ð§Ð°ÑÑ‚Ð¸Ñ‡Ð½Ð¾ Ð·Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½Ð¾ â€” Ð½Ð°Ð¶Ð¼Ð¸Ñ‚Ðµ, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð·Ð°Ð²ÐµÑ€ÑˆÐ¸Ñ‚ÑŒ';
+	@override String get deleting => 'Ð£Ð´Ð°Ð»ÐµÐ½Ð¸Ðµ...';
+	@override String deletingWithProgress({required Object title, required Object current, required Object total}) => 'Ð£Ð´Ð°Ð»ÐµÐ½Ð¸Ðµ ${title}... (${current} Ð¸Ð· ${total})';
+	@override String get queuedTooltip => 'Ð’ Ð¾Ñ‡ÐµÑ€ÐµÐ´Ð¸';
+	@override String queuedFilesTooltip({required Object files}) => 'Ð’ Ð¾Ñ‡ÐµÑ€ÐµÐ´Ð¸: ${files}';
+	@override String get downloadingTooltip => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ°...';
+	@override String downloadingFilesTooltip({required Object files}) => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° ${files}';
+	@override String get noDownloadsTree => 'ÐÐµÑ‚ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¾Ðº';
+	@override String get pauseAll => 'ÐŸÑ€Ð¸Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð²ÑÐµ';
+	@override String get resumeAll => 'Ð’Ð¾Ð·Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð²ÑÐµ';
+	@override String get retryAll => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚ÑŒ Ð²ÑÐµ';
+	@override String get retryFailed => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚ÑŒ Ð½ÐµÑƒÐ´Ð°Ñ‡Ð½Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸';
+	@override String get deleteAll => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð²ÑÐµ';
+	@override String get selectVersion => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ð²ÐµÑ€ÑÐ¸ÑŽ';
+	@override String get allEpisodes => 'Ð’ÑÐµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹';
+	@override String get unwatchedOnly => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ðµ';
+	@override String nextNUnwatched({required Object count}) => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð¸Ðµ ${count} Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ…';
+	@override String get customAmount => 'Ð£ÐºÐ°Ð·Ð°Ñ‚ÑŒ ÐºÐ¾Ð»Ð¸Ñ‡ÐµÑÑ‚Ð²Ð¾...';
+	@override String get includeSpecials => 'Ð’ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ ÑÐ¿ÐµÑ†Ð²Ñ‹Ð¿ÑƒÑÐºÐ¸';
+	@override String get howManyEpisodes => 'Ð¡ÐºÐ¾Ð»ÑŒÐºÐ¾ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²?';
+	@override String get invalidEpisodeCount => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð´Ð¾Ð¿ÑƒÑÑ‚Ð¸Ð¼Ð¾Ðµ ÐºÐ¾Ð»Ð¸Ñ‡ÐµÑÑ‚Ð²Ð¾ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð².';
+	@override String get keepSynced => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ';
+	@override String get downloadOnce => 'Ð¡ÐºÐ°Ñ‡Ð°Ñ‚ÑŒ Ð¾Ð´Ð¸Ð½ Ñ€Ð°Ð·';
+	@override String keepNUnwatched({required Object count}) => 'Ð¥Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ ${count} Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ…';
+	@override String get editSyncRule => 'Ð ÐµÐ´Ð°ÐºÑ‚Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð¿Ñ€Ð°Ð²Ð¸Ð»Ð¾ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸';
+	@override String get removeSyncRule => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð°Ð²Ð¸Ð»Ð¾ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸';
+	@override String removeSyncRuleConfirm({required Object title}) => 'ÐŸÑ€ÐµÐºÑ€Ð°Ñ‚Ð¸Ñ‚ÑŒ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸ÑŽ Â«${title}Â»? Ð¡ÐºÐ°Ñ‡Ð°Ð½Ð½Ñ‹Ðµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹ Ð±ÑƒÐ´ÑƒÑ‚ ÑÐ¾Ñ…Ñ€Ð°Ð½ÐµÐ½Ñ‹.';
+	@override String removeListSyncRuleConfirm({required Object title}) => 'ÐŸÑ€ÐµÐºÑ€Ð°Ñ‚Ð¸Ñ‚ÑŒ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸ÑŽ "${title}"?';
+	@override String get deleteSyncRuleDownloads => 'Ð¢Ð°ÐºÐ¶Ðµ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÐ²ÑÐ·Ð°Ð½Ð½Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸';
+	@override String get deleteSyncRuleDownloadsDescription => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸, Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐµÐ¼Ñ‹Ðµ Ð´Ñ€ÑƒÐ³Ð¸Ð¼ Ð¿Ñ€Ð°Ð²Ð¸Ð»Ð¾Ð¼ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸ Ð¸Ð»Ð¸ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÐµÐ¼, Ð±ÑƒÐ´ÑƒÑ‚ ÑÐ¾Ñ…Ñ€Ð°Ð½ÐµÐ½Ñ‹.';
+	@override String syncRuleCreated({required Object count}) => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð¾ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸ ÑÐ¾Ð·Ð´Ð°Ð½Ð¾ â€” Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑÑ ${count} Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ… ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²';
+	@override String get syncRuleUpdated => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð¾ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¾';
+	@override String get syncRuleRemoved => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð¾ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸ ÑƒÐ´Ð°Ð»ÐµÐ½Ð¾';
+	@override String get syncRuleAndDownloadsRemoved => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð¾ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸ Ð¸ ÑÐ²ÑÐ·Ð°Ð½Ð½Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹';
+	@override String get syncRuleCleanupBusy => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð° ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸ ÑÐµÐ¹Ñ‡Ð°Ñ Ð¾Ð±Ð½Ð¾Ð²Ð»ÑÑŽÑ‚ÑÑ. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð° Ñ‡ÑƒÑ‚ÑŒ Ð¿Ð¾Ð·Ð¶Ðµ.';
+	@override String get syncRuleCleanupUnavailable => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð½Ð°Ð´Ñ‘Ð¶Ð½Ð¾ Ð¾Ð¿Ñ€ÐµÐ´ÐµÐ»Ð¸Ñ‚ÑŒ ÑÐ²ÑÐ·Ð°Ð½Ð½Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸. ÐŸÐµÑ€ÐµÐ¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ ÑÐµÑ€Ð²ÐµÑ€ Ð¸ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ Ð»Ð¸Ð±Ð¾ ÑƒÐ´Ð°Ð»Ð¸Ñ‚Ðµ Ð¿Ñ€Ð°Ð²Ð¸Ð»Ð¾ Ð±ÐµÐ· ÑƒÐ´Ð°Ð»ÐµÐ½Ð¸Ñ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¾Ðº.';
+	@override String syncedNewEpisodes({required Object count, required Object title}) => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¾ ${count} Ð½Ð¾Ð²Ñ‹Ñ… ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð² Ð´Ð»Ñ ${title}';
+	@override String get activeSyncRules => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð° ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸';
+	@override String get noSyncRules => 'ÐÐµÑ‚ Ð¿Ñ€Ð°Ð²Ð¸Ð» ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸';
+	@override String get manageSyncRule => 'Ð£Ð¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸ÐµÐ¹';
+	@override String get editEpisodeCount => 'ÐšÐ¾Ð»Ð¸Ñ‡ÐµÑÑ‚Ð²Ð¾ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²';
+	@override String get editSyncFilter => 'Ð¤Ð¸Ð»ÑŒÑ‚Ñ€ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸';
+	@override String get syncAllItems => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ñ Ð²ÑÐµÑ… ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð¾Ð²';
+	@override String get syncUnwatchedItems => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ñ Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ… ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð¾Ð²';
+	@override String syncRuleServerContext({required Object server, required Object status}) => 'Ð¡ÐµÑ€Ð²ÐµÑ€: ${server} â€¢ ${status}';
+	@override String get syncRuleAvailable => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½';
+	@override String get syncRuleOffline => 'ÐžÑ„Ð»Ð°Ð¹Ð½';
+	@override String get syncRuleSignInRequired => 'Ð¢Ñ€ÐµÐ±ÑƒÐµÑ‚ÑÑ Ð²Ñ…Ð¾Ð´';
+	@override String get syncRuleAccessDenied => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿ Ð·Ð°Ð¿Ñ€ÐµÑ‰Ñ‘Ð½';
+	@override String get syncRuleNotAvailableForProfile => 'ÐÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ Ð´Ð»Ñ Ñ‚ÐµÐºÑƒÑ‰ÐµÐ³Ð¾ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ';
+	@override String get syncRuleUnknownServer => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ñ‹Ð¹ ÑÐµÑ€Ð²ÐµÑ€';
+	@override String get syncRuleListCreated => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð¾ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸ ÑÐ¾Ð·Ð´Ð°Ð½Ð¾';
 	@override late final _Translations$downloads$backgroundWarning$ru backgroundWarning = _Translations$downloads$backgroundWarning$ru._(_root);
-	@override String get options => 'Параметры загрузок';
+	@override String get options => 'ÐŸÐ°Ñ€Ð°Ð¼ÐµÑ‚Ñ€Ñ‹ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¾Ðº';
 	@override late final _Translations$downloads$groupings$ru groupings = _Translations$downloads$groupings$ru._(_root);
-	@override String get unknownLibrary => 'Неизвестная библиотека';
-	@override String get unknownShow => 'Неизвестный сериал';
-	@override String get unknownSeason => 'Неизвестный сезон';
-	@override String get unknownAlbum => 'Неизвестный альбом';
-	@override String completedOfTotal({required Object completed, required Object total}) => 'Завершено: ${completed}/${total}';
-	@override String get errorFileNotFound => 'Файл не найден (404)';
-	@override String get errorDownloadNotAllowed => 'Сервер не разрешает загрузку (403)';
-	@override String get errorDownloadFailed => 'Не удалось выполнить загрузку';
-	@override String errorDownloadFailedWithReason({required Object reason}) => 'Не удалось выполнить загрузку: ${reason}';
-	@override String errorHttpStatus({required Object status}) => 'Не удалось выполнить загрузку (HTTP ${status})';
-	@override String errorPostProcessing({required Object reason}) => 'Не удалось выполнить постобработку: ${reason}';
-	@override String get reasonFileNotSaved => 'не удалось сохранить файл на этом устройстве';
-	@override String get reasonCannotResume => 'не удалось возобновить частичную загрузку';
-	@override String get reasonDeviceStorageFull => 'на этом устройстве закончилось место';
-	@override String get notificationDownloading => 'Загрузка...';
-	@override String get notificationComplete => 'Загрузка завершена';
-	@override String get notificationPaused => 'Загрузка приостановлена';
+	@override String get unknownLibrary => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ð°Ñ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°';
+	@override String get unknownShow => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ñ‹Ð¹ ÑÐµÑ€Ð¸Ð°Ð»';
+	@override String get unknownSeason => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ñ‹Ð¹ ÑÐµÐ·Ð¾Ð½';
+	@override String get unknownAlbum => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ñ‹Ð¹ Ð°Ð»ÑŒÐ±Ð¾Ð¼';
+	@override String completedOfTotal({required Object completed, required Object total}) => 'Ð—Ð°Ð²ÐµÑ€ÑˆÐµÐ½Ð¾: ${completed}/${total}';
+	@override String get errorFileNotFound => 'Ð¤Ð°Ð¹Ð» Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½ (404)';
+	@override String get errorDownloadNotAllowed => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð½Ðµ Ñ€Ð°Ð·Ñ€ÐµÑˆÐ°ÐµÑ‚ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ (403)';
+	@override String get errorDownloadFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ñ‹Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ';
+	@override String errorDownloadFailedWithReason({required Object reason}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ñ‹Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ: ${reason}';
+	@override String errorHttpStatus({required Object status}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ñ‹Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ (HTTP ${status})';
+	@override String errorPostProcessing({required Object reason}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ñ‹Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÑŒ Ð¿Ð¾ÑÑ‚Ð¾Ð±Ñ€Ð°Ð±Ð¾Ñ‚ÐºÑƒ: ${reason}';
+	@override String get reasonFileNotSaved => 'Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ Ñ„Ð°Ð¹Ð» Ð½Ð° ÑÑ‚Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ';
+	@override String get reasonCannotResume => 'Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ð¾Ð·Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ñ‡Ð°ÑÑ‚Ð¸Ñ‡Ð½ÑƒÑŽ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ';
+	@override String get reasonDeviceStorageFull => 'Ð½Ð° ÑÑ‚Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ Ð·Ð°ÐºÐ¾Ð½Ñ‡Ð¸Ð»Ð¾ÑÑŒ Ð¼ÐµÑÑ‚Ð¾';
+	@override String get notificationDownloading => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ°...';
+	@override String get notificationComplete => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ð·Ð°Ð²ÐµÑ€ÑˆÐµÐ½Ð°';
+	@override String get notificationPaused => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ð¿Ñ€Ð¸Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð°';
 }
 
 // Path: shaders
@@ -2050,21 +2050,21 @@ class _Translations$shaders$ru extends Translations$shaders$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Шейдеры';
-	@override String get noShaderDescription => 'Без улучшения видео';
-	@override String get nvscalerDescription => 'Масштабирование NVIDIA для более чёткого видео';
-	@override String get artcnnVariantNeutral => 'Нейтральный';
-	@override String get artcnnVariantDenoise => 'Шумоподавление';
-	@override String get artcnnVariantDenoiseSharpen => 'Шумоподавление + резкость';
-	@override String get qualityFast => 'Быстрый';
-	@override String get qualityHQ => 'Высокое качество';
-	@override String get mode => 'Режим';
-	@override String get importShader => 'Импортировать шейдер';
-	@override String get customShaderDescription => 'Пользовательский GLSL шейдер';
-	@override String get shaderImported => 'Шейдер импортирован';
-	@override String get shaderImportFailed => 'Не удалось импортировать шейдер';
-	@override String get deleteShader => 'Удалить шейдер';
-	@override String deleteShaderConfirm({required Object name}) => 'Удалить "${name}"?';
+	@override String get title => 'Ð¨ÐµÐ¹Ð´ÐµÑ€Ñ‹';
+	@override String get noShaderDescription => 'Ð‘ÐµÐ· ÑƒÐ»ÑƒÑ‡ÑˆÐµÐ½Ð¸Ñ Ð²Ð¸Ð´ÐµÐ¾';
+	@override String get nvscalerDescription => 'ÐœÐ°ÑÑˆÑ‚Ð°Ð±Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ NVIDIA Ð´Ð»Ñ Ð±Ð¾Ð»ÐµÐµ Ñ‡Ñ‘Ñ‚ÐºÐ¾Ð³Ð¾ Ð²Ð¸Ð´ÐµÐ¾';
+	@override String get artcnnVariantNeutral => 'ÐÐµÐ¹Ñ‚Ñ€Ð°Ð»ÑŒÐ½Ñ‹Ð¹';
+	@override String get artcnnVariantDenoise => 'Ð¨ÑƒÐ¼Ð¾Ð¿Ð¾Ð´Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ';
+	@override String get artcnnVariantDenoiseSharpen => 'Ð¨ÑƒÐ¼Ð¾Ð¿Ð¾Ð´Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ + Ñ€ÐµÐ·ÐºÐ¾ÑÑ‚ÑŒ';
+	@override String get qualityFast => 'Ð‘Ñ‹ÑÑ‚Ñ€Ñ‹Ð¹';
+	@override String get qualityHQ => 'Ð’Ñ‹ÑÐ¾ÐºÐ¾Ðµ ÐºÐ°Ñ‡ÐµÑÑ‚Ð²Ð¾';
+	@override String get mode => 'Ð ÐµÐ¶Ð¸Ð¼';
+	@override String get importShader => 'Ð˜Ð¼Ð¿Ð¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ ÑˆÐµÐ¹Ð´ÐµÑ€';
+	@override String get customShaderDescription => 'ÐŸÐ¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»ÑŒÑÐºÐ¸Ð¹ GLSL ÑˆÐµÐ¹Ð´ÐµÑ€';
+	@override String get shaderImported => 'Ð¨ÐµÐ¹Ð´ÐµÑ€ Ð¸Ð¼Ð¿Ð¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²Ð°Ð½';
+	@override String get shaderImportFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¸Ð¼Ð¿Ð¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ ÑˆÐµÐ¹Ð´ÐµÑ€';
+	@override String get deleteShader => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑˆÐµÐ¹Ð´ÐµÑ€';
+	@override String deleteShaderConfirm({required Object name}) => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ "${name}"?';
 }
 
 // Path: companionRemote
@@ -2074,14 +2074,14 @@ class _Translations$companionRemote$ru extends Translations$companionRemote$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Пульт управления';
-	@override String connectedTo({required Object name}) => 'Подключено к ${name}';
-	@override String get unknownDevice => 'Неизвестное устройство';
+	@override String get title => 'ÐŸÑƒÐ»ÑŒÑ‚ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ';
+	@override String connectedTo({required Object name}) => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾ Ðº ${name}';
+	@override String get unknownDevice => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ð¾Ðµ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð¾';
 	@override late final _Translations$companionRemote$session$ru session = _Translations$companionRemote$session$ru._(_root);
 	@override late final _Translations$companionRemote$pairing$ru pairing = _Translations$companionRemote$pairing$ru._(_root);
 	@override late final _Translations$companionRemote$remote$ru remote = _Translations$companionRemote$remote$ru._(_root);
 	@override late final _Translations$companionRemote$errors$ru errors = _Translations$companionRemote$errors$ru._(_root);
-	@override String get closedBeforeAuth => 'Соединение было закрыто до аутентификации';
+	@override String get closedBeforeAuth => 'Ð¡Ð¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ðµ Ð±Ñ‹Ð»Ð¾ Ð·Ð°ÐºÑ€Ñ‹Ñ‚Ð¾ Ð´Ð¾ Ð°ÑƒÑ‚ÐµÐ½Ñ‚Ð¸Ñ„Ð¸ÐºÐ°Ñ†Ð¸Ð¸';
 }
 
 // Path: videoSettings
@@ -2091,30 +2091,30 @@ class _Translations$videoSettings$ru extends Translations$videoSettings$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get playbackSpeed => 'Скорость воспроизведения';
-	@override String get normalSpeed => 'Обычная';
-	@override String sleepTimerActive({required Object duration}) => 'Активен (${duration})';
-	@override String get zoom => 'Масштаб';
-	@override String get sleepTimer => 'Таймер сна';
-	@override String get audioSync => 'Синхронизация аудио';
-	@override String get subtitleSync => 'Синхронизация субтитров';
+	@override String get playbackSpeed => 'Ð¡ÐºÐ¾Ñ€Ð¾ÑÑ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ';
+	@override String get normalSpeed => 'ÐžÐ±Ñ‹Ñ‡Ð½Ð°Ñ';
+	@override String sleepTimerActive({required Object duration}) => 'ÐÐºÑ‚Ð¸Ð²ÐµÐ½ (${duration})';
+	@override String get zoom => 'ÐœÐ°ÑÑˆÑ‚Ð°Ð±';
+	@override String get sleepTimer => 'Ð¢Ð°Ð¹Ð¼ÐµÑ€ ÑÐ½Ð°';
+	@override String get audioSync => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ñ Ð°ÑƒÐ´Ð¸Ð¾';
+	@override String get subtitleSync => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ñ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²';
 	@override String get hdr => 'HDR';
-	@override String get hdrUnsupported => 'HDR здесь недоступен: этот композитор рабочего стола или видеовыход не поддерживает его передачу.';
-	@override String get hdrToneMapping => 'Тональное отображение HDR';
-	@override String get hdrToneMappingCompositor => 'Композитор';
-	@override String get hdrToneMappingCompositorDescription => 'Передавать метаданные HDR источника без изменений, чтобы тональное отображение выполнял композитор рабочего стола.';
-	@override String get hdrToneMappingPlayer => 'Проигрыватель';
-	@override String get hdrToneMappingPlayerDescription => 'Выполнять тональное отображение в проигрывателе с учётом пиковой яркости дисплея, а затем передавать результат композитору.';
-	@override String get hdrToneMappingFailed => 'Не удалось изменить тональное отображение HDR — предыдущий режим по-прежнему активен.';
-	@override String get audioOutput => 'Аудиовыход';
-	@override String get performanceOverlay => 'Оверлей производительности';
+	@override String get hdrUnsupported => 'HDR Ð·Ð´ÐµÑÑŒ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½: ÑÑ‚Ð¾Ñ‚ ÐºÐ¾Ð¼Ð¿Ð¾Ð·Ð¸Ñ‚Ð¾Ñ€ Ñ€Ð°Ð±Ð¾Ñ‡ÐµÐ³Ð¾ ÑÑ‚Ð¾Ð»Ð° Ð¸Ð»Ð¸ Ð²Ð¸Ð´ÐµÐ¾Ð²Ñ‹Ñ…Ð¾Ð´ Ð½Ðµ Ð¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÑ‚ ÐµÐ³Ð¾ Ð¿ÐµÑ€ÐµÐ´Ð°Ñ‡Ñƒ.';
+	@override String get hdrToneMapping => 'Ð¢Ð¾Ð½Ð°Ð»ÑŒÐ½Ð¾Ðµ Ð¾Ñ‚Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ HDR';
+	@override String get hdrToneMappingCompositor => 'ÐšÐ¾Ð¼Ð¿Ð¾Ð·Ð¸Ñ‚Ð¾Ñ€';
+	@override String get hdrToneMappingCompositorDescription => 'ÐŸÐµÑ€ÐµÐ´Ð°Ð²Ð°Ñ‚ÑŒ Ð¼ÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ðµ HDR Ð¸ÑÑ‚Ð¾Ñ‡Ð½Ð¸ÐºÐ° Ð±ÐµÐ· Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ð¹, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ñ‚Ð¾Ð½Ð°Ð»ÑŒÐ½Ð¾Ðµ Ð¾Ñ‚Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ Ð²Ñ‹Ð¿Ð¾Ð»Ð½ÑÐ» ÐºÐ¾Ð¼Ð¿Ð¾Ð·Ð¸Ñ‚Ð¾Ñ€ Ñ€Ð°Ð±Ð¾Ñ‡ÐµÐ³Ð¾ ÑÑ‚Ð¾Ð»Ð°.';
+	@override String get hdrToneMappingPlayer => 'ÐŸÑ€Ð¾Ð¸Ð³Ñ€Ñ‹Ð²Ð°Ñ‚ÐµÐ»ÑŒ';
+	@override String get hdrToneMappingPlayerDescription => 'Ð’Ñ‹Ð¿Ð¾Ð»Ð½ÑÑ‚ÑŒ Ñ‚Ð¾Ð½Ð°Ð»ÑŒÐ½Ð¾Ðµ Ð¾Ñ‚Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ Ð² Ð¿Ñ€Ð¾Ð¸Ð³Ñ€Ñ‹Ð²Ð°Ñ‚ÐµÐ»Ðµ Ñ ÑƒÑ‡Ñ‘Ñ‚Ð¾Ð¼ Ð¿Ð¸ÐºÐ¾Ð²Ð¾Ð¹ ÑÑ€ÐºÐ¾ÑÑ‚Ð¸ Ð´Ð¸ÑÐ¿Ð»ÐµÑ, Ð° Ð·Ð°Ñ‚ÐµÐ¼ Ð¿ÐµÑ€ÐµÐ´Ð°Ð²Ð°Ñ‚ÑŒ Ñ€ÐµÐ·ÑƒÐ»ÑŒÑ‚Ð°Ñ‚ ÐºÐ¾Ð¼Ð¿Ð¾Ð·Ð¸Ñ‚Ð¾Ñ€Ñƒ.';
+	@override String get hdrToneMappingFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¸Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ñ‚Ð¾Ð½Ð°Ð»ÑŒÐ½Ð¾Ðµ Ð¾Ñ‚Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ HDR â€” Ð¿Ñ€ÐµÐ´Ñ‹Ð´ÑƒÑ‰Ð¸Ð¹ Ñ€ÐµÐ¶Ð¸Ð¼ Ð¿Ð¾-Ð¿Ñ€ÐµÐ¶Ð½ÐµÐ¼Ñƒ Ð°ÐºÑ‚Ð¸Ð²ÐµÐ½.';
+	@override String get audioOutput => 'ÐÑƒÐ´Ð¸Ð¾Ð²Ñ‹Ñ…Ð¾Ð´';
+	@override String get performanceOverlay => 'ÐžÐ²ÐµÑ€Ð»ÐµÐ¹ Ð¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚Ð¸';
 	@override String get audioOutputDolbyAtmos => 'Dolby Atmos';
 	@override String get audioOutputDolbyAudio => 'Dolby Audio';
-	@override String get audioOutputSurround => 'Объёмный звук';
-	@override String get audioOutputSpatial => 'Пространственное аудио';
-	@override String get audioOutputStereo => 'Стерео';
-	@override String get audioNormalization => 'Нормализация громкости';
-	@override String get audioNormalizationDisablesPassthrough => 'Декодирует аудио в PCM; сквозной вывод отключён, пока эта опция включена';
+	@override String get audioOutputSurround => 'ÐžÐ±ÑŠÑ‘Ð¼Ð½Ñ‹Ð¹ Ð·Ð²ÑƒÐº';
+	@override String get audioOutputSpatial => 'ÐŸÑ€Ð¾ÑÑ‚Ñ€Ð°Ð½ÑÑ‚Ð²ÐµÐ½Ð½Ð¾Ðµ Ð°ÑƒÐ´Ð¸Ð¾';
+	@override String get audioOutputStereo => 'Ð¡Ñ‚ÐµÑ€ÐµÐ¾';
+	@override String get audioNormalization => 'ÐÐ¾Ñ€Ð¼Ð°Ð»Ð¸Ð·Ð°Ñ†Ð¸Ñ Ð³Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚Ð¸';
+	@override String get audioNormalizationDisablesPassthrough => 'Ð”ÐµÐºÐ¾Ð´Ð¸Ñ€ÑƒÐµÑ‚ Ð°ÑƒÐ´Ð¸Ð¾ Ð² PCM; ÑÐºÐ²Ð¾Ð·Ð½Ð¾Ð¹ Ð²Ñ‹Ð²Ð¾Ð´ Ð¾Ñ‚ÐºÐ»ÑŽÑ‡Ñ‘Ð½, Ð¿Ð¾ÐºÐ° ÑÑ‚Ð° Ð¾Ð¿Ñ†Ð¸Ñ Ð²ÐºÐ»ÑŽÑ‡ÐµÐ½Ð°';
 }
 
 // Path: performanceOverlay
@@ -2124,59 +2124,59 @@ class _Translations$performanceOverlay$ru extends Translations$performanceOverla
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get color => 'Цвет';
-	@override String get performance => 'Производительность';
-	@override String get buffer => 'Буфер';
-	@override String get app => 'Приложение';
-	@override String get decoder => 'Декодер';
-	@override String get rawDecoder => 'Raw-декодер';
-	@override String get tunneling => 'Туннелирование';
-	@override String get passthrough => 'Сквозной вывод';
-	@override String get aspect => 'Соотношение';
-	@override String get rotation => 'Поворот';
-	@override String get dvSource => 'Источник DV';
-	@override String get dvPath => 'Путь DV';
-	@override String get dvRouteDecoder => 'Декодер Dolby Vision';
-	@override String get dvRouteDecoderP81 => 'Декодер Dolby Vision (P7→8.1)';
-	@override String get dvRouteBaseLayer => 'Базовый слой';
-	@override String get dvRouteBaseLayerHdr10 => 'Базовый слой HDR10';
-	@override String get dvRouteBaseLayerHlg => 'Базовый слой HLG';
-	@override String get dvRouteBaseLayerSdr => 'Базовый слой SDR';
-	@override String get dvRouteReshaped => 'Решейпинг по RPU (gpu-next)';
-	@override String get p7Conversion => 'Конв. P7';
-	@override String get sampleRate => 'Частота дискр.';
-	@override String get pixelFormat => 'Формат пикселей';
-	@override String get hwFormat => 'Формат HW';
-	@override String get matrix => 'Матрица';
-	@override String get primaries => 'Основные цвета';
-	@override String get transfer => 'Передача';
-	@override String get renderFps => 'FPS рендера';
-	@override String get displayFps => 'FPS дисплея';
-	@override String get avSync => 'A/V синхр.';
-	@override String get dropped => 'Пропущено';
+	@override String get color => 'Ð¦Ð²ÐµÑ‚';
+	@override String get performance => 'ÐŸÑ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚ÑŒ';
+	@override String get buffer => 'Ð‘ÑƒÑ„ÐµÑ€';
+	@override String get app => 'ÐŸÑ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ðµ';
+	@override String get decoder => 'Ð”ÐµÐºÐ¾Ð´ÐµÑ€';
+	@override String get rawDecoder => 'Raw-Ð´ÐµÐºÐ¾Ð´ÐµÑ€';
+	@override String get tunneling => 'Ð¢ÑƒÐ½Ð½ÐµÐ»Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ';
+	@override String get passthrough => 'Ð¡ÐºÐ²Ð¾Ð·Ð½Ð¾Ð¹ Ð²Ñ‹Ð²Ð¾Ð´';
+	@override String get aspect => 'Ð¡Ð¾Ð¾Ñ‚Ð½Ð¾ÑˆÐµÐ½Ð¸Ðµ';
+	@override String get rotation => 'ÐŸÐ¾Ð²Ð¾Ñ€Ð¾Ñ‚';
+	@override String get dvSource => 'Ð˜ÑÑ‚Ð¾Ñ‡Ð½Ð¸Ðº DV';
+	@override String get dvPath => 'ÐŸÑƒÑ‚ÑŒ DV';
+	@override String get dvRouteDecoder => 'Ð”ÐµÐºÐ¾Ð´ÐµÑ€ Dolby Vision';
+	@override String get dvRouteDecoderP81 => 'Ð”ÐµÐºÐ¾Ð´ÐµÑ€ Dolby Vision (P7â†’8.1)';
+	@override String get dvRouteBaseLayer => 'Ð‘Ð°Ð·Ð¾Ð²Ñ‹Ð¹ ÑÐ»Ð¾Ð¹';
+	@override String get dvRouteBaseLayerHdr10 => 'Ð‘Ð°Ð·Ð¾Ð²Ñ‹Ð¹ ÑÐ»Ð¾Ð¹ HDR10';
+	@override String get dvRouteBaseLayerHlg => 'Ð‘Ð°Ð·Ð¾Ð²Ñ‹Ð¹ ÑÐ»Ð¾Ð¹ HLG';
+	@override String get dvRouteBaseLayerSdr => 'Ð‘Ð°Ð·Ð¾Ð²Ñ‹Ð¹ ÑÐ»Ð¾Ð¹ SDR';
+	@override String get dvRouteReshaped => 'Ð ÐµÑˆÐµÐ¹Ð¿Ð¸Ð½Ð³ Ð¿Ð¾ RPU (gpu-next)';
+	@override String get p7Conversion => 'ÐšÐ¾Ð½Ð². P7';
+	@override String get sampleRate => 'Ð§Ð°ÑÑ‚Ð¾Ñ‚Ð° Ð´Ð¸ÑÐºÑ€.';
+	@override String get pixelFormat => 'Ð¤Ð¾Ñ€Ð¼Ð°Ñ‚ Ð¿Ð¸ÐºÑÐµÐ»ÐµÐ¹';
+	@override String get hwFormat => 'Ð¤Ð¾Ñ€Ð¼Ð°Ñ‚ HW';
+	@override String get matrix => 'ÐœÐ°Ñ‚Ñ€Ð¸Ñ†Ð°';
+	@override String get primaries => 'ÐžÑÐ½Ð¾Ð²Ð½Ñ‹Ðµ Ñ†Ð²ÐµÑ‚Ð°';
+	@override String get transfer => 'ÐŸÐµÑ€ÐµÐ´Ð°Ñ‡Ð°';
+	@override String get renderFps => 'FPS Ñ€ÐµÐ½Ð´ÐµÑ€Ð°';
+	@override String get displayFps => 'FPS Ð´Ð¸ÑÐ¿Ð»ÐµÑ';
+	@override String get avSync => 'A/V ÑÐ¸Ð½Ñ…Ñ€.';
+	@override String get dropped => 'ÐŸÑ€Ð¾Ð¿ÑƒÑ‰ÐµÐ½Ð¾';
 	@override String get dvRpus => 'DV RPU';
-	@override String get dvRpuAverage => 'Сред. DV RPU';
-	@override String get dvSampleAverage => 'Сред. сэмпл DV';
-	@override String get maxLuma => 'Макс. яркость';
-	@override String get minLuma => 'Мин. яркость';
+	@override String get dvRpuAverage => 'Ð¡Ñ€ÐµÐ´. DV RPU';
+	@override String get dvSampleAverage => 'Ð¡Ñ€ÐµÐ´. ÑÑÐ¼Ð¿Ð» DV';
+	@override String get maxLuma => 'ÐœÐ°ÐºÑ. ÑÑ€ÐºÐ¾ÑÑ‚ÑŒ';
+	@override String get minLuma => 'ÐœÐ¸Ð½. ÑÑ€ÐºÐ¾ÑÑ‚ÑŒ';
 	@override String get maxCll => 'MaxCLL';
 	@override String get maxFall => 'MaxFALL';
-	@override String get cacheUsed => 'Кэш использован';
-	@override String get cacheLimit => 'Лимит кэша';
-	@override String get speed => 'Скорость';
-	@override String get player => 'Плеер';
-	@override String get memory => 'Память';
-	@override String get uiFps => 'FPS интерфейса';
+	@override String get cacheUsed => 'ÐšÑÑˆ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ð½';
+	@override String get cacheLimit => 'Ð›Ð¸Ð¼Ð¸Ñ‚ ÐºÑÑˆÐ°';
+	@override String get speed => 'Ð¡ÐºÐ¾Ñ€Ð¾ÑÑ‚ÑŒ';
+	@override String get player => 'ÐŸÐ»ÐµÐµÑ€';
+	@override String get memory => 'ÐŸÐ°Ð¼ÑÑ‚ÑŒ';
+	@override String get uiFps => 'FPS Ð¸Ð½Ñ‚ÐµÑ€Ñ„ÐµÐ¹ÑÐ°';
 	@override String get fps => 'FPS';
-	@override String get decoderAndroidHw => 'Android, аппаратный';
-	@override String get decoderNvidiaHw => 'NVIDIA, аппаратный';
-	@override String get decoderQualcommHw => 'Qualcomm, аппаратный';
-	@override String get decoderMediatekHw => 'MediaTek, аппаратный';
-	@override String get decoderExynosHw => 'Exynos, аппаратный';
-	@override String get decoderSoftware => 'Программный';
-	@override String get decoderHardware => 'Аппаратный';
-	@override String get tunnelingActive => 'Активно';
-	@override String dvRpuFailed({required Object converted, required Object failures}) => '${converted} (ошибок: ${failures})';
+	@override String get decoderAndroidHw => 'Android, Ð°Ð¿Ð¿Ð°Ñ€Ð°Ñ‚Ð½Ñ‹Ð¹';
+	@override String get decoderNvidiaHw => 'NVIDIA, Ð°Ð¿Ð¿Ð°Ñ€Ð°Ñ‚Ð½Ñ‹Ð¹';
+	@override String get decoderQualcommHw => 'Qualcomm, Ð°Ð¿Ð¿Ð°Ñ€Ð°Ñ‚Ð½Ñ‹Ð¹';
+	@override String get decoderMediatekHw => 'MediaTek, Ð°Ð¿Ð¿Ð°Ñ€Ð°Ñ‚Ð½Ñ‹Ð¹';
+	@override String get decoderExynosHw => 'Exynos, Ð°Ð¿Ð¿Ð°Ñ€Ð°Ñ‚Ð½Ñ‹Ð¹';
+	@override String get decoderSoftware => 'ÐŸÑ€Ð¾Ð³Ñ€Ð°Ð¼Ð¼Ð½Ñ‹Ð¹';
+	@override String get decoderHardware => 'ÐÐ¿Ð¿Ð°Ñ€Ð°Ñ‚Ð½Ñ‹Ð¹';
+	@override String get tunnelingActive => 'ÐÐºÑ‚Ð¸Ð²Ð½Ð¾';
+	@override String dvRpuFailed({required Object converted, required Object failures}) => '${converted} (Ð¾ÑˆÐ¸Ð±Ð¾Ðº: ${failures})';
 }
 
 // Path: externalPlayer
@@ -2186,22 +2186,22 @@ class _Translations$externalPlayer$ru extends Translations$externalPlayer$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Внешний плеер';
-	@override String get useExternalPlayer => 'Использовать внешний плеер';
-	@override String get useExternalPlayerDescription => 'Открывать видео в другом приложении';
-	@override String get selectPlayer => 'Выбрать плеер';
-	@override String get customPlayers => 'Свои плееры';
-	@override String get systemDefault => 'Системный по умолчанию';
-	@override String get addCustomPlayer => 'Добавить свой плеер';
-	@override String get playerName => 'Название плеера';
-	@override String get playerNameHint => 'Мой плеер';
-	@override String get playerCommand => 'Команда';
-	@override String get playerPackage => 'Имя пакета';
-	@override String get playerUrlScheme => 'URL-схема';
-	@override String get off => 'Выкл.';
-	@override String get launchFailed => 'Не удалось открыть внешний плеер';
-	@override String appNotInstalled({required Object name}) => '${name} не установлен';
-	@override String get playInExternalPlayer => 'Воспроизвести во внешнем плеере';
+	@override String get title => 'Ð’Ð½ÐµÑˆÐ½Ð¸Ð¹ Ð¿Ð»ÐµÐµÑ€';
+	@override String get useExternalPlayer => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð²Ð½ÐµÑˆÐ½Ð¸Ð¹ Ð¿Ð»ÐµÐµÑ€';
+	@override String get useExternalPlayerDescription => 'ÐžÑ‚ÐºÑ€Ñ‹Ð²Ð°Ñ‚ÑŒ Ð²Ð¸Ð´ÐµÐ¾ Ð² Ð´Ñ€ÑƒÐ³Ð¾Ð¼ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ð¸';
+	@override String get selectPlayer => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ð¿Ð»ÐµÐµÑ€';
+	@override String get customPlayers => 'Ð¡Ð²Ð¾Ð¸ Ð¿Ð»ÐµÐµÑ€Ñ‹';
+	@override String get systemDefault => 'Ð¡Ð¸ÑÑ‚ÐµÐ¼Ð½Ñ‹Ð¹ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ';
+	@override String get addCustomPlayer => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ ÑÐ²Ð¾Ð¹ Ð¿Ð»ÐµÐµÑ€';
+	@override String get playerName => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ Ð¿Ð»ÐµÐµÑ€Ð°';
+	@override String get playerNameHint => 'ÐœÐ¾Ð¹ Ð¿Ð»ÐµÐµÑ€';
+	@override String get playerCommand => 'ÐšÐ¾Ð¼Ð°Ð½Ð´Ð°';
+	@override String get playerPackage => 'Ð˜Ð¼Ñ Ð¿Ð°ÐºÐµÑ‚Ð°';
+	@override String get playerUrlScheme => 'URL-ÑÑ…ÐµÐ¼Ð°';
+	@override String get off => 'Ð’Ñ‹ÐºÐ».';
+	@override String get launchFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚ÑŒ Ð²Ð½ÐµÑˆÐ½Ð¸Ð¹ Ð¿Ð»ÐµÐµÑ€';
+	@override String appNotInstalled({required Object name}) => '${name} Ð½Ðµ ÑƒÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½';
+	@override String get playInExternalPlayer => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸ Ð²Ð¾ Ð²Ð½ÐµÑˆÐ½ÐµÐ¼ Ð¿Ð»ÐµÐµÑ€Ðµ';
 }
 
 // Path: metadataEdit
@@ -2211,81 +2211,81 @@ class _Translations$metadataEdit$ru extends Translations$metadataEdit$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get editMetadata => 'Редактировать...';
-	@override String get screenTitle => 'Редактировать метаданные';
-	@override String get basicInfo => 'Основная информация';
-	@override String get artwork => 'Обложка';
-	@override String get advancedSettings => 'Дополнительные настройки';
-	@override String get title => 'Название';
-	@override String get sortTitle => 'Название для сортировки';
-	@override String get originalTitle => 'Оригинальное название';
-	@override String get releaseDate => 'Дата выпуска';
-	@override String get contentRating => 'Возрастной рейтинг';
-	@override String get studio => 'Студия';
-	@override String get tagline => 'Слоган';
-	@override String get summary => 'Описание';
-	@override String get poster => 'Постер';
-	@override String get background => 'Фон';
-	@override String get logo => 'Логотип';
-	@override String get squareArt => 'Квадратное изображение';
-	@override String get selectPoster => 'Выбрать постер';
-	@override String get selectBackground => 'Выбрать фон';
-	@override String get selectLogo => 'Выбрать логотип';
-	@override String get selectSquareArt => 'Выбрать квадратное изображение';
-	@override String get fromUrl => 'По URL';
-	@override String get uploadFile => 'Загрузить файл';
-	@override String get enterImageUrl => 'Введите URL изображения';
-	@override String get imageUrl => 'URL изображения';
-	@override String get metadataUpdated => 'Метаданные обновлены';
-	@override String get metadataUpdateFailed => 'Не удалось обновить метаданные';
-	@override String get artworkUpdated => 'Обложка обновлена';
-	@override String get artworkUpdateFailed => 'Не удалось обновить обложку';
-	@override String get noArtworkAvailable => 'Обложки недоступны';
-	@override String artworkOption({required Object index}) => 'Вариант обложки ${index}';
-	@override String selectedArtworkOption({required Object index}) => 'Вариант обложки ${index}, выбран';
-	@override String get notSet => 'Не задано';
-	@override String get libraryDefault => 'По умолчанию библиотеки';
-	@override String get accountDefault => 'По умолчанию аккаунта';
-	@override String get seriesDefault => 'По умолчанию сериала';
-	@override String get episodeSorting => 'Сортировка эпизодов';
-	@override String get oldestFirst => 'Сначала старые';
-	@override String get newestFirst => 'Сначала новые';
-	@override String get keep => 'Сохранять';
-	@override String get allEpisodes => 'Все эпизоды';
-	@override String latestEpisodes({required Object count}) => '${count} последних эпизодов';
-	@override String get latestEpisode => 'Последний эпизод';
-	@override String episodesAddedPastDays({required Object count}) => 'Эпизоды, добавленные за последние ${count} дней';
-	@override String get deleteAfterPlaying => 'Удалять эпизоды после просмотра';
-	@override String get never => 'Никогда';
-	@override String get afterADay => 'Через день';
-	@override String get afterAWeek => 'Через неделю';
-	@override String get afterAMonth => 'Через месяц';
-	@override String get onNextRefresh => 'При следующем обновлении';
-	@override String get seasons => 'Сезоны';
-	@override String get show => 'Показать';
-	@override String get hide => 'Скрыть';
-	@override String get episodeOrdering => 'Порядок эпизодов';
-	@override String get tmdbAiring => 'The Movie Database (по дате выхода)';
-	@override String get tvdbAiring => 'TheTVDB (по дате выхода)';
-	@override String get tvdbAbsolute => 'TheTVDB (абсолютный порядок)';
-	@override String get metadataLanguage => 'Язык метаданных';
-	@override String get useOriginalTitle => 'Использовать оригинальное название';
-	@override String get preferredAudioLanguage => 'Предпочитаемый язык аудио';
-	@override String get preferredSubtitleLanguage => 'Предпочитаемый язык субтитров';
-	@override String get subtitleMode => 'Автовыбор субтитров';
-	@override String get manuallySelected => 'Выбор вручную';
-	@override String get shownWithForeignAudio => 'Показывать при иноязычном аудио';
-	@override String get alwaysEnabled => 'Всегда включены';
-	@override String get tags => 'Теги';
-	@override String get addTag => 'Добавить тег';
-	@override String get genre => 'Жанр';
-	@override String get director => 'Режиссёр';
-	@override String get writer => 'Сценарист';
-	@override String get producer => 'Продюсер';
-	@override String get country => 'Страна';
-	@override String get collection => 'Коллекция';
-	@override String get label => 'Метка';
-	@override String get quickTag => 'Быстрый тег...';
+	@override String get editMetadata => 'Ð ÐµÐ´Ð°ÐºÑ‚Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ...';
+	@override String get screenTitle => 'Ð ÐµÐ´Ð°ÐºÑ‚Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð¼ÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ðµ';
+	@override String get basicInfo => 'ÐžÑÐ½Ð¾Ð²Ð½Ð°Ñ Ð¸Ð½Ñ„Ð¾Ñ€Ð¼Ð°Ñ†Ð¸Ñ';
+	@override String get artwork => 'ÐžÐ±Ð»Ð¾Ð¶ÐºÐ°';
+	@override String get advancedSettings => 'Ð”Ð¾Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ðµ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸';
+	@override String get title => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ';
+	@override String get sortTitle => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ Ð´Ð»Ñ ÑÐ¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²ÐºÐ¸';
+	@override String get originalTitle => 'ÐžÑ€Ð¸Ð³Ð¸Ð½Ð°Ð»ÑŒÐ½Ð¾Ðµ Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ðµ';
+	@override String get releaseDate => 'Ð”Ð°Ñ‚Ð° Ð²Ñ‹Ð¿ÑƒÑÐºÐ°';
+	@override String get contentRating => 'Ð’Ð¾Ð·Ñ€Ð°ÑÑ‚Ð½Ð¾Ð¹ Ñ€ÐµÐ¹Ñ‚Ð¸Ð½Ð³';
+	@override String get studio => 'Ð¡Ñ‚ÑƒÐ´Ð¸Ñ';
+	@override String get tagline => 'Ð¡Ð»Ð¾Ð³Ð°Ð½';
+	@override String get summary => 'ÐžÐ¿Ð¸ÑÐ°Ð½Ð¸Ðµ';
+	@override String get poster => 'ÐŸÐ¾ÑÑ‚ÐµÑ€';
+	@override String get background => 'Ð¤Ð¾Ð½';
+	@override String get logo => 'Ð›Ð¾Ð³Ð¾Ñ‚Ð¸Ð¿';
+	@override String get squareArt => 'ÐšÐ²Ð°Ð´Ñ€Ð°Ñ‚Ð½Ð¾Ðµ Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ';
+	@override String get selectPoster => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ð¿Ð¾ÑÑ‚ÐµÑ€';
+	@override String get selectBackground => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ñ„Ð¾Ð½';
+	@override String get selectLogo => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ð»Ð¾Ð³Ð¾Ñ‚Ð¸Ð¿';
+	@override String get selectSquareArt => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ ÐºÐ²Ð°Ð´Ñ€Ð°Ñ‚Ð½Ð¾Ðµ Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ';
+	@override String get fromUrl => 'ÐŸÐ¾ URL';
+	@override String get uploadFile => 'Ð—Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ñ„Ð°Ð¹Ð»';
+	@override String get enterImageUrl => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ URL Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ñ';
+	@override String get imageUrl => 'URL Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ñ';
+	@override String get metadataUpdated => 'ÐœÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ðµ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ñ‹';
+	@override String get metadataUpdateFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¼ÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ðµ';
+	@override String get artworkUpdated => 'ÐžÐ±Ð»Ð¾Ð¶ÐºÐ° Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð°';
+	@override String get artworkUpdateFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¾Ð±Ð»Ð¾Ð¶ÐºÑƒ';
+	@override String get noArtworkAvailable => 'ÐžÐ±Ð»Ð¾Ð¶ÐºÐ¸ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹';
+	@override String artworkOption({required Object index}) => 'Ð’Ð°Ñ€Ð¸Ð°Ð½Ñ‚ Ð¾Ð±Ð»Ð¾Ð¶ÐºÐ¸ ${index}';
+	@override String selectedArtworkOption({required Object index}) => 'Ð’Ð°Ñ€Ð¸Ð°Ð½Ñ‚ Ð¾Ð±Ð»Ð¾Ð¶ÐºÐ¸ ${index}, Ð²Ñ‹Ð±Ñ€Ð°Ð½';
+	@override String get notSet => 'ÐÐµ Ð·Ð°Ð´Ð°Ð½Ð¾';
+	@override String get libraryDefault => 'ÐŸÐ¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸';
+	@override String get accountDefault => 'ÐŸÐ¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚Ð°';
+	@override String get seriesDefault => 'ÐŸÐ¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ ÑÐµÑ€Ð¸Ð°Ð»Ð°';
+	@override String get episodeSorting => 'Ð¡Ð¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²ÐºÐ° ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²';
+	@override String get oldestFirst => 'Ð¡Ð½Ð°Ñ‡Ð°Ð»Ð° ÑÑ‚Ð°Ñ€Ñ‹Ðµ';
+	@override String get newestFirst => 'Ð¡Ð½Ð°Ñ‡Ð°Ð»Ð° Ð½Ð¾Ð²Ñ‹Ðµ';
+	@override String get keep => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½ÑÑ‚ÑŒ';
+	@override String get allEpisodes => 'Ð’ÑÐµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹';
+	@override String latestEpisodes({required Object count}) => '${count} Ð¿Ð¾ÑÐ»ÐµÐ´Ð½Ð¸Ñ… ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²';
+	@override String get latestEpisode => 'ÐŸÐ¾ÑÐ»ÐµÐ´Ð½Ð¸Ð¹ ÑÐ¿Ð¸Ð·Ð¾Ð´';
+	@override String episodesAddedPastDays({required Object count}) => 'Ð­Ð¿Ð¸Ð·Ð¾Ð´Ñ‹, Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð½Ñ‹Ðµ Ð·Ð° Ð¿Ð¾ÑÐ»ÐµÐ´Ð½Ð¸Ðµ ${count} Ð´Ð½ÐµÐ¹';
+	@override String get deleteAfterPlaying => 'Ð£Ð´Ð°Ð»ÑÑ‚ÑŒ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹ Ð¿Ð¾ÑÐ»Ðµ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°';
+	@override String get never => 'ÐÐ¸ÐºÐ¾Ð³Ð´Ð°';
+	@override String get afterADay => 'Ð§ÐµÑ€ÐµÐ· Ð´ÐµÐ½ÑŒ';
+	@override String get afterAWeek => 'Ð§ÐµÑ€ÐµÐ· Ð½ÐµÐ´ÐµÐ»ÑŽ';
+	@override String get afterAMonth => 'Ð§ÐµÑ€ÐµÐ· Ð¼ÐµÑÑÑ†';
+	@override String get onNextRefresh => 'ÐŸÑ€Ð¸ ÑÐ»ÐµÐ´ÑƒÑŽÑ‰ÐµÐ¼ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ð¸';
+	@override String get seasons => 'Ð¡ÐµÐ·Ð¾Ð½Ñ‹';
+	@override String get show => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ';
+	@override String get hide => 'Ð¡ÐºÑ€Ñ‹Ñ‚ÑŒ';
+	@override String get episodeOrdering => 'ÐŸÐ¾Ñ€ÑÐ´Ð¾Ðº ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²';
+	@override String get tmdbAiring => 'The Movie Database (Ð¿Ð¾ Ð´Ð°Ñ‚Ðµ Ð²Ñ‹Ñ…Ð¾Ð´Ð°)';
+	@override String get tvdbAiring => 'TheTVDB (Ð¿Ð¾ Ð´Ð°Ñ‚Ðµ Ð²Ñ‹Ñ…Ð¾Ð´Ð°)';
+	@override String get tvdbAbsolute => 'TheTVDB (Ð°Ð±ÑÐ¾Ð»ÑŽÑ‚Ð½Ñ‹Ð¹ Ð¿Ð¾Ñ€ÑÐ´Ð¾Ðº)';
+	@override String get metadataLanguage => 'Ð¯Ð·Ñ‹Ðº Ð¼ÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ñ…';
+	@override String get useOriginalTitle => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð¾Ñ€Ð¸Ð³Ð¸Ð½Ð°Ð»ÑŒÐ½Ð¾Ðµ Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ðµ';
+	@override String get preferredAudioLanguage => 'ÐŸÑ€ÐµÐ´Ð¿Ð¾Ñ‡Ð¸Ñ‚Ð°ÐµÐ¼Ñ‹Ð¹ ÑÐ·Ñ‹Ðº Ð°ÑƒÐ´Ð¸Ð¾';
+	@override String get preferredSubtitleLanguage => 'ÐŸÑ€ÐµÐ´Ð¿Ð¾Ñ‡Ð¸Ñ‚Ð°ÐµÐ¼Ñ‹Ð¹ ÑÐ·Ñ‹Ðº ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²';
+	@override String get subtitleMode => 'ÐÐ²Ñ‚Ð¾Ð²Ñ‹Ð±Ð¾Ñ€ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²';
+	@override String get manuallySelected => 'Ð’Ñ‹Ð±Ð¾Ñ€ Ð²Ñ€ÑƒÑ‡Ð½ÑƒÑŽ';
+	@override String get shownWithForeignAudio => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¿Ñ€Ð¸ Ð¸Ð½Ð¾ÑÐ·Ñ‹Ñ‡Ð½Ð¾Ð¼ Ð°ÑƒÐ´Ð¸Ð¾';
+	@override String get alwaysEnabled => 'Ð’ÑÐµÐ³Ð´Ð° Ð²ÐºÐ»ÑŽÑ‡ÐµÐ½Ñ‹';
+	@override String get tags => 'Ð¢ÐµÐ³Ð¸';
+	@override String get addTag => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ñ‚ÐµÐ³';
+	@override String get genre => 'Ð–Ð°Ð½Ñ€';
+	@override String get director => 'Ð ÐµÐ¶Ð¸ÑÑÑ‘Ñ€';
+	@override String get writer => 'Ð¡Ñ†ÐµÐ½Ð°Ñ€Ð¸ÑÑ‚';
+	@override String get producer => 'ÐŸÑ€Ð¾Ð´ÑŽÑÐµÑ€';
+	@override String get country => 'Ð¡Ñ‚Ñ€Ð°Ð½Ð°';
+	@override String get collection => 'ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ñ';
+	@override String get label => 'ÐœÐµÑ‚ÐºÐ°';
+	@override String get quickTag => 'Ð‘Ñ‹ÑÑ‚Ñ€Ñ‹Ð¹ Ñ‚ÐµÐ³...';
 }
 
 // Path: matchScreen
@@ -2295,18 +2295,18 @@ class _Translations$matchScreen$ru extends Translations$matchScreen$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get match => 'Сопоставить...';
-	@override String get fixMatch => 'Исправить сопоставление...';
-	@override String get unmatch => 'Сбросить сопоставление';
-	@override String get unmatchConfirm => 'Очистить это совпадение? Plex будет считать его несопоставленным до повторного сопоставления.';
-	@override String get unmatchSuccess => 'Сопоставление сброшено';
-	@override String get unmatchFailed => 'Не удалось сбросить сопоставление';
-	@override String get matchApplied => 'Сопоставление применено';
-	@override String get matchFailed => 'Не удалось применить сопоставление';
-	@override String get titleHint => 'Название';
-	@override String get yearHint => 'Год';
-	@override String get search => 'Поиск';
-	@override String get noMatchesFound => 'Совпадений не найдено';
+	@override String get match => 'Ð¡Ð¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð¸Ñ‚ÑŒ...';
+	@override String get fixMatch => 'Ð˜ÑÐ¿Ñ€Ð°Ð²Ð¸Ñ‚ÑŒ ÑÐ¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ...';
+	@override String get unmatch => 'Ð¡Ð±Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ ÑÐ¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ';
+	@override String get unmatchConfirm => 'ÐžÑ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ ÑÑ‚Ð¾ ÑÐ¾Ð²Ð¿Ð°Ð´ÐµÐ½Ð¸Ðµ? Plex Ð±ÑƒÐ´ÐµÑ‚ ÑÑ‡Ð¸Ñ‚Ð°Ñ‚ÑŒ ÐµÐ³Ð¾ Ð½ÐµÑÐ¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð½Ñ‹Ð¼ Ð´Ð¾ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð½Ð¾Ð³Ð¾ ÑÐ¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð¸Ñ.';
+	@override String get unmatchSuccess => 'Ð¡Ð¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ ÑÐ±Ñ€Ð¾ÑˆÐµÐ½Ð¾';
+	@override String get unmatchFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ±Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ ÑÐ¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ';
+	@override String get matchApplied => 'Ð¡Ð¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ Ð¿Ñ€Ð¸Ð¼ÐµÐ½ÐµÐ½Ð¾';
+	@override String get matchFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¸Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ ÑÐ¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ';
+	@override String get titleHint => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ';
+	@override String get yearHint => 'Ð“Ð¾Ð´';
+	@override String get search => 'ÐŸÐ¾Ð¸ÑÐº';
+	@override String get noMatchesFound => 'Ð¡Ð¾Ð²Ð¿Ð°Ð´ÐµÐ½Ð¸Ð¹ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ð¾';
 }
 
 // Path: serverTasks
@@ -2316,9 +2316,9 @@ class _Translations$serverTasks$ru extends Translations$serverTasks$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Задачи сервера';
-	@override String get failedToLoad => 'Не удалось загрузить задачи';
-	@override String get noTasks => 'Нет выполняемых задач';
+	@override String get title => 'Ð—Ð°Ð´Ð°Ñ‡Ð¸ ÑÐµÑ€Ð²ÐµÑ€Ð°';
+	@override String get failedToLoad => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð·Ð°Ð´Ð°Ñ‡Ð¸';
+	@override String get noTasks => 'ÐÐµÑ‚ Ð²Ñ‹Ð¿Ð¾Ð»Ð½ÑÐµÐ¼Ñ‹Ñ… Ð·Ð°Ð´Ð°Ñ‡';
 }
 
 // Path: trakt
@@ -2329,14 +2329,14 @@ class _Translations$trakt$ru extends Translations$trakt$en {
 
 	// Translations
 	@override String get title => 'Trakt';
-	@override String get connected => 'Подключено';
-	@override String connectedAs({required Object username}) => 'Подключено как @${username}';
-	@override String get disconnectConfirm => 'Отключить аккаунт Trakt?';
-	@override String get disconnectConfirmBody => 'Plezy перестанет отправлять события в Trakt. Можно подключить снова в любое время.';
-	@override String get scrobble => 'Скробблинг в реальном времени';
-	@override String get scrobbleDescription => 'Отправлять события воспроизведения, паузы и остановки в Trakt во время просмотра.';
-	@override String get watchedSync => 'Синхронизация статуса просмотра';
-	@override String get watchedSyncDescription => 'Когда вы отмечаете элементы как просмотренные в Plezy, они отмечаются и в Trakt.';
+	@override String get connected => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾';
+	@override String connectedAs({required Object username}) => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾ ÐºÐ°Ðº @${username}';
+	@override String get disconnectConfirm => 'ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚ Trakt?';
+	@override String get disconnectConfirmBody => 'Frenzy Ð¿ÐµÑ€ÐµÑÑ‚Ð°Ð½ÐµÑ‚ Ð¾Ñ‚Ð¿Ñ€Ð°Ð²Ð»ÑÑ‚ÑŒ ÑÐ¾Ð±Ñ‹Ñ‚Ð¸Ñ Ð² Trakt. ÐœÐ¾Ð¶Ð½Ð¾ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ ÑÐ½Ð¾Ð²Ð° Ð² Ð»ÑŽÐ±Ð¾Ðµ Ð²Ñ€ÐµÐ¼Ñ.';
+	@override String get scrobble => 'Ð¡ÐºÑ€Ð¾Ð±Ð±Ð»Ð¸Ð½Ð³ Ð² Ñ€ÐµÐ°Ð»ÑŒÐ½Ð¾Ð¼ Ð²Ñ€ÐµÐ¼ÐµÐ½Ð¸';
+	@override String get scrobbleDescription => 'ÐžÑ‚Ð¿Ñ€Ð°Ð²Ð»ÑÑ‚ÑŒ ÑÐ¾Ð±Ñ‹Ñ‚Ð¸Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ, Ð¿Ð°ÑƒÐ·Ñ‹ Ð¸ Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²ÐºÐ¸ Ð² Trakt Ð²Ð¾ Ð²Ñ€ÐµÐ¼Ñ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°.';
+	@override String get watchedSync => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ñ ÑÑ‚Ð°Ñ‚ÑƒÑÐ° Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°';
+	@override String get watchedSyncDescription => 'ÐšÐ¾Ð³Ð´Ð° Ð²Ñ‹ Ð¾Ñ‚Ð¼ÐµÑ‡Ð°ÐµÑ‚Ðµ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ñ‹ ÐºÐ°Ðº Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ðµ Ð² Frenzy, Ð¾Ð½Ð¸ Ð¾Ñ‚Ð¼ÐµÑ‡Ð°ÑŽÑ‚ÑÑ Ð¸ Ð² Trakt.';
 }
 
 // Path: seerr
@@ -2347,55 +2347,55 @@ class _Translations$seerr$ru extends Translations$seerr$en {
 
 	// Translations
 	@override String get title => 'Seerr';
-	@override String get connectTitle => 'Подключить Seerr';
-	@override String get serverUrl => 'URL сервера';
-	@override String get serverUrlHelper => 'Адрес вашего экземпляра Seerr';
-	@override String get checkServer => 'Продолжить';
-	@override String get signInWithJellyfin => 'Войти через Jellyfin';
-	@override String get signInWithEmby => 'Войти через Emby';
-	@override String get signInWithLocal => 'Использовать локальную учётную запись';
-	@override String get email => 'Эл. почта';
-	@override String get noSignInMethods => 'Этот экземпляр Seerr не предлагает способа входа, поддерживаемого Plezy.';
-	@override String get instance => 'Экземпляр';
-	@override String get disconnectConfirm => 'Отключить Seerr?';
-	@override String get disconnectConfirmBody => 'Plezy забудет этот экземпляр Seerr. Подключитесь снова в любое время.';
-	@override String get request => 'Запросить';
-	@override String get request4k => 'Запросить в 4K';
-	@override String get seasons => 'Сезоны';
-	@override String get allSeasons => 'Все сезоны';
-	@override String get advancedOptions => 'Дополнительно';
-	@override String get destinationServer => 'Целевой сервер';
-	@override String get qualityProfile => 'Профиль качества';
-	@override String get rootFolder => 'Корневая папка';
-	@override String get languageProfile => 'Языковой профиль';
-	@override String get tags => 'Теги';
-	@override String get noTags => 'Нет тегов';
-	@override String defaultOption({required Object name}) => '${name} (по умолчанию)';
-	@override String get animeNote => 'Этот сериал — аниме.';
-	@override String get requestSubmitted => 'Запрос отправлен';
-	@override String requestFailed({required Object error}) => 'Ошибка запроса: ${error}';
-	@override String get requestsLoadFailed => 'Не удалось загрузить параметры запроса';
-	@override String get nothingToRequest => 'Всё уже доступно или запрошено.';
-	@override String get statusAvailable => 'Доступно';
-	@override String get statusPartiallyAvailable => 'Частично доступно';
-	@override String get statusRequested => 'Запрошено';
-	@override String get statusProcessing => 'Обработка';
-	@override String get statusBlocklisted => 'В списке блокировки';
-	@override String couldNotReach({required Object url, required Object error}) => 'Не удалось связаться с ${url}: ${error}';
-	@override String noInstanceAtUrl({required Object url, required Object status}) => 'По адресу ${url} нет экземпляра Seerr (HTTP ${status})';
-	@override String get behindAuthProxy => 'Вместо Seerr ответил аутентифицирующий обратный прокси (SSO или HTTP-аутентификация). Plezy не может войти через него: разрешите пути /api/v1 Seerr обходить прокси для этого приложения или используйте адрес, ведущий к Seerr напрямую.';
-	@override String get invalidUrl => 'Введите адрес сервера, например https://seerr.example.com';
-	@override String get quickConnectUnsupported => 'Этот экземпляр Seerr не поддерживает Quick Connect. Нужна версия Seerr 3.4 или новее.';
-	@override String get notInitialized => 'Первоначальная настройка этого экземпляра Seerr не завершена';
-	@override String get noPlexTokenForReauth => 'Нет токена Plex для повторного входа';
-	@override String get noStoredCredentials => 'Нет сохранённых учётных данных для повторного входа';
-	@override String get signInRejected => 'Вход был отклонён';
-	@override String get noSessionCookie => 'Seerr не выдал cookie-файл сеанса';
-	@override String get freshCookieRejected => 'Seerr отклонил новый cookie-файл сеанса';
-	@override String get noUserInformation => 'Seerr не вернул сведения о пользователе';
-	@override String get sessionRejectedAfterReauth => 'Сеанс был отклонён после повторного входа';
-	@override String get permissionDenied => 'Seerr отклонил это действие: у вашей учётной записи больше нет необходимого разрешения';
-	@override String get permissionRevoked => 'У вас больше нет разрешения запрашивать это';
+	@override String get connectTitle => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Seerr';
+	@override String get serverUrl => 'URL ÑÐµÑ€Ð²ÐµÑ€Ð°';
+	@override String get serverUrlHelper => 'ÐÐ´Ñ€ÐµÑ Ð²Ð°ÑˆÐµÐ³Ð¾ ÑÐºÐ·ÐµÐ¼Ð¿Ð»ÑÑ€Ð° Seerr';
+	@override String get checkServer => 'ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ';
+	@override String get signInWithJellyfin => 'Ð’Ð¾Ð¹Ñ‚Ð¸ Ñ‡ÐµÑ€ÐµÐ· Jellyfin';
+	@override String get signInWithEmby => 'Ð’Ð¾Ð¹Ñ‚Ð¸ Ñ‡ÐµÑ€ÐµÐ· Emby';
+	@override String get signInWithLocal => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð»Ð¾ÐºÐ°Ð»ÑŒÐ½ÑƒÑŽ ÑƒÑ‡Ñ‘Ñ‚Ð½ÑƒÑŽ Ð·Ð°Ð¿Ð¸ÑÑŒ';
+	@override String get email => 'Ð­Ð». Ð¿Ð¾Ñ‡Ñ‚Ð°';
+	@override String get noSignInMethods => 'Ð­Ñ‚Ð¾Ñ‚ ÑÐºÐ·ÐµÐ¼Ð¿Ð»ÑÑ€ Seerr Ð½Ðµ Ð¿Ñ€ÐµÐ´Ð»Ð°Ð³Ð°ÐµÑ‚ ÑÐ¿Ð¾ÑÐ¾Ð±Ð° Ð²Ñ…Ð¾Ð´Ð°, Ð¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÐ¼Ð¾Ð³Ð¾ Frenzy.';
+	@override String get instance => 'Ð­ÐºÐ·ÐµÐ¼Ð¿Ð»ÑÑ€';
+	@override String get disconnectConfirm => 'ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Seerr?';
+	@override String get disconnectConfirmBody => 'Frenzy Ð·Ð°Ð±ÑƒÐ´ÐµÑ‚ ÑÑ‚Ð¾Ñ‚ ÑÐºÐ·ÐµÐ¼Ð¿Ð»ÑÑ€ Seerr. ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÐµÑÑŒ ÑÐ½Ð¾Ð²Ð° Ð² Ð»ÑŽÐ±Ð¾Ðµ Ð²Ñ€ÐµÐ¼Ñ.';
+	@override String get request => 'Ð—Ð°Ð¿Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ';
+	@override String get request4k => 'Ð—Ð°Ð¿Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ Ð² 4K';
+	@override String get seasons => 'Ð¡ÐµÐ·Ð¾Ð½Ñ‹';
+	@override String get allSeasons => 'Ð’ÑÐµ ÑÐµÐ·Ð¾Ð½Ñ‹';
+	@override String get advancedOptions => 'Ð”Ð¾Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾';
+	@override String get destinationServer => 'Ð¦ÐµÐ»ÐµÐ²Ð¾Ð¹ ÑÐµÑ€Ð²ÐµÑ€';
+	@override String get qualityProfile => 'ÐŸÑ€Ð¾Ñ„Ð¸Ð»ÑŒ ÐºÐ°Ñ‡ÐµÑÑ‚Ð²Ð°';
+	@override String get rootFolder => 'ÐšÐ¾Ñ€Ð½ÐµÐ²Ð°Ñ Ð¿Ð°Ð¿ÐºÐ°';
+	@override String get languageProfile => 'Ð¯Ð·Ñ‹ÐºÐ¾Ð²Ð¾Ð¹ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ';
+	@override String get tags => 'Ð¢ÐµÐ³Ð¸';
+	@override String get noTags => 'ÐÐµÑ‚ Ñ‚ÐµÐ³Ð¾Ð²';
+	@override String defaultOption({required Object name}) => '${name} (Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ)';
+	@override String get animeNote => 'Ð­Ñ‚Ð¾Ñ‚ ÑÐµÑ€Ð¸Ð°Ð» â€” Ð°Ð½Ð¸Ð¼Ðµ.';
+	@override String get requestSubmitted => 'Ð—Ð°Ð¿Ñ€Ð¾Ñ Ð¾Ñ‚Ð¿Ñ€Ð°Ð²Ð»ÐµÐ½';
+	@override String requestFailed({required Object error}) => 'ÐžÑˆÐ¸Ð±ÐºÐ° Ð·Ð°Ð¿Ñ€Ð¾ÑÐ°: ${error}';
+	@override String get requestsLoadFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð¿Ð°Ñ€Ð°Ð¼ÐµÑ‚Ñ€Ñ‹ Ð·Ð°Ð¿Ñ€Ð¾ÑÐ°';
+	@override String get nothingToRequest => 'Ð’ÑÑ‘ ÑƒÐ¶Ðµ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ Ð¸Ð»Ð¸ Ð·Ð°Ð¿Ñ€Ð¾ÑˆÐµÐ½Ð¾.';
+	@override String get statusAvailable => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾';
+	@override String get statusPartiallyAvailable => 'Ð§Ð°ÑÑ‚Ð¸Ñ‡Ð½Ð¾ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾';
+	@override String get statusRequested => 'Ð—Ð°Ð¿Ñ€Ð¾ÑˆÐµÐ½Ð¾';
+	@override String get statusProcessing => 'ÐžÐ±Ñ€Ð°Ð±Ð¾Ñ‚ÐºÐ°';
+	@override String get statusBlocklisted => 'Ð’ ÑÐ¿Ð¸ÑÐºÐµ Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²ÐºÐ¸';
+	@override String couldNotReach({required Object url, required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ²ÑÐ·Ð°Ñ‚ÑŒÑÑ Ñ ${url}: ${error}';
+	@override String noInstanceAtUrl({required Object url, required Object status}) => 'ÐŸÐ¾ Ð°Ð´Ñ€ÐµÑÑƒ ${url} Ð½ÐµÑ‚ ÑÐºÐ·ÐµÐ¼Ð¿Ð»ÑÑ€Ð° Seerr (HTTP ${status})';
+	@override String get behindAuthProxy => 'Ð’Ð¼ÐµÑÑ‚Ð¾ Seerr Ð¾Ñ‚Ð²ÐµÑ‚Ð¸Ð» Ð°ÑƒÑ‚ÐµÐ½Ñ‚Ð¸Ñ„Ð¸Ñ†Ð¸Ñ€ÑƒÑŽÑ‰Ð¸Ð¹ Ð¾Ð±Ñ€Ð°Ñ‚Ð½Ñ‹Ð¹ Ð¿Ñ€Ð¾ÐºÑÐ¸ (SSO Ð¸Ð»Ð¸ HTTP-Ð°ÑƒÑ‚ÐµÐ½Ñ‚Ð¸Ñ„Ð¸ÐºÐ°Ñ†Ð¸Ñ). Frenzy Ð½Ðµ Ð¼Ð¾Ð¶ÐµÑ‚ Ð²Ð¾Ð¹Ñ‚Ð¸ Ñ‡ÐµÑ€ÐµÐ· Ð½ÐµÐ³Ð¾: Ñ€Ð°Ð·Ñ€ÐµÑˆÐ¸Ñ‚Ðµ Ð¿ÑƒÑ‚Ð¸ /api/v1 Seerr Ð¾Ð±Ñ…Ð¾Ð´Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾ÐºÑÐ¸ Ð´Ð»Ñ ÑÑ‚Ð¾Ð³Ð¾ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ Ð¸Ð»Ð¸ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐ¹Ñ‚Ðµ Ð°Ð´Ñ€ÐµÑ, Ð²ÐµÐ´ÑƒÑ‰Ð¸Ð¹ Ðº Seerr Ð½Ð°Ð¿Ñ€ÑÐ¼ÑƒÑŽ.';
+	@override String get invalidUrl => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð°Ð´Ñ€ÐµÑ ÑÐµÑ€Ð²ÐµÑ€Ð°, Ð½Ð°Ð¿Ñ€Ð¸Ð¼ÐµÑ€ https://seerr.example.com';
+	@override String get quickConnectUnsupported => 'Ð­Ñ‚Ð¾Ñ‚ ÑÐºÐ·ÐµÐ¼Ð¿Ð»ÑÑ€ Seerr Ð½Ðµ Ð¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÑ‚ Quick Connect. ÐÑƒÐ¶Ð½Ð° Ð²ÐµÑ€ÑÐ¸Ñ Seerr 3.4 Ð¸Ð»Ð¸ Ð½Ð¾Ð²ÐµÐµ.';
+	@override String get notInitialized => 'ÐŸÐµÑ€Ð²Ð¾Ð½Ð°Ñ‡Ð°Ð»ÑŒÐ½Ð°Ñ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ° ÑÑ‚Ð¾Ð³Ð¾ ÑÐºÐ·ÐµÐ¼Ð¿Ð»ÑÑ€Ð° Seerr Ð½Ðµ Ð·Ð°Ð²ÐµÑ€ÑˆÐµÐ½Ð°';
+	@override String get noPlexTokenForReauth => 'ÐÐµÑ‚ Ñ‚Ð¾ÐºÐµÐ½Ð° Plex Ð´Ð»Ñ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð½Ð¾Ð³Ð¾ Ð²Ñ…Ð¾Ð´Ð°';
+	@override String get noStoredCredentials => 'ÐÐµÑ‚ ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ñ… ÑƒÑ‡Ñ‘Ñ‚Ð½Ñ‹Ñ… Ð´Ð°Ð½Ð½Ñ‹Ñ… Ð´Ð»Ñ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð½Ð¾Ð³Ð¾ Ð²Ñ…Ð¾Ð´Ð°';
+	@override String get signInRejected => 'Ð’Ñ…Ð¾Ð´ Ð±Ñ‹Ð» Ð¾Ñ‚ÐºÐ»Ð¾Ð½Ñ‘Ð½';
+	@override String get noSessionCookie => 'Seerr Ð½Ðµ Ð²Ñ‹Ð´Ð°Ð» cookie-Ñ„Ð°Ð¹Ð» ÑÐµÐ°Ð½ÑÐ°';
+	@override String get freshCookieRejected => 'Seerr Ð¾Ñ‚ÐºÐ»Ð¾Ð½Ð¸Ð» Ð½Ð¾Ð²Ñ‹Ð¹ cookie-Ñ„Ð°Ð¹Ð» ÑÐµÐ°Ð½ÑÐ°';
+	@override String get noUserInformation => 'Seerr Ð½Ðµ Ð²ÐµÑ€Ð½ÑƒÐ» ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ Ð¾ Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»Ðµ';
+	@override String get sessionRejectedAfterReauth => 'Ð¡ÐµÐ°Ð½Ñ Ð±Ñ‹Ð» Ð¾Ñ‚ÐºÐ»Ð¾Ð½Ñ‘Ð½ Ð¿Ð¾ÑÐ»Ðµ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð½Ð¾Ð³Ð¾ Ð²Ñ…Ð¾Ð´Ð°';
+	@override String get permissionDenied => 'Seerr Ð¾Ñ‚ÐºÐ»Ð¾Ð½Ð¸Ð» ÑÑ‚Ð¾ Ð´ÐµÐ¹ÑÑ‚Ð²Ð¸Ðµ: Ñƒ Ð²Ð°ÑˆÐµÐ¹ ÑƒÑ‡Ñ‘Ñ‚Ð½Ð¾Ð¹ Ð·Ð°Ð¿Ð¸ÑÐ¸ Ð±Ð¾Ð»ÑŒÑˆÐµ Ð½ÐµÑ‚ Ð½ÐµÐ¾Ð±Ñ…Ð¾Ð´Ð¸Ð¼Ð¾Ð³Ð¾ Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ñ';
+	@override String get permissionRevoked => 'Ð£ Ð²Ð°Ñ Ð±Ð¾Ð»ÑŒÑˆÐµ Ð½ÐµÑ‚ Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ñ Ð·Ð°Ð¿Ñ€Ð°ÑˆÐ¸Ð²Ð°Ñ‚ÑŒ ÑÑ‚Ð¾';
 }
 
 // Path: services
@@ -2405,16 +2405,16 @@ class _Translations$services$ru extends Translations$services$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Сервисы';
-	@override String get hubSubtitle => 'Синхронизируйте прогресс просмотра и запрашивайте новые фильмы и сериалы.';
-	@override String get integrations => 'Интеграции';
-	@override String get notConnected => 'Не подключено';
-	@override String connectedAs({required Object username}) => 'Подключено как @${username}';
-	@override String get scrobble => 'Автоматически отслеживать прогресс';
-	@override String get scrobbleDescription => 'Обновляет список, когда вы заканчиваете эпизод или фильм.';
-	@override String disconnectConfirm({required Object service}) => 'Отключить ${service}?';
-	@override String disconnectConfirmBody({required Object service}) => 'Plezy перестанет обновлять ${service}. Подключите снова в любое время.';
-	@override String connectFailed({required Object service}) => 'Не удалось подключиться к ${service}. Попробуйте ещё раз.';
+	@override String get title => 'Ð¡ÐµÑ€Ð²Ð¸ÑÑ‹';
+	@override String get hubSubtitle => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð¸Ñ€ÑƒÐ¹Ñ‚Ðµ Ð¿Ñ€Ð¾Ð³Ñ€ÐµÑÑ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð° Ð¸ Ð·Ð°Ð¿Ñ€Ð°ÑˆÐ¸Ð²Ð°Ð¹Ñ‚Ðµ Ð½Ð¾Ð²Ñ‹Ðµ Ñ„Ð¸Ð»ÑŒÐ¼Ñ‹ Ð¸ ÑÐµÑ€Ð¸Ð°Ð»Ñ‹.';
+	@override String get integrations => 'Ð˜Ð½Ñ‚ÐµÐ³Ñ€Ð°Ñ†Ð¸Ð¸';
+	@override String get notConnected => 'ÐÐµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾';
+	@override String connectedAs({required Object username}) => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾ ÐºÐ°Ðº @${username}';
+	@override String get scrobble => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ Ð¾Ñ‚ÑÐ»ÐµÐ¶Ð¸Ð²Ð°Ñ‚ÑŒ Ð¿Ñ€Ð¾Ð³Ñ€ÐµÑÑ';
+	@override String get scrobbleDescription => 'ÐžÐ±Ð½Ð¾Ð²Ð»ÑÐµÑ‚ ÑÐ¿Ð¸ÑÐ¾Ðº, ÐºÐ¾Ð³Ð´Ð° Ð²Ñ‹ Ð·Ð°ÐºÐ°Ð½Ñ‡Ð¸Ð²Ð°ÐµÑ‚Ðµ ÑÐ¿Ð¸Ð·Ð¾Ð´ Ð¸Ð»Ð¸ Ñ„Ð¸Ð»ÑŒÐ¼.';
+	@override String disconnectConfirm({required Object service}) => 'ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ ${service}?';
+	@override String disconnectConfirmBody({required Object service}) => 'Frenzy Ð¿ÐµÑ€ÐµÑÑ‚Ð°Ð½ÐµÑ‚ Ð¾Ð±Ð½Ð¾Ð²Ð»ÑÑ‚ÑŒ ${service}. ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð° Ð² Ð»ÑŽÐ±Ð¾Ðµ Ð²Ñ€ÐµÐ¼Ñ.';
+	@override String connectFailed({required Object service}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒÑÑ Ðº ${service}. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÐµÑ‰Ñ‘ Ñ€Ð°Ð·.';
 	@override late final _Translations$services$names$ru names = _Translations$services$names$ru._(_root);
 	@override late final _Translations$services$simklReconnect$ru simklReconnect = _Translations$services$simklReconnect$ru._(_root);
 	@override late final _Translations$services$deviceCode$ru deviceCode = _Translations$services$deviceCode$ru._(_root);
@@ -2430,53 +2430,53 @@ class _Translations$addServer$ru extends Translations$addServer$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String addMediaBrowserTitle({required Object product}) => 'Добавить сервер ${product}';
-	@override String get serverUrls => 'URL-адреса сервера';
-	@override String get serverUrlsHelper => 'Можно указать несколько URL через запятую.';
-	@override String get findServer => 'Найти сервер';
-	@override String searchingLocalMediaBrowserServers({required Object product}) => 'Поиск локальных серверов ${product}...';
-	@override String localMediaBrowserServers({required Object product}) => 'Локальные серверы ${product}';
-	@override String get username => 'Имя пользователя';
-	@override String get password => 'Пароль';
-	@override String get signIn => 'Войти';
-	@override String get change => 'Изменить';
-	@override String get required => 'Обязательно';
-	@override String couldNotReachServer({required Object error}) => 'Не удалось связаться с сервером: ${error}';
-	@override String signInFailed({required Object error}) => 'Не удалось войти: ${error}';
-	@override String quickConnectFailed({required Object error}) => 'Quick Connect не удался: ${error}';
-	@override String get addPlexTitle => 'Войти через Plex';
-	@override String get pinExpired => 'Срок действия PIN истёк до входа. Попробуйте снова.';
-	@override String failedToRegisterAccount({required Object error}) => 'Не удалось зарегистрировать учётную запись: ${error}';
-	@override String enterMediaBrowserUrlError({required Object product}) => 'Введите URL вашего сервера ${product}';
-	@override String get addConnectionTitle => 'Добавить подключение';
-	@override String addConnectionTitleScoped({required Object name}) => 'Добавить в ${name}';
-	@override String get signInWithPlexCard => 'Войти через Plex';
-	@override String get signInWithPlexCardSubtitle => 'Авторизуйте это устройство. Общие серверы будут добавлены.';
-	@override String get signInWithPlexCardSubtitleScoped => 'Авторизуйте аккаунт Plex. Пользователи Home станут профилями.';
-	@override String connectToMediaBrowserCard({required Object product}) => 'Подключиться к ${product}';
-	@override String get connectToMediaBrowserCardSubtitle => 'Введите URL сервера, имя пользователя и пароль.';
-	@override String connectToMediaBrowserCardSubtitleScoped({required Object product, required Object name}) => 'Войдите на свой сервер ${product}. Будет привязано к ${name}.';
-	@override String get borrowFromAnotherProfile => 'Использовать подключение другого профиля';
-	@override String get borrowFromAnotherProfileSubtitle => 'Повторно используйте подключение другого профиля. Для защищённых профилей потребуется PIN.';
-	@override String get invalidCredentials => 'Неверное имя пользователя или пароль';
-	@override String get authResponseNotJson => 'Ответ аутентификации не является допустимым JSON';
-	@override String get authResponseIncomplete => 'Ответ сервера при входе оказался неполным';
-	@override String get quickConnectRejected => 'Quick Connect был отклонён сервером';
-	@override String get quickConnectNotJson => 'Ответ Quick Connect не является допустимым JSON';
-	@override String get quickConnectMissingFields => 'В ответе Quick Connect отсутствует код или секрет';
-	@override String get quickConnectPollRejected => 'Опрос Quick Connect был отклонён сервером';
-	@override String get serverTimedOut => 'Сервер не ответил вовремя';
-	@override String get responseNotJson => 'Ответ сервера не является допустимым JSON';
-	@override String responseMissingIdentity({required Object product}) => 'В ответе отсутствует идентификатор или имя сервера. Это точно сервер ${product}?';
-	@override String probeFailed({required Object error}) => 'Не удалось связаться с сервером: ${error}';
-	@override String enterAtLeastOneUrl({required Object product}) => 'Введите хотя бы один URL сервера ${product}';
-	@override String noReachableServer({required Object product}) => 'Не найдено ни одного доступного сервера ${product}';
-	@override String urlsPointToDifferentServers({required Object product}) => 'Эти URL указывают на разные серверы ${product}';
-	@override String urlDoesNotMatchServer({required Object product}) => 'Этот URL не соответствует серверу ${product}';
-	@override String get redirectUnsupported => 'Сервер перенаправил на неподдерживаемый URL';
-	@override String redirectDifferentHost({required Object product}) => 'Сервер перенаправил на другой хост. Введите конечный URL ${product} напрямую.';
-	@override String get redirectInsecure => 'Сервер перенаправил с HTTPS на небезопасный URL';
-	@override String redirectUnsupportedEnterFinal({required Object product}) => 'Сервер перенаправил на неподдерживаемый URL. Введите конечный URL ${product} напрямую.';
+	@override String addMediaBrowserTitle({required Object product}) => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ ÑÐµÑ€Ð²ÐµÑ€ ${product}';
+	@override String get serverUrls => 'URL-Ð°Ð´Ñ€ÐµÑÐ° ÑÐµÑ€Ð²ÐµÑ€Ð°';
+	@override String get serverUrlsHelper => 'ÐœÐ¾Ð¶Ð½Ð¾ ÑƒÐºÐ°Ð·Ð°Ñ‚ÑŒ Ð½ÐµÑÐºÐ¾Ð»ÑŒÐºÐ¾ URL Ñ‡ÐµÑ€ÐµÐ· Ð·Ð°Ð¿ÑÑ‚ÑƒÑŽ.';
+	@override String get findServer => 'ÐÐ°Ð¹Ñ‚Ð¸ ÑÐµÑ€Ð²ÐµÑ€';
+	@override String searchingLocalMediaBrowserServers({required Object product}) => 'ÐŸÐ¾Ð¸ÑÐº Ð»Ð¾ÐºÐ°Ð»ÑŒÐ½Ñ‹Ñ… ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð² ${product}...';
+	@override String localMediaBrowserServers({required Object product}) => 'Ð›Ð¾ÐºÐ°Ð»ÑŒÐ½Ñ‹Ðµ ÑÐµÑ€Ð²ÐµÑ€Ñ‹ ${product}';
+	@override String get username => 'Ð˜Ð¼Ñ Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»Ñ';
+	@override String get password => 'ÐŸÐ°Ñ€Ð¾Ð»ÑŒ';
+	@override String get signIn => 'Ð’Ð¾Ð¹Ñ‚Ð¸';
+	@override String get change => 'Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ';
+	@override String get required => 'ÐžÐ±ÑÐ·Ð°Ñ‚ÐµÐ»ÑŒÐ½Ð¾';
+	@override String couldNotReachServer({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ²ÑÐ·Ð°Ñ‚ÑŒÑÑ Ñ ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð¼: ${error}';
+	@override String signInFailed({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ð¾Ð¹Ñ‚Ð¸: ${error}';
+	@override String quickConnectFailed({required Object error}) => 'Quick Connect Ð½Ðµ ÑƒÐ´Ð°Ð»ÑÑ: ${error}';
+	@override String get addPlexTitle => 'Ð’Ð¾Ð¹Ñ‚Ð¸ Ñ‡ÐµÑ€ÐµÐ· Plex';
+	@override String get pinExpired => 'Ð¡Ñ€Ð¾Ðº Ð´ÐµÐ¹ÑÑ‚Ð²Ð¸Ñ PIN Ð¸ÑÑ‚Ñ‘Ðº Ð´Ð¾ Ð²Ñ…Ð¾Ð´Ð°. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.';
+	@override String failedToRegisterAccount({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ñ€ÐµÐ³Ð¸ÑÑ‚Ñ€Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ ÑƒÑ‡Ñ‘Ñ‚Ð½ÑƒÑŽ Ð·Ð°Ð¿Ð¸ÑÑŒ: ${error}';
+	@override String enterMediaBrowserUrlError({required Object product}) => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ URL Ð²Ð°ÑˆÐµÐ³Ð¾ ÑÐµÑ€Ð²ÐµÑ€Ð° ${product}';
+	@override String get addConnectionTitle => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ';
+	@override String addConnectionTitleScoped({required Object name}) => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð² ${name}';
+	@override String get signInWithPlexCard => 'Ð’Ð¾Ð¹Ñ‚Ð¸ Ñ‡ÐµÑ€ÐµÐ· Plex';
+	@override String get signInWithPlexCardSubtitle => 'ÐÐ²Ñ‚Ð¾Ñ€Ð¸Ð·ÑƒÐ¹Ñ‚Ðµ ÑÑ‚Ð¾ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð¾. ÐžÐ±Ñ‰Ð¸Ðµ ÑÐµÑ€Ð²ÐµÑ€Ñ‹ Ð±ÑƒÐ´ÑƒÑ‚ Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ñ‹.';
+	@override String get signInWithPlexCardSubtitleScoped => 'ÐÐ²Ñ‚Ð¾Ñ€Ð¸Ð·ÑƒÐ¹Ñ‚Ðµ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚ Plex. ÐŸÐ¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»Ð¸ Home ÑÑ‚Ð°Ð½ÑƒÑ‚ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑÐ¼Ð¸.';
+	@override String connectToMediaBrowserCard({required Object product}) => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒÑÑ Ðº ${product}';
+	@override String get connectToMediaBrowserCardSubtitle => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ URL ÑÐµÑ€Ð²ÐµÑ€Ð°, Ð¸Ð¼Ñ Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»Ñ Ð¸ Ð¿Ð°Ñ€Ð¾Ð»ÑŒ.';
+	@override String connectToMediaBrowserCardSubtitleScoped({required Object product, required Object name}) => 'Ð’Ð¾Ð¹Ð´Ð¸Ñ‚Ðµ Ð½Ð° ÑÐ²Ð¾Ð¹ ÑÐµÑ€Ð²ÐµÑ€ ${product}. Ð‘ÑƒÐ´ÐµÑ‚ Ð¿Ñ€Ð¸Ð²ÑÐ·Ð°Ð½Ð¾ Ðº ${name}.';
+	@override String get borrowFromAnotherProfile => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð´Ñ€ÑƒÐ³Ð¾Ð³Ð¾ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ';
+	@override String get borrowFromAnotherProfileSubtitle => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð½Ð¾ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐ¹Ñ‚Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð´Ñ€ÑƒÐ³Ð¾Ð³Ð¾ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ. Ð”Ð»Ñ Ð·Ð°Ñ‰Ð¸Ñ‰Ñ‘Ð½Ð½Ñ‹Ñ… Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÐµÐ¹ Ð¿Ð¾Ñ‚Ñ€ÐµÐ±ÑƒÐµÑ‚ÑÑ PIN.';
+	@override String get invalidCredentials => 'ÐÐµÐ²ÐµÑ€Ð½Ð¾Ðµ Ð¸Ð¼Ñ Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»Ñ Ð¸Ð»Ð¸ Ð¿Ð°Ñ€Ð¾Ð»ÑŒ';
+	@override String get authResponseNotJson => 'ÐžÑ‚Ð²ÐµÑ‚ Ð°ÑƒÑ‚ÐµÐ½Ñ‚Ð¸Ñ„Ð¸ÐºÐ°Ñ†Ð¸Ð¸ Ð½Ðµ ÑÐ²Ð»ÑÐµÑ‚ÑÑ Ð´Ð¾Ð¿ÑƒÑÑ‚Ð¸Ð¼Ñ‹Ð¼ JSON';
+	@override String get authResponseIncomplete => 'ÐžÑ‚Ð²ÐµÑ‚ ÑÐµÑ€Ð²ÐµÑ€Ð° Ð¿Ñ€Ð¸ Ð²Ñ…Ð¾Ð´Ðµ Ð¾ÐºÐ°Ð·Ð°Ð»ÑÑ Ð½ÐµÐ¿Ð¾Ð»Ð½Ñ‹Ð¼';
+	@override String get quickConnectRejected => 'Quick Connect Ð±Ñ‹Ð» Ð¾Ñ‚ÐºÐ»Ð¾Ð½Ñ‘Ð½ ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð¼';
+	@override String get quickConnectNotJson => 'ÐžÑ‚Ð²ÐµÑ‚ Quick Connect Ð½Ðµ ÑÐ²Ð»ÑÐµÑ‚ÑÑ Ð´Ð¾Ð¿ÑƒÑÑ‚Ð¸Ð¼Ñ‹Ð¼ JSON';
+	@override String get quickConnectMissingFields => 'Ð’ Ð¾Ñ‚Ð²ÐµÑ‚Ðµ Quick Connect Ð¾Ñ‚ÑÑƒÑ‚ÑÑ‚Ð²ÑƒÐµÑ‚ ÐºÐ¾Ð´ Ð¸Ð»Ð¸ ÑÐµÐºÑ€ÐµÑ‚';
+	@override String get quickConnectPollRejected => 'ÐžÐ¿Ñ€Ð¾Ñ Quick Connect Ð±Ñ‹Ð» Ð¾Ñ‚ÐºÐ»Ð¾Ð½Ñ‘Ð½ ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð¼';
+	@override String get serverTimedOut => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð½Ðµ Ð¾Ñ‚Ð²ÐµÑ‚Ð¸Ð» Ð²Ð¾Ð²Ñ€ÐµÐ¼Ñ';
+	@override String get responseNotJson => 'ÐžÑ‚Ð²ÐµÑ‚ ÑÐµÑ€Ð²ÐµÑ€Ð° Ð½Ðµ ÑÐ²Ð»ÑÐµÑ‚ÑÑ Ð´Ð¾Ð¿ÑƒÑÑ‚Ð¸Ð¼Ñ‹Ð¼ JSON';
+	@override String responseMissingIdentity({required Object product}) => 'Ð’ Ð¾Ñ‚Ð²ÐµÑ‚Ðµ Ð¾Ñ‚ÑÑƒÑ‚ÑÑ‚Ð²ÑƒÐµÑ‚ Ð¸Ð´ÐµÐ½Ñ‚Ð¸Ñ„Ð¸ÐºÐ°Ñ‚Ð¾Ñ€ Ð¸Ð»Ð¸ Ð¸Ð¼Ñ ÑÐµÑ€Ð²ÐµÑ€Ð°. Ð­Ñ‚Ð¾ Ñ‚Ð¾Ñ‡Ð½Ð¾ ÑÐµÑ€Ð²ÐµÑ€ ${product}?';
+	@override String probeFailed({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ²ÑÐ·Ð°Ñ‚ÑŒÑÑ Ñ ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð¼: ${error}';
+	@override String enterAtLeastOneUrl({required Object product}) => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ñ…Ð¾Ñ‚Ñ Ð±Ñ‹ Ð¾Ð´Ð¸Ð½ URL ÑÐµÑ€Ð²ÐµÑ€Ð° ${product}';
+	@override String noReachableServer({required Object product}) => 'ÐÐµ Ð½Ð°Ð¹Ð´ÐµÐ½Ð¾ Ð½Ð¸ Ð¾Ð´Ð½Ð¾Ð³Ð¾ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾Ð³Ð¾ ÑÐµÑ€Ð²ÐµÑ€Ð° ${product}';
+	@override String urlsPointToDifferentServers({required Object product}) => 'Ð­Ñ‚Ð¸ URL ÑƒÐºÐ°Ð·Ñ‹Ð²Ð°ÑŽÑ‚ Ð½Ð° Ñ€Ð°Ð·Ð½Ñ‹Ðµ ÑÐµÑ€Ð²ÐµÑ€Ñ‹ ${product}';
+	@override String urlDoesNotMatchServer({required Object product}) => 'Ð­Ñ‚Ð¾Ñ‚ URL Ð½Ðµ ÑÐ¾Ð¾Ñ‚Ð²ÐµÑ‚ÑÑ‚Ð²ÑƒÐµÑ‚ ÑÐµÑ€Ð²ÐµÑ€Ñƒ ${product}';
+	@override String get redirectUnsupported => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð¿ÐµÑ€ÐµÐ½Ð°Ð¿Ñ€Ð°Ð²Ð¸Ð» Ð½Ð° Ð½ÐµÐ¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÐ¼Ñ‹Ð¹ URL';
+	@override String redirectDifferentHost({required Object product}) => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð¿ÐµÑ€ÐµÐ½Ð°Ð¿Ñ€Ð°Ð²Ð¸Ð» Ð½Ð° Ð´Ñ€ÑƒÐ³Ð¾Ð¹ Ñ…Ð¾ÑÑ‚. Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ ÐºÐ¾Ð½ÐµÑ‡Ð½Ñ‹Ð¹ URL ${product} Ð½Ð°Ð¿Ñ€ÑÐ¼ÑƒÑŽ.';
+	@override String get redirectInsecure => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð¿ÐµÑ€ÐµÐ½Ð°Ð¿Ñ€Ð°Ð²Ð¸Ð» Ñ HTTPS Ð½Ð° Ð½ÐµÐ±ÐµÐ·Ð¾Ð¿Ð°ÑÐ½Ñ‹Ð¹ URL';
+	@override String redirectUnsupportedEnterFinal({required Object product}) => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð¿ÐµÑ€ÐµÐ½Ð°Ð¿Ñ€Ð°Ð²Ð¸Ð» Ð½Ð° Ð½ÐµÐ¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÐ¼Ñ‹Ð¹ URL. Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ ÐºÐ¾Ð½ÐµÑ‡Ð½Ñ‹Ð¹ URL ${product} Ð½Ð°Ð¿Ñ€ÑÐ¼ÑƒÑŽ.';
 }
 
 // Path: appIcon.names
@@ -2486,29 +2486,29 @@ class _Translations$appIcon$names$ru extends Translations$appIcon$names$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get midnight => 'Полночь';
-	@override String get ember => 'Уголёк';
-	@override String get paper => 'Бумага';
+	@override String get midnight => 'ÐŸÐ¾Ð»Ð½Ð¾Ñ‡ÑŒ';
+	@override String get ember => 'Ð£Ð³Ð¾Ð»Ñ‘Ðº';
+	@override String get paper => 'Ð‘ÑƒÐ¼Ð°Ð³Ð°';
 	@override String get oled => 'OLED';
-	@override String get line => 'Контур';
-	@override String get ocean => 'Океан';
-	@override String get ultraviolet => 'Ультрафиолет';
-	@override String get matcha => 'Матча';
-	@override String get sunset => 'Закат';
-	@override String get gold => 'Золото';
-	@override String get titanium => 'Титан';
-	@override String get glass => 'Стекло';
+	@override String get line => 'ÐšÐ¾Ð½Ñ‚ÑƒÑ€';
+	@override String get ocean => 'ÐžÐºÐµÐ°Ð½';
+	@override String get ultraviolet => 'Ð£Ð»ÑŒÑ‚Ñ€Ð°Ñ„Ð¸Ð¾Ð»ÐµÑ‚';
+	@override String get matcha => 'ÐœÐ°Ñ‚Ñ‡Ð°';
+	@override String get sunset => 'Ð—Ð°ÐºÐ°Ñ‚';
+	@override String get gold => 'Ð—Ð¾Ð»Ð¾Ñ‚Ð¾';
+	@override String get titanium => 'Ð¢Ð¸Ñ‚Ð°Ð½';
+	@override String get glass => 'Ð¡Ñ‚ÐµÐºÐ»Ð¾';
 	@override String get crt => 'CRT';
 	@override String get vhs => 'VHS';
 	@override String get synthwave => 'Synthwave';
-	@override String get pixel => 'Пиксель';
-	@override String get neon => 'Неон';
-	@override String get sticker => 'Наклейка';
-	@override String get ticket => 'Билет';
-	@override String get pop => 'Поп-арт';
-	@override String get strata => 'Слои';
-	@override String get facet => 'Грани';
-	@override String get tilde => 'Тильда';
+	@override String get pixel => 'ÐŸÐ¸ÐºÑÐµÐ»ÑŒ';
+	@override String get neon => 'ÐÐµÐ¾Ð½';
+	@override String get sticker => 'ÐÐ°ÐºÐ»ÐµÐ¹ÐºÐ°';
+	@override String get ticket => 'Ð‘Ð¸Ð»ÐµÑ‚';
+	@override String get pop => 'ÐŸÐ¾Ð¿-Ð°Ñ€Ñ‚';
+	@override String get strata => 'Ð¡Ð»Ð¾Ð¸';
+	@override String get facet => 'Ð“Ñ€Ð°Ð½Ð¸';
+	@override String get tilde => 'Ð¢Ð¸Ð»ÑŒÐ´Ð°';
 }
 
 // Path: common.ratingSource
@@ -2518,8 +2518,8 @@ class _Translations$common$ratingSource$ru extends Translations$common$ratingSou
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get critic => 'Критики';
-	@override String get audience => 'Зрители';
+	@override String get critic => 'ÐšÑ€Ð¸Ñ‚Ð¸ÐºÐ¸';
+	@override String get audience => 'Ð—Ñ€Ð¸Ñ‚ÐµÐ»Ð¸';
 	@override String get imdb => 'IMDb';
 	@override String get tmdb => 'TMDB';
 	@override String get rottenTomatoes => 'Rotten Tomatoes';
@@ -2527,8 +2527,8 @@ class _Translations$common$ratingSource$ru extends Translations$common$ratingSou
 	@override String get mal => 'MyAnimeList';
 	@override String get anilist => 'AniList';
 	@override String get trakt => 'Trakt';
-	@override String get rottenTomatoesCritic => 'Критики Rotten Tomatoes';
-	@override String get rottenTomatoesAudience => 'Зрители Rotten Tomatoes';
+	@override String get rottenTomatoesCritic => 'ÐšÑ€Ð¸Ñ‚Ð¸ÐºÐ¸ Rotten Tomatoes';
+	@override String get rottenTomatoesAudience => 'Ð—Ñ€Ð¸Ñ‚ÐµÐ»Ð¸ Rotten Tomatoes';
 	@override String get metacritic => 'Metacritic';
 	@override String get letterboxd => 'Letterboxd';
 }
@@ -2540,18 +2540,18 @@ class _Translations$common$mediaKind$ru extends Translations$common$mediaKind$en
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get movie => 'Фильм';
-	@override String get show => 'Сериал';
-	@override String get season => 'Сезон';
-	@override String get episode => 'Эпизод';
-	@override String get artist => 'Исполнитель';
-	@override String get album => 'Альбом';
-	@override String get track => 'Трек';
-	@override String get collection => 'Коллекция';
-	@override String get playlist => 'Плейлист';
-	@override String get clip => 'Клип';
-	@override String get photo => 'Фото';
-	@override String get folder => 'Папка';
+	@override String get movie => 'Ð¤Ð¸Ð»ÑŒÐ¼';
+	@override String get show => 'Ð¡ÐµÑ€Ð¸Ð°Ð»';
+	@override String get season => 'Ð¡ÐµÐ·Ð¾Ð½';
+	@override String get episode => 'Ð­Ð¿Ð¸Ð·Ð¾Ð´';
+	@override String get artist => 'Ð˜ÑÐ¿Ð¾Ð»Ð½Ð¸Ñ‚ÐµÐ»ÑŒ';
+	@override String get album => 'ÐÐ»ÑŒÐ±Ð¾Ð¼';
+	@override String get track => 'Ð¢Ñ€ÐµÐº';
+	@override String get collection => 'ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ñ';
+	@override String get playlist => 'ÐŸÐ»ÐµÐ¹Ð»Ð¸ÑÑ‚';
+	@override String get clip => 'ÐšÐ»Ð¸Ð¿';
+	@override String get photo => 'Ð¤Ð¾Ñ‚Ð¾';
+	@override String get folder => 'ÐŸÐ°Ð¿ÐºÐ°';
 }
 
 // Path: supporter.errors
@@ -2561,12 +2561,12 @@ class _Translations$supporter$errors$ru extends Translations$supporter$errors$en
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get storeUnavailable => 'Покупки недоступны. Убедитесь, что вы вошли в магазин и покупки разрешены на этом устройстве.';
-	@override String get productNotFound => 'Набор тем и значков сейчас недоступен в вашем магазине.';
-	@override String get productQueryFailed => 'Не удалось загрузить цену. Проверьте подключение и попробуйте снова.';
-	@override String get purchaseFailed => 'Покупка не прошла. Попробуйте снова.';
-	@override String get restoreFailed => 'Не удалось связаться с магазином для восстановления покупки. Попробуйте снова.';
-	@override String get nothingToRestore => 'Для этой учётной записи магазина покупка набора тем и значков не найдена.';
+	@override String get storeUnavailable => 'ÐŸÐ¾ÐºÑƒÐ¿ÐºÐ¸ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹. Ð£Ð±ÐµÐ´Ð¸Ñ‚ÐµÑÑŒ, Ñ‡Ñ‚Ð¾ Ð²Ñ‹ Ð²Ð¾ÑˆÐ»Ð¸ Ð² Ð¼Ð°Ð³Ð°Ð·Ð¸Ð½ Ð¸ Ð¿Ð¾ÐºÑƒÐ¿ÐºÐ¸ Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ñ‹ Ð½Ð° ÑÑ‚Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ.';
+	@override String get productNotFound => 'ÐÐ°Ð±Ð¾Ñ€ Ñ‚ÐµÐ¼ Ð¸ Ð·Ð½Ð°Ñ‡ÐºÐ¾Ð² ÑÐµÐ¹Ñ‡Ð°Ñ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½ Ð² Ð²Ð°ÑˆÐµÐ¼ Ð¼Ð°Ð³Ð°Ð·Ð¸Ð½Ðµ.';
+	@override String get productQueryFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ñ†ÐµÐ½Ñƒ. ÐŸÑ€Ð¾Ð²ÐµÑ€ÑŒÑ‚Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð¸ Ð¿Ð¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.';
+	@override String get purchaseFailed => 'ÐŸÐ¾ÐºÑƒÐ¿ÐºÐ° Ð½Ðµ Ð¿Ñ€Ð¾ÑˆÐ»Ð°. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.';
+	@override String get restoreFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ²ÑÐ·Ð°Ñ‚ÑŒÑÑ Ñ Ð¼Ð°Ð³Ð°Ð·Ð¸Ð½Ð¾Ð¼ Ð´Ð»Ñ Ð²Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ñ Ð¿Ð¾ÐºÑƒÐ¿ÐºÐ¸. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.';
+	@override String get nothingToRestore => 'Ð”Ð»Ñ ÑÑ‚Ð¾Ð¹ ÑƒÑ‡Ñ‘Ñ‚Ð½Ð¾Ð¹ Ð·Ð°Ð¿Ð¸ÑÐ¸ Ð¼Ð°Ð³Ð°Ð·Ð¸Ð½Ð° Ð¿Ð¾ÐºÑƒÐ¿ÐºÐ° Ð½Ð°Ð±Ð¾Ñ€Ð° Ñ‚ÐµÐ¼ Ð¸ Ð·Ð½Ð°Ñ‡ÐºÐ¾Ð² Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ð°.';
 }
 
 // Path: themeEditor.slots
@@ -2576,12 +2576,12 @@ class _Translations$themeEditor$slots$ru extends Translations$themeEditor$slots$
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get bg => 'Фон';
-	@override String get surface => 'Поверхность';
-	@override String get outline => 'Обводка';
-	@override String get text => 'Текст';
-	@override String get textMuted => 'Второстепенный текст';
-	@override String get accent => 'Акцент';
+	@override String get bg => 'Ð¤Ð¾Ð½';
+	@override String get surface => 'ÐŸÐ¾Ð²ÐµÑ€Ñ…Ð½Ð¾ÑÑ‚ÑŒ';
+	@override String get outline => 'ÐžÐ±Ð²Ð¾Ð´ÐºÐ°';
+	@override String get text => 'Ð¢ÐµÐºÑÑ‚';
+	@override String get textMuted => 'Ð’Ñ‚Ð¾Ñ€Ð¾ÑÑ‚ÐµÐ¿ÐµÐ½Ð½Ñ‹Ð¹ Ñ‚ÐµÐºÑÑ‚';
+	@override String get accent => 'ÐÐºÑ†ÐµÐ½Ñ‚';
 }
 
 // Path: themeEditor.contrast
@@ -2591,13 +2591,13 @@ class _Translations$themeEditor$contrast$ru extends Translations$themeEditor$con
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get textOnBg => 'Текст на фоне';
-	@override String get textOnSurface => 'Текст на поверхности';
-	@override String get textMutedOnBg => 'Второстепенный текст на фоне';
-	@override String get textMutedOnSurface => 'Второстепенный текст на поверхности';
-	@override String get accentOnBg => 'Акцент на фоне';
-	@override String get accentOnSurface => 'Акцент на поверхности';
-	@override String get labelOnAccent => 'Надпись кнопки на акценте';
+	@override String get textOnBg => 'Ð¢ÐµÐºÑÑ‚ Ð½Ð° Ñ„Ð¾Ð½Ðµ';
+	@override String get textOnSurface => 'Ð¢ÐµÐºÑÑ‚ Ð½Ð° Ð¿Ð¾Ð²ÐµÑ€Ñ…Ð½Ð¾ÑÑ‚Ð¸';
+	@override String get textMutedOnBg => 'Ð’Ñ‚Ð¾Ñ€Ð¾ÑÑ‚ÐµÐ¿ÐµÐ½Ð½Ñ‹Ð¹ Ñ‚ÐµÐºÑÑ‚ Ð½Ð° Ñ„Ð¾Ð½Ðµ';
+	@override String get textMutedOnSurface => 'Ð’Ñ‚Ð¾Ñ€Ð¾ÑÑ‚ÐµÐ¿ÐµÐ½Ð½Ñ‹Ð¹ Ñ‚ÐµÐºÑÑ‚ Ð½Ð° Ð¿Ð¾Ð²ÐµÑ€Ñ…Ð½Ð¾ÑÑ‚Ð¸';
+	@override String get accentOnBg => 'ÐÐºÑ†ÐµÐ½Ñ‚ Ð½Ð° Ñ„Ð¾Ð½Ðµ';
+	@override String get accentOnSurface => 'ÐÐºÑ†ÐµÐ½Ñ‚ Ð½Ð° Ð¿Ð¾Ð²ÐµÑ€Ñ…Ð½Ð¾ÑÑ‚Ð¸';
+	@override String get labelOnAccent => 'ÐÐ°Ð´Ð¿Ð¸ÑÑŒ ÐºÐ½Ð¾Ð¿ÐºÐ¸ Ð½Ð° Ð°ÐºÑ†ÐµÐ½Ñ‚Ðµ';
 }
 
 // Path: hotkeys.actions
@@ -2607,31 +2607,31 @@ class _Translations$hotkeys$actions$ru extends Translations$hotkeys$actions$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get playPause => 'Воспроизведение/Пауза';
-	@override String get volumeUp => 'Громкость выше';
-	@override String get volumeDown => 'Громкость ниже';
-	@override String seekForward({required Object seconds}) => 'Перемотка вперёд (${seconds}с)';
-	@override String seekBackward({required Object seconds}) => 'Перемотка назад (${seconds}с)';
-	@override String get fullscreenToggle => 'Полноэкранный режим';
-	@override String get muteToggle => 'Вкл./выкл. звук';
-	@override String get subtitleToggle => 'Вкл./выкл. субтитры';
-	@override String get audioTrackNext => 'Следующая аудиодорожка';
-	@override String get subtitleTrackNext => 'Следующая дорожка субтитров';
-	@override String get chapterNext => 'Следующая глава';
-	@override String get chapterPrevious => 'Предыдущая глава';
-	@override String get episodeNext => 'Следующая серия';
-	@override String get episodePrevious => 'Предыдущая серия';
-	@override String get speedIncrease => 'Увеличить скорость';
-	@override String get speedDecrease => 'Уменьшить скорость';
-	@override String get speedReset => 'Сбросить скорость';
-	@override String get zoomIn => 'Увеличить масштаб';
-	@override String get zoomOut => 'Уменьшить масштаб';
-	@override String get zoomReset => 'Сбросить масштаб';
-	@override String get subSeekNext => 'К следующему субтитру';
-	@override String get subSeekPrev => 'К предыдущему субтитру';
-	@override String get shaderToggle => 'Вкл./выкл. шейдеры';
-	@override String get skipMarker => 'Пропустить вступление/титры';
-	@override String get screenshot => 'Сделать снимок экрана';
+	@override String get playPause => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ/ÐŸÐ°ÑƒÐ·Ð°';
+	@override String get volumeUp => 'Ð“Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚ÑŒ Ð²Ñ‹ÑˆÐµ';
+	@override String get volumeDown => 'Ð“Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚ÑŒ Ð½Ð¸Ð¶Ðµ';
+	@override String seekForward({required Object seconds}) => 'ÐŸÐµÑ€ÐµÐ¼Ð¾Ñ‚ÐºÐ° Ð²Ð¿ÐµÑ€Ñ‘Ð´ (${seconds}Ñ)';
+	@override String seekBackward({required Object seconds}) => 'ÐŸÐµÑ€ÐµÐ¼Ð¾Ñ‚ÐºÐ° Ð½Ð°Ð·Ð°Ð´ (${seconds}Ñ)';
+	@override String get fullscreenToggle => 'ÐŸÐ¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ñ‹Ð¹ Ñ€ÐµÐ¶Ð¸Ð¼';
+	@override String get muteToggle => 'Ð’ÐºÐ»./Ð²Ñ‹ÐºÐ». Ð·Ð²ÑƒÐº';
+	@override String get subtitleToggle => 'Ð’ÐºÐ»./Ð²Ñ‹ÐºÐ». ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹';
+	@override String get audioTrackNext => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð°Ñ Ð°ÑƒÐ´Ð¸Ð¾Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ°';
+	@override String get subtitleTrackNext => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð°Ñ Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ° ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²';
+	@override String get chapterNext => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð°Ñ Ð³Ð»Ð°Ð²Ð°';
+	@override String get chapterPrevious => 'ÐŸÑ€ÐµÐ´Ñ‹Ð´ÑƒÑ‰Ð°Ñ Ð³Ð»Ð°Ð²Ð°';
+	@override String get episodeNext => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð°Ñ ÑÐµÑ€Ð¸Ñ';
+	@override String get episodePrevious => 'ÐŸÑ€ÐµÐ´Ñ‹Ð´ÑƒÑ‰Ð°Ñ ÑÐµÑ€Ð¸Ñ';
+	@override String get speedIncrease => 'Ð£Ð²ÐµÐ»Ð¸Ñ‡Ð¸Ñ‚ÑŒ ÑÐºÐ¾Ñ€Ð¾ÑÑ‚ÑŒ';
+	@override String get speedDecrease => 'Ð£Ð¼ÐµÐ½ÑŒÑˆÐ¸Ñ‚ÑŒ ÑÐºÐ¾Ñ€Ð¾ÑÑ‚ÑŒ';
+	@override String get speedReset => 'Ð¡Ð±Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ ÑÐºÐ¾Ñ€Ð¾ÑÑ‚ÑŒ';
+	@override String get zoomIn => 'Ð£Ð²ÐµÐ»Ð¸Ñ‡Ð¸Ñ‚ÑŒ Ð¼Ð°ÑÑˆÑ‚Ð°Ð±';
+	@override String get zoomOut => 'Ð£Ð¼ÐµÐ½ÑŒÑˆÐ¸Ñ‚ÑŒ Ð¼Ð°ÑÑˆÑ‚Ð°Ð±';
+	@override String get zoomReset => 'Ð¡Ð±Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ Ð¼Ð°ÑÑˆÑ‚Ð°Ð±';
+	@override String get subSeekNext => 'Ðš ÑÐ»ÐµÐ´ÑƒÑŽÑ‰ÐµÐ¼Ñƒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñƒ';
+	@override String get subSeekPrev => 'Ðš Ð¿Ñ€ÐµÐ´Ñ‹Ð´ÑƒÑ‰ÐµÐ¼Ñƒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñƒ';
+	@override String get shaderToggle => 'Ð’ÐºÐ»./Ð²Ñ‹ÐºÐ». ÑˆÐµÐ¹Ð´ÐµÑ€Ñ‹';
+	@override String get skipMarker => 'ÐŸÑ€Ð¾Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ Ð²ÑÑ‚ÑƒÐ¿Ð»ÐµÐ½Ð¸Ðµ/Ñ‚Ð¸Ñ‚Ñ€Ñ‹';
+	@override String get screenshot => 'Ð¡Ð´ÐµÐ»Ð°Ñ‚ÑŒ ÑÐ½Ð¸Ð¼Ð¾Ðº ÑÐºÑ€Ð°Ð½Ð°';
 }
 
 // Path: videoControls.pipErrors
@@ -2641,14 +2641,14 @@ class _Translations$videoControls$pipErrors$ru extends Translations$videoControl
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get androidVersion => 'Требуется Android 8.0 или новее';
-	@override String get iosVersion => 'Требуется iOS 15.0 или новее';
-	@override String get permissionDisabled => 'Режим «картинка в картинке» отключён. Включите его в системных настройках.';
-	@override String get notSupported => 'Устройство не поддерживает режим «картинка в картинке»';
-	@override String get voSwitchFailed => 'Не удалось переключить видеовыход для «картинки в картинке»';
-	@override String get failed => 'Не удалось запустить режим «картинка в картинке»';
-	@override String get prepareFailed => 'Не удалось подготовить режим «картинка в картинке»';
-	@override String unknown({required Object error}) => 'Произошла ошибка: ${error}';
+	@override String get androidVersion => 'Ð¢Ñ€ÐµÐ±ÑƒÐµÑ‚ÑÑ Android 8.0 Ð¸Ð»Ð¸ Ð½Ð¾Ð²ÐµÐµ';
+	@override String get iosVersion => 'Ð¢Ñ€ÐµÐ±ÑƒÐµÑ‚ÑÑ iOS 15.0 Ð¸Ð»Ð¸ Ð½Ð¾Ð²ÐµÐµ';
+	@override String get permissionDisabled => 'Ð ÐµÐ¶Ð¸Ð¼ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ° Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ» Ð¾Ñ‚ÐºÐ»ÑŽÑ‡Ñ‘Ð½. Ð’ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ ÐµÐ³Ð¾ Ð² ÑÐ¸ÑÑ‚ÐµÐ¼Ð½Ñ‹Ñ… Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ°Ñ….';
+	@override String get notSupported => 'Ð£ÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð¾ Ð½Ðµ Ð¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÑ‚ Ñ€ÐµÐ¶Ð¸Ð¼ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ° Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ»';
+	@override String get voSwitchFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿ÐµÑ€ÐµÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Ð²Ð¸Ð´ÐµÐ¾Ð²Ñ‹Ñ…Ð¾Ð´ Ð´Ð»Ñ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ¸ Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ»';
+	@override String get failed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ Ñ€ÐµÐ¶Ð¸Ð¼ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ° Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ»';
+	@override String get prepareFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ð¾Ð´Ð³Ð¾Ñ‚Ð¾Ð²Ð¸Ñ‚ÑŒ Ñ€ÐµÐ¶Ð¸Ð¼ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ° Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ»';
+	@override String unknown({required Object error}) => 'ÐŸÑ€Ð¾Ð¸Ð·Ð¾ÑˆÐ»Ð° Ð¾ÑˆÐ¸Ð±ÐºÐ°: ${error}';
 }
 
 // Path: accountPreferences.groups
@@ -2658,9 +2658,9 @@ class _Translations$accountPreferences$groups$ru extends Translations$accountPre
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get audioAndSubtitles => 'Аудио и субтитры';
-	@override String get libraryDisplay => 'Библиотека';
-	@override String get personalMedia => 'Личные медиа';
+	@override String get audioAndSubtitles => 'ÐÑƒÐ´Ð¸Ð¾ Ð¸ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹';
+	@override String get libraryDisplay => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°';
+	@override String get personalMedia => 'Ð›Ð¸Ñ‡Ð½Ñ‹Ðµ Ð¼ÐµÐ´Ð¸Ð°';
 }
 
 // Path: accountPreferences.subtitleModes
@@ -2670,16 +2670,16 @@ class _Translations$accountPreferences$subtitleModes$ru extends Translations$acc
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get none => 'Выбор вручную';
-	@override String get noneDescription => 'Никогда не включать субтитры автоматически.';
-	@override String get defaultMode => 'Следовать флагам дорожки';
-	@override String get defaultModeDescription => 'Использовать флаги «по умолчанию» и «принудительная», сохранённые на каждой дорожке субтитров.';
-	@override String get always => 'Всегда включены';
-	@override String get alwaysDescription => 'Включать дорожку субтитров на предпочитаемом языке, когда такая существует.';
-	@override String get onlyForced => 'Только принудительные субтитры';
-	@override String get onlyForcedDescription => 'Загружать только дорожки, помеченные как принудительные.';
-	@override String get smart => 'Показывать при иноязычном аудио';
-	@override String get smartDescription => 'Включать субтитры только когда аудио на другом языке.';
+	@override String get none => 'Ð’Ñ‹Ð±Ð¾Ñ€ Ð²Ñ€ÑƒÑ‡Ð½ÑƒÑŽ';
+	@override String get noneDescription => 'ÐÐ¸ÐºÐ¾Ð³Ð´Ð° Ð½Ðµ Ð²ÐºÐ»ÑŽÑ‡Ð°Ñ‚ÑŒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð°Ð²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸.';
+	@override String get defaultMode => 'Ð¡Ð»ÐµÐ´Ð¾Ð²Ð°Ñ‚ÑŒ Ñ„Ð»Ð°Ð³Ð°Ð¼ Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ¸';
+	@override String get defaultModeDescription => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ñ„Ð»Ð°Ð³Ð¸ Â«Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽÂ» Ð¸ Â«Ð¿Ñ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð°ÑÂ», ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ðµ Ð½Ð° ÐºÐ°Ð¶Ð´Ð¾Ð¹ Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð².';
+	@override String get always => 'Ð’ÑÐµÐ³Ð´Ð° Ð²ÐºÐ»ÑŽÑ‡ÐµÐ½Ñ‹';
+	@override String get alwaysDescription => 'Ð’ÐºÐ»ÑŽÑ‡Ð°Ñ‚ÑŒ Ð´Ð¾Ñ€Ð¾Ð¶ÐºÑƒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð² Ð½Ð° Ð¿Ñ€ÐµÐ´Ð¿Ð¾Ñ‡Ð¸Ñ‚Ð°ÐµÐ¼Ð¾Ð¼ ÑÐ·Ñ‹ÐºÐµ, ÐºÐ¾Ð³Ð´Ð° Ñ‚Ð°ÐºÐ°Ñ ÑÑƒÑ‰ÐµÑÑ‚Ð²ÑƒÐµÑ‚.';
+	@override String get onlyForced => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ Ð¿Ñ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ðµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹';
+	@override String get onlyForcedDescription => 'Ð—Ð°Ð³Ñ€ÑƒÐ¶Ð°Ñ‚ÑŒ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ¸, Ð¿Ð¾Ð¼ÐµÑ‡ÐµÐ½Ð½Ñ‹Ðµ ÐºÐ°Ðº Ð¿Ñ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ðµ.';
+	@override String get smart => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¿Ñ€Ð¸ Ð¸Ð½Ð¾ÑÐ·Ñ‹Ñ‡Ð½Ð¾Ð¼ Ð°ÑƒÐ´Ð¸Ð¾';
+	@override String get smartDescription => 'Ð’ÐºÐ»ÑŽÑ‡Ð°Ñ‚ÑŒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ ÐºÐ¾Ð³Ð´Ð° Ð°ÑƒÐ´Ð¸Ð¾ Ð½Ð° Ð´Ñ€ÑƒÐ³Ð¾Ð¼ ÑÐ·Ñ‹ÐºÐµ.';
 }
 
 // Path: accountPreferences.subtitleAccessibilityOptions
@@ -2689,10 +2689,10 @@ class _Translations$accountPreferences$subtitleAccessibilityOptions$ru extends T
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get preferNonSdh => 'Предпочитать субтитры без SDH';
-	@override String get preferSdh => 'Предпочитать субтитры SDH';
-	@override String get onlySdh => 'Только субтитры SDH';
-	@override String get onlyNonSdh => 'Только субтитры без SDH';
+	@override String get preferNonSdh => 'ÐŸÑ€ÐµÐ´Ð¿Ð¾Ñ‡Ð¸Ñ‚Ð°Ñ‚ÑŒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð±ÐµÐ· SDH';
+	@override String get preferSdh => 'ÐŸÑ€ÐµÐ´Ð¿Ð¾Ñ‡Ð¸Ñ‚Ð°Ñ‚ÑŒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ SDH';
+	@override String get onlySdh => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ SDH';
+	@override String get onlyNonSdh => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð±ÐµÐ· SDH';
 }
 
 // Path: accountPreferences.forcedSubtitleOptions
@@ -2702,10 +2702,10 @@ class _Translations$accountPreferences$forcedSubtitleOptions$ru extends Translat
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get preferNonForced => 'Предпочитать непринудительные субтитры';
-	@override String get preferForced => 'Предпочитать принудительные субтитры';
-	@override String get onlyForced => 'Только принудительные субтитры';
-	@override String get onlyNonForced => 'Только непринудительные субтитры';
+	@override String get preferNonForced => 'ÐŸÑ€ÐµÐ´Ð¿Ð¾Ñ‡Ð¸Ñ‚Ð°Ñ‚ÑŒ Ð½ÐµÐ¿Ñ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ðµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹';
+	@override String get preferForced => 'ÐŸÑ€ÐµÐ´Ð¿Ð¾Ñ‡Ð¸Ñ‚Ð°Ñ‚ÑŒ Ð¿Ñ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ðµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹';
+	@override String get onlyForced => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ Ð¿Ñ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ðµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹';
+	@override String get onlyNonForced => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ Ð½ÐµÐ¿Ñ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ðµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹';
 }
 
 // Path: accountPreferences.watchedIndicatorOptions
@@ -2715,10 +2715,10 @@ class _Translations$accountPreferences$watchedIndicatorOptions$ru extends Transl
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get none => 'Никогда';
-	@override String get moviesAndShows => 'Фильмы и сериалы';
-	@override String get movies => 'Только фильмы';
-	@override String get shows => 'Только сериалы';
+	@override String get none => 'ÐÐ¸ÐºÐ¾Ð³Ð´Ð°';
+	@override String get moviesAndShows => 'Ð¤Ð¸Ð»ÑŒÐ¼Ñ‹ Ð¸ ÑÐµÑ€Ð¸Ð°Ð»Ñ‹';
+	@override String get movies => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ Ñ„Ð¸Ð»ÑŒÐ¼Ñ‹';
+	@override String get shows => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ ÑÐµÑ€Ð¸Ð°Ð»Ñ‹';
 }
 
 // Path: accountPreferences.mediaReviewsOptions
@@ -2728,10 +2728,10 @@ class _Translations$accountPreferences$mediaReviewsOptions$ru extends Translatio
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get usersAndCritics => 'Пользователи и критики';
-	@override String get usersOnly => 'Только пользователи';
-	@override String get criticsOnly => 'Только критики';
-	@override String get nobody => 'Скрыто';
+	@override String get usersAndCritics => 'ÐŸÐ¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»Ð¸ Ð¸ ÐºÑ€Ð¸Ñ‚Ð¸ÐºÐ¸';
+	@override String get usersOnly => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»Ð¸';
+	@override String get criticsOnly => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ ÐºÑ€Ð¸Ñ‚Ð¸ÐºÐ¸';
+	@override String get nobody => 'Ð¡ÐºÑ€Ñ‹Ñ‚Ð¾';
 }
 
 // Path: discover.person
@@ -2741,11 +2741,11 @@ class _Translations$discover$person$ru extends Translations$discover$person$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get born => 'Дата рождения';
-	@override String get died => 'Дата смерти';
-	@override String get birthplace => 'Место рождения';
-	@override String dateWithAge({required Object date, required Object age}) => '${date} (возраст: ${age})';
-	@override String dateWithAgeAtDeath({required Object date, required Object age}) => '${date} (в возрасте ${age})';
+	@override String get born => 'Ð”Ð°Ñ‚Ð° Ñ€Ð¾Ð¶Ð´ÐµÐ½Ð¸Ñ';
+	@override String get died => 'Ð”Ð°Ñ‚Ð° ÑÐ¼ÐµÑ€Ñ‚Ð¸';
+	@override String get birthplace => 'ÐœÐµÑÑ‚Ð¾ Ñ€Ð¾Ð¶Ð´ÐµÐ½Ð¸Ñ';
+	@override String dateWithAge({required Object date, required Object age}) => '${date} (Ð²Ð¾Ð·Ñ€Ð°ÑÑ‚: ${age})';
+	@override String dateWithAgeAtDeath({required Object date, required Object age}) => '${date} (Ð² Ð²Ð¾Ð·Ñ€Ð°ÑÑ‚Ðµ ${age})';
 }
 
 // Path: libraries.tabs
@@ -2755,10 +2755,10 @@ class _Translations$libraries$tabs$ru extends Translations$libraries$tabs$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get recommended => 'Рекомендуемые';
-	@override String get browse => 'Обзор';
-	@override String get collections => 'Коллекции';
-	@override String get playlists => 'Плейлисты';
+	@override String get recommended => 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÐµÐ¼Ñ‹Ðµ';
+	@override String get browse => 'ÐžÐ±Ð·Ð¾Ñ€';
+	@override String get collections => 'ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸';
+	@override String get playlists => 'ÐŸÐ»ÐµÐ¹Ð»Ð¸ÑÑ‚Ñ‹';
 }
 
 // Path: libraries.groupings
@@ -2768,16 +2768,16 @@ class _Translations$libraries$groupings$ru extends Translations$libraries$groupi
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Группировка';
-	@override String get all => 'Все';
-	@override String get movies => 'Фильмы';
-	@override String get shows => 'Сериалы';
-	@override String get seasons => 'Сезоны';
-	@override String get episodes => 'Эпизоды';
-	@override String get artists => 'Исполнители';
-	@override String get albums => 'Альбомы';
-	@override String get tracks => 'Треки';
-	@override String get folders => 'Папки';
+	@override String get title => 'Ð“Ñ€ÑƒÐ¿Ð¿Ð¸Ñ€Ð¾Ð²ÐºÐ°';
+	@override String get all => 'Ð’ÑÐµ';
+	@override String get movies => 'Ð¤Ð¸Ð»ÑŒÐ¼Ñ‹';
+	@override String get shows => 'Ð¡ÐµÑ€Ð¸Ð°Ð»Ñ‹';
+	@override String get seasons => 'Ð¡ÐµÐ·Ð¾Ð½Ñ‹';
+	@override String get episodes => 'Ð­Ð¿Ð¸Ð·Ð¾Ð´Ñ‹';
+	@override String get artists => 'Ð˜ÑÐ¿Ð¾Ð»Ð½Ð¸Ñ‚ÐµÐ»Ð¸';
+	@override String get albums => 'ÐÐ»ÑŒÐ±Ð¾Ð¼Ñ‹';
+	@override String get tracks => 'Ð¢Ñ€ÐµÐºÐ¸';
+	@override String get folders => 'ÐŸÐ°Ð¿ÐºÐ¸';
 }
 
 // Path: libraries.filterCategories
@@ -2787,14 +2787,14 @@ class _Translations$libraries$filterCategories$ru extends Translations$libraries
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get genre => 'Жанр';
-	@override String get year => 'Год';
-	@override String get contentRating => 'Возрастной рейтинг';
-	@override String get tag => 'Тег';
-	@override String get unwatched => 'Непросмотренные';
-	@override String get unplayed => 'Не прослушано';
-	@override String get favorites => 'Избранное';
-	@override String get filePath => 'Путь к файлу';
+	@override String get genre => 'Ð–Ð°Ð½Ñ€';
+	@override String get year => 'Ð“Ð¾Ð´';
+	@override String get contentRating => 'Ð’Ð¾Ð·Ñ€Ð°ÑÑ‚Ð½Ð¾Ð¹ Ñ€ÐµÐ¹Ñ‚Ð¸Ð½Ð³';
+	@override String get tag => 'Ð¢ÐµÐ³';
+	@override String get unwatched => 'ÐÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ðµ';
+	@override String get unplayed => 'ÐÐµ Ð¿Ñ€Ð¾ÑÐ»ÑƒÑˆÐ°Ð½Ð¾';
+	@override String get favorites => 'Ð˜Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ðµ';
+	@override String get filePath => 'ÐŸÑƒÑ‚ÑŒ Ðº Ñ„Ð°Ð¹Ð»Ñƒ';
 }
 
 // Path: libraries.sortLabels
@@ -2804,29 +2804,29 @@ class _Translations$libraries$sortLabels$ru extends Translations$libraries$sortL
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Название';
-	@override String get dateAdded => 'Дата добавления';
-	@override String get releaseDate => 'Дата выхода';
-	@override String get rating => 'Рейтинг';
-	@override String get communityRating => 'Оценка сообщества';
-	@override String get criticRating => 'Оценка критиков';
-	@override String get userRating => 'Пользовательская оценка';
-	@override String get datePlayed => 'Дата просмотра';
-	@override String get playCount => 'Количество просмотров';
-	@override String get productionYear => 'Год производства';
-	@override String get runtime => 'Длительность';
-	@override String get officialRating => 'Официальный рейтинг';
-	@override String get premiereDate => 'Дата премьеры';
-	@override String get startDate => 'Дата начала';
-	@override String get airTime => 'Время эфира';
-	@override String get studio => 'Студия';
-	@override String get random => 'Случайно';
-	@override String get dateShared => 'Дата открытия доступа';
-	@override String get latestEpisodeAirDate => 'Дата выхода последнего эпизода';
-	@override String get lastEpisodeDateAdded => 'Дата добавления последнего эпизода';
-	@override String get dateDownloaded => 'Дата загрузки';
-	@override String get size => 'Размер';
-	@override String get library => 'Библиотека';
+	@override String get title => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ';
+	@override String get dateAdded => 'Ð”Ð°Ñ‚Ð° Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¸Ñ';
+	@override String get releaseDate => 'Ð”Ð°Ñ‚Ð° Ð²Ñ‹Ñ…Ð¾Ð´Ð°';
+	@override String get rating => 'Ð ÐµÐ¹Ñ‚Ð¸Ð½Ð³';
+	@override String get communityRating => 'ÐžÑ†ÐµÐ½ÐºÐ° ÑÐ¾Ð¾Ð±Ñ‰ÐµÑÑ‚Ð²Ð°';
+	@override String get criticRating => 'ÐžÑ†ÐµÐ½ÐºÐ° ÐºÑ€Ð¸Ñ‚Ð¸ÐºÐ¾Ð²';
+	@override String get userRating => 'ÐŸÐ¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»ÑŒÑÐºÐ°Ñ Ð¾Ñ†ÐµÐ½ÐºÐ°';
+	@override String get datePlayed => 'Ð”Ð°Ñ‚Ð° Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°';
+	@override String get playCount => 'ÐšÐ¾Ð»Ð¸Ñ‡ÐµÑÑ‚Ð²Ð¾ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð¾Ð²';
+	@override String get productionYear => 'Ð“Ð¾Ð´ Ð¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´ÑÑ‚Ð²Ð°';
+	@override String get runtime => 'Ð”Ð»Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚ÑŒ';
+	@override String get officialRating => 'ÐžÑ„Ð¸Ñ†Ð¸Ð°Ð»ÑŒÐ½Ñ‹Ð¹ Ñ€ÐµÐ¹Ñ‚Ð¸Ð½Ð³';
+	@override String get premiereDate => 'Ð”Ð°Ñ‚Ð° Ð¿Ñ€ÐµÐ¼ÑŒÐµÑ€Ñ‹';
+	@override String get startDate => 'Ð”Ð°Ñ‚Ð° Ð½Ð°Ñ‡Ð°Ð»Ð°';
+	@override String get airTime => 'Ð’Ñ€ÐµÐ¼Ñ ÑÑ„Ð¸Ñ€Ð°';
+	@override String get studio => 'Ð¡Ñ‚ÑƒÐ´Ð¸Ñ';
+	@override String get random => 'Ð¡Ð»ÑƒÑ‡Ð°Ð¹Ð½Ð¾';
+	@override String get dateShared => 'Ð”Ð°Ñ‚Ð° Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚Ð¸Ñ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð°';
+	@override String get latestEpisodeAirDate => 'Ð”Ð°Ñ‚Ð° Ð²Ñ‹Ñ…Ð¾Ð´Ð° Ð¿Ð¾ÑÐ»ÐµÐ´Ð½ÐµÐ³Ð¾ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð°';
+	@override String get lastEpisodeDateAdded => 'Ð”Ð°Ñ‚Ð° Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¸Ñ Ð¿Ð¾ÑÐ»ÐµÐ´Ð½ÐµÐ³Ð¾ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð°';
+	@override String get dateDownloaded => 'Ð”Ð°Ñ‚Ð° Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸';
+	@override String get size => 'Ð Ð°Ð·Ð¼ÐµÑ€';
+	@override String get library => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°';
 }
 
 // Path: libraries.advancedFilters
@@ -2836,32 +2836,32 @@ class _Translations$libraries$advancedFilters$ru extends Translations$libraries$
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get include => 'Включить';
-	@override String get exclude => 'Исключить';
-	@override String get any => 'Любое';
-	@override String get yes => 'Да';
-	@override String get no => 'Нет';
-	@override String not({required Object value}) => 'Не ${value}';
-	@override String valueCount({required Object count}) => 'Выбрано: ${count}';
-	@override String valueCountExcluded({required Object count}) => 'Исключено: ${count}';
-	@override String get searchValues => 'Поиск значений';
-	@override String get noValues => 'Нет значений';
-	@override String get matchContains => 'Содержит';
-	@override String get matchNotContains => 'Не содержит';
-	@override String get matchIs => 'Равно';
-	@override String get matchIsNot => 'Не равно';
-	@override String get matchBeginsWith => 'Начинается с';
-	@override String get matchEndsWith => 'Заканчивается на';
-	@override String get textHint => 'Введите текст для сравнения';
-	@override String get from => 'От';
-	@override String get to => 'До';
-	@override String range({required Object from, required Object to}) => '${from} – ${to}';
-	@override String atLeast({required Object value}) => 'От ${value}';
-	@override String atMost({required Object value}) => 'До ${value}';
-	@override String dateLastDays({required Object count}) => 'Последние ${count} дн.';
-	@override String get dateLastYear => 'Последний год';
-	@override String dateOlderThanDays({required Object count}) => 'Старше ${count} дн.';
-	@override String get dateOlderThanYear => 'Старше года';
+	@override String get include => 'Ð’ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ';
+	@override String get exclude => 'Ð˜ÑÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ';
+	@override String get any => 'Ð›ÑŽÐ±Ð¾Ðµ';
+	@override String get yes => 'Ð”Ð°';
+	@override String get no => 'ÐÐµÑ‚';
+	@override String not({required Object value}) => 'ÐÐµ ${value}';
+	@override String valueCount({required Object count}) => 'Ð’Ñ‹Ð±Ñ€Ð°Ð½Ð¾: ${count}';
+	@override String valueCountExcluded({required Object count}) => 'Ð˜ÑÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾: ${count}';
+	@override String get searchValues => 'ÐŸÐ¾Ð¸ÑÐº Ð·Ð½Ð°Ñ‡ÐµÐ½Ð¸Ð¹';
+	@override String get noValues => 'ÐÐµÑ‚ Ð·Ð½Ð°Ñ‡ÐµÐ½Ð¸Ð¹';
+	@override String get matchContains => 'Ð¡Ð¾Ð´ÐµÑ€Ð¶Ð¸Ñ‚';
+	@override String get matchNotContains => 'ÐÐµ ÑÐ¾Ð´ÐµÑ€Ð¶Ð¸Ñ‚';
+	@override String get matchIs => 'Ð Ð°Ð²Ð½Ð¾';
+	@override String get matchIsNot => 'ÐÐµ Ñ€Ð°Ð²Ð½Ð¾';
+	@override String get matchBeginsWith => 'ÐÐ°Ñ‡Ð¸Ð½Ð°ÐµÑ‚ÑÑ Ñ';
+	@override String get matchEndsWith => 'Ð—Ð°ÐºÐ°Ð½Ñ‡Ð¸Ð²Ð°ÐµÑ‚ÑÑ Ð½Ð°';
+	@override String get textHint => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ñ‚ÐµÐºÑÑ‚ Ð´Ð»Ñ ÑÑ€Ð°Ð²Ð½ÐµÐ½Ð¸Ñ';
+	@override String get from => 'ÐžÑ‚';
+	@override String get to => 'Ð”Ð¾';
+	@override String range({required Object from, required Object to}) => '${from} â€“ ${to}';
+	@override String atLeast({required Object value}) => 'ÐžÑ‚ ${value}';
+	@override String atMost({required Object value}) => 'Ð”Ð¾ ${value}';
+	@override String dateLastDays({required Object count}) => 'ÐŸÐ¾ÑÐ»ÐµÐ´Ð½Ð¸Ðµ ${count} Ð´Ð½.';
+	@override String get dateLastYear => 'ÐŸÐ¾ÑÐ»ÐµÐ´Ð½Ð¸Ð¹ Ð³Ð¾Ð´';
+	@override String dateOlderThanDays({required Object count}) => 'Ð¡Ñ‚Ð°Ñ€ÑˆÐµ ${count} Ð´Ð½.';
+	@override String get dateOlderThanYear => 'Ð¡Ñ‚Ð°Ñ€ÑˆÐµ Ð³Ð¾Ð´Ð°';
 }
 
 // Path: explore.rows
@@ -2871,20 +2871,20 @@ class _Translations$explore$rows$ru extends Translations$explore$rows$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get watchlist => 'Список для просмотра';
-	@override String get recommendedMovies => 'Рекомендуемые фильмы';
-	@override String get recommendedShows => 'Рекомендуемые сериалы';
-	@override String get trendingMovies => 'Фильмы в тренде';
-	@override String get trendingShows => 'Сериалы в тренде';
-	@override String get popularMovies => 'Популярные фильмы';
-	@override String get popularShows => 'Популярные сериалы';
-	@override String get trendingAnime => 'Аниме в тренде';
-	@override String get suggestedAnime => 'Рекомендуемые аниме';
-	@override String get airingAnime => 'Топ выходящих аниме';
-	@override String get popularAnime => 'Самые популярные аниме';
-	@override String get trending => 'В тренде';
-	@override String get upcomingMovies => 'Ожидаемые фильмы';
-	@override String get upcomingShows => 'Ожидаемые сериалы';
+	@override String get watchlist => 'Ð¡Ð¿Ð¸ÑÐ¾Ðº Ð´Ð»Ñ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°';
+	@override String get recommendedMovies => 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÐµÐ¼Ñ‹Ðµ Ñ„Ð¸Ð»ÑŒÐ¼Ñ‹';
+	@override String get recommendedShows => 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÐµÐ¼Ñ‹Ðµ ÑÐµÑ€Ð¸Ð°Ð»Ñ‹';
+	@override String get trendingMovies => 'Ð¤Ð¸Ð»ÑŒÐ¼Ñ‹ Ð² Ñ‚Ñ€ÐµÐ½Ð´Ðµ';
+	@override String get trendingShows => 'Ð¡ÐµÑ€Ð¸Ð°Ð»Ñ‹ Ð² Ñ‚Ñ€ÐµÐ½Ð´Ðµ';
+	@override String get popularMovies => 'ÐŸÐ¾Ð¿ÑƒÐ»ÑÑ€Ð½Ñ‹Ðµ Ñ„Ð¸Ð»ÑŒÐ¼Ñ‹';
+	@override String get popularShows => 'ÐŸÐ¾Ð¿ÑƒÐ»ÑÑ€Ð½Ñ‹Ðµ ÑÐµÑ€Ð¸Ð°Ð»Ñ‹';
+	@override String get trendingAnime => 'ÐÐ½Ð¸Ð¼Ðµ Ð² Ñ‚Ñ€ÐµÐ½Ð´Ðµ';
+	@override String get suggestedAnime => 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÐµÐ¼Ñ‹Ðµ Ð°Ð½Ð¸Ð¼Ðµ';
+	@override String get airingAnime => 'Ð¢Ð¾Ð¿ Ð²Ñ‹Ñ…Ð¾Ð´ÑÑ‰Ð¸Ñ… Ð°Ð½Ð¸Ð¼Ðµ';
+	@override String get popularAnime => 'Ð¡Ð°Ð¼Ñ‹Ðµ Ð¿Ð¾Ð¿ÑƒÐ»ÑÑ€Ð½Ñ‹Ðµ Ð°Ð½Ð¸Ð¼Ðµ';
+	@override String get trending => 'Ð’ Ñ‚Ñ€ÐµÐ½Ð´Ðµ';
+	@override String get upcomingMovies => 'ÐžÐ¶Ð¸Ð´Ð°ÐµÐ¼Ñ‹Ðµ Ñ„Ð¸Ð»ÑŒÐ¼Ñ‹';
+	@override String get upcomingShows => 'ÐžÐ¶Ð¸Ð´Ð°ÐµÐ¼Ñ‹Ðµ ÑÐµÑ€Ð¸Ð°Ð»Ñ‹';
 }
 
 // Path: explore.status
@@ -2894,10 +2894,10 @@ class _Translations$explore$status$ru extends Translations$explore$status$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get airing => 'Выходит';
-	@override String get ended => 'Завершён';
-	@override String get canceled => 'Отменён';
-	@override String get upcoming => 'Скоро';
+	@override String get airing => 'Ð’Ñ‹Ñ…Ð¾Ð´Ð¸Ñ‚';
+	@override String get ended => 'Ð—Ð°Ð²ÐµÑ€ÑˆÑ‘Ð½';
+	@override String get canceled => 'ÐžÑ‚Ð¼ÐµÐ½Ñ‘Ð½';
+	@override String get upcoming => 'Ð¡ÐºÐ¾Ñ€Ð¾';
 }
 
 // Path: explore.badge
@@ -2907,26 +2907,26 @@ class _Translations$explore$badge$ru extends Translations$explore$badge$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String rankPopular({required Object n}) => '#${n} по популярности';
-	@override String rankAiring({required Object n}) => '#${n} в эфире';
-	@override String rankRated({required Object n}) => '#${n} по оценкам';
-	@override String rankTrending({required Object n}) => '#${n} в тренде';
-	@override String rankSeasonal({required Object n, required Object season}) => '#${n} в сезоне ${season}';
-	@override String watchingNow({required Object n}) => '${n} смотрят';
-	@override String get available => 'Доступно';
-	@override String get partiallyAvailable => 'Доступно частично';
-	@override String get availableIn4k => 'Доступно в 4K';
-	@override String get requested => 'Запрошено';
-	@override String get pendingApproval => 'Ожидает одобрения';
-	@override String get processing => 'В обработке';
-	@override String get declined => 'Отклонено';
-	@override String get requestFailed => 'Запрос не удался';
-	@override String get requested4k => 'Запрошено в 4K';
-	@override String seasonsAvailable({required Object available, required Object total}) => '${available}/${total} сезонов';
-	@override String nextEpisodeIn({required Object episode, required Object duration}) => 'Серия ${episode} через ${duration}';
-	@override String nextAiringIn({required Object duration}) => 'Далее через ${duration}';
-	@override String episodesShort({required Object n}) => '${n} эп.';
-	@override String minutesPerEpisode({required Object n}) => '${n} мин/эп.';
+	@override String rankPopular({required Object n}) => '#${n} Ð¿Ð¾ Ð¿Ð¾Ð¿ÑƒÐ»ÑÑ€Ð½Ð¾ÑÑ‚Ð¸';
+	@override String rankAiring({required Object n}) => '#${n} Ð² ÑÑ„Ð¸Ñ€Ðµ';
+	@override String rankRated({required Object n}) => '#${n} Ð¿Ð¾ Ð¾Ñ†ÐµÐ½ÐºÐ°Ð¼';
+	@override String rankTrending({required Object n}) => '#${n} Ð² Ñ‚Ñ€ÐµÐ½Ð´Ðµ';
+	@override String rankSeasonal({required Object n, required Object season}) => '#${n} Ð² ÑÐµÐ·Ð¾Ð½Ðµ ${season}';
+	@override String watchingNow({required Object n}) => '${n} ÑÐ¼Ð¾Ñ‚Ñ€ÑÑ‚';
+	@override String get available => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾';
+	@override String get partiallyAvailable => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ Ñ‡Ð°ÑÑ‚Ð¸Ñ‡Ð½Ð¾';
+	@override String get availableIn4k => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ Ð² 4K';
+	@override String get requested => 'Ð—Ð°Ð¿Ñ€Ð¾ÑˆÐµÐ½Ð¾';
+	@override String get pendingApproval => 'ÐžÐ¶Ð¸Ð´Ð°ÐµÑ‚ Ð¾Ð´Ð¾Ð±Ñ€ÐµÐ½Ð¸Ñ';
+	@override String get processing => 'Ð’ Ð¾Ð±Ñ€Ð°Ð±Ð¾Ñ‚ÐºÐµ';
+	@override String get declined => 'ÐžÑ‚ÐºÐ»Ð¾Ð½ÐµÐ½Ð¾';
+	@override String get requestFailed => 'Ð—Ð°Ð¿Ñ€Ð¾Ñ Ð½Ðµ ÑƒÐ´Ð°Ð»ÑÑ';
+	@override String get requested4k => 'Ð—Ð°Ð¿Ñ€Ð¾ÑˆÐµÐ½Ð¾ Ð² 4K';
+	@override String seasonsAvailable({required Object available, required Object total}) => '${available}/${total} ÑÐµÐ·Ð¾Ð½Ð¾Ð²';
+	@override String nextEpisodeIn({required Object episode, required Object duration}) => 'Ð¡ÐµÑ€Ð¸Ñ ${episode} Ñ‡ÐµÑ€ÐµÐ· ${duration}';
+	@override String nextAiringIn({required Object duration}) => 'Ð”Ð°Ð»ÐµÐµ Ñ‡ÐµÑ€ÐµÐ· ${duration}';
+	@override String episodesShort({required Object n}) => '${n} ÑÐ¿.';
+	@override String minutesPerEpisode({required Object n}) => '${n} Ð¼Ð¸Ð½/ÑÐ¿.';
 	@override String get adult => '18+';
 }
 
@@ -2937,26 +2937,26 @@ class _Translations$explore$stats$ru extends Translations$explore$stats$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String listed({required Object n}) => '${n} в списках';
-	@override String viewersDay({required Object n}) => '${n} посмотрели сегодня';
-	@override String viewersWeek({required Object n}) => '${n} посмотрели на этой неделе';
-	@override String viewersMonth({required Object n}) => '${n} посмотрели в этом месяце';
-	@override String viewersYear({required Object n}) => '${n} посмотрели в этом году';
-	@override String viewersAllTime({required Object n}) => '${n} зрителей';
-	@override String planning({required Object n}) => '${n} планируют посмотреть';
-	@override String favorited({required Object n}) => '${n} в избранном';
-	@override String dropRate({required Object percent}) => '${percent} бросили';
+	@override String listed({required Object n}) => '${n} Ð² ÑÐ¿Ð¸ÑÐºÐ°Ñ…';
+	@override String viewersDay({required Object n}) => '${n} Ð¿Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ»Ð¸ ÑÐµÐ³Ð¾Ð´Ð½Ñ';
+	@override String viewersWeek({required Object n}) => '${n} Ð¿Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ»Ð¸ Ð½Ð° ÑÑ‚Ð¾Ð¹ Ð½ÐµÐ´ÐµÐ»Ðµ';
+	@override String viewersMonth({required Object n}) => '${n} Ð¿Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ»Ð¸ Ð² ÑÑ‚Ð¾Ð¼ Ð¼ÐµÑÑÑ†Ðµ';
+	@override String viewersYear({required Object n}) => '${n} Ð¿Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ»Ð¸ Ð² ÑÑ‚Ð¾Ð¼ Ð³Ð¾Ð´Ñƒ';
+	@override String viewersAllTime({required Object n}) => '${n} Ð·Ñ€Ð¸Ñ‚ÐµÐ»ÐµÐ¹';
+	@override String planning({required Object n}) => '${n} Ð¿Ð»Ð°Ð½Ð¸Ñ€ÑƒÑŽÑ‚ Ð¿Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ';
+	@override String favorited({required Object n}) => '${n} Ð² Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ð¼';
+	@override String dropRate({required Object percent}) => '${percent} Ð±Ñ€Ð¾ÑÐ¸Ð»Ð¸';
 	@override String comments({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n,
-		one: '${n} комментарий',
-		few: '${n} комментария',
-		many: '${n} комментариев',
-		other: '${n} комментариев',
+		one: '${n} ÐºÐ¾Ð¼Ð¼ÐµÐ½Ñ‚Ð°Ñ€Ð¸Ð¹',
+		few: '${n} ÐºÐ¾Ð¼Ð¼ÐµÐ½Ñ‚Ð°Ñ€Ð¸Ñ',
+		many: '${n} ÐºÐ¾Ð¼Ð¼ÐµÐ½Ñ‚Ð°Ñ€Ð¸ÐµÐ²',
+		other: '${n} ÐºÐ¾Ð¼Ð¼ÐµÐ½Ñ‚Ð°Ñ€Ð¸ÐµÐ²',
 	);
-	@override String votes({required Object n}) => '${n} голосов';
-	@override String watching({required Object n}) => '${n} смотрят';
-	@override String completed({required Object n}) => '${n} завершили';
-	@override String onHold({required Object n}) => '${n} отложили';
-	@override String dropped({required Object n}) => '${n} бросили';
+	@override String votes({required Object n}) => '${n} Ð³Ð¾Ð»Ð¾ÑÐ¾Ð²';
+	@override String watching({required Object n}) => '${n} ÑÐ¼Ð¾Ñ‚Ñ€ÑÑ‚';
+	@override String completed({required Object n}) => '${n} Ð·Ð°Ð²ÐµÑ€ÑˆÐ¸Ð»Ð¸';
+	@override String onHold({required Object n}) => '${n} Ð¾Ñ‚Ð»Ð¾Ð¶Ð¸Ð»Ð¸';
+	@override String dropped({required Object n}) => '${n} Ð±Ñ€Ð¾ÑÐ¸Ð»Ð¸';
 }
 
 // Path: explore.season
@@ -2966,10 +2966,10 @@ class _Translations$explore$season$ru extends Translations$explore$season$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get winter => 'Зима';
-	@override String get spring => 'Весна';
-	@override String get summer => 'Лето';
-	@override String get fall => 'Осень';
+	@override String get winter => 'Ð—Ð¸Ð¼Ð°';
+	@override String get spring => 'Ð’ÐµÑÐ½Ð°';
+	@override String get summer => 'Ð›ÐµÑ‚Ð¾';
+	@override String get fall => 'ÐžÑÐµÐ½ÑŒ';
 	@override String withYear({required Object season, required Object year}) => '${season} ${year}';
 }
 
@@ -2980,14 +2980,14 @@ class _Translations$explore$format$ru extends Translations$explore$format$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get tv => 'ТВ';
-	@override String get tvShort => 'Короткометражное ТВ';
-	@override String get movie => 'Фильм';
-	@override String get special => 'Спецвыпуск';
+	@override String get tv => 'Ð¢Ð’';
+	@override String get tvShort => 'ÐšÐ¾Ñ€Ð¾Ñ‚ÐºÐ¾Ð¼ÐµÑ‚Ñ€Ð°Ð¶Ð½Ð¾Ðµ Ð¢Ð’';
+	@override String get movie => 'Ð¤Ð¸Ð»ÑŒÐ¼';
+	@override String get special => 'Ð¡Ð¿ÐµÑ†Ð²Ñ‹Ð¿ÑƒÑÐº';
 	@override String get ova => 'OVA';
 	@override String get ona => 'ONA';
-	@override String get music => 'Музыка';
-	@override String get other => 'Другое';
+	@override String get music => 'ÐœÑƒÐ·Ñ‹ÐºÐ°';
+	@override String get other => 'Ð”Ñ€ÑƒÐ³Ð¾Ðµ';
 }
 
 // Path: explore.sourceMaterial
@@ -2997,15 +2997,15 @@ class _Translations$explore$sourceMaterial$ru extends Translations$explore$sourc
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get original => 'Оригинал';
-	@override String get manga => 'Манга';
-	@override String get lightNovel => 'Ранобэ';
-	@override String get novel => 'Новелла';
-	@override String get visualNovel => 'Визуальная новелла';
-	@override String get game => 'Игра';
-	@override String get webComic => 'Веб-комикс';
-	@override String get musicRelease => 'Музыка';
-	@override String get otherMedia => 'Другое';
+	@override String get original => 'ÐžÑ€Ð¸Ð³Ð¸Ð½Ð°Ð»';
+	@override String get manga => 'ÐœÐ°Ð½Ð³Ð°';
+	@override String get lightNovel => 'Ð Ð°Ð½Ð¾Ð±Ñ';
+	@override String get novel => 'ÐÐ¾Ð²ÐµÐ»Ð»Ð°';
+	@override String get visualNovel => 'Ð’Ð¸Ð·ÑƒÐ°Ð»ÑŒÐ½Ð°Ñ Ð½Ð¾Ð²ÐµÐ»Ð»Ð°';
+	@override String get game => 'Ð˜Ð³Ñ€Ð°';
+	@override String get webComic => 'Ð’ÐµÐ±-ÐºÐ¾Ð¼Ð¸ÐºÑ';
+	@override String get musicRelease => 'ÐœÑƒÐ·Ñ‹ÐºÐ°';
+	@override String get otherMedia => 'Ð”Ñ€ÑƒÐ³Ð¾Ðµ';
 }
 
 // Path: explore.creditRole
@@ -3015,12 +3015,12 @@ class _Translations$explore$creditRole$ru extends Translations$explore$creditRol
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get actor => 'Актёр';
-	@override String get director => 'Режиссёр';
-	@override String get writer => 'Сценарист';
-	@override String get producer => 'Продюсер';
-	@override String get creator => 'Создатель';
-	@override String get composer => 'Композитор';
+	@override String get actor => 'ÐÐºÑ‚Ñ‘Ñ€';
+	@override String get director => 'Ð ÐµÐ¶Ð¸ÑÑÑ‘Ñ€';
+	@override String get writer => 'Ð¡Ñ†ÐµÐ½Ð°Ñ€Ð¸ÑÑ‚';
+	@override String get producer => 'ÐŸÑ€Ð¾Ð´ÑŽÑÐµÑ€';
+	@override String get creator => 'Ð¡Ð¾Ð·Ð´Ð°Ñ‚ÐµÐ»ÑŒ';
+	@override String get composer => 'ÐšÐ¾Ð¼Ð¿Ð¾Ð·Ð¸Ñ‚Ð¾Ñ€';
 }
 
 // Path: explore.relation
@@ -3030,15 +3030,15 @@ class _Translations$explore$relation$ru extends Translations$explore$relation$en
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get prequel => 'Приквел';
-	@override String get sequel => 'Сиквел';
-	@override String get sideStory => 'Побочная история';
-	@override String get spinOff => 'Спин-офф';
-	@override String get alternativeVersion => 'Альтернативная версия';
-	@override String get summary => 'Краткое изложение';
-	@override String get parentStory => 'Основная история';
-	@override String get adaptation => 'Адаптация';
-	@override String get other => 'Связано';
+	@override String get prequel => 'ÐŸÑ€Ð¸ÐºÐ²ÐµÐ»';
+	@override String get sequel => 'Ð¡Ð¸ÐºÐ²ÐµÐ»';
+	@override String get sideStory => 'ÐŸÐ¾Ð±Ð¾Ñ‡Ð½Ð°Ñ Ð¸ÑÑ‚Ð¾Ñ€Ð¸Ñ';
+	@override String get spinOff => 'Ð¡Ð¿Ð¸Ð½-Ð¾Ñ„Ñ„';
+	@override String get alternativeVersion => 'ÐÐ»ÑŒÑ‚ÐµÑ€Ð½Ð°Ñ‚Ð¸Ð²Ð½Ð°Ñ Ð²ÐµÑ€ÑÐ¸Ñ';
+	@override String get summary => 'ÐšÑ€Ð°Ñ‚ÐºÐ¾Ðµ Ð¸Ð·Ð»Ð¾Ð¶ÐµÐ½Ð¸Ðµ';
+	@override String get parentStory => 'ÐžÑÐ½Ð¾Ð²Ð½Ð°Ñ Ð¸ÑÑ‚Ð¾Ñ€Ð¸Ñ';
+	@override String get adaptation => 'ÐÐ´Ð°Ð¿Ñ‚Ð°Ñ†Ð¸Ñ';
+	@override String get other => 'Ð¡Ð²ÑÐ·Ð°Ð½Ð¾';
 }
 
 // Path: explore.detail
@@ -3048,42 +3048,42 @@ class _Translations$explore$detail$ru extends Translations$explore$detail$en {
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get originalTitle => 'Оригинальное название';
-	@override String get alsoKnownAs => 'Также известен как';
-	@override String get studios => 'Студии';
-	@override String get country => 'Страна';
-	@override String get language => 'Язык';
-	@override String get released => 'Выпущено';
-	@override String get physicalRelease => 'На диске';
-	@override String get ended => 'Завершено';
-	@override String addedOn({required Object date}) => 'Добавлено ${date}';
-	@override String get yourRating => 'Ваша оценка';
-	@override String get budget => 'Бюджет';
-	@override String get revenue => 'Сборы';
-	@override String get contentAdvisory => 'Возрастные ограничения';
-	@override String get tags => 'Теги';
-	@override String get revealSpoilerTags => 'Показать теги со спойлерами';
-	@override String get links => 'Ссылки';
-	@override String get watchOn => 'Смотреть на';
-	@override String get watchTrailer => 'Смотреть трейлер';
-	@override String openOn({required Object site}) => 'Открыть на ${site}';
-	@override String get trailerUnavailable => 'Не удалось открыть трейлер на этом устройстве';
-	@override String get linkUnavailable => 'Не удалось открыть ссылку на этом устройстве';
-	@override String get crew => 'Съёмочная группа';
-	@override String get ratings => 'Рейтинги';
-	@override String get schedule => 'Расписание';
+	@override String get originalTitle => 'ÐžÑ€Ð¸Ð³Ð¸Ð½Ð°Ð»ÑŒÐ½Ð¾Ðµ Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ðµ';
+	@override String get alsoKnownAs => 'Ð¢Ð°ÐºÐ¶Ðµ Ð¸Ð·Ð²ÐµÑÑ‚ÐµÐ½ ÐºÐ°Ðº';
+	@override String get studios => 'Ð¡Ñ‚ÑƒÐ´Ð¸Ð¸';
+	@override String get country => 'Ð¡Ñ‚Ñ€Ð°Ð½Ð°';
+	@override String get language => 'Ð¯Ð·Ñ‹Ðº';
+	@override String get released => 'Ð’Ñ‹Ð¿ÑƒÑ‰ÐµÐ½Ð¾';
+	@override String get physicalRelease => 'ÐÐ° Ð´Ð¸ÑÐºÐµ';
+	@override String get ended => 'Ð—Ð°Ð²ÐµÑ€ÑˆÐµÐ½Ð¾';
+	@override String addedOn({required Object date}) => 'Ð”Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¾ ${date}';
+	@override String get yourRating => 'Ð’Ð°ÑˆÐ° Ð¾Ñ†ÐµÐ½ÐºÐ°';
+	@override String get budget => 'Ð‘ÑŽÐ´Ð¶ÐµÑ‚';
+	@override String get revenue => 'Ð¡Ð±Ð¾Ñ€Ñ‹';
+	@override String get contentAdvisory => 'Ð’Ð¾Ð·Ñ€Ð°ÑÑ‚Ð½Ñ‹Ðµ Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ð¸Ñ';
+	@override String get tags => 'Ð¢ÐµÐ³Ð¸';
+	@override String get revealSpoilerTags => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ Ñ‚ÐµÐ³Ð¸ ÑÐ¾ ÑÐ¿Ð¾Ð¹Ð»ÐµÑ€Ð°Ð¼Ð¸';
+	@override String get links => 'Ð¡ÑÑ‹Ð»ÐºÐ¸';
+	@override String get watchOn => 'Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ð½Ð°';
+	@override String get watchTrailer => 'Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ñ‚Ñ€ÐµÐ¹Ð»ÐµÑ€';
+	@override String openOn({required Object site}) => 'ÐžÑ‚ÐºÑ€Ñ‹Ñ‚ÑŒ Ð½Ð° ${site}';
+	@override String get trailerUnavailable => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚ÑŒ Ñ‚Ñ€ÐµÐ¹Ð»ÐµÑ€ Ð½Ð° ÑÑ‚Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ';
+	@override String get linkUnavailable => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚ÑŒ ÑÑÑ‹Ð»ÐºÑƒ Ð½Ð° ÑÑ‚Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ';
+	@override String get crew => 'Ð¡ÑŠÑ‘Ð¼Ð¾Ñ‡Ð½Ð°Ñ Ð³Ñ€ÑƒÐ¿Ð¿Ð°';
+	@override String get ratings => 'Ð ÐµÐ¹Ñ‚Ð¸Ð½Ð³Ð¸';
+	@override String get schedule => 'Ð Ð°ÑÐ¿Ð¸ÑÐ°Ð½Ð¸Ðµ';
 	@override String recommendedByUsers({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n,
-		one: 'Рекомендуют ${n} пользователь',
-		few: 'Рекомендуют ${n} пользователя',
-		many: 'Рекомендуют ${n} пользователей',
-		other: 'Рекомендуют ${n} пользователей',
+		one: 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÑŽÑ‚ ${n} Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»ÑŒ',
+		few: 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÑŽÑ‚ ${n} Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»Ñ',
+		many: 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÑŽÑ‚ ${n} Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»ÐµÐ¹',
+		other: 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÑŽÑ‚ ${n} Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»ÐµÐ¹',
 	);
-	@override String recommendedBy({required Object who}) => 'Рекомендовано: ${who}';
-	@override String favoritedBy({required Object who}) => 'В избранном у ${who}';
-	@override String unairedEpisodes({required Object n}) => '${n} ещё не вышли';
-	@override String recommendedByPercent({required Object percent}) => 'Рекомендуют ${percent} зрителей';
-	@override String get relatedTitles => 'Связанные названия';
-	@override String get background => 'Фон';
+	@override String recommendedBy({required Object who}) => 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´Ð¾Ð²Ð°Ð½Ð¾: ${who}';
+	@override String favoritedBy({required Object who}) => 'Ð’ Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ð¼ Ñƒ ${who}';
+	@override String unairedEpisodes({required Object n}) => '${n} ÐµÑ‰Ñ‘ Ð½Ðµ Ð²Ñ‹ÑˆÐ»Ð¸';
+	@override String recommendedByPercent({required Object percent}) => 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÑŽÑ‚ ${percent} Ð·Ñ€Ð¸Ñ‚ÐµÐ»ÐµÐ¹';
+	@override String get relatedTitles => 'Ð¡Ð²ÑÐ·Ð°Ð½Ð½Ñ‹Ðµ Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ñ';
+	@override String get background => 'Ð¤Ð¾Ð½';
 }
 
 // Path: liveTv.recordSettings
@@ -3093,14 +3093,14 @@ class _Translations$liveTv$recordSettings$ru extends Translations$liveTv$recordS
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get startEarly => 'Начинать раньше (секунды)';
-	@override String get endLate => 'Заканчивать позже (секунды)';
-	@override String get newOnly => 'Только новые эпизоды';
-	@override String get anyChannel => 'Записывать на любом канале';
-	@override String get anyTime => 'Записывать в любое время';
-	@override String get skipInLibrary => 'Пропускать эпизоды, уже имеющиеся в библиотеке';
-	@override String get keepUpTo => 'Сколько эпизодов хранить';
-	@override String get keepUpToHint => '0 — хранить все эпизоды';
+	@override String get startEarly => 'ÐÐ°Ñ‡Ð¸Ð½Ð°Ñ‚ÑŒ Ñ€Ð°Ð½ÑŒÑˆÐµ (ÑÐµÐºÑƒÐ½Ð´Ñ‹)';
+	@override String get endLate => 'Ð—Ð°ÐºÐ°Ð½Ñ‡Ð¸Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾Ð·Ð¶Ðµ (ÑÐµÐºÑƒÐ½Ð´Ñ‹)';
+	@override String get newOnly => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ Ð½Ð¾Ð²Ñ‹Ðµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹';
+	@override String get anyChannel => 'Ð—Ð°Ð¿Ð¸ÑÑ‹Ð²Ð°Ñ‚ÑŒ Ð½Ð° Ð»ÑŽÐ±Ð¾Ð¼ ÐºÐ°Ð½Ð°Ð»Ðµ';
+	@override String get anyTime => 'Ð—Ð°Ð¿Ð¸ÑÑ‹Ð²Ð°Ñ‚ÑŒ Ð² Ð»ÑŽÐ±Ð¾Ðµ Ð²Ñ€ÐµÐ¼Ñ';
+	@override String get skipInLibrary => 'ÐŸÑ€Ð¾Ð¿ÑƒÑÐºÐ°Ñ‚ÑŒ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹, ÑƒÐ¶Ðµ Ð¸Ð¼ÐµÑŽÑ‰Ð¸ÐµÑÑ Ð² Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐµ';
+	@override String get keepUpTo => 'Ð¡ÐºÐ¾Ð»ÑŒÐºÐ¾ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð² Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ';
+	@override String get keepUpToHint => '0 â€” Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ Ð²ÑÐµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹';
 }
 
 // Path: music.discography
@@ -3110,9 +3110,9 @@ class _Translations$music$discography$ru extends Translations$music$discography$
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get singlesAndEps => 'Синглы и EP';
-	@override String get live => 'Концертные';
-	@override String get compilations => 'Сборники';
+	@override String get singlesAndEps => 'Ð¡Ð¸Ð½Ð³Ð»Ñ‹ Ð¸ EP';
+	@override String get live => 'ÐšÐ¾Ð½Ñ†ÐµÑ€Ñ‚Ð½Ñ‹Ðµ';
+	@override String get compilations => 'Ð¡Ð±Ð¾Ñ€Ð½Ð¸ÐºÐ¸';
 }
 
 // Path: watchTogether.notices
@@ -3122,31 +3122,31 @@ class _Translations$watchTogether$notices$ru extends Translations$watchTogether$
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String pressedPlay({required Object name}) => '${name} запустил воспроизведение';
-	@override String get playbackStarted => 'Воспроизведение началось';
-	@override String paused({required Object name}) => '${name} поставил на паузу';
-	@override String get playbackPaused => 'Воспроизведение приостановлено';
-	@override String jumpedTo({required Object name, required Object position}) => '${name} перемотал на ${position}';
-	@override String roomJumpedTo({required Object position}) => 'Перемотка на ${position}';
-	@override String changedSpeed({required Object name, required Object speed}) => '${name} установил скорость ${speed}';
-	@override String speedChanged({required Object speed}) => 'Установлена скорость ${speed}';
-	@override String startedMedia({required Object name, required Object title}) => '${name} включил «${title}»';
-	@override String mediaStarted({required Object title}) => 'Воспроизводится «${title}»';
-	@override String stoppedMedia({required Object name}) => '${name} остановил видео';
-	@override String get mediaStopped => 'Видео остановлено';
-	@override String waitingFor({required Object name}) => 'Ожидание ${name}...';
-	@override String get waitingForSomeone => 'Ожидание отстающих участников...';
-	@override String get finished => 'Завершено';
-	@override String hostChangedTo({required Object name}) => '${name} теперь организатор';
-	@override String get youAreNowHost => 'Теперь вы — организатор';
-	@override String joined({required Object name}) => '${name} присоединился';
-	@override String left({required Object name}) => '${name} вышел';
-	@override String get controlRefused => 'Управлять воспроизведением может только организатор';
-	@override String get searchFailed => 'На некоторых серверах не удалось выполнить поиск видео комнаты';
-	@override String get playBlocked => 'Нажмите «Воспроизвести», чтобы начать';
-	@override String get shareFailed => 'Не удалось поделиться этим видео с комнатой';
-	@override String get downloadNotShared => 'Загрузки не передаются в комнату, пока их сервер не в сети';
-	@override String get openFailed => 'Не удалось открыть видео комнаты';
+	@override String pressedPlay({required Object name}) => '${name} Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ð» Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ';
+	@override String get playbackStarted => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð½Ð°Ñ‡Ð°Ð»Ð¾ÑÑŒ';
+	@override String paused({required Object name}) => '${name} Ð¿Ð¾ÑÑ‚Ð°Ð²Ð¸Ð» Ð½Ð° Ð¿Ð°ÑƒÐ·Ñƒ';
+	@override String get playbackPaused => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð¿Ñ€Ð¸Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð¾';
+	@override String jumpedTo({required Object name, required Object position}) => '${name} Ð¿ÐµÑ€ÐµÐ¼Ð¾Ñ‚Ð°Ð» Ð½Ð° ${position}';
+	@override String roomJumpedTo({required Object position}) => 'ÐŸÐµÑ€ÐµÐ¼Ð¾Ñ‚ÐºÐ° Ð½Ð° ${position}';
+	@override String changedSpeed({required Object name, required Object speed}) => '${name} ÑƒÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ð» ÑÐºÐ¾Ñ€Ð¾ÑÑ‚ÑŒ ${speed}';
+	@override String speedChanged({required Object speed}) => 'Ð£ÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð° ÑÐºÐ¾Ñ€Ð¾ÑÑ‚ÑŒ ${speed}';
+	@override String startedMedia({required Object name, required Object title}) => '${name} Ð²ÐºÐ»ÑŽÑ‡Ð¸Ð» Â«${title}Â»';
+	@override String mediaStarted({required Object title}) => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑÑ Â«${title}Â»';
+	@override String stoppedMedia({required Object name}) => '${name} Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ð» Ð²Ð¸Ð´ÐµÐ¾';
+	@override String get mediaStopped => 'Ð’Ð¸Ð´ÐµÐ¾ Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð¾';
+	@override String waitingFor({required Object name}) => 'ÐžÐ¶Ð¸Ð´Ð°Ð½Ð¸Ðµ ${name}...';
+	@override String get waitingForSomeone => 'ÐžÐ¶Ð¸Ð´Ð°Ð½Ð¸Ðµ Ð¾Ñ‚ÑÑ‚Ð°ÑŽÑ‰Ð¸Ñ… ÑƒÑ‡Ð°ÑÑ‚Ð½Ð¸ÐºÐ¾Ð²...';
+	@override String get finished => 'Ð—Ð°Ð²ÐµÑ€ÑˆÐµÐ½Ð¾';
+	@override String hostChangedTo({required Object name}) => '${name} Ñ‚ÐµÐ¿ÐµÑ€ÑŒ Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€';
+	@override String get youAreNowHost => 'Ð¢ÐµÐ¿ÐµÑ€ÑŒ Ð²Ñ‹ â€” Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€';
+	@override String joined({required Object name}) => '${name} Ð¿Ñ€Ð¸ÑÐ¾ÐµÐ´Ð¸Ð½Ð¸Ð»ÑÑ';
+	@override String left({required Object name}) => '${name} Ð²Ñ‹ÑˆÐµÐ»';
+	@override String get controlRefused => 'Ð£Ð¿Ñ€Ð°Ð²Ð»ÑÑ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸ÐµÐ¼ Ð¼Ð¾Ð¶ÐµÑ‚ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€';
+	@override String get searchFailed => 'ÐÐ° Ð½ÐµÐºÐ¾Ñ‚Ð¾Ñ€Ñ‹Ñ… ÑÐµÑ€Ð²ÐµÑ€Ð°Ñ… Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ñ‹Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð¸ÑÐº Ð²Ð¸Ð´ÐµÐ¾ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹';
+	@override String get playBlocked => 'ÐÐ°Ð¶Ð¼Ð¸Ñ‚Ðµ Â«Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸Â», Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð½Ð°Ñ‡Ð°Ñ‚ÑŒ';
+	@override String get shareFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ð¾Ð´ÐµÐ»Ð¸Ñ‚ÑŒÑÑ ÑÑ‚Ð¸Ð¼ Ð²Ð¸Ð´ÐµÐ¾ Ñ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ð¾Ð¹';
+	@override String get downloadNotShared => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð½Ðµ Ð¿ÐµÑ€ÐµÐ´Ð°ÑŽÑ‚ÑÑ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ, Ð¿Ð¾ÐºÐ° Ð¸Ñ… ÑÐµÑ€Ð²ÐµÑ€ Ð½Ðµ Ð² ÑÐµÑ‚Ð¸';
+	@override String get openFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚ÑŒ Ð²Ð¸Ð´ÐµÐ¾ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹';
 }
 
 // Path: watchTogether.ended
@@ -3156,11 +3156,11 @@ class _Translations$watchTogether$ended$ru extends Translations$watchTogether$en
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get ended => 'Организатор закрыл комнату';
-	@override String get kicked => 'Вас исключили из комнаты';
-	@override String get expired => 'Срок действия комнаты истёк';
-	@override String get replaced => 'Вы вошли в эту комнату на другом устройстве';
-	@override String get lost => 'Соединение с комнатой потеряно';
+	@override String get ended => 'ÐžÑ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€ Ð·Ð°ÐºÑ€Ñ‹Ð» ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ';
+	@override String get kicked => 'Ð’Ð°Ñ Ð¸ÑÐºÐ»ÑŽÑ‡Ð¸Ð»Ð¸ Ð¸Ð· ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹';
+	@override String get expired => 'Ð¡Ñ€Ð¾Ðº Ð´ÐµÐ¹ÑÑ‚Ð²Ð¸Ñ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹ Ð¸ÑÑ‚Ñ‘Ðº';
+	@override String get replaced => 'Ð’Ñ‹ Ð²Ð¾ÑˆÐ»Ð¸ Ð² ÑÑ‚Ñƒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ Ð½Ð° Ð´Ñ€ÑƒÐ³Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ';
+	@override String get lost => 'Ð¡Ð¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ðµ Ñ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ð¾Ð¹ Ð¿Ð¾Ñ‚ÐµÑ€ÑÐ½Ð¾';
 }
 
 // Path: watchTogether.errors
@@ -3170,20 +3170,20 @@ class _Translations$watchTogether$errors$ru extends Translations$watchTogether$e
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get invalidCode => 'Это не код комнаты. Код состоит из 6 букв и цифр, без 0, 1, I, L и O.';
-	@override String get roomNotFound => 'Комнаты с таким кодом нет. Возможно, она уже закрыта.';
-	@override String get roomFull => 'Эта комната заполнена.';
-	@override String get roomLocked => 'Организатор заблокировал эту комнату.';
-	@override String get relayFull => 'Сервис «Смотреть вместе» сейчас перегружен. Попробуйте позже.';
-	@override String get unreachable => 'Не удалось подключиться к серверу ретрансляции «Смотреть вместе». Проверьте подключение.';
-	@override String get rateLimited => 'Слишком много попыток. Подождите немного и попробуйте снова.';
-	@override String get clientBlocked => 'Эта версия Plezy не может использовать сервер ретрансляции. Обновите приложение.';
-	@override String get forbidden => 'Это может сделать только организатор.';
-	@override String get notInRoom => 'Вы не в комнате.';
-	@override String get alreadyInRoom => 'Вы уже в комнате.';
-	@override String get resumeFailed => 'Не удалось вернуться в комнату.';
-	@override String get unsupported => 'Сервер ретрансляции это не поддерживает.';
-	@override String get generic => 'Что-то пошло не так. Попробуйте снова.';
+	@override String get invalidCode => 'Ð­Ñ‚Ð¾ Ð½Ðµ ÐºÐ¾Ð´ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹. ÐšÐ¾Ð´ ÑÐ¾ÑÑ‚Ð¾Ð¸Ñ‚ Ð¸Ð· 6 Ð±ÑƒÐºÐ² Ð¸ Ñ†Ð¸Ñ„Ñ€, Ð±ÐµÐ· 0, 1, I, L Ð¸ O.';
+	@override String get roomNotFound => 'ÐšÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹ Ñ Ñ‚Ð°ÐºÐ¸Ð¼ ÐºÐ¾Ð´Ð¾Ð¼ Ð½ÐµÑ‚. Ð’Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾, Ð¾Ð½Ð° ÑƒÐ¶Ðµ Ð·Ð°ÐºÑ€Ñ‹Ñ‚Ð°.';
+	@override String get roomFull => 'Ð­Ñ‚Ð° ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ð° Ð·Ð°Ð¿Ð¾Ð»Ð½ÐµÐ½Ð°.';
+	@override String get roomLocked => 'ÐžÑ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€ Ð·Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ð» ÑÑ‚Ñƒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ.';
+	@override String get relayFull => 'Ð¡ÐµÑ€Ð²Ð¸Ñ Â«Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ð²Ð¼ÐµÑÑ‚ÐµÂ» ÑÐµÐ¹Ñ‡Ð°Ñ Ð¿ÐµÑ€ÐµÐ³Ñ€ÑƒÐ¶ÐµÐ½. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ Ð¿Ð¾Ð·Ð¶Ðµ.';
+	@override String get unreachable => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒÑÑ Ðº ÑÐµÑ€Ð²ÐµÑ€Ñƒ Ñ€ÐµÑ‚Ñ€Ð°Ð½ÑÐ»ÑÑ†Ð¸Ð¸ Â«Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ð²Ð¼ÐµÑÑ‚ÐµÂ». ÐŸÑ€Ð¾Ð²ÐµÑ€ÑŒÑ‚Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ.';
+	@override String get rateLimited => 'Ð¡Ð»Ð¸ÑˆÐºÐ¾Ð¼ Ð¼Ð½Ð¾Ð³Ð¾ Ð¿Ð¾Ð¿Ñ‹Ñ‚Ð¾Ðº. ÐŸÐ¾Ð´Ð¾Ð¶Ð´Ð¸Ñ‚Ðµ Ð½ÐµÐ¼Ð½Ð¾Ð³Ð¾ Ð¸ Ð¿Ð¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.';
+	@override String get clientBlocked => 'Ð­Ñ‚Ð° Ð²ÐµÑ€ÑÐ¸Ñ Frenzy Ð½Ðµ Ð¼Ð¾Ð¶ÐµÑ‚ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ ÑÐµÑ€Ð²ÐµÑ€ Ñ€ÐµÑ‚Ñ€Ð°Ð½ÑÐ»ÑÑ†Ð¸Ð¸. ÐžÐ±Ð½Ð¾Ð²Ð¸Ñ‚Ðµ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ðµ.';
+	@override String get forbidden => 'Ð­Ñ‚Ð¾ Ð¼Ð¾Ð¶ÐµÑ‚ ÑÐ´ÐµÐ»Ð°Ñ‚ÑŒ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€.';
+	@override String get notInRoom => 'Ð’Ñ‹ Ð½Ðµ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ðµ.';
+	@override String get alreadyInRoom => 'Ð’Ñ‹ ÑƒÐ¶Ðµ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ðµ.';
+	@override String get resumeFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²ÐµÑ€Ð½ÑƒÑ‚ÑŒÑÑ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ.';
+	@override String get unsupported => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ñ€ÐµÑ‚Ñ€Ð°Ð½ÑÐ»ÑÑ†Ð¸Ð¸ ÑÑ‚Ð¾ Ð½Ðµ Ð¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÑ‚.';
+	@override String get generic => 'Ð§Ñ‚Ð¾-Ñ‚Ð¾ Ð¿Ð¾ÑˆÐ»Ð¾ Ð½Ðµ Ñ‚Ð°Ðº. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.';
 }
 
 // Path: downloads.backgroundWarning
@@ -3193,32 +3193,32 @@ class _Translations$downloads$backgroundWarning$ru extends Translations$download
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get bannerBlocked => 'Загрузки остановятся, когда вы выйдете из приложения';
-	@override String get bannerDegraded => 'Фоновые загрузки могут быть ограничены';
-	@override String get bannerAction => 'Подробнее';
-	@override String get sheetTitle => 'Фоновые загрузки заблокированы';
-	@override String get sheetTitleDegraded => 'Фоновые загрузки могут быть ограничены';
-	@override String get sheetIntro => 'Android не позволяет Plezy стабильно выполнять загрузки в фоновом режиме.';
-	@override String get sheetIntroDegraded => 'Ваше устройство ограничивает время, когда Plezy может выполнять загрузки в фоновом режиме.';
-	@override String get reasonBackgroundRestricted => 'Фоновая работа Plezy ограничена. В настройках расхода заряда батареи или фоновой работы выберите «Без ограничений».';
-	@override String get reasonStandbyRestricted => 'Android перевёл Plezy в режим ожидания с ограничениями. Для расхода заряда батареи выберите «Без ограничений».';
-	@override String get reasonDownloadChannelBlocked => 'Уведомления о загрузках отключены, поэтому ход загрузок и элементы управления могут быть недоступны.';
-	@override String get reasonNotificationsDisabled => 'Уведомления отключены. В Android 13 и более новых версиях они необходимы для длительных фоновых загрузок.';
-	@override String get reasonDataSaver => 'Экономия трафика включена, поэтому фоновые загрузки через мобильную сеть заблокированы. Загрузки по Wi-Fi должны работать.';
-	@override String get reasonOemUnknown => 'Загрузки неоднократно останавливались, пока Plezy работал в фоне. Проверьте настройки расхода заряда батареи или фоновой работы для Plezy.';
-	@override String get openSettings => 'Открыть настройки';
-	@override String get stillNotWorking => 'Помощь для вашего устройства';
-	@override String get stillNotWorkingDescription => 'Посмотрите инструкции для своего устройства. Если проблема не исчезнет, отправьте лог через Настройки › Просмотр логов.';
-	@override String get dialogTitle => 'Загрузки могут не завершиться';
-	@override String get dialogDownloadAnyway => 'Всё равно скачать';
-	@override String get dialogFixFirst => 'Сначала исправить';
-	@override String get statusTile => 'Фоновые загрузки';
-	@override String get statusOk => 'Работа в фоне разрешена';
-	@override String get statusBlocked => 'Заблокировано настройками системы';
-	@override String get statusDegraded => 'Ограничено настройками системы';
-	@override String get statusUnknown => 'Ещё не проверено';
-	@override String get settingsUnavailable => 'Не удалось открыть системные настройки на этом устройстве';
-	@override String get linkUnavailable => 'Не удалось открыть dontkillmyapp.com на этом устройстве';
+	@override String get bannerBlocked => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²ÑÑ‚ÑÑ, ÐºÐ¾Ð³Ð´Ð° Ð²Ñ‹ Ð²Ñ‹Ð¹Ð´ÐµÑ‚Ðµ Ð¸Ð· Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ';
+	@override String get bannerDegraded => 'Ð¤Ð¾Ð½Ð¾Ð²Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¼Ð¾Ð³ÑƒÑ‚ Ð±Ñ‹Ñ‚ÑŒ Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ñ‹';
+	@override String get bannerAction => 'ÐŸÐ¾Ð´Ñ€Ð¾Ð±Ð½ÐµÐµ';
+	@override String get sheetTitle => 'Ð¤Ð¾Ð½Ð¾Ð²Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð·Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ð½Ñ‹';
+	@override String get sheetTitleDegraded => 'Ð¤Ð¾Ð½Ð¾Ð²Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¼Ð¾Ð³ÑƒÑ‚ Ð±Ñ‹Ñ‚ÑŒ Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ñ‹';
+	@override String get sheetIntro => 'Android Ð½Ðµ Ð¿Ð¾Ð·Ð²Ð¾Ð»ÑÐµÑ‚ Frenzy ÑÑ‚Ð°Ð±Ð¸Ð»ÑŒÐ½Ð¾ Ð²Ñ‹Ð¿Ð¾Ð»Ð½ÑÑ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð² Ñ„Ð¾Ð½Ð¾Ð²Ð¾Ð¼ Ñ€ÐµÐ¶Ð¸Ð¼Ðµ.';
+	@override String get sheetIntroDegraded => 'Ð’Ð°ÑˆÐµ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð¾ Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡Ð¸Ð²Ð°ÐµÑ‚ Ð²Ñ€ÐµÐ¼Ñ, ÐºÐ¾Ð³Ð´Ð° Frenzy Ð¼Ð¾Ð¶ÐµÑ‚ Ð²Ñ‹Ð¿Ð¾Ð»Ð½ÑÑ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð² Ñ„Ð¾Ð½Ð¾Ð²Ð¾Ð¼ Ñ€ÐµÐ¶Ð¸Ð¼Ðµ.';
+	@override String get reasonBackgroundRestricted => 'Ð¤Ð¾Ð½Ð¾Ð²Ð°Ñ Ñ€Ð°Ð±Ð¾Ñ‚Ð° Frenzy Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ð°. Ð’ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ°Ñ… Ñ€Ð°ÑÑ…Ð¾Ð´Ð° Ð·Ð°Ñ€ÑÐ´Ð° Ð±Ð°Ñ‚Ð°Ñ€ÐµÐ¸ Ð¸Ð»Ð¸ Ñ„Ð¾Ð½Ð¾Ð²Ð¾Ð¹ Ñ€Ð°Ð±Ð¾Ñ‚Ñ‹ Ð²Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ Â«Ð‘ÐµÐ· Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ð¸Ð¹Â».';
+	@override String get reasonStandbyRestricted => 'Android Ð¿ÐµÑ€ÐµÐ²Ñ‘Ð» Frenzy Ð² Ñ€ÐµÐ¶Ð¸Ð¼ Ð¾Ð¶Ð¸Ð´Ð°Ð½Ð¸Ñ Ñ Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ð¸ÑÐ¼Ð¸. Ð”Ð»Ñ Ñ€Ð°ÑÑ…Ð¾Ð´Ð° Ð·Ð°Ñ€ÑÐ´Ð° Ð±Ð°Ñ‚Ð°Ñ€ÐµÐ¸ Ð²Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ Â«Ð‘ÐµÐ· Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ð¸Ð¹Â».';
+	@override String get reasonDownloadChannelBlocked => 'Ð£Ð²ÐµÐ´Ð¾Ð¼Ð»ÐµÐ½Ð¸Ñ Ð¾ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ°Ñ… Ð¾Ñ‚ÐºÐ»ÑŽÑ‡ÐµÐ½Ñ‹, Ð¿Ð¾ÑÑ‚Ð¾Ð¼Ñƒ Ñ…Ð¾Ð´ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¾Ðº Ð¸ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ñ‹ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ Ð¼Ð¾Ð³ÑƒÑ‚ Ð±Ñ‹Ñ‚ÑŒ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹.';
+	@override String get reasonNotificationsDisabled => 'Ð£Ð²ÐµÐ´Ð¾Ð¼Ð»ÐµÐ½Ð¸Ñ Ð¾Ñ‚ÐºÐ»ÑŽÑ‡ÐµÐ½Ñ‹. Ð’ Android 13 Ð¸ Ð±Ð¾Ð»ÐµÐµ Ð½Ð¾Ð²Ñ‹Ñ… Ð²ÐµÑ€ÑÐ¸ÑÑ… Ð¾Ð½Ð¸ Ð½ÐµÐ¾Ð±Ñ…Ð¾Ð´Ð¸Ð¼Ñ‹ Ð´Ð»Ñ Ð´Ð»Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ñ… Ñ„Ð¾Ð½Ð¾Ð²Ñ‹Ñ… Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¾Ðº.';
+	@override String get reasonDataSaver => 'Ð­ÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ Ñ‚Ñ€Ð°Ñ„Ð¸ÐºÐ° Ð²ÐºÐ»ÑŽÑ‡ÐµÐ½Ð°, Ð¿Ð¾ÑÑ‚Ð¾Ð¼Ñƒ Ñ„Ð¾Ð½Ð¾Ð²Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ñ‡ÐµÑ€ÐµÐ· Ð¼Ð¾Ð±Ð¸Ð»ÑŒÐ½ÑƒÑŽ ÑÐµÑ‚ÑŒ Ð·Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ð½Ñ‹. Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¿Ð¾ Wi-Fi Ð´Ð¾Ð»Ð¶Ð½Ñ‹ Ñ€Ð°Ð±Ð¾Ñ‚Ð°Ñ‚ÑŒ.';
+	@override String get reasonOemUnknown => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð½ÐµÐ¾Ð´Ð½Ð¾ÐºÑ€Ð°Ñ‚Ð½Ð¾ Ð¾ÑÑ‚Ð°Ð½Ð°Ð²Ð»Ð¸Ð²Ð°Ð»Ð¸ÑÑŒ, Ð¿Ð¾ÐºÐ° Frenzy Ñ€Ð°Ð±Ð¾Ñ‚Ð°Ð» Ð² Ñ„Ð¾Ð½Ðµ. ÐŸÑ€Ð¾Ð²ÐµÑ€ÑŒÑ‚Ðµ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ñ€Ð°ÑÑ…Ð¾Ð´Ð° Ð·Ð°Ñ€ÑÐ´Ð° Ð±Ð°Ñ‚Ð°Ñ€ÐµÐ¸ Ð¸Ð»Ð¸ Ñ„Ð¾Ð½Ð¾Ð²Ð¾Ð¹ Ñ€Ð°Ð±Ð¾Ñ‚Ñ‹ Ð´Ð»Ñ Frenzy.';
+	@override String get openSettings => 'ÐžÑ‚ÐºÑ€Ñ‹Ñ‚ÑŒ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸';
+	@override String get stillNotWorking => 'ÐŸÐ¾Ð¼Ð¾Ñ‰ÑŒ Ð´Ð»Ñ Ð²Ð°ÑˆÐµÐ³Ð¾ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°';
+	@override String get stillNotWorkingDescription => 'ÐŸÐ¾ÑÐ¼Ð¾Ñ‚Ñ€Ð¸Ñ‚Ðµ Ð¸Ð½ÑÑ‚Ñ€ÑƒÐºÑ†Ð¸Ð¸ Ð´Ð»Ñ ÑÐ²Ð¾ÐµÐ³Ð¾ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°. Ð•ÑÐ»Ð¸ Ð¿Ñ€Ð¾Ð±Ð»ÐµÐ¼Ð° Ð½Ðµ Ð¸ÑÑ‡ÐµÐ·Ð½ÐµÑ‚, Ð¾Ñ‚Ð¿Ñ€Ð°Ð²ÑŒÑ‚Ðµ Ð»Ð¾Ð³ Ñ‡ÐµÑ€ÐµÐ· ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ â€º ÐŸÑ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ Ð»Ð¾Ð³Ð¾Ð².';
+	@override String get dialogTitle => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¼Ð¾Ð³ÑƒÑ‚ Ð½Ðµ Ð·Ð°Ð²ÐµÑ€ÑˆÐ¸Ñ‚ÑŒÑÑ';
+	@override String get dialogDownloadAnyway => 'Ð’ÑÑ‘ Ñ€Ð°Ð²Ð½Ð¾ ÑÐºÐ°Ñ‡Ð°Ñ‚ÑŒ';
+	@override String get dialogFixFirst => 'Ð¡Ð½Ð°Ñ‡Ð°Ð»Ð° Ð¸ÑÐ¿Ñ€Ð°Ð²Ð¸Ñ‚ÑŒ';
+	@override String get statusTile => 'Ð¤Ð¾Ð½Ð¾Ð²Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸';
+	@override String get statusOk => 'Ð Ð°Ð±Ð¾Ñ‚Ð° Ð² Ñ„Ð¾Ð½Ðµ Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð°';
+	@override String get statusBlocked => 'Ð—Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ð½Ð¾ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ°Ð¼Ð¸ ÑÐ¸ÑÑ‚ÐµÐ¼Ñ‹';
+	@override String get statusDegraded => 'ÐžÐ³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ð¾ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ°Ð¼Ð¸ ÑÐ¸ÑÑ‚ÐµÐ¼Ñ‹';
+	@override String get statusUnknown => 'Ð•Ñ‰Ñ‘ Ð½Ðµ Ð¿Ñ€Ð¾Ð²ÐµÑ€ÐµÐ½Ð¾';
+	@override String get settingsUnavailable => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚ÑŒ ÑÐ¸ÑÑ‚ÐµÐ¼Ð½Ñ‹Ðµ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ð½Ð° ÑÑ‚Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ';
+	@override String get linkUnavailable => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚ÑŒ dontkillmyapp.com Ð½Ð° ÑÑ‚Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ';
 }
 
 // Path: downloads.groupings
@@ -3228,8 +3228,8 @@ class _Translations$downloads$groupings$ru extends Translations$downloads$groupi
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get library => 'Библиотека';
-	@override String get collections => 'Коллекции';
+	@override String get library => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°';
+	@override String get collections => 'ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸';
 }
 
 // Path: companionRemote.session
@@ -3239,18 +3239,18 @@ class _Translations$companionRemote$session$ru extends Translations$companionRem
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get startingServer => 'Запуск удалённого сервера...';
-	@override String get hostAddress => 'Адрес хоста';
-	@override String get connected => 'Подключено';
-	@override String get serverRunning => 'Удалённый сервер активен';
-	@override String get serverStopped => 'Удалённый сервер остановлен';
-	@override String get serverRunningDescription => 'Мобильные устройства в вашей сети могут подключаться к этому приложению';
-	@override String get serverStoppedDescription => 'Запустите сервер, чтобы разрешить подключение мобильных устройств';
-	@override String get usePhoneToControl => 'Используйте мобильное устройство для управления этим приложением';
-	@override String get startServer => 'Запустить сервер';
-	@override String get stopServer => 'Остановить сервер';
-	@override String get minimize => 'Свернуть';
-	@override String get manualAddressHint => 'Адрес для подключения вручную:';
+	@override String get startingServer => 'Ð—Ð°Ð¿ÑƒÑÐº ÑƒÐ´Ð°Ð»Ñ‘Ð½Ð½Ð¾Ð³Ð¾ ÑÐµÑ€Ð²ÐµÑ€Ð°...';
+	@override String get hostAddress => 'ÐÐ´Ñ€ÐµÑ Ñ…Ð¾ÑÑ‚Ð°';
+	@override String get connected => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾';
+	@override String get serverRunning => 'Ð£Ð´Ð°Ð»Ñ‘Ð½Ð½Ñ‹Ð¹ ÑÐµÑ€Ð²ÐµÑ€ Ð°ÐºÑ‚Ð¸Ð²ÐµÐ½';
+	@override String get serverStopped => 'Ð£Ð´Ð°Ð»Ñ‘Ð½Ð½Ñ‹Ð¹ ÑÐµÑ€Ð²ÐµÑ€ Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½';
+	@override String get serverRunningDescription => 'ÐœÐ¾Ð±Ð¸Ð»ÑŒÐ½Ñ‹Ðµ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð° Ð² Ð²Ð°ÑˆÐµÐ¹ ÑÐµÑ‚Ð¸ Ð¼Ð¾Ð³ÑƒÑ‚ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð°Ñ‚ÑŒÑÑ Ðº ÑÑ‚Ð¾Ð¼Ñƒ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸ÑŽ';
+	@override String get serverStoppedDescription => 'Ð—Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚Ðµ ÑÐµÑ€Ð²ÐµÑ€, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ñ€Ð°Ð·Ñ€ÐµÑˆÐ¸Ñ‚ÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð¼Ð¾Ð±Ð¸Ð»ÑŒÐ½Ñ‹Ñ… ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²';
+	@override String get usePhoneToControl => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐ¹Ñ‚Ðµ Ð¼Ð¾Ð±Ð¸Ð»ÑŒÐ½Ð¾Ðµ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð¾ Ð´Ð»Ñ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ ÑÑ‚Ð¸Ð¼ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸ÐµÐ¼';
+	@override String get startServer => 'Ð—Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ ÑÐµÑ€Ð²ÐµÑ€';
+	@override String get stopServer => 'ÐžÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ ÑÐµÑ€Ð²ÐµÑ€';
+	@override String get minimize => 'Ð¡Ð²ÐµÑ€Ð½ÑƒÑ‚ÑŒ';
+	@override String get manualAddressHint => 'ÐÐ´Ñ€ÐµÑ Ð´Ð»Ñ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ Ð²Ñ€ÑƒÑ‡Ð½ÑƒÑŽ:';
 }
 
 // Path: companionRemote.pairing
@@ -3260,21 +3260,21 @@ class _Translations$companionRemote$pairing$ru extends Translations$companionRem
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get discoveryDescription => 'Устройства Plezy с тем же аккаунтом Plex появятся здесь';
+	@override String get discoveryDescription => 'Ð£ÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð° Frenzy Ñ Ñ‚ÐµÐ¼ Ð¶Ðµ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚Ð¾Ð¼ Plex Ð¿Ð¾ÑÐ²ÑÑ‚ÑÑ Ð·Ð´ÐµÑÑŒ';
 	@override String get hostAddressHint => '192.168.1.100:48632';
-	@override String get connecting => 'Подключение...';
-	@override String get searchingForDevices => 'Поиск устройств...';
-	@override String get noDevicesFound => 'Устройства в вашей сети не найдены';
-	@override String get noDevicesHint => 'Откройте Plezy на компьютере и подключите оба устройства к одной сети Wi-Fi';
-	@override String get availableDevices => 'Доступные устройства';
-	@override String get manualConnection => 'Ручное подключение';
-	@override String get cryptoInitFailed => 'Не удалось установить защищённое соединение. Сначала войдите в Plex.';
-	@override String get validationHostRequired => 'Введите адрес хоста';
-	@override String get validationHostFormat => 'Формат должен быть IP:порт (например, 192.168.1.100:48632)';
-	@override String get connectionTimedOut => 'Время подключения истекло. Используйте одну сеть на обоих устройствах.';
-	@override String get sessionNotFound => 'Устройство не найдено. Убедитесь, что Plezy запущен на хосте.';
-	@override String get authFailed => 'Аутентификация не удалась. На обоих устройствах нужен один аккаунт Plex.';
-	@override String failedToConnect({required Object error}) => 'Не удалось подключиться: ${error}';
+	@override String get connecting => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ...';
+	@override String get searchingForDevices => 'ÐŸÐ¾Ð¸ÑÐº ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²...';
+	@override String get noDevicesFound => 'Ð£ÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð° Ð² Ð²Ð°ÑˆÐµÐ¹ ÑÐµÑ‚Ð¸ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹';
+	@override String get noDevicesHint => 'ÐžÑ‚ÐºÑ€Ð¾Ð¹Ñ‚Ðµ Frenzy Ð½Ð° ÐºÐ¾Ð¼Ð¿ÑŒÑŽÑ‚ÐµÑ€Ðµ Ð¸ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ Ð¾Ð±Ð° ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð° Ðº Ð¾Ð´Ð½Ð¾Ð¹ ÑÐµÑ‚Ð¸ Wi-Fi';
+	@override String get availableDevices => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹Ðµ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°';
+	@override String get manualConnection => 'Ð ÑƒÑ‡Ð½Ð¾Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ';
+	@override String get cryptoInitFailed => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑƒÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð·Ð°Ñ‰Ð¸Ñ‰Ñ‘Ð½Ð½Ð¾Ðµ ÑÐ¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ðµ. Ð¡Ð½Ð°Ñ‡Ð°Ð»Ð° Ð²Ð¾Ð¹Ð´Ð¸Ñ‚Ðµ Ð² Plex.';
+	@override String get validationHostRequired => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð°Ð´Ñ€ÐµÑ Ñ…Ð¾ÑÑ‚Ð°';
+	@override String get validationHostFormat => 'Ð¤Ð¾Ñ€Ð¼Ð°Ñ‚ Ð´Ð¾Ð»Ð¶ÐµÐ½ Ð±Ñ‹Ñ‚ÑŒ IP:Ð¿Ð¾Ñ€Ñ‚ (Ð½Ð°Ð¿Ñ€Ð¸Ð¼ÐµÑ€, 192.168.1.100:48632)';
+	@override String get connectionTimedOut => 'Ð’Ñ€ÐµÐ¼Ñ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ Ð¸ÑÑ‚ÐµÐºÐ»Ð¾. Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐ¹Ñ‚Ðµ Ð¾Ð´Ð½Ñƒ ÑÐµÑ‚ÑŒ Ð½Ð° Ð¾Ð±Ð¾Ð¸Ñ… ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°Ñ….';
+	@override String get sessionNotFound => 'Ð£ÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð¾ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ð¾. Ð£Ð±ÐµÐ´Ð¸Ñ‚ÐµÑÑŒ, Ñ‡Ñ‚Ð¾ Frenzy Ð·Ð°Ð¿ÑƒÑ‰ÐµÐ½ Ð½Ð° Ñ…Ð¾ÑÑ‚Ðµ.';
+	@override String get authFailed => 'ÐÑƒÑ‚ÐµÐ½Ñ‚Ð¸Ñ„Ð¸ÐºÐ°Ñ†Ð¸Ñ Ð½Ðµ ÑƒÐ´Ð°Ð»Ð°ÑÑŒ. ÐÐ° Ð¾Ð±Ð¾Ð¸Ñ… ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°Ñ… Ð½ÑƒÐ¶ÐµÐ½ Ð¾Ð´Ð¸Ð½ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚ Plex.';
+	@override String failedToConnect({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒÑÑ: ${error}';
 }
 
 // Path: companionRemote.remote
@@ -3284,33 +3284,33 @@ class _Translations$companionRemote$remote$ru extends Translations$companionRemo
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get disconnectConfirm => 'Отключиться от удалённой сессии?';
-	@override String get reconnecting => 'Переподключение...';
-	@override String attemptOf({required Object current}) => 'Попытка ${current} из 5';
-	@override String get retryNow => 'Повторить сейчас';
-	@override String get tabRemote => 'Пульт';
-	@override String get tabPlay => 'Воспроизведение';
-	@override String get tabMore => 'Ещё';
-	@override String get menu => 'Меню';
-	@override String get tabNavigation => 'Навигация';
-	@override String get tabDiscover => 'Обзор';
-	@override String get tabLibraries => 'Библиотеки';
-	@override String get tabSearch => 'Поиск';
-	@override String get tabDownloads => 'Загрузки';
-	@override String get tabSettings => 'Настройки';
-	@override String get previous => 'Предыдущий';
-	@override String get playPause => 'Воспроизведение/Пауза';
-	@override String get next => 'Следующий';
-	@override String get seekBack => 'Назад';
-	@override String get stop => 'Стоп';
-	@override String get seekForward => 'Вперёд';
-	@override String get volume => 'Громкость';
-	@override String get volumeDown => 'Тише';
-	@override String get volumeUp => 'Громче';
-	@override String get fullscreen => 'Полноэкранный';
-	@override String get subtitles => 'Субтитры';
-	@override String get audio => 'Аудио';
-	@override String get searchHint => 'Поиск на десктопе...';
+	@override String get disconnectConfirm => 'ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒÑÑ Ð¾Ñ‚ ÑƒÐ´Ð°Ð»Ñ‘Ð½Ð½Ð¾Ð¹ ÑÐµÑÑÐ¸Ð¸?';
+	@override String get reconnecting => 'ÐŸÐµÑ€ÐµÐ¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ...';
+	@override String attemptOf({required Object current}) => 'ÐŸÐ¾Ð¿Ñ‹Ñ‚ÐºÐ° ${current} Ð¸Ð· 5';
+	@override String get retryNow => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚ÑŒ ÑÐµÐ¹Ñ‡Ð°Ñ';
+	@override String get tabRemote => 'ÐŸÑƒÐ»ÑŒÑ‚';
+	@override String get tabPlay => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ';
+	@override String get tabMore => 'Ð•Ñ‰Ñ‘';
+	@override String get menu => 'ÐœÐµÐ½ÑŽ';
+	@override String get tabNavigation => 'ÐÐ°Ð²Ð¸Ð³Ð°Ñ†Ð¸Ñ';
+	@override String get tabDiscover => 'ÐžÐ±Ð·Ð¾Ñ€';
+	@override String get tabLibraries => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸';
+	@override String get tabSearch => 'ÐŸÐ¾Ð¸ÑÐº';
+	@override String get tabDownloads => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸';
+	@override String get tabSettings => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸';
+	@override String get previous => 'ÐŸÑ€ÐµÐ´Ñ‹Ð´ÑƒÑ‰Ð¸Ð¹';
+	@override String get playPause => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ/ÐŸÐ°ÑƒÐ·Ð°';
+	@override String get next => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð¸Ð¹';
+	@override String get seekBack => 'ÐÐ°Ð·Ð°Ð´';
+	@override String get stop => 'Ð¡Ñ‚Ð¾Ð¿';
+	@override String get seekForward => 'Ð’Ð¿ÐµÑ€Ñ‘Ð´';
+	@override String get volume => 'Ð“Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚ÑŒ';
+	@override String get volumeDown => 'Ð¢Ð¸ÑˆÐµ';
+	@override String get volumeUp => 'Ð“Ñ€Ð¾Ð¼Ñ‡Ðµ';
+	@override String get fullscreen => 'ÐŸÐ¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ñ‹Ð¹';
+	@override String get subtitles => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹';
+	@override String get audio => 'ÐÑƒÐ´Ð¸Ð¾';
+	@override String get searchHint => 'ÐŸÐ¾Ð¸ÑÐº Ð½Ð° Ð´ÐµÑÐºÑ‚Ð¾Ð¿Ðµ...';
 }
 
 // Path: companionRemote.errors
@@ -3320,14 +3320,14 @@ class _Translations$companionRemote$errors$ru extends Translations$companionRemo
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get noNetworkInterface => 'Сетевой интерфейс не найден';
-	@override String get authenticationFailed => 'Ошибка аутентификации';
-	@override String serverStartFailed({required Object error}) => 'Не удалось запустить удалённый сервер: ${error}';
-	@override String commandFailed({required Object error}) => 'Не удалось отправить удалённую команду: ${error}';
-	@override String get joinTimedOut => 'Время подключения к сеансу истекло';
-	@override String get failedToConnectAnyAddress => 'Не удалось подключиться ни к одному адресу';
-	@override String connectionLostAfterAttempts({required Object attempts}) => 'Соединение потеряно после ${attempts} попыток';
-	@override String get connectionLost => 'Соединение потеряно';
+	@override String get noNetworkInterface => 'Ð¡ÐµÑ‚ÐµÐ²Ð¾Ð¹ Ð¸Ð½Ñ‚ÐµÑ€Ñ„ÐµÐ¹Ñ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½';
+	@override String get authenticationFailed => 'ÐžÑˆÐ¸Ð±ÐºÐ° Ð°ÑƒÑ‚ÐµÐ½Ñ‚Ð¸Ñ„Ð¸ÐºÐ°Ñ†Ð¸Ð¸';
+	@override String serverStartFailed({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ ÑƒÐ´Ð°Ð»Ñ‘Ð½Ð½Ñ‹Ð¹ ÑÐµÑ€Ð²ÐµÑ€: ${error}';
+	@override String commandFailed({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‚Ð¿Ñ€Ð°Ð²Ð¸Ñ‚ÑŒ ÑƒÐ´Ð°Ð»Ñ‘Ð½Ð½ÑƒÑŽ ÐºÐ¾Ð¼Ð°Ð½Ð´Ñƒ: ${error}';
+	@override String get joinTimedOut => 'Ð’Ñ€ÐµÐ¼Ñ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ Ðº ÑÐµÐ°Ð½ÑÑƒ Ð¸ÑÑ‚ÐµÐºÐ»Ð¾';
+	@override String get failedToConnectAnyAddress => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒÑÑ Ð½Ð¸ Ðº Ð¾Ð´Ð½Ð¾Ð¼Ñƒ Ð°Ð´Ñ€ÐµÑÑƒ';
+	@override String connectionLostAfterAttempts({required Object attempts}) => 'Ð¡Ð¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ðµ Ð¿Ð¾Ñ‚ÐµÑ€ÑÐ½Ð¾ Ð¿Ð¾ÑÐ»Ðµ ${attempts} Ð¿Ð¾Ð¿Ñ‹Ñ‚Ð¾Ðº';
+	@override String get connectionLost => 'Ð¡Ð¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ðµ Ð¿Ð¾Ñ‚ÐµÑ€ÑÐ½Ð¾';
 }
 
 // Path: services.names
@@ -3351,8 +3351,8 @@ class _Translations$services$simklReconnect$ru extends Translations$services$sim
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Переподключить Simkl';
-	@override String get subtitle => 'Simkl прекращает поддержку способа входа, который использует это подключение. При переподключении откроется simkl.com, чтобы подтвердить доступ для Plezy — Plezy никогда не видит ваш пароль. История просмотров останется в Simkl.';
+	@override String get title => 'ÐŸÐµÑ€ÐµÐ¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Simkl';
+	@override String get subtitle => 'Simkl Ð¿Ñ€ÐµÐºÑ€Ð°Ñ‰Ð°ÐµÑ‚ Ð¿Ð¾Ð´Ð´ÐµÑ€Ð¶ÐºÑƒ ÑÐ¿Ð¾ÑÐ¾Ð±Ð° Ð²Ñ…Ð¾Ð´Ð°, ÐºÐ¾Ñ‚Ð¾Ñ€Ñ‹Ð¹ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐµÑ‚ ÑÑ‚Ð¾ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ. ÐŸÑ€Ð¸ Ð¿ÐµÑ€ÐµÐ¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ð¸ Ð¾Ñ‚ÐºÑ€Ð¾ÐµÑ‚ÑÑ simkl.com, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¿Ð¾Ð´Ñ‚Ð²ÐµÑ€Ð´Ð¸Ñ‚ÑŒ Ð´Ð¾ÑÑ‚ÑƒÐ¿ Ð´Ð»Ñ Frenzy â€” Frenzy Ð½Ð¸ÐºÐ¾Ð³Ð´Ð° Ð½Ðµ Ð²Ð¸Ð´Ð¸Ñ‚ Ð²Ð°Ñˆ Ð¿Ð°Ñ€Ð¾Ð»ÑŒ. Ð˜ÑÑ‚Ð¾Ñ€Ð¸Ñ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð¾Ð² Ð¾ÑÑ‚Ð°Ð½ÐµÑ‚ÑÑ Ð² Simkl.';
 }
 
 // Path: services.deviceCode
@@ -3362,12 +3362,12 @@ class _Translations$services$deviceCode$ru extends Translations$services$deviceC
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String title({required Object service}) => 'Активируйте Plezy в ${service}';
-	@override String get instructions => 'Отсканируйте QR-код или перейдите по адресу ниже и введите этот код:';
-	@override String openToActivate({required Object service}) => 'Открыть ${service} для активации';
-	@override String get copyCode => 'Скопировать код активации';
-	@override String get waitingForAuthorization => 'Ожидание авторизации…';
-	@override String get codeCopied => 'Код скопирован';
+	@override String title({required Object service}) => 'ÐÐºÑ‚Ð¸Ð²Ð¸Ñ€ÑƒÐ¹Ñ‚Ðµ Frenzy Ð² ${service}';
+	@override String get instructions => 'ÐžÑ‚ÑÐºÐ°Ð½Ð¸Ñ€ÑƒÐ¹Ñ‚Ðµ QR-ÐºÐ¾Ð´ Ð¸Ð»Ð¸ Ð¿ÐµÑ€ÐµÐ¹Ð´Ð¸Ñ‚Ðµ Ð¿Ð¾ Ð°Ð´Ñ€ÐµÑÑƒ Ð½Ð¸Ð¶Ðµ Ð¸ Ð²Ð²ÐµÐ´Ð¸Ñ‚Ðµ ÑÑ‚Ð¾Ñ‚ ÐºÐ¾Ð´:';
+	@override String openToActivate({required Object service}) => 'ÐžÑ‚ÐºÑ€Ñ‹Ñ‚ÑŒ ${service} Ð´Ð»Ñ Ð°ÐºÑ‚Ð¸Ð²Ð°Ñ†Ð¸Ð¸';
+	@override String get copyCode => 'Ð¡ÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ ÐºÐ¾Ð´ Ð°ÐºÑ‚Ð¸Ð²Ð°Ñ†Ð¸Ð¸';
+	@override String get waitingForAuthorization => 'ÐžÐ¶Ð¸Ð´Ð°Ð½Ð¸Ðµ Ð°Ð²Ñ‚Ð¾Ñ€Ð¸Ð·Ð°Ñ†Ð¸Ð¸â€¦';
+	@override String get codeCopied => 'ÐšÐ¾Ð´ ÑÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½';
 }
 
 // Path: services.oauthProxy
@@ -3377,9 +3377,9 @@ class _Translations$services$oauthProxy$ru extends Translations$services$oauthPr
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String title({required Object service}) => 'Войти в ${service}';
-	@override String get body => 'Отсканируйте этот QR-код или откройте URL на любом устройстве.';
-	@override String openToSignIn({required Object service}) => 'Открыть ${service} для входа';
+	@override String title({required Object service}) => 'Ð’Ð¾Ð¹Ñ‚Ð¸ Ð² ${service}';
+	@override String get body => 'ÐžÑ‚ÑÐºÐ°Ð½Ð¸Ñ€ÑƒÐ¹Ñ‚Ðµ ÑÑ‚Ð¾Ñ‚ QR-ÐºÐ¾Ð´ Ð¸Ð»Ð¸ Ð¾Ñ‚ÐºÑ€Ð¾Ð¹Ñ‚Ðµ URL Ð½Ð° Ð»ÑŽÐ±Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ.';
+	@override String openToSignIn({required Object service}) => 'ÐžÑ‚ÐºÑ€Ñ‹Ñ‚ÑŒ ${service} Ð´Ð»Ñ Ð²Ñ…Ð¾Ð´Ð°';
 }
 
 // Path: services.pendingAuth
@@ -3389,8 +3389,8 @@ class _Translations$services$pendingAuth$ru extends Translations$services$pendin
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get copyUrl => 'Скопировать URL для входа';
-	@override String get urlCopied => 'URL скопирован';
+	@override String get copyUrl => 'Ð¡ÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ URL Ð´Ð»Ñ Ð²Ñ…Ð¾Ð´Ð°';
+	@override String get urlCopied => 'URL ÑÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½';
 }
 
 // Path: services.libraryFilter
@@ -3400,18 +3400,18 @@ class _Translations$services$libraryFilter$ru extends Translations$services$libr
 	final TranslationsRu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Фильтр библиотек';
-	@override String get subtitleAllSyncing => 'Синхронизация всех библиотек';
-	@override String get subtitleNoneSyncing => 'Ничего не синхронизируется';
-	@override String subtitleBlocked({required Object count}) => '${count} заблокировано';
-	@override String subtitleAllowed({required Object count}) => '${count} разрешено';
-	@override String get mode => 'Режим фильтра';
-	@override String get modeBlacklist => 'Чёрный список';
-	@override String get modeWhitelist => 'Белый список';
-	@override String get modeHintBlacklist => 'Синхронизировать все библиотеки, кроме отмеченных ниже.';
-	@override String get modeHintWhitelist => 'Синхронизировать только библиотеки, отмеченные ниже.';
-	@override String get libraries => 'Библиотеки';
-	@override String get noLibraries => 'Библиотеки недоступны';
+	@override String get title => 'Ð¤Ð¸Ð»ÑŒÑ‚Ñ€ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐº';
+	@override String get subtitleAllSyncing => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ñ Ð²ÑÐµÑ… Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐº';
+	@override String get subtitleNoneSyncing => 'ÐÐ¸Ñ‡ÐµÐ³Ð¾ Ð½Ðµ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð¸Ñ€ÑƒÐµÑ‚ÑÑ';
+	@override String subtitleBlocked({required Object count}) => '${count} Ð·Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ð½Ð¾';
+	@override String subtitleAllowed({required Object count}) => '${count} Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¾';
+	@override String get mode => 'Ð ÐµÐ¶Ð¸Ð¼ Ñ„Ð¸Ð»ÑŒÑ‚Ñ€Ð°';
+	@override String get modeBlacklist => 'Ð§Ñ‘Ñ€Ð½Ñ‹Ð¹ ÑÐ¿Ð¸ÑÐ¾Ðº';
+	@override String get modeWhitelist => 'Ð‘ÐµÐ»Ñ‹Ð¹ ÑÐ¿Ð¸ÑÐ¾Ðº';
+	@override String get modeHintBlacklist => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð²ÑÐµ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸, ÐºÑ€Ð¾Ð¼Ðµ Ð¾Ñ‚Ð¼ÐµÑ‡ÐµÐ½Ð½Ñ‹Ñ… Ð½Ð¸Ð¶Ðµ.';
+	@override String get modeHintWhitelist => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸, Ð¾Ñ‚Ð¼ÐµÑ‡ÐµÐ½Ð½Ñ‹Ðµ Ð½Ð¸Ð¶Ðµ.';
+	@override String get libraries => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸';
+	@override String get noLibraries => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹';
 }
 
 /// The flat map containing all translations for locale <ru>.
@@ -3422,103 +3422,103 @@ class _Translations$services$libraryFilter$ru extends Translations$services$libr
 extension on TranslationsRu {
 	dynamic _flatMapFunction(String path) {
 		return switch (path) {
-			'app.title' => 'Plezy',
-			'appIcon.title' => 'Значок приложения',
-			'appIcon.defaultIcon' => 'Стандартный',
-			'appIcon.current' => 'Текущий значок',
-			'appIcon.locked' => 'Входит в набор тем и значков',
-			'appIcon.lockedHint' => 'Альтернативные значки входят в набор тем и значков.',
-			'appIcon.changeFailed' => 'Не удалось сменить значок приложения',
-			'appIcon.launcherHint' => 'Новый значок появится на главном экране, когда вы выйдете из Plezy.',
-			'appIcon.tvLauncherHint' => 'Новый баннер появится, когда вы выйдете из Plezy. Android TV может показывать старый до перезапуска телевизора.',
-			'appIcon.names.midnight' => 'Полночь',
-			'appIcon.names.ember' => 'Уголёк',
-			'appIcon.names.paper' => 'Бумага',
+			'app.title' => 'Frenzy',
+			'appIcon.title' => 'Ð—Ð½Ð°Ñ‡Ð¾Ðº Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ',
+			'appIcon.defaultIcon' => 'Ð¡Ñ‚Ð°Ð½Ð´Ð°Ñ€Ñ‚Ð½Ñ‹Ð¹',
+			'appIcon.current' => 'Ð¢ÐµÐºÑƒÑ‰Ð¸Ð¹ Ð·Ð½Ð°Ñ‡Ð¾Ðº',
+			'appIcon.locked' => 'Ð’Ñ…Ð¾Ð´Ð¸Ñ‚ Ð² Ð½Ð°Ð±Ð¾Ñ€ Ñ‚ÐµÐ¼ Ð¸ Ð·Ð½Ð°Ñ‡ÐºÐ¾Ð²',
+			'appIcon.lockedHint' => 'ÐÐ»ÑŒÑ‚ÐµÑ€Ð½Ð°Ñ‚Ð¸Ð²Ð½Ñ‹Ðµ Ð·Ð½Ð°Ñ‡ÐºÐ¸ Ð²Ñ…Ð¾Ð´ÑÑ‚ Ð² Ð½Ð°Ð±Ð¾Ñ€ Ñ‚ÐµÐ¼ Ð¸ Ð·Ð½Ð°Ñ‡ÐºÐ¾Ð².',
+			'appIcon.changeFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð·Ð½Ð°Ñ‡Ð¾Ðº Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ',
+			'appIcon.launcherHint' => 'ÐÐ¾Ð²Ñ‹Ð¹ Ð·Ð½Ð°Ñ‡Ð¾Ðº Ð¿Ð¾ÑÐ²Ð¸Ñ‚ÑÑ Ð½Ð° Ð³Ð»Ð°Ð²Ð½Ð¾Ð¼ ÑÐºÑ€Ð°Ð½Ðµ, ÐºÐ¾Ð³Ð´Ð° Ð²Ñ‹ Ð²Ñ‹Ð¹Ð´ÐµÑ‚Ðµ Ð¸Ð· Frenzy.',
+			'appIcon.tvLauncherHint' => 'ÐÐ¾Ð²Ñ‹Ð¹ Ð±Ð°Ð½Ð½ÐµÑ€ Ð¿Ð¾ÑÐ²Ð¸Ñ‚ÑÑ, ÐºÐ¾Ð³Ð´Ð° Ð²Ñ‹ Ð²Ñ‹Ð¹Ð´ÐµÑ‚Ðµ Ð¸Ð· Frenzy. Android TV Ð¼Ð¾Ð¶ÐµÑ‚ Ð¿Ð¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ ÑÑ‚Ð°Ñ€Ñ‹Ð¹ Ð´Ð¾ Ð¿ÐµÑ€ÐµÐ·Ð°Ð¿ÑƒÑÐºÐ° Ñ‚ÐµÐ»ÐµÐ²Ð¸Ð·Ð¾Ñ€Ð°.',
+			'appIcon.names.midnight' => 'ÐŸÐ¾Ð»Ð½Ð¾Ñ‡ÑŒ',
+			'appIcon.names.ember' => 'Ð£Ð³Ð¾Ð»Ñ‘Ðº',
+			'appIcon.names.paper' => 'Ð‘ÑƒÐ¼Ð°Ð³Ð°',
 			'appIcon.names.oled' => 'OLED',
-			'appIcon.names.line' => 'Контур',
-			'appIcon.names.ocean' => 'Океан',
-			'appIcon.names.ultraviolet' => 'Ультрафиолет',
-			'appIcon.names.matcha' => 'Матча',
-			'appIcon.names.sunset' => 'Закат',
-			'appIcon.names.gold' => 'Золото',
-			'appIcon.names.titanium' => 'Титан',
-			'appIcon.names.glass' => 'Стекло',
+			'appIcon.names.line' => 'ÐšÐ¾Ð½Ñ‚ÑƒÑ€',
+			'appIcon.names.ocean' => 'ÐžÐºÐµÐ°Ð½',
+			'appIcon.names.ultraviolet' => 'Ð£Ð»ÑŒÑ‚Ñ€Ð°Ñ„Ð¸Ð¾Ð»ÐµÑ‚',
+			'appIcon.names.matcha' => 'ÐœÐ°Ñ‚Ñ‡Ð°',
+			'appIcon.names.sunset' => 'Ð—Ð°ÐºÐ°Ñ‚',
+			'appIcon.names.gold' => 'Ð—Ð¾Ð»Ð¾Ñ‚Ð¾',
+			'appIcon.names.titanium' => 'Ð¢Ð¸Ñ‚Ð°Ð½',
+			'appIcon.names.glass' => 'Ð¡Ñ‚ÐµÐºÐ»Ð¾',
 			'appIcon.names.crt' => 'CRT',
 			'appIcon.names.vhs' => 'VHS',
 			'appIcon.names.synthwave' => 'Synthwave',
-			'appIcon.names.pixel' => 'Пиксель',
-			'appIcon.names.neon' => 'Неон',
-			'appIcon.names.sticker' => 'Наклейка',
-			'appIcon.names.ticket' => 'Билет',
-			'appIcon.names.pop' => 'Поп-арт',
-			'appIcon.names.strata' => 'Слои',
-			'appIcon.names.facet' => 'Грани',
-			'appIcon.names.tilde' => 'Тильда',
-			'auth.signInWithPlex' => 'Войти через Plex',
-			'auth.showQRCode' => 'Показать QR-код',
-			'auth.authenticate' => 'Войти',
-			'auth.authenticationTimeout' => 'Время аутентификации истекло. Попробуйте снова.',
-			'auth.scanQRToSignIn' => 'Отсканируйте QR-код для входа',
-			'auth.waitingForAuth' => 'Ожидание аутентификации...\nВыполните вход в браузере.',
-			'auth.useBrowser' => 'Использовать браузер',
-			'auth.or' => 'или',
-			'auth.connectToMediaBrowser' => ({required Object product}) => 'Подключиться к ${product}',
+			'appIcon.names.pixel' => 'ÐŸÐ¸ÐºÑÐµÐ»ÑŒ',
+			'appIcon.names.neon' => 'ÐÐµÐ¾Ð½',
+			'appIcon.names.sticker' => 'ÐÐ°ÐºÐ»ÐµÐ¹ÐºÐ°',
+			'appIcon.names.ticket' => 'Ð‘Ð¸Ð»ÐµÑ‚',
+			'appIcon.names.pop' => 'ÐŸÐ¾Ð¿-Ð°Ñ€Ñ‚',
+			'appIcon.names.strata' => 'Ð¡Ð»Ð¾Ð¸',
+			'appIcon.names.facet' => 'Ð“Ñ€Ð°Ð½Ð¸',
+			'appIcon.names.tilde' => 'Ð¢Ð¸Ð»ÑŒÐ´Ð°',
+			'auth.signInWithPlex' => 'Ð’Ð¾Ð¹Ñ‚Ð¸ Ñ‡ÐµÑ€ÐµÐ· Plex',
+			'auth.showQRCode' => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ QR-ÐºÐ¾Ð´',
+			'auth.authenticate' => 'Ð’Ð¾Ð¹Ñ‚Ð¸',
+			'auth.authenticationTimeout' => 'Ð’Ñ€ÐµÐ¼Ñ Ð°ÑƒÑ‚ÐµÐ½Ñ‚Ð¸Ñ„Ð¸ÐºÐ°Ñ†Ð¸Ð¸ Ð¸ÑÑ‚ÐµÐºÐ»Ð¾. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.',
+			'auth.scanQRToSignIn' => 'ÐžÑ‚ÑÐºÐ°Ð½Ð¸Ñ€ÑƒÐ¹Ñ‚Ðµ QR-ÐºÐ¾Ð´ Ð´Ð»Ñ Ð²Ñ…Ð¾Ð´Ð°',
+			'auth.waitingForAuth' => 'ÐžÐ¶Ð¸Ð´Ð°Ð½Ð¸Ðµ Ð°ÑƒÑ‚ÐµÐ½Ñ‚Ð¸Ñ„Ð¸ÐºÐ°Ñ†Ð¸Ð¸...\nÐ’Ñ‹Ð¿Ð¾Ð»Ð½Ð¸Ñ‚Ðµ Ð²Ñ…Ð¾Ð´ Ð² Ð±Ñ€Ð°ÑƒÐ·ÐµÑ€Ðµ.',
+			'auth.useBrowser' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð±Ñ€Ð°ÑƒÐ·ÐµÑ€',
+			'auth.or' => 'Ð¸Ð»Ð¸',
+			'auth.connectToMediaBrowser' => ({required Object product}) => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒÑÑ Ðº ${product}',
 			'auth.quickConnect' => 'Quick Connect',
-			'auth.useQuickConnect' => 'Использовать Quick Connect',
-			'auth.quickConnectInstructions' => 'Откройте Quick Connect в Jellyfin и введите этот код.',
-			'auth.quickConnectWaiting' => 'Ожидание подтверждения…',
-			'auth.quickConnectCancel' => 'Отмена',
-			'auth.quickConnectExpired' => 'Срок действия Quick Connect истёк. Попробуйте снова.',
-			'auth.localDataRecoveryRequired' => 'Plezy не удалось безопасно восстановить данные локального входа и несинхронизированные данные о воспроизведении. Войдите снова.',
-			'auth.pinCheckRejected' => 'Проверка PIN-кода Plex была отклонена',
-			'common.cancel' => 'Отмена',
-			'common.save' => 'Сохранить',
-			'common.close' => 'Закрыть',
-			'common.clear' => 'Очистить',
-			'common.reset' => 'Сбросить',
-			'common.later' => 'Позже',
-			'common.submit' => 'Отправить',
-			'common.confirm' => 'Подтвердить',
-			'common.retry' => 'Повторить',
-			'common.logout' => 'Выйти',
-			'common.unknown' => 'Неизвестно',
-			'common.refresh' => 'Обновить',
-			'common.yes' => 'Да',
-			'common.no' => 'Нет',
-			'common.delete' => 'Удалить',
-			'common.edit' => 'Редактировать',
-			'common.shuffle' => 'Перемешать',
-			'common.addTo' => 'Добавить в...',
-			'common.createNew' => 'Создать новый',
-			'common.connect' => 'Подключить',
-			'common.disconnect' => 'Отключить',
-			'common.play' => 'Воспроизвести',
-			'common.pause' => 'Пауза',
-			'common.resume' => 'Продолжить',
-			'common.error' => 'Ошибка',
-			'common.search' => 'Поиск',
-			'common.home' => 'Главная',
-			'common.back' => 'Назад',
-			'common.settings' => 'Настройки',
-			'common.mute' => 'Без звука',
+			'auth.useQuickConnect' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Quick Connect',
+			'auth.quickConnectInstructions' => 'ÐžÑ‚ÐºÑ€Ð¾Ð¹Ñ‚Ðµ Quick Connect Ð² Jellyfin Ð¸ Ð²Ð²ÐµÐ´Ð¸Ñ‚Ðµ ÑÑ‚Ð¾Ñ‚ ÐºÐ¾Ð´.',
+			'auth.quickConnectWaiting' => 'ÐžÐ¶Ð¸Ð´Ð°Ð½Ð¸Ðµ Ð¿Ð¾Ð´Ñ‚Ð²ÐµÑ€Ð¶Ð´ÐµÐ½Ð¸Ñâ€¦',
+			'auth.quickConnectCancel' => 'ÐžÑ‚Ð¼ÐµÐ½Ð°',
+			'auth.quickConnectExpired' => 'Ð¡Ñ€Ð¾Ðº Ð´ÐµÐ¹ÑÑ‚Ð²Ð¸Ñ Quick Connect Ð¸ÑÑ‚Ñ‘Ðº. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.',
+			'auth.localDataRecoveryRequired' => 'Frenzy Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð±ÐµÐ·Ð¾Ð¿Ð°ÑÐ½Ð¾ Ð²Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð´Ð°Ð½Ð½Ñ‹Ðµ Ð»Ð¾ÐºÐ°Ð»ÑŒÐ½Ð¾Ð³Ð¾ Ð²Ñ…Ð¾Ð´Ð° Ð¸ Ð½ÐµÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð½Ñ‹Ðµ Ð´Ð°Ð½Ð½Ñ‹Ðµ Ð¾ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ð¸. Ð’Ð¾Ð¹Ð´Ð¸Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.',
+			'auth.pinCheckRejected' => 'ÐŸÑ€Ð¾Ð²ÐµÑ€ÐºÐ° PIN-ÐºÐ¾Ð´Ð° Plex Ð±Ñ‹Ð»Ð° Ð¾Ñ‚ÐºÐ»Ð¾Ð½ÐµÐ½Ð°',
+			'common.cancel' => 'ÐžÑ‚Ð¼ÐµÐ½Ð°',
+			'common.save' => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ',
+			'common.close' => 'Ð—Ð°ÐºÑ€Ñ‹Ñ‚ÑŒ',
+			'common.clear' => 'ÐžÑ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ',
+			'common.reset' => 'Ð¡Ð±Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ',
+			'common.later' => 'ÐŸÐ¾Ð·Ð¶Ðµ',
+			'common.submit' => 'ÐžÑ‚Ð¿Ñ€Ð°Ð²Ð¸Ñ‚ÑŒ',
+			'common.confirm' => 'ÐŸÐ¾Ð´Ñ‚Ð²ÐµÑ€Ð´Ð¸Ñ‚ÑŒ',
+			'common.retry' => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚ÑŒ',
+			'common.logout' => 'Ð’Ñ‹Ð¹Ñ‚Ð¸',
+			'common.unknown' => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ð¾',
+			'common.refresh' => 'ÐžÐ±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ',
+			'common.yes' => 'Ð”Ð°',
+			'common.no' => 'ÐÐµÑ‚',
+			'common.delete' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ',
+			'common.edit' => 'Ð ÐµÐ´Ð°ÐºÑ‚Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ',
+			'common.shuffle' => 'ÐŸÐµÑ€ÐµÐ¼ÐµÑˆÐ°Ñ‚ÑŒ',
+			'common.addTo' => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð²...',
+			'common.createNew' => 'Ð¡Ð¾Ð·Ð´Ð°Ñ‚ÑŒ Ð½Ð¾Ð²Ñ‹Ð¹',
+			'common.connect' => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ',
+			'common.disconnect' => 'ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ',
+			'common.play' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸',
+			'common.pause' => 'ÐŸÐ°ÑƒÐ·Ð°',
+			'common.resume' => 'ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ',
+			'common.error' => 'ÐžÑˆÐ¸Ð±ÐºÐ°',
+			'common.search' => 'ÐŸÐ¾Ð¸ÑÐº',
+			'common.home' => 'Ð“Ð»Ð°Ð²Ð½Ð°Ñ',
+			'common.back' => 'ÐÐ°Ð·Ð°Ð´',
+			'common.settings' => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸',
+			'common.mute' => 'Ð‘ÐµÐ· Ð·Ð²ÑƒÐºÐ°',
 			'common.ok' => 'OK',
-			'common.off' => 'Выкл.',
-			'common.options' => 'Параметры',
-			'common.seasonNumber' => ({required Object number}) => 'Сезон ${number}',
-			'common.episodeNumberTitle' => ({required Object number, required Object title}) => 'Эпизод ${number} - ${title}',
-			'common.chapterNumber' => ({required Object number}) => 'Глава ${number}',
-			'common.reconnect' => 'Переподключить',
-			'common.viewAll' => 'Показать все',
-			'common.checkingNetwork' => 'Проверка сети...',
-			'common.loadingServers' => 'Загрузка серверов...',
-			'common.connectingToServers' => 'Подключение к серверам...',
-			'common.startingOfflineMode' => 'Запуск автономного режима...',
-			'common.loading' => 'Загрузка...',
-			'common.fullscreen' => 'Полноэкранный режим',
-			'common.exitFullscreen' => 'Выйти из полноэкранного режима',
-			'common.pressBackAgainToExit' => 'Нажмите ещё раз для выхода',
-			'common.ratingSource.critic' => 'Критики',
-			'common.ratingSource.audience' => 'Зрители',
+			'common.off' => 'Ð’Ñ‹ÐºÐ».',
+			'common.options' => 'ÐŸÐ°Ñ€Ð°Ð¼ÐµÑ‚Ñ€Ñ‹',
+			'common.seasonNumber' => ({required Object number}) => 'Ð¡ÐµÐ·Ð¾Ð½ ${number}',
+			'common.episodeNumberTitle' => ({required Object number, required Object title}) => 'Ð­Ð¿Ð¸Ð·Ð¾Ð´ ${number} - ${title}',
+			'common.chapterNumber' => ({required Object number}) => 'Ð“Ð»Ð°Ð²Ð° ${number}',
+			'common.reconnect' => 'ÐŸÐµÑ€ÐµÐ¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ',
+			'common.viewAll' => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ Ð²ÑÐµ',
+			'common.checkingNetwork' => 'ÐŸÑ€Ð¾Ð²ÐµÑ€ÐºÐ° ÑÐµÑ‚Ð¸...',
+			'common.loadingServers' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð²...',
+			'common.connectingToServers' => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ðº ÑÐµÑ€Ð²ÐµÑ€Ð°Ð¼...',
+			'common.startingOfflineMode' => 'Ð—Ð°Ð¿ÑƒÑÐº Ð°Ð²Ñ‚Ð¾Ð½Ð¾Ð¼Ð½Ð¾Ð³Ð¾ Ñ€ÐµÐ¶Ð¸Ð¼Ð°...',
+			'common.loading' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ°...',
+			'common.fullscreen' => 'ÐŸÐ¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ñ‹Ð¹ Ñ€ÐµÐ¶Ð¸Ð¼',
+			'common.exitFullscreen' => 'Ð’Ñ‹Ð¹Ñ‚Ð¸ Ð¸Ð· Ð¿Ð¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ð¾Ð³Ð¾ Ñ€ÐµÐ¶Ð¸Ð¼Ð°',
+			'common.pressBackAgainToExit' => 'ÐÐ°Ð¶Ð¼Ð¸Ñ‚Ðµ ÐµÑ‰Ñ‘ Ñ€Ð°Ð· Ð´Ð»Ñ Ð²Ñ‹Ñ…Ð¾Ð´Ð°',
+			'common.ratingSource.critic' => 'ÐšÑ€Ð¸Ñ‚Ð¸ÐºÐ¸',
+			'common.ratingSource.audience' => 'Ð—Ñ€Ð¸Ñ‚ÐµÐ»Ð¸',
 			'common.ratingSource.imdb' => 'IMDb',
 			'common.ratingSource.tmdb' => 'TMDB',
 			'common.ratingSource.rottenTomatoes' => 'Rotten Tomatoes',
@@ -3526,2213 +3526,2213 @@ extension on TranslationsRu {
 			'common.ratingSource.mal' => 'MyAnimeList',
 			'common.ratingSource.anilist' => 'AniList',
 			'common.ratingSource.trakt' => 'Trakt',
-			'common.ratingSource.rottenTomatoesCritic' => 'Критики Rotten Tomatoes',
-			'common.ratingSource.rottenTomatoesAudience' => 'Зрители Rotten Tomatoes',
+			'common.ratingSource.rottenTomatoesCritic' => 'ÐšÑ€Ð¸Ñ‚Ð¸ÐºÐ¸ Rotten Tomatoes',
+			'common.ratingSource.rottenTomatoesAudience' => 'Ð—Ñ€Ð¸Ñ‚ÐµÐ»Ð¸ Rotten Tomatoes',
 			'common.ratingSource.metacritic' => 'Metacritic',
 			'common.ratingSource.letterboxd' => 'Letterboxd',
-			'common.notAvailable' => 'Н/Д',
+			'common.notAvailable' => 'Ð/Ð”',
 			'common.url' => 'URL',
-			'common.letterKeys' => 'АБВ',
-			'common.mediaKind.movie' => 'Фильм',
-			'common.mediaKind.show' => 'Сериал',
-			'common.mediaKind.season' => 'Сезон',
-			'common.mediaKind.episode' => 'Эпизод',
-			'common.mediaKind.artist' => 'Исполнитель',
-			'common.mediaKind.album' => 'Альбом',
-			'common.mediaKind.track' => 'Трек',
-			'common.mediaKind.collection' => 'Коллекция',
-			'common.mediaKind.playlist' => 'Плейлист',
-			'common.mediaKind.clip' => 'Клип',
-			'common.mediaKind.photo' => 'Фото',
-			'common.mediaKind.folder' => 'Папка',
-			'screens.licenses' => 'Лицензии',
-			'screens.switchProfile' => 'Сменить профиль',
-			'screens.subtitleStyling' => 'Стиль субтитров',
+			'common.letterKeys' => 'ÐÐ‘Ð’',
+			'common.mediaKind.movie' => 'Ð¤Ð¸Ð»ÑŒÐ¼',
+			'common.mediaKind.show' => 'Ð¡ÐµÑ€Ð¸Ð°Ð»',
+			'common.mediaKind.season' => 'Ð¡ÐµÐ·Ð¾Ð½',
+			'common.mediaKind.episode' => 'Ð­Ð¿Ð¸Ð·Ð¾Ð´',
+			'common.mediaKind.artist' => 'Ð˜ÑÐ¿Ð¾Ð»Ð½Ð¸Ñ‚ÐµÐ»ÑŒ',
+			'common.mediaKind.album' => 'ÐÐ»ÑŒÐ±Ð¾Ð¼',
+			'common.mediaKind.track' => 'Ð¢Ñ€ÐµÐº',
+			'common.mediaKind.collection' => 'ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ñ',
+			'common.mediaKind.playlist' => 'ÐŸÐ»ÐµÐ¹Ð»Ð¸ÑÑ‚',
+			'common.mediaKind.clip' => 'ÐšÐ»Ð¸Ð¿',
+			'common.mediaKind.photo' => 'Ð¤Ð¾Ñ‚Ð¾',
+			'common.mediaKind.folder' => 'ÐŸÐ°Ð¿ÐºÐ°',
+			'screens.licenses' => 'Ð›Ð¸Ñ†ÐµÐ½Ð·Ð¸Ð¸',
+			'screens.switchProfile' => 'Ð¡Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ',
+			'screens.subtitleStyling' => 'Ð¡Ñ‚Ð¸Ð»ÑŒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²',
 			'screens.mpvConfig' => 'mpv.conf',
-			'screens.logs' => 'Логи',
-			'update.available' => 'Доступно обновление',
-			'update.versionAvailable' => ({required Object version}) => 'Доступна версия ${version}',
-			'update.currentVersion' => ({required Object version}) => 'Текущая: ${version}',
-			'update.skipVersion' => 'Пропустить эту версию',
-			'update.viewRelease' => 'Посмотреть релиз',
-			'update.latestVersion' => 'У вас последняя версия',
-			'update.checkFailed' => 'Не удалось проверить обновления',
-			'supporter.title' => 'Набор тем и значков',
-			'supporter.intro' => 'Необязательная разовая покупка, которая добавляет косметические дополнения:',
-			'supporter.presetThemes' => 'Готовые темы',
-			'supporter.presetThemesDescription' => 'Уголёк, Ледник, Лес, Слива и Бумага',
-			'supporter.customTheme' => 'Своя тема',
-			'supporter.customThemeDescription' => 'Выберите каждый цвет сами',
-			'supporter.appIcons' => 'Значки приложения',
-			'supporter.appIconsDescription' => 'Выберите альтернативный значок Plezy',
-			'supporter.buy' => ({required Object price}) => 'Купить за ${price}',
-			'supporter.loadingPrice' => 'Загрузка цены...',
-			'supporter.restore' => 'Восстановить покупки',
-			'supporter.pending' => 'Покупка ожидает оплаты или подтверждения. Дополнения откроются, как только магазин её завершит.',
-			'supporter.thankYouTitle' => 'Спасибо за покупку',
-			'supporter.thankYouBody' => 'Набор тем и значков разблокирован.',
-			'supporter.tileSubtitle' => 'Откройте темы и значки приложения разовой покупкой',
-			'supporter.tileSubtitleThemesOnly' => 'Откройте темы разовой покупкой',
-			'supporter.tileUnlocked' => 'Разблокировано — спасибо за покупку',
-			'supporter.errors.storeUnavailable' => 'Покупки недоступны. Убедитесь, что вы вошли в магазин и покупки разрешены на этом устройстве.',
-			'supporter.errors.productNotFound' => 'Набор тем и значков сейчас недоступен в вашем магазине.',
-			'supporter.errors.productQueryFailed' => 'Не удалось загрузить цену. Проверьте подключение и попробуйте снова.',
-			'supporter.errors.purchaseFailed' => 'Покупка не прошла. Попробуйте снова.',
-			'supporter.errors.restoreFailed' => 'Не удалось связаться с магазином для восстановления покупки. Попробуйте снова.',
-			'supporter.errors.nothingToRestore' => 'Для этой учётной записи магазина покупка набора тем и значков не найдена.',
-			'settings.title' => 'Настройки',
-			'settings.supportDeveloper' => 'Поддержать Plezy',
-			'settings.supportDeveloperDescription' => 'Пожертвуйте через Liberapay на развитие',
-			'settings.language' => 'Язык',
-			'settings.theme' => 'Тема',
-			'settings.appearance' => 'Внешний вид',
-			'settings.videoPlayback' => 'Воспроизведение видео',
-			'settings.videoPlaybackDescription' => 'Настройка поведения воспроизведения',
-			'settings.advanced' => 'Дополнительно',
-			'settings.episodePosterMode' => 'Стиль постера эпизода',
-			'settings.seriesPoster' => 'Постер сериала',
-			'settings.seasonPoster' => 'Постер сезона',
-			'settings.episodeThumbnail' => 'Миниатюра',
-			'settings.showHeroSectionDescription' => 'Показывать карусель избранного контента на главном экране',
-			'settings.secondsLabel' => 'Секунды',
-			'settings.minutesLabel' => 'Минуты',
-			'settings.secondsShort' => 'с',
-			'settings.minutesShort' => 'м',
-			'settings.durationHint' => ({required Object min, required Object max}) => 'Введите длительность (${min}-${max})',
-			'settings.systemTheme' => 'Системная',
-			'settings.lightTheme' => 'Светлая',
-			'settings.darkTheme' => 'Тёмная',
+			'screens.logs' => 'Ð›Ð¾Ð³Ð¸',
+			'update.available' => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ðµ',
+			'update.versionAvailable' => ({required Object version}) => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð° Ð²ÐµÑ€ÑÐ¸Ñ ${version}',
+			'update.currentVersion' => ({required Object version}) => 'Ð¢ÐµÐºÑƒÑ‰Ð°Ñ: ${version}',
+			'update.skipVersion' => 'ÐŸÑ€Ð¾Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ ÑÑ‚Ñƒ Ð²ÐµÑ€ÑÐ¸ÑŽ',
+			'update.viewRelease' => 'ÐŸÐ¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ñ€ÐµÐ»Ð¸Ð·',
+			'update.latestVersion' => 'Ð£ Ð²Ð°Ñ Ð¿Ð¾ÑÐ»ÐµÐ´Ð½ÑÑ Ð²ÐµÑ€ÑÐ¸Ñ',
+			'update.checkFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ñ',
+			'supporter.title' => 'ÐÐ°Ð±Ð¾Ñ€ Ñ‚ÐµÐ¼ Ð¸ Ð·Ð½Ð°Ñ‡ÐºÐ¾Ð²',
+			'supporter.intro' => 'ÐÐµÐ¾Ð±ÑÐ·Ð°Ñ‚ÐµÐ»ÑŒÐ½Ð°Ñ Ñ€Ð°Ð·Ð¾Ð²Ð°Ñ Ð¿Ð¾ÐºÑƒÐ¿ÐºÐ°, ÐºÐ¾Ñ‚Ð¾Ñ€Ð°Ñ Ð´Ð¾Ð±Ð°Ð²Ð»ÑÐµÑ‚ ÐºÐ¾ÑÐ¼ÐµÑ‚Ð¸Ñ‡ÐµÑÐºÐ¸Ðµ Ð´Ð¾Ð¿Ð¾Ð»Ð½ÐµÐ½Ð¸Ñ:',
+			'supporter.presetThemes' => 'Ð“Ð¾Ñ‚Ð¾Ð²Ñ‹Ðµ Ñ‚ÐµÐ¼Ñ‹',
+			'supporter.presetThemesDescription' => 'Ð£Ð³Ð¾Ð»Ñ‘Ðº, Ð›ÐµÐ´Ð½Ð¸Ðº, Ð›ÐµÑ, Ð¡Ð»Ð¸Ð²Ð° Ð¸ Ð‘ÑƒÐ¼Ð°Ð³Ð°',
+			'supporter.customTheme' => 'Ð¡Ð²Ð¾Ñ Ñ‚ÐµÐ¼Ð°',
+			'supporter.customThemeDescription' => 'Ð’Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ ÐºÐ°Ð¶Ð´Ñ‹Ð¹ Ñ†Ð²ÐµÑ‚ ÑÐ°Ð¼Ð¸',
+			'supporter.appIcons' => 'Ð—Ð½Ð°Ñ‡ÐºÐ¸ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ',
+			'supporter.appIconsDescription' => 'Ð’Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ Ð°Ð»ÑŒÑ‚ÐµÑ€Ð½Ð°Ñ‚Ð¸Ð²Ð½Ñ‹Ð¹ Ð·Ð½Ð°Ñ‡Ð¾Ðº Frenzy',
+			'supporter.buy' => ({required Object price}) => 'ÐšÑƒÐ¿Ð¸Ñ‚ÑŒ Ð·Ð° ${price}',
+			'supporter.loadingPrice' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ñ†ÐµÐ½Ñ‹...',
+			'supporter.restore' => 'Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¿Ð¾ÐºÑƒÐ¿ÐºÐ¸',
+			'supporter.pending' => 'ÐŸÐ¾ÐºÑƒÐ¿ÐºÐ° Ð¾Ð¶Ð¸Ð´Ð°ÐµÑ‚ Ð¾Ð¿Ð»Ð°Ñ‚Ñ‹ Ð¸Ð»Ð¸ Ð¿Ð¾Ð´Ñ‚Ð²ÐµÑ€Ð¶Ð´ÐµÐ½Ð¸Ñ. Ð”Ð¾Ð¿Ð¾Ð»Ð½ÐµÐ½Ð¸Ñ Ð¾Ñ‚ÐºÑ€Ð¾ÑŽÑ‚ÑÑ, ÐºÐ°Ðº Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð¼Ð°Ð³Ð°Ð·Ð¸Ð½ ÐµÑ‘ Ð·Ð°Ð²ÐµÑ€ÑˆÐ¸Ñ‚.',
+			'supporter.thankYouTitle' => 'Ð¡Ð¿Ð°ÑÐ¸Ð±Ð¾ Ð·Ð° Ð¿Ð¾ÐºÑƒÐ¿ÐºÑƒ',
+			'supporter.thankYouBody' => 'ÐÐ°Ð±Ð¾Ñ€ Ñ‚ÐµÐ¼ Ð¸ Ð·Ð½Ð°Ñ‡ÐºÐ¾Ð² Ñ€Ð°Ð·Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ð½.',
+			'supporter.tileSubtitle' => 'ÐžÑ‚ÐºÑ€Ð¾Ð¹Ñ‚Ðµ Ñ‚ÐµÐ¼Ñ‹ Ð¸ Ð·Ð½Ð°Ñ‡ÐºÐ¸ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ Ñ€Ð°Ð·Ð¾Ð²Ð¾Ð¹ Ð¿Ð¾ÐºÑƒÐ¿ÐºÐ¾Ð¹',
+			'supporter.tileSubtitleThemesOnly' => 'ÐžÑ‚ÐºÑ€Ð¾Ð¹Ñ‚Ðµ Ñ‚ÐµÐ¼Ñ‹ Ñ€Ð°Ð·Ð¾Ð²Ð¾Ð¹ Ð¿Ð¾ÐºÑƒÐ¿ÐºÐ¾Ð¹',
+			'supporter.tileUnlocked' => 'Ð Ð°Ð·Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ð½Ð¾ â€” ÑÐ¿Ð°ÑÐ¸Ð±Ð¾ Ð·Ð° Ð¿Ð¾ÐºÑƒÐ¿ÐºÑƒ',
+			'supporter.errors.storeUnavailable' => 'ÐŸÐ¾ÐºÑƒÐ¿ÐºÐ¸ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹. Ð£Ð±ÐµÐ´Ð¸Ñ‚ÐµÑÑŒ, Ñ‡Ñ‚Ð¾ Ð²Ñ‹ Ð²Ð¾ÑˆÐ»Ð¸ Ð² Ð¼Ð°Ð³Ð°Ð·Ð¸Ð½ Ð¸ Ð¿Ð¾ÐºÑƒÐ¿ÐºÐ¸ Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ñ‹ Ð½Ð° ÑÑ‚Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ.',
+			'supporter.errors.productNotFound' => 'ÐÐ°Ð±Ð¾Ñ€ Ñ‚ÐµÐ¼ Ð¸ Ð·Ð½Ð°Ñ‡ÐºÐ¾Ð² ÑÐµÐ¹Ñ‡Ð°Ñ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½ Ð² Ð²Ð°ÑˆÐµÐ¼ Ð¼Ð°Ð³Ð°Ð·Ð¸Ð½Ðµ.',
+			'supporter.errors.productQueryFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ñ†ÐµÐ½Ñƒ. ÐŸÑ€Ð¾Ð²ÐµÑ€ÑŒÑ‚Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð¸ Ð¿Ð¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.',
+			'supporter.errors.purchaseFailed' => 'ÐŸÐ¾ÐºÑƒÐ¿ÐºÐ° Ð½Ðµ Ð¿Ñ€Ð¾ÑˆÐ»Ð°. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.',
+			'supporter.errors.restoreFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ²ÑÐ·Ð°Ñ‚ÑŒÑÑ Ñ Ð¼Ð°Ð³Ð°Ð·Ð¸Ð½Ð¾Ð¼ Ð´Ð»Ñ Ð²Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ñ Ð¿Ð¾ÐºÑƒÐ¿ÐºÐ¸. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.',
+			'supporter.errors.nothingToRestore' => 'Ð”Ð»Ñ ÑÑ‚Ð¾Ð¹ ÑƒÑ‡Ñ‘Ñ‚Ð½Ð¾Ð¹ Ð·Ð°Ð¿Ð¸ÑÐ¸ Ð¼Ð°Ð³Ð°Ð·Ð¸Ð½Ð° Ð¿Ð¾ÐºÑƒÐ¿ÐºÐ° Ð½Ð°Ð±Ð¾Ñ€Ð° Ñ‚ÐµÐ¼ Ð¸ Ð·Ð½Ð°Ñ‡ÐºÐ¾Ð² Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ð°.',
+			'settings.title' => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸',
+			'settings.supportDeveloper' => 'ÐŸÐ¾Ð´Ð´ÐµÑ€Ð¶Ð°Ñ‚ÑŒ Frenzy',
+			'settings.supportDeveloperDescription' => 'ÐŸÐ¾Ð¶ÐµÑ€Ñ‚Ð²ÑƒÐ¹Ñ‚Ðµ Ñ‡ÐµÑ€ÐµÐ· Liberapay Ð½Ð° Ñ€Ð°Ð·Ð²Ð¸Ñ‚Ð¸Ðµ',
+			'settings.language' => 'Ð¯Ð·Ñ‹Ðº',
+			'settings.theme' => 'Ð¢ÐµÐ¼Ð°',
+			'settings.appearance' => 'Ð’Ð½ÐµÑˆÐ½Ð¸Ð¹ Ð²Ð¸Ð´',
+			'settings.videoPlayback' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð²Ð¸Ð´ÐµÐ¾',
+			'settings.videoPlaybackDescription' => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ° Ð¿Ð¾Ð²ÐµÐ´ÐµÐ½Ð¸Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ',
+			'settings.advanced' => 'Ð”Ð¾Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾',
+			'settings.episodePosterMode' => 'Ð¡Ñ‚Ð¸Ð»ÑŒ Ð¿Ð¾ÑÑ‚ÐµÑ€Ð° ÑÐ¿Ð¸Ð·Ð¾Ð´Ð°',
+			'settings.seriesPoster' => 'ÐŸÐ¾ÑÑ‚ÐµÑ€ ÑÐµÑ€Ð¸Ð°Ð»Ð°',
+			'settings.seasonPoster' => 'ÐŸÐ¾ÑÑ‚ÐµÑ€ ÑÐµÐ·Ð¾Ð½Ð°',
+			'settings.episodeThumbnail' => 'ÐœÐ¸Ð½Ð¸Ð°Ñ‚ÑŽÑ€Ð°',
+			'settings.showHeroSectionDescription' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ ÐºÐ°Ñ€ÑƒÑÐµÐ»ÑŒ Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ð³Ð¾ ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚Ð° Ð½Ð° Ð³Ð»Ð°Ð²Ð½Ð¾Ð¼ ÑÐºÑ€Ð°Ð½Ðµ',
+			'settings.secondsLabel' => 'Ð¡ÐµÐºÑƒÐ½Ð´Ñ‹',
+			'settings.minutesLabel' => 'ÐœÐ¸Ð½ÑƒÑ‚Ñ‹',
+			'settings.secondsShort' => 'Ñ',
+			'settings.minutesShort' => 'Ð¼',
+			'settings.durationHint' => ({required Object min, required Object max}) => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð´Ð»Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚ÑŒ (${min}-${max})',
+			'settings.systemTheme' => 'Ð¡Ð¸ÑÑ‚ÐµÐ¼Ð½Ð°Ñ',
+			'settings.lightTheme' => 'Ð¡Ð²ÐµÑ‚Ð»Ð°Ñ',
+			'settings.darkTheme' => 'Ð¢Ñ‘Ð¼Ð½Ð°Ñ',
 			'settings.oledTheme' => 'OLED',
-			'settings.emberTheme' => 'Уголёк',
-			'settings.glacierTheme' => 'Ледник',
-			'settings.forestTheme' => 'Лес',
-			'settings.plumTheme' => 'Слива',
-			'settings.paperTheme' => 'Бумага',
-			'settings.libraryDensity' => 'Плотность библиотеки',
-			'settings.displayScale' => 'Масштаб отображения',
-			'settings.compact' => 'Компактный',
-			'settings.comfortable' => 'Комфортный',
-			'settings.gridSpacing' => 'Отступы сетки',
-			'settings.gridSpacingTight' => 'Плотные',
-			'settings.gridSpacingNormal' => 'Обычные',
-			'settings.gridSpacingSpacious' => 'Просторные',
-			'settings.tvCornerSpotlightBackdrop' => 'Фоновое изображение в углу',
-			'settings.tvCornerSpotlightBackdropDescription' => 'Показывать изображение избранного материала в правом верхнем углу, а не на весь экран',
-			'settings.viewMode' => 'Режим просмотра',
-			'settings.gridView' => 'Сетка',
-			'settings.listView' => 'Список',
-			'settings.showHeroSection' => 'Показать раздел избранного',
-			'settings.continueWatchingAction' => 'Действие для «Продолжить просмотр»',
-			'settings.continueWatchingPlay' => 'Воспроизвести',
-			'settings.continueWatchingDetails' => 'Открыть сведения',
-			'settings.episodeAction' => 'Действие для эпизодов',
-			'settings.episodePlay' => 'Воспроизвести',
-			'settings.episodeDetails' => 'Открыть сведения',
-			'settings.useGlobalHubs' => 'Использовать макет главной',
-			'settings.useGlobalHubsDescription' => 'Показывать единые разделы главной. Иначе использовать рекомендации библиотек.',
-			'settings.showServerNameOnHubs' => 'Показывать имя сервера в хабах',
-			'settings.showServerNameOnHubsDescription' => 'Всегда показывать имена серверов в заголовках разделов.',
-			'settings.groupLibrariesByServer' => 'Группировать библиотеки по серверам',
-			'settings.groupLibrariesByServerDescription' => 'Группировать библиотеки боковой панели по медиасерверам.',
-			'settings.alwaysKeepSidebarOpen' => 'Всегда держать боковую панель открытой',
-			'settings.alwaysKeepSidebarOpenDescription' => 'Боковая панель остаётся развёрнутой, область контента подстраивается',
-			'settings.showUnwatchedCount' => 'Показывать количество непросмотренных',
-			'settings.showUnwatchedCountDescription' => 'Отображать количество непросмотренных эпизодов для сериалов и сезонов',
-			'settings.showWatchedIndicators' => 'Показывать индикаторы просмотра',
-			'settings.showWatchedIndicatorsDescription' => 'Отображать галочку на просмотренных фильмах, сериалах и эпизодах',
-			'settings.showEpisodeNumberOnCards' => 'Показывать номер эпизода на карточках',
-			'settings.showEpisodeNumberOnCardsDescription' => 'Показывать номер сезона и серии на карточках серий',
-			'settings.showSeasonPostersOnTabs' => 'Показывать постеры сезонов на вкладках',
-			'settings.showSeasonPostersOnTabsDescription' => 'Показывать постер каждого сезона над его вкладкой',
-			'settings.tvFullCardLayout' => 'Полноформатные ТВ-карточки',
-			'settings.tvFullCardLayoutDescription' => 'Использовать ТВ-карточки только с изображением и наложенными именами актёров',
-			'settings.focusGlow' => 'Свечение при фокусе',
-			'settings.focusGlowDescription' => 'Показывать мягкое свечение вокруг карточки в фокусе',
-			'settings.visualEffects' => 'Визуальные эффекты',
-			'settings.visualEffectsAuto' => 'Автоматически',
-			'settings.visualEffectsAutoDescription' => 'Автоматически уменьшать эффекты на маломощных устройствах',
-			'settings.visualEffectsFull' => 'Полные',
-			'settings.visualEffectsReduced' => 'Уменьшенные',
-			'settings.visualEffectsReducedDescription' => 'Меньше анимаций и графика с более низким разрешением',
-			'settings.hideSpoilers' => 'Скрыть спойлеры непросмотренных эпизодов',
-			'settings.hideSpoilersDescription' => 'Размывать миниатюры и описания непросмотренных серий',
-			'settings.playerBackend' => 'Бэкенд плеера',
+			'settings.emberTheme' => 'Ð£Ð³Ð¾Ð»Ñ‘Ðº',
+			'settings.glacierTheme' => 'Ð›ÐµÐ´Ð½Ð¸Ðº',
+			'settings.forestTheme' => 'Ð›ÐµÑ',
+			'settings.plumTheme' => 'Ð¡Ð»Ð¸Ð²Ð°',
+			'settings.paperTheme' => 'Ð‘ÑƒÐ¼Ð°Ð³Ð°',
+			'settings.libraryDensity' => 'ÐŸÐ»Ð¾Ñ‚Ð½Ð¾ÑÑ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸',
+			'settings.displayScale' => 'ÐœÐ°ÑÑˆÑ‚Ð°Ð± Ð¾Ñ‚Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ñ',
+			'settings.compact' => 'ÐšÐ¾Ð¼Ð¿Ð°ÐºÑ‚Ð½Ñ‹Ð¹',
+			'settings.comfortable' => 'ÐšÐ¾Ð¼Ñ„Ð¾Ñ€Ñ‚Ð½Ñ‹Ð¹',
+			'settings.gridSpacing' => 'ÐžÑ‚ÑÑ‚ÑƒÐ¿Ñ‹ ÑÐµÑ‚ÐºÐ¸',
+			'settings.gridSpacingTight' => 'ÐŸÐ»Ð¾Ñ‚Ð½Ñ‹Ðµ',
+			'settings.gridSpacingNormal' => 'ÐžÐ±Ñ‹Ñ‡Ð½Ñ‹Ðµ',
+			'settings.gridSpacingSpacious' => 'ÐŸÑ€Ð¾ÑÑ‚Ð¾Ñ€Ð½Ñ‹Ðµ',
+			'settings.tvCornerSpotlightBackdrop' => 'Ð¤Ð¾Ð½Ð¾Ð²Ð¾Ðµ Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ Ð² ÑƒÐ³Ð»Ñƒ',
+			'settings.tvCornerSpotlightBackdropDescription' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ð³Ð¾ Ð¼Ð°Ñ‚ÐµÑ€Ð¸Ð°Ð»Ð° Ð² Ð¿Ñ€Ð°Ð²Ð¾Ð¼ Ð²ÐµÑ€Ñ…Ð½ÐµÐ¼ ÑƒÐ³Ð»Ñƒ, Ð° Ð½Ðµ Ð½Ð° Ð²ÐµÑÑŒ ÑÐºÑ€Ð°Ð½',
+			'settings.viewMode' => 'Ð ÐµÐ¶Ð¸Ð¼ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°',
+			'settings.gridView' => 'Ð¡ÐµÑ‚ÐºÐ°',
+			'settings.listView' => 'Ð¡Ð¿Ð¸ÑÐ¾Ðº',
+			'settings.showHeroSection' => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ Ñ€Ð°Ð·Ð´ÐµÐ» Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ð³Ð¾',
+			'settings.continueWatchingAction' => 'Ð”ÐµÐ¹ÑÑ‚Ð²Ð¸Ðµ Ð´Ð»Ñ Â«ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Â»',
+			'settings.continueWatchingPlay' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸',
+			'settings.continueWatchingDetails' => 'ÐžÑ‚ÐºÑ€Ñ‹Ñ‚ÑŒ ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ',
+			'settings.episodeAction' => 'Ð”ÐµÐ¹ÑÑ‚Ð²Ð¸Ðµ Ð´Ð»Ñ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²',
+			'settings.episodePlay' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸',
+			'settings.episodeDetails' => 'ÐžÑ‚ÐºÑ€Ñ‹Ñ‚ÑŒ ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ',
+			'settings.useGlobalHubs' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð¼Ð°ÐºÐµÑ‚ Ð³Ð»Ð°Ð²Ð½Ð¾Ð¹',
+			'settings.useGlobalHubsDescription' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ ÐµÐ´Ð¸Ð½Ñ‹Ðµ Ñ€Ð°Ð·Ð´ÐµÐ»Ñ‹ Ð³Ð»Ð°Ð²Ð½Ð¾Ð¹. Ð˜Ð½Ð°Ñ‡Ðµ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ñ€ÐµÐºÐ¾Ð¼ÐµÐ½Ð´Ð°Ñ†Ð¸Ð¸ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐº.',
+			'settings.showServerNameOnHubs' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¸Ð¼Ñ ÑÐµÑ€Ð²ÐµÑ€Ð° Ð² Ñ…Ð°Ð±Ð°Ñ…',
+			'settings.showServerNameOnHubsDescription' => 'Ð’ÑÐµÐ³Ð´Ð° Ð¿Ð¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¸Ð¼ÐµÐ½Ð° ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð² Ð² Ð·Ð°Ð³Ð¾Ð»Ð¾Ð²ÐºÐ°Ñ… Ñ€Ð°Ð·Ð´ÐµÐ»Ð¾Ð².',
+			'settings.groupLibrariesByServer' => 'Ð“Ñ€ÑƒÐ¿Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ Ð¿Ð¾ ÑÐµÑ€Ð²ÐµÑ€Ð°Ð¼',
+			'settings.groupLibrariesByServerDescription' => 'Ð“Ñ€ÑƒÐ¿Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ Ð±Ð¾ÐºÐ¾Ð²Ð¾Ð¹ Ð¿Ð°Ð½ÐµÐ»Ð¸ Ð¿Ð¾ Ð¼ÐµÐ´Ð¸Ð°ÑÐµÑ€Ð²ÐµÑ€Ð°Ð¼.',
+			'settings.alwaysKeepSidebarOpen' => 'Ð’ÑÐµÐ³Ð´Ð° Ð´ÐµÑ€Ð¶Ð°Ñ‚ÑŒ Ð±Ð¾ÐºÐ¾Ð²ÑƒÑŽ Ð¿Ð°Ð½ÐµÐ»ÑŒ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚Ð¾Ð¹',
+			'settings.alwaysKeepSidebarOpenDescription' => 'Ð‘Ð¾ÐºÐ¾Ð²Ð°Ñ Ð¿Ð°Ð½ÐµÐ»ÑŒ Ð¾ÑÑ‚Ð°Ñ‘Ñ‚ÑÑ Ñ€Ð°Ð·Ð²Ñ‘Ñ€Ð½ÑƒÑ‚Ð¾Ð¹, Ð¾Ð±Ð»Ð°ÑÑ‚ÑŒ ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚Ð° Ð¿Ð¾Ð´ÑÑ‚Ñ€Ð°Ð¸Ð²Ð°ÐµÑ‚ÑÑ',
+			'settings.showUnwatchedCount' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ ÐºÐ¾Ð»Ð¸Ñ‡ÐµÑÑ‚Ð²Ð¾ Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ…',
+			'settings.showUnwatchedCountDescription' => 'ÐžÑ‚Ð¾Ð±Ñ€Ð°Ð¶Ð°Ñ‚ÑŒ ÐºÐ¾Ð»Ð¸Ñ‡ÐµÑÑ‚Ð²Ð¾ Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ… ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð² Ð´Ð»Ñ ÑÐµÑ€Ð¸Ð°Ð»Ð¾Ð² Ð¸ ÑÐµÐ·Ð¾Ð½Ð¾Ð²',
+			'settings.showWatchedIndicators' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¸Ð½Ð´Ð¸ÐºÐ°Ñ‚Ð¾Ñ€Ñ‹ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°',
+			'settings.showWatchedIndicatorsDescription' => 'ÐžÑ‚Ð¾Ð±Ñ€Ð°Ð¶Ð°Ñ‚ÑŒ Ð³Ð°Ð»Ð¾Ñ‡ÐºÑƒ Ð½Ð° Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ… Ñ„Ð¸Ð»ÑŒÐ¼Ð°Ñ…, ÑÐµÑ€Ð¸Ð°Ð»Ð°Ñ… Ð¸ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð°Ñ…',
+			'settings.showEpisodeNumberOnCards' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð½Ð¾Ð¼ÐµÑ€ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð° Ð½Ð° ÐºÐ°Ñ€Ñ‚Ð¾Ñ‡ÐºÐ°Ñ…',
+			'settings.showEpisodeNumberOnCardsDescription' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð½Ð¾Ð¼ÐµÑ€ ÑÐµÐ·Ð¾Ð½Ð° Ð¸ ÑÐµÑ€Ð¸Ð¸ Ð½Ð° ÐºÐ°Ñ€Ñ‚Ð¾Ñ‡ÐºÐ°Ñ… ÑÐµÑ€Ð¸Ð¹',
+			'settings.showSeasonPostersOnTabs' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾ÑÑ‚ÐµÑ€Ñ‹ ÑÐµÐ·Ð¾Ð½Ð¾Ð² Ð½Ð° Ð²ÐºÐ»Ð°Ð´ÐºÐ°Ñ…',
+			'settings.showSeasonPostersOnTabsDescription' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾ÑÑ‚ÐµÑ€ ÐºÐ°Ð¶Ð´Ð¾Ð³Ð¾ ÑÐµÐ·Ð¾Ð½Ð° Ð½Ð°Ð´ ÐµÐ³Ð¾ Ð²ÐºÐ»Ð°Ð´ÐºÐ¾Ð¹',
+			'settings.tvFullCardLayout' => 'ÐŸÐ¾Ð»Ð½Ð¾Ñ„Ð¾Ñ€Ð¼Ð°Ñ‚Ð½Ñ‹Ðµ Ð¢Ð’-ÐºÐ°Ñ€Ñ‚Ð¾Ñ‡ÐºÐ¸',
+			'settings.tvFullCardLayoutDescription' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð¢Ð’-ÐºÐ°Ñ€Ñ‚Ð¾Ñ‡ÐºÐ¸ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ñ Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸ÐµÐ¼ Ð¸ Ð½Ð°Ð»Ð¾Ð¶ÐµÐ½Ð½Ñ‹Ð¼Ð¸ Ð¸Ð¼ÐµÐ½Ð°Ð¼Ð¸ Ð°ÐºÑ‚Ñ‘Ñ€Ð¾Ð²',
+			'settings.focusGlow' => 'Ð¡Ð²ÐµÑ‡ÐµÐ½Ð¸Ðµ Ð¿Ñ€Ð¸ Ñ„Ð¾ÐºÑƒÑÐµ',
+			'settings.focusGlowDescription' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¼ÑÐ³ÐºÐ¾Ðµ ÑÐ²ÐµÑ‡ÐµÐ½Ð¸Ðµ Ð²Ð¾ÐºÑ€ÑƒÐ³ ÐºÐ°Ñ€Ñ‚Ð¾Ñ‡ÐºÐ¸ Ð² Ñ„Ð¾ÐºÑƒÑÐµ',
+			'settings.visualEffects' => 'Ð’Ð¸Ð·ÑƒÐ°Ð»ÑŒÐ½Ñ‹Ðµ ÑÑ„Ñ„ÐµÐºÑ‚Ñ‹',
+			'settings.visualEffectsAuto' => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸',
+			'settings.visualEffectsAutoDescription' => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ ÑƒÐ¼ÐµÐ½ÑŒÑˆÐ°Ñ‚ÑŒ ÑÑ„Ñ„ÐµÐºÑ‚Ñ‹ Ð½Ð° Ð¼Ð°Ð»Ð¾Ð¼Ð¾Ñ‰Ð½Ñ‹Ñ… ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°Ñ…',
+			'settings.visualEffectsFull' => 'ÐŸÐ¾Ð»Ð½Ñ‹Ðµ',
+			'settings.visualEffectsReduced' => 'Ð£Ð¼ÐµÐ½ÑŒÑˆÐµÐ½Ð½Ñ‹Ðµ',
+			'settings.visualEffectsReducedDescription' => 'ÐœÐµÐ½ÑŒÑˆÐµ Ð°Ð½Ð¸Ð¼Ð°Ñ†Ð¸Ð¹ Ð¸ Ð³Ñ€Ð°Ñ„Ð¸ÐºÐ° Ñ Ð±Ð¾Ð»ÐµÐµ Ð½Ð¸Ð·ÐºÐ¸Ð¼ Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸ÐµÐ¼',
+			'settings.hideSpoilers' => 'Ð¡ÐºÑ€Ñ‹Ñ‚ÑŒ ÑÐ¿Ð¾Ð¹Ð»ÐµÑ€Ñ‹ Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ… ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²',
+			'settings.hideSpoilersDescription' => 'Ð Ð°Ð·Ð¼Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¼Ð¸Ð½Ð¸Ð°Ñ‚ÑŽÑ€Ñ‹ Ð¸ Ð¾Ð¿Ð¸ÑÐ°Ð½Ð¸Ñ Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ… ÑÐµÑ€Ð¸Ð¹',
+			'settings.playerBackend' => 'Ð‘ÑÐºÐµÐ½Ð´ Ð¿Ð»ÐµÐµÑ€Ð°',
 			'settings.exoPlayer' => 'ExoPlayer',
 			'settings.mpv' => 'mpv',
-			'settings.hardwareDecoding' => 'Аппаратное декодирование',
-			'settings.hardwareDecodingDescription' => 'Использовать аппаратное ускорение, когда доступно',
-			'settings.playbackBuffer' => 'Буфер воспроизведения',
-			'settings.playbackBufferAuto' => 'Авто (рекомендуется)',
-			'settings.playbackBufferLarge' => 'Большой',
-			'settings.playbackBufferExtraLarge' => 'Очень большой',
-			'settings.playbackBufferDescription' => 'Буферизирует больше при нестабильном соединении. Также ограничено размером буфера.',
-			'settings.defaultQualityTitle' => 'Качество по умолчанию',
-			'settings.cellularQualityTitle' => 'Качество по умолчанию в мобильной сети',
-			'settings.cellularQualitySameAsDefault' => 'Как качество по умолчанию',
-			'settings.directPlayCoveredQuality' => 'Воспроизводить меньшие видео в исходном качестве',
-			'settings.directPlayCoveredQualityDescription' => 'Воспроизводить напрямую видео, уже укладывающиеся в ограничение качества, вместо их транскодирования',
-			'settings.videoCodecs' => 'Видеокодеки',
-			'settings.videoCodecsDescription' => 'Кодеки без отметки транскодирует сервер',
-			'settings.videoCodecsAlwaysAccepted' => 'Принимается всегда',
-			'settings.musicQualityTitle' => 'Качество музыки',
-			'settings.subtitleStyling' => 'Стиль субтитров',
-			'settings.subtitleStylingDescription' => 'Настроить внешний вид субтитров',
-			'settings.smallSkipDuration' => 'Малая перемотка',
-			'settings.largeSkipDuration' => 'Большая перемотка',
-			'settings.rewindOnResume' => 'Перемотка при возобновлении',
-			'settings.secondsUnit' => ({required Object seconds}) => '${seconds} с',
-			'settings.defaultSleepTimer' => 'Таймер сна по умолчанию',
-			'settings.minutesUnit' => ({required Object minutes}) => '${minutes} мин',
-			'settings.rememberTrackSelections' => 'Запоминать выбор дорожек для каждого сериала/фильма',
-			'settings.rememberTrackSelectionsDescription' => 'Запоминать выбор аудиодорожки и субтитров для каждого материала',
-			'settings.rememberTrackSelectionsBackendRule' => 'Plex сохраняет каждый выбор на сервере для каждого файла; Jellyfin также включает «Запоминать выбор» в учётной записи; Emby не поддерживается',
-			'settings.followServerTrackSelections' => 'Использовать выбор дорожек сервера для каждой серии',
-			'settings.followServerTrackSelectionsDescription' => 'При смене серии применять аудио и субтитры, выбранные на сервере, вместо переноса текущего выбора',
-			'settings.resumeMusicOnLaunch' => 'Запоминать музыкальную сессию',
-			'settings.resumeMusicOnLaunchDescription' => 'При запуске приложения открывать последний трек на паузе с того места, где он остановился',
-			'settings.showChapterMarkersOnTimeline' => 'Показывать маркеры глав на шкале перемотки',
-			'settings.showChapterMarkersOnTimelineDescription' => 'Разделять шкалу перемотки по границам глав',
-			'settings.specialsOrdering' => 'Спецвыпуски в порядке эпизодов',
-			'settings.specialsOrderingDescription' => 'Место спецвыпусков в порядке просмотра сериала',
-			'settings.specialsOrderingServer' => 'Следовать порядку сервера',
-			'settings.specialsOrderingAirDate' => 'Чередовать по дате выхода',
-			'settings.specialsOrderingLast' => 'После обычных сезонов',
-			'settings.clickVideoTogglesPlayback' => 'Нажатие на видео запускает или приостанавливает воспроизведение',
-			'settings.clickVideoTogglesPlaybackDescription' => 'Нажатие на видео запускает или приостанавливает воспроизведение вместо показа элементов управления.',
-			'settings.videoPlayerControls' => 'Элементы управления плеером',
-			'settings.keyboardShortcuts' => 'Горячие клавиши',
-			'settings.keyboardShortcutsDescription' => 'Настроить горячие клавиши',
-			'settings.videoPlayerNavigation' => 'Навигация видеоплеера',
-			'settings.videoPlayerNavigationDescription' => 'Использовать клавиши стрелок для навигации по элементам управления плеером',
-			'settings.watchTogetherRelay' => 'Сервер ретрансляции для совместного просмотра',
-			'settings.watchTogetherRelayDescription' => 'Публичные серверы ретрансляции Open Watch Party, если не указан свой',
+			'settings.hardwareDecoding' => 'ÐÐ¿Ð¿Ð°Ñ€Ð°Ñ‚Ð½Ð¾Ðµ Ð´ÐµÐºÐ¾Ð´Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ',
+			'settings.hardwareDecodingDescription' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð°Ð¿Ð¿Ð°Ñ€Ð°Ñ‚Ð½Ð¾Ðµ ÑƒÑÐºÐ¾Ñ€ÐµÐ½Ð¸Ðµ, ÐºÐ¾Ð³Ð´Ð° Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾',
+			'settings.playbackBuffer' => 'Ð‘ÑƒÑ„ÐµÑ€ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ',
+			'settings.playbackBufferAuto' => 'ÐÐ²Ñ‚Ð¾ (Ñ€ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÐµÑ‚ÑÑ)',
+			'settings.playbackBufferLarge' => 'Ð‘Ð¾Ð»ÑŒÑˆÐ¾Ð¹',
+			'settings.playbackBufferExtraLarge' => 'ÐžÑ‡ÐµÐ½ÑŒ Ð±Ð¾Ð»ÑŒÑˆÐ¾Ð¹',
+			'settings.playbackBufferDescription' => 'Ð‘ÑƒÑ„ÐµÑ€Ð¸Ð·Ð¸Ñ€ÑƒÐµÑ‚ Ð±Ð¾Ð»ÑŒÑˆÐµ Ð¿Ñ€Ð¸ Ð½ÐµÑÑ‚Ð°Ð±Ð¸Ð»ÑŒÐ½Ð¾Ð¼ ÑÐ¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ð¸. Ð¢Ð°ÐºÐ¶Ðµ Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ð¾ Ñ€Ð°Ð·Ð¼ÐµÑ€Ð¾Ð¼ Ð±ÑƒÑ„ÐµÑ€Ð°.',
+			'settings.defaultQualityTitle' => 'ÐšÐ°Ñ‡ÐµÑÑ‚Ð²Ð¾ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ',
+			'settings.cellularQualityTitle' => 'ÐšÐ°Ñ‡ÐµÑÑ‚Ð²Ð¾ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ Ð² Ð¼Ð¾Ð±Ð¸Ð»ÑŒÐ½Ð¾Ð¹ ÑÐµÑ‚Ð¸',
+			'settings.cellularQualitySameAsDefault' => 'ÐšÐ°Ðº ÐºÐ°Ñ‡ÐµÑÑ‚Ð²Ð¾ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ',
+			'settings.directPlayCoveredQuality' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ Ð¼ÐµÐ½ÑŒÑˆÐ¸Ðµ Ð²Ð¸Ð´ÐµÐ¾ Ð² Ð¸ÑÑ…Ð¾Ð´Ð½Ð¾Ð¼ ÐºÐ°Ñ‡ÐµÑÑ‚Ð²Ðµ',
+			'settings.directPlayCoveredQualityDescription' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ Ð½Ð°Ð¿Ñ€ÑÐ¼ÑƒÑŽ Ð²Ð¸Ð´ÐµÐ¾, ÑƒÐ¶Ðµ ÑƒÐºÐ»Ð°Ð´Ñ‹Ð²Ð°ÑŽÑ‰Ð¸ÐµÑÑ Ð² Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ð¸Ðµ ÐºÐ°Ñ‡ÐµÑÑ‚Ð²Ð°, Ð²Ð¼ÐµÑÑ‚Ð¾ Ð¸Ñ… Ñ‚Ñ€Ð°Ð½ÑÐºÐ¾Ð´Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ñ',
+			'settings.videoCodecs' => 'Ð’Ð¸Ð´ÐµÐ¾ÐºÐ¾Ð´ÐµÐºÐ¸',
+			'settings.videoCodecsDescription' => 'ÐšÐ¾Ð´ÐµÐºÐ¸ Ð±ÐµÐ· Ð¾Ñ‚Ð¼ÐµÑ‚ÐºÐ¸ Ñ‚Ñ€Ð°Ð½ÑÐºÐ¾Ð´Ð¸Ñ€ÑƒÐµÑ‚ ÑÐµÑ€Ð²ÐµÑ€',
+			'settings.videoCodecsAlwaysAccepted' => 'ÐŸÑ€Ð¸Ð½Ð¸Ð¼Ð°ÐµÑ‚ÑÑ Ð²ÑÐµÐ³Ð´Ð°',
+			'settings.musicQualityTitle' => 'ÐšÐ°Ñ‡ÐµÑÑ‚Ð²Ð¾ Ð¼ÑƒÐ·Ñ‹ÐºÐ¸',
+			'settings.subtitleStyling' => 'Ð¡Ñ‚Ð¸Ð»ÑŒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²',
+			'settings.subtitleStylingDescription' => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¸Ñ‚ÑŒ Ð²Ð½ÐµÑˆÐ½Ð¸Ð¹ Ð²Ð¸Ð´ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²',
+			'settings.smallSkipDuration' => 'ÐœÐ°Ð»Ð°Ñ Ð¿ÐµÑ€ÐµÐ¼Ð¾Ñ‚ÐºÐ°',
+			'settings.largeSkipDuration' => 'Ð‘Ð¾Ð»ÑŒÑˆÐ°Ñ Ð¿ÐµÑ€ÐµÐ¼Ð¾Ñ‚ÐºÐ°',
+			'settings.rewindOnResume' => 'ÐŸÐµÑ€ÐµÐ¼Ð¾Ñ‚ÐºÐ° Ð¿Ñ€Ð¸ Ð²Ð¾Ð·Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ð¸',
+			'settings.secondsUnit' => ({required Object seconds}) => '${seconds} Ñ',
+			'settings.defaultSleepTimer' => 'Ð¢Ð°Ð¹Ð¼ÐµÑ€ ÑÐ½Ð° Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ',
+			'settings.minutesUnit' => ({required Object minutes}) => '${minutes} Ð¼Ð¸Ð½',
+			'settings.rememberTrackSelections' => 'Ð—Ð°Ð¿Ð¾Ð¼Ð¸Ð½Ð°Ñ‚ÑŒ Ð²Ñ‹Ð±Ð¾Ñ€ Ð´Ð¾Ñ€Ð¾Ð¶ÐµÐº Ð´Ð»Ñ ÐºÐ°Ð¶Ð´Ð¾Ð³Ð¾ ÑÐµÑ€Ð¸Ð°Ð»Ð°/Ñ„Ð¸Ð»ÑŒÐ¼Ð°',
+			'settings.rememberTrackSelectionsDescription' => 'Ð—Ð°Ð¿Ð¾Ð¼Ð¸Ð½Ð°Ñ‚ÑŒ Ð²Ñ‹Ð±Ð¾Ñ€ Ð°ÑƒÐ´Ð¸Ð¾Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ¸ Ð¸ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð² Ð´Ð»Ñ ÐºÐ°Ð¶Ð´Ð¾Ð³Ð¾ Ð¼Ð°Ñ‚ÐµÑ€Ð¸Ð°Ð»Ð°',
+			'settings.rememberTrackSelectionsBackendRule' => 'Plex ÑÐ¾Ñ…Ñ€Ð°Ð½ÑÐµÑ‚ ÐºÐ°Ð¶Ð´Ñ‹Ð¹ Ð²Ñ‹Ð±Ð¾Ñ€ Ð½Ð° ÑÐµÑ€Ð²ÐµÑ€Ðµ Ð´Ð»Ñ ÐºÐ°Ð¶Ð´Ð¾Ð³Ð¾ Ñ„Ð°Ð¹Ð»Ð°; Jellyfin Ñ‚Ð°ÐºÐ¶Ðµ Ð²ÐºÐ»ÑŽÑ‡Ð°ÐµÑ‚ Â«Ð—Ð°Ð¿Ð¾Ð¼Ð¸Ð½Ð°Ñ‚ÑŒ Ð²Ñ‹Ð±Ð¾Ñ€Â» Ð² ÑƒÑ‡Ñ‘Ñ‚Ð½Ð¾Ð¹ Ð·Ð°Ð¿Ð¸ÑÐ¸; Emby Ð½Ðµ Ð¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÑ‚ÑÑ',
+			'settings.followServerTrackSelections' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð²Ñ‹Ð±Ð¾Ñ€ Ð´Ð¾Ñ€Ð¾Ð¶ÐµÐº ÑÐµÑ€Ð²ÐµÑ€Ð° Ð´Ð»Ñ ÐºÐ°Ð¶Ð´Ð¾Ð¹ ÑÐµÑ€Ð¸Ð¸',
+			'settings.followServerTrackSelectionsDescription' => 'ÐŸÑ€Ð¸ ÑÐ¼ÐµÐ½Ðµ ÑÐµÑ€Ð¸Ð¸ Ð¿Ñ€Ð¸Ð¼ÐµÐ½ÑÑ‚ÑŒ Ð°ÑƒÐ´Ð¸Ð¾ Ð¸ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹, Ð²Ñ‹Ð±Ñ€Ð°Ð½Ð½Ñ‹Ðµ Ð½Ð° ÑÐµÑ€Ð²ÐµÑ€Ðµ, Ð²Ð¼ÐµÑÑ‚Ð¾ Ð¿ÐµÑ€ÐµÐ½Ð¾ÑÐ° Ñ‚ÐµÐºÑƒÑ‰ÐµÐ³Ð¾ Ð²Ñ‹Ð±Ð¾Ñ€Ð°',
+			'settings.resumeMusicOnLaunch' => 'Ð—Ð°Ð¿Ð¾Ð¼Ð¸Ð½Ð°Ñ‚ÑŒ Ð¼ÑƒÐ·Ñ‹ÐºÐ°Ð»ÑŒÐ½ÑƒÑŽ ÑÐµÑÑÐ¸ÑŽ',
+			'settings.resumeMusicOnLaunchDescription' => 'ÐŸÑ€Ð¸ Ð·Ð°Ð¿ÑƒÑÐºÐµ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ Ð¾Ñ‚ÐºÑ€Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾ÑÐ»ÐµÐ´Ð½Ð¸Ð¹ Ñ‚Ñ€ÐµÐº Ð½Ð° Ð¿Ð°ÑƒÐ·Ðµ Ñ Ñ‚Ð¾Ð³Ð¾ Ð¼ÐµÑÑ‚Ð°, Ð³Ð´Ðµ Ð¾Ð½ Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ð»ÑÑ',
+			'settings.showChapterMarkersOnTimeline' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¼Ð°Ñ€ÐºÐµÑ€Ñ‹ Ð³Ð»Ð°Ð² Ð½Ð° ÑˆÐºÐ°Ð»Ðµ Ð¿ÐµÑ€ÐµÐ¼Ð¾Ñ‚ÐºÐ¸',
+			'settings.showChapterMarkersOnTimelineDescription' => 'Ð Ð°Ð·Ð´ÐµÐ»ÑÑ‚ÑŒ ÑˆÐºÐ°Ð»Ñƒ Ð¿ÐµÑ€ÐµÐ¼Ð¾Ñ‚ÐºÐ¸ Ð¿Ð¾ Ð³Ñ€Ð°Ð½Ð¸Ñ†Ð°Ð¼ Ð³Ð»Ð°Ð²',
+			'settings.specialsOrdering' => 'Ð¡Ð¿ÐµÑ†Ð²Ñ‹Ð¿ÑƒÑÐºÐ¸ Ð² Ð¿Ð¾Ñ€ÑÐ´ÐºÐµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²',
+			'settings.specialsOrderingDescription' => 'ÐœÐµÑÑ‚Ð¾ ÑÐ¿ÐµÑ†Ð²Ñ‹Ð¿ÑƒÑÐºÐ¾Ð² Ð² Ð¿Ð¾Ñ€ÑÐ´ÐºÐµ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð° ÑÐµÑ€Ð¸Ð°Ð»Ð°',
+			'settings.specialsOrderingServer' => 'Ð¡Ð»ÐµÐ´Ð¾Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾Ñ€ÑÐ´ÐºÑƒ ÑÐµÑ€Ð²ÐµÑ€Ð°',
+			'settings.specialsOrderingAirDate' => 'Ð§ÐµÑ€ÐµÐ´Ð¾Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾ Ð´Ð°Ñ‚Ðµ Ð²Ñ‹Ñ…Ð¾Ð´Ð°',
+			'settings.specialsOrderingLast' => 'ÐŸÐ¾ÑÐ»Ðµ Ð¾Ð±Ñ‹Ñ‡Ð½Ñ‹Ñ… ÑÐµÐ·Ð¾Ð½Ð¾Ð²',
+			'settings.clickVideoTogglesPlayback' => 'ÐÐ°Ð¶Ð°Ñ‚Ð¸Ðµ Ð½Ð° Ð²Ð¸Ð´ÐµÐ¾ Ð·Ð°Ð¿ÑƒÑÐºÐ°ÐµÑ‚ Ð¸Ð»Ð¸ Ð¿Ñ€Ð¸Ð¾ÑÑ‚Ð°Ð½Ð°Ð²Ð»Ð¸Ð²Ð°ÐµÑ‚ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ',
+			'settings.clickVideoTogglesPlaybackDescription' => 'ÐÐ°Ð¶Ð°Ñ‚Ð¸Ðµ Ð½Ð° Ð²Ð¸Ð´ÐµÐ¾ Ð·Ð°Ð¿ÑƒÑÐºÐ°ÐµÑ‚ Ð¸Ð»Ð¸ Ð¿Ñ€Ð¸Ð¾ÑÑ‚Ð°Ð½Ð°Ð²Ð»Ð¸Ð²Ð°ÐµÑ‚ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð²Ð¼ÐµÑÑ‚Ð¾ Ð¿Ð¾ÐºÐ°Ð·Ð° ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð¾Ð² ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ.',
+			'settings.videoPlayerControls' => 'Ð­Ð»ÐµÐ¼ÐµÐ½Ñ‚Ñ‹ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ Ð¿Ð»ÐµÐµÑ€Ð¾Ð¼',
+			'settings.keyboardShortcuts' => 'Ð“Ð¾Ñ€ÑÑ‡Ð¸Ðµ ÐºÐ»Ð°Ð²Ð¸ÑˆÐ¸',
+			'settings.keyboardShortcutsDescription' => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¸Ñ‚ÑŒ Ð³Ð¾Ñ€ÑÑ‡Ð¸Ðµ ÐºÐ»Ð°Ð²Ð¸ÑˆÐ¸',
+			'settings.videoPlayerNavigation' => 'ÐÐ°Ð²Ð¸Ð³Ð°Ñ†Ð¸Ñ Ð²Ð¸Ð´ÐµÐ¾Ð¿Ð»ÐµÐµÑ€Ð°',
+			'settings.videoPlayerNavigationDescription' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ ÐºÐ»Ð°Ð²Ð¸ÑˆÐ¸ ÑÑ‚Ñ€ÐµÐ»Ð¾Ðº Ð´Ð»Ñ Ð½Ð°Ð²Ð¸Ð³Ð°Ñ†Ð¸Ð¸ Ð¿Ð¾ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð°Ð¼ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ Ð¿Ð»ÐµÐµÑ€Ð¾Ð¼',
+			'settings.watchTogetherRelay' => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ñ€ÐµÑ‚Ñ€Ð°Ð½ÑÐ»ÑÑ†Ð¸Ð¸ Ð´Ð»Ñ ÑÐ¾Ð²Ð¼ÐµÑÑ‚Ð½Ð¾Ð³Ð¾ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°',
+			'settings.watchTogetherRelayDescription' => 'ÐŸÑƒÐ±Ð»Ð¸Ñ‡Ð½Ñ‹Ðµ ÑÐµÑ€Ð²ÐµÑ€Ñ‹ Ñ€ÐµÑ‚Ñ€Ð°Ð½ÑÐ»ÑÑ†Ð¸Ð¸ Open Watch Party, ÐµÑÐ»Ð¸ Ð½Ðµ ÑƒÐºÐ°Ð·Ð°Ð½ ÑÐ²Ð¾Ð¹',
 			'settings.watchTogetherRelayHint' => 'https://my-relay.example.com',
-			'settings.watchTogetherRelayInvalid' => 'Введите допустимый базовый HTTP- или HTTPS-адрес сервера ретрансляции.',
-			'settings.crashReporting' => 'Отчёты об ошибках',
-			'settings.crashReportingDescription' => 'Отправлять отчёты об ошибках для улучшения приложения',
-			'settings.debugLogging' => 'Журнал отладки',
-			'settings.debugLoggingDescription' => 'Включить подробное журналирование для устранения неполадок',
-			'settings.viewLogs' => 'Просмотр логов',
-			'settings.viewLogsDescription' => 'Просмотр логов приложения',
-			'settings.clearImageCache' => 'Очистить кэш изображений',
-			'settings.clearImageCacheDescription' => 'Очистить кэшированные обложки и миниатюры. Изображения могут загружаться медленнее, пока не будут загружены снова.',
-			'settings.clearImageCacheSuccess' => 'Кэш изображений успешно очищен',
-			'settings.resetSettings' => 'Сбросить настройки',
-			'settings.resetSettingsDescription' => 'Восстановить настройки по умолчанию. Это нельзя отменить.',
-			'settings.resetSettingsSuccess' => 'Настройки успешно сброшены',
-			'settings.backup' => 'Резервная копия',
-			'settings.exportSettings' => 'Экспорт настроек',
-			'settings.exportSettingsDescription' => 'Сохранить настройки в файл',
-			'settings.exportSettingsSuccess' => 'Настройки экспортированы',
-			'settings.importSettings' => 'Импорт настроек',
-			'settings.importSettingsDescription' => 'Восстановить настройки из файла',
-			'settings.importSettingsConfirm' => 'Это заменит ваши текущие настройки. Продолжить?',
-			'settings.importSettingsSuccess' => 'Настройки импортированы',
-			'settings.importSettingsInvalidFile' => 'Этот файл не является действительным экспортом настроек Plezy',
-			'settings.importSettingsNoUser' => 'Войдите в систему перед импортом настроек',
-			'settings.shortcutsReset' => 'Горячие клавиши сброшены по умолчанию',
-			'settings.resetShortcutsConfirm' => 'Это заменит ваши горячие клавиши стандартными. Продолжить?',
-			'settings.about' => 'О приложении',
-			'settings.aboutDescription' => 'Информация о приложении и лицензии',
-			'settings.updates' => 'Обновления',
-			'settings.updateAvailable' => 'Доступно обновление',
-			'settings.checkForUpdates' => 'Проверить обновления',
-			'settings.autoCheckUpdatesOnStartup' => 'Автоматически проверять обновления при запуске',
-			'settings.autoCheckUpdatesOnStartupDescription' => 'Уведомлять о доступном обновлении при запуске',
-			'settings.validationErrorEnterNumber' => 'Введите корректное число',
-			'settings.validationErrorDuration' => ({required Object min, required Object max, required Object unit}) => 'Длительность должна быть от ${min} до ${max} ${unit}',
-			'settings.shortcutAlreadyAssigned' => ({required Object action}) => 'Сочетание клавиш уже назначено действию «${action}»',
-			'settings.shortcutUpdated' => ({required Object action}) => 'Сочетание клавиш для действия «${action}» обновлено',
-			'settings.saveFailed' => 'Не удалось сохранить изменения. Попробуйте снова.',
-			'settings.autoPlayAndSkip' => 'Автовоспроизведение и пропуск',
-			'settings.autoPlayNextEpisode' => 'Автовоспроизведение следующего эпизода',
-			'settings.autoPlayNextEpisodeDescription' => 'Автоматически запускать следующий эпизод, когда заканчивается текущий',
-			'settings.shuffleStartsFromBeginning' => 'Случайный порядок начинает с начала',
-			'settings.shuffleStartsFromBeginningDescription' => 'Начинать каждый эпизод с начала при случайном воспроизведении вместо продолжения',
-			'settings.playNextCountdown' => 'Обратный отсчёт перед следующим',
-			'settings.playNextCountdownImmediate' => 'Воспроизводить сразу',
-			'settings.skipIntroMode' => 'Пропуск вступления',
-			'settings.skipIntroModeOffDescription' => 'Воспроизводить вступления обычным образом, без кнопки пропуска',
-			'settings.skipIntroModeButtonDescription' => 'Показывать кнопку пропуска при начале вступления',
-			'settings.skipIntroModeAutoDescription' => 'Пропускать вступления автоматически после указанной ниже задержки',
-			'settings.skipCreditsMode' => 'Пропуск титров',
-			'settings.skipCreditsModeOffDescription' => 'Воспроизводить титры обычным образом, без кнопки пропуска',
-			'settings.skipCreditsModeButtonDescription' => 'Показывать кнопку пропуска при начале титров',
-			'settings.skipCreditsModeAutoDescription' => 'Пропускать титры автоматически и воспроизводить следующий эпизод',
-			'settings.skipMarkerModeOff' => 'Выкл.',
-			'settings.skipMarkerModeButton' => 'Показывать кнопку',
-			'settings.skipMarkerModeAuto' => 'Автоматически',
-			'settings.forceSkipMarkerFallback' => 'Всегда использовать резервные маркеры',
-			'settings.forceSkipMarkerFallbackDescription' => 'Использовать шаблоны названий глав, даже если в Plex есть собственные маркеры',
-			'settings.autoSkipDelay' => 'Задержка автопропуска',
-			'settings.autoSkipDelayDescription' => ({required Object seconds}) => 'Подождать ${seconds} секунд перед автопропуском',
-			'settings.introPattern' => 'Шаблон маркера вступления',
-			'settings.introPatternDescription' => 'Регулярное выражение для распознавания маркеров вступления в заголовках глав',
-			'settings.creditsPattern' => 'Шаблон маркера титров',
-			'settings.creditsPatternDescription' => 'Регулярное выражение для распознавания маркеров титров в заголовках глав',
-			'settings.invalidRegex' => 'Недопустимое регулярное выражение',
-			'settings.regex' => 'Регулярное выражение',
-			'settings.downloads' => 'Загрузки',
-			'settings.downloadLocationDescription' => 'Выберите место для хранения загруженного контента',
-			'settings.downloadLocationDefault' => 'По умолчанию (Хранилище приложения)',
-			'settings.downloadLocationCustom' => 'Другое расположение',
-			'settings.selectFolder' => 'Выбрать папку',
-			'settings.resetToDefault' => 'Сбросить по умолчанию',
-			'settings.currentPath' => ({required Object path}) => 'Текущий: ${path}',
-			'settings.downloadLocationChanged' => 'Место загрузки изменено',
-			'settings.downloadLocationReset' => 'Место загрузки сброшено по умолчанию',
-			'settings.downloadLocationInvalid' => 'Выбранная папка недоступна для записи',
-			'settings.downloadLocationPickerUnavailable' => 'Выбор папки недоступен на этом устройстве',
-			'settings.downloadOnWifiOnly' => 'Загружать только по Wi-Fi',
-			'settings.downloadOnWifiOnlyDescription' => 'Запретить загрузку по мобильным данным',
-			'settings.autoRemoveWatchedDownloads' => 'Автоудаление просмотренных загрузок',
-			'settings.autoRemoveWatchedDownloadsDescription' => 'Автоматически удалять просмотренные загрузки',
-			'settings.cellularDownloadBlocked' => 'Загрузки через мобильную сеть заблокированы. Используйте Wi-Fi или измените настройку.',
-			'settings.maxVolume' => 'Максимальная громкость',
-			'settings.maxVolumeDescription' => 'Разрешить усиление громкости выше 100% для тихих медиа',
+			'settings.watchTogetherRelayInvalid' => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð´Ð¾Ð¿ÑƒÑÑ‚Ð¸Ð¼Ñ‹Ð¹ Ð±Ð°Ð·Ð¾Ð²Ñ‹Ð¹ HTTP- Ð¸Ð»Ð¸ HTTPS-Ð°Ð´Ñ€ÐµÑ ÑÐµÑ€Ð²ÐµÑ€Ð° Ñ€ÐµÑ‚Ñ€Ð°Ð½ÑÐ»ÑÑ†Ð¸Ð¸.',
+			'settings.crashReporting' => 'ÐžÑ‚Ñ‡Ñ‘Ñ‚Ñ‹ Ð¾Ð± Ð¾ÑˆÐ¸Ð±ÐºÐ°Ñ…',
+			'settings.crashReportingDescription' => 'ÐžÑ‚Ð¿Ñ€Ð°Ð²Ð»ÑÑ‚ÑŒ Ð¾Ñ‚Ñ‡Ñ‘Ñ‚Ñ‹ Ð¾Ð± Ð¾ÑˆÐ¸Ð±ÐºÐ°Ñ… Ð´Ð»Ñ ÑƒÐ»ÑƒÑ‡ÑˆÐµÐ½Ð¸Ñ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ',
+			'settings.debugLogging' => 'Ð–ÑƒÑ€Ð½Ð°Ð» Ð¾Ñ‚Ð»Ð°Ð´ÐºÐ¸',
+			'settings.debugLoggingDescription' => 'Ð’ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð´Ñ€Ð¾Ð±Ð½Ð¾Ðµ Ð¶ÑƒÑ€Ð½Ð°Ð»Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð´Ð»Ñ ÑƒÑÑ‚Ñ€Ð°Ð½ÐµÐ½Ð¸Ñ Ð½ÐµÐ¿Ð¾Ð»Ð°Ð´Ð¾Ðº',
+			'settings.viewLogs' => 'ÐŸÑ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ Ð»Ð¾Ð³Ð¾Ð²',
+			'settings.viewLogsDescription' => 'ÐŸÑ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ Ð»Ð¾Ð³Ð¾Ð² Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ',
+			'settings.clearImageCache' => 'ÐžÑ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ ÐºÑÑˆ Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ð¹',
+			'settings.clearImageCacheDescription' => 'ÐžÑ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ ÐºÑÑˆÐ¸Ñ€Ð¾Ð²Ð°Ð½Ð½Ñ‹Ðµ Ð¾Ð±Ð»Ð¾Ð¶ÐºÐ¸ Ð¸ Ð¼Ð¸Ð½Ð¸Ð°Ñ‚ÑŽÑ€Ñ‹. Ð˜Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ñ Ð¼Ð¾Ð³ÑƒÑ‚ Ð·Ð°Ð³Ñ€ÑƒÐ¶Ð°Ñ‚ÑŒÑÑ Ð¼ÐµÐ´Ð»ÐµÐ½Ð½ÐµÐµ, Ð¿Ð¾ÐºÐ° Ð½Ðµ Ð±ÑƒÐ´ÑƒÑ‚ Ð·Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½Ñ‹ ÑÐ½Ð¾Ð²Ð°.',
+			'settings.clearImageCacheSuccess' => 'ÐšÑÑˆ Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ð¹ ÑƒÑÐ¿ÐµÑˆÐ½Ð¾ Ð¾Ñ‡Ð¸Ñ‰ÐµÐ½',
+			'settings.resetSettings' => 'Ð¡Ð±Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸',
+			'settings.resetSettingsDescription' => 'Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ. Ð­Ñ‚Ð¾ Ð½ÐµÐ»ÑŒÐ·Ñ Ð¾Ñ‚Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ.',
+			'settings.resetSettingsSuccess' => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ ÑƒÑÐ¿ÐµÑˆÐ½Ð¾ ÑÐ±Ñ€Ð¾ÑˆÐµÐ½Ñ‹',
+			'settings.backup' => 'Ð ÐµÐ·ÐµÑ€Ð²Ð½Ð°Ñ ÐºÐ¾Ð¿Ð¸Ñ',
+			'settings.exportSettings' => 'Ð­ÐºÑÐ¿Ð¾Ñ€Ñ‚ Ð½Ð°ÑÑ‚Ñ€Ð¾ÐµÐº',
+			'settings.exportSettingsDescription' => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ð² Ñ„Ð°Ð¹Ð»',
+			'settings.exportSettingsSuccess' => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ ÑÐºÑÐ¿Ð¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²Ð°Ð½Ñ‹',
+			'settings.importSettings' => 'Ð˜Ð¼Ð¿Ð¾Ñ€Ñ‚ Ð½Ð°ÑÑ‚Ñ€Ð¾ÐµÐº',
+			'settings.importSettingsDescription' => 'Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ð¸Ð· Ñ„Ð°Ð¹Ð»Ð°',
+			'settings.importSettingsConfirm' => 'Ð­Ñ‚Ð¾ Ð·Ð°Ð¼ÐµÐ½Ð¸Ñ‚ Ð²Ð°ÑˆÐ¸ Ñ‚ÐµÐºÑƒÑ‰Ð¸Ðµ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸. ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ?',
+			'settings.importSettingsSuccess' => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ð¸Ð¼Ð¿Ð¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²Ð°Ð½Ñ‹',
+			'settings.importSettingsInvalidFile' => 'Ð­Ñ‚Ð¾Ñ‚ Ñ„Ð°Ð¹Ð» Ð½Ðµ ÑÐ²Ð»ÑÐµÑ‚ÑÑ Ð´ÐµÐ¹ÑÑ‚Ð²Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ð¼ ÑÐºÑÐ¿Ð¾Ñ€Ñ‚Ð¾Ð¼ Ð½Ð°ÑÑ‚Ñ€Ð¾ÐµÐº Frenzy',
+			'settings.importSettingsNoUser' => 'Ð’Ð¾Ð¹Ð´Ð¸Ñ‚Ðµ Ð² ÑÐ¸ÑÑ‚ÐµÐ¼Ñƒ Ð¿ÐµÑ€ÐµÐ´ Ð¸Ð¼Ð¿Ð¾Ñ€Ñ‚Ð¾Ð¼ Ð½Ð°ÑÑ‚Ñ€Ð¾ÐµÐº',
+			'settings.shortcutsReset' => 'Ð“Ð¾Ñ€ÑÑ‡Ð¸Ðµ ÐºÐ»Ð°Ð²Ð¸ÑˆÐ¸ ÑÐ±Ñ€Ð¾ÑˆÐµÐ½Ñ‹ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ',
+			'settings.resetShortcutsConfirm' => 'Ð­Ñ‚Ð¾ Ð·Ð°Ð¼ÐµÐ½Ð¸Ñ‚ Ð²Ð°ÑˆÐ¸ Ð³Ð¾Ñ€ÑÑ‡Ð¸Ðµ ÐºÐ»Ð°Ð²Ð¸ÑˆÐ¸ ÑÑ‚Ð°Ð½Ð´Ð°Ñ€Ñ‚Ð½Ñ‹Ð¼Ð¸. ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ?',
+			'settings.about' => 'Ðž Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ð¸',
+			'settings.aboutDescription' => 'Ð˜Ð½Ñ„Ð¾Ñ€Ð¼Ð°Ñ†Ð¸Ñ Ð¾ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ð¸ Ð¸ Ð»Ð¸Ñ†ÐµÐ½Ð·Ð¸Ð¸',
+			'settings.updates' => 'ÐžÐ±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ñ',
+			'settings.updateAvailable' => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ðµ',
+			'settings.checkForUpdates' => 'ÐŸÑ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ñ',
+			'settings.autoCheckUpdatesOnStartup' => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ Ð¿Ñ€Ð¾Ð²ÐµÑ€ÑÑ‚ÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ñ Ð¿Ñ€Ð¸ Ð·Ð°Ð¿ÑƒÑÐºÐµ',
+			'settings.autoCheckUpdatesOnStartupDescription' => 'Ð£Ð²ÐµÐ´Ð¾Ð¼Ð»ÑÑ‚ÑŒ Ð¾ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾Ð¼ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ð¸ Ð¿Ñ€Ð¸ Ð·Ð°Ð¿ÑƒÑÐºÐµ',
+			'settings.validationErrorEnterNumber' => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ ÐºÐ¾Ñ€Ñ€ÐµÐºÑ‚Ð½Ð¾Ðµ Ñ‡Ð¸ÑÐ»Ð¾',
+			'settings.validationErrorDuration' => ({required Object min, required Object max, required Object unit}) => 'Ð”Ð»Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚ÑŒ Ð´Ð¾Ð»Ð¶Ð½Ð° Ð±Ñ‹Ñ‚ÑŒ Ð¾Ñ‚ ${min} Ð´Ð¾ ${max} ${unit}',
+			'settings.shortcutAlreadyAssigned' => ({required Object action}) => 'Ð¡Ð¾Ñ‡ÐµÑ‚Ð°Ð½Ð¸Ðµ ÐºÐ»Ð°Ð²Ð¸Ñˆ ÑƒÐ¶Ðµ Ð½Ð°Ð·Ð½Ð°Ñ‡ÐµÐ½Ð¾ Ð´ÐµÐ¹ÑÑ‚Ð²Ð¸ÑŽ Â«${action}Â»',
+			'settings.shortcutUpdated' => ({required Object action}) => 'Ð¡Ð¾Ñ‡ÐµÑ‚Ð°Ð½Ð¸Ðµ ÐºÐ»Ð°Ð²Ð¸Ñˆ Ð´Ð»Ñ Ð´ÐµÐ¹ÑÑ‚Ð²Ð¸Ñ Â«${action}Â» Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¾',
+			'settings.saveFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ñ. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.',
+			'settings.autoPlayAndSkip' => 'ÐÐ²Ñ‚Ð¾Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð¸ Ð¿Ñ€Ð¾Ð¿ÑƒÑÐº',
+			'settings.autoPlayNextEpisode' => 'ÐÐ²Ñ‚Ð¾Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ ÑÐ»ÐµÐ´ÑƒÑŽÑ‰ÐµÐ³Ð¾ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð°',
+			'settings.autoPlayNextEpisodeDescription' => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ Ð·Ð°Ð¿ÑƒÑÐºÐ°Ñ‚ÑŒ ÑÐ»ÐµÐ´ÑƒÑŽÑ‰Ð¸Ð¹ ÑÐ¿Ð¸Ð·Ð¾Ð´, ÐºÐ¾Ð³Ð´Ð° Ð·Ð°ÐºÐ°Ð½Ñ‡Ð¸Ð²Ð°ÐµÑ‚ÑÑ Ñ‚ÐµÐºÑƒÑ‰Ð¸Ð¹',
+			'settings.shuffleStartsFromBeginning' => 'Ð¡Ð»ÑƒÑ‡Ð°Ð¹Ð½Ñ‹Ð¹ Ð¿Ð¾Ñ€ÑÐ´Ð¾Ðº Ð½Ð°Ñ‡Ð¸Ð½Ð°ÐµÑ‚ Ñ Ð½Ð°Ñ‡Ð°Ð»Ð°',
+			'settings.shuffleStartsFromBeginningDescription' => 'ÐÐ°Ñ‡Ð¸Ð½Ð°Ñ‚ÑŒ ÐºÐ°Ð¶Ð´Ñ‹Ð¹ ÑÐ¿Ð¸Ð·Ð¾Ð´ Ñ Ð½Ð°Ñ‡Ð°Ð»Ð° Ð¿Ñ€Ð¸ ÑÐ»ÑƒÑ‡Ð°Ð¹Ð½Ð¾Ð¼ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ð¸ Ð²Ð¼ÐµÑÑ‚Ð¾ Ð¿Ñ€Ð¾Ð´Ð¾Ð»Ð¶ÐµÐ½Ð¸Ñ',
+			'settings.playNextCountdown' => 'ÐžÐ±Ñ€Ð°Ñ‚Ð½Ñ‹Ð¹ Ð¾Ñ‚ÑÑ‡Ñ‘Ñ‚ Ð¿ÐµÑ€ÐµÐ´ ÑÐ»ÐµÐ´ÑƒÑŽÑ‰Ð¸Ð¼',
+			'settings.playNextCountdownImmediate' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ ÑÑ€Ð°Ð·Ñƒ',
+			'settings.skipIntroMode' => 'ÐŸÑ€Ð¾Ð¿ÑƒÑÐº Ð²ÑÑ‚ÑƒÐ¿Ð»ÐµÐ½Ð¸Ñ',
+			'settings.skipIntroModeOffDescription' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ Ð²ÑÑ‚ÑƒÐ¿Ð»ÐµÐ½Ð¸Ñ Ð¾Ð±Ñ‹Ñ‡Ð½Ñ‹Ð¼ Ð¾Ð±Ñ€Ð°Ð·Ð¾Ð¼, Ð±ÐµÐ· ÐºÐ½Ð¾Ð¿ÐºÐ¸ Ð¿Ñ€Ð¾Ð¿ÑƒÑÐºÐ°',
+			'settings.skipIntroModeButtonDescription' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ ÐºÐ½Ð¾Ð¿ÐºÑƒ Ð¿Ñ€Ð¾Ð¿ÑƒÑÐºÐ° Ð¿Ñ€Ð¸ Ð½Ð°Ñ‡Ð°Ð»Ðµ Ð²ÑÑ‚ÑƒÐ¿Ð»ÐµÐ½Ð¸Ñ',
+			'settings.skipIntroModeAutoDescription' => 'ÐŸÑ€Ð¾Ð¿ÑƒÑÐºÐ°Ñ‚ÑŒ Ð²ÑÑ‚ÑƒÐ¿Ð»ÐµÐ½Ð¸Ñ Ð°Ð²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ Ð¿Ð¾ÑÐ»Ðµ ÑƒÐºÐ°Ð·Ð°Ð½Ð½Ð¾Ð¹ Ð½Ð¸Ð¶Ðµ Ð·Ð°Ð´ÐµÑ€Ð¶ÐºÐ¸',
+			'settings.skipCreditsMode' => 'ÐŸÑ€Ð¾Ð¿ÑƒÑÐº Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²',
+			'settings.skipCreditsModeOffDescription' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð¾Ð±Ñ‹Ñ‡Ð½Ñ‹Ð¼ Ð¾Ð±Ñ€Ð°Ð·Ð¾Ð¼, Ð±ÐµÐ· ÐºÐ½Ð¾Ð¿ÐºÐ¸ Ð¿Ñ€Ð¾Ð¿ÑƒÑÐºÐ°',
+			'settings.skipCreditsModeButtonDescription' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ ÐºÐ½Ð¾Ð¿ÐºÑƒ Ð¿Ñ€Ð¾Ð¿ÑƒÑÐºÐ° Ð¿Ñ€Ð¸ Ð½Ð°Ñ‡Ð°Ð»Ðµ Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²',
+			'settings.skipCreditsModeAutoDescription' => 'ÐŸÑ€Ð¾Ð¿ÑƒÑÐºÐ°Ñ‚ÑŒ Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð°Ð²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ Ð¸ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ ÑÐ»ÐµÐ´ÑƒÑŽÑ‰Ð¸Ð¹ ÑÐ¿Ð¸Ð·Ð¾Ð´',
+			'settings.skipMarkerModeOff' => 'Ð’Ñ‹ÐºÐ».',
+			'settings.skipMarkerModeButton' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ ÐºÐ½Ð¾Ð¿ÐºÑƒ',
+			'settings.skipMarkerModeAuto' => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸',
+			'settings.forceSkipMarkerFallback' => 'Ð’ÑÐµÐ³Ð´Ð° Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ñ€ÐµÐ·ÐµÑ€Ð²Ð½Ñ‹Ðµ Ð¼Ð°Ñ€ÐºÐµÑ€Ñ‹',
+			'settings.forceSkipMarkerFallbackDescription' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ ÑˆÐ°Ð±Ð»Ð¾Ð½Ñ‹ Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ð¹ Ð³Ð»Ð°Ð², Ð´Ð°Ð¶Ðµ ÐµÑÐ»Ð¸ Ð² Plex ÐµÑÑ‚ÑŒ ÑÐ¾Ð±ÑÑ‚Ð²ÐµÐ½Ð½Ñ‹Ðµ Ð¼Ð°Ñ€ÐºÐµÑ€Ñ‹',
+			'settings.autoSkipDelay' => 'Ð—Ð°Ð´ÐµÑ€Ð¶ÐºÐ° Ð°Ð²Ñ‚Ð¾Ð¿Ñ€Ð¾Ð¿ÑƒÑÐºÐ°',
+			'settings.autoSkipDelayDescription' => ({required Object seconds}) => 'ÐŸÐ¾Ð´Ð¾Ð¶Ð´Ð°Ñ‚ÑŒ ${seconds} ÑÐµÐºÑƒÐ½Ð´ Ð¿ÐµÑ€ÐµÐ´ Ð°Ð²Ñ‚Ð¾Ð¿Ñ€Ð¾Ð¿ÑƒÑÐºÐ¾Ð¼',
+			'settings.introPattern' => 'Ð¨Ð°Ð±Ð»Ð¾Ð½ Ð¼Ð°Ñ€ÐºÐµÑ€Ð° Ð²ÑÑ‚ÑƒÐ¿Ð»ÐµÐ½Ð¸Ñ',
+			'settings.introPatternDescription' => 'Ð ÐµÐ³ÑƒÐ»ÑÑ€Ð½Ð¾Ðµ Ð²Ñ‹Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ Ð´Ð»Ñ Ñ€Ð°ÑÐ¿Ð¾Ð·Ð½Ð°Ð²Ð°Ð½Ð¸Ñ Ð¼Ð°Ñ€ÐºÐµÑ€Ð¾Ð² Ð²ÑÑ‚ÑƒÐ¿Ð»ÐµÐ½Ð¸Ñ Ð² Ð·Ð°Ð³Ð¾Ð»Ð¾Ð²ÐºÐ°Ñ… Ð³Ð»Ð°Ð²',
+			'settings.creditsPattern' => 'Ð¨Ð°Ð±Ð»Ð¾Ð½ Ð¼Ð°Ñ€ÐºÐµÑ€Ð° Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²',
+			'settings.creditsPatternDescription' => 'Ð ÐµÐ³ÑƒÐ»ÑÑ€Ð½Ð¾Ðµ Ð²Ñ‹Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ Ð´Ð»Ñ Ñ€Ð°ÑÐ¿Ð¾Ð·Ð½Ð°Ð²Ð°Ð½Ð¸Ñ Ð¼Ð°Ñ€ÐºÐµÑ€Ð¾Ð² Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð² Ð² Ð·Ð°Ð³Ð¾Ð»Ð¾Ð²ÐºÐ°Ñ… Ð³Ð»Ð°Ð²',
+			'settings.invalidRegex' => 'ÐÐµÐ´Ð¾Ð¿ÑƒÑÑ‚Ð¸Ð¼Ð¾Ðµ Ñ€ÐµÐ³ÑƒÐ»ÑÑ€Ð½Ð¾Ðµ Ð²Ñ‹Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ',
+			'settings.regex' => 'Ð ÐµÐ³ÑƒÐ»ÑÑ€Ð½Ð¾Ðµ Ð²Ñ‹Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ',
+			'settings.downloads' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸',
+			'settings.downloadLocationDescription' => 'Ð’Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ Ð¼ÐµÑÑ‚Ð¾ Ð´Ð»Ñ Ñ…Ñ€Ð°Ð½ÐµÐ½Ð¸Ñ Ð·Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½Ð½Ð¾Ð³Ð¾ ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚Ð°',
+			'settings.downloadLocationDefault' => 'ÐŸÐ¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ (Ð¥Ñ€Ð°Ð½Ð¸Ð»Ð¸Ñ‰Ðµ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ)',
+			'settings.downloadLocationCustom' => 'Ð”Ñ€ÑƒÐ³Ð¾Ðµ Ñ€Ð°ÑÐ¿Ð¾Ð»Ð¾Ð¶ÐµÐ½Ð¸Ðµ',
+			'settings.selectFolder' => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ð¿Ð°Ð¿ÐºÑƒ',
+			'settings.resetToDefault' => 'Ð¡Ð±Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ',
+			'settings.currentPath' => ({required Object path}) => 'Ð¢ÐµÐºÑƒÑ‰Ð¸Ð¹: ${path}',
+			'settings.downloadLocationChanged' => 'ÐœÐµÑÑ‚Ð¾ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¾',
+			'settings.downloadLocationReset' => 'ÐœÐµÑÑ‚Ð¾ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ ÑÐ±Ñ€Ð¾ÑˆÐµÐ½Ð¾ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ',
+			'settings.downloadLocationInvalid' => 'Ð’Ñ‹Ð±Ñ€Ð°Ð½Ð½Ð°Ñ Ð¿Ð°Ð¿ÐºÐ° Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð° Ð´Ð»Ñ Ð·Ð°Ð¿Ð¸ÑÐ¸',
+			'settings.downloadLocationPickerUnavailable' => 'Ð’Ñ‹Ð±Ð¾Ñ€ Ð¿Ð°Ð¿ÐºÐ¸ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½ Ð½Ð° ÑÑ‚Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ',
+			'settings.downloadOnWifiOnly' => 'Ð—Ð°Ð³Ñ€ÑƒÐ¶Ð°Ñ‚ÑŒ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð¿Ð¾ Wi-Fi',
+			'settings.downloadOnWifiOnlyDescription' => 'Ð—Ð°Ð¿Ñ€ÐµÑ‚Ð¸Ñ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ Ð¿Ð¾ Ð¼Ð¾Ð±Ð¸Ð»ÑŒÐ½Ñ‹Ð¼ Ð´Ð°Ð½Ð½Ñ‹Ð¼',
+			'settings.autoRemoveWatchedDownloads' => 'ÐÐ²Ñ‚Ð¾ÑƒÐ´Ð°Ð»ÐµÐ½Ð¸Ðµ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ… Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¾Ðº',
+			'settings.autoRemoveWatchedDownloadsDescription' => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ ÑƒÐ´Ð°Ð»ÑÑ‚ÑŒ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸',
+			'settings.cellularDownloadBlocked' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ñ‡ÐµÑ€ÐµÐ· Ð¼Ð¾Ð±Ð¸Ð»ÑŒÐ½ÑƒÑŽ ÑÐµÑ‚ÑŒ Ð·Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ð½Ñ‹. Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐ¹Ñ‚Ðµ Wi-Fi Ð¸Ð»Ð¸ Ð¸Ð·Ð¼ÐµÐ½Ð¸Ñ‚Ðµ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÑƒ.',
+			'settings.maxVolume' => 'ÐœÐ°ÐºÑÐ¸Ð¼Ð°Ð»ÑŒÐ½Ð°Ñ Ð³Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚ÑŒ',
+			'settings.maxVolumeDescription' => 'Ð Ð°Ð·Ñ€ÐµÑˆÐ¸Ñ‚ÑŒ ÑƒÑÐ¸Ð»ÐµÐ½Ð¸Ðµ Ð³Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚Ð¸ Ð²Ñ‹ÑˆÐµ 100% Ð´Ð»Ñ Ñ‚Ð¸Ñ…Ð¸Ñ… Ð¼ÐµÐ´Ð¸Ð°',
 			'settings.maxVolumePercent' => ({required Object percent}) => '${percent}%',
 			'settings.discordRichPresence' => 'Discord Rich Presence',
-			'settings.discordRichPresenceDescription' => 'Показывать, что вы смотрите, в Discord',
-			'settings.services' => 'Сервисы',
-			'settings.servicesDescription' => 'Подключите Trakt, MyAnimeList, Seerr и другие',
-			'settings.manageLibrariesDescription' => 'Изменять порядок и скрывать библиотеки',
-			'settings.companionRemoteServer' => 'Сервер удалённого управления',
-			'settings.companionRemoteServerDescription' => 'Разрешить мобильным устройствам в сети управлять этим приложением',
-			'settings.companionRemoteServerStartFailed' => 'Не удалось запустить сервер удалённого управления',
-			'settings.companionRemoteServerStopFailed' => 'Не удалось остановить сервер удалённого управления',
-			'settings.autoPip' => 'Автоматический режим «картинка в картинке»',
-			'settings.autoPipDescription' => 'Автоматически включать режим «картинка в картинке» при выходе из приложения во время воспроизведения',
-			'settings.matchContentFrameRate' => 'Соответствие частоты кадров контента',
-			'settings.matchContentFrameRateDescription' => 'Подстраивать частоту обновления экрана под видео',
-			'settings.matchContentResolution' => 'Подстраивать под разрешение контента',
-			'settings.matchContentResolutionDescription' => 'Переключает экран на исходное разрешение видео, чтобы масштабированием занимался телевизор. Во время воспроизведения меню и субтитры тоже масштабируются',
-			'settings.matchRefreshRate' => 'Соответствие частоты обновления',
-			'settings.matchRefreshRateDescription' => 'Подстраивать частоту обновления в полноэкранном режиме',
-			'settings.matchDynamicRange' => 'Соответствие динамического диапазона',
-			'settings.matchDynamicRangeDescription' => 'Включать HDR для HDR-контента, затем возвращаться к SDR',
-			'settings.displaySwitchDelay' => 'Задержка переключения дисплея',
-			'settings.tunneledPlayback' => 'Туннельное воспроизведение',
-			'settings.tunneledPlaybackDescription' => 'Использовать видеотуннелирование. Отключите, если при воспроизведении HDR отображается чёрный экран или движение прерывается.',
-			'settings.audioPassthrough' => 'Сквозной вывод аудио',
-			'settings.audioPassthroughDescription' => 'Передавать звук Dolby/DTS на ресивер или телевизор без перекодирования, сохраняя объёмный звук. Отключите, если нет звука.',
-			'settings.audioPassthroughDescriptionApple' => 'Использовать встроенный декодер Dolby от Apple для Dolby Digital Plus, включая Atmos. DTS и TrueHD по-прежнему воспроизводятся как многоканальный PCM. Отключите, если звук отсутствует.',
-			'settings.audioPassthroughDescriptionAppleSpatial' => 'Использовать встроенный декодер Dolby от Apple для Dolby Digital Plus, включая Atmos. В iOS, iPadOS и tvOS 26 и новее TrueHD Atmos и DTS:X воспроизводятся как пространственное аудио. Остальные дорожки DTS и TrueHD воспроизводятся как многоканальный PCM. Отключите, если звук отсутствует.',
-			'settings.audioPassthroughOverriddenByNormalization' => 'Отключено при включённой нормализации громкости',
-			'settings.audioChannelLimit' => 'Аудиоканалы',
-			'settings.audioChannelLimitDescription' => 'Сводить декодированный звук к меньшему числу каналов для колонок, наушников или HDMI-систем, которые воспроизводят не все каналы',
-			'settings.audioChannelLimitOriginal' => 'Исходные',
-			'settings.audioChannelLimitOriginalDescription' => 'Воспроизводить все каналы дорожки',
-			'settings.audioChannelLimitSurround51' => 'До 5.1',
-			'settings.audioChannelLimitSurround51Description' => 'Сводить 7.1 в 5.1 для телевизоров и ресиверов, принимающих только 5.1 PCM. На сквозной вывод не влияет.',
-			'settings.audioChannelLimitStereo' => 'Стерео',
-			'settings.audioChannelLimitStereoDescription' => 'Сводить в два канала для стереоколонок или наушников. Отключает сквозной вывод.',
-			'settings.downmixCenterBoost' => 'Усиление центрального канала',
-			'settings.downmixCenterBoostValue' => ({required Object db}) => '${db} дБ',
-			'settings.downmixCenterBoostLabel' => 'Усиление (дБ)',
-			'settings.downmixCenterBoostShort' => 'дБ',
-			'settings.audioDownmixNormalize' => 'Нормализация громкости при микшировании',
-			'settings.audioDownmixNormalizeDescription' => 'Снижает уровень микса во избежание клиппинга. Отключите, чтобы сохранить исходную громкость (возможны искажения в громких сценах).',
-			'settings.dvConversionMode' => 'Преобразование Dolby Vision',
-			'settings.dvConversionModeDescription' => 'Выберите, как обрабатывать файлы Dolby Vision Profile 7.',
-			'settings.dvConversionAuto' => 'Авто',
-			'settings.dvConversionNative' => 'Нативно / отключено',
-			'settings.dvConversionDv81' => 'P7 → P8.1',
-			'settings.dvConversionHevcStrip' => 'P7 → HEVC',
-			'settings.dvConversionAutoDescription' => 'Использовать определение возможностей устройства и обычное резервное поведение',
-			'settings.dvConversionNativeDescription' => 'Принудительно использовать нативный DV7 и не повторять DV-конвертацию',
-			'settings.dvConversionDv81Description' => 'Принудительно выполнять inline-конвертацию RPU в Dolby Vision профиль 8.1',
-			'settings.dvConversionHevcStripDescription' => 'Удалять слои Dolby Vision RPU/EL и передавать обычный HEVC',
-			'settings.disableDolbyVision' => 'Отключить Dolby Vision',
-			'settings.disableDolbyVisionDescription' => 'Воспроизводить слой HDR10 или HLG из файла вместо Dolby Vision, если он есть',
-			'settings.hdrSdrConversion' => 'Преобразование HDR в SDR',
-			'settings.hdrSdrConversionDescription' => 'Выберите, что преобразует HDR-видео, если дисплей не поддерживает HDR.',
-			'settings.hdrSdrConversionAuto' => 'Авто',
-			'settings.hdrSdrConversionAutoDescription' => 'Устройство на Android 9 и новее, проигрыватель на более старых версиях',
-			'settings.hdrSdrConversionDevice' => 'Устройство',
-			'settings.hdrSdrConversionDeviceDescription' => 'Преобразует видеооборудование устройства. Быстрее всего, но цвета зависят от устройства',
-			'settings.hdrSdrConversionPlayer' => 'Проигрыватель',
-			'settings.hdrSdrConversionPlayerDescription' => 'Преобразует проигрыватель. Одинаковые цвета, но 4K может подтормаживать на слабых ТВ-приставках',
-			'settings.deinterlace' => 'Деинтерлейсинг',
-			'settings.deinterlaceDescription' => 'Устранять гребёнку на чересстрочном видео (только в плеере mpv)',
-			'settings.deinterlaceOff' => 'Выкл.',
-			'settings.deinterlaceOffDescription' => 'Показывать чересстрочное видео как есть после декодирования',
-			'settings.deinterlaceVideo' => 'Видео',
-			'settings.deinterlaceVideoDescription' => 'Превращать каждое поле в полный кадр. Для видео, снятого для ТВ: спорт, новости, концерты',
-			'settings.deinterlaceFilm' => 'Фильм',
-			'settings.deinterlaceFilmDescription' => 'Восстанавливать исходные кадры фильмов и анимации, преобразованных телесином в 29,97 кадр/с (часто встречается на DVD формата NTSC). Видео, снятое для ТВ, будет дёргаться. В прямом эфире используется режим «Видео»',
-			'settings.requireProfileSelectionOnOpen' => 'Запрашивать профиль при запуске',
-			'settings.requireProfileSelectionOnOpenDescription' => 'Показывать выбор профиля при каждом открытии приложения',
-			'settings.forceTvMode' => 'Принудительный режим ТВ',
-			'settings.forceTvModeDescription' => 'Принудительно включить ТВ-интерфейс. Для устройств без автоопределения. Требуется перезапуск.',
-			'settings.startInFullscreen' => 'Запускать в полноэкранном режиме',
-			'settings.startInFullscreenDescription' => 'Открывать Plezy в полноэкранном режиме при запуске',
-			'settings.exitFullscreenOnPlayerClose' => 'Выходить из полноэкранного режима при закрытии плеера',
-			'settings.exitFullscreenOnPlayerCloseDescription' => 'Автоматически выходить из полноэкранного режима при закрытии видеоплеера',
-			'settings.autoHidePerformanceOverlay' => 'Автоскрытие оверлея производительности',
-			'settings.autoHidePerformanceOverlayDescription' => 'Скрывать оверлей производительности вместе с элементами управления воспроизведением',
-			'settings.showNavBarLabels' => 'Показывать подписи панели навигации',
-			'settings.showNavBarLabelsDescription' => 'Отображать текстовые подписи под иконками панели навигации',
-			'settings.startupSection' => 'Начальный раздел',
-			'settings.showExploreTab' => 'Показывать вкладку «Обзор»',
-			'settings.showExploreTabDescription' => 'Показывать вкладку «Обзор» с контентом из Plex Discover и подключённых трекеров',
-			'settings.liveTvDefaultFavorites' => 'Избранные каналы по умолчанию',
-			'settings.liveTvDefaultFavoritesDescription' => 'Показывать только избранные каналы при открытии ТВ',
-			'settings.general' => 'Основные',
-			'settings.generalDescription' => 'Язык, запуск и поведение окна',
-			'settings.languageAndRegion' => 'Язык и регион',
-			'settings.startup' => 'Запуск',
-			'settings.display' => 'Экран',
-			'settings.libraryAndCards' => 'Библиотека и карточки',
-			'settings.homeScreen' => 'Главный экран',
-			'settings.navigation' => 'Навигация',
-			'settings.window' => 'Окно',
-			'settings.liveTv' => 'Прямой эфир',
-			'settings.player' => 'Плеер',
-			'settings.videoAndDisplay' => 'Видео и экран',
-			'settings.audio' => 'Аудио',
-			'settings.quality' => 'Качество',
-			'settings.subtitles' => 'Субтитры',
-			'settings.seekAndTiming' => 'Перемотка и время',
-			'settings.behavior' => 'Поведение',
-			'settings.gestures' => 'Жесты',
-			'settings.gestureBrightnessSwipe' => 'Свайп для яркости',
-			'settings.gestureBrightnessSwipeDescription' => 'Проведите вверх или вниз по левому краю, чтобы изменить яркость',
-			'settings.gestureVolumeSwipe' => 'Свайп для громкости',
-			'settings.gestureVolumeSwipeDescription' => 'Проведите вверх или вниз по правому краю, чтобы изменить громкость',
-			'settings.gesturePinchToZoom' => 'Щипок для масштабирования',
-			'settings.gesturePinchToZoomDescription' => 'Сведите или разведите пальцы на видео, чтобы изменить масштаб',
-			'settings.rememberBrightnessLevel' => 'Запоминать уровень яркости',
-			'settings.rememberBrightnessLevelDescription' => 'Начинать воспроизведение с яркостью, установленной последним свайпом',
-			'settings.controls' => 'Элементы управления',
-			'settings.rememberPlayerChanges' => 'Запоминать изменения плеера',
-			'settings.rememberPlayerChangesDescription' => 'Где сохраняется и откуда повторно применяется изменение, сделанное во время воспроизведения',
-			'settings.scopePlaybackSpeed' => 'Скорость воспроизведения',
-			'settings.scopeShaderPreset' => 'Предустановка шейдера',
-			'settings.scopeAspectRatio' => 'Соотношение сторон',
-			'settings.scopeZoom' => 'Масштаб',
-			'settings.scopeSyncOffsets' => 'Синхронизация аудио и субтитров',
-			'settings.playerScopeOff' => 'Не сохранять',
-			'settings.playerScopeGlobal' => 'Везде',
-			'settings.playerScopeLibrary' => 'Для библиотеки',
-			'settings.playerScopeTitle' => 'Для сериала или фильма',
-			'settings.exportDialogTitle' => 'Экспорт настроек Plezy',
-			'themeEditor.builtIn' => 'Встроенные',
-			'themeEditor.presets' => 'Готовые',
-			'themeEditor.custom' => 'Своя',
-			'themeEditor.customEmpty' => 'Ещё не создана',
-			'themeEditor.editCustom' => 'Изменить свою тему',
-			'themeEditor.editCustomDescription' => 'Выберите каждый цвет сами',
-			'themeEditor.locked' => 'Доступно с набором тем и значков',
-			'themeEditor.savedLocked' => 'Сохранено — станет доступно с набором тем и значков',
-			'themeEditor.title' => 'Своя тема',
-			'themeEditor.startFrom' => 'Взять за основу',
-			'themeEditor.startFromDescription' => 'Скопировать все цвета из другой темы',
-			'themeEditor.colors' => 'Цвета',
-			'themeEditor.preview' => 'Предпросмотр',
-			'themeEditor.slots.bg' => 'Фон',
-			'themeEditor.slots.surface' => 'Поверхность',
-			'themeEditor.slots.outline' => 'Обводка',
-			'themeEditor.slots.text' => 'Текст',
-			'themeEditor.slots.textMuted' => 'Второстепенный текст',
+			'settings.discordRichPresenceDescription' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ, Ñ‡Ñ‚Ð¾ Ð²Ñ‹ ÑÐ¼Ð¾Ñ‚Ñ€Ð¸Ñ‚Ðµ, Ð² Discord',
+			'settings.services' => 'Ð¡ÐµÑ€Ð²Ð¸ÑÑ‹',
+			'settings.servicesDescription' => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ Trakt, MyAnimeList, Seerr Ð¸ Ð´Ñ€ÑƒÐ³Ð¸Ðµ',
+			'settings.manageLibrariesDescription' => 'Ð˜Ð·Ð¼ÐµÐ½ÑÑ‚ÑŒ Ð¿Ð¾Ñ€ÑÐ´Ð¾Ðº Ð¸ ÑÐºÑ€Ñ‹Ð²Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸',
+			'settings.companionRemoteServer' => 'Ð¡ÐµÑ€Ð²ÐµÑ€ ÑƒÐ´Ð°Ð»Ñ‘Ð½Ð½Ð¾Ð³Ð¾ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ',
+			'settings.companionRemoteServerDescription' => 'Ð Ð°Ð·Ñ€ÐµÑˆÐ¸Ñ‚ÑŒ Ð¼Ð¾Ð±Ð¸Ð»ÑŒÐ½Ñ‹Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°Ð¼ Ð² ÑÐµÑ‚Ð¸ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÑÑ‚ÑŒ ÑÑ‚Ð¸Ð¼ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸ÐµÐ¼',
+			'settings.companionRemoteServerStartFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ ÑÐµÑ€Ð²ÐµÑ€ ÑƒÐ´Ð°Ð»Ñ‘Ð½Ð½Ð¾Ð³Ð¾ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ',
+			'settings.companionRemoteServerStopFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ ÑÐµÑ€Ð²ÐµÑ€ ÑƒÐ´Ð°Ð»Ñ‘Ð½Ð½Ð¾Ð³Ð¾ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ',
+			'settings.autoPip' => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸Ð¹ Ñ€ÐµÐ¶Ð¸Ð¼ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ° Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ»',
+			'settings.autoPipDescription' => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ Ð²ÐºÐ»ÑŽÑ‡Ð°Ñ‚ÑŒ Ñ€ÐµÐ¶Ð¸Ð¼ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ° Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ» Ð¿Ñ€Ð¸ Ð²Ñ‹Ñ…Ð¾Ð´Ðµ Ð¸Ð· Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ Ð²Ð¾ Ð²Ñ€ÐµÐ¼Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ',
+			'settings.matchContentFrameRate' => 'Ð¡Ð¾Ð¾Ñ‚Ð²ÐµÑ‚ÑÑ‚Ð²Ð¸Ðµ Ñ‡Ð°ÑÑ‚Ð¾Ñ‚Ñ‹ ÐºÐ°Ð´Ñ€Ð¾Ð² ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚Ð°',
+			'settings.matchContentFrameRateDescription' => 'ÐŸÐ¾Ð´ÑÑ‚Ñ€Ð°Ð¸Ð²Ð°Ñ‚ÑŒ Ñ‡Ð°ÑÑ‚Ð¾Ñ‚Ñƒ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ñ ÑÐºÑ€Ð°Ð½Ð° Ð¿Ð¾Ð´ Ð²Ð¸Ð´ÐµÐ¾',
+			'settings.matchContentResolution' => 'ÐŸÐ¾Ð´ÑÑ‚Ñ€Ð°Ð¸Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾Ð´ Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ðµ ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚Ð°',
+			'settings.matchContentResolutionDescription' => 'ÐŸÐµÑ€ÐµÐºÐ»ÑŽÑ‡Ð°ÐµÑ‚ ÑÐºÑ€Ð°Ð½ Ð½Ð° Ð¸ÑÑ…Ð¾Ð´Ð½Ð¾Ðµ Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ðµ Ð²Ð¸Ð´ÐµÐ¾, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¼Ð°ÑÑˆÑ‚Ð°Ð±Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸ÐµÐ¼ Ð·Ð°Ð½Ð¸Ð¼Ð°Ð»ÑÑ Ñ‚ÐµÐ»ÐµÐ²Ð¸Ð·Ð¾Ñ€. Ð’Ð¾ Ð²Ñ€ÐµÐ¼Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ Ð¼ÐµÐ½ÑŽ Ð¸ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ñ‚Ð¾Ð¶Ðµ Ð¼Ð°ÑÑˆÑ‚Ð°Ð±Ð¸Ñ€ÑƒÑŽÑ‚ÑÑ',
+			'settings.matchRefreshRate' => 'Ð¡Ð¾Ð¾Ñ‚Ð²ÐµÑ‚ÑÑ‚Ð²Ð¸Ðµ Ñ‡Ð°ÑÑ‚Ð¾Ñ‚Ñ‹ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ñ',
+			'settings.matchRefreshRateDescription' => 'ÐŸÐ¾Ð´ÑÑ‚Ñ€Ð°Ð¸Ð²Ð°Ñ‚ÑŒ Ñ‡Ð°ÑÑ‚Ð¾Ñ‚Ñƒ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ñ Ð² Ð¿Ð¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ð¾Ð¼ Ñ€ÐµÐ¶Ð¸Ð¼Ðµ',
+			'settings.matchDynamicRange' => 'Ð¡Ð¾Ð¾Ñ‚Ð²ÐµÑ‚ÑÑ‚Ð²Ð¸Ðµ Ð´Ð¸Ð½Ð°Ð¼Ð¸Ñ‡ÐµÑÐºÐ¾Ð³Ð¾ Ð´Ð¸Ð°Ð¿Ð°Ð·Ð¾Ð½Ð°',
+			'settings.matchDynamicRangeDescription' => 'Ð’ÐºÐ»ÑŽÑ‡Ð°Ñ‚ÑŒ HDR Ð´Ð»Ñ HDR-ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚Ð°, Ð·Ð°Ñ‚ÐµÐ¼ Ð²Ð¾Ð·Ð²Ñ€Ð°Ñ‰Ð°Ñ‚ÑŒÑÑ Ðº SDR',
+			'settings.displaySwitchDelay' => 'Ð—Ð°Ð´ÐµÑ€Ð¶ÐºÐ° Ð¿ÐµÑ€ÐµÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ Ð´Ð¸ÑÐ¿Ð»ÐµÑ',
+			'settings.tunneledPlayback' => 'Ð¢ÑƒÐ½Ð½ÐµÐ»ÑŒÐ½Ð¾Ðµ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ',
+			'settings.tunneledPlaybackDescription' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð²Ð¸Ð´ÐµÐ¾Ñ‚ÑƒÐ½Ð½ÐµÐ»Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ. ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ, ÐµÑÐ»Ð¸ Ð¿Ñ€Ð¸ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ð¸ HDR Ð¾Ñ‚Ð¾Ð±Ñ€Ð°Ð¶Ð°ÐµÑ‚ÑÑ Ñ‡Ñ‘Ñ€Ð½Ñ‹Ð¹ ÑÐºÑ€Ð°Ð½ Ð¸Ð»Ð¸ Ð´Ð²Ð¸Ð¶ÐµÐ½Ð¸Ðµ Ð¿Ñ€ÐµÑ€Ñ‹Ð²Ð°ÐµÑ‚ÑÑ.',
+			'settings.audioPassthrough' => 'Ð¡ÐºÐ²Ð¾Ð·Ð½Ð¾Ð¹ Ð²Ñ‹Ð²Ð¾Ð´ Ð°ÑƒÐ´Ð¸Ð¾',
+			'settings.audioPassthroughDescription' => 'ÐŸÐµÑ€ÐµÐ´Ð°Ð²Ð°Ñ‚ÑŒ Ð·Ð²ÑƒÐº Dolby/DTS Ð½Ð° Ñ€ÐµÑÐ¸Ð²ÐµÑ€ Ð¸Ð»Ð¸ Ñ‚ÐµÐ»ÐµÐ²Ð¸Ð·Ð¾Ñ€ Ð±ÐµÐ· Ð¿ÐµÑ€ÐµÐºÐ¾Ð´Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ñ, ÑÐ¾Ñ…Ñ€Ð°Ð½ÑÑ Ð¾Ð±ÑŠÑ‘Ð¼Ð½Ñ‹Ð¹ Ð·Ð²ÑƒÐº. ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ, ÐµÑÐ»Ð¸ Ð½ÐµÑ‚ Ð·Ð²ÑƒÐºÐ°.',
+			'settings.audioPassthroughDescriptionApple' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð²ÑÑ‚Ñ€Ð¾ÐµÐ½Ð½Ñ‹Ð¹ Ð´ÐµÐºÐ¾Ð´ÐµÑ€ Dolby Ð¾Ñ‚ Apple Ð´Ð»Ñ Dolby Digital Plus, Ð²ÐºÐ»ÑŽÑ‡Ð°Ñ Atmos. DTS Ð¸ TrueHD Ð¿Ð¾-Ð¿Ñ€ÐµÐ¶Ð½ÐµÐ¼Ñƒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´ÑÑ‚ÑÑ ÐºÐ°Ðº Ð¼Ð½Ð¾Ð³Ð¾ÐºÐ°Ð½Ð°Ð»ÑŒÐ½Ñ‹Ð¹ PCM. ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ, ÐµÑÐ»Ð¸ Ð·Ð²ÑƒÐº Ð¾Ñ‚ÑÑƒÑ‚ÑÑ‚Ð²ÑƒÐµÑ‚.',
+			'settings.audioPassthroughDescriptionAppleSpatial' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð²ÑÑ‚Ñ€Ð¾ÐµÐ½Ð½Ñ‹Ð¹ Ð´ÐµÐºÐ¾Ð´ÐµÑ€ Dolby Ð¾Ñ‚ Apple Ð´Ð»Ñ Dolby Digital Plus, Ð²ÐºÐ»ÑŽÑ‡Ð°Ñ Atmos. Ð’ iOS, iPadOS Ð¸ tvOS 26 Ð¸ Ð½Ð¾Ð²ÐµÐµ TrueHD Atmos Ð¸ DTS:X Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´ÑÑ‚ÑÑ ÐºÐ°Ðº Ð¿Ñ€Ð¾ÑÑ‚Ñ€Ð°Ð½ÑÑ‚Ð²ÐµÐ½Ð½Ð¾Ðµ Ð°ÑƒÐ´Ð¸Ð¾. ÐžÑÑ‚Ð°Ð»ÑŒÐ½Ñ‹Ðµ Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ¸ DTS Ð¸ TrueHD Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´ÑÑ‚ÑÑ ÐºÐ°Ðº Ð¼Ð½Ð¾Ð³Ð¾ÐºÐ°Ð½Ð°Ð»ÑŒÐ½Ñ‹Ð¹ PCM. ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ, ÐµÑÐ»Ð¸ Ð·Ð²ÑƒÐº Ð¾Ñ‚ÑÑƒÑ‚ÑÑ‚Ð²ÑƒÐµÑ‚.',
+			'settings.audioPassthroughOverriddenByNormalization' => 'ÐžÑ‚ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾ Ð¿Ñ€Ð¸ Ð²ÐºÐ»ÑŽÑ‡Ñ‘Ð½Ð½Ð¾Ð¹ Ð½Ð¾Ñ€Ð¼Ð°Ð»Ð¸Ð·Ð°Ñ†Ð¸Ð¸ Ð³Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚Ð¸',
+			'settings.audioChannelLimit' => 'ÐÑƒÐ´Ð¸Ð¾ÐºÐ°Ð½Ð°Ð»Ñ‹',
+			'settings.audioChannelLimitDescription' => 'Ð¡Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ Ð´ÐµÐºÐ¾Ð´Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð½Ñ‹Ð¹ Ð·Ð²ÑƒÐº Ðº Ð¼ÐµÐ½ÑŒÑˆÐµÐ¼Ñƒ Ñ‡Ð¸ÑÐ»Ñƒ ÐºÐ°Ð½Ð°Ð»Ð¾Ð² Ð´Ð»Ñ ÐºÐ¾Ð»Ð¾Ð½Ð¾Ðº, Ð½Ð°ÑƒÑˆÐ½Ð¸ÐºÐ¾Ð² Ð¸Ð»Ð¸ HDMI-ÑÐ¸ÑÑ‚ÐµÐ¼, ÐºÐ¾Ñ‚Ð¾Ñ€Ñ‹Ðµ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´ÑÑ‚ Ð½Ðµ Ð²ÑÐµ ÐºÐ°Ð½Ð°Ð»Ñ‹',
+			'settings.audioChannelLimitOriginal' => 'Ð˜ÑÑ…Ð¾Ð´Ð½Ñ‹Ðµ',
+			'settings.audioChannelLimitOriginalDescription' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ Ð²ÑÐµ ÐºÐ°Ð½Ð°Ð»Ñ‹ Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ¸',
+			'settings.audioChannelLimitSurround51' => 'Ð”Ð¾ 5.1',
+			'settings.audioChannelLimitSurround51Description' => 'Ð¡Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ 7.1 Ð² 5.1 Ð´Ð»Ñ Ñ‚ÐµÐ»ÐµÐ²Ð¸Ð·Ð¾Ñ€Ð¾Ð² Ð¸ Ñ€ÐµÑÐ¸Ð²ÐµÑ€Ð¾Ð², Ð¿Ñ€Ð¸Ð½Ð¸Ð¼Ð°ÑŽÑ‰Ð¸Ñ… Ñ‚Ð¾Ð»ÑŒÐºÐ¾ 5.1 PCM. ÐÐ° ÑÐºÐ²Ð¾Ð·Ð½Ð¾Ð¹ Ð²Ñ‹Ð²Ð¾Ð´ Ð½Ðµ Ð²Ð»Ð¸ÑÐµÑ‚.',
+			'settings.audioChannelLimitStereo' => 'Ð¡Ñ‚ÐµÑ€ÐµÐ¾',
+			'settings.audioChannelLimitStereoDescription' => 'Ð¡Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ Ð² Ð´Ð²Ð° ÐºÐ°Ð½Ð°Ð»Ð° Ð´Ð»Ñ ÑÑ‚ÐµÑ€ÐµÐ¾ÐºÐ¾Ð»Ð¾Ð½Ð¾Ðº Ð¸Ð»Ð¸ Ð½Ð°ÑƒÑˆÐ½Ð¸ÐºÐ¾Ð². ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð°ÐµÑ‚ ÑÐºÐ²Ð¾Ð·Ð½Ð¾Ð¹ Ð²Ñ‹Ð²Ð¾Ð´.',
+			'settings.downmixCenterBoost' => 'Ð£ÑÐ¸Ð»ÐµÐ½Ð¸Ðµ Ñ†ÐµÐ½Ñ‚Ñ€Ð°Ð»ÑŒÐ½Ð¾Ð³Ð¾ ÐºÐ°Ð½Ð°Ð»Ð°',
+			'settings.downmixCenterBoostValue' => ({required Object db}) => '${db} Ð´Ð‘',
+			'settings.downmixCenterBoostLabel' => 'Ð£ÑÐ¸Ð»ÐµÐ½Ð¸Ðµ (Ð´Ð‘)',
+			'settings.downmixCenterBoostShort' => 'Ð´Ð‘',
+			'settings.audioDownmixNormalize' => 'ÐÐ¾Ñ€Ð¼Ð°Ð»Ð¸Ð·Ð°Ñ†Ð¸Ñ Ð³Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚Ð¸ Ð¿Ñ€Ð¸ Ð¼Ð¸ÐºÑˆÐ¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ð¸',
+			'settings.audioDownmixNormalizeDescription' => 'Ð¡Ð½Ð¸Ð¶Ð°ÐµÑ‚ ÑƒÑ€Ð¾Ð²ÐµÐ½ÑŒ Ð¼Ð¸ÐºÑÐ° Ð²Ð¾ Ð¸Ð·Ð±ÐµÐ¶Ð°Ð½Ð¸Ðµ ÐºÐ»Ð¸Ð¿Ð¿Ð¸Ð½Ð³Ð°. ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ, Ñ‡Ñ‚Ð¾Ð±Ñ‹ ÑÐ¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ Ð¸ÑÑ…Ð¾Ð´Ð½ÑƒÑŽ Ð³Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚ÑŒ (Ð²Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ñ‹ Ð¸ÑÐºÐ°Ð¶ÐµÐ½Ð¸Ñ Ð² Ð³Ñ€Ð¾Ð¼ÐºÐ¸Ñ… ÑÑ†ÐµÐ½Ð°Ñ…).',
+			'settings.dvConversionMode' => 'ÐŸÑ€ÐµÐ¾Ð±Ñ€Ð°Ð·Ð¾Ð²Ð°Ð½Ð¸Ðµ Dolby Vision',
+			'settings.dvConversionModeDescription' => 'Ð’Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ, ÐºÐ°Ðº Ð¾Ð±Ñ€Ð°Ð±Ð°Ñ‚Ñ‹Ð²Ð°Ñ‚ÑŒ Ñ„Ð°Ð¹Ð»Ñ‹ Dolby Vision Profile 7.',
+			'settings.dvConversionAuto' => 'ÐÐ²Ñ‚Ð¾',
+			'settings.dvConversionNative' => 'ÐÐ°Ñ‚Ð¸Ð²Ð½Ð¾ / Ð¾Ñ‚ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾',
+			'settings.dvConversionDv81' => 'P7 â†’ P8.1',
+			'settings.dvConversionHevcStrip' => 'P7 â†’ HEVC',
+			'settings.dvConversionAutoDescription' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð¾Ð¿Ñ€ÐµÐ´ÐµÐ»ÐµÐ½Ð¸Ðµ Ð²Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾ÑÑ‚ÐµÐ¹ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð° Ð¸ Ð¾Ð±Ñ‹Ñ‡Ð½Ð¾Ðµ Ñ€ÐµÐ·ÐµÑ€Ð²Ð½Ð¾Ðµ Ð¿Ð¾Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ',
+			'settings.dvConversionNativeDescription' => 'ÐŸÑ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð½Ð°Ñ‚Ð¸Ð²Ð½Ñ‹Ð¹ DV7 Ð¸ Ð½Ðµ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€ÑÑ‚ÑŒ DV-ÐºÐ¾Ð½Ð²ÐµÑ€Ñ‚Ð°Ñ†Ð¸ÑŽ',
+			'settings.dvConversionDv81Description' => 'ÐŸÑ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ Ð²Ñ‹Ð¿Ð¾Ð»Ð½ÑÑ‚ÑŒ inline-ÐºÐ¾Ð½Ð²ÐµÑ€Ñ‚Ð°Ñ†Ð¸ÑŽ RPU Ð² Dolby Vision Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ 8.1',
+			'settings.dvConversionHevcStripDescription' => 'Ð£Ð´Ð°Ð»ÑÑ‚ÑŒ ÑÐ»Ð¾Ð¸ Dolby Vision RPU/EL Ð¸ Ð¿ÐµÑ€ÐµÐ´Ð°Ð²Ð°Ñ‚ÑŒ Ð¾Ð±Ñ‹Ñ‡Ð½Ñ‹Ð¹ HEVC',
+			'settings.disableDolbyVision' => 'ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Dolby Vision',
+			'settings.disableDolbyVisionDescription' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ ÑÐ»Ð¾Ð¹ HDR10 Ð¸Ð»Ð¸ HLG Ð¸Ð· Ñ„Ð°Ð¹Ð»Ð° Ð²Ð¼ÐµÑÑ‚Ð¾ Dolby Vision, ÐµÑÐ»Ð¸ Ð¾Ð½ ÐµÑÑ‚ÑŒ',
+			'settings.hdrSdrConversion' => 'ÐŸÑ€ÐµÐ¾Ð±Ñ€Ð°Ð·Ð¾Ð²Ð°Ð½Ð¸Ðµ HDR Ð² SDR',
+			'settings.hdrSdrConversionDescription' => 'Ð’Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ, Ñ‡Ñ‚Ð¾ Ð¿Ñ€ÐµÐ¾Ð±Ñ€Ð°Ð·ÑƒÐµÑ‚ HDR-Ð²Ð¸Ð´ÐµÐ¾, ÐµÑÐ»Ð¸ Ð´Ð¸ÑÐ¿Ð»ÐµÐ¹ Ð½Ðµ Ð¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÑ‚ HDR.',
+			'settings.hdrSdrConversionAuto' => 'ÐÐ²Ñ‚Ð¾',
+			'settings.hdrSdrConversionAutoDescription' => 'Ð£ÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð¾ Ð½Ð° Android 9 Ð¸ Ð½Ð¾Ð²ÐµÐµ, Ð¿Ñ€Ð¾Ð¸Ð³Ñ€Ñ‹Ð²Ð°Ñ‚ÐµÐ»ÑŒ Ð½Ð° Ð±Ð¾Ð»ÐµÐµ ÑÑ‚Ð°Ñ€Ñ‹Ñ… Ð²ÐµÑ€ÑÐ¸ÑÑ…',
+			'settings.hdrSdrConversionDevice' => 'Ð£ÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð¾',
+			'settings.hdrSdrConversionDeviceDescription' => 'ÐŸÑ€ÐµÐ¾Ð±Ñ€Ð°Ð·ÑƒÐµÑ‚ Ð²Ð¸Ð´ÐµÐ¾Ð¾Ð±Ð¾Ñ€ÑƒÐ´Ð¾Ð²Ð°Ð½Ð¸Ðµ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°. Ð‘Ñ‹ÑÑ‚Ñ€ÐµÐµ Ð²ÑÐµÐ³Ð¾, Ð½Ð¾ Ñ†Ð²ÐµÑ‚Ð° Ð·Ð°Ð²Ð¸ÑÑÑ‚ Ð¾Ñ‚ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°',
+			'settings.hdrSdrConversionPlayer' => 'ÐŸÑ€Ð¾Ð¸Ð³Ñ€Ñ‹Ð²Ð°Ñ‚ÐµÐ»ÑŒ',
+			'settings.hdrSdrConversionPlayerDescription' => 'ÐŸÑ€ÐµÐ¾Ð±Ñ€Ð°Ð·ÑƒÐµÑ‚ Ð¿Ñ€Ð¾Ð¸Ð³Ñ€Ñ‹Ð²Ð°Ñ‚ÐµÐ»ÑŒ. ÐžÐ´Ð¸Ð½Ð°ÐºÐ¾Ð²Ñ‹Ðµ Ñ†Ð²ÐµÑ‚Ð°, Ð½Ð¾ 4K Ð¼Ð¾Ð¶ÐµÑ‚ Ð¿Ð¾Ð´Ñ‚Ð¾Ñ€Ð¼Ð°Ð¶Ð¸Ð²Ð°Ñ‚ÑŒ Ð½Ð° ÑÐ»Ð°Ð±Ñ‹Ñ… Ð¢Ð’-Ð¿Ñ€Ð¸ÑÑ‚Ð°Ð²ÐºÐ°Ñ…',
+			'settings.deinterlace' => 'Ð”ÐµÐ¸Ð½Ñ‚ÐµÑ€Ð»ÐµÐ¹ÑÐ¸Ð½Ð³',
+			'settings.deinterlaceDescription' => 'Ð£ÑÑ‚Ñ€Ð°Ð½ÑÑ‚ÑŒ Ð³Ñ€ÐµÐ±Ñ‘Ð½ÐºÑƒ Ð½Ð° Ñ‡ÐµÑ€ÐµÑÑÑ‚Ñ€Ð¾Ñ‡Ð½Ð¾Ð¼ Ð²Ð¸Ð´ÐµÐ¾ (Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð² Ð¿Ð»ÐµÐµÑ€Ðµ mpv)',
+			'settings.deinterlaceOff' => 'Ð’Ñ‹ÐºÐ».',
+			'settings.deinterlaceOffDescription' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ñ‡ÐµÑ€ÐµÑÑÑ‚Ñ€Ð¾Ñ‡Ð½Ð¾Ðµ Ð²Ð¸Ð´ÐµÐ¾ ÐºÐ°Ðº ÐµÑÑ‚ÑŒ Ð¿Ð¾ÑÐ»Ðµ Ð´ÐµÐºÐ¾Ð´Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ñ',
+			'settings.deinterlaceVideo' => 'Ð’Ð¸Ð´ÐµÐ¾',
+			'settings.deinterlaceVideoDescription' => 'ÐŸÑ€ÐµÐ²Ñ€Ð°Ñ‰Ð°Ñ‚ÑŒ ÐºÐ°Ð¶Ð´Ð¾Ðµ Ð¿Ð¾Ð»Ðµ Ð² Ð¿Ð¾Ð»Ð½Ñ‹Ð¹ ÐºÐ°Ð´Ñ€. Ð”Ð»Ñ Ð²Ð¸Ð´ÐµÐ¾, ÑÐ½ÑÑ‚Ð¾Ð³Ð¾ Ð´Ð»Ñ Ð¢Ð’: ÑÐ¿Ð¾Ñ€Ñ‚, Ð½Ð¾Ð²Ð¾ÑÑ‚Ð¸, ÐºÐ¾Ð½Ñ†ÐµÑ€Ñ‚Ñ‹',
+			'settings.deinterlaceFilm' => 'Ð¤Ð¸Ð»ÑŒÐ¼',
+			'settings.deinterlaceFilmDescription' => 'Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð°Ð²Ð»Ð¸Ð²Ð°Ñ‚ÑŒ Ð¸ÑÑ…Ð¾Ð´Ð½Ñ‹Ðµ ÐºÐ°Ð´Ñ€Ñ‹ Ñ„Ð¸Ð»ÑŒÐ¼Ð¾Ð² Ð¸ Ð°Ð½Ð¸Ð¼Ð°Ñ†Ð¸Ð¸, Ð¿Ñ€ÐµÐ¾Ð±Ñ€Ð°Ð·Ð¾Ð²Ð°Ð½Ð½Ñ‹Ñ… Ñ‚ÐµÐ»ÐµÑÐ¸Ð½Ð¾Ð¼ Ð² 29,97 ÐºÐ°Ð´Ñ€/Ñ (Ñ‡Ð°ÑÑ‚Ð¾ Ð²ÑÑ‚Ñ€ÐµÑ‡Ð°ÐµÑ‚ÑÑ Ð½Ð° DVD Ñ„Ð¾Ñ€Ð¼Ð°Ñ‚Ð° NTSC). Ð’Ð¸Ð´ÐµÐ¾, ÑÐ½ÑÑ‚Ð¾Ðµ Ð´Ð»Ñ Ð¢Ð’, Ð±ÑƒÐ´ÐµÑ‚ Ð´Ñ‘Ñ€Ð³Ð°Ñ‚ÑŒÑÑ. Ð’ Ð¿Ñ€ÑÐ¼Ð¾Ð¼ ÑÑ„Ð¸Ñ€Ðµ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐµÑ‚ÑÑ Ñ€ÐµÐ¶Ð¸Ð¼ Â«Ð’Ð¸Ð´ÐµÐ¾Â»',
+			'settings.requireProfileSelectionOnOpen' => 'Ð—Ð°Ð¿Ñ€Ð°ÑˆÐ¸Ð²Ð°Ñ‚ÑŒ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ Ð¿Ñ€Ð¸ Ð·Ð°Ð¿ÑƒÑÐºÐµ',
+			'settings.requireProfileSelectionOnOpenDescription' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð²Ñ‹Ð±Ð¾Ñ€ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ Ð¿Ñ€Ð¸ ÐºÐ°Ð¶Ð´Ð¾Ð¼ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚Ð¸Ð¸ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ',
+			'settings.forceTvMode' => 'ÐŸÑ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ð¹ Ñ€ÐµÐ¶Ð¸Ð¼ Ð¢Ð’',
+			'settings.forceTvModeDescription' => 'ÐŸÑ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ Ð²ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Ð¢Ð’-Ð¸Ð½Ñ‚ÐµÑ€Ñ„ÐµÐ¹Ñ. Ð”Ð»Ñ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð² Ð±ÐµÐ· Ð°Ð²Ñ‚Ð¾Ð¾Ð¿Ñ€ÐµÐ´ÐµÐ»ÐµÐ½Ð¸Ñ. Ð¢Ñ€ÐµÐ±ÑƒÐµÑ‚ÑÑ Ð¿ÐµÑ€ÐµÐ·Ð°Ð¿ÑƒÑÐº.',
+			'settings.startInFullscreen' => 'Ð—Ð°Ð¿ÑƒÑÐºÐ°Ñ‚ÑŒ Ð² Ð¿Ð¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ð¾Ð¼ Ñ€ÐµÐ¶Ð¸Ð¼Ðµ',
+			'settings.startInFullscreenDescription' => 'ÐžÑ‚ÐºÑ€Ñ‹Ð²Ð°Ñ‚ÑŒ Frenzy Ð² Ð¿Ð¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ð¾Ð¼ Ñ€ÐµÐ¶Ð¸Ð¼Ðµ Ð¿Ñ€Ð¸ Ð·Ð°Ð¿ÑƒÑÐºÐµ',
+			'settings.exitFullscreenOnPlayerClose' => 'Ð’Ñ‹Ñ…Ð¾Ð´Ð¸Ñ‚ÑŒ Ð¸Ð· Ð¿Ð¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ð¾Ð³Ð¾ Ñ€ÐµÐ¶Ð¸Ð¼Ð° Ð¿Ñ€Ð¸ Ð·Ð°ÐºÑ€Ñ‹Ñ‚Ð¸Ð¸ Ð¿Ð»ÐµÐµÑ€Ð°',
+			'settings.exitFullscreenOnPlayerCloseDescription' => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ Ð²Ñ‹Ñ…Ð¾Ð´Ð¸Ñ‚ÑŒ Ð¸Ð· Ð¿Ð¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ð¾Ð³Ð¾ Ñ€ÐµÐ¶Ð¸Ð¼Ð° Ð¿Ñ€Ð¸ Ð·Ð°ÐºÑ€Ñ‹Ñ‚Ð¸Ð¸ Ð²Ð¸Ð´ÐµÐ¾Ð¿Ð»ÐµÐµÑ€Ð°',
+			'settings.autoHidePerformanceOverlay' => 'ÐÐ²Ñ‚Ð¾ÑÐºÑ€Ñ‹Ñ‚Ð¸Ðµ Ð¾Ð²ÐµÑ€Ð»ÐµÑ Ð¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚Ð¸',
+			'settings.autoHidePerformanceOverlayDescription' => 'Ð¡ÐºÑ€Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¾Ð²ÐµÑ€Ð»ÐµÐ¹ Ð¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚Ð¸ Ð²Ð¼ÐµÑÑ‚Ðµ Ñ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð°Ð¼Ð¸ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸ÐµÐ¼',
+			'settings.showNavBarLabels' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾Ð´Ð¿Ð¸ÑÐ¸ Ð¿Ð°Ð½ÐµÐ»Ð¸ Ð½Ð°Ð²Ð¸Ð³Ð°Ñ†Ð¸Ð¸',
+			'settings.showNavBarLabelsDescription' => 'ÐžÑ‚Ð¾Ð±Ñ€Ð°Ð¶Ð°Ñ‚ÑŒ Ñ‚ÐµÐºÑÑ‚Ð¾Ð²Ñ‹Ðµ Ð¿Ð¾Ð´Ð¿Ð¸ÑÐ¸ Ð¿Ð¾Ð´ Ð¸ÐºÐ¾Ð½ÐºÐ°Ð¼Ð¸ Ð¿Ð°Ð½ÐµÐ»Ð¸ Ð½Ð°Ð²Ð¸Ð³Ð°Ñ†Ð¸Ð¸',
+			'settings.startupSection' => 'ÐÐ°Ñ‡Ð°Ð»ÑŒÐ½Ñ‹Ð¹ Ñ€Ð°Ð·Ð´ÐµÐ»',
+			'settings.showExploreTab' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð²ÐºÐ»Ð°Ð´ÐºÑƒ Â«ÐžÐ±Ð·Ð¾Ñ€Â»',
+			'settings.showExploreTabDescription' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð²ÐºÐ»Ð°Ð´ÐºÑƒ Â«ÐžÐ±Ð·Ð¾Ñ€Â» Ñ ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚Ð¾Ð¼ Ð¸Ð· Plex Discover Ð¸ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ñ‘Ð½Ð½Ñ‹Ñ… Ñ‚Ñ€ÐµÐºÐµÑ€Ð¾Ð²',
+			'settings.liveTvDefaultFavorites' => 'Ð˜Ð·Ð±Ñ€Ð°Ð½Ð½Ñ‹Ðµ ÐºÐ°Ð½Ð°Ð»Ñ‹ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ',
+			'settings.liveTvDefaultFavoritesDescription' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ñ‹Ðµ ÐºÐ°Ð½Ð°Ð»Ñ‹ Ð¿Ñ€Ð¸ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚Ð¸Ð¸ Ð¢Ð’',
+			'settings.general' => 'ÐžÑÐ½Ð¾Ð²Ð½Ñ‹Ðµ',
+			'settings.generalDescription' => 'Ð¯Ð·Ñ‹Ðº, Ð·Ð°Ð¿ÑƒÑÐº Ð¸ Ð¿Ð¾Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð¾ÐºÐ½Ð°',
+			'settings.languageAndRegion' => 'Ð¯Ð·Ñ‹Ðº Ð¸ Ñ€ÐµÐ³Ð¸Ð¾Ð½',
+			'settings.startup' => 'Ð—Ð°Ð¿ÑƒÑÐº',
+			'settings.display' => 'Ð­ÐºÑ€Ð°Ð½',
+			'settings.libraryAndCards' => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ° Ð¸ ÐºÐ°Ñ€Ñ‚Ð¾Ñ‡ÐºÐ¸',
+			'settings.homeScreen' => 'Ð“Ð»Ð°Ð²Ð½Ñ‹Ð¹ ÑÐºÑ€Ð°Ð½',
+			'settings.navigation' => 'ÐÐ°Ð²Ð¸Ð³Ð°Ñ†Ð¸Ñ',
+			'settings.window' => 'ÐžÐºÐ½Ð¾',
+			'settings.liveTv' => 'ÐŸÑ€ÑÐ¼Ð¾Ð¹ ÑÑ„Ð¸Ñ€',
+			'settings.player' => 'ÐŸÐ»ÐµÐµÑ€',
+			'settings.videoAndDisplay' => 'Ð’Ð¸Ð´ÐµÐ¾ Ð¸ ÑÐºÑ€Ð°Ð½',
+			'settings.audio' => 'ÐÑƒÐ´Ð¸Ð¾',
+			'settings.quality' => 'ÐšÐ°Ñ‡ÐµÑÑ‚Ð²Ð¾',
+			'settings.subtitles' => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹',
+			'settings.seekAndTiming' => 'ÐŸÐµÑ€ÐµÐ¼Ð¾Ñ‚ÐºÐ° Ð¸ Ð²Ñ€ÐµÐ¼Ñ',
+			'settings.behavior' => 'ÐŸÐ¾Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ',
+			'settings.gestures' => 'Ð–ÐµÑÑ‚Ñ‹',
+			'settings.gestureBrightnessSwipe' => 'Ð¡Ð²Ð°Ð¹Ð¿ Ð´Ð»Ñ ÑÑ€ÐºÐ¾ÑÑ‚Ð¸',
+			'settings.gestureBrightnessSwipeDescription' => 'ÐŸÑ€Ð¾Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð²Ð²ÐµÑ€Ñ… Ð¸Ð»Ð¸ Ð²Ð½Ð¸Ð· Ð¿Ð¾ Ð»ÐµÐ²Ð¾Ð¼Ñƒ ÐºÑ€Ð°ÑŽ, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¸Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ ÑÑ€ÐºÐ¾ÑÑ‚ÑŒ',
+			'settings.gestureVolumeSwipe' => 'Ð¡Ð²Ð°Ð¹Ð¿ Ð´Ð»Ñ Ð³Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚Ð¸',
+			'settings.gestureVolumeSwipeDescription' => 'ÐŸÑ€Ð¾Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð²Ð²ÐµÑ€Ñ… Ð¸Ð»Ð¸ Ð²Ð½Ð¸Ð· Ð¿Ð¾ Ð¿Ñ€Ð°Ð²Ð¾Ð¼Ñƒ ÐºÑ€Ð°ÑŽ, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¸Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð³Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚ÑŒ',
+			'settings.gesturePinchToZoom' => 'Ð©Ð¸Ð¿Ð¾Ðº Ð´Ð»Ñ Ð¼Ð°ÑÑˆÑ‚Ð°Ð±Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ñ',
+			'settings.gesturePinchToZoomDescription' => 'Ð¡Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð¸Ð»Ð¸ Ñ€Ð°Ð·Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð¿Ð°Ð»ÑŒÑ†Ñ‹ Ð½Ð° Ð²Ð¸Ð´ÐµÐ¾, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¸Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð¼Ð°ÑÑˆÑ‚Ð°Ð±',
+			'settings.rememberBrightnessLevel' => 'Ð—Ð°Ð¿Ð¾Ð¼Ð¸Ð½Ð°Ñ‚ÑŒ ÑƒÑ€Ð¾Ð²ÐµÐ½ÑŒ ÑÑ€ÐºÐ¾ÑÑ‚Ð¸',
+			'settings.rememberBrightnessLevelDescription' => 'ÐÐ°Ñ‡Ð¸Ð½Ð°Ñ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ñ ÑÑ€ÐºÐ¾ÑÑ‚ÑŒÑŽ, ÑƒÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð½Ð¾Ð¹ Ð¿Ð¾ÑÐ»ÐµÐ´Ð½Ð¸Ð¼ ÑÐ²Ð°Ð¹Ð¿Ð¾Ð¼',
+			'settings.controls' => 'Ð­Ð»ÐµÐ¼ÐµÐ½Ñ‚Ñ‹ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ',
+			'settings.rememberPlayerChanges' => 'Ð—Ð°Ð¿Ð¾Ð¼Ð¸Ð½Ð°Ñ‚ÑŒ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ñ Ð¿Ð»ÐµÐµÑ€Ð°',
+			'settings.rememberPlayerChangesDescription' => 'Ð“Ð´Ðµ ÑÐ¾Ñ…Ñ€Ð°Ð½ÑÐµÑ‚ÑÑ Ð¸ Ð¾Ñ‚ÐºÑƒÐ´Ð° Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð½Ð¾ Ð¿Ñ€Ð¸Ð¼ÐµÐ½ÑÐµÑ‚ÑÑ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ðµ, ÑÐ´ÐµÐ»Ð°Ð½Ð½Ð¾Ðµ Ð²Ð¾ Ð²Ñ€ÐµÐ¼Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ',
+			'settings.scopePlaybackSpeed' => 'Ð¡ÐºÐ¾Ñ€Ð¾ÑÑ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ',
+			'settings.scopeShaderPreset' => 'ÐŸÑ€ÐµÐ´ÑƒÑÑ‚Ð°Ð½Ð¾Ð²ÐºÐ° ÑˆÐµÐ¹Ð´ÐµÑ€Ð°',
+			'settings.scopeAspectRatio' => 'Ð¡Ð¾Ð¾Ñ‚Ð½Ð¾ÑˆÐµÐ½Ð¸Ðµ ÑÑ‚Ð¾Ñ€Ð¾Ð½',
+			'settings.scopeZoom' => 'ÐœÐ°ÑÑˆÑ‚Ð°Ð±',
+			'settings.scopeSyncOffsets' => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ñ Ð°ÑƒÐ´Ð¸Ð¾ Ð¸ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²',
+			'settings.playerScopeOff' => 'ÐÐµ ÑÐ¾Ñ…Ñ€Ð°Ð½ÑÑ‚ÑŒ',
+			'settings.playerScopeGlobal' => 'Ð’ÐµÐ·Ð´Ðµ',
+			'settings.playerScopeLibrary' => 'Ð”Ð»Ñ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸',
+			'settings.playerScopeTitle' => 'Ð”Ð»Ñ ÑÐµÑ€Ð¸Ð°Ð»Ð° Ð¸Ð»Ð¸ Ñ„Ð¸Ð»ÑŒÐ¼Ð°',
+			'settings.exportDialogTitle' => 'Ð­ÐºÑÐ¿Ð¾Ñ€Ñ‚ Ð½Ð°ÑÑ‚Ñ€Ð¾ÐµÐº Frenzy',
+			'themeEditor.builtIn' => 'Ð’ÑÑ‚Ñ€Ð¾ÐµÐ½Ð½Ñ‹Ðµ',
+			'themeEditor.presets' => 'Ð“Ð¾Ñ‚Ð¾Ð²Ñ‹Ðµ',
+			'themeEditor.custom' => 'Ð¡Ð²Ð¾Ñ',
+			'themeEditor.customEmpty' => 'Ð•Ñ‰Ñ‘ Ð½Ðµ ÑÐ¾Ð·Ð´Ð°Ð½Ð°',
+			'themeEditor.editCustom' => 'Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ ÑÐ²Ð¾ÑŽ Ñ‚ÐµÐ¼Ñƒ',
+			'themeEditor.editCustomDescription' => 'Ð’Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ ÐºÐ°Ð¶Ð´Ñ‹Ð¹ Ñ†Ð²ÐµÑ‚ ÑÐ°Ð¼Ð¸',
+			'themeEditor.locked' => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ Ñ Ð½Ð°Ð±Ð¾Ñ€Ð¾Ð¼ Ñ‚ÐµÐ¼ Ð¸ Ð·Ð½Ð°Ñ‡ÐºÐ¾Ð²',
+			'themeEditor.savedLocked' => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½ÐµÐ½Ð¾ â€” ÑÑ‚Ð°Ð½ÐµÑ‚ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ Ñ Ð½Ð°Ð±Ð¾Ñ€Ð¾Ð¼ Ñ‚ÐµÐ¼ Ð¸ Ð·Ð½Ð°Ñ‡ÐºÐ¾Ð²',
+			'themeEditor.title' => 'Ð¡Ð²Ð¾Ñ Ñ‚ÐµÐ¼Ð°',
+			'themeEditor.startFrom' => 'Ð’Ð·ÑÑ‚ÑŒ Ð·Ð° Ð¾ÑÐ½Ð¾Ð²Ñƒ',
+			'themeEditor.startFromDescription' => 'Ð¡ÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð²ÑÐµ Ñ†Ð²ÐµÑ‚Ð° Ð¸Ð· Ð´Ñ€ÑƒÐ³Ð¾Ð¹ Ñ‚ÐµÐ¼Ñ‹',
+			'themeEditor.colors' => 'Ð¦Ð²ÐµÑ‚Ð°',
+			'themeEditor.preview' => 'ÐŸÑ€ÐµÐ´Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€',
+			'themeEditor.slots.bg' => 'Ð¤Ð¾Ð½',
+			'themeEditor.slots.surface' => 'ÐŸÐ¾Ð²ÐµÑ€Ñ…Ð½Ð¾ÑÑ‚ÑŒ',
+			'themeEditor.slots.outline' => 'ÐžÐ±Ð²Ð¾Ð´ÐºÐ°',
+			'themeEditor.slots.text' => 'Ð¢ÐµÐºÑÑ‚',
+			'themeEditor.slots.textMuted' => 'Ð’Ñ‚Ð¾Ñ€Ð¾ÑÑ‚ÐµÐ¿ÐµÐ½Ð½Ñ‹Ð¹ Ñ‚ÐµÐºÑÑ‚',
 			_ => null,
 		} ?? switch (path) {
-			'themeEditor.slots.accent' => 'Акцент',
-			'themeEditor.opacity' => 'Непрозрачность',
-			'themeEditor.hexHint' => '#RRGGBB или #AARRGGBB',
-			'themeEditor.fromOtherThemes' => 'Из других тем',
-			'themeEditor.swatchLabel' => ({required Object color, required Object theme}) => '${color} темы «${theme}»',
-			'themeEditor.contrast.textOnBg' => 'Текст на фоне',
-			'themeEditor.contrast.textOnSurface' => 'Текст на поверхности',
-			'themeEditor.contrast.textMutedOnBg' => 'Второстепенный текст на фоне',
-			'themeEditor.contrast.textMutedOnSurface' => 'Второстепенный текст на поверхности',
-			'themeEditor.contrast.accentOnBg' => 'Акцент на фоне',
-			'themeEditor.contrast.accentOnSurface' => 'Акцент на поверхности',
-			'themeEditor.contrast.labelOnAccent' => 'Надпись кнопки на акценте',
-			'themeEditor.lowContrast' => ({required Object pair, required Object ratio, required Object minimum}) => '${pair}: ${ratio}:1, ниже рекомендуемых ${minimum}:1',
-			'themeEditor.discardTitle' => 'Не сохранять изменения?',
-			'themeEditor.discardMessage' => 'Несохранённые изменения цветов будут потеряны.',
-			'themeEditor.discard' => 'Не сохранять',
-			'themeEditor.previewCardTitle' => ({required Object number}) => 'Эпизод ${number}',
-			'themeEditor.previewCardSubtitle' => ({required Object minutes}) => 'Осталось ${minutes} мин',
-			'themeEditor.previewSwitch' => 'Автовоспроизведение',
-			'themeEditor.previewMutedText' => 'Так выглядит второстепенный текст',
-			'search.hint' => 'Поиск фильмов, сериалов, музыки...',
-			'search.tryDifferentTerm' => 'Попробуйте другой запрос',
-			'search.searchYourMedia' => 'Поиск в вашей медиатеке',
-			'search.enterTitleActorOrKeyword' => 'Введите название, актёра или ключевое слово',
-			'search.people' => 'Люди',
-			'hotkeys.setShortcutFor' => ({required Object actionName}) => 'Назначить клавишу для ${actionName}',
-			'hotkeys.clearShortcut' => 'Очистить клавишу',
-			'hotkeys.noShortcutSet' => 'Сочетание не задано',
-			'hotkeys.currentShortcut' => 'Текущее сочетание:',
-			'hotkeys.pressToRecord' => 'Выберите, чтобы записать сочетание клавиш',
-			'hotkeys.recordingShortcut' => 'Нажмите сочетание клавиш сейчас',
-			'hotkeys.actions.playPause' => 'Воспроизведение/Пауза',
-			'hotkeys.actions.volumeUp' => 'Громкость выше',
-			'hotkeys.actions.volumeDown' => 'Громкость ниже',
-			'hotkeys.actions.seekForward' => ({required Object seconds}) => 'Перемотка вперёд (${seconds}с)',
-			'hotkeys.actions.seekBackward' => ({required Object seconds}) => 'Перемотка назад (${seconds}с)',
-			'hotkeys.actions.fullscreenToggle' => 'Полноэкранный режим',
-			'hotkeys.actions.muteToggle' => 'Вкл./выкл. звук',
-			'hotkeys.actions.subtitleToggle' => 'Вкл./выкл. субтитры',
-			'hotkeys.actions.audioTrackNext' => 'Следующая аудиодорожка',
-			'hotkeys.actions.subtitleTrackNext' => 'Следующая дорожка субтитров',
-			'hotkeys.actions.chapterNext' => 'Следующая глава',
-			'hotkeys.actions.chapterPrevious' => 'Предыдущая глава',
-			'hotkeys.actions.episodeNext' => 'Следующая серия',
-			'hotkeys.actions.episodePrevious' => 'Предыдущая серия',
-			'hotkeys.actions.speedIncrease' => 'Увеличить скорость',
-			'hotkeys.actions.speedDecrease' => 'Уменьшить скорость',
-			'hotkeys.actions.speedReset' => 'Сбросить скорость',
-			'hotkeys.actions.zoomIn' => 'Увеличить масштаб',
-			'hotkeys.actions.zoomOut' => 'Уменьшить масштаб',
-			'hotkeys.actions.zoomReset' => 'Сбросить масштаб',
-			'hotkeys.actions.subSeekNext' => 'К следующему субтитру',
-			'hotkeys.actions.subSeekPrev' => 'К предыдущему субтитру',
-			'hotkeys.actions.shaderToggle' => 'Вкл./выкл. шейдеры',
-			'hotkeys.actions.skipMarker' => 'Пропустить вступление/титры',
-			'hotkeys.actions.screenshot' => 'Сделать снимок экрана',
-			'fileInfo.title' => 'Информация о файле',
-			'fileInfo.overview' => 'Обзор',
-			'fileInfo.video' => 'Видео',
-			'fileInfo.audio' => 'Аудио',
-			'fileInfo.subtitles' => 'Субтитры',
-			'fileInfo.images' => 'Встроенные изображения',
-			'fileInfo.dataStreams' => 'Потоки данных',
-			'fileInfo.lyrics' => 'Текст песни',
-			'fileInfo.file' => 'Файл',
-			'fileInfo.attachments' => 'Вложения',
-			'fileInfo.delivery' => 'Доставка',
-			'fileInfo.versionCounter' => ({required Object index, required Object count}) => 'Версия ${index} из ${count}',
-			'fileInfo.fileCounter' => ({required Object index, required Object count}) => 'Файл ${index} из ${count}',
-			'fileInfo.noStreams' => 'Сервер не сообщил о потоках для этого файла.',
-			'fileInfo.copyPath' => 'Копировать путь',
-			'fileInfo.pathCopied' => 'Путь к файлу скопирован',
-			'fileInfo.codec' => 'Кодек',
-			'fileInfo.codecTag' => 'Тег кодека',
-			'fileInfo.resolution' => 'Разрешение',
-			'fileInfo.codedResolution' => 'Кодированное разрешение',
-			'fileInfo.bitrate' => 'Битрейт',
-			'fileInfo.frameRate' => 'Частота кадров',
-			'fileInfo.rotation' => 'Поворот',
-			'fileInfo.comment' => 'Комментарий',
-			'fileInfo.audioDescription' => 'Аудиоописание',
-			'fileInfo.headerCompression' => 'Сжатие заголовков',
-			'fileInfo.sidecarFile' => 'Файл-спутник',
-			'fileInfo.transportTimestamp' => 'Метка времени транспорта',
-			'fileInfo.displayOffset' => 'Смещение отображения',
-			'fileInfo.previewFailureCode' => 'Код ошибки превью',
-			'fileInfo.previewRetries' => 'Повторные попытки превью',
-			'fileInfo.aspectRatio' => 'Соотношение сторон',
-			'fileInfo.pixelAspectRatio' => 'Попиксельное соотношение сторон',
-			'fileInfo.profile' => 'Профиль',
-			'fileInfo.level' => 'Уровень',
-			'fileInfo.bitDepth' => 'Глубина цвета',
-			'fileInfo.pixelFormat' => 'Формат пикселей',
-			'fileInfo.colorSpace' => 'Цветовое пространство',
-			'fileInfo.colorRange' => 'Цветовой диапазон',
-			'fileInfo.colorPrimaries' => 'Основные цвета',
-			'fileInfo.colorTransfer' => 'Передача цвета',
-			'fileInfo.chromaSubsampling' => 'Субдискретизация цветности',
-			'fileInfo.chromaLocation' => 'Расположение цветности',
-			'fileInfo.scanType' => 'Тип развёртки',
-			'fileInfo.interlaced' => 'Чересстрочный',
-			'fileInfo.anamorphic' => 'Анаморфный',
-			'fileInfo.referenceFrames' => 'Опорные кадры',
-			'fileInfo.dynamicRange' => 'Динамический диапазон',
+			'themeEditor.slots.accent' => 'ÐÐºÑ†ÐµÐ½Ñ‚',
+			'themeEditor.opacity' => 'ÐÐµÐ¿Ñ€Ð¾Ð·Ñ€Ð°Ñ‡Ð½Ð¾ÑÑ‚ÑŒ',
+			'themeEditor.hexHint' => '#RRGGBB Ð¸Ð»Ð¸ #AARRGGBB',
+			'themeEditor.fromOtherThemes' => 'Ð˜Ð· Ð´Ñ€ÑƒÐ³Ð¸Ñ… Ñ‚ÐµÐ¼',
+			'themeEditor.swatchLabel' => ({required Object color, required Object theme}) => '${color} Ñ‚ÐµÐ¼Ñ‹ Â«${theme}Â»',
+			'themeEditor.contrast.textOnBg' => 'Ð¢ÐµÐºÑÑ‚ Ð½Ð° Ñ„Ð¾Ð½Ðµ',
+			'themeEditor.contrast.textOnSurface' => 'Ð¢ÐµÐºÑÑ‚ Ð½Ð° Ð¿Ð¾Ð²ÐµÑ€Ñ…Ð½Ð¾ÑÑ‚Ð¸',
+			'themeEditor.contrast.textMutedOnBg' => 'Ð’Ñ‚Ð¾Ñ€Ð¾ÑÑ‚ÐµÐ¿ÐµÐ½Ð½Ñ‹Ð¹ Ñ‚ÐµÐºÑÑ‚ Ð½Ð° Ñ„Ð¾Ð½Ðµ',
+			'themeEditor.contrast.textMutedOnSurface' => 'Ð’Ñ‚Ð¾Ñ€Ð¾ÑÑ‚ÐµÐ¿ÐµÐ½Ð½Ñ‹Ð¹ Ñ‚ÐµÐºÑÑ‚ Ð½Ð° Ð¿Ð¾Ð²ÐµÑ€Ñ…Ð½Ð¾ÑÑ‚Ð¸',
+			'themeEditor.contrast.accentOnBg' => 'ÐÐºÑ†ÐµÐ½Ñ‚ Ð½Ð° Ñ„Ð¾Ð½Ðµ',
+			'themeEditor.contrast.accentOnSurface' => 'ÐÐºÑ†ÐµÐ½Ñ‚ Ð½Ð° Ð¿Ð¾Ð²ÐµÑ€Ñ…Ð½Ð¾ÑÑ‚Ð¸',
+			'themeEditor.contrast.labelOnAccent' => 'ÐÐ°Ð´Ð¿Ð¸ÑÑŒ ÐºÐ½Ð¾Ð¿ÐºÐ¸ Ð½Ð° Ð°ÐºÑ†ÐµÐ½Ñ‚Ðµ',
+			'themeEditor.lowContrast' => ({required Object pair, required Object ratio, required Object minimum}) => '${pair}: ${ratio}:1, Ð½Ð¸Ð¶Ðµ Ñ€ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÐµÐ¼Ñ‹Ñ… ${minimum}:1',
+			'themeEditor.discardTitle' => 'ÐÐµ ÑÐ¾Ñ…Ñ€Ð°Ð½ÑÑ‚ÑŒ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ñ?',
+			'themeEditor.discardMessage' => 'ÐÐµÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ðµ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ñ Ñ†Ð²ÐµÑ‚Ð¾Ð² Ð±ÑƒÐ´ÑƒÑ‚ Ð¿Ð¾Ñ‚ÐµÑ€ÑÐ½Ñ‹.',
+			'themeEditor.discard' => 'ÐÐµ ÑÐ¾Ñ…Ñ€Ð°Ð½ÑÑ‚ÑŒ',
+			'themeEditor.previewCardTitle' => ({required Object number}) => 'Ð­Ð¿Ð¸Ð·Ð¾Ð´ ${number}',
+			'themeEditor.previewCardSubtitle' => ({required Object minutes}) => 'ÐžÑÑ‚Ð°Ð»Ð¾ÑÑŒ ${minutes} Ð¼Ð¸Ð½',
+			'themeEditor.previewSwitch' => 'ÐÐ²Ñ‚Ð¾Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ',
+			'themeEditor.previewMutedText' => 'Ð¢Ð°Ðº Ð²Ñ‹Ð³Ð»ÑÐ´Ð¸Ñ‚ Ð²Ñ‚Ð¾Ñ€Ð¾ÑÑ‚ÐµÐ¿ÐµÐ½Ð½Ñ‹Ð¹ Ñ‚ÐµÐºÑÑ‚',
+			'search.hint' => 'ÐŸÐ¾Ð¸ÑÐº Ñ„Ð¸Ð»ÑŒÐ¼Ð¾Ð², ÑÐµÑ€Ð¸Ð°Ð»Ð¾Ð², Ð¼ÑƒÐ·Ñ‹ÐºÐ¸...',
+			'search.tryDifferentTerm' => 'ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ Ð´Ñ€ÑƒÐ³Ð¾Ð¹ Ð·Ð°Ð¿Ñ€Ð¾Ñ',
+			'search.searchYourMedia' => 'ÐŸÐ¾Ð¸ÑÐº Ð² Ð²Ð°ÑˆÐµÐ¹ Ð¼ÐµÐ´Ð¸Ð°Ñ‚ÐµÐºÐµ',
+			'search.enterTitleActorOrKeyword' => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ðµ, Ð°ÐºÑ‚Ñ‘Ñ€Ð° Ð¸Ð»Ð¸ ÐºÐ»ÑŽÑ‡ÐµÐ²Ð¾Ðµ ÑÐ»Ð¾Ð²Ð¾',
+			'search.people' => 'Ð›ÑŽÐ´Ð¸',
+			'hotkeys.setShortcutFor' => ({required Object actionName}) => 'ÐÐ°Ð·Ð½Ð°Ñ‡Ð¸Ñ‚ÑŒ ÐºÐ»Ð°Ð²Ð¸ÑˆÑƒ Ð´Ð»Ñ ${actionName}',
+			'hotkeys.clearShortcut' => 'ÐžÑ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ ÐºÐ»Ð°Ð²Ð¸ÑˆÑƒ',
+			'hotkeys.noShortcutSet' => 'Ð¡Ð¾Ñ‡ÐµÑ‚Ð°Ð½Ð¸Ðµ Ð½Ðµ Ð·Ð°Ð´Ð°Ð½Ð¾',
+			'hotkeys.currentShortcut' => 'Ð¢ÐµÐºÑƒÑ‰ÐµÐµ ÑÐ¾Ñ‡ÐµÑ‚Ð°Ð½Ð¸Ðµ:',
+			'hotkeys.pressToRecord' => 'Ð’Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð·Ð°Ð¿Ð¸ÑÐ°Ñ‚ÑŒ ÑÐ¾Ñ‡ÐµÑ‚Ð°Ð½Ð¸Ðµ ÐºÐ»Ð°Ð²Ð¸Ñˆ',
+			'hotkeys.recordingShortcut' => 'ÐÐ°Ð¶Ð¼Ð¸Ñ‚Ðµ ÑÐ¾Ñ‡ÐµÑ‚Ð°Ð½Ð¸Ðµ ÐºÐ»Ð°Ð²Ð¸Ñˆ ÑÐµÐ¹Ñ‡Ð°Ñ',
+			'hotkeys.actions.playPause' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ/ÐŸÐ°ÑƒÐ·Ð°',
+			'hotkeys.actions.volumeUp' => 'Ð“Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚ÑŒ Ð²Ñ‹ÑˆÐµ',
+			'hotkeys.actions.volumeDown' => 'Ð“Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚ÑŒ Ð½Ð¸Ð¶Ðµ',
+			'hotkeys.actions.seekForward' => ({required Object seconds}) => 'ÐŸÐµÑ€ÐµÐ¼Ð¾Ñ‚ÐºÐ° Ð²Ð¿ÐµÑ€Ñ‘Ð´ (${seconds}Ñ)',
+			'hotkeys.actions.seekBackward' => ({required Object seconds}) => 'ÐŸÐµÑ€ÐµÐ¼Ð¾Ñ‚ÐºÐ° Ð½Ð°Ð·Ð°Ð´ (${seconds}Ñ)',
+			'hotkeys.actions.fullscreenToggle' => 'ÐŸÐ¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ñ‹Ð¹ Ñ€ÐµÐ¶Ð¸Ð¼',
+			'hotkeys.actions.muteToggle' => 'Ð’ÐºÐ»./Ð²Ñ‹ÐºÐ». Ð·Ð²ÑƒÐº',
+			'hotkeys.actions.subtitleToggle' => 'Ð’ÐºÐ»./Ð²Ñ‹ÐºÐ». ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹',
+			'hotkeys.actions.audioTrackNext' => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð°Ñ Ð°ÑƒÐ´Ð¸Ð¾Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ°',
+			'hotkeys.actions.subtitleTrackNext' => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð°Ñ Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ° ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²',
+			'hotkeys.actions.chapterNext' => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð°Ñ Ð³Ð»Ð°Ð²Ð°',
+			'hotkeys.actions.chapterPrevious' => 'ÐŸÑ€ÐµÐ´Ñ‹Ð´ÑƒÑ‰Ð°Ñ Ð³Ð»Ð°Ð²Ð°',
+			'hotkeys.actions.episodeNext' => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð°Ñ ÑÐµÑ€Ð¸Ñ',
+			'hotkeys.actions.episodePrevious' => 'ÐŸÑ€ÐµÐ´Ñ‹Ð´ÑƒÑ‰Ð°Ñ ÑÐµÑ€Ð¸Ñ',
+			'hotkeys.actions.speedIncrease' => 'Ð£Ð²ÐµÐ»Ð¸Ñ‡Ð¸Ñ‚ÑŒ ÑÐºÐ¾Ñ€Ð¾ÑÑ‚ÑŒ',
+			'hotkeys.actions.speedDecrease' => 'Ð£Ð¼ÐµÐ½ÑŒÑˆÐ¸Ñ‚ÑŒ ÑÐºÐ¾Ñ€Ð¾ÑÑ‚ÑŒ',
+			'hotkeys.actions.speedReset' => 'Ð¡Ð±Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ ÑÐºÐ¾Ñ€Ð¾ÑÑ‚ÑŒ',
+			'hotkeys.actions.zoomIn' => 'Ð£Ð²ÐµÐ»Ð¸Ñ‡Ð¸Ñ‚ÑŒ Ð¼Ð°ÑÑˆÑ‚Ð°Ð±',
+			'hotkeys.actions.zoomOut' => 'Ð£Ð¼ÐµÐ½ÑŒÑˆÐ¸Ñ‚ÑŒ Ð¼Ð°ÑÑˆÑ‚Ð°Ð±',
+			'hotkeys.actions.zoomReset' => 'Ð¡Ð±Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ Ð¼Ð°ÑÑˆÑ‚Ð°Ð±',
+			'hotkeys.actions.subSeekNext' => 'Ðš ÑÐ»ÐµÐ´ÑƒÑŽÑ‰ÐµÐ¼Ñƒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñƒ',
+			'hotkeys.actions.subSeekPrev' => 'Ðš Ð¿Ñ€ÐµÐ´Ñ‹Ð´ÑƒÑ‰ÐµÐ¼Ñƒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñƒ',
+			'hotkeys.actions.shaderToggle' => 'Ð’ÐºÐ»./Ð²Ñ‹ÐºÐ». ÑˆÐµÐ¹Ð´ÐµÑ€Ñ‹',
+			'hotkeys.actions.skipMarker' => 'ÐŸÑ€Ð¾Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ Ð²ÑÑ‚ÑƒÐ¿Ð»ÐµÐ½Ð¸Ðµ/Ñ‚Ð¸Ñ‚Ñ€Ñ‹',
+			'hotkeys.actions.screenshot' => 'Ð¡Ð´ÐµÐ»Ð°Ñ‚ÑŒ ÑÐ½Ð¸Ð¼Ð¾Ðº ÑÐºÑ€Ð°Ð½Ð°',
+			'fileInfo.title' => 'Ð˜Ð½Ñ„Ð¾Ñ€Ð¼Ð°Ñ†Ð¸Ñ Ð¾ Ñ„Ð°Ð¹Ð»Ðµ',
+			'fileInfo.overview' => 'ÐžÐ±Ð·Ð¾Ñ€',
+			'fileInfo.video' => 'Ð’Ð¸Ð´ÐµÐ¾',
+			'fileInfo.audio' => 'ÐÑƒÐ´Ð¸Ð¾',
+			'fileInfo.subtitles' => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹',
+			'fileInfo.images' => 'Ð’ÑÑ‚Ñ€Ð¾ÐµÐ½Ð½Ñ‹Ðµ Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ñ',
+			'fileInfo.dataStreams' => 'ÐŸÐ¾Ñ‚Ð¾ÐºÐ¸ Ð´Ð°Ð½Ð½Ñ‹Ñ…',
+			'fileInfo.lyrics' => 'Ð¢ÐµÐºÑÑ‚ Ð¿ÐµÑÐ½Ð¸',
+			'fileInfo.file' => 'Ð¤Ð°Ð¹Ð»',
+			'fileInfo.attachments' => 'Ð’Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ',
+			'fileInfo.delivery' => 'Ð”Ð¾ÑÑ‚Ð°Ð²ÐºÐ°',
+			'fileInfo.versionCounter' => ({required Object index, required Object count}) => 'Ð’ÐµÑ€ÑÐ¸Ñ ${index} Ð¸Ð· ${count}',
+			'fileInfo.fileCounter' => ({required Object index, required Object count}) => 'Ð¤Ð°Ð¹Ð» ${index} Ð¸Ð· ${count}',
+			'fileInfo.noStreams' => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð½Ðµ ÑÐ¾Ð¾Ð±Ñ‰Ð¸Ð» Ð¾ Ð¿Ð¾Ñ‚Ð¾ÐºÐ°Ñ… Ð´Ð»Ñ ÑÑ‚Ð¾Ð³Ð¾ Ñ„Ð°Ð¹Ð»Ð°.',
+			'fileInfo.copyPath' => 'ÐšÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð¿ÑƒÑ‚ÑŒ',
+			'fileInfo.pathCopied' => 'ÐŸÑƒÑ‚ÑŒ Ðº Ñ„Ð°Ð¹Ð»Ñƒ ÑÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½',
+			'fileInfo.codec' => 'ÐšÐ¾Ð´ÐµÐº',
+			'fileInfo.codecTag' => 'Ð¢ÐµÐ³ ÐºÐ¾Ð´ÐµÐºÐ°',
+			'fileInfo.resolution' => 'Ð Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ðµ',
+			'fileInfo.codedResolution' => 'ÐšÐ¾Ð´Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð½Ð¾Ðµ Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ðµ',
+			'fileInfo.bitrate' => 'Ð‘Ð¸Ñ‚Ñ€ÐµÐ¹Ñ‚',
+			'fileInfo.frameRate' => 'Ð§Ð°ÑÑ‚Ð¾Ñ‚Ð° ÐºÐ°Ð´Ñ€Ð¾Ð²',
+			'fileInfo.rotation' => 'ÐŸÐ¾Ð²Ð¾Ñ€Ð¾Ñ‚',
+			'fileInfo.comment' => 'ÐšÐ¾Ð¼Ð¼ÐµÐ½Ñ‚Ð°Ñ€Ð¸Ð¹',
+			'fileInfo.audioDescription' => 'ÐÑƒÐ´Ð¸Ð¾Ð¾Ð¿Ð¸ÑÐ°Ð½Ð¸Ðµ',
+			'fileInfo.headerCompression' => 'Ð¡Ð¶Ð°Ñ‚Ð¸Ðµ Ð·Ð°Ð³Ð¾Ð»Ð¾Ð²ÐºÐ¾Ð²',
+			'fileInfo.sidecarFile' => 'Ð¤Ð°Ð¹Ð»-ÑÐ¿ÑƒÑ‚Ð½Ð¸Ðº',
+			'fileInfo.transportTimestamp' => 'ÐœÐµÑ‚ÐºÐ° Ð²Ñ€ÐµÐ¼ÐµÐ½Ð¸ Ñ‚Ñ€Ð°Ð½ÑÐ¿Ð¾Ñ€Ñ‚Ð°',
+			'fileInfo.displayOffset' => 'Ð¡Ð¼ÐµÑ‰ÐµÐ½Ð¸Ðµ Ð¾Ñ‚Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ñ',
+			'fileInfo.previewFailureCode' => 'ÐšÐ¾Ð´ Ð¾ÑˆÐ¸Ð±ÐºÐ¸ Ð¿Ñ€ÐµÐ²ÑŒÑŽ',
+			'fileInfo.previewRetries' => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð½Ñ‹Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÐ¸ Ð¿Ñ€ÐµÐ²ÑŒÑŽ',
+			'fileInfo.aspectRatio' => 'Ð¡Ð¾Ð¾Ñ‚Ð½Ð¾ÑˆÐµÐ½Ð¸Ðµ ÑÑ‚Ð¾Ñ€Ð¾Ð½',
+			'fileInfo.pixelAspectRatio' => 'ÐŸÐ¾Ð¿Ð¸ÐºÑÐµÐ»ÑŒÐ½Ð¾Ðµ ÑÐ¾Ð¾Ñ‚Ð½Ð¾ÑˆÐµÐ½Ð¸Ðµ ÑÑ‚Ð¾Ñ€Ð¾Ð½',
+			'fileInfo.profile' => 'ÐŸÑ€Ð¾Ñ„Ð¸Ð»ÑŒ',
+			'fileInfo.level' => 'Ð£Ñ€Ð¾Ð²ÐµÐ½ÑŒ',
+			'fileInfo.bitDepth' => 'Ð“Ð»ÑƒÐ±Ð¸Ð½Ð° Ñ†Ð²ÐµÑ‚Ð°',
+			'fileInfo.pixelFormat' => 'Ð¤Ð¾Ñ€Ð¼Ð°Ñ‚ Ð¿Ð¸ÐºÑÐµÐ»ÐµÐ¹',
+			'fileInfo.colorSpace' => 'Ð¦Ð²ÐµÑ‚Ð¾Ð²Ð¾Ðµ Ð¿Ñ€Ð¾ÑÑ‚Ñ€Ð°Ð½ÑÑ‚Ð²Ð¾',
+			'fileInfo.colorRange' => 'Ð¦Ð²ÐµÑ‚Ð¾Ð²Ð¾Ð¹ Ð´Ð¸Ð°Ð¿Ð°Ð·Ð¾Ð½',
+			'fileInfo.colorPrimaries' => 'ÐžÑÐ½Ð¾Ð²Ð½Ñ‹Ðµ Ñ†Ð²ÐµÑ‚Ð°',
+			'fileInfo.colorTransfer' => 'ÐŸÐµÑ€ÐµÐ´Ð°Ñ‡Ð° Ñ†Ð²ÐµÑ‚Ð°',
+			'fileInfo.chromaSubsampling' => 'Ð¡ÑƒÐ±Ð´Ð¸ÑÐºÑ€ÐµÑ‚Ð¸Ð·Ð°Ñ†Ð¸Ñ Ñ†Ð²ÐµÑ‚Ð½Ð¾ÑÑ‚Ð¸',
+			'fileInfo.chromaLocation' => 'Ð Ð°ÑÐ¿Ð¾Ð»Ð¾Ð¶ÐµÐ½Ð¸Ðµ Ñ†Ð²ÐµÑ‚Ð½Ð¾ÑÑ‚Ð¸',
+			'fileInfo.scanType' => 'Ð¢Ð¸Ð¿ Ñ€Ð°Ð·Ð²Ñ‘Ñ€Ñ‚ÐºÐ¸',
+			'fileInfo.interlaced' => 'Ð§ÐµÑ€ÐµÑÑÑ‚Ñ€Ð¾Ñ‡Ð½Ñ‹Ð¹',
+			'fileInfo.anamorphic' => 'ÐÐ½Ð°Ð¼Ð¾Ñ€Ñ„Ð½Ñ‹Ð¹',
+			'fileInfo.referenceFrames' => 'ÐžÐ¿Ð¾Ñ€Ð½Ñ‹Ðµ ÐºÐ°Ð´Ñ€Ñ‹',
+			'fileInfo.dynamicRange' => 'Ð”Ð¸Ð½Ð°Ð¼Ð¸Ñ‡ÐµÑÐºÐ¸Ð¹ Ð´Ð¸Ð°Ð¿Ð°Ð·Ð¾Ð½',
 			'fileInfo.dolbyVision' => 'Dolby Vision',
-			'fileInfo.dolbyVisionLevel' => 'Уровень Dolby Vision',
-			'fileInfo.dolbyVisionVersion' => 'Версия Dolby Vision',
-			'fileInfo.dolbyVisionLayers' => 'Слои Dolby Vision',
-			'fileInfo.baseLayerCompatibility' => 'Совместимость базового слоя',
-			'fileInfo.avcBitstream' => 'Битовый поток AVC',
-			'fileInfo.nalLengthSize' => 'Размер длины NAL',
-			'fileInfo.scalingMatrix' => 'Пользовательская матрица масштабирования',
-			'fileInfo.streamIdentifier' => 'Идентификатор потока',
-			'fileInfo.streamIndex' => 'Индекс потока',
-			'fileInfo.streamId' => 'ID потока',
-			'fileInfo.language' => 'Язык',
-			'fileInfo.languageCode' => 'Код языка',
-			'fileInfo.streamTitle' => 'Название дорожки',
-			'fileInfo.channels' => 'Каналы',
-			'fileInfo.sampleRate' => 'Частота дискретизации',
-			'fileInfo.spatialAudio' => 'Пространственное аудио',
-			'fileInfo.textBased' => 'Текстовый',
-			'fileInfo.subtitleFormat' => 'Формат файла-спутника',
-			'fileInfo.provider' => 'Провайдер',
-			'fileInfo.matchScore' => 'Оценка совпадения',
-			'fileInfo.externalDelivery' => 'Может передаваться отдельно',
-			'fileInfo.sidecarPath' => 'Путь к файлу-спутнику',
-			'fileInfo.sourceStream' => 'Скопировано из',
-			'fileInfo.temporary' => 'Временный',
-			'fileInfo.timeBase' => 'Временная база',
-			'fileInfo.overallBitrate' => 'Общий битрейт',
-			'fileInfo.path' => 'Путь',
-			'fileInfo.fileName' => 'Имя файла',
-			'fileInfo.size' => 'Размер',
-			'fileInfo.totalSize' => 'Общий размер',
-			'fileInfo.container' => 'Контейнер',
-			'fileInfo.duration' => 'Длительность',
-			'fileInfo.previewThumbnails' => 'Миниатюры превью',
-			'fileInfo.previewIndex' => 'Индекс превью',
-			'fileInfo.packetLength' => 'Длина пакета',
-			'fileInfo.filePresent' => 'Файл присутствует',
-			'fileInfo.fileReadable' => 'Доступен для чтения сервером',
-			'fileInfo.streamPath' => 'Путь потока',
-			'fileInfo.optimizedForStreaming' => 'Оптимизировано для потоковой передачи',
-			'fileInfo.has64bitOffsets' => '64-битные смещения',
-			'fileInfo.protocol' => 'Протокол',
-			'fileInfo.mediaType' => 'Тип медиа',
-			'fileInfo.sourceKind' => 'Тип источника',
-			'fileInfo.optimizedVersion' => 'Оптимизированная версия',
-			'fileInfo.optimizationTarget' => 'Цель оптимизации',
-			'fileInfo.deletedAt' => 'Удалено',
-			'fileInfo.remoteSource' => 'Удалённый источник',
-			'fileInfo.infiniteStream' => 'Бесконечный поток',
-			'fileInfo.directPlay' => 'Прямое воспроизведение',
-			'fileInfo.directStream' => 'Прямой поток',
-			'fileInfo.transcoding' => 'Транскодирование',
+			'fileInfo.dolbyVisionLevel' => 'Ð£Ñ€Ð¾Ð²ÐµÐ½ÑŒ Dolby Vision',
+			'fileInfo.dolbyVisionVersion' => 'Ð’ÐµÑ€ÑÐ¸Ñ Dolby Vision',
+			'fileInfo.dolbyVisionLayers' => 'Ð¡Ð»Ð¾Ð¸ Dolby Vision',
+			'fileInfo.baseLayerCompatibility' => 'Ð¡Ð¾Ð²Ð¼ÐµÑÑ‚Ð¸Ð¼Ð¾ÑÑ‚ÑŒ Ð±Ð°Ð·Ð¾Ð²Ð¾Ð³Ð¾ ÑÐ»Ð¾Ñ',
+			'fileInfo.avcBitstream' => 'Ð‘Ð¸Ñ‚Ð¾Ð²Ñ‹Ð¹ Ð¿Ð¾Ñ‚Ð¾Ðº AVC',
+			'fileInfo.nalLengthSize' => 'Ð Ð°Ð·Ð¼ÐµÑ€ Ð´Ð»Ð¸Ð½Ñ‹ NAL',
+			'fileInfo.scalingMatrix' => 'ÐŸÐ¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»ÑŒÑÐºÐ°Ñ Ð¼Ð°Ñ‚Ñ€Ð¸Ñ†Ð° Ð¼Ð°ÑÑˆÑ‚Ð°Ð±Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ñ',
+			'fileInfo.streamIdentifier' => 'Ð˜Ð´ÐµÐ½Ñ‚Ð¸Ñ„Ð¸ÐºÐ°Ñ‚Ð¾Ñ€ Ð¿Ð¾Ñ‚Ð¾ÐºÐ°',
+			'fileInfo.streamIndex' => 'Ð˜Ð½Ð´ÐµÐºÑ Ð¿Ð¾Ñ‚Ð¾ÐºÐ°',
+			'fileInfo.streamId' => 'ID Ð¿Ð¾Ñ‚Ð¾ÐºÐ°',
+			'fileInfo.language' => 'Ð¯Ð·Ñ‹Ðº',
+			'fileInfo.languageCode' => 'ÐšÐ¾Ð´ ÑÐ·Ñ‹ÐºÐ°',
+			'fileInfo.streamTitle' => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ¸',
+			'fileInfo.channels' => 'ÐšÐ°Ð½Ð°Ð»Ñ‹',
+			'fileInfo.sampleRate' => 'Ð§Ð°ÑÑ‚Ð¾Ñ‚Ð° Ð´Ð¸ÑÐºÑ€ÐµÑ‚Ð¸Ð·Ð°Ñ†Ð¸Ð¸',
+			'fileInfo.spatialAudio' => 'ÐŸÑ€Ð¾ÑÑ‚Ñ€Ð°Ð½ÑÑ‚Ð²ÐµÐ½Ð½Ð¾Ðµ Ð°ÑƒÐ´Ð¸Ð¾',
+			'fileInfo.textBased' => 'Ð¢ÐµÐºÑÑ‚Ð¾Ð²Ñ‹Ð¹',
+			'fileInfo.subtitleFormat' => 'Ð¤Ð¾Ñ€Ð¼Ð°Ñ‚ Ñ„Ð°Ð¹Ð»Ð°-ÑÐ¿ÑƒÑ‚Ð½Ð¸ÐºÐ°',
+			'fileInfo.provider' => 'ÐŸÑ€Ð¾Ð²Ð°Ð¹Ð´ÐµÑ€',
+			'fileInfo.matchScore' => 'ÐžÑ†ÐµÐ½ÐºÐ° ÑÐ¾Ð²Ð¿Ð°Ð´ÐµÐ½Ð¸Ñ',
+			'fileInfo.externalDelivery' => 'ÐœÐ¾Ð¶ÐµÑ‚ Ð¿ÐµÑ€ÐµÐ´Ð°Ð²Ð°Ñ‚ÑŒÑÑ Ð¾Ñ‚Ð´ÐµÐ»ÑŒÐ½Ð¾',
+			'fileInfo.sidecarPath' => 'ÐŸÑƒÑ‚ÑŒ Ðº Ñ„Ð°Ð¹Ð»Ñƒ-ÑÐ¿ÑƒÑ‚Ð½Ð¸ÐºÑƒ',
+			'fileInfo.sourceStream' => 'Ð¡ÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¾ Ð¸Ð·',
+			'fileInfo.temporary' => 'Ð’Ñ€ÐµÐ¼ÐµÐ½Ð½Ñ‹Ð¹',
+			'fileInfo.timeBase' => 'Ð’Ñ€ÐµÐ¼ÐµÐ½Ð½Ð°Ñ Ð±Ð°Ð·Ð°',
+			'fileInfo.overallBitrate' => 'ÐžÐ±Ñ‰Ð¸Ð¹ Ð±Ð¸Ñ‚Ñ€ÐµÐ¹Ñ‚',
+			'fileInfo.path' => 'ÐŸÑƒÑ‚ÑŒ',
+			'fileInfo.fileName' => 'Ð˜Ð¼Ñ Ñ„Ð°Ð¹Ð»Ð°',
+			'fileInfo.size' => 'Ð Ð°Ð·Ð¼ÐµÑ€',
+			'fileInfo.totalSize' => 'ÐžÐ±Ñ‰Ð¸Ð¹ Ñ€Ð°Ð·Ð¼ÐµÑ€',
+			'fileInfo.container' => 'ÐšÐ¾Ð½Ñ‚ÐµÐ¹Ð½ÐµÑ€',
+			'fileInfo.duration' => 'Ð”Ð»Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚ÑŒ',
+			'fileInfo.previewThumbnails' => 'ÐœÐ¸Ð½Ð¸Ð°Ñ‚ÑŽÑ€Ñ‹ Ð¿Ñ€ÐµÐ²ÑŒÑŽ',
+			'fileInfo.previewIndex' => 'Ð˜Ð½Ð´ÐµÐºÑ Ð¿Ñ€ÐµÐ²ÑŒÑŽ',
+			'fileInfo.packetLength' => 'Ð”Ð»Ð¸Ð½Ð° Ð¿Ð°ÐºÐµÑ‚Ð°',
+			'fileInfo.filePresent' => 'Ð¤Ð°Ð¹Ð» Ð¿Ñ€Ð¸ÑÑƒÑ‚ÑÑ‚Ð²ÑƒÐµÑ‚',
+			'fileInfo.fileReadable' => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½ Ð´Ð»Ñ Ñ‡Ñ‚ÐµÐ½Ð¸Ñ ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð¼',
+			'fileInfo.streamPath' => 'ÐŸÑƒÑ‚ÑŒ Ð¿Ð¾Ñ‚Ð¾ÐºÐ°',
+			'fileInfo.optimizedForStreaming' => 'ÐžÐ¿Ñ‚Ð¸Ð¼Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¾ Ð´Ð»Ñ Ð¿Ð¾Ñ‚Ð¾ÐºÐ¾Ð²Ð¾Ð¹ Ð¿ÐµÑ€ÐµÐ´Ð°Ñ‡Ð¸',
+			'fileInfo.has64bitOffsets' => '64-Ð±Ð¸Ñ‚Ð½Ñ‹Ðµ ÑÐ¼ÐµÑ‰ÐµÐ½Ð¸Ñ',
+			'fileInfo.protocol' => 'ÐŸÑ€Ð¾Ñ‚Ð¾ÐºÐ¾Ð»',
+			'fileInfo.mediaType' => 'Ð¢Ð¸Ð¿ Ð¼ÐµÐ´Ð¸Ð°',
+			'fileInfo.sourceKind' => 'Ð¢Ð¸Ð¿ Ð¸ÑÑ‚Ð¾Ñ‡Ð½Ð¸ÐºÐ°',
+			'fileInfo.optimizedVersion' => 'ÐžÐ¿Ñ‚Ð¸Ð¼Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð½Ð°Ñ Ð²ÐµÑ€ÑÐ¸Ñ',
+			'fileInfo.optimizationTarget' => 'Ð¦ÐµÐ»ÑŒ Ð¾Ð¿Ñ‚Ð¸Ð¼Ð¸Ð·Ð°Ñ†Ð¸Ð¸',
+			'fileInfo.deletedAt' => 'Ð£Ð´Ð°Ð»ÐµÐ½Ð¾',
+			'fileInfo.remoteSource' => 'Ð£Ð´Ð°Ð»Ñ‘Ð½Ð½Ñ‹Ð¹ Ð¸ÑÑ‚Ð¾Ñ‡Ð½Ð¸Ðº',
+			'fileInfo.infiniteStream' => 'Ð‘ÐµÑÐºÐ¾Ð½ÐµÑ‡Ð½Ñ‹Ð¹ Ð¿Ð¾Ñ‚Ð¾Ðº',
+			'fileInfo.directPlay' => 'ÐŸÑ€ÑÐ¼Ð¾Ðµ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ',
+			'fileInfo.directStream' => 'ÐŸÑ€ÑÐ¼Ð¾Ð¹ Ð¿Ð¾Ñ‚Ð¾Ðº',
+			'fileInfo.transcoding' => 'Ð¢Ñ€Ð°Ð½ÑÐºÐ¾Ð´Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ',
 			'fileInfo.etag' => 'ETag',
-			'fileInfo.versionId' => 'ID версии',
-			'fileInfo.fileId' => 'ID файла',
-			'fileInfo.defaultAudioTrack' => 'Аудиодорожка по умолчанию',
-			'fileInfo.defaultSubtitleTrack' => 'Дорожка субтитров по умолчанию',
-			'fileInfo.subtitlesOff' => 'Выкл.',
-			'fileInfo.flagDefault' => 'По умолчанию',
-			'fileInfo.flagForced' => 'Принудительная',
-			'fileInfo.flagSelected' => 'Выбрана',
-			'fileInfo.flagExternal' => 'Внешняя',
-			'fileInfo.flagHearingImpaired' => 'Для слабослышащих',
-			'fileInfo.flagDub' => 'Дубляж',
-			'fileInfo.flagOriginal' => 'Оригинал',
-			'fileInfo.channelsMono' => 'Моно',
-			'fileInfo.dolbyVisionProfile' => ({required Object profile}) => 'Профиль ${profile}',
-			'mediaMenu.markAsWatched' => 'Отметить как просмотренное',
-			'mediaMenu.markAsUnwatched' => 'Отметить как непросмотренное',
-			'mediaMenu.removeFromContinueWatching' => 'Удалить из «Продолжить просмотр»',
-			'mediaMenu.viewDetails' => 'Показать сведения',
-			'mediaMenu.goToSeries' => 'Перейти к сериалу',
-			'mediaMenu.shufflePlay' => 'Случайное воспроизведение',
-			'mediaMenu.shuffleNotAvailableOffline' => 'Перемешивание недоступно офлайн',
-			'mediaMenu.fileInfo' => 'Информация о файле',
-			'mediaMenu.deleteEpisodeFromServer' => 'Удалить эпизод с сервера',
-			'mediaMenu.deleteSeasonFromServer' => 'Удалить сезон с сервера',
-			'mediaMenu.deleteShowFromServer' => 'Удалить сериал с сервера',
-			'mediaMenu.deleteMovieFromServer' => 'Удалить фильм с сервера',
-			'mediaMenu.deleteEpisodeTitle' => 'Удалить этот эпизод?',
-			'mediaMenu.deleteSeasonTitle' => 'Удалить этот сезон?',
-			'mediaMenu.deleteShowTitle' => 'Удалить этот сериал?',
-			'mediaMenu.deleteMovieTitle' => 'Удалить этот фильм?',
-			'mediaMenu.deleteEpisodeConfirm' => 'Удалить эпизод',
-			'mediaMenu.deleteSeasonConfirm' => 'Удалить сезон',
-			'mediaMenu.deleteShowConfirm' => 'Удалить сериал',
-			'mediaMenu.deleteMovieConfirm' => 'Удалить фильм',
-			'mediaMenu.deleteAnyway' => 'Всё равно удалить',
-			'mediaMenu.confirmDeleteTarget' => ({required Object title}) => 'Навсегда удалить ${title} с вашего сервера?',
-			'mediaMenu.deleteMultipleWarning' => 'Это включает все эпизоды и их файлы.',
-			'mediaMenu.deleteEpisodeCountWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: 'Это удалит содержащийся в нём ${n} эпизод и его файл.', few: 'Это удалит содержащиеся в нём ${n} эпизода и их файлы.', many: 'Это удалит содержащиеся в нём ${n} эпизодов и их файлы.', other: 'Это удалит содержащиеся в нём ${n} эпизодов и их файлы.', ), 
-			'mediaMenu.deleteMultiPartWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: 'Этот элемент хранится как ${n} файл, который будет удалён.', few: 'Этот элемент хранится в ${n} файлах, и все они будут удалены.', many: 'Этот элемент хранится в ${n} файлах, и все они будут удалены.', other: 'Этот элемент хранится в ${n} файлах, и все они будут удалены.', ), 
-			'mediaMenu.deleteSharedFileHeading' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: 'В этом же файле хранится ещё ${n} эпизод, и он тоже будет удалён:', few: 'В этом же файле хранятся ещё ${n} эпизода, и они тоже будут удалены:', many: 'В этом же файле хранятся ещё ${n} эпизодов, и они тоже будут удалены:', other: 'В этом же файле хранятся ещё ${n} эпизодов, и они тоже будут удалены:', ), 
-			'mediaMenu.deleteScopeUnverifiedProbeFailed' => 'Plezy не смог проверить, какие файлы будут удалены, поэтому может быть удалено больше, чем указанный выше элемент. Отмените и попробуйте снова либо удалите в любом случае.',
-			'mediaMenu.deleteScopeUnverifiedNoFileInfo' => 'Ваш сервер не предоставил сведения о файлах для этого элемента, поэтому Plezy не может проверить, какие файлы будут удалены. Может быть удалено больше, чем указанный выше элемент.',
-			'mediaMenu.mediaDeletedSuccessfully' => 'Медиаэлемент успешно удалён',
-			'mediaMenu.mediaFailedToDelete' => 'Не удалось удалить медиаэлемент',
-			'mediaMenu.rate' => 'Оценить',
-			'mediaMenu.playFromBeginning' => 'Воспроизвести сначала',
-			'mediaMenu.playVersion' => 'Воспроизвести версию...',
-			'rateSheet.title' => 'Оценить',
-			'rateSheet.server' => 'Сервер',
-			'rateSheet.favorite' => 'Добавить в избранное',
-			'rateSheet.favorited' => 'Добавлено в избранное',
-			'rateSheet.saved' => 'Сохранено',
-			'rateSheet.notAvailable' => 'Совпадений не найдено',
-			'rateSheet.noConnectedServices' => 'Подключите сервис в настройках, чтобы выставлять оценки в нём.',
-			'accessibility.mediaCardMovie' => ({required Object title}) => '${title}, фильм',
-			'accessibility.mediaCardShow' => ({required Object title}) => '${title}, сериал',
+			'fileInfo.versionId' => 'ID Ð²ÐµÑ€ÑÐ¸Ð¸',
+			'fileInfo.fileId' => 'ID Ñ„Ð°Ð¹Ð»Ð°',
+			'fileInfo.defaultAudioTrack' => 'ÐÑƒÐ´Ð¸Ð¾Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ° Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ',
+			'fileInfo.defaultSubtitleTrack' => 'Ð”Ð¾Ñ€Ð¾Ð¶ÐºÐ° ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð² Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ',
+			'fileInfo.subtitlesOff' => 'Ð’Ñ‹ÐºÐ».',
+			'fileInfo.flagDefault' => 'ÐŸÐ¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ',
+			'fileInfo.flagForced' => 'ÐŸÑ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð°Ñ',
+			'fileInfo.flagSelected' => 'Ð’Ñ‹Ð±Ñ€Ð°Ð½Ð°',
+			'fileInfo.flagExternal' => 'Ð’Ð½ÐµÑˆÐ½ÑÑ',
+			'fileInfo.flagHearingImpaired' => 'Ð”Ð»Ñ ÑÐ»Ð°Ð±Ð¾ÑÐ»Ñ‹ÑˆÐ°Ñ‰Ð¸Ñ…',
+			'fileInfo.flagDub' => 'Ð”ÑƒÐ±Ð»ÑÐ¶',
+			'fileInfo.flagOriginal' => 'ÐžÑ€Ð¸Ð³Ð¸Ð½Ð°Ð»',
+			'fileInfo.channelsMono' => 'ÐœÐ¾Ð½Ð¾',
+			'fileInfo.dolbyVisionProfile' => ({required Object profile}) => 'ÐŸÑ€Ð¾Ñ„Ð¸Ð»ÑŒ ${profile}',
+			'mediaMenu.markAsWatched' => 'ÐžÑ‚Ð¼ÐµÑ‚Ð¸Ñ‚ÑŒ ÐºÐ°Ðº Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ðµ',
+			'mediaMenu.markAsUnwatched' => 'ÐžÑ‚Ð¼ÐµÑ‚Ð¸Ñ‚ÑŒ ÐºÐ°Ðº Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ðµ',
+			'mediaMenu.removeFromContinueWatching' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¸Ð· Â«ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Â»',
+			'mediaMenu.viewDetails' => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ',
+			'mediaMenu.goToSeries' => 'ÐŸÐµÑ€ÐµÐ¹Ñ‚Ð¸ Ðº ÑÐµÑ€Ð¸Ð°Ð»Ñƒ',
+			'mediaMenu.shufflePlay' => 'Ð¡Ð»ÑƒÑ‡Ð°Ð¹Ð½Ð¾Ðµ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ',
+			'mediaMenu.shuffleNotAvailableOffline' => 'ÐŸÐµÑ€ÐµÐ¼ÐµÑˆÐ¸Ð²Ð°Ð½Ð¸Ðµ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ Ð¾Ñ„Ð»Ð°Ð¹Ð½',
+			'mediaMenu.fileInfo' => 'Ð˜Ð½Ñ„Ð¾Ñ€Ð¼Ð°Ñ†Ð¸Ñ Ð¾ Ñ„Ð°Ð¹Ð»Ðµ',
+			'mediaMenu.deleteEpisodeFromServer' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÐ¿Ð¸Ð·Ð¾Ð´ Ñ ÑÐµÑ€Ð²ÐµÑ€Ð°',
+			'mediaMenu.deleteSeasonFromServer' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÐµÐ·Ð¾Ð½ Ñ ÑÐµÑ€Ð²ÐµÑ€Ð°',
+			'mediaMenu.deleteShowFromServer' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÐµÑ€Ð¸Ð°Ð» Ñ ÑÐµÑ€Ð²ÐµÑ€Ð°',
+			'mediaMenu.deleteMovieFromServer' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ñ„Ð¸Ð»ÑŒÐ¼ Ñ ÑÐµÑ€Ð²ÐµÑ€Ð°',
+			'mediaMenu.deleteEpisodeTitle' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÑ‚Ð¾Ñ‚ ÑÐ¿Ð¸Ð·Ð¾Ð´?',
+			'mediaMenu.deleteSeasonTitle' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÑ‚Ð¾Ñ‚ ÑÐµÐ·Ð¾Ð½?',
+			'mediaMenu.deleteShowTitle' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÑ‚Ð¾Ñ‚ ÑÐµÑ€Ð¸Ð°Ð»?',
+			'mediaMenu.deleteMovieTitle' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÑ‚Ð¾Ñ‚ Ñ„Ð¸Ð»ÑŒÐ¼?',
+			'mediaMenu.deleteEpisodeConfirm' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÐ¿Ð¸Ð·Ð¾Ð´',
+			'mediaMenu.deleteSeasonConfirm' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÐµÐ·Ð¾Ð½',
+			'mediaMenu.deleteShowConfirm' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÐµÑ€Ð¸Ð°Ð»',
+			'mediaMenu.deleteMovieConfirm' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ñ„Ð¸Ð»ÑŒÐ¼',
+			'mediaMenu.deleteAnyway' => 'Ð’ÑÑ‘ Ñ€Ð°Ð²Ð½Ð¾ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ',
+			'mediaMenu.confirmDeleteTarget' => ({required Object title}) => 'ÐÐ°Ð²ÑÐµÐ³Ð´Ð° ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ ${title} Ñ Ð²Ð°ÑˆÐµÐ³Ð¾ ÑÐµÑ€Ð²ÐµÑ€Ð°?',
+			'mediaMenu.deleteMultipleWarning' => 'Ð­Ñ‚Ð¾ Ð²ÐºÐ»ÑŽÑ‡Ð°ÐµÑ‚ Ð²ÑÐµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹ Ð¸ Ð¸Ñ… Ñ„Ð°Ð¹Ð»Ñ‹.',
+			'mediaMenu.deleteEpisodeCountWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: 'Ð­Ñ‚Ð¾ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ ÑÐ¾Ð´ÐµÑ€Ð¶Ð°Ñ‰Ð¸Ð¹ÑÑ Ð² Ð½Ñ‘Ð¼ ${n} ÑÐ¿Ð¸Ð·Ð¾Ð´ Ð¸ ÐµÐ³Ð¾ Ñ„Ð°Ð¹Ð».', few: 'Ð­Ñ‚Ð¾ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ ÑÐ¾Ð´ÐµÑ€Ð¶Ð°Ñ‰Ð¸ÐµÑÑ Ð² Ð½Ñ‘Ð¼ ${n} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð° Ð¸ Ð¸Ñ… Ñ„Ð°Ð¹Ð»Ñ‹.', many: 'Ð­Ñ‚Ð¾ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ ÑÐ¾Ð´ÐµÑ€Ð¶Ð°Ñ‰Ð¸ÐµÑÑ Ð² Ð½Ñ‘Ð¼ ${n} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð² Ð¸ Ð¸Ñ… Ñ„Ð°Ð¹Ð»Ñ‹.', other: 'Ð­Ñ‚Ð¾ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ ÑÐ¾Ð´ÐµÑ€Ð¶Ð°Ñ‰Ð¸ÐµÑÑ Ð² Ð½Ñ‘Ð¼ ${n} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð² Ð¸ Ð¸Ñ… Ñ„Ð°Ð¹Ð»Ñ‹.', ), 
+			'mediaMenu.deleteMultiPartWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: 'Ð­Ñ‚Ð¾Ñ‚ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚ Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑÑ ÐºÐ°Ðº ${n} Ñ„Ð°Ð¹Ð», ÐºÐ¾Ñ‚Ð¾Ñ€Ñ‹Ð¹ Ð±ÑƒÐ´ÐµÑ‚ ÑƒÐ´Ð°Ð»Ñ‘Ð½.', few: 'Ð­Ñ‚Ð¾Ñ‚ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚ Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑÑ Ð² ${n} Ñ„Ð°Ð¹Ð»Ð°Ñ…, Ð¸ Ð²ÑÐµ Ð¾Ð½Ð¸ Ð±ÑƒÐ´ÑƒÑ‚ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹.', many: 'Ð­Ñ‚Ð¾Ñ‚ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚ Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑÑ Ð² ${n} Ñ„Ð°Ð¹Ð»Ð°Ñ…, Ð¸ Ð²ÑÐµ Ð¾Ð½Ð¸ Ð±ÑƒÐ´ÑƒÑ‚ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹.', other: 'Ð­Ñ‚Ð¾Ñ‚ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚ Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑÑ Ð² ${n} Ñ„Ð°Ð¹Ð»Ð°Ñ…, Ð¸ Ð²ÑÐµ Ð¾Ð½Ð¸ Ð±ÑƒÐ´ÑƒÑ‚ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹.', ), 
+			'mediaMenu.deleteSharedFileHeading' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: 'Ð’ ÑÑ‚Ð¾Ð¼ Ð¶Ðµ Ñ„Ð°Ð¹Ð»Ðµ Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑÑ ÐµÑ‰Ñ‘ ${n} ÑÐ¿Ð¸Ð·Ð¾Ð´, Ð¸ Ð¾Ð½ Ñ‚Ð¾Ð¶Ðµ Ð±ÑƒÐ´ÐµÑ‚ ÑƒÐ´Ð°Ð»Ñ‘Ð½:', few: 'Ð’ ÑÑ‚Ð¾Ð¼ Ð¶Ðµ Ñ„Ð°Ð¹Ð»Ðµ Ñ…Ñ€Ð°Ð½ÑÑ‚ÑÑ ÐµÑ‰Ñ‘ ${n} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð°, Ð¸ Ð¾Ð½Ð¸ Ñ‚Ð¾Ð¶Ðµ Ð±ÑƒÐ´ÑƒÑ‚ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹:', many: 'Ð’ ÑÑ‚Ð¾Ð¼ Ð¶Ðµ Ñ„Ð°Ð¹Ð»Ðµ Ñ…Ñ€Ð°Ð½ÑÑ‚ÑÑ ÐµÑ‰Ñ‘ ${n} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð², Ð¸ Ð¾Ð½Ð¸ Ñ‚Ð¾Ð¶Ðµ Ð±ÑƒÐ´ÑƒÑ‚ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹:', other: 'Ð’ ÑÑ‚Ð¾Ð¼ Ð¶Ðµ Ñ„Ð°Ð¹Ð»Ðµ Ñ…Ñ€Ð°Ð½ÑÑ‚ÑÑ ÐµÑ‰Ñ‘ ${n} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð², Ð¸ Ð¾Ð½Ð¸ Ñ‚Ð¾Ð¶Ðµ Ð±ÑƒÐ´ÑƒÑ‚ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹:', ), 
+			'mediaMenu.deleteScopeUnverifiedProbeFailed' => 'Frenzy Ð½Ðµ ÑÐ¼Ð¾Ð³ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ, ÐºÐ°ÐºÐ¸Ðµ Ñ„Ð°Ð¹Ð»Ñ‹ Ð±ÑƒÐ´ÑƒÑ‚ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹, Ð¿Ð¾ÑÑ‚Ð¾Ð¼Ñƒ Ð¼Ð¾Ð¶ÐµÑ‚ Ð±Ñ‹Ñ‚ÑŒ ÑƒÐ´Ð°Ð»ÐµÐ½Ð¾ Ð±Ð¾Ð»ÑŒÑˆÐµ, Ñ‡ÐµÐ¼ ÑƒÐºÐ°Ð·Ð°Ð½Ð½Ñ‹Ð¹ Ð²Ñ‹ÑˆÐµ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚. ÐžÑ‚Ð¼ÐµÐ½Ð¸Ñ‚Ðµ Ð¸ Ð¿Ð¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð° Ð»Ð¸Ð±Ð¾ ÑƒÐ´Ð°Ð»Ð¸Ñ‚Ðµ Ð² Ð»ÑŽÐ±Ð¾Ð¼ ÑÐ»ÑƒÑ‡Ð°Ðµ.',
+			'mediaMenu.deleteScopeUnverifiedNoFileInfo' => 'Ð’Ð°Ñˆ ÑÐµÑ€Ð²ÐµÑ€ Ð½Ðµ Ð¿Ñ€ÐµÐ´Ð¾ÑÑ‚Ð°Ð²Ð¸Ð» ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ Ð¾ Ñ„Ð°Ð¹Ð»Ð°Ñ… Ð´Ð»Ñ ÑÑ‚Ð¾Ð³Ð¾ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð°, Ð¿Ð¾ÑÑ‚Ð¾Ð¼Ñƒ Frenzy Ð½Ðµ Ð¼Ð¾Ð¶ÐµÑ‚ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ, ÐºÐ°ÐºÐ¸Ðµ Ñ„Ð°Ð¹Ð»Ñ‹ Ð±ÑƒÐ´ÑƒÑ‚ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹. ÐœÐ¾Ð¶ÐµÑ‚ Ð±Ñ‹Ñ‚ÑŒ ÑƒÐ´Ð°Ð»ÐµÐ½Ð¾ Ð±Ð¾Ð»ÑŒÑˆÐµ, Ñ‡ÐµÐ¼ ÑƒÐºÐ°Ð·Ð°Ð½Ð½Ñ‹Ð¹ Ð²Ñ‹ÑˆÐµ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚.',
+			'mediaMenu.mediaDeletedSuccessfully' => 'ÐœÐµÐ´Ð¸Ð°ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚ ÑƒÑÐ¿ÐµÑˆÐ½Ð¾ ÑƒÐ´Ð°Ð»Ñ‘Ð½',
+			'mediaMenu.mediaFailedToDelete' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¼ÐµÐ´Ð¸Ð°ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚',
+			'mediaMenu.rate' => 'ÐžÑ†ÐµÐ½Ð¸Ñ‚ÑŒ',
+			'mediaMenu.playFromBeginning' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸ ÑÐ½Ð°Ñ‡Ð°Ð»Ð°',
+			'mediaMenu.playVersion' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸ Ð²ÐµÑ€ÑÐ¸ÑŽ...',
+			'rateSheet.title' => 'ÐžÑ†ÐµÐ½Ð¸Ñ‚ÑŒ',
+			'rateSheet.server' => 'Ð¡ÐµÑ€Ð²ÐµÑ€',
+			'rateSheet.favorite' => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð² Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ðµ',
+			'rateSheet.favorited' => 'Ð”Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¾ Ð² Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ðµ',
+			'rateSheet.saved' => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½ÐµÐ½Ð¾',
+			'rateSheet.notAvailable' => 'Ð¡Ð¾Ð²Ð¿Ð°Ð´ÐµÐ½Ð¸Ð¹ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ð¾',
+			'rateSheet.noConnectedServices' => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ ÑÐµÑ€Ð²Ð¸Ñ Ð² Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ°Ñ…, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð²Ñ‹ÑÑ‚Ð°Ð²Ð»ÑÑ‚ÑŒ Ð¾Ñ†ÐµÐ½ÐºÐ¸ Ð² Ð½Ñ‘Ð¼.',
+			'accessibility.mediaCardMovie' => ({required Object title}) => '${title}, Ñ„Ð¸Ð»ÑŒÐ¼',
+			'accessibility.mediaCardShow' => ({required Object title}) => '${title}, ÑÐµÑ€Ð¸Ð°Ð»',
 			'accessibility.mediaCardEpisode' => ({required Object title, required Object episodeInfo}) => '${title}, ${episodeInfo}',
 			'accessibility.mediaCardSeason' => ({required Object title, required Object seasonInfo}) => '${title}, ${seasonInfo}',
-			'accessibility.mediaCardWatched' => 'просмотрено',
-			'accessibility.mediaCardPartiallyWatched' => ({required Object percent}) => 'просмотрено ${percent} процентов',
-			'accessibility.mediaCardUnwatched' => 'не просмотрено',
-			'accessibility.tapToPlay' => 'Нажмите для воспроизведения',
-			'accessibility.decrease' => 'Уменьшить',
-			'accessibility.increase' => 'Увеличить',
-			'accessibility.decreaseValue' => ({required Object label}) => 'Уменьшить ${label}',
-			'accessibility.increaseValue' => ({required Object label}) => 'Увеличить ${label}',
-			'accessibility.hue' => 'Цветовой тон',
-			'accessibility.saturation' => 'Насыщенность',
-			'accessibility.brightness' => 'Яркость',
-			'accessibility.hexColor' => 'Шестнадцатеричный цвет',
-			'accessibility.expandText' => 'Развернуть текст',
-			'accessibility.collapseText' => 'Свернуть текст',
-			'accessibility.alphabetNavigation' => 'Навигация по алфавиту',
-			'accessibility.alphabetScrollHint' => 'Проведите вверх или вниз для перехода по буквам',
-			'accessibility.rowColumnPosition' => ({required Object row, required Object rowCount, required Object column, required Object columnCount}) => 'Строка ${row} из ${rowCount}, столбец ${column} из ${columnCount}',
-			'accessibility.rowPosition' => ({required Object row, required Object rowCount}) => 'Строка ${row} из ${rowCount}',
-			'accessibility.autoScrollPlay' => 'Запустить автопрокрутку',
-			'accessibility.autoScrollPause' => 'Приостановить автопрокрутку',
+			'accessibility.mediaCardWatched' => 'Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð¾',
+			'accessibility.mediaCardPartiallyWatched' => ({required Object percent}) => 'Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð¾ ${percent} Ð¿Ñ€Ð¾Ñ†ÐµÐ½Ñ‚Ð¾Ð²',
+			'accessibility.mediaCardUnwatched' => 'Ð½Ðµ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð¾',
+			'accessibility.tapToPlay' => 'ÐÐ°Ð¶Ð¼Ð¸Ñ‚Ðµ Ð´Ð»Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ',
+			'accessibility.decrease' => 'Ð£Ð¼ÐµÐ½ÑŒÑˆÐ¸Ñ‚ÑŒ',
+			'accessibility.increase' => 'Ð£Ð²ÐµÐ»Ð¸Ñ‡Ð¸Ñ‚ÑŒ',
+			'accessibility.decreaseValue' => ({required Object label}) => 'Ð£Ð¼ÐµÐ½ÑŒÑˆÐ¸Ñ‚ÑŒ ${label}',
+			'accessibility.increaseValue' => ({required Object label}) => 'Ð£Ð²ÐµÐ»Ð¸Ñ‡Ð¸Ñ‚ÑŒ ${label}',
+			'accessibility.hue' => 'Ð¦Ð²ÐµÑ‚Ð¾Ð²Ð¾Ð¹ Ñ‚Ð¾Ð½',
+			'accessibility.saturation' => 'ÐÐ°ÑÑ‹Ñ‰ÐµÐ½Ð½Ð¾ÑÑ‚ÑŒ',
+			'accessibility.brightness' => 'Ð¯Ñ€ÐºÐ¾ÑÑ‚ÑŒ',
+			'accessibility.hexColor' => 'Ð¨ÐµÑÑ‚Ð½Ð°Ð´Ñ†Ð°Ñ‚ÐµÑ€Ð¸Ñ‡Ð½Ñ‹Ð¹ Ñ†Ð²ÐµÑ‚',
+			'accessibility.expandText' => 'Ð Ð°Ð·Ð²ÐµÑ€Ð½ÑƒÑ‚ÑŒ Ñ‚ÐµÐºÑÑ‚',
+			'accessibility.collapseText' => 'Ð¡Ð²ÐµÑ€Ð½ÑƒÑ‚ÑŒ Ñ‚ÐµÐºÑÑ‚',
+			'accessibility.alphabetNavigation' => 'ÐÐ°Ð²Ð¸Ð³Ð°Ñ†Ð¸Ñ Ð¿Ð¾ Ð°Ð»Ñ„Ð°Ð²Ð¸Ñ‚Ñƒ',
+			'accessibility.alphabetScrollHint' => 'ÐŸÑ€Ð¾Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð²Ð²ÐµÑ€Ñ… Ð¸Ð»Ð¸ Ð²Ð½Ð¸Ð· Ð´Ð»Ñ Ð¿ÐµÑ€ÐµÑ…Ð¾Ð´Ð° Ð¿Ð¾ Ð±ÑƒÐºÐ²Ð°Ð¼',
+			'accessibility.rowColumnPosition' => ({required Object row, required Object rowCount, required Object column, required Object columnCount}) => 'Ð¡Ñ‚Ñ€Ð¾ÐºÐ° ${row} Ð¸Ð· ${rowCount}, ÑÑ‚Ð¾Ð»Ð±ÐµÑ† ${column} Ð¸Ð· ${columnCount}',
+			'accessibility.rowPosition' => ({required Object row, required Object rowCount}) => 'Ð¡Ñ‚Ñ€Ð¾ÐºÐ° ${row} Ð¸Ð· ${rowCount}',
+			'accessibility.autoScrollPlay' => 'Ð—Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ Ð°Ð²Ñ‚Ð¾Ð¿Ñ€Ð¾ÐºÑ€ÑƒÑ‚ÐºÑƒ',
+			'accessibility.autoScrollPause' => 'ÐŸÑ€Ð¸Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð°Ð²Ñ‚Ð¾Ð¿Ñ€Ð¾ÐºÑ€ÑƒÑ‚ÐºÑƒ',
 			'accessibility.hueShort' => 'H',
 			'accessibility.saturationShort' => 'S',
 			'accessibility.valueShort' => 'V',
-			'tooltips.shufflePlay' => 'Случайное воспроизведение',
-			'tooltips.playTrailer' => 'Воспроизвести трейлер',
-			'tooltips.markAsWatched' => 'Отметить как просмотренное',
-			'tooltips.markAsUnwatched' => 'Отметить как непросмотренное',
-			'audioTracks.track' => ({required Object n}) => 'Аудиодорожка ${n}',
-			'videoControls.audioLabel' => 'Аудио',
-			'videoControls.subtitlesLabel' => 'Субтитры',
+			'tooltips.shufflePlay' => 'Ð¡Ð»ÑƒÑ‡Ð°Ð¹Ð½Ð¾Ðµ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ',
+			'tooltips.playTrailer' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸ Ñ‚Ñ€ÐµÐ¹Ð»ÐµÑ€',
+			'tooltips.markAsWatched' => 'ÐžÑ‚Ð¼ÐµÑ‚Ð¸Ñ‚ÑŒ ÐºÐ°Ðº Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ðµ',
+			'tooltips.markAsUnwatched' => 'ÐžÑ‚Ð¼ÐµÑ‚Ð¸Ñ‚ÑŒ ÐºÐ°Ðº Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ðµ',
+			'audioTracks.track' => ({required Object n}) => 'ÐÑƒÐ´Ð¸Ð¾Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ° ${n}',
+			'videoControls.audioLabel' => 'ÐÑƒÐ´Ð¸Ð¾',
+			'videoControls.subtitlesLabel' => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹',
 			'videoControls.addTime' => ({required Object amount, required Object unit}) => '+${amount}${unit}',
-			'videoControls.letterbox' => 'Вписать в экран',
-			'videoControls.fillScreen' => 'Заполнить экран',
-			'videoControls.stretch' => 'Растянуть',
-			'videoControls.lockRotation' => 'Заблокировать поворот',
-			'videoControls.unlockRotation' => 'Разблокировать поворот',
-			'videoControls.timerActive' => 'Таймер активен',
-			'videoControls.playbackWillPauseIn' => ({required Object duration}) => 'Воспроизведение будет приостановлено через ${duration}',
-			'videoControls.sleepTimerEndOfVideo' => 'Конец текущего видео',
-			'videoControls.sleepTimerStopAtHeader' => 'Остановить на',
-			'videoControls.sleepTimerDurationHeader' => 'Таймер',
-			'videoControls.playbackWillPauseAtEnd' => 'Воспроизведение будет приостановлено в конце этого видео',
-			'videoControls.stillWatching' => 'Всё ещё смотрите?',
-			'videoControls.pausingIn' => ({required Object seconds}) => 'Пауза через ${seconds}с',
-			'videoControls.continueWatching' => 'Продолжить',
-			'videoControls.autoPlayNext' => 'Автовоспроизведение следующего',
-			'videoControls.playNext' => 'Следующее',
-			'videoControls.playButton' => 'Воспроизвести',
-			'videoControls.pauseButton' => 'Пауза',
-			'videoControls.playbackPaused' => 'На паузе',
-			'videoControls.playbackResumed' => 'Воспроизведение',
-			'videoControls.loadingVideo' => 'Загрузка видео',
-			'videoControls.showPlaybackControls' => 'Показать элементы управления воспроизведением',
-			'videoControls.hidePlaybackControls' => 'Скрыть элементы управления воспроизведением',
-			'videoControls.seekBackwardButton' => ({required Object seconds}) => 'Перемотать назад на ${seconds} с',
-			'videoControls.seekForwardButton' => ({required Object seconds}) => 'Перемотать вперёд на ${seconds} с',
-			'videoControls.previousButton' => 'Предыдущий эпизод',
-			'videoControls.nextButton' => 'Следующий эпизод',
-			'videoControls.previousChapterButton' => 'Предыдущая глава',
-			'videoControls.nextChapterButton' => 'Следующая глава',
-			'videoControls.muteButton' => 'Без звука',
-			'videoControls.unmuteButton' => 'Включить звук',
-			'videoControls.settingsButton' => 'Настройки воспроизведения',
-			'videoControls.tracksButton' => 'Аудио и субтитры',
-			'videoControls.chaptersButton' => 'Главы',
-			'videoControls.versionQualityButton' => 'Версия и качество',
-			'videoControls.versionColumnHeader' => 'Версия',
-			'videoControls.qualityColumnHeader' => 'Качество',
-			'videoControls.qualityOriginal' => 'Оригинал',
-			'videoControls.qualityPresetLabel' => ({required Object resolution, required Object bitrate}) => '${resolution}p ${bitrate} Мбит/с',
-			'videoControls.transcodeUnavailableFallback' => 'Транскодирование недоступно — воспроизведение в оригинальном качестве',
-			'videoControls.subtitleUnavailableFallback' => 'Не удалось загрузить выбранные субтитры — воспроизведение продолжится без субтитров',
-			'videoControls.pipButton' => 'Режим «картинка в картинке»',
-			'videoControls.aspectRatioButton' => 'Соотношение сторон',
-			'videoControls.ambientLighting' => 'Фоновая подсветка',
-			'videoControls.fullscreenButton' => 'Полноэкранный режим',
-			'videoControls.exitFullscreenButton' => 'Выйти из полноэкранного режима',
-			'videoControls.alwaysOnTopButton' => 'Всегда поверх',
-			'videoControls.rotationLockButton' => 'Блокировка поворота',
-			'videoControls.lockScreen' => 'Заблокировать экран',
-			'videoControls.screenLockButton' => 'Блокировка экрана',
-			'videoControls.timelineSlider' => 'Временная шкала',
-			'videoControls.volumeSlider' => 'Уровень громкости',
-			'videoControls.endsAt' => ({required Object time}) => 'Закончится в ${time}',
-			'videoControls.pipActive' => 'Воспроизводится в режиме «картинка в картинке»',
-			'videoControls.pipFailed' => 'Не удалось запустить режим «картинка в картинке»',
-			'videoControls.screenshotSaved' => 'Снимок экрана сохранён',
-			'videoControls.screenshotFailed' => 'Не удалось сделать снимок экрана',
-			'videoControls.zoomPercent' => ({required Object percent}) => 'Масштаб ${percent}%',
-			'videoControls.volumePercent' => ({required Object percent}) => 'Громкость ${percent}%',
-			'videoControls.pipErrors.androidVersion' => 'Требуется Android 8.0 или новее',
-			'videoControls.pipErrors.iosVersion' => 'Требуется iOS 15.0 или новее',
-			'videoControls.pipErrors.permissionDisabled' => 'Режим «картинка в картинке» отключён. Включите его в системных настройках.',
-			'videoControls.pipErrors.notSupported' => 'Устройство не поддерживает режим «картинка в картинке»',
-			'videoControls.pipErrors.voSwitchFailed' => 'Не удалось переключить видеовыход для «картинки в картинке»',
-			'videoControls.pipErrors.failed' => 'Не удалось запустить режим «картинка в картинке»',
-			'videoControls.pipErrors.prepareFailed' => 'Не удалось подготовить режим «картинка в картинке»',
-			'videoControls.pipErrors.unknown' => ({required Object error}) => 'Произошла ошибка: ${error}',
-			'videoControls.chapters' => 'Главы',
-			'videoControls.noChaptersAvailable' => 'Главы недоступны',
-			'videoControls.queue' => 'Очередь',
-			'videoControls.noQueueItems' => 'В очереди нет элементов',
-			'videoControls.noAudioDevicesAvailable' => 'Нет доступных аудиоустройств',
-			'videoControls.searchSubtitles' => 'Поиск субтитров',
-			'videoControls.language' => 'Язык',
-			'videoControls.noSubtitlesFound' => 'Субтитры не найдены',
-			'videoControls.subtitleDownloaded' => 'Субтитры загружены',
-			'videoControls.subtitleDownloadedNotApplied' => 'Субтитры загружены, но их не удалось выбрать',
-			'videoControls.subtitleDownloadFailed' => 'Не удалось загрузить субтитры',
-			'videoControls.subtitleDownloadTimedOut' => 'Субтитры не появились вовремя. Возможно, загрузка не удалась',
-			'videoControls.searchLanguages' => 'Поиск языков...',
-			'videoControls.skipIntro' => 'Пропустить заставку',
-			'videoControls.skipCredits' => 'Пропустить титры',
-			'videoControls.nextEpisode' => 'Следующий эпизод',
-			'videoControls.subtitleTrack' => ({required Object n}) => 'Дорожка ${n}',
-			'videoControls.subtitleFile' => ({required Object name}) => 'Субтитры ${name}',
-			'videoControls.forcedTrack' => ({required Object label}) => '${label} (принудительная)',
-			'videoControls.osdSubtitlesOff' => 'Субтитры: выкл.',
-			'videoControls.osdSubtitles' => ({required Object track}) => 'Субтитры: ${track}',
-			'videoControls.osdAudio' => ({required Object track}) => 'Аудио: ${track}',
-			'messages.markedAsWatched' => 'Отмечено как просмотренное',
-			'messages.markedAsUnwatched' => 'Отмечено как непросмотренное',
-			'messages.markedAsWatchedOffline' => 'Отмечено как просмотренное (синхронизируется при подключении)',
-			'messages.markedAsUnwatchedOffline' => 'Отмечено как непросмотренное (синхронизируется при подключении)',
-			'messages.autoRemovedWatchedDownload' => ({required Object title}) => 'Автоудалено: ${title}',
-			'messages.autoRemovedWatchedDownloads' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: 'Автоматически удалена ${n} просмотренная загрузка', few: 'Автоматически удалены ${n} просмотренные загрузки', many: 'Автоматически удалено ${n} просмотренных загрузок', other: 'Автоматически удалено ${n} просмотренной загрузки', ), 
-			'messages.removedFromContinueWatching' => 'Удалено из «Продолжить просмотр»',
-			'messages.errorLoading' => ({required Object error}) => 'Ошибка: ${error}',
-			'messages.searchPartialResults' => 'Поиск по некоторым медиасерверам не удался. Показываем доступные результаты.',
-			'messages.streamInterrupted' => 'Поток прервался. Нажмите «Воспроизвести» или перемотайте, чтобы повторить попытку.',
-			'messages.liveStreamInterrupted' => 'Прямая трансляция прервалась. Нажмите «Воспроизвести», чтобы повторить попытку.',
-			'messages.fileInfoNotAvailable' => 'Информация о файле недоступна',
-			'messages.playbackAuthenticationRequired' => 'Чтобы воспроизвести этот материал, снова войдите на медиасервер.',
-			'messages.playbackServerUnavailable' => 'Медиасервер недоступен. Попробуйте позже.',
-			'messages.playbackDataInvalid' => 'Сервер вернул некорректные сведения для воспроизведения.',
-			'messages.playbackCancelled' => 'Воспроизведение отменено.',
-			'messages.playbackFailed' => 'Не удалось начать воспроизведение.',
-			'messages.playbackFailedDetail' => ({required Object error}) => 'Не удалось начать воспроизведение: ${error}',
-			'messages.audioOutputFailed' => 'Аудиовыход перестал отвечать. Проверьте аудиоподключение телевизора или ресивера; если в других приложениях тоже нет звука, перезагрузите устройство.',
-			'messages.mediaUnavailable' => 'Этот контент больше недоступен.',
-			'messages.errorLoadingFileInfo' => ({required Object error}) => 'Ошибка загрузки информации о файле: ${error}',
-			'messages.errorLoadingSeries' => 'Ошибка загрузки сериала',
-			'messages.musicNotSupported' => 'Воспроизведение музыки пока не поддерживается',
-			'messages.noDescriptionAvailable' => 'Описание недоступно',
-			'messages.noProfilesAvailable' => 'Профили недоступны',
-			'messages.contactAdminForProfiles' => 'Обратитесь к администратору сервера для добавления профилей',
-			'messages.unableToDetermineLibrarySection' => 'Не удаётся определить раздел библиотеки для этого элемента',
-			'messages.logsCleared' => 'Логи очищены',
-			'messages.logsCopied' => 'Логи скопированы в буфер обмена',
-			'messages.noLogsAvailable' => 'Логи отсутствуют',
-			'messages.libraryScanning' => ({required Object title}) => 'Сканирование "${title}"...',
-			'messages.libraryScanStarted' => ({required Object title}) => 'Сканирование библиотеки начато для "${title}"',
-			'messages.libraryScanFailed' => ({required Object error}) => 'Не удалось отсканировать библиотеку: ${error}',
-			'messages.metadataRefreshing' => ({required Object title}) => 'Обновление метаданных "${title}"...',
-			'messages.metadataRefreshStarted' => ({required Object title}) => 'Обновление метаданных начато для "${title}"',
-			'messages.metadataRefreshFailed' => ({required Object error}) => 'Не удалось обновить метаданные: ${error}',
-			'messages.logoutConfirm' => 'Вы уверены, что хотите выйти?',
-			'messages.noSeasonsFound' => 'Сезоны не найдены',
-			'messages.seasonsLoadFailed' => 'Не удалось загрузить сезоны',
-			'messages.noEpisodesFound' => 'Эпизоды в первом сезоне не найдены',
-			'messages.noEpisodesFoundGeneral' => 'Эпизоды не найдены',
-			'messages.episodesLoadFailed' => 'Не удалось загрузить эпизоды',
-			'messages.noResultsFound' => 'Результаты не найдены',
-			'messages.sleepTimerSet' => ({required Object label}) => 'Таймер сна установлен на ${label}',
-			'messages.noItemsAvailable' => 'Нет доступных элементов',
-			'messages.failedToCreatePlayQueueNoItems' => 'Не удалось создать очередь воспроизведения — нет элементов',
-			'messages.failedPlayback' => ({required Object action, required Object error}) => 'Не удалось ${action}: ${error}',
-			'messages.switchingToCompatiblePlayer' => 'Переключение на совместимый плеер...',
-			'messages.serverLimitTitle' => 'Ошибка воспроизведения',
-			'messages.serverLimitBody' => 'Ошибка сервера (HTTP 500). Лимит пропускной способности/транскодирования, вероятно, отклонил сессию. Попросите владельца изменить настройки.',
-			'messages.mediaUnreadableTitle' => 'Файл недоступен',
-			'messages.mediaUnreadableBody' => 'Сервер нашёл этот элемент, но не смог прочитать его файл (HTTP 404). Вероятно, файл был перемещён, удалён или его хранилище недоступно. Попросите владельца сервера проверить файл и пересканировать библиотеку.',
-			'messages.serverBusyTitle' => 'Поток недоступен',
-			'messages.serverBusyBody' => 'Сервер продолжает отклонять запросы на потоковую передачу этого файла (HTTP 503). Возможно, он перезапускается, перегружен или хранилище с файлом недоступно. Повторите попытку через некоторое время. Если это продолжает происходить, попросите владельца сервера проверить сервер и хранилище с файлом.',
-			'messages.playbackNotAllowedTitle' => 'Воспроизведение запрещено',
-			'messages.playbackNotAllowedBody' => 'Сервер отказал в потоковой передаче этого элемента (HTTP 403). Возможно, у вашей учётной записи нет разрешения на его воспроизведение или сервер разрешает воспроизведение только в своей локальной сети.',
-			'messages.logsUploaded' => 'Логи загружены',
-			'messages.logsUploadFailed' => 'Не удалось загрузить логи',
-			'messages.logId' => 'ID лога',
-			'messages.burnedSubtitlesUseMenu' => 'Субтитры встроены в этот поток. Изменить их можно в меню субтитров.',
-			'messages.noVideoUrl' => 'URL видео недоступен',
-			'messages.playbackNoMediaSources' => 'Сервер не вернул пригодных для воспроизведения медиаисточников',
-			'messages.playbackDataNotPrepared' => 'Воспроизведение началось до того, как данные были готовы',
-			'messages.streamSelectionUnavailable' => 'Выбор потоков недоступен для этого источника',
-			'messages.streamSelectionFailed' => 'Не удалось применить выбранные потоки',
-			'messages.trackSelectionNotRemembered' => 'Этот выбор дорожки действует только для текущего воспроизведения.',
-			'messages.serverUnavailableForProfile' => 'Для активного профиля нет доступных серверов',
-			'subtitlingStyling.text' => 'Текст',
-			'subtitlingStyling.border' => 'Обводка',
-			'subtitlingStyling.background' => 'Фон',
-			'subtitlingStyling.fontSize' => 'Размер шрифта',
-			'subtitlingStyling.textColor' => 'Цвет текста',
-			'subtitlingStyling.borderSize' => 'Размер обводки',
-			'subtitlingStyling.borderColor' => 'Цвет обводки',
-			'subtitlingStyling.backgroundOpacity' => 'Прозрачность фона',
-			'subtitlingStyling.backgroundColor' => 'Цвет фона',
-			'subtitlingStyling.position' => 'Позиция',
-			'subtitlingStyling.assOverride' => 'Переопределение ASS',
-			'subtitlingStyling.overrideScale' => 'Масштаб',
-			'subtitlingStyling.overrideForce' => 'Принудительно',
-			'subtitlingStyling.overrideStrip' => 'Удалить стили',
-			'subtitlingStyling.positionTop' => 'Сверху',
-			'subtitlingStyling.positionBottom' => 'Снизу',
-			'subtitlingStyling.useMargins' => 'Использовать поля',
-			'subtitlingStyling.useMarginsDescription' => 'Разрешить текстовым субтитрам размещаться в области за пределами видео. Стилизованные субтитры могут сохранять исходное положение.',
-			'subtitlingStyling.anchorToScreen' => 'Привязка к экрану',
-			'subtitlingStyling.anchorToScreenDescription' => 'Показывать текстовые субтитры в чёрных полосах под широкоформатным видео',
-			'subtitlingStyling.bold' => 'Жирный',
-			'subtitlingStyling.italic' => 'Курсив',
-			'subtitlingStyling.renderResolution' => 'Разрешение отрисовки',
-			'subtitlingStyling.renderResolutionScreen' => 'Разрешение экрана',
-			'subtitlingStyling.renderResolutionVideo' => 'Разрешение видео',
+			'videoControls.letterbox' => 'Ð’Ð¿Ð¸ÑÐ°Ñ‚ÑŒ Ð² ÑÐºÑ€Ð°Ð½',
+			'videoControls.fillScreen' => 'Ð—Ð°Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÑŒ ÑÐºÑ€Ð°Ð½',
+			'videoControls.stretch' => 'Ð Ð°ÑÑ‚ÑÐ½ÑƒÑ‚ÑŒ',
+			'videoControls.lockRotation' => 'Ð—Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾Ð²Ð¾Ñ€Ð¾Ñ‚',
+			'videoControls.unlockRotation' => 'Ð Ð°Ð·Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾Ð²Ð¾Ñ€Ð¾Ñ‚',
+			'videoControls.timerActive' => 'Ð¢Ð°Ð¹Ð¼ÐµÑ€ Ð°ÐºÑ‚Ð¸Ð²ÐµÐ½',
+			'videoControls.playbackWillPauseIn' => ({required Object duration}) => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð±ÑƒÐ´ÐµÑ‚ Ð¿Ñ€Ð¸Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð¾ Ñ‡ÐµÑ€ÐµÐ· ${duration}',
+			'videoControls.sleepTimerEndOfVideo' => 'ÐšÐ¾Ð½ÐµÑ† Ñ‚ÐµÐºÑƒÑ‰ÐµÐ³Ð¾ Ð²Ð¸Ð´ÐµÐ¾',
+			'videoControls.sleepTimerStopAtHeader' => 'ÐžÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð½Ð°',
+			'videoControls.sleepTimerDurationHeader' => 'Ð¢Ð°Ð¹Ð¼ÐµÑ€',
+			'videoControls.playbackWillPauseAtEnd' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð±ÑƒÐ´ÐµÑ‚ Ð¿Ñ€Ð¸Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð¾ Ð² ÐºÐ¾Ð½Ñ†Ðµ ÑÑ‚Ð¾Ð³Ð¾ Ð²Ð¸Ð´ÐµÐ¾',
+			'videoControls.stillWatching' => 'Ð’ÑÑ‘ ÐµÑ‰Ñ‘ ÑÐ¼Ð¾Ñ‚Ñ€Ð¸Ñ‚Ðµ?',
+			'videoControls.pausingIn' => ({required Object seconds}) => 'ÐŸÐ°ÑƒÐ·Ð° Ñ‡ÐµÑ€ÐµÐ· ${seconds}Ñ',
+			'videoControls.continueWatching' => 'ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ',
+			'videoControls.autoPlayNext' => 'ÐÐ²Ñ‚Ð¾Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ ÑÐ»ÐµÐ´ÑƒÑŽÑ‰ÐµÐ³Ð¾',
+			'videoControls.playNext' => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰ÐµÐµ',
+			'videoControls.playButton' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸',
+			'videoControls.pauseButton' => 'ÐŸÐ°ÑƒÐ·Ð°',
+			'videoControls.playbackPaused' => 'ÐÐ° Ð¿Ð°ÑƒÐ·Ðµ',
+			'videoControls.playbackResumed' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ',
+			'videoControls.loadingVideo' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ð²Ð¸Ð´ÐµÐ¾',
+			'videoControls.showPlaybackControls' => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ñ‹ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸ÐµÐ¼',
+			'videoControls.hidePlaybackControls' => 'Ð¡ÐºÑ€Ñ‹Ñ‚ÑŒ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ñ‹ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸ÐµÐ¼',
+			'videoControls.seekBackwardButton' => ({required Object seconds}) => 'ÐŸÐµÑ€ÐµÐ¼Ð¾Ñ‚Ð°Ñ‚ÑŒ Ð½Ð°Ð·Ð°Ð´ Ð½Ð° ${seconds} Ñ',
+			'videoControls.seekForwardButton' => ({required Object seconds}) => 'ÐŸÐµÑ€ÐµÐ¼Ð¾Ñ‚Ð°Ñ‚ÑŒ Ð²Ð¿ÐµÑ€Ñ‘Ð´ Ð½Ð° ${seconds} Ñ',
+			'videoControls.previousButton' => 'ÐŸÑ€ÐµÐ´Ñ‹Ð´ÑƒÑ‰Ð¸Ð¹ ÑÐ¿Ð¸Ð·Ð¾Ð´',
+			'videoControls.nextButton' => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð¸Ð¹ ÑÐ¿Ð¸Ð·Ð¾Ð´',
+			'videoControls.previousChapterButton' => 'ÐŸÑ€ÐµÐ´Ñ‹Ð´ÑƒÑ‰Ð°Ñ Ð³Ð»Ð°Ð²Ð°',
+			'videoControls.nextChapterButton' => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð°Ñ Ð³Ð»Ð°Ð²Ð°',
+			'videoControls.muteButton' => 'Ð‘ÐµÐ· Ð·Ð²ÑƒÐºÐ°',
+			'videoControls.unmuteButton' => 'Ð’ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Ð·Ð²ÑƒÐº',
+			'videoControls.settingsButton' => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ',
+			'videoControls.tracksButton' => 'ÐÑƒÐ´Ð¸Ð¾ Ð¸ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹',
+			'videoControls.chaptersButton' => 'Ð“Ð»Ð°Ð²Ñ‹',
+			'videoControls.versionQualityButton' => 'Ð’ÐµÑ€ÑÐ¸Ñ Ð¸ ÐºÐ°Ñ‡ÐµÑÑ‚Ð²Ð¾',
+			'videoControls.versionColumnHeader' => 'Ð’ÐµÑ€ÑÐ¸Ñ',
+			'videoControls.qualityColumnHeader' => 'ÐšÐ°Ñ‡ÐµÑÑ‚Ð²Ð¾',
+			'videoControls.qualityOriginal' => 'ÐžÑ€Ð¸Ð³Ð¸Ð½Ð°Ð»',
+			'videoControls.qualityPresetLabel' => ({required Object resolution, required Object bitrate}) => '${resolution}p ${bitrate} ÐœÐ±Ð¸Ñ‚/Ñ',
+			'videoControls.transcodeUnavailableFallback' => 'Ð¢Ñ€Ð°Ð½ÑÐºÐ¾Ð´Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ â€” Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð² Ð¾Ñ€Ð¸Ð³Ð¸Ð½Ð°Ð»ÑŒÐ½Ð¾Ð¼ ÐºÐ°Ñ‡ÐµÑÑ‚Ð²Ðµ',
+			'videoControls.subtitleUnavailableFallback' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð²Ñ‹Ð±Ñ€Ð°Ð½Ð½Ñ‹Ðµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ â€” Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð¿Ñ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑÑ Ð±ÐµÐ· ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²',
+			'videoControls.pipButton' => 'Ð ÐµÐ¶Ð¸Ð¼ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ° Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ»',
+			'videoControls.aspectRatioButton' => 'Ð¡Ð¾Ð¾Ñ‚Ð½Ð¾ÑˆÐµÐ½Ð¸Ðµ ÑÑ‚Ð¾Ñ€Ð¾Ð½',
+			'videoControls.ambientLighting' => 'Ð¤Ð¾Ð½Ð¾Ð²Ð°Ñ Ð¿Ð¾Ð´ÑÐ²ÐµÑ‚ÐºÐ°',
+			'videoControls.fullscreenButton' => 'ÐŸÐ¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ñ‹Ð¹ Ñ€ÐµÐ¶Ð¸Ð¼',
+			'videoControls.exitFullscreenButton' => 'Ð’Ñ‹Ð¹Ñ‚Ð¸ Ð¸Ð· Ð¿Ð¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ð¾Ð³Ð¾ Ñ€ÐµÐ¶Ð¸Ð¼Ð°',
+			'videoControls.alwaysOnTopButton' => 'Ð’ÑÐµÐ³Ð´Ð° Ð¿Ð¾Ð²ÐµÑ€Ñ…',
+			'videoControls.rotationLockButton' => 'Ð‘Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²ÐºÐ° Ð¿Ð¾Ð²Ð¾Ñ€Ð¾Ñ‚Ð°',
+			'videoControls.lockScreen' => 'Ð—Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ ÑÐºÑ€Ð°Ð½',
+			'videoControls.screenLockButton' => 'Ð‘Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²ÐºÐ° ÑÐºÑ€Ð°Ð½Ð°',
+			'videoControls.timelineSlider' => 'Ð’Ñ€ÐµÐ¼ÐµÐ½Ð½Ð°Ñ ÑˆÐºÐ°Ð»Ð°',
+			'videoControls.volumeSlider' => 'Ð£Ñ€Ð¾Ð²ÐµÐ½ÑŒ Ð³Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚Ð¸',
+			'videoControls.endsAt' => ({required Object time}) => 'Ð—Ð°ÐºÐ¾Ð½Ñ‡Ð¸Ñ‚ÑÑ Ð² ${time}',
+			'videoControls.pipActive' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑÑ Ð² Ñ€ÐµÐ¶Ð¸Ð¼Ðµ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ° Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ»',
+			'videoControls.pipFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ Ñ€ÐµÐ¶Ð¸Ð¼ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ° Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ»',
+			'videoControls.screenshotSaved' => 'Ð¡Ð½Ð¸Ð¼Ð¾Ðº ÑÐºÑ€Ð°Ð½Ð° ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½',
+			'videoControls.screenshotFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ´ÐµÐ»Ð°Ñ‚ÑŒ ÑÐ½Ð¸Ð¼Ð¾Ðº ÑÐºÑ€Ð°Ð½Ð°',
+			'videoControls.zoomPercent' => ({required Object percent}) => 'ÐœÐ°ÑÑˆÑ‚Ð°Ð± ${percent}%',
+			'videoControls.volumePercent' => ({required Object percent}) => 'Ð“Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚ÑŒ ${percent}%',
+			'videoControls.pipErrors.androidVersion' => 'Ð¢Ñ€ÐµÐ±ÑƒÐµÑ‚ÑÑ Android 8.0 Ð¸Ð»Ð¸ Ð½Ð¾Ð²ÐµÐµ',
+			'videoControls.pipErrors.iosVersion' => 'Ð¢Ñ€ÐµÐ±ÑƒÐµÑ‚ÑÑ iOS 15.0 Ð¸Ð»Ð¸ Ð½Ð¾Ð²ÐµÐµ',
+			'videoControls.pipErrors.permissionDisabled' => 'Ð ÐµÐ¶Ð¸Ð¼ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ° Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ» Ð¾Ñ‚ÐºÐ»ÑŽÑ‡Ñ‘Ð½. Ð’ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ ÐµÐ³Ð¾ Ð² ÑÐ¸ÑÑ‚ÐµÐ¼Ð½Ñ‹Ñ… Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ°Ñ….',
+			'videoControls.pipErrors.notSupported' => 'Ð£ÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð¾ Ð½Ðµ Ð¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÑ‚ Ñ€ÐµÐ¶Ð¸Ð¼ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ° Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ»',
+			'videoControls.pipErrors.voSwitchFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿ÐµÑ€ÐµÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Ð²Ð¸Ð´ÐµÐ¾Ð²Ñ‹Ñ…Ð¾Ð´ Ð´Ð»Ñ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ¸ Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ»',
+			'videoControls.pipErrors.failed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ Ñ€ÐµÐ¶Ð¸Ð¼ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ° Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ»',
+			'videoControls.pipErrors.prepareFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ð¾Ð´Ð³Ð¾Ñ‚Ð¾Ð²Ð¸Ñ‚ÑŒ Ñ€ÐµÐ¶Ð¸Ð¼ Â«ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐ° Ð² ÐºÐ°Ñ€Ñ‚Ð¸Ð½ÐºÐµÂ»',
+			'videoControls.pipErrors.unknown' => ({required Object error}) => 'ÐŸÑ€Ð¾Ð¸Ð·Ð¾ÑˆÐ»Ð° Ð¾ÑˆÐ¸Ð±ÐºÐ°: ${error}',
+			'videoControls.chapters' => 'Ð“Ð»Ð°Ð²Ñ‹',
+			'videoControls.noChaptersAvailable' => 'Ð“Ð»Ð°Ð²Ñ‹ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹',
+			'videoControls.queue' => 'ÐžÑ‡ÐµÑ€ÐµÐ´ÑŒ',
+			'videoControls.noQueueItems' => 'Ð’ Ð¾Ñ‡ÐµÑ€ÐµÐ´Ð¸ Ð½ÐµÑ‚ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð¾Ð²',
+			'videoControls.noAudioDevicesAvailable' => 'ÐÐµÑ‚ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹Ñ… Ð°ÑƒÐ´Ð¸Ð¾ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²',
+			'videoControls.searchSubtitles' => 'ÐŸÐ¾Ð¸ÑÐº ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²',
+			'videoControls.language' => 'Ð¯Ð·Ñ‹Ðº',
+			'videoControls.noSubtitlesFound' => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹',
+			'videoControls.subtitleDownloaded' => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð·Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½Ñ‹',
+			'videoControls.subtitleDownloadedNotApplied' => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð·Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½Ñ‹, Ð½Ð¾ Ð¸Ñ… Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ',
+			'videoControls.subtitleDownloadFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹',
+			'videoControls.subtitleDownloadTimedOut' => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð½Ðµ Ð¿Ð¾ÑÐ²Ð¸Ð»Ð¸ÑÑŒ Ð²Ð¾Ð²Ñ€ÐµÐ¼Ñ. Ð’Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾, Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ð½Ðµ ÑƒÐ´Ð°Ð»Ð°ÑÑŒ',
+			'videoControls.searchLanguages' => 'ÐŸÐ¾Ð¸ÑÐº ÑÐ·Ñ‹ÐºÐ¾Ð²...',
+			'videoControls.skipIntro' => 'ÐŸÑ€Ð¾Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ Ð·Ð°ÑÑ‚Ð°Ð²ÐºÑƒ',
+			'videoControls.skipCredits' => 'ÐŸÑ€Ð¾Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ Ñ‚Ð¸Ñ‚Ñ€Ñ‹',
+			'videoControls.nextEpisode' => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð¸Ð¹ ÑÐ¿Ð¸Ð·Ð¾Ð´',
+			'videoControls.subtitleTrack' => ({required Object n}) => 'Ð”Ð¾Ñ€Ð¾Ð¶ÐºÐ° ${n}',
+			'videoControls.subtitleFile' => ({required Object name}) => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ ${name}',
+			'videoControls.forcedTrack' => ({required Object label}) => '${label} (Ð¿Ñ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð°Ñ)',
+			'videoControls.osdSubtitlesOff' => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹: Ð²Ñ‹ÐºÐ».',
+			'videoControls.osdSubtitles' => ({required Object track}) => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹: ${track}',
+			'videoControls.osdAudio' => ({required Object track}) => 'ÐÑƒÐ´Ð¸Ð¾: ${track}',
+			'messages.markedAsWatched' => 'ÐžÑ‚Ð¼ÐµÑ‡ÐµÐ½Ð¾ ÐºÐ°Ðº Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ðµ',
+			'messages.markedAsUnwatched' => 'ÐžÑ‚Ð¼ÐµÑ‡ÐµÐ½Ð¾ ÐºÐ°Ðº Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ðµ',
+			'messages.markedAsWatchedOffline' => 'ÐžÑ‚Ð¼ÐµÑ‡ÐµÐ½Ð¾ ÐºÐ°Ðº Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ðµ (ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð¸Ñ€ÑƒÐµÑ‚ÑÑ Ð¿Ñ€Ð¸ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ð¸)',
+			'messages.markedAsUnwatchedOffline' => 'ÐžÑ‚Ð¼ÐµÑ‡ÐµÐ½Ð¾ ÐºÐ°Ðº Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ðµ (ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð¸Ñ€ÑƒÐµÑ‚ÑÑ Ð¿Ñ€Ð¸ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ð¸)',
+			'messages.autoRemovedWatchedDownload' => ({required Object title}) => 'ÐÐ²Ñ‚Ð¾ÑƒÐ´Ð°Ð»ÐµÐ½Ð¾: ${title}',
+			'messages.autoRemovedWatchedDownloads' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ ÑƒÐ´Ð°Ð»ÐµÐ½Ð° ${n} Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð°Ñ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ°', few: 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹ ${n} Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸', many: 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ ÑƒÐ´Ð°Ð»ÐµÐ½Ð¾ ${n} Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ… Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¾Ðº', other: 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ ÑƒÐ´Ð°Ð»ÐµÐ½Ð¾ ${n} Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ð¹ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸', ), 
+			'messages.removedFromContinueWatching' => 'Ð£Ð´Ð°Ð»ÐµÐ½Ð¾ Ð¸Ð· Â«ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Â»',
+			'messages.errorLoading' => ({required Object error}) => 'ÐžÑˆÐ¸Ð±ÐºÐ°: ${error}',
+			'messages.searchPartialResults' => 'ÐŸÐ¾Ð¸ÑÐº Ð¿Ð¾ Ð½ÐµÐºÐ¾Ñ‚Ð¾Ñ€Ñ‹Ð¼ Ð¼ÐµÐ´Ð¸Ð°ÑÐµÑ€Ð²ÐµÑ€Ð°Ð¼ Ð½Ðµ ÑƒÐ´Ð°Ð»ÑÑ. ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°ÐµÐ¼ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹Ðµ Ñ€ÐµÐ·ÑƒÐ»ÑŒÑ‚Ð°Ñ‚Ñ‹.',
+			'messages.streamInterrupted' => 'ÐŸÐ¾Ñ‚Ð¾Ðº Ð¿Ñ€ÐµÑ€Ð²Ð°Ð»ÑÑ. ÐÐ°Ð¶Ð¼Ð¸Ñ‚Ðµ Â«Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸Â» Ð¸Ð»Ð¸ Ð¿ÐµÑ€ÐµÐ¼Ð¾Ñ‚Ð°Ð¹Ñ‚Ðµ, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ.',
+			'messages.liveStreamInterrupted' => 'ÐŸÑ€ÑÐ¼Ð°Ñ Ñ‚Ñ€Ð°Ð½ÑÐ»ÑÑ†Ð¸Ñ Ð¿Ñ€ÐµÑ€Ð²Ð°Ð»Ð°ÑÑŒ. ÐÐ°Ð¶Ð¼Ð¸Ñ‚Ðµ Â«Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸Â», Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ.',
+			'messages.fileInfoNotAvailable' => 'Ð˜Ð½Ñ„Ð¾Ñ€Ð¼Ð°Ñ†Ð¸Ñ Ð¾ Ñ„Ð°Ð¹Ð»Ðµ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð°',
+			'messages.playbackAuthenticationRequired' => 'Ð§Ñ‚Ð¾Ð±Ñ‹ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸ ÑÑ‚Ð¾Ñ‚ Ð¼Ð°Ñ‚ÐµÑ€Ð¸Ð°Ð», ÑÐ½Ð¾Ð²Ð° Ð²Ð¾Ð¹Ð´Ð¸Ñ‚Ðµ Ð½Ð° Ð¼ÐµÐ´Ð¸Ð°ÑÐµÑ€Ð²ÐµÑ€.',
+			'messages.playbackServerUnavailable' => 'ÐœÐµÐ´Ð¸Ð°ÑÐµÑ€Ð²ÐµÑ€ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ Ð¿Ð¾Ð·Ð¶Ðµ.',
+			'messages.playbackDataInvalid' => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð²ÐµÑ€Ð½ÑƒÐ» Ð½ÐµÐºÐ¾Ñ€Ñ€ÐµÐºÑ‚Ð½Ñ‹Ðµ ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ Ð´Ð»Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ.',
+			'messages.playbackCancelled' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð¾Ñ‚Ð¼ÐµÐ½ÐµÐ½Ð¾.',
+			'messages.playbackFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð½Ð°Ñ‡Ð°Ñ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ.',
+			'messages.playbackFailedDetail' => ({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð½Ð°Ñ‡Ð°Ñ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ: ${error}',
+			'messages.audioOutputFailed' => 'ÐÑƒÐ´Ð¸Ð¾Ð²Ñ‹Ñ…Ð¾Ð´ Ð¿ÐµÑ€ÐµÑÑ‚Ð°Ð» Ð¾Ñ‚Ð²ÐµÑ‡Ð°Ñ‚ÑŒ. ÐŸÑ€Ð¾Ð²ÐµÑ€ÑŒÑ‚Ðµ Ð°ÑƒÐ´Ð¸Ð¾Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ñ‚ÐµÐ»ÐµÐ²Ð¸Ð·Ð¾Ñ€Ð° Ð¸Ð»Ð¸ Ñ€ÐµÑÐ¸Ð²ÐµÑ€Ð°; ÐµÑÐ»Ð¸ Ð² Ð´Ñ€ÑƒÐ³Ð¸Ñ… Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸ÑÑ… Ñ‚Ð¾Ð¶Ðµ Ð½ÐµÑ‚ Ð·Ð²ÑƒÐºÐ°, Ð¿ÐµÑ€ÐµÐ·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚Ðµ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð¾.',
+			'messages.mediaUnavailable' => 'Ð­Ñ‚Ð¾Ñ‚ ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚ Ð±Ð¾Ð»ÑŒÑˆÐµ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½.',
+			'messages.errorLoadingFileInfo' => ({required Object error}) => 'ÐžÑˆÐ¸Ð±ÐºÐ° Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¸Ð½Ñ„Ð¾Ñ€Ð¼Ð°Ñ†Ð¸Ð¸ Ð¾ Ñ„Ð°Ð¹Ð»Ðµ: ${error}',
+			'messages.errorLoadingSeries' => 'ÐžÑˆÐ¸Ð±ÐºÐ° Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ ÑÐµÑ€Ð¸Ð°Ð»Ð°',
+			'messages.musicNotSupported' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð¼ÑƒÐ·Ñ‹ÐºÐ¸ Ð¿Ð¾ÐºÐ° Ð½Ðµ Ð¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÑ‚ÑÑ',
+			'messages.noDescriptionAvailable' => 'ÐžÐ¿Ð¸ÑÐ°Ð½Ð¸Ðµ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾',
+			'messages.noProfilesAvailable' => 'ÐŸÑ€Ð¾Ñ„Ð¸Ð»Ð¸ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹',
+			'messages.contactAdminForProfiles' => 'ÐžÐ±Ñ€Ð°Ñ‚Ð¸Ñ‚ÐµÑÑŒ Ðº Ð°Ð´Ð¼Ð¸Ð½Ð¸ÑÑ‚Ñ€Ð°Ñ‚Ð¾Ñ€Ñƒ ÑÐµÑ€Ð²ÐµÑ€Ð° Ð´Ð»Ñ Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¸Ñ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÐµÐ¹',
+			'messages.unableToDetermineLibrarySection' => 'ÐÐµ ÑƒÐ´Ð°Ñ‘Ñ‚ÑÑ Ð¾Ð¿Ñ€ÐµÐ´ÐµÐ»Ð¸Ñ‚ÑŒ Ñ€Ð°Ð·Ð´ÐµÐ» Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ Ð´Ð»Ñ ÑÑ‚Ð¾Ð³Ð¾ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð°',
+			'messages.logsCleared' => 'Ð›Ð¾Ð³Ð¸ Ð¾Ñ‡Ð¸Ñ‰ÐµÐ½Ñ‹',
+			'messages.logsCopied' => 'Ð›Ð¾Ð³Ð¸ ÑÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½Ñ‹ Ð² Ð±ÑƒÑ„ÐµÑ€ Ð¾Ð±Ð¼ÐµÐ½Ð°',
+			'messages.noLogsAvailable' => 'Ð›Ð¾Ð³Ð¸ Ð¾Ñ‚ÑÑƒÑ‚ÑÑ‚Ð²ÑƒÑŽÑ‚',
+			'messages.libraryScanning' => ({required Object title}) => 'Ð¡ÐºÐ°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ "${title}"...',
+			'messages.libraryScanStarted' => ({required Object title}) => 'Ð¡ÐºÐ°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ Ð½Ð°Ñ‡Ð°Ñ‚Ð¾ Ð´Ð»Ñ "${title}"',
+			'messages.libraryScanFailed' => ({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‚ÑÐºÐ°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÑƒ: ${error}',
+			'messages.metadataRefreshing' => ({required Object title}) => 'ÐžÐ±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ðµ Ð¼ÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ñ… "${title}"...',
+			'messages.metadataRefreshStarted' => ({required Object title}) => 'ÐžÐ±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ðµ Ð¼ÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ñ… Ð½Ð°Ñ‡Ð°Ñ‚Ð¾ Ð´Ð»Ñ "${title}"',
+			'messages.metadataRefreshFailed' => ({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¼ÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ðµ: ${error}',
+			'messages.logoutConfirm' => 'Ð’Ñ‹ ÑƒÐ²ÐµÑ€ÐµÐ½Ñ‹, Ñ‡Ñ‚Ð¾ Ñ…Ð¾Ñ‚Ð¸Ñ‚Ðµ Ð²Ñ‹Ð¹Ñ‚Ð¸?',
+			'messages.noSeasonsFound' => 'Ð¡ÐµÐ·Ð¾Ð½Ñ‹ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹',
+			'messages.seasonsLoadFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ ÑÐµÐ·Ð¾Ð½Ñ‹',
+			'messages.noEpisodesFound' => 'Ð­Ð¿Ð¸Ð·Ð¾Ð´Ñ‹ Ð² Ð¿ÐµÑ€Ð²Ð¾Ð¼ ÑÐµÐ·Ð¾Ð½Ðµ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹',
+			'messages.noEpisodesFoundGeneral' => 'Ð­Ð¿Ð¸Ð·Ð¾Ð´Ñ‹ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹',
+			'messages.episodesLoadFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹',
+			'messages.noResultsFound' => 'Ð ÐµÐ·ÑƒÐ»ÑŒÑ‚Ð°Ñ‚Ñ‹ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹',
+			'messages.sleepTimerSet' => ({required Object label}) => 'Ð¢Ð°Ð¹Ð¼ÐµÑ€ ÑÐ½Ð° ÑƒÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½ Ð½Ð° ${label}',
+			'messages.noItemsAvailable' => 'ÐÐµÑ‚ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹Ñ… ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð¾Ð²',
+			'messages.failedToCreatePlayQueueNoItems' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ¾Ð·Ð´Ð°Ñ‚ÑŒ Ð¾Ñ‡ÐµÑ€ÐµÐ´ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ â€” Ð½ÐµÑ‚ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð¾Ð²',
+			'messages.failedPlayback' => ({required Object action, required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ${action}: ${error}',
+			'messages.switchingToCompatiblePlayer' => 'ÐŸÐµÑ€ÐµÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð½Ð° ÑÐ¾Ð²Ð¼ÐµÑÑ‚Ð¸Ð¼Ñ‹Ð¹ Ð¿Ð»ÐµÐµÑ€...',
+			'messages.serverLimitTitle' => 'ÐžÑˆÐ¸Ð±ÐºÐ° Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ',
+			'messages.serverLimitBody' => 'ÐžÑˆÐ¸Ð±ÐºÐ° ÑÐµÑ€Ð²ÐµÑ€Ð° (HTTP 500). Ð›Ð¸Ð¼Ð¸Ñ‚ Ð¿Ñ€Ð¾Ð¿ÑƒÑÐºÐ½Ð¾Ð¹ ÑÐ¿Ð¾ÑÐ¾Ð±Ð½Ð¾ÑÑ‚Ð¸/Ñ‚Ñ€Ð°Ð½ÑÐºÐ¾Ð´Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ñ, Ð²ÐµÑ€Ð¾ÑÑ‚Ð½Ð¾, Ð¾Ñ‚ÐºÐ»Ð¾Ð½Ð¸Ð» ÑÐµÑÑÐ¸ÑŽ. ÐŸÐ¾Ð¿Ñ€Ð¾ÑÐ¸Ñ‚Ðµ Ð²Ð»Ð°Ð´ÐµÐ»ÑŒÑ†Ð° Ð¸Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸.',
+			'messages.mediaUnreadableTitle' => 'Ð¤Ð°Ð¹Ð» Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½',
+			'messages.mediaUnreadableBody' => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð½Ð°ÑˆÑ‘Ð» ÑÑ‚Ð¾Ñ‚ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚, Ð½Ð¾ Ð½Ðµ ÑÐ¼Ð¾Ð³ Ð¿Ñ€Ð¾Ñ‡Ð¸Ñ‚Ð°Ñ‚ÑŒ ÐµÐ³Ð¾ Ñ„Ð°Ð¹Ð» (HTTP 404). Ð’ÐµÑ€Ð¾ÑÑ‚Ð½Ð¾, Ñ„Ð°Ð¹Ð» Ð±Ñ‹Ð» Ð¿ÐµÑ€ÐµÐ¼ÐµÑ‰Ñ‘Ð½, ÑƒÐ´Ð°Ð»Ñ‘Ð½ Ð¸Ð»Ð¸ ÐµÐ³Ð¾ Ñ…Ñ€Ð°Ð½Ð¸Ð»Ð¸Ñ‰Ðµ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾. ÐŸÐ¾Ð¿Ñ€Ð¾ÑÐ¸Ñ‚Ðµ Ð²Ð»Ð°Ð´ÐµÐ»ÑŒÑ†Ð° ÑÐµÑ€Ð²ÐµÑ€Ð° Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ Ñ„Ð°Ð¹Ð» Ð¸ Ð¿ÐµÑ€ÐµÑÐºÐ°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÑƒ.',
+			'messages.serverBusyTitle' => 'ÐŸÐ¾Ñ‚Ð¾Ðº Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½',
+			'messages.serverBusyBody' => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð¿Ñ€Ð¾Ð´Ð¾Ð»Ð¶Ð°ÐµÑ‚ Ð¾Ñ‚ÐºÐ»Ð¾Ð½ÑÑ‚ÑŒ Ð·Ð°Ð¿Ñ€Ð¾ÑÑ‹ Ð½Ð° Ð¿Ð¾Ñ‚Ð¾ÐºÐ¾Ð²ÑƒÑŽ Ð¿ÐµÑ€ÐµÐ´Ð°Ñ‡Ñƒ ÑÑ‚Ð¾Ð³Ð¾ Ñ„Ð°Ð¹Ð»Ð° (HTTP 503). Ð’Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾, Ð¾Ð½ Ð¿ÐµÑ€ÐµÐ·Ð°Ð¿ÑƒÑÐºÐ°ÐµÑ‚ÑÑ, Ð¿ÐµÑ€ÐµÐ³Ñ€ÑƒÐ¶ÐµÐ½ Ð¸Ð»Ð¸ Ñ…Ñ€Ð°Ð½Ð¸Ð»Ð¸Ñ‰Ðµ Ñ Ñ„Ð°Ð¹Ð»Ð¾Ð¼ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾. ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ Ñ‡ÐµÑ€ÐµÐ· Ð½ÐµÐºÐ¾Ñ‚Ð¾Ñ€Ð¾Ðµ Ð²Ñ€ÐµÐ¼Ñ. Ð•ÑÐ»Ð¸ ÑÑ‚Ð¾ Ð¿Ñ€Ð¾Ð´Ð¾Ð»Ð¶Ð°ÐµÑ‚ Ð¿Ñ€Ð¾Ð¸ÑÑ…Ð¾Ð´Ð¸Ñ‚ÑŒ, Ð¿Ð¾Ð¿Ñ€Ð¾ÑÐ¸Ñ‚Ðµ Ð²Ð»Ð°Ð´ÐµÐ»ÑŒÑ†Ð° ÑÐµÑ€Ð²ÐµÑ€Ð° Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ ÑÐµÑ€Ð²ÐµÑ€ Ð¸ Ñ…Ñ€Ð°Ð½Ð¸Ð»Ð¸Ñ‰Ðµ Ñ Ñ„Ð°Ð¹Ð»Ð¾Ð¼.',
+			'messages.playbackNotAllowedTitle' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð·Ð°Ð¿Ñ€ÐµÑ‰ÐµÐ½Ð¾',
+			'messages.playbackNotAllowedBody' => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð¾Ñ‚ÐºÐ°Ð·Ð°Ð» Ð² Ð¿Ð¾Ñ‚Ð¾ÐºÐ¾Ð²Ð¾Ð¹ Ð¿ÐµÑ€ÐµÐ´Ð°Ñ‡Ðµ ÑÑ‚Ð¾Ð³Ð¾ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð° (HTTP 403). Ð’Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾, Ñƒ Ð²Ð°ÑˆÐµÐ¹ ÑƒÑ‡Ñ‘Ñ‚Ð½Ð¾Ð¹ Ð·Ð°Ð¿Ð¸ÑÐ¸ Ð½ÐµÑ‚ Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ñ Ð½Ð° ÐµÐ³Ð¾ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð¸Ð»Ð¸ ÑÐµÑ€Ð²ÐµÑ€ Ñ€Ð°Ð·Ñ€ÐµÑˆÐ°ÐµÑ‚ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð² ÑÐ²Ð¾ÐµÐ¹ Ð»Ð¾ÐºÐ°Ð»ÑŒÐ½Ð¾Ð¹ ÑÐµÑ‚Ð¸.',
+			'messages.logsUploaded' => 'Ð›Ð¾Ð³Ð¸ Ð·Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½Ñ‹',
+			'messages.logsUploadFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð»Ð¾Ð³Ð¸',
+			'messages.logId' => 'ID Ð»Ð¾Ð³Ð°',
+			'messages.burnedSubtitlesUseMenu' => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð²ÑÑ‚Ñ€Ð¾ÐµÐ½Ñ‹ Ð² ÑÑ‚Ð¾Ñ‚ Ð¿Ð¾Ñ‚Ð¾Ðº. Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð¸Ñ… Ð¼Ð¾Ð¶Ð½Ð¾ Ð² Ð¼ÐµÐ½ÑŽ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð².',
+			'messages.noVideoUrl' => 'URL Ð²Ð¸Ð´ÐµÐ¾ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½',
+			'messages.playbackNoMediaSources' => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð½Ðµ Ð²ÐµÑ€Ð½ÑƒÐ» Ð¿Ñ€Ð¸Ð³Ð¾Ð´Ð½Ñ‹Ñ… Ð´Ð»Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ Ð¼ÐµÐ´Ð¸Ð°Ð¸ÑÑ‚Ð¾Ñ‡Ð½Ð¸ÐºÐ¾Ð²',
+			'messages.playbackDataNotPrepared' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð½Ð°Ñ‡Ð°Ð»Ð¾ÑÑŒ Ð´Ð¾ Ñ‚Ð¾Ð³Ð¾, ÐºÐ°Ðº Ð´Ð°Ð½Ð½Ñ‹Ðµ Ð±Ñ‹Ð»Ð¸ Ð³Ð¾Ñ‚Ð¾Ð²Ñ‹',
+			'messages.streamSelectionUnavailable' => 'Ð’Ñ‹Ð±Ð¾Ñ€ Ð¿Ð¾Ñ‚Ð¾ÐºÐ¾Ð² Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½ Ð´Ð»Ñ ÑÑ‚Ð¾Ð³Ð¾ Ð¸ÑÑ‚Ð¾Ñ‡Ð½Ð¸ÐºÐ°',
+			'messages.streamSelectionFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¸Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð²Ñ‹Ð±Ñ€Ð°Ð½Ð½Ñ‹Ðµ Ð¿Ð¾Ñ‚Ð¾ÐºÐ¸',
+			'messages.trackSelectionNotRemembered' => 'Ð­Ñ‚Ð¾Ñ‚ Ð²Ñ‹Ð±Ð¾Ñ€ Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ¸ Ð´ÐµÐ¹ÑÑ‚Ð²ÑƒÐµÑ‚ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð´Ð»Ñ Ñ‚ÐµÐºÑƒÑ‰ÐµÐ³Ð¾ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ.',
+			'messages.serverUnavailableForProfile' => 'Ð”Ð»Ñ Ð°ÐºÑ‚Ð¸Ð²Ð½Ð¾Ð³Ð¾ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ Ð½ÐµÑ‚ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹Ñ… ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð²',
+			'subtitlingStyling.text' => 'Ð¢ÐµÐºÑÑ‚',
+			'subtitlingStyling.border' => 'ÐžÐ±Ð²Ð¾Ð´ÐºÐ°',
+			'subtitlingStyling.background' => 'Ð¤Ð¾Ð½',
+			'subtitlingStyling.fontSize' => 'Ð Ð°Ð·Ð¼ÐµÑ€ ÑˆÑ€Ð¸Ñ„Ñ‚Ð°',
+			'subtitlingStyling.textColor' => 'Ð¦Ð²ÐµÑ‚ Ñ‚ÐµÐºÑÑ‚Ð°',
+			'subtitlingStyling.borderSize' => 'Ð Ð°Ð·Ð¼ÐµÑ€ Ð¾Ð±Ð²Ð¾Ð´ÐºÐ¸',
+			'subtitlingStyling.borderColor' => 'Ð¦Ð²ÐµÑ‚ Ð¾Ð±Ð²Ð¾Ð´ÐºÐ¸',
+			'subtitlingStyling.backgroundOpacity' => 'ÐŸÑ€Ð¾Ð·Ñ€Ð°Ñ‡Ð½Ð¾ÑÑ‚ÑŒ Ñ„Ð¾Ð½Ð°',
+			'subtitlingStyling.backgroundColor' => 'Ð¦Ð²ÐµÑ‚ Ñ„Ð¾Ð½Ð°',
+			'subtitlingStyling.position' => 'ÐŸÐ¾Ð·Ð¸Ñ†Ð¸Ñ',
+			'subtitlingStyling.assOverride' => 'ÐŸÐµÑ€ÐµÐ¾Ð¿Ñ€ÐµÐ´ÐµÐ»ÐµÐ½Ð¸Ðµ ASS',
+			'subtitlingStyling.overrideScale' => 'ÐœÐ°ÑÑˆÑ‚Ð°Ð±',
+			'subtitlingStyling.overrideForce' => 'ÐŸÑ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾',
+			'subtitlingStyling.overrideStrip' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÑ‚Ð¸Ð»Ð¸',
+			'subtitlingStyling.positionTop' => 'Ð¡Ð²ÐµÑ€Ñ…Ñƒ',
+			'subtitlingStyling.positionBottom' => 'Ð¡Ð½Ð¸Ð·Ñƒ',
+			'subtitlingStyling.useMargins' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾Ð»Ñ',
+			'subtitlingStyling.useMarginsDescription' => 'Ð Ð°Ð·Ñ€ÐµÑˆÐ¸Ñ‚ÑŒ Ñ‚ÐµÐºÑÑ‚Ð¾Ð²Ñ‹Ð¼ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð°Ð¼ Ñ€Ð°Ð·Ð¼ÐµÑ‰Ð°Ñ‚ÑŒÑÑ Ð² Ð¾Ð±Ð»Ð°ÑÑ‚Ð¸ Ð·Ð° Ð¿Ñ€ÐµÐ´ÐµÐ»Ð°Ð¼Ð¸ Ð²Ð¸Ð´ÐµÐ¾. Ð¡Ñ‚Ð¸Ð»Ð¸Ð·Ð¾Ð²Ð°Ð½Ð½Ñ‹Ðµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð¼Ð¾Ð³ÑƒÑ‚ ÑÐ¾Ñ…Ñ€Ð°Ð½ÑÑ‚ÑŒ Ð¸ÑÑ…Ð¾Ð´Ð½Ð¾Ðµ Ð¿Ð¾Ð»Ð¾Ð¶ÐµÐ½Ð¸Ðµ.',
+			'subtitlingStyling.anchorToScreen' => 'ÐŸÑ€Ð¸Ð²ÑÐ·ÐºÐ° Ðº ÑÐºÑ€Ð°Ð½Ñƒ',
+			'subtitlingStyling.anchorToScreenDescription' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ñ‚ÐµÐºÑÑ‚Ð¾Ð²Ñ‹Ðµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð² Ñ‡Ñ‘Ñ€Ð½Ñ‹Ñ… Ð¿Ð¾Ð»Ð¾ÑÐ°Ñ… Ð¿Ð¾Ð´ ÑˆÐ¸Ñ€Ð¾ÐºÐ¾Ñ„Ð¾Ñ€Ð¼Ð°Ñ‚Ð½Ñ‹Ð¼ Ð²Ð¸Ð´ÐµÐ¾',
+			'subtitlingStyling.bold' => 'Ð–Ð¸Ñ€Ð½Ñ‹Ð¹',
+			'subtitlingStyling.italic' => 'ÐšÑƒÑ€ÑÐ¸Ð²',
+			'subtitlingStyling.renderResolution' => 'Ð Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ðµ Ð¾Ñ‚Ñ€Ð¸ÑÐ¾Ð²ÐºÐ¸',
+			'subtitlingStyling.renderResolutionScreen' => 'Ð Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ðµ ÑÐºÑ€Ð°Ð½Ð°',
+			'subtitlingStyling.renderResolutionVideo' => 'Ð Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ðµ Ð²Ð¸Ð´ÐµÐ¾',
 			'mpvConfig.title' => 'mpv.conf',
-			'mpvConfig.description' => 'Расширенные настройки видеоплеера',
-			'mpvConfig.presets' => 'Пресеты',
-			'mpvConfig.noPresets' => 'Нет сохранённых пресетов',
-			'mpvConfig.saveAsPreset' => 'Сохранить как пресет...',
-			'mpvConfig.presetName' => 'Название пресета',
-			'mpvConfig.presetNameHint' => 'Введите название для пресета',
-			'mpvConfig.loadPreset' => 'Загрузить',
-			'mpvConfig.deletePreset' => 'Удалить',
-			'mpvConfig.presetSaved' => 'Пресет сохранён',
-			'mpvConfig.presetLoaded' => 'Пресет загружен',
-			'mpvConfig.presetDeleted' => 'Пресет удалён',
-			'mpvConfig.confirmDeletePreset' => 'Вы уверены, что хотите удалить этот пресет?',
+			'mpvConfig.description' => 'Ð Ð°ÑÑˆÐ¸Ñ€ÐµÐ½Ð½Ñ‹Ðµ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ð²Ð¸Ð´ÐµÐ¾Ð¿Ð»ÐµÐµÑ€Ð°',
+			'mpvConfig.presets' => 'ÐŸÑ€ÐµÑÐµÑ‚Ñ‹',
+			'mpvConfig.noPresets' => 'ÐÐµÑ‚ ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ñ… Ð¿Ñ€ÐµÑÐµÑ‚Ð¾Ð²',
+			'mpvConfig.saveAsPreset' => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ ÐºÐ°Ðº Ð¿Ñ€ÐµÑÐµÑ‚...',
+			'mpvConfig.presetName' => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ Ð¿Ñ€ÐµÑÐµÑ‚Ð°',
+			'mpvConfig.presetNameHint' => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ðµ Ð´Ð»Ñ Ð¿Ñ€ÐµÑÐµÑ‚Ð°',
+			'mpvConfig.loadPreset' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ',
+			'mpvConfig.deletePreset' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ',
+			'mpvConfig.presetSaved' => 'ÐŸÑ€ÐµÑÐµÑ‚ ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½',
+			'mpvConfig.presetLoaded' => 'ÐŸÑ€ÐµÑÐµÑ‚ Ð·Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½',
+			'mpvConfig.presetDeleted' => 'ÐŸÑ€ÐµÑÐµÑ‚ ÑƒÐ´Ð°Ð»Ñ‘Ð½',
+			'mpvConfig.confirmDeletePreset' => 'Ð’Ñ‹ ÑƒÐ²ÐµÑ€ÐµÐ½Ñ‹, Ñ‡Ñ‚Ð¾ Ñ…Ð¾Ñ‚Ð¸Ñ‚Ðµ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÑ‚Ð¾Ñ‚ Ð¿Ñ€ÐµÑÐµÑ‚?',
 			'mpvConfig.configPlaceholder' => 'gpu-api=vulkan\nhwdec=auto\n# comment',
 			'mpvConfig.lineHint' => 'option=value',
-			'mpvConfig.addLine' => 'Добавить строку',
-			'mpvConfig.removeLine' => 'Удалить строку',
-			'mpvConfig.embeddedVoHint' => 'vo, gpu-context и gpu-api игнорируются в Linux: встроенное видео всегда отображается через vo=libmpv на видеоплоскости, а gpu-next (нужный для compute-шейдеров вроде ArtCNN) не может работать во встроенном режиме.',
-			'dialog.confirmAction' => 'Подтвердить действие',
-			'profiles.addPlezyProfile' => 'Добавить профиль Plezy',
-			'profiles.switchingProfile' => 'Переключение профиля…',
-			'profiles.deleteThisProfileTitle' => 'Удалить этот профиль?',
-			'profiles.deleteThisProfileMessage' => ({required Object displayName}) => 'Удалить ${displayName}. Подключения не изменятся.',
-			'profiles.active' => 'Активный',
-			'profiles.manage' => 'Управление',
-			'profiles.delete' => 'Удалить',
-			'profiles.signOut' => 'Выйти',
-			'profiles.signOutPlexTitle' => 'Выйти из Plex?',
-			'profiles.signOutPlexMessage' => ({required Object displayName}) => 'Удалить ${displayName} и всех пользователей Plex Home? Вы сможете войти снова в любое время.',
-			'profiles.signOutPlexDeleteDownloads' => 'Также удалить загрузки',
-			'profiles.signOutPlexDeleteDownloadsDescription' => 'Иначе они останутся на этом устройстве и снова появятся, когда вы опять войдёте в эту учётную запись.',
-			'profiles.signedOutPlex' => 'Вы вышли из Plex.',
-			'profiles.signOutFailed' => 'Не удалось выйти.',
-			'profiles.sectionTitle' => 'Профили',
-			'profiles.summarySingle' => 'Добавляйте профили, чтобы сочетать управляемых пользователей и локальные профили',
-			'profiles.summaryMultipleWithActive' => ({required Object count, required Object activeName}) => '${count} профилей · активный: ${activeName}',
-			'profiles.summaryMultiple' => ({required Object count}) => '${count} профилей',
-			'profiles.removeConnectionTitle' => 'Удалить соединение?',
-			'profiles.removeConnectionMessage' => ({required Object displayName, required Object connectionLabel}) => 'Удалить доступ ${displayName} к ${connectionLabel}. У других профилей он останется.',
-			'profiles.deleteProfileTitle' => 'Удалить профиль?',
-			'profiles.deleteProfileMessage' => ({required Object displayName}) => 'Удалить ${displayName} и его подключения. Серверы останутся доступны.',
-			'profiles.profileNameLabel' => 'Имя профиля',
-			'profiles.pinProtectionLabel' => 'Защита PIN-кодом',
-			'profiles.pinManagedByPlex' => 'PIN управляется Plex. Редактируйте на plex.tv.',
-			'profiles.noPinSetEditOnPlex' => 'PIN не установлен. Чтобы требовать его, отредактируйте пользователя Home на plex.tv.',
-			'profiles.setPin' => 'Установить PIN',
-			'profiles.setPinTitle' => 'Установить PIN',
-			'profiles.confirmPinTitle' => 'Подтвердить PIN',
-			'profiles.pinSet' => 'PIN установлен',
-			'profiles.changePin' => 'Изменить',
-			'profiles.removePin' => 'Удалить',
-			'profiles.connectionsLabel' => 'Соединения',
-			'profiles.add' => 'Добавить',
-			'profiles.deleteProfileButton' => 'Удалить профиль',
-			'profiles.noConnectionsHint' => 'Нет соединений — добавьте одно, чтобы использовать этот профиль.',
-			'profiles.noConnections' => 'Нет соединений',
-			'profiles.plexHomeAccount' => 'Аккаунт Plex Home',
-			'profiles.plexAccountChip' => ({required Object account}) => 'Аккаунт Plex: ${account}',
-			'profiles.plexAccountUserChip' => ({required Object user, required Object account}) => '${user} через ${account}',
-			'profiles.connectionDefault' => 'По умолчанию',
-			'profiles.connectionAs' => ({required Object displayName}) => 'как ${displayName}',
-			'profiles.makeDefault' => 'Сделать по умолчанию',
-			'profiles.removeConnection' => 'Удалить',
-			'profiles.profileRenamed' => 'Профиль переименован.',
-			'profiles.borrowAddTo' => ({required Object displayName}) => 'Добавить в ${displayName}',
-			'profiles.borrowExplain' => 'Используйте подключение другого профиля. Для защищённых профилей потребуется PIN.',
-			'profiles.borrowEmpty' => 'Пока нет доступных подключений.',
-			'profiles.borrowEmptySubtitle' => 'Сначала подключите Plex, Jellyfin или Emby к другому профилю.',
-			'profiles.borrowLoadFailed' => 'Не удалось загрузить доступные подключения. Попробуйте снова.',
-			'profiles.borrowFromProfile' => ({required Object displayName}) => 'От ${displayName}',
-			'profiles.borrowConnectionBorrowed' => 'Подключение добавлено.',
-			'profiles.borrowFailed' => 'Не удалось добавить подключение.',
-			'profiles.incorrectPin' => 'Неверный PIN.',
-			'profiles.incorrectPinTryAgain' => 'Неверный PIN. Попробуйте ещё раз.',
-			'profiles.sourceProfileMissingParentAccount' => 'У исходного профиля отсутствует родительская учётная запись.',
-			'profiles.failedToLoadHomeUsers' => 'Не удалось загрузить пользователей Plex Home. Проверьте подключение и попробуйте ещё раз.',
-			'profiles.failedToVerifyPin' => 'Не удалось проверить PIN.',
-			'profiles.newProfile' => 'Новый профиль',
-			'profiles.profileNameHint' => 'например, Гости, Дети, Семейная комната',
-			'profiles.pinProtectionOptional' => 'Защита PIN-кодом (необязательно)',
-			'profiles.pinExplain' => 'Для переключения профилей нужен 4-значный PIN.',
-			'profiles.continueButton' => 'Продолжить',
-			'profiles.pinsDontMatch' => 'PIN-коды не совпадают',
-			'profiles.tokenIdentityMismatch' => 'Токен профиля Plex указал на неожиданный сервер',
-			'connections.sectionTitle' => 'Подключения',
+			'mpvConfig.addLine' => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ ÑÑ‚Ñ€Ð¾ÐºÑƒ',
+			'mpvConfig.removeLine' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÑ‚Ñ€Ð¾ÐºÑƒ',
+			'mpvConfig.embeddedVoHint' => 'vo, gpu-context Ð¸ gpu-api Ð¸Ð³Ð½Ð¾Ñ€Ð¸Ñ€ÑƒÑŽÑ‚ÑÑ Ð² Linux: Ð²ÑÑ‚Ñ€Ð¾ÐµÐ½Ð½Ð¾Ðµ Ð²Ð¸Ð´ÐµÐ¾ Ð²ÑÐµÐ³Ð´Ð° Ð¾Ñ‚Ð¾Ð±Ñ€Ð°Ð¶Ð°ÐµÑ‚ÑÑ Ñ‡ÐµÑ€ÐµÐ· vo=libmpv Ð½Ð° Ð²Ð¸Ð´ÐµÐ¾Ð¿Ð»Ð¾ÑÐºÐ¾ÑÑ‚Ð¸, Ð° gpu-next (Ð½ÑƒÐ¶Ð½Ñ‹Ð¹ Ð´Ð»Ñ compute-ÑˆÐµÐ¹Ð´ÐµÑ€Ð¾Ð² Ð²Ñ€Ð¾Ð´Ðµ ArtCNN) Ð½Ðµ Ð¼Ð¾Ð¶ÐµÑ‚ Ñ€Ð°Ð±Ð¾Ñ‚Ð°Ñ‚ÑŒ Ð²Ð¾ Ð²ÑÑ‚Ñ€Ð¾ÐµÐ½Ð½Ð¾Ð¼ Ñ€ÐµÐ¶Ð¸Ð¼Ðµ.',
+			'dialog.confirmAction' => 'ÐŸÐ¾Ð´Ñ‚Ð²ÐµÑ€Ð´Ð¸Ñ‚ÑŒ Ð´ÐµÐ¹ÑÑ‚Ð²Ð¸Ðµ',
+			'profiles.addPlezyProfile' => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ Frenzy',
+			'profiles.switchingProfile' => 'ÐŸÐµÑ€ÐµÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñâ€¦',
+			'profiles.deleteThisProfileTitle' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÑ‚Ð¾Ñ‚ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ?',
+			'profiles.deleteThisProfileMessage' => ({required Object displayName}) => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ${displayName}. ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ Ð½Ðµ Ð¸Ð·Ð¼ÐµÐ½ÑÑ‚ÑÑ.',
+			'profiles.active' => 'ÐÐºÑ‚Ð¸Ð²Ð½Ñ‹Ð¹',
+			'profiles.manage' => 'Ð£Ð¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ',
+			'profiles.delete' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ',
+			'profiles.signOut' => 'Ð’Ñ‹Ð¹Ñ‚Ð¸',
+			'profiles.signOutPlexTitle' => 'Ð’Ñ‹Ð¹Ñ‚Ð¸ Ð¸Ð· Plex?',
+			'profiles.signOutPlexMessage' => ({required Object displayName}) => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ${displayName} Ð¸ Ð²ÑÐµÑ… Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»ÐµÐ¹ Plex Home? Ð’Ñ‹ ÑÐ¼Ð¾Ð¶ÐµÑ‚Ðµ Ð²Ð¾Ð¹Ñ‚Ð¸ ÑÐ½Ð¾Ð²Ð° Ð² Ð»ÑŽÐ±Ð¾Ðµ Ð²Ñ€ÐµÐ¼Ñ.',
+			'profiles.signOutPlexDeleteDownloads' => 'Ð¢Ð°ÐºÐ¶Ðµ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸',
+			'profiles.signOutPlexDeleteDownloadsDescription' => 'Ð˜Ð½Ð°Ñ‡Ðµ Ð¾Ð½Ð¸ Ð¾ÑÑ‚Ð°Ð½ÑƒÑ‚ÑÑ Ð½Ð° ÑÑ‚Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ Ð¸ ÑÐ½Ð¾Ð²Ð° Ð¿Ð¾ÑÐ²ÑÑ‚ÑÑ, ÐºÐ¾Ð³Ð´Ð° Ð²Ñ‹ Ð¾Ð¿ÑÑ‚ÑŒ Ð²Ð¾Ð¹Ð´Ñ‘Ñ‚Ðµ Ð² ÑÑ‚Ñƒ ÑƒÑ‡Ñ‘Ñ‚Ð½ÑƒÑŽ Ð·Ð°Ð¿Ð¸ÑÑŒ.',
+			'profiles.signedOutPlex' => 'Ð’Ñ‹ Ð²Ñ‹ÑˆÐ»Ð¸ Ð¸Ð· Plex.',
+			'profiles.signOutFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ñ‹Ð¹Ñ‚Ð¸.',
+			'profiles.sectionTitle' => 'ÐŸÑ€Ð¾Ñ„Ð¸Ð»Ð¸',
+			'profiles.summarySingle' => 'Ð”Ð¾Ð±Ð°Ð²Ð»ÑÐ¹Ñ‚Ðµ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ð¸, Ñ‡Ñ‚Ð¾Ð±Ñ‹ ÑÐ¾Ñ‡ÐµÑ‚Ð°Ñ‚ÑŒ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÑÐµÐ¼Ñ‹Ñ… Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»ÐµÐ¹ Ð¸ Ð»Ð¾ÐºÐ°Ð»ÑŒÐ½Ñ‹Ðµ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ð¸',
+			'profiles.summaryMultipleWithActive' => ({required Object count, required Object activeName}) => '${count} Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÐµÐ¹ Â· Ð°ÐºÑ‚Ð¸Ð²Ð½Ñ‹Ð¹: ${activeName}',
+			'profiles.summaryMultiple' => ({required Object count}) => '${count} Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÐµÐ¹',
+			'profiles.removeConnectionTitle' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÐ¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ðµ?',
+			'profiles.removeConnectionMessage' => ({required Object displayName, required Object connectionLabel}) => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð´Ð¾ÑÑ‚ÑƒÐ¿ ${displayName} Ðº ${connectionLabel}. Ð£ Ð´Ñ€ÑƒÐ³Ð¸Ñ… Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÐµÐ¹ Ð¾Ð½ Ð¾ÑÑ‚Ð°Ð½ÐµÑ‚ÑÑ.',
+			'profiles.deleteProfileTitle' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ?',
+			'profiles.deleteProfileMessage' => ({required Object displayName}) => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ${displayName} Ð¸ ÐµÐ³Ð¾ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ. Ð¡ÐµÑ€Ð²ÐµÑ€Ñ‹ Ð¾ÑÑ‚Ð°Ð½ÑƒÑ‚ÑÑ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹.',
+			'profiles.profileNameLabel' => 'Ð˜Ð¼Ñ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ',
+			'profiles.pinProtectionLabel' => 'Ð—Ð°Ñ‰Ð¸Ñ‚Ð° PIN-ÐºÐ¾Ð´Ð¾Ð¼',
+			'profiles.pinManagedByPlex' => 'PIN ÑƒÐ¿Ñ€Ð°Ð²Ð»ÑÐµÑ‚ÑÑ Plex. Ð ÐµÐ´Ð°ÐºÑ‚Ð¸Ñ€ÑƒÐ¹Ñ‚Ðµ Ð½Ð° plex.tv.',
+			'profiles.noPinSetEditOnPlex' => 'PIN Ð½Ðµ ÑƒÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½. Ð§Ñ‚Ð¾Ð±Ñ‹ Ñ‚Ñ€ÐµÐ±Ð¾Ð²Ð°Ñ‚ÑŒ ÐµÐ³Ð¾, Ð¾Ñ‚Ñ€ÐµÐ´Ð°ÐºÑ‚Ð¸Ñ€ÑƒÐ¹Ñ‚Ðµ Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»Ñ Home Ð½Ð° plex.tv.',
+			'profiles.setPin' => 'Ð£ÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ PIN',
+			'profiles.setPinTitle' => 'Ð£ÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ PIN',
+			'profiles.confirmPinTitle' => 'ÐŸÐ¾Ð´Ñ‚Ð²ÐµÑ€Ð´Ð¸Ñ‚ÑŒ PIN',
+			'profiles.pinSet' => 'PIN ÑƒÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½',
+			'profiles.changePin' => 'Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ',
+			'profiles.removePin' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ',
+			'profiles.connectionsLabel' => 'Ð¡Ð¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ñ',
+			'profiles.add' => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ',
+			'profiles.deleteProfileButton' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ',
+			'profiles.noConnectionsHint' => 'ÐÐµÑ‚ ÑÐ¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ð¹ â€” Ð´Ð¾Ð±Ð°Ð²ÑŒÑ‚Ðµ Ð¾Ð´Ð½Ð¾, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ ÑÑ‚Ð¾Ñ‚ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ.',
+			'profiles.noConnections' => 'ÐÐµÑ‚ ÑÐ¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ð¹',
+			'profiles.plexHomeAccount' => 'ÐÐºÐºÐ°ÑƒÐ½Ñ‚ Plex Home',
+			'profiles.plexAccountChip' => ({required Object account}) => 'ÐÐºÐºÐ°ÑƒÐ½Ñ‚ Plex: ${account}',
+			'profiles.plexAccountUserChip' => ({required Object user, required Object account}) => '${user} Ñ‡ÐµÑ€ÐµÐ· ${account}',
+			'profiles.connectionDefault' => 'ÐŸÐ¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ',
+			'profiles.connectionAs' => ({required Object displayName}) => 'ÐºÐ°Ðº ${displayName}',
+			'profiles.makeDefault' => 'Ð¡Ð´ÐµÐ»Ð°Ñ‚ÑŒ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ',
+			'profiles.removeConnection' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ',
+			'profiles.profileRenamed' => 'ÐŸÑ€Ð¾Ñ„Ð¸Ð»ÑŒ Ð¿ÐµÑ€ÐµÐ¸Ð¼ÐµÐ½Ð¾Ð²Ð°Ð½.',
+			'profiles.borrowAddTo' => ({required Object displayName}) => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð² ${displayName}',
+			'profiles.borrowExplain' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐ¹Ñ‚Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð´Ñ€ÑƒÐ³Ð¾Ð³Ð¾ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ. Ð”Ð»Ñ Ð·Ð°Ñ‰Ð¸Ñ‰Ñ‘Ð½Ð½Ñ‹Ñ… Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÐµÐ¹ Ð¿Ð¾Ñ‚Ñ€ÐµÐ±ÑƒÐµÑ‚ÑÑ PIN.',
+			'profiles.borrowEmpty' => 'ÐŸÐ¾ÐºÐ° Ð½ÐµÑ‚ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹Ñ… Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ð¹.',
+			'profiles.borrowEmptySubtitle' => 'Ð¡Ð½Ð°Ñ‡Ð°Ð»Ð° Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ Plex, Jellyfin Ð¸Ð»Ð¸ Emby Ðº Ð´Ñ€ÑƒÐ³Ð¾Ð¼Ñƒ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŽ.',
+			'profiles.borrowLoadFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.',
+			'profiles.borrowFromProfile' => ({required Object displayName}) => 'ÐžÑ‚ ${displayName}',
+			'profiles.borrowConnectionBorrowed' => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¾.',
+			'profiles.borrowFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð´Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ.',
+			'profiles.incorrectPin' => 'ÐÐµÐ²ÐµÑ€Ð½Ñ‹Ð¹ PIN.',
+			'profiles.incorrectPinTryAgain' => 'ÐÐµÐ²ÐµÑ€Ð½Ñ‹Ð¹ PIN. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÐµÑ‰Ñ‘ Ñ€Ð°Ð·.',
+			'profiles.sourceProfileMissingParentAccount' => 'Ð£ Ð¸ÑÑ…Ð¾Ð´Ð½Ð¾Ð³Ð¾ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ Ð¾Ñ‚ÑÑƒÑ‚ÑÑ‚Ð²ÑƒÐµÑ‚ Ñ€Ð¾Ð´Ð¸Ñ‚ÐµÐ»ÑŒÑÐºÐ°Ñ ÑƒÑ‡Ñ‘Ñ‚Ð½Ð°Ñ Ð·Ð°Ð¿Ð¸ÑÑŒ.',
+			'profiles.failedToLoadHomeUsers' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»ÐµÐ¹ Plex Home. ÐŸÑ€Ð¾Ð²ÐµÑ€ÑŒÑ‚Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð¸ Ð¿Ð¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÐµÑ‰Ñ‘ Ñ€Ð°Ð·.',
+			'profiles.failedToVerifyPin' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ PIN.',
+			'profiles.newProfile' => 'ÐÐ¾Ð²Ñ‹Ð¹ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ',
+			'profiles.profileNameHint' => 'Ð½Ð°Ð¿Ñ€Ð¸Ð¼ÐµÑ€, Ð“Ð¾ÑÑ‚Ð¸, Ð”ÐµÑ‚Ð¸, Ð¡ÐµÐ¼ÐµÐ¹Ð½Ð°Ñ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ð°',
+			'profiles.pinProtectionOptional' => 'Ð—Ð°Ñ‰Ð¸Ñ‚Ð° PIN-ÐºÐ¾Ð´Ð¾Ð¼ (Ð½ÐµÐ¾Ð±ÑÐ·Ð°Ñ‚ÐµÐ»ÑŒÐ½Ð¾)',
+			'profiles.pinExplain' => 'Ð”Ð»Ñ Ð¿ÐµÑ€ÐµÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÐµÐ¹ Ð½ÑƒÐ¶ÐµÐ½ 4-Ð·Ð½Ð°Ñ‡Ð½Ñ‹Ð¹ PIN.',
+			'profiles.continueButton' => 'ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ',
+			'profiles.pinsDontMatch' => 'PIN-ÐºÐ¾Ð´Ñ‹ Ð½Ðµ ÑÐ¾Ð²Ð¿Ð°Ð´Ð°ÑŽÑ‚',
+			'profiles.tokenIdentityMismatch' => 'Ð¢Ð¾ÐºÐµÐ½ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ Plex ÑƒÐºÐ°Ð·Ð°Ð» Ð½Ð° Ð½ÐµÐ¾Ð¶Ð¸Ð´Ð°Ð½Ð½Ñ‹Ð¹ ÑÐµÑ€Ð²ÐµÑ€',
+			'connections.sectionTitle' => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ',
 			_ => null,
 		} ?? switch (path) {
-			'connections.addConnection' => 'Добавить подключение',
-			'connections.addConnectionSubtitleNoProfile' => 'Войдите через Plex или подключите сервер Jellyfin или Emby',
-			'connections.addConnectionSubtitleScoped' => ({required Object displayName}) => 'Добавить к ${displayName}: Plex, Jellyfin, Emby или подключение другого профиля',
-			'connections.sessionExpiredOne' => ({required Object name}) => 'Сессия истекла для ${name}',
-			'connections.sessionExpiredMany' => ({required Object count}) => 'Сессия истекла для ${count} серверов',
-			'connections.accessDeniedOne' => ({required Object name}) => '${name} отказал в доступе этой учётной записи',
-			'connections.accessDeniedMany' => ({required Object count}) => 'Доступ для этой учётной записи запрещён на ${count} серверах',
-			'connections.signInAgain' => 'Войти снова',
-			'connections.editMediaBrowserTitle' => ({required Object product}) => 'Изменить подключение ${product}',
-			'connections.editMediaBrowserIntro' => ({required Object serverName}) => 'Добавьте или удалите URL-адреса для ${serverName}. Plezy будет использовать доступный URL с наименьшей задержкой.',
-			'accountPreferences.sectionTitle' => 'Настройки аккаунта',
-			'accountPreferences.hubSubtitleSingle' => ({required Object account}) => 'Параметры аудио, субтитров и библиотеки сохранены на аккаунте ${account}',
-			'accountPreferences.hubSubtitleMultiple' => ({required Object count}) => 'Параметры аудио, субтитров и библиотеки сохранены на ${count} аккаунтах',
-			'accountPreferences.pickAccount' => 'Каждый аккаунт хранит собственные настройки. Выберите, какой редактировать.',
-			'accountPreferences.storedOnAccount' => 'Эти параметры сохраняются на самом аккаунте, поэтому их используют все приложения, вошедшие в него, — включая Plezy на ваших других устройствах.',
-			'accountPreferences.noAccounts' => 'Нет аккаунтов для настройки',
-			'accountPreferences.noAccountsHint' => 'Войдите в Plex или подключите сервер Jellyfin или Emby — и настройки, сохранённые на этом аккаунте, появятся здесь.',
-			'accountPreferences.unavailable' => 'Не удаётся получить доступ к этому аккаунту',
-			'accountPreferences.loadFailed' => 'Не удалось загрузить эти настройки',
-			'accountPreferences.noPreference' => 'Без предпочтений',
-			'accountPreferences.notSet' => 'Не задано',
-			'accountPreferences.groups.audioAndSubtitles' => 'Аудио и субтитры',
-			'accountPreferences.groups.libraryDisplay' => 'Библиотека',
-			'accountPreferences.groups.personalMedia' => 'Личные медиа',
-			'accountPreferences.preferredAudioLanguage' => 'Предпочитаемый язык аудио',
-			'accountPreferences.autoSelectAudio' => 'Выбирать аудиодорожку по языку',
-			'accountPreferences.autoSelectAudioDescription' => 'В выключенном состоянии используется аудиодорожка, помеченная в файле как дорожка по умолчанию.',
-			'accountPreferences.preferredSubtitleLanguage' => 'Предпочитаемый язык субтитров',
-			'accountPreferences.subtitleMode' => 'Включать субтитры',
-			'accountPreferences.subtitleModes.none' => 'Выбор вручную',
-			'accountPreferences.subtitleModes.noneDescription' => 'Никогда не включать субтитры автоматически.',
-			'accountPreferences.subtitleModes.defaultMode' => 'Следовать флагам дорожки',
-			'accountPreferences.subtitleModes.defaultModeDescription' => 'Использовать флаги «по умолчанию» и «принудительная», сохранённые на каждой дорожке субтитров.',
-			'accountPreferences.subtitleModes.always' => 'Всегда включены',
-			'accountPreferences.subtitleModes.alwaysDescription' => 'Включать дорожку субтитров на предпочитаемом языке, когда такая существует.',
-			'accountPreferences.subtitleModes.onlyForced' => 'Только принудительные субтитры',
-			'accountPreferences.subtitleModes.onlyForcedDescription' => 'Загружать только дорожки, помеченные как принудительные.',
-			'accountPreferences.subtitleModes.smart' => 'Показывать при иноязычном аудио',
-			'accountPreferences.subtitleModes.smartDescription' => 'Включать субтитры только когда аудио на другом языке.',
-			'accountPreferences.subtitleAccessibility' => 'Субтитры SDH',
-			'accountPreferences.subtitleAccessibilityOptions.preferNonSdh' => 'Предпочитать субтитры без SDH',
-			'accountPreferences.subtitleAccessibilityOptions.preferSdh' => 'Предпочитать субтитры SDH',
-			'accountPreferences.subtitleAccessibilityOptions.onlySdh' => 'Только субтитры SDH',
-			'accountPreferences.subtitleAccessibilityOptions.onlyNonSdh' => 'Только субтитры без SDH',
-			'accountPreferences.forcedSubtitles' => 'Принудительные субтитры',
-			'accountPreferences.forcedSubtitleOptions.preferNonForced' => 'Предпочитать непринудительные субтитры',
-			'accountPreferences.forcedSubtitleOptions.preferForced' => 'Предпочитать принудительные субтитры',
-			'accountPreferences.forcedSubtitleOptions.onlyForced' => 'Только принудительные субтитры',
-			'accountPreferences.forcedSubtitleOptions.onlyNonForced' => 'Только непринудительные субтитры',
-			'accountPreferences.displayMissingEpisodes' => 'Показывать отсутствующие эпизоды',
-			'accountPreferences.displayMissingEpisodesDescription' => 'Перечислять эпизоды, которые знает сервер, но для которых нет файлов.',
-			'accountPreferences.hidePlayedInLatest' => 'Скрывать просмотренное в «Недавно добавленном»',
-			'accountPreferences.hidePlayedInLatestDescription' => 'Исключать уже просмотренные материалы из рядов «Недавно добавленное» сервера.',
-			'accountPreferences.displayCollectionsView' => 'Показывать раздел «Коллекции»',
-			'accountPreferences.displayCollectionsViewDescription' => 'Показывать раздел коллекций сервера рядом с вашими библиотеками.',
-			'accountPreferences.rewatchingInNextUp' => 'Сохранять пересматриваемые сериалы в «Далее»',
-			'accountPreferences.rewatchingInNextUpDescription' => 'Когда вы досматриваете сериал и начинаете его заново, «Далее» продолжает отслеживать повторный просмотр, а не убирает сериал.',
-			'accountPreferences.watchedIndicator' => 'Индикаторы просмотра',
-			'accountPreferences.watchedIndicatorOptions.none' => 'Никогда',
-			'accountPreferences.watchedIndicatorOptions.moviesAndShows' => 'Фильмы и сериалы',
-			'accountPreferences.watchedIndicatorOptions.movies' => 'Только фильмы',
-			'accountPreferences.watchedIndicatorOptions.shows' => 'Только сериалы',
-			'accountPreferences.mediaReviewsVisibility' => 'Оценки и отзывы',
-			'accountPreferences.mediaReviewsOptions.usersAndCritics' => 'Пользователи и критики',
-			'accountPreferences.mediaReviewsOptions.usersOnly' => 'Только пользователи',
-			'accountPreferences.mediaReviewsOptions.criticsOnly' => 'Только критики',
-			'accountPreferences.mediaReviewsOptions.nobody' => 'Скрыто',
-			'discover.title' => 'Обзор',
-			'discover.noContentAvailable' => 'Контент недоступен',
-			'discover.addMediaToLibraries' => 'Добавьте медиафайлы в ваши библиотеки',
-			'discover.continueWatching' => 'Продолжить просмотр',
-			'discover.continueWatchingIn' => ({required Object library}) => 'Продолжить просмотр в ${library}',
-			'discover.nextUp' => 'Далее',
-			'discover.nextUpIn' => ({required Object library}) => 'Далее в ${library}',
-			'discover.recentlyAdded' => 'Недавно добавленное',
-			'discover.recentlyAddedIn' => ({required Object library}) => 'Недавно добавленное в ${library}',
-			'discover.latestAlbumsIn' => ({required Object library}) => 'Последние альбомы в ${library}',
-			'discover.recentlyPlayedIn' => ({required Object library}) => 'Недавно прослушанное в ${library}',
-			'discover.mostPlayedIn' => ({required Object library}) => 'Часто прослушиваемое в ${library}',
+			'connections.addConnection' => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ',
+			'connections.addConnectionSubtitleNoProfile' => 'Ð’Ð¾Ð¹Ð´Ð¸Ñ‚Ðµ Ñ‡ÐµÑ€ÐµÐ· Plex Ð¸Ð»Ð¸ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ ÑÐµÑ€Ð²ÐµÑ€ Jellyfin Ð¸Ð»Ð¸ Emby',
+			'connections.addConnectionSubtitleScoped' => ({required Object displayName}) => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ðº ${displayName}: Plex, Jellyfin, Emby Ð¸Ð»Ð¸ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð´Ñ€ÑƒÐ³Ð¾Ð³Ð¾ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ',
+			'connections.sessionExpiredOne' => ({required Object name}) => 'Ð¡ÐµÑÑÐ¸Ñ Ð¸ÑÑ‚ÐµÐºÐ»Ð° Ð´Ð»Ñ ${name}',
+			'connections.sessionExpiredMany' => ({required Object count}) => 'Ð¡ÐµÑÑÐ¸Ñ Ð¸ÑÑ‚ÐµÐºÐ»Ð° Ð´Ð»Ñ ${count} ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð²',
+			'connections.accessDeniedOne' => ({required Object name}) => '${name} Ð¾Ñ‚ÐºÐ°Ð·Ð°Ð» Ð² Ð´Ð¾ÑÑ‚ÑƒÐ¿Ðµ ÑÑ‚Ð¾Ð¹ ÑƒÑ‡Ñ‘Ñ‚Ð½Ð¾Ð¹ Ð·Ð°Ð¿Ð¸ÑÐ¸',
+			'connections.accessDeniedMany' => ({required Object count}) => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿ Ð´Ð»Ñ ÑÑ‚Ð¾Ð¹ ÑƒÑ‡Ñ‘Ñ‚Ð½Ð¾Ð¹ Ð·Ð°Ð¿Ð¸ÑÐ¸ Ð·Ð°Ð¿Ñ€ÐµÑ‰Ñ‘Ð½ Ð½Ð° ${count} ÑÐµÑ€Ð²ÐµÑ€Ð°Ñ…',
+			'connections.signInAgain' => 'Ð’Ð¾Ð¹Ñ‚Ð¸ ÑÐ½Ð¾Ð²Ð°',
+			'connections.editMediaBrowserTitle' => ({required Object product}) => 'Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ ${product}',
+			'connections.editMediaBrowserIntro' => ({required Object serverName}) => 'Ð”Ð¾Ð±Ð°Ð²ÑŒÑ‚Ðµ Ð¸Ð»Ð¸ ÑƒÐ´Ð°Ð»Ð¸Ñ‚Ðµ URL-Ð°Ð´Ñ€ÐµÑÐ° Ð´Ð»Ñ ${serverName}. Frenzy Ð±ÑƒÐ´ÐµÑ‚ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹Ð¹ URL Ñ Ð½Ð°Ð¸Ð¼ÐµÐ½ÑŒÑˆÐµÐ¹ Ð·Ð°Ð´ÐµÑ€Ð¶ÐºÐ¾Ð¹.',
+			'accountPreferences.sectionTitle' => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚Ð°',
+			'accountPreferences.hubSubtitleSingle' => ({required Object account}) => 'ÐŸÐ°Ñ€Ð°Ð¼ÐµÑ‚Ñ€Ñ‹ Ð°ÑƒÐ´Ð¸Ð¾, ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð² Ð¸ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ ÑÐ¾Ñ…Ñ€Ð°Ð½ÐµÐ½Ñ‹ Ð½Ð° Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚Ðµ ${account}',
+			'accountPreferences.hubSubtitleMultiple' => ({required Object count}) => 'ÐŸÐ°Ñ€Ð°Ð¼ÐµÑ‚Ñ€Ñ‹ Ð°ÑƒÐ´Ð¸Ð¾, ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð² Ð¸ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ ÑÐ¾Ñ…Ñ€Ð°Ð½ÐµÐ½Ñ‹ Ð½Ð° ${count} Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚Ð°Ñ…',
+			'accountPreferences.pickAccount' => 'ÐšÐ°Ð¶Ð´Ñ‹Ð¹ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚ Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ ÑÐ¾Ð±ÑÑ‚Ð²ÐµÐ½Ð½Ñ‹Ðµ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸. Ð’Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ, ÐºÐ°ÐºÐ¾Ð¹ Ñ€ÐµÐ´Ð°ÐºÑ‚Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ.',
+			'accountPreferences.storedOnAccount' => 'Ð­Ñ‚Ð¸ Ð¿Ð°Ñ€Ð°Ð¼ÐµÑ‚Ñ€Ñ‹ ÑÐ¾Ñ…Ñ€Ð°Ð½ÑÑŽÑ‚ÑÑ Ð½Ð° ÑÐ°Ð¼Ð¾Ð¼ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚Ðµ, Ð¿Ð¾ÑÑ‚Ð¾Ð¼Ñƒ Ð¸Ñ… Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÑŽÑ‚ Ð²ÑÐµ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ, Ð²Ð¾ÑˆÐµÐ´ÑˆÐ¸Ðµ Ð² Ð½ÐµÐ³Ð¾, â€” Ð²ÐºÐ»ÑŽÑ‡Ð°Ñ Frenzy Ð½Ð° Ð²Ð°ÑˆÐ¸Ñ… Ð´Ñ€ÑƒÐ³Ð¸Ñ… ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°Ñ….',
+			'accountPreferences.noAccounts' => 'ÐÐµÑ‚ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚Ð¾Ð² Ð´Ð»Ñ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸',
+			'accountPreferences.noAccountsHint' => 'Ð’Ð¾Ð¹Ð´Ð¸Ñ‚Ðµ Ð² Plex Ð¸Ð»Ð¸ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ ÑÐµÑ€Ð²ÐµÑ€ Jellyfin Ð¸Ð»Ð¸ Emby â€” Ð¸ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸, ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ðµ Ð½Ð° ÑÑ‚Ð¾Ð¼ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚Ðµ, Ð¿Ð¾ÑÐ²ÑÑ‚ÑÑ Ð·Ð´ÐµÑÑŒ.',
+			'accountPreferences.unavailable' => 'ÐÐµ ÑƒÐ´Ð°Ñ‘Ñ‚ÑÑ Ð¿Ð¾Ð»ÑƒÑ‡Ð¸Ñ‚ÑŒ Ð´Ð¾ÑÑ‚ÑƒÐ¿ Ðº ÑÑ‚Ð¾Ð¼Ñƒ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚Ñƒ',
+			'accountPreferences.loadFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ ÑÑ‚Ð¸ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸',
+			'accountPreferences.noPreference' => 'Ð‘ÐµÐ· Ð¿Ñ€ÐµÐ´Ð¿Ð¾Ñ‡Ñ‚ÐµÐ½Ð¸Ð¹',
+			'accountPreferences.notSet' => 'ÐÐµ Ð·Ð°Ð´Ð°Ð½Ð¾',
+			'accountPreferences.groups.audioAndSubtitles' => 'ÐÑƒÐ´Ð¸Ð¾ Ð¸ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹',
+			'accountPreferences.groups.libraryDisplay' => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°',
+			'accountPreferences.groups.personalMedia' => 'Ð›Ð¸Ñ‡Ð½Ñ‹Ðµ Ð¼ÐµÐ´Ð¸Ð°',
+			'accountPreferences.preferredAudioLanguage' => 'ÐŸÑ€ÐµÐ´Ð¿Ð¾Ñ‡Ð¸Ñ‚Ð°ÐµÐ¼Ñ‹Ð¹ ÑÐ·Ñ‹Ðº Ð°ÑƒÐ´Ð¸Ð¾',
+			'accountPreferences.autoSelectAudio' => 'Ð’Ñ‹Ð±Ð¸Ñ€Ð°Ñ‚ÑŒ Ð°ÑƒÐ´Ð¸Ð¾Ð´Ð¾Ñ€Ð¾Ð¶ÐºÑƒ Ð¿Ð¾ ÑÐ·Ñ‹ÐºÑƒ',
+			'accountPreferences.autoSelectAudioDescription' => 'Ð’ Ð²Ñ‹ÐºÐ»ÑŽÑ‡ÐµÐ½Ð½Ð¾Ð¼ ÑÐ¾ÑÑ‚Ð¾ÑÐ½Ð¸Ð¸ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐµÑ‚ÑÑ Ð°ÑƒÐ´Ð¸Ð¾Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ°, Ð¿Ð¾Ð¼ÐµÑ‡ÐµÐ½Ð½Ð°Ñ Ð² Ñ„Ð°Ð¹Ð»Ðµ ÐºÐ°Ðº Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ° Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ.',
+			'accountPreferences.preferredSubtitleLanguage' => 'ÐŸÑ€ÐµÐ´Ð¿Ð¾Ñ‡Ð¸Ñ‚Ð°ÐµÐ¼Ñ‹Ð¹ ÑÐ·Ñ‹Ðº ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²',
+			'accountPreferences.subtitleMode' => 'Ð’ÐºÐ»ÑŽÑ‡Ð°Ñ‚ÑŒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹',
+			'accountPreferences.subtitleModes.none' => 'Ð’Ñ‹Ð±Ð¾Ñ€ Ð²Ñ€ÑƒÑ‡Ð½ÑƒÑŽ',
+			'accountPreferences.subtitleModes.noneDescription' => 'ÐÐ¸ÐºÐ¾Ð³Ð´Ð° Ð½Ðµ Ð²ÐºÐ»ÑŽÑ‡Ð°Ñ‚ÑŒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð°Ð²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸.',
+			'accountPreferences.subtitleModes.defaultMode' => 'Ð¡Ð»ÐµÐ´Ð¾Ð²Ð°Ñ‚ÑŒ Ñ„Ð»Ð°Ð³Ð°Ð¼ Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ¸',
+			'accountPreferences.subtitleModes.defaultModeDescription' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ñ„Ð»Ð°Ð³Ð¸ Â«Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽÂ» Ð¸ Â«Ð¿Ñ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð°ÑÂ», ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ðµ Ð½Ð° ÐºÐ°Ð¶Ð´Ð¾Ð¹ Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð².',
+			'accountPreferences.subtitleModes.always' => 'Ð’ÑÐµÐ³Ð´Ð° Ð²ÐºÐ»ÑŽÑ‡ÐµÐ½Ñ‹',
+			'accountPreferences.subtitleModes.alwaysDescription' => 'Ð’ÐºÐ»ÑŽÑ‡Ð°Ñ‚ÑŒ Ð´Ð¾Ñ€Ð¾Ð¶ÐºÑƒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð² Ð½Ð° Ð¿Ñ€ÐµÐ´Ð¿Ð¾Ñ‡Ð¸Ñ‚Ð°ÐµÐ¼Ð¾Ð¼ ÑÐ·Ñ‹ÐºÐµ, ÐºÐ¾Ð³Ð´Ð° Ñ‚Ð°ÐºÐ°Ñ ÑÑƒÑ‰ÐµÑÑ‚Ð²ÑƒÐµÑ‚.',
+			'accountPreferences.subtitleModes.onlyForced' => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ Ð¿Ñ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ðµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹',
+			'accountPreferences.subtitleModes.onlyForcedDescription' => 'Ð—Ð°Ð³Ñ€ÑƒÐ¶Ð°Ñ‚ÑŒ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð´Ð¾Ñ€Ð¾Ð¶ÐºÐ¸, Ð¿Ð¾Ð¼ÐµÑ‡ÐµÐ½Ð½Ñ‹Ðµ ÐºÐ°Ðº Ð¿Ñ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ðµ.',
+			'accountPreferences.subtitleModes.smart' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¿Ñ€Ð¸ Ð¸Ð½Ð¾ÑÐ·Ñ‹Ñ‡Ð½Ð¾Ð¼ Ð°ÑƒÐ´Ð¸Ð¾',
+			'accountPreferences.subtitleModes.smartDescription' => 'Ð’ÐºÐ»ÑŽÑ‡Ð°Ñ‚ÑŒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ ÐºÐ¾Ð³Ð´Ð° Ð°ÑƒÐ´Ð¸Ð¾ Ð½Ð° Ð´Ñ€ÑƒÐ³Ð¾Ð¼ ÑÐ·Ñ‹ÐºÐµ.',
+			'accountPreferences.subtitleAccessibility' => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ SDH',
+			'accountPreferences.subtitleAccessibilityOptions.preferNonSdh' => 'ÐŸÑ€ÐµÐ´Ð¿Ð¾Ñ‡Ð¸Ñ‚Ð°Ñ‚ÑŒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð±ÐµÐ· SDH',
+			'accountPreferences.subtitleAccessibilityOptions.preferSdh' => 'ÐŸÑ€ÐµÐ´Ð¿Ð¾Ñ‡Ð¸Ñ‚Ð°Ñ‚ÑŒ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ SDH',
+			'accountPreferences.subtitleAccessibilityOptions.onlySdh' => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ SDH',
+			'accountPreferences.subtitleAccessibilityOptions.onlyNonSdh' => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹ Ð±ÐµÐ· SDH',
+			'accountPreferences.forcedSubtitles' => 'ÐŸÑ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ðµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹',
+			'accountPreferences.forcedSubtitleOptions.preferNonForced' => 'ÐŸÑ€ÐµÐ´Ð¿Ð¾Ñ‡Ð¸Ñ‚Ð°Ñ‚ÑŒ Ð½ÐµÐ¿Ñ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ðµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹',
+			'accountPreferences.forcedSubtitleOptions.preferForced' => 'ÐŸÑ€ÐµÐ´Ð¿Ð¾Ñ‡Ð¸Ñ‚Ð°Ñ‚ÑŒ Ð¿Ñ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ðµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹',
+			'accountPreferences.forcedSubtitleOptions.onlyForced' => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ Ð¿Ñ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ðµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹',
+			'accountPreferences.forcedSubtitleOptions.onlyNonForced' => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ Ð½ÐµÐ¿Ñ€Ð¸Ð½ÑƒÐ´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ðµ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹',
+			'accountPreferences.displayMissingEpisodes' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¾Ñ‚ÑÑƒÑ‚ÑÑ‚Ð²ÑƒÑŽÑ‰Ð¸Ðµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹',
+			'accountPreferences.displayMissingEpisodesDescription' => 'ÐŸÐµÑ€ÐµÑ‡Ð¸ÑÐ»ÑÑ‚ÑŒ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹, ÐºÐ¾Ñ‚Ð¾Ñ€Ñ‹Ðµ Ð·Ð½Ð°ÐµÑ‚ ÑÐµÑ€Ð²ÐµÑ€, Ð½Ð¾ Ð´Ð»Ñ ÐºÐ¾Ñ‚Ð¾Ñ€Ñ‹Ñ… Ð½ÐµÑ‚ Ñ„Ð°Ð¹Ð»Ð¾Ð².',
+			'accountPreferences.hidePlayedInLatest' => 'Ð¡ÐºÑ€Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ð¾Ðµ Ð² Â«ÐÐµÐ´Ð°Ð²Ð½Ð¾ Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð½Ð¾Ð¼Â»',
+			'accountPreferences.hidePlayedInLatestDescription' => 'Ð˜ÑÐºÐ»ÑŽÑ‡Ð°Ñ‚ÑŒ ÑƒÐ¶Ðµ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ðµ Ð¼Ð°Ñ‚ÐµÑ€Ð¸Ð°Ð»Ñ‹ Ð¸Ð· Ñ€ÑÐ´Ð¾Ð² Â«ÐÐµÐ´Ð°Ð²Ð½Ð¾ Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð½Ð¾ÐµÂ» ÑÐµÑ€Ð²ÐµÑ€Ð°.',
+			'accountPreferences.displayCollectionsView' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ñ€Ð°Ð·Ð´ÐµÐ» Â«ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸Â»',
+			'accountPreferences.displayCollectionsViewDescription' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ñ€Ð°Ð·Ð´ÐµÐ» ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¹ ÑÐµÑ€Ð²ÐµÑ€Ð° Ñ€ÑÐ´Ð¾Ð¼ Ñ Ð²Ð°ÑˆÐ¸Ð¼Ð¸ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°Ð¼Ð¸.',
+			'accountPreferences.rewatchingInNextUp' => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½ÑÑ‚ÑŒ Ð¿ÐµÑ€ÐµÑÐ¼Ð°Ñ‚Ñ€Ð¸Ð²Ð°ÐµÐ¼Ñ‹Ðµ ÑÐµÑ€Ð¸Ð°Ð»Ñ‹ Ð² Â«Ð”Ð°Ð»ÐµÐµÂ»',
+			'accountPreferences.rewatchingInNextUpDescription' => 'ÐšÐ¾Ð³Ð´Ð° Ð²Ñ‹ Ð´Ð¾ÑÐ¼Ð°Ñ‚Ñ€Ð¸Ð²Ð°ÐµÑ‚Ðµ ÑÐµÑ€Ð¸Ð°Ð» Ð¸ Ð½Ð°Ñ‡Ð¸Ð½Ð°ÐµÑ‚Ðµ ÐµÐ³Ð¾ Ð·Ð°Ð½Ð¾Ð²Ð¾, Â«Ð”Ð°Ð»ÐµÐµÂ» Ð¿Ñ€Ð¾Ð´Ð¾Ð»Ð¶Ð°ÐµÑ‚ Ð¾Ñ‚ÑÐ»ÐµÐ¶Ð¸Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð½Ñ‹Ð¹ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€, Ð° Ð½Ðµ ÑƒÐ±Ð¸Ñ€Ð°ÐµÑ‚ ÑÐµÑ€Ð¸Ð°Ð».',
+			'accountPreferences.watchedIndicator' => 'Ð˜Ð½Ð´Ð¸ÐºÐ°Ñ‚Ð¾Ñ€Ñ‹ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°',
+			'accountPreferences.watchedIndicatorOptions.none' => 'ÐÐ¸ÐºÐ¾Ð³Ð´Ð°',
+			'accountPreferences.watchedIndicatorOptions.moviesAndShows' => 'Ð¤Ð¸Ð»ÑŒÐ¼Ñ‹ Ð¸ ÑÐµÑ€Ð¸Ð°Ð»Ñ‹',
+			'accountPreferences.watchedIndicatorOptions.movies' => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ Ñ„Ð¸Ð»ÑŒÐ¼Ñ‹',
+			'accountPreferences.watchedIndicatorOptions.shows' => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ ÑÐµÑ€Ð¸Ð°Ð»Ñ‹',
+			'accountPreferences.mediaReviewsVisibility' => 'ÐžÑ†ÐµÐ½ÐºÐ¸ Ð¸ Ð¾Ñ‚Ð·Ñ‹Ð²Ñ‹',
+			'accountPreferences.mediaReviewsOptions.usersAndCritics' => 'ÐŸÐ¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»Ð¸ Ð¸ ÐºÑ€Ð¸Ñ‚Ð¸ÐºÐ¸',
+			'accountPreferences.mediaReviewsOptions.usersOnly' => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»Ð¸',
+			'accountPreferences.mediaReviewsOptions.criticsOnly' => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ ÐºÑ€Ð¸Ñ‚Ð¸ÐºÐ¸',
+			'accountPreferences.mediaReviewsOptions.nobody' => 'Ð¡ÐºÑ€Ñ‹Ñ‚Ð¾',
+			'discover.title' => 'ÐžÐ±Ð·Ð¾Ñ€',
+			'discover.noContentAvailable' => 'ÐšÐ¾Ð½Ñ‚ÐµÐ½Ñ‚ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½',
+			'discover.addMediaToLibraries' => 'Ð”Ð¾Ð±Ð°Ð²ÑŒÑ‚Ðµ Ð¼ÐµÐ´Ð¸Ð°Ñ„Ð°Ð¹Ð»Ñ‹ Ð² Ð²Ð°ÑˆÐ¸ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸',
+			'discover.continueWatching' => 'ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€',
+			'discover.continueWatchingIn' => ({required Object library}) => 'ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ Ð² ${library}',
+			'discover.nextUp' => 'Ð”Ð°Ð»ÐµÐµ',
+			'discover.nextUpIn' => ({required Object library}) => 'Ð”Ð°Ð»ÐµÐµ Ð² ${library}',
+			'discover.recentlyAdded' => 'ÐÐµÐ´Ð°Ð²Ð½Ð¾ Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð½Ð¾Ðµ',
+			'discover.recentlyAddedIn' => ({required Object library}) => 'ÐÐµÐ´Ð°Ð²Ð½Ð¾ Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð½Ð¾Ðµ Ð² ${library}',
+			'discover.latestAlbumsIn' => ({required Object library}) => 'ÐŸÐ¾ÑÐ»ÐµÐ´Ð½Ð¸Ðµ Ð°Ð»ÑŒÐ±Ð¾Ð¼Ñ‹ Ð² ${library}',
+			'discover.recentlyPlayedIn' => ({required Object library}) => 'ÐÐµÐ´Ð°Ð²Ð½Ð¾ Ð¿Ñ€Ð¾ÑÐ»ÑƒÑˆÐ°Ð½Ð½Ð¾Ðµ Ð² ${library}',
+			'discover.mostPlayedIn' => ({required Object library}) => 'Ð§Ð°ÑÑ‚Ð¾ Ð¿Ñ€Ð¾ÑÐ»ÑƒÑˆÐ¸Ð²Ð°ÐµÐ¼Ð¾Ðµ Ð² ${library}',
 			'discover.playEpisode' => ({required Object season, required Object episode}) => 'S${season}E${episode}',
-			'discover.overview' => 'Обзор',
-			'discover.cast' => 'В ролях',
-			'discover.extras' => 'Трейлеры и доп. материалы',
-			'discover.studio' => 'Студия',
-			'discover.rating' => 'Рейтинг',
-			'discover.director' => 'Режиссёр',
-			'discover.directors' => 'Режиссёры',
-			'discover.movie' => 'Фильм',
-			'discover.tvShow' => 'Сериал',
-			'discover.minutesLeft' => ({required Object minutes}) => 'Осталось ${minutes} мин',
-			'discover.moreLikeThis' => 'Похожее',
-			'discover.titleCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: '${n} название', few: '${n} названия', many: '${n} названий', other: '${n} названия', ), 
-			'discover.person.born' => 'Дата рождения',
-			'discover.person.died' => 'Дата смерти',
-			'discover.person.birthplace' => 'Место рождения',
-			'discover.person.dateWithAge' => ({required Object date, required Object age}) => '${date} (возраст: ${age})',
-			'discover.person.dateWithAgeAtDeath' => ({required Object date, required Object age}) => '${date} (в возрасте ${age})',
-			'errors.searchFailed' => ({required Object error}) => 'Ошибка поиска: ${error}',
-			'errors.searchUnavailable' => 'Поиску не удалось связаться ни с одним медиасервером.',
-			'errors.connectionTimeout' => ({required Object context}) => 'Таймаут подключения при загрузке ${context}',
-			'errors.connectionFailed' => 'Не удалось подключиться к медиасерверу',
-			'errors.unableToLoad' => ({required Object context}) => 'Не удалось загрузить ${context}. Повторите попытку.',
-			'errors.noClientAvailable' => 'Клиент недоступен',
-			'errors.pleaseEnterToken' => 'Введите токен',
-			'errors.invalidToken' => 'Недействительный токен',
-			'errors.failedToVerifyToken' => ({required Object error}) => 'Не удалось проверить токен: ${error}',
-			'errors.failedToSwitchProfile' => ({required Object displayName}) => 'Не удалось переключиться на ${displayName}',
-			'errors.failedToDeleteProfile' => ({required Object displayName}) => 'Не удалось удалить ${displayName}',
-			'errors.failedToRate' => 'Не удалось обновить оценку',
-			'errors.reasonTimedOut' => 'истекло время ожидания подключения',
-			'errors.reasonUnreachable' => 'не удалось связаться с сервером',
-			'errors.reasonRefused' => 'сервер отклонил запрос',
-			'errors.reasonNotFound' => 'элемента больше нет на сервере',
-			'errors.reasonServerError' => 'сервер сообщил об ошибке',
-			'errors.reasonCancelled' => 'запрос был отменён',
-			'errors.reasonUnexpected' => 'произошла непредвиденная ошибка',
-			'libraries.title' => 'Библиотеки',
-			'libraries.fallbackTitle' => 'Библиотека',
-			'libraries.scanLibraryFiles' => 'Сканировать файлы библиотеки',
-			'libraries.scanLibrary' => 'Сканировать библиотеку',
-			'libraries.analyze' => 'Анализировать',
-			'libraries.analyzeLibrary' => 'Анализировать библиотеку',
-			'libraries.refreshMetadata' => 'Обновить метаданные',
-			'libraries.emptyTrash' => 'Очистить корзину',
-			'libraries.emptyingTrash' => ({required Object title}) => 'Очистка корзины для "${title}"...',
-			'libraries.trashEmptied' => ({required Object title}) => 'Корзина очищена для "${title}"',
-			'libraries.failedToEmptyTrash' => ({required Object error}) => 'Не удалось очистить корзину: ${error}',
-			'libraries.analyzing' => ({required Object title}) => 'Анализ "${title}"...',
-			'libraries.analysisStarted' => ({required Object title}) => 'Анализ начат для "${title}"',
-			'libraries.failedToAnalyze' => ({required Object error}) => 'Не удалось проанализировать библиотеку: ${error}',
-			'libraries.noLibrariesFound' => 'Библиотеки не найдены',
-			'libraries.allLibrariesHidden' => 'Все библиотеки скрыты',
-			'libraries.hiddenLibrariesCount' => ({required Object count}) => 'Скрытые библиотеки (${count})',
-			'libraries.thisLibraryIsEmpty' => 'Эта библиотека пуста',
-			'libraries.noItemsMatchFilters' => 'Нет элементов, соответствующих активным фильтрам',
-			'libraries.resetFilters' => 'Сбросить фильтры',
-			'libraries.all' => 'Все',
-			'libraries.clearAll' => 'Очистить все',
-			'libraries.scanLibraryConfirm' => ({required Object title}) => 'Вы уверены, что хотите сканировать "${title}"?',
-			'libraries.analyzeLibraryConfirm' => ({required Object title}) => 'Вы уверены, что хотите проанализировать "${title}"?',
-			'libraries.refreshMetadataConfirm' => ({required Object title}) => 'Вы уверены, что хотите обновить метаданные для "${title}"?',
-			'libraries.emptyTrashConfirm' => ({required Object title}) => 'Вы уверены, что хотите очистить корзину для "${title}"?',
-			'libraries.manageLibraries' => 'Управление библиотеками',
-			'libraries.sort' => 'Сортировка',
-			'libraries.sortBy' => 'Сортировать по',
-			'libraries.filters' => 'Фильтры',
-			'libraries.confirmActionMessage' => 'Вы уверены, что хотите выполнить это действие?',
-			'libraries.showLibrary' => 'Показать библиотеку',
-			'libraries.hideLibrary' => 'Скрыть библиотеку',
-			'libraries.libraryOptions' => 'Параметры библиотеки',
-			'libraries.content' => 'содержимое библиотеки',
-			'libraries.selectLibrary' => 'Выбрать библиотеку',
-			'libraries.filtersWithCount' => ({required Object count}) => 'Фильтры (${count})',
-			'libraries.noRecommendations' => 'Рекомендации недоступны',
-			'libraries.noCollections' => 'В этой библиотеке нет коллекций',
-			'libraries.noFoldersFound' => 'Папки не найдены',
-			'libraries.folders' => 'папки',
-			'libraries.tabs.recommended' => 'Рекомендуемые',
-			'libraries.tabs.browse' => 'Обзор',
-			'libraries.tabs.collections' => 'Коллекции',
-			'libraries.tabs.playlists' => 'Плейлисты',
-			'libraries.groupings.title' => 'Группировка',
-			'libraries.groupings.all' => 'Все',
-			'libraries.groupings.movies' => 'Фильмы',
-			'libraries.groupings.shows' => 'Сериалы',
-			'libraries.groupings.seasons' => 'Сезоны',
-			'libraries.groupings.episodes' => 'Эпизоды',
-			'libraries.groupings.artists' => 'Исполнители',
-			'libraries.groupings.albums' => 'Альбомы',
-			'libraries.groupings.tracks' => 'Треки',
-			'libraries.groupings.folders' => 'Папки',
-			'libraries.filterCategories.genre' => 'Жанр',
-			'libraries.filterCategories.year' => 'Год',
-			'libraries.filterCategories.contentRating' => 'Возрастной рейтинг',
-			'libraries.filterCategories.tag' => 'Тег',
-			'libraries.filterCategories.unwatched' => 'Непросмотренные',
-			'libraries.filterCategories.unplayed' => 'Не прослушано',
-			'libraries.filterCategories.favorites' => 'Избранное',
-			'libraries.filterCategories.filePath' => 'Путь к файлу',
-			'libraries.sortLabels.title' => 'Название',
-			'libraries.sortLabels.dateAdded' => 'Дата добавления',
-			'libraries.sortLabels.releaseDate' => 'Дата выхода',
-			'libraries.sortLabels.rating' => 'Рейтинг',
-			'libraries.sortLabels.communityRating' => 'Оценка сообщества',
-			'libraries.sortLabels.criticRating' => 'Оценка критиков',
-			'libraries.sortLabels.userRating' => 'Пользовательская оценка',
-			'libraries.sortLabels.datePlayed' => 'Дата просмотра',
-			'libraries.sortLabels.playCount' => 'Количество просмотров',
-			'libraries.sortLabels.productionYear' => 'Год производства',
-			'libraries.sortLabels.runtime' => 'Длительность',
-			'libraries.sortLabels.officialRating' => 'Официальный рейтинг',
-			'libraries.sortLabels.premiereDate' => 'Дата премьеры',
-			'libraries.sortLabels.startDate' => 'Дата начала',
-			'libraries.sortLabels.airTime' => 'Время эфира',
-			'libraries.sortLabels.studio' => 'Студия',
-			'libraries.sortLabels.random' => 'Случайно',
-			'libraries.sortLabels.dateShared' => 'Дата открытия доступа',
-			'libraries.sortLabels.latestEpisodeAirDate' => 'Дата выхода последнего эпизода',
-			'libraries.sortLabels.lastEpisodeDateAdded' => 'Дата добавления последнего эпизода',
-			'libraries.sortLabels.dateDownloaded' => 'Дата загрузки',
-			'libraries.sortLabels.size' => 'Размер',
-			'libraries.sortLabels.library' => 'Библиотека',
-			'libraries.advancedFilters.include' => 'Включить',
-			'libraries.advancedFilters.exclude' => 'Исключить',
-			'libraries.advancedFilters.any' => 'Любое',
-			'libraries.advancedFilters.yes' => 'Да',
-			'libraries.advancedFilters.no' => 'Нет',
-			'libraries.advancedFilters.not' => ({required Object value}) => 'Не ${value}',
-			'libraries.advancedFilters.valueCount' => ({required Object count}) => 'Выбрано: ${count}',
-			'libraries.advancedFilters.valueCountExcluded' => ({required Object count}) => 'Исключено: ${count}',
-			'libraries.advancedFilters.searchValues' => 'Поиск значений',
-			'libraries.advancedFilters.noValues' => 'Нет значений',
-			'libraries.advancedFilters.matchContains' => 'Содержит',
-			'libraries.advancedFilters.matchNotContains' => 'Не содержит',
-			'libraries.advancedFilters.matchIs' => 'Равно',
-			'libraries.advancedFilters.matchIsNot' => 'Не равно',
-			'libraries.advancedFilters.matchBeginsWith' => 'Начинается с',
-			'libraries.advancedFilters.matchEndsWith' => 'Заканчивается на',
-			'libraries.advancedFilters.textHint' => 'Введите текст для сравнения',
-			'libraries.advancedFilters.from' => 'От',
-			'libraries.advancedFilters.to' => 'До',
-			'libraries.advancedFilters.range' => ({required Object from, required Object to}) => '${from} – ${to}',
-			'libraries.advancedFilters.atLeast' => ({required Object value}) => 'От ${value}',
-			'libraries.advancedFilters.atMost' => ({required Object value}) => 'До ${value}',
-			'libraries.advancedFilters.dateLastDays' => ({required Object count}) => 'Последние ${count} дн.',
-			'libraries.advancedFilters.dateLastYear' => 'Последний год',
-			'libraries.advancedFilters.dateOlderThanDays' => ({required Object count}) => 'Старше ${count} дн.',
-			'libraries.advancedFilters.dateOlderThanYear' => 'Старше года',
-			'about.title' => 'О приложении',
-			'about.openSourceLicenses' => 'Лицензии открытого ПО',
-			'about.versionLabel' => ({required Object version}) => 'Версия ${version}',
-			'about.appDescription' => 'Красивый клиент Plex, Jellyfin и Emby на Flutter',
-			'about.viewLicensesDescription' => 'Просмотр лицензий сторонних библиотек',
-			'serverSelection.noServersFoundForAccount' => ({required Object username, required Object email}) => 'Серверы не найдены для ${username} (${email})',
-			'serverSelection.failedToLoadServers' => ({required Object error}) => 'Не удалось загрузить серверы: ${error}',
-			'serverSelection.noValidServers' => 'В этой учётной записи не найдено пригодных серверов',
-			'hubDetail.title' => 'Название',
-			'hubDetail.releaseYear' => 'Год выпуска',
-			'hubDetail.dateAdded' => 'Дата добавления',
-			'hubDetail.rating' => 'Рейтинг',
-			'hubDetail.noItemsFound' => 'Элементы не найдены',
-			'logs.clearLogs' => 'Очистить логи',
-			'logs.copyLogs' => 'Скопировать логи',
-			'logs.uploadLogs' => 'Загрузить логи',
-			'startup.failedTitle' => 'Plezy не удалось запустить',
-			'startup.failedBody' => 'Во время запуска что-то пошло не так. Сведения ниже показывают, что именно не удалось.',
-			'startup.failedBodyRepairable' => 'Сохранённый файл настроек Plezy повреждён, и его необходимо пересоздать, прежде чем Plezy сможет запуститься. Повторные попытки не помогут — выберите «Восстановить хранилище».',
-			'startup.phaseLabel' => 'Шаг',
-			'startup.showDetails' => 'Показать сведения',
-			'startup.hideDetails' => 'Скрыть сведения',
-			'startup.copyDetails' => 'Копировать сведения',
-			'startup.detailsCopied' => 'Сведения скопированы в буфер обмена',
-			'startup.uploadDetails' => 'Отправить сведения',
-			'startup.repairStorage' => 'Восстановить хранилище',
-			'startup.repairTitle' => 'Восстановить сохранённые данные?',
-			'startup.repairBodyCommon' => 'Файл настроек Plezy повреждён и не может быть прочитан. Восстановление сбросит все настройки к значениям по умолчанию.',
-			'startup.repairBodyOneCredential' => 'Одна сохранённая учётная запись повреждена и не может быть прочитана. Восстановление удалит только её; остальные настройки не будут затронуты.',
-			'startup.repairBodySignInsKept' => 'Вход в ваши серверы и профили будет сохранён.',
-			'startup.repairBodySignInsLost' => 'Ключ, защищающий сохранённые входы, невозможно восстановить из этого файла, поэтому вам придётся снова войти на каждый сервер и в каждый профиль. На вашем медиасервере ничего не изменится.',
-			'startup.repairBodySessionsUncertain' => 'Трекеры (MAL, AniList, Simkl, Trakt) и Seerr хранятся отдельно и могут сохраниться или нет. Plezy точно сообщит, что удалось сохранить.',
-			'startup.repairConfirm' => 'Восстановить',
-			'startup.repairSucceeded' => 'Хранилище восстановлено',
-			'startup.repairNeedsRestart' => 'Хранилище восстановлено — требуется перезапуск',
-			'startup.restartRequiredBody' => 'Ваши данные были восстановлены, но Plezy должен запуститься заново, чтобы использовать их. Закройте Plezy и откройте его снова.',
-			'startup.quitPlezy' => 'Выйти из Plezy',
-			'startup.repairFailed' => 'Не удалось восстановить',
-			'startup.repairKeptSignIns' => 'Ваши серверы и профили по-прежнему в системе.',
-			'startup.repairLostSignIns' => 'Ключ, защищающий сохранённые входы, не удалось восстановить. Вам придётся снова войти на каждый сервер и в каждый профиль.',
-			'startup.repairLostSessions' => 'Потеряно как минимум одно подключение трекера или Seerr — его нужно восстановить.',
-			'startup.backupTitle' => 'Сохранена копия повреждённого файла',
-			'startup.backupWarning' => 'Она содержит ваши учётные данные для входа. Не загружайте и не передавайте её.',
-			'startup.deleteBackup' => 'Удалить копию',
-			'startup.backupDeleted' => 'Копия удалена.',
-			'startup.previousFailureTitle' => 'В прошлый раз Plezy не удалось запустить',
-			'licenses.relatedPackages' => 'Связанные пакеты',
-			'licenses.license' => 'Лицензия',
-			'licenses.licenseNumber' => ({required Object number}) => 'Лицензия ${number}',
-			'licenses.licensesCount' => ({required Object count}) => '${count} лицензий',
-			'navigation.libraries' => 'Библиотеки',
-			'navigation.downloads' => 'Загрузки',
-			'navigation.liveTv' => 'Прямой эфир',
-			'navigation.explore' => 'Обзор',
-			'explore.title' => 'Обзор',
-			'explore.selectSource' => 'Выбрать источник',
-			'explore.rows.watchlist' => 'Список для просмотра',
-			'explore.rows.recommendedMovies' => 'Рекомендуемые фильмы',
-			'explore.rows.recommendedShows' => 'Рекомендуемые сериалы',
-			'explore.rows.trendingMovies' => 'Фильмы в тренде',
-			'explore.rows.trendingShows' => 'Сериалы в тренде',
-			'explore.rows.popularMovies' => 'Популярные фильмы',
-			'explore.rows.popularShows' => 'Популярные сериалы',
-			'explore.rows.trendingAnime' => 'Аниме в тренде',
-			'explore.rows.suggestedAnime' => 'Рекомендуемые аниме',
-			'explore.rows.airingAnime' => 'Топ выходящих аниме',
-			'explore.rows.popularAnime' => 'Самые популярные аниме',
-			'explore.rows.trending' => 'В тренде',
-			'explore.rows.upcomingMovies' => 'Ожидаемые фильмы',
-			'explore.rows.upcomingShows' => 'Ожидаемые сериалы',
-			'explore.status.airing' => 'Выходит',
-			'explore.status.ended' => 'Завершён',
-			'explore.status.canceled' => 'Отменён',
-			'explore.status.upcoming' => 'Скоро',
-			'explore.episodeCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: '${n} эпизод', few: '${n} эпизода', many: '${n} эпизодов', other: '${n} эпизода', ), 
-			'explore.cast' => 'В ролях',
-			'explore.characters' => 'Персонажи',
-			'explore.addToWatchlist' => 'Добавить в список для просмотра',
-			'explore.removeFromWatchlist' => 'Удалить из списка для просмотра',
-			'explore.addedToWatchlist' => 'Добавлено в список просмотра',
-			'explore.removedFromWatchlist' => 'Удалено из списка просмотра',
-			'explore.watchlistUpdateFailed' => 'Не удалось обновить список для просмотра',
-			'explore.watchlistNoMatch' => 'Не удалось сопоставить этот элемент со списком просмотра',
-			'explore.notInLibrary' => 'Нет в вашей библиотеке',
-			'explore.inTheseLibraries' => 'В этих библиотеках',
-			'explore.checkingLibrary' => 'Проверка вашей библиотеки...',
-			'explore.libraryCheckFailed' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: 'Не удалось проверить ${n} сервер', few: 'Не удалось проверить ${n} сервера', many: 'Не удалось проверить ${n} серверов', other: 'Не удалось проверить ${n} сервера', ), 
-			'explore.emptyTitle' => 'Здесь пока ничего нет',
-			'explore.emptyMessage' => ({required Object source}) => 'Разделы из ${source} появятся здесь, когда в них появится контент.',
-			'explore.searchHint' => ({required Object source}) => 'Поиск в ${source}',
-			'explore.searchEmpty' => ({required Object query}) => 'Нет результатов по запросу "${query}"',
-			'explore.searchPrompt' => ({required Object source}) => 'Ищите фильмы и сериалы в ${source}.',
-			'explore.searchFailed' => 'Ошибка поиска. Проверьте подключение и повторите попытку.',
-			'explore.badge.rankPopular' => ({required Object n}) => '#${n} по популярности',
-			'explore.badge.rankAiring' => ({required Object n}) => '#${n} в эфире',
-			'explore.badge.rankRated' => ({required Object n}) => '#${n} по оценкам',
-			'explore.badge.rankTrending' => ({required Object n}) => '#${n} в тренде',
-			'explore.badge.rankSeasonal' => ({required Object n, required Object season}) => '#${n} в сезоне ${season}',
-			'explore.badge.watchingNow' => ({required Object n}) => '${n} смотрят',
-			'explore.badge.available' => 'Доступно',
-			'explore.badge.partiallyAvailable' => 'Доступно частично',
-			'explore.badge.availableIn4k' => 'Доступно в 4K',
-			'explore.badge.requested' => 'Запрошено',
-			'explore.badge.pendingApproval' => 'Ожидает одобрения',
-			'explore.badge.processing' => 'В обработке',
-			'explore.badge.declined' => 'Отклонено',
-			'explore.badge.requestFailed' => 'Запрос не удался',
-			'explore.badge.requested4k' => 'Запрошено в 4K',
-			'explore.badge.seasonsAvailable' => ({required Object available, required Object total}) => '${available}/${total} сезонов',
-			'explore.badge.nextEpisodeIn' => ({required Object episode, required Object duration}) => 'Серия ${episode} через ${duration}',
-			'explore.badge.nextAiringIn' => ({required Object duration}) => 'Далее через ${duration}',
-			'explore.badge.episodesShort' => ({required Object n}) => '${n} эп.',
-			'explore.badge.minutesPerEpisode' => ({required Object n}) => '${n} мин/эп.',
+			'discover.overview' => 'ÐžÐ±Ð·Ð¾Ñ€',
+			'discover.cast' => 'Ð’ Ñ€Ð¾Ð»ÑÑ…',
+			'discover.extras' => 'Ð¢Ñ€ÐµÐ¹Ð»ÐµÑ€Ñ‹ Ð¸ Ð´Ð¾Ð¿. Ð¼Ð°Ñ‚ÐµÑ€Ð¸Ð°Ð»Ñ‹',
+			'discover.studio' => 'Ð¡Ñ‚ÑƒÐ´Ð¸Ñ',
+			'discover.rating' => 'Ð ÐµÐ¹Ñ‚Ð¸Ð½Ð³',
+			'discover.director' => 'Ð ÐµÐ¶Ð¸ÑÑÑ‘Ñ€',
+			'discover.directors' => 'Ð ÐµÐ¶Ð¸ÑÑÑ‘Ñ€Ñ‹',
+			'discover.movie' => 'Ð¤Ð¸Ð»ÑŒÐ¼',
+			'discover.tvShow' => 'Ð¡ÐµÑ€Ð¸Ð°Ð»',
+			'discover.minutesLeft' => ({required Object minutes}) => 'ÐžÑÑ‚Ð°Ð»Ð¾ÑÑŒ ${minutes} Ð¼Ð¸Ð½',
+			'discover.moreLikeThis' => 'ÐŸÐ¾Ñ…Ð¾Ð¶ÐµÐµ',
+			'discover.titleCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: '${n} Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ðµ', few: '${n} Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ñ', many: '${n} Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ð¹', other: '${n} Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ñ', ), 
+			'discover.person.born' => 'Ð”Ð°Ñ‚Ð° Ñ€Ð¾Ð¶Ð´ÐµÐ½Ð¸Ñ',
+			'discover.person.died' => 'Ð”Ð°Ñ‚Ð° ÑÐ¼ÐµÑ€Ñ‚Ð¸',
+			'discover.person.birthplace' => 'ÐœÐµÑÑ‚Ð¾ Ñ€Ð¾Ð¶Ð´ÐµÐ½Ð¸Ñ',
+			'discover.person.dateWithAge' => ({required Object date, required Object age}) => '${date} (Ð²Ð¾Ð·Ñ€Ð°ÑÑ‚: ${age})',
+			'discover.person.dateWithAgeAtDeath' => ({required Object date, required Object age}) => '${date} (Ð² Ð²Ð¾Ð·Ñ€Ð°ÑÑ‚Ðµ ${age})',
+			'errors.searchFailed' => ({required Object error}) => 'ÐžÑˆÐ¸Ð±ÐºÐ° Ð¿Ð¾Ð¸ÑÐºÐ°: ${error}',
+			'errors.searchUnavailable' => 'ÐŸÐ¾Ð¸ÑÐºÑƒ Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ²ÑÐ·Ð°Ñ‚ÑŒÑÑ Ð½Ð¸ Ñ Ð¾Ð´Ð½Ð¸Ð¼ Ð¼ÐµÐ´Ð¸Ð°ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð¼.',
+			'errors.connectionTimeout' => ({required Object context}) => 'Ð¢Ð°Ð¹Ð¼Ð°ÑƒÑ‚ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ Ð¿Ñ€Ð¸ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐµ ${context}',
+			'errors.connectionFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒÑÑ Ðº Ð¼ÐµÐ´Ð¸Ð°ÑÐµÑ€Ð²ÐµÑ€Ñƒ',
+			'errors.unableToLoad' => ({required Object context}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ ${context}. ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ.',
+			'errors.noClientAvailable' => 'ÐšÐ»Ð¸ÐµÐ½Ñ‚ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½',
+			'errors.pleaseEnterToken' => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ñ‚Ð¾ÐºÐµÐ½',
+			'errors.invalidToken' => 'ÐÐµÐ´ÐµÐ¹ÑÑ‚Ð²Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ð¹ Ñ‚Ð¾ÐºÐµÐ½',
+			'errors.failedToVerifyToken' => ({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ Ñ‚Ð¾ÐºÐµÐ½: ${error}',
+			'errors.failedToSwitchProfile' => ({required Object displayName}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿ÐµÑ€ÐµÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒÑÑ Ð½Ð° ${displayName}',
+			'errors.failedToDeleteProfile' => ({required Object displayName}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ ${displayName}',
+			'errors.failedToRate' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¾Ñ†ÐµÐ½ÐºÑƒ',
+			'errors.reasonTimedOut' => 'Ð¸ÑÑ‚ÐµÐºÐ»Ð¾ Ð²Ñ€ÐµÐ¼Ñ Ð¾Ð¶Ð¸Ð´Ð°Ð½Ð¸Ñ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ',
+			'errors.reasonUnreachable' => 'Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ²ÑÐ·Ð°Ñ‚ÑŒÑÑ Ñ ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð¼',
+			'errors.reasonRefused' => 'ÑÐµÑ€Ð²ÐµÑ€ Ð¾Ñ‚ÐºÐ»Ð¾Ð½Ð¸Ð» Ð·Ð°Ð¿Ñ€Ð¾Ñ',
+			'errors.reasonNotFound' => 'ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð° Ð±Ð¾Ð»ÑŒÑˆÐµ Ð½ÐµÑ‚ Ð½Ð° ÑÐµÑ€Ð²ÐµÑ€Ðµ',
+			'errors.reasonServerError' => 'ÑÐµÑ€Ð²ÐµÑ€ ÑÐ¾Ð¾Ð±Ñ‰Ð¸Ð» Ð¾Ð± Ð¾ÑˆÐ¸Ð±ÐºÐµ',
+			'errors.reasonCancelled' => 'Ð·Ð°Ð¿Ñ€Ð¾Ñ Ð±Ñ‹Ð» Ð¾Ñ‚Ð¼ÐµÐ½Ñ‘Ð½',
+			'errors.reasonUnexpected' => 'Ð¿Ñ€Ð¾Ð¸Ð·Ð¾ÑˆÐ»Ð° Ð½ÐµÐ¿Ñ€ÐµÐ´Ð²Ð¸Ð´ÐµÐ½Ð½Ð°Ñ Ð¾ÑˆÐ¸Ð±ÐºÐ°',
+			'libraries.title' => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸',
+			'libraries.fallbackTitle' => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°',
+			'libraries.scanLibraryFiles' => 'Ð¡ÐºÐ°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ñ„Ð°Ð¹Ð»Ñ‹ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸',
+			'libraries.scanLibrary' => 'Ð¡ÐºÐ°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÑƒ',
+			'libraries.analyze' => 'ÐÐ½Ð°Ð»Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ',
+			'libraries.analyzeLibrary' => 'ÐÐ½Ð°Ð»Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÑƒ',
+			'libraries.refreshMetadata' => 'ÐžÐ±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¼ÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ðµ',
+			'libraries.emptyTrash' => 'ÐžÑ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ ÐºÐ¾Ñ€Ð·Ð¸Ð½Ñƒ',
+			'libraries.emptyingTrash' => ({required Object title}) => 'ÐžÑ‡Ð¸ÑÑ‚ÐºÐ° ÐºÐ¾Ñ€Ð·Ð¸Ð½Ñ‹ Ð´Ð»Ñ "${title}"...',
+			'libraries.trashEmptied' => ({required Object title}) => 'ÐšÐ¾Ñ€Ð·Ð¸Ð½Ð° Ð¾Ñ‡Ð¸Ñ‰ÐµÐ½Ð° Ð´Ð»Ñ "${title}"',
+			'libraries.failedToEmptyTrash' => ({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ ÐºÐ¾Ñ€Ð·Ð¸Ð½Ñƒ: ${error}',
+			'libraries.analyzing' => ({required Object title}) => 'ÐÐ½Ð°Ð»Ð¸Ð· "${title}"...',
+			'libraries.analysisStarted' => ({required Object title}) => 'ÐÐ½Ð°Ð»Ð¸Ð· Ð½Ð°Ñ‡Ð°Ñ‚ Ð´Ð»Ñ "${title}"',
+			'libraries.failedToAnalyze' => ({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¾Ð°Ð½Ð°Ð»Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÑƒ: ${error}',
+			'libraries.noLibrariesFound' => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹',
+			'libraries.allLibrariesHidden' => 'Ð’ÑÐµ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ ÑÐºÑ€Ñ‹Ñ‚Ñ‹',
+			'libraries.hiddenLibrariesCount' => ({required Object count}) => 'Ð¡ÐºÑ€Ñ‹Ñ‚Ñ‹Ðµ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ (${count})',
+			'libraries.thisLibraryIsEmpty' => 'Ð­Ñ‚Ð° Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ° Ð¿ÑƒÑÑ‚Ð°',
+			'libraries.noItemsMatchFilters' => 'ÐÐµÑ‚ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð¾Ð², ÑÐ¾Ð¾Ñ‚Ð²ÐµÑ‚ÑÑ‚Ð²ÑƒÑŽÑ‰Ð¸Ñ… Ð°ÐºÑ‚Ð¸Ð²Ð½Ñ‹Ð¼ Ñ„Ð¸Ð»ÑŒÑ‚Ñ€Ð°Ð¼',
+			'libraries.resetFilters' => 'Ð¡Ð±Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ Ñ„Ð¸Ð»ÑŒÑ‚Ñ€Ñ‹',
+			'libraries.all' => 'Ð’ÑÐµ',
+			'libraries.clearAll' => 'ÐžÑ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ Ð²ÑÐµ',
+			'libraries.scanLibraryConfirm' => ({required Object title}) => 'Ð’Ñ‹ ÑƒÐ²ÐµÑ€ÐµÐ½Ñ‹, Ñ‡Ñ‚Ð¾ Ñ…Ð¾Ñ‚Ð¸Ñ‚Ðµ ÑÐºÐ°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ "${title}"?',
+			'libraries.analyzeLibraryConfirm' => ({required Object title}) => 'Ð’Ñ‹ ÑƒÐ²ÐµÑ€ÐµÐ½Ñ‹, Ñ‡Ñ‚Ð¾ Ñ…Ð¾Ñ‚Ð¸Ñ‚Ðµ Ð¿Ñ€Ð¾Ð°Ð½Ð°Ð»Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ "${title}"?',
+			'libraries.refreshMetadataConfirm' => ({required Object title}) => 'Ð’Ñ‹ ÑƒÐ²ÐµÑ€ÐµÐ½Ñ‹, Ñ‡Ñ‚Ð¾ Ñ…Ð¾Ñ‚Ð¸Ñ‚Ðµ Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¼ÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ðµ Ð´Ð»Ñ "${title}"?',
+			'libraries.emptyTrashConfirm' => ({required Object title}) => 'Ð’Ñ‹ ÑƒÐ²ÐµÑ€ÐµÐ½Ñ‹, Ñ‡Ñ‚Ð¾ Ñ…Ð¾Ñ‚Ð¸Ñ‚Ðµ Ð¾Ñ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ ÐºÐ¾Ñ€Ð·Ð¸Ð½Ñƒ Ð´Ð»Ñ "${title}"?',
+			'libraries.manageLibraries' => 'Ð£Ð¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°Ð¼Ð¸',
+			'libraries.sort' => 'Ð¡Ð¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²ÐºÐ°',
+			'libraries.sortBy' => 'Ð¡Ð¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾',
+			'libraries.filters' => 'Ð¤Ð¸Ð»ÑŒÑ‚Ñ€Ñ‹',
+			'libraries.confirmActionMessage' => 'Ð’Ñ‹ ÑƒÐ²ÐµÑ€ÐµÐ½Ñ‹, Ñ‡Ñ‚Ð¾ Ñ…Ð¾Ñ‚Ð¸Ñ‚Ðµ Ð²Ñ‹Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÑŒ ÑÑ‚Ð¾ Ð´ÐµÐ¹ÑÑ‚Ð²Ð¸Ðµ?',
+			'libraries.showLibrary' => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÑƒ',
+			'libraries.hideLibrary' => 'Ð¡ÐºÑ€Ñ‹Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÑƒ',
+			'libraries.libraryOptions' => 'ÐŸÐ°Ñ€Ð°Ð¼ÐµÑ‚Ñ€Ñ‹ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸',
+			'libraries.content' => 'ÑÐ¾Ð´ÐµÑ€Ð¶Ð¸Ð¼Ð¾Ðµ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸',
+			'libraries.selectLibrary' => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÑƒ',
+			'libraries.filtersWithCount' => ({required Object count}) => 'Ð¤Ð¸Ð»ÑŒÑ‚Ñ€Ñ‹ (${count})',
+			'libraries.noRecommendations' => 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´Ð°Ñ†Ð¸Ð¸ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹',
+			'libraries.noCollections' => 'Ð’ ÑÑ‚Ð¾Ð¹ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐµ Ð½ÐµÑ‚ ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¹',
+			'libraries.noFoldersFound' => 'ÐŸÐ°Ð¿ÐºÐ¸ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹',
+			'libraries.folders' => 'Ð¿Ð°Ð¿ÐºÐ¸',
+			'libraries.tabs.recommended' => 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÐµÐ¼Ñ‹Ðµ',
+			'libraries.tabs.browse' => 'ÐžÐ±Ð·Ð¾Ñ€',
+			'libraries.tabs.collections' => 'ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸',
+			'libraries.tabs.playlists' => 'ÐŸÐ»ÐµÐ¹Ð»Ð¸ÑÑ‚Ñ‹',
+			'libraries.groupings.title' => 'Ð“Ñ€ÑƒÐ¿Ð¿Ð¸Ñ€Ð¾Ð²ÐºÐ°',
+			'libraries.groupings.all' => 'Ð’ÑÐµ',
+			'libraries.groupings.movies' => 'Ð¤Ð¸Ð»ÑŒÐ¼Ñ‹',
+			'libraries.groupings.shows' => 'Ð¡ÐµÑ€Ð¸Ð°Ð»Ñ‹',
+			'libraries.groupings.seasons' => 'Ð¡ÐµÐ·Ð¾Ð½Ñ‹',
+			'libraries.groupings.episodes' => 'Ð­Ð¿Ð¸Ð·Ð¾Ð´Ñ‹',
+			'libraries.groupings.artists' => 'Ð˜ÑÐ¿Ð¾Ð»Ð½Ð¸Ñ‚ÐµÐ»Ð¸',
+			'libraries.groupings.albums' => 'ÐÐ»ÑŒÐ±Ð¾Ð¼Ñ‹',
+			'libraries.groupings.tracks' => 'Ð¢Ñ€ÐµÐºÐ¸',
+			'libraries.groupings.folders' => 'ÐŸÐ°Ð¿ÐºÐ¸',
+			'libraries.filterCategories.genre' => 'Ð–Ð°Ð½Ñ€',
+			'libraries.filterCategories.year' => 'Ð“Ð¾Ð´',
+			'libraries.filterCategories.contentRating' => 'Ð’Ð¾Ð·Ñ€Ð°ÑÑ‚Ð½Ð¾Ð¹ Ñ€ÐµÐ¹Ñ‚Ð¸Ð½Ð³',
+			'libraries.filterCategories.tag' => 'Ð¢ÐµÐ³',
+			'libraries.filterCategories.unwatched' => 'ÐÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ðµ',
+			'libraries.filterCategories.unplayed' => 'ÐÐµ Ð¿Ñ€Ð¾ÑÐ»ÑƒÑˆÐ°Ð½Ð¾',
+			'libraries.filterCategories.favorites' => 'Ð˜Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ðµ',
+			'libraries.filterCategories.filePath' => 'ÐŸÑƒÑ‚ÑŒ Ðº Ñ„Ð°Ð¹Ð»Ñƒ',
+			'libraries.sortLabels.title' => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ',
+			'libraries.sortLabels.dateAdded' => 'Ð”Ð°Ñ‚Ð° Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¸Ñ',
+			'libraries.sortLabels.releaseDate' => 'Ð”Ð°Ñ‚Ð° Ð²Ñ‹Ñ…Ð¾Ð´Ð°',
+			'libraries.sortLabels.rating' => 'Ð ÐµÐ¹Ñ‚Ð¸Ð½Ð³',
+			'libraries.sortLabels.communityRating' => 'ÐžÑ†ÐµÐ½ÐºÐ° ÑÐ¾Ð¾Ð±Ñ‰ÐµÑÑ‚Ð²Ð°',
+			'libraries.sortLabels.criticRating' => 'ÐžÑ†ÐµÐ½ÐºÐ° ÐºÑ€Ð¸Ñ‚Ð¸ÐºÐ¾Ð²',
+			'libraries.sortLabels.userRating' => 'ÐŸÐ¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»ÑŒÑÐºÐ°Ñ Ð¾Ñ†ÐµÐ½ÐºÐ°',
+			'libraries.sortLabels.datePlayed' => 'Ð”Ð°Ñ‚Ð° Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°',
+			'libraries.sortLabels.playCount' => 'ÐšÐ¾Ð»Ð¸Ñ‡ÐµÑÑ‚Ð²Ð¾ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð¾Ð²',
+			'libraries.sortLabels.productionYear' => 'Ð“Ð¾Ð´ Ð¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´ÑÑ‚Ð²Ð°',
+			'libraries.sortLabels.runtime' => 'Ð”Ð»Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚ÑŒ',
+			'libraries.sortLabels.officialRating' => 'ÐžÑ„Ð¸Ñ†Ð¸Ð°Ð»ÑŒÐ½Ñ‹Ð¹ Ñ€ÐµÐ¹Ñ‚Ð¸Ð½Ð³',
+			'libraries.sortLabels.premiereDate' => 'Ð”Ð°Ñ‚Ð° Ð¿Ñ€ÐµÐ¼ÑŒÐµÑ€Ñ‹',
+			'libraries.sortLabels.startDate' => 'Ð”Ð°Ñ‚Ð° Ð½Ð°Ñ‡Ð°Ð»Ð°',
+			'libraries.sortLabels.airTime' => 'Ð’Ñ€ÐµÐ¼Ñ ÑÑ„Ð¸Ñ€Ð°',
+			'libraries.sortLabels.studio' => 'Ð¡Ñ‚ÑƒÐ´Ð¸Ñ',
+			'libraries.sortLabels.random' => 'Ð¡Ð»ÑƒÑ‡Ð°Ð¹Ð½Ð¾',
+			'libraries.sortLabels.dateShared' => 'Ð”Ð°Ñ‚Ð° Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚Ð¸Ñ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð°',
+			'libraries.sortLabels.latestEpisodeAirDate' => 'Ð”Ð°Ñ‚Ð° Ð²Ñ‹Ñ…Ð¾Ð´Ð° Ð¿Ð¾ÑÐ»ÐµÐ´Ð½ÐµÐ³Ð¾ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð°',
+			'libraries.sortLabels.lastEpisodeDateAdded' => 'Ð”Ð°Ñ‚Ð° Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¸Ñ Ð¿Ð¾ÑÐ»ÐµÐ´Ð½ÐµÐ³Ð¾ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð°',
+			'libraries.sortLabels.dateDownloaded' => 'Ð”Ð°Ñ‚Ð° Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸',
+			'libraries.sortLabels.size' => 'Ð Ð°Ð·Ð¼ÐµÑ€',
+			'libraries.sortLabels.library' => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°',
+			'libraries.advancedFilters.include' => 'Ð’ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ',
+			'libraries.advancedFilters.exclude' => 'Ð˜ÑÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ',
+			'libraries.advancedFilters.any' => 'Ð›ÑŽÐ±Ð¾Ðµ',
+			'libraries.advancedFilters.yes' => 'Ð”Ð°',
+			'libraries.advancedFilters.no' => 'ÐÐµÑ‚',
+			'libraries.advancedFilters.not' => ({required Object value}) => 'ÐÐµ ${value}',
+			'libraries.advancedFilters.valueCount' => ({required Object count}) => 'Ð’Ñ‹Ð±Ñ€Ð°Ð½Ð¾: ${count}',
+			'libraries.advancedFilters.valueCountExcluded' => ({required Object count}) => 'Ð˜ÑÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾: ${count}',
+			'libraries.advancedFilters.searchValues' => 'ÐŸÐ¾Ð¸ÑÐº Ð·Ð½Ð°Ñ‡ÐµÐ½Ð¸Ð¹',
+			'libraries.advancedFilters.noValues' => 'ÐÐµÑ‚ Ð·Ð½Ð°Ñ‡ÐµÐ½Ð¸Ð¹',
+			'libraries.advancedFilters.matchContains' => 'Ð¡Ð¾Ð´ÐµÑ€Ð¶Ð¸Ñ‚',
+			'libraries.advancedFilters.matchNotContains' => 'ÐÐµ ÑÐ¾Ð´ÐµÑ€Ð¶Ð¸Ñ‚',
+			'libraries.advancedFilters.matchIs' => 'Ð Ð°Ð²Ð½Ð¾',
+			'libraries.advancedFilters.matchIsNot' => 'ÐÐµ Ñ€Ð°Ð²Ð½Ð¾',
+			'libraries.advancedFilters.matchBeginsWith' => 'ÐÐ°Ñ‡Ð¸Ð½Ð°ÐµÑ‚ÑÑ Ñ',
+			'libraries.advancedFilters.matchEndsWith' => 'Ð—Ð°ÐºÐ°Ð½Ñ‡Ð¸Ð²Ð°ÐµÑ‚ÑÑ Ð½Ð°',
+			'libraries.advancedFilters.textHint' => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ñ‚ÐµÐºÑÑ‚ Ð´Ð»Ñ ÑÑ€Ð°Ð²Ð½ÐµÐ½Ð¸Ñ',
+			'libraries.advancedFilters.from' => 'ÐžÑ‚',
+			'libraries.advancedFilters.to' => 'Ð”Ð¾',
+			'libraries.advancedFilters.range' => ({required Object from, required Object to}) => '${from} â€“ ${to}',
+			'libraries.advancedFilters.atLeast' => ({required Object value}) => 'ÐžÑ‚ ${value}',
+			'libraries.advancedFilters.atMost' => ({required Object value}) => 'Ð”Ð¾ ${value}',
+			'libraries.advancedFilters.dateLastDays' => ({required Object count}) => 'ÐŸÐ¾ÑÐ»ÐµÐ´Ð½Ð¸Ðµ ${count} Ð´Ð½.',
+			'libraries.advancedFilters.dateLastYear' => 'ÐŸÐ¾ÑÐ»ÐµÐ´Ð½Ð¸Ð¹ Ð³Ð¾Ð´',
+			'libraries.advancedFilters.dateOlderThanDays' => ({required Object count}) => 'Ð¡Ñ‚Ð°Ñ€ÑˆÐµ ${count} Ð´Ð½.',
+			'libraries.advancedFilters.dateOlderThanYear' => 'Ð¡Ñ‚Ð°Ñ€ÑˆÐµ Ð³Ð¾Ð´Ð°',
+			'about.title' => 'Ðž Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ð¸',
+			'about.openSourceLicenses' => 'Ð›Ð¸Ñ†ÐµÐ½Ð·Ð¸Ð¸ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚Ð¾Ð³Ð¾ ÐŸÐž',
+			'about.versionLabel' => ({required Object version}) => 'Ð’ÐµÑ€ÑÐ¸Ñ ${version}',
+			'about.appDescription' => 'ÐšÑ€Ð°ÑÐ¸Ð²Ñ‹Ð¹ ÐºÐ»Ð¸ÐµÐ½Ñ‚ Plex, Jellyfin Ð¸ Emby Ð½Ð° Flutter',
+			'about.viewLicensesDescription' => 'ÐŸÑ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ Ð»Ð¸Ñ†ÐµÐ½Ð·Ð¸Ð¹ ÑÑ‚Ð¾Ñ€Ð¾Ð½Ð½Ð¸Ñ… Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐº',
+			'serverSelection.noServersFoundForAccount' => ({required Object username, required Object email}) => 'Ð¡ÐµÑ€Ð²ÐµÑ€Ñ‹ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹ Ð´Ð»Ñ ${username} (${email})',
+			'serverSelection.failedToLoadServers' => ({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ ÑÐµÑ€Ð²ÐµÑ€Ñ‹: ${error}',
+			'serverSelection.noValidServers' => 'Ð’ ÑÑ‚Ð¾Ð¹ ÑƒÑ‡Ñ‘Ñ‚Ð½Ð¾Ð¹ Ð·Ð°Ð¿Ð¸ÑÐ¸ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ð¾ Ð¿Ñ€Ð¸Ð³Ð¾Ð´Ð½Ñ‹Ñ… ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð²',
+			'hubDetail.title' => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ',
+			'hubDetail.releaseYear' => 'Ð“Ð¾Ð´ Ð²Ñ‹Ð¿ÑƒÑÐºÐ°',
+			'hubDetail.dateAdded' => 'Ð”Ð°Ñ‚Ð° Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¸Ñ',
+			'hubDetail.rating' => 'Ð ÐµÐ¹Ñ‚Ð¸Ð½Ð³',
+			'hubDetail.noItemsFound' => 'Ð­Ð»ÐµÐ¼ÐµÐ½Ñ‚Ñ‹ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹',
+			'logs.clearLogs' => 'ÐžÑ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ Ð»Ð¾Ð³Ð¸',
+			'logs.copyLogs' => 'Ð¡ÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð»Ð¾Ð³Ð¸',
+			'logs.uploadLogs' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð»Ð¾Ð³Ð¸',
+			'startup.failedTitle' => 'Frenzy Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ',
+			'startup.failedBody' => 'Ð’Ð¾ Ð²Ñ€ÐµÐ¼Ñ Ð·Ð°Ð¿ÑƒÑÐºÐ° Ñ‡Ñ‚Ð¾-Ñ‚Ð¾ Ð¿Ð¾ÑˆÐ»Ð¾ Ð½Ðµ Ñ‚Ð°Ðº. Ð¡Ð²ÐµÐ´ÐµÐ½Ð¸Ñ Ð½Ð¸Ð¶Ðµ Ð¿Ð¾ÐºÐ°Ð·Ñ‹Ð²Ð°ÑŽÑ‚, Ñ‡Ñ‚Ð¾ Ð¸Ð¼ÐµÐ½Ð½Ð¾ Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ.',
+			'startup.failedBodyRepairable' => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ð¹ Ñ„Ð°Ð¹Ð» Ð½Ð°ÑÑ‚Ñ€Ð¾ÐµÐº Frenzy Ð¿Ð¾Ð²Ñ€ÐµÐ¶Ð´Ñ‘Ð½, Ð¸ ÐµÐ³Ð¾ Ð½ÐµÐ¾Ð±Ñ…Ð¾Ð´Ð¸Ð¼Ð¾ Ð¿ÐµÑ€ÐµÑÐ¾Ð·Ð´Ð°Ñ‚ÑŒ, Ð¿Ñ€ÐµÐ¶Ð´Ðµ Ñ‡ÐµÐ¼ Frenzy ÑÐ¼Ð¾Ð¶ÐµÑ‚ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒÑÑ. ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð½Ñ‹Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÐ¸ Ð½Ðµ Ð¿Ð¾Ð¼Ð¾Ð³ÑƒÑ‚ â€” Ð²Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ Â«Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ñ…Ñ€Ð°Ð½Ð¸Ð»Ð¸Ñ‰ÐµÂ».',
+			'startup.phaseLabel' => 'Ð¨Ð°Ð³',
+			'startup.showDetails' => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ',
+			'startup.hideDetails' => 'Ð¡ÐºÑ€Ñ‹Ñ‚ÑŒ ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ',
+			'startup.copyDetails' => 'ÐšÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ',
+			'startup.detailsCopied' => 'Ð¡Ð²ÐµÐ´ÐµÐ½Ð¸Ñ ÑÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½Ñ‹ Ð² Ð±ÑƒÑ„ÐµÑ€ Ð¾Ð±Ð¼ÐµÐ½Ð°',
+			'startup.uploadDetails' => 'ÐžÑ‚Ð¿Ñ€Ð°Ð²Ð¸Ñ‚ÑŒ ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ',
+			'startup.repairStorage' => 'Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ñ…Ñ€Ð°Ð½Ð¸Ð»Ð¸Ñ‰Ðµ',
+			'startup.repairTitle' => 'Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ðµ Ð´Ð°Ð½Ð½Ñ‹Ðµ?',
+			'startup.repairBodyCommon' => 'Ð¤Ð°Ð¹Ð» Ð½Ð°ÑÑ‚Ñ€Ð¾ÐµÐº Frenzy Ð¿Ð¾Ð²Ñ€ÐµÐ¶Ð´Ñ‘Ð½ Ð¸ Ð½Ðµ Ð¼Ð¾Ð¶ÐµÑ‚ Ð±Ñ‹Ñ‚ÑŒ Ð¿Ñ€Ð¾Ñ‡Ð¸Ñ‚Ð°Ð½. Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ðµ ÑÐ±Ñ€Ð¾ÑÐ¸Ñ‚ Ð²ÑÐµ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ðº Ð·Ð½Ð°Ñ‡ÐµÐ½Ð¸ÑÐ¼ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ.',
+			'startup.repairBodyOneCredential' => 'ÐžÐ´Ð½Ð° ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ð°Ñ ÑƒÑ‡Ñ‘Ñ‚Ð½Ð°Ñ Ð·Ð°Ð¿Ð¸ÑÑŒ Ð¿Ð¾Ð²Ñ€ÐµÐ¶Ð´ÐµÐ½Ð° Ð¸ Ð½Ðµ Ð¼Ð¾Ð¶ÐµÑ‚ Ð±Ñ‹Ñ‚ÑŒ Ð¿Ñ€Ð¾Ñ‡Ð¸Ñ‚Ð°Ð½Ð°. Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ðµ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ ÐµÑ‘; Ð¾ÑÑ‚Ð°Ð»ÑŒÐ½Ñ‹Ðµ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ð½Ðµ Ð±ÑƒÐ´ÑƒÑ‚ Ð·Ð°Ñ‚Ñ€Ð¾Ð½ÑƒÑ‚Ñ‹.',
+			'startup.repairBodySignInsKept' => 'Ð’Ñ…Ð¾Ð´ Ð² Ð²Ð°ÑˆÐ¸ ÑÐµÑ€Ð²ÐµÑ€Ñ‹ Ð¸ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ð¸ Ð±ÑƒÐ´ÐµÑ‚ ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½.',
+			'startup.repairBodySignInsLost' => 'ÐšÐ»ÑŽÑ‡, Ð·Ð°Ñ‰Ð¸Ñ‰Ð°ÑŽÑ‰Ð¸Ð¹ ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ðµ Ð²Ñ…Ð¾Ð´Ñ‹, Ð½ÐµÐ²Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾ Ð²Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¸Ð· ÑÑ‚Ð¾Ð³Ð¾ Ñ„Ð°Ð¹Ð»Ð°, Ð¿Ð¾ÑÑ‚Ð¾Ð¼Ñƒ Ð²Ð°Ð¼ Ð¿Ñ€Ð¸Ð´Ñ‘Ñ‚ÑÑ ÑÐ½Ð¾Ð²Ð° Ð²Ð¾Ð¹Ñ‚Ð¸ Ð½Ð° ÐºÐ°Ð¶Ð´Ñ‹Ð¹ ÑÐµÑ€Ð²ÐµÑ€ Ð¸ Ð² ÐºÐ°Ð¶Ð´Ñ‹Ð¹ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ. ÐÐ° Ð²Ð°ÑˆÐµÐ¼ Ð¼ÐµÐ´Ð¸Ð°ÑÐµÑ€Ð²ÐµÑ€Ðµ Ð½Ð¸Ñ‡ÐµÐ³Ð¾ Ð½Ðµ Ð¸Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑÑ.',
+			'startup.repairBodySessionsUncertain' => 'Ð¢Ñ€ÐµÐºÐµÑ€Ñ‹ (MAL, AniList, Simkl, Trakt) Ð¸ Seerr Ñ…Ñ€Ð°Ð½ÑÑ‚ÑÑ Ð¾Ñ‚Ð´ÐµÐ»ÑŒÐ½Ð¾ Ð¸ Ð¼Ð¾Ð³ÑƒÑ‚ ÑÐ¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒÑÑ Ð¸Ð»Ð¸ Ð½ÐµÑ‚. Frenzy Ñ‚Ð¾Ñ‡Ð½Ð¾ ÑÐ¾Ð¾Ð±Ñ‰Ð¸Ñ‚, Ñ‡Ñ‚Ð¾ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ.',
+			'startup.repairConfirm' => 'Ð’Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ',
+			'startup.repairSucceeded' => 'Ð¥Ñ€Ð°Ð½Ð¸Ð»Ð¸Ñ‰Ðµ Ð²Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð¾',
+			'startup.repairNeedsRestart' => 'Ð¥Ñ€Ð°Ð½Ð¸Ð»Ð¸Ñ‰Ðµ Ð²Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð¾ â€” Ñ‚Ñ€ÐµÐ±ÑƒÐµÑ‚ÑÑ Ð¿ÐµÑ€ÐµÐ·Ð°Ð¿ÑƒÑÐº',
+			'startup.restartRequiredBody' => 'Ð’Ð°ÑˆÐ¸ Ð´Ð°Ð½Ð½Ñ‹Ðµ Ð±Ñ‹Ð»Ð¸ Ð²Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ñ‹, Ð½Ð¾ Frenzy Ð´Ð¾Ð»Ð¶ÐµÐ½ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒÑÑ Ð·Ð°Ð½Ð¾Ð²Ð¾, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð¸Ñ…. Ð—Ð°ÐºÑ€Ð¾Ð¹Ñ‚Ðµ Frenzy Ð¸ Ð¾Ñ‚ÐºÑ€Ð¾Ð¹Ñ‚Ðµ ÐµÐ³Ð¾ ÑÐ½Ð¾Ð²Ð°.',
+			'startup.quitPlezy' => 'Ð’Ñ‹Ð¹Ñ‚Ð¸ Ð¸Ð· Frenzy',
+			'startup.repairFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ',
+			'startup.repairKeptSignIns' => 'Ð’Ð°ÑˆÐ¸ ÑÐµÑ€Ð²ÐµÑ€Ñ‹ Ð¸ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ð¸ Ð¿Ð¾-Ð¿Ñ€ÐµÐ¶Ð½ÐµÐ¼Ñƒ Ð² ÑÐ¸ÑÑ‚ÐµÐ¼Ðµ.',
+			'startup.repairLostSignIns' => 'ÐšÐ»ÑŽÑ‡, Ð·Ð°Ñ‰Ð¸Ñ‰Ð°ÑŽÑ‰Ð¸Ð¹ ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ðµ Ð²Ñ…Ð¾Ð´Ñ‹, Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ. Ð’Ð°Ð¼ Ð¿Ñ€Ð¸Ð´Ñ‘Ñ‚ÑÑ ÑÐ½Ð¾Ð²Ð° Ð²Ð¾Ð¹Ñ‚Ð¸ Ð½Ð° ÐºÐ°Ð¶Ð´Ñ‹Ð¹ ÑÐµÑ€Ð²ÐµÑ€ Ð¸ Ð² ÐºÐ°Ð¶Ð´Ñ‹Ð¹ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ.',
+			'startup.repairLostSessions' => 'ÐŸÐ¾Ñ‚ÐµÑ€ÑÐ½Ð¾ ÐºÐ°Ðº Ð¼Ð¸Ð½Ð¸Ð¼ÑƒÐ¼ Ð¾Ð´Ð½Ð¾ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ñ‚Ñ€ÐµÐºÐµÑ€Ð° Ð¸Ð»Ð¸ Seerr â€” ÐµÐ³Ð¾ Ð½ÑƒÐ¶Ð½Ð¾ Ð²Ð¾ÑÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ.',
+			'startup.backupTitle' => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½ÐµÐ½Ð° ÐºÐ¾Ð¿Ð¸Ñ Ð¿Ð¾Ð²Ñ€ÐµÐ¶Ð´Ñ‘Ð½Ð½Ð¾Ð³Ð¾ Ñ„Ð°Ð¹Ð»Ð°',
+			'startup.backupWarning' => 'ÐžÐ½Ð° ÑÐ¾Ð´ÐµÑ€Ð¶Ð¸Ñ‚ Ð²Ð°ÑˆÐ¸ ÑƒÑ‡Ñ‘Ñ‚Ð½Ñ‹Ðµ Ð´Ð°Ð½Ð½Ñ‹Ðµ Ð´Ð»Ñ Ð²Ñ…Ð¾Ð´Ð°. ÐÐµ Ð·Ð°Ð³Ñ€ÑƒÐ¶Ð°Ð¹Ñ‚Ðµ Ð¸ Ð½Ðµ Ð¿ÐµÑ€ÐµÐ´Ð°Ð²Ð°Ð¹Ñ‚Ðµ ÐµÑ‘.',
+			'startup.deleteBackup' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÐºÐ¾Ð¿Ð¸ÑŽ',
+			'startup.backupDeleted' => 'ÐšÐ¾Ð¿Ð¸Ñ ÑƒÐ´Ð°Ð»ÐµÐ½Ð°.',
+			'startup.previousFailureTitle' => 'Ð’ Ð¿Ñ€Ð¾ÑˆÐ»Ñ‹Ð¹ Ñ€Ð°Ð· Frenzy Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ',
+			'licenses.relatedPackages' => 'Ð¡Ð²ÑÐ·Ð°Ð½Ð½Ñ‹Ðµ Ð¿Ð°ÐºÐµÑ‚Ñ‹',
+			'licenses.license' => 'Ð›Ð¸Ñ†ÐµÐ½Ð·Ð¸Ñ',
+			'licenses.licenseNumber' => ({required Object number}) => 'Ð›Ð¸Ñ†ÐµÐ½Ð·Ð¸Ñ ${number}',
+			'licenses.licensesCount' => ({required Object count}) => '${count} Ð»Ð¸Ñ†ÐµÐ½Ð·Ð¸Ð¹',
+			'navigation.libraries' => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸',
+			'navigation.downloads' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸',
+			'navigation.liveTv' => 'ÐŸÑ€ÑÐ¼Ð¾Ð¹ ÑÑ„Ð¸Ñ€',
+			'navigation.explore' => 'ÐžÐ±Ð·Ð¾Ñ€',
+			'explore.title' => 'ÐžÐ±Ð·Ð¾Ñ€',
+			'explore.selectSource' => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ð¸ÑÑ‚Ð¾Ñ‡Ð½Ð¸Ðº',
+			'explore.rows.watchlist' => 'Ð¡Ð¿Ð¸ÑÐ¾Ðº Ð´Ð»Ñ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°',
+			'explore.rows.recommendedMovies' => 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÐµÐ¼Ñ‹Ðµ Ñ„Ð¸Ð»ÑŒÐ¼Ñ‹',
+			'explore.rows.recommendedShows' => 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÐµÐ¼Ñ‹Ðµ ÑÐµÑ€Ð¸Ð°Ð»Ñ‹',
+			'explore.rows.trendingMovies' => 'Ð¤Ð¸Ð»ÑŒÐ¼Ñ‹ Ð² Ñ‚Ñ€ÐµÐ½Ð´Ðµ',
+			'explore.rows.trendingShows' => 'Ð¡ÐµÑ€Ð¸Ð°Ð»Ñ‹ Ð² Ñ‚Ñ€ÐµÐ½Ð´Ðµ',
+			'explore.rows.popularMovies' => 'ÐŸÐ¾Ð¿ÑƒÐ»ÑÑ€Ð½Ñ‹Ðµ Ñ„Ð¸Ð»ÑŒÐ¼Ñ‹',
+			'explore.rows.popularShows' => 'ÐŸÐ¾Ð¿ÑƒÐ»ÑÑ€Ð½Ñ‹Ðµ ÑÐµÑ€Ð¸Ð°Ð»Ñ‹',
+			'explore.rows.trendingAnime' => 'ÐÐ½Ð¸Ð¼Ðµ Ð² Ñ‚Ñ€ÐµÐ½Ð´Ðµ',
+			'explore.rows.suggestedAnime' => 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÐµÐ¼Ñ‹Ðµ Ð°Ð½Ð¸Ð¼Ðµ',
+			'explore.rows.airingAnime' => 'Ð¢Ð¾Ð¿ Ð²Ñ‹Ñ…Ð¾Ð´ÑÑ‰Ð¸Ñ… Ð°Ð½Ð¸Ð¼Ðµ',
+			'explore.rows.popularAnime' => 'Ð¡Ð°Ð¼Ñ‹Ðµ Ð¿Ð¾Ð¿ÑƒÐ»ÑÑ€Ð½Ñ‹Ðµ Ð°Ð½Ð¸Ð¼Ðµ',
+			'explore.rows.trending' => 'Ð’ Ñ‚Ñ€ÐµÐ½Ð´Ðµ',
+			'explore.rows.upcomingMovies' => 'ÐžÐ¶Ð¸Ð´Ð°ÐµÐ¼Ñ‹Ðµ Ñ„Ð¸Ð»ÑŒÐ¼Ñ‹',
+			'explore.rows.upcomingShows' => 'ÐžÐ¶Ð¸Ð´Ð°ÐµÐ¼Ñ‹Ðµ ÑÐµÑ€Ð¸Ð°Ð»Ñ‹',
+			'explore.status.airing' => 'Ð’Ñ‹Ñ…Ð¾Ð´Ð¸Ñ‚',
+			'explore.status.ended' => 'Ð—Ð°Ð²ÐµÑ€ÑˆÑ‘Ð½',
+			'explore.status.canceled' => 'ÐžÑ‚Ð¼ÐµÐ½Ñ‘Ð½',
+			'explore.status.upcoming' => 'Ð¡ÐºÐ¾Ñ€Ð¾',
+			'explore.episodeCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: '${n} ÑÐ¿Ð¸Ð·Ð¾Ð´', few: '${n} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð°', many: '${n} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²', other: '${n} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð°', ), 
+			'explore.cast' => 'Ð’ Ñ€Ð¾Ð»ÑÑ…',
+			'explore.characters' => 'ÐŸÐµÑ€ÑÐ¾Ð½Ð°Ð¶Ð¸',
+			'explore.addToWatchlist' => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð² ÑÐ¿Ð¸ÑÐ¾Ðº Ð´Ð»Ñ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°',
+			'explore.removeFromWatchlist' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¸Ð· ÑÐ¿Ð¸ÑÐºÐ° Ð´Ð»Ñ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°',
+			'explore.addedToWatchlist' => 'Ð”Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¾ Ð² ÑÐ¿Ð¸ÑÐ¾Ðº Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°',
+			'explore.removedFromWatchlist' => 'Ð£Ð´Ð°Ð»ÐµÐ½Ð¾ Ð¸Ð· ÑÐ¿Ð¸ÑÐºÐ° Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°',
+			'explore.watchlistUpdateFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ ÑÐ¿Ð¸ÑÐ¾Ðº Ð´Ð»Ñ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°',
+			'explore.watchlistNoMatch' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð¸Ñ‚ÑŒ ÑÑ‚Ð¾Ñ‚ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚ ÑÐ¾ ÑÐ¿Ð¸ÑÐºÐ¾Ð¼ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°',
+			'explore.notInLibrary' => 'ÐÐµÑ‚ Ð² Ð²Ð°ÑˆÐµÐ¹ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐµ',
+			'explore.inTheseLibraries' => 'Ð’ ÑÑ‚Ð¸Ñ… Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°Ñ…',
+			'explore.checkingLibrary' => 'ÐŸÑ€Ð¾Ð²ÐµÑ€ÐºÐ° Ð²Ð°ÑˆÐµÐ¹ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸...',
+			'explore.libraryCheckFailed' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ ${n} ÑÐµÑ€Ð²ÐµÑ€', few: 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ ${n} ÑÐµÑ€Ð²ÐµÑ€Ð°', many: 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ ${n} ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð²', other: 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ ${n} ÑÐµÑ€Ð²ÐµÑ€Ð°', ), 
+			'explore.emptyTitle' => 'Ð—Ð´ÐµÑÑŒ Ð¿Ð¾ÐºÐ° Ð½Ð¸Ñ‡ÐµÐ³Ð¾ Ð½ÐµÑ‚',
+			'explore.emptyMessage' => ({required Object source}) => 'Ð Ð°Ð·Ð´ÐµÐ»Ñ‹ Ð¸Ð· ${source} Ð¿Ð¾ÑÐ²ÑÑ‚ÑÑ Ð·Ð´ÐµÑÑŒ, ÐºÐ¾Ð³Ð´Ð° Ð² Ð½Ð¸Ñ… Ð¿Ð¾ÑÐ²Ð¸Ñ‚ÑÑ ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚.',
+			'explore.searchHint' => ({required Object source}) => 'ÐŸÐ¾Ð¸ÑÐº Ð² ${source}',
+			'explore.searchEmpty' => ({required Object query}) => 'ÐÐµÑ‚ Ñ€ÐµÐ·ÑƒÐ»ÑŒÑ‚Ð°Ñ‚Ð¾Ð² Ð¿Ð¾ Ð·Ð°Ð¿Ñ€Ð¾ÑÑƒ "${query}"',
+			'explore.searchPrompt' => ({required Object source}) => 'Ð˜Ñ‰Ð¸Ñ‚Ðµ Ñ„Ð¸Ð»ÑŒÐ¼Ñ‹ Ð¸ ÑÐµÑ€Ð¸Ð°Ð»Ñ‹ Ð² ${source}.',
+			'explore.searchFailed' => 'ÐžÑˆÐ¸Ð±ÐºÐ° Ð¿Ð¾Ð¸ÑÐºÐ°. ÐŸÑ€Ð¾Ð²ÐµÑ€ÑŒÑ‚Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð¸ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ.',
+			'explore.badge.rankPopular' => ({required Object n}) => '#${n} Ð¿Ð¾ Ð¿Ð¾Ð¿ÑƒÐ»ÑÑ€Ð½Ð¾ÑÑ‚Ð¸',
+			'explore.badge.rankAiring' => ({required Object n}) => '#${n} Ð² ÑÑ„Ð¸Ñ€Ðµ',
+			'explore.badge.rankRated' => ({required Object n}) => '#${n} Ð¿Ð¾ Ð¾Ñ†ÐµÐ½ÐºÐ°Ð¼',
+			'explore.badge.rankTrending' => ({required Object n}) => '#${n} Ð² Ñ‚Ñ€ÐµÐ½Ð´Ðµ',
+			'explore.badge.rankSeasonal' => ({required Object n, required Object season}) => '#${n} Ð² ÑÐµÐ·Ð¾Ð½Ðµ ${season}',
+			'explore.badge.watchingNow' => ({required Object n}) => '${n} ÑÐ¼Ð¾Ñ‚Ñ€ÑÑ‚',
+			'explore.badge.available' => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾',
+			'explore.badge.partiallyAvailable' => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ Ñ‡Ð°ÑÑ‚Ð¸Ñ‡Ð½Ð¾',
+			'explore.badge.availableIn4k' => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ Ð² 4K',
+			'explore.badge.requested' => 'Ð—Ð°Ð¿Ñ€Ð¾ÑˆÐµÐ½Ð¾',
+			'explore.badge.pendingApproval' => 'ÐžÐ¶Ð¸Ð´Ð°ÐµÑ‚ Ð¾Ð´Ð¾Ð±Ñ€ÐµÐ½Ð¸Ñ',
+			'explore.badge.processing' => 'Ð’ Ð¾Ð±Ñ€Ð°Ð±Ð¾Ñ‚ÐºÐµ',
+			'explore.badge.declined' => 'ÐžÑ‚ÐºÐ»Ð¾Ð½ÐµÐ½Ð¾',
+			'explore.badge.requestFailed' => 'Ð—Ð°Ð¿Ñ€Ð¾Ñ Ð½Ðµ ÑƒÐ´Ð°Ð»ÑÑ',
+			'explore.badge.requested4k' => 'Ð—Ð°Ð¿Ñ€Ð¾ÑˆÐµÐ½Ð¾ Ð² 4K',
+			'explore.badge.seasonsAvailable' => ({required Object available, required Object total}) => '${available}/${total} ÑÐµÐ·Ð¾Ð½Ð¾Ð²',
+			'explore.badge.nextEpisodeIn' => ({required Object episode, required Object duration}) => 'Ð¡ÐµÑ€Ð¸Ñ ${episode} Ñ‡ÐµÑ€ÐµÐ· ${duration}',
+			'explore.badge.nextAiringIn' => ({required Object duration}) => 'Ð”Ð°Ð»ÐµÐµ Ñ‡ÐµÑ€ÐµÐ· ${duration}',
+			'explore.badge.episodesShort' => ({required Object n}) => '${n} ÑÐ¿.',
+			'explore.badge.minutesPerEpisode' => ({required Object n}) => '${n} Ð¼Ð¸Ð½/ÑÐ¿.',
 			'explore.badge.adult' => '18+',
-			'explore.stats.listed' => ({required Object n}) => '${n} в списках',
-			'explore.stats.viewersDay' => ({required Object n}) => '${n} посмотрели сегодня',
-			'explore.stats.viewersWeek' => ({required Object n}) => '${n} посмотрели на этой неделе',
-			'explore.stats.viewersMonth' => ({required Object n}) => '${n} посмотрели в этом месяце',
-			'explore.stats.viewersYear' => ({required Object n}) => '${n} посмотрели в этом году',
-			'explore.stats.viewersAllTime' => ({required Object n}) => '${n} зрителей',
-			'explore.stats.planning' => ({required Object n}) => '${n} планируют посмотреть',
-			'explore.stats.favorited' => ({required Object n}) => '${n} в избранном',
-			'explore.stats.dropRate' => ({required Object percent}) => '${percent} бросили',
-			'explore.stats.comments' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: '${n} комментарий', few: '${n} комментария', many: '${n} комментариев', other: '${n} комментариев', ), 
-			'explore.stats.votes' => ({required Object n}) => '${n} голосов',
-			'explore.stats.watching' => ({required Object n}) => '${n} смотрят',
-			'explore.stats.completed' => ({required Object n}) => '${n} завершили',
-			'explore.stats.onHold' => ({required Object n}) => '${n} отложили',
-			'explore.stats.dropped' => ({required Object n}) => '${n} бросили',
-			'explore.season.winter' => 'Зима',
-			'explore.season.spring' => 'Весна',
-			'explore.season.summer' => 'Лето',
-			'explore.season.fall' => 'Осень',
+			'explore.stats.listed' => ({required Object n}) => '${n} Ð² ÑÐ¿Ð¸ÑÐºÐ°Ñ…',
+			'explore.stats.viewersDay' => ({required Object n}) => '${n} Ð¿Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ»Ð¸ ÑÐµÐ³Ð¾Ð´Ð½Ñ',
+			'explore.stats.viewersWeek' => ({required Object n}) => '${n} Ð¿Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ»Ð¸ Ð½Ð° ÑÑ‚Ð¾Ð¹ Ð½ÐµÐ´ÐµÐ»Ðµ',
+			'explore.stats.viewersMonth' => ({required Object n}) => '${n} Ð¿Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ»Ð¸ Ð² ÑÑ‚Ð¾Ð¼ Ð¼ÐµÑÑÑ†Ðµ',
+			'explore.stats.viewersYear' => ({required Object n}) => '${n} Ð¿Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ»Ð¸ Ð² ÑÑ‚Ð¾Ð¼ Ð³Ð¾Ð´Ñƒ',
+			'explore.stats.viewersAllTime' => ({required Object n}) => '${n} Ð·Ñ€Ð¸Ñ‚ÐµÐ»ÐµÐ¹',
+			'explore.stats.planning' => ({required Object n}) => '${n} Ð¿Ð»Ð°Ð½Ð¸Ñ€ÑƒÑŽÑ‚ Ð¿Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ',
+			'explore.stats.favorited' => ({required Object n}) => '${n} Ð² Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ð¼',
+			'explore.stats.dropRate' => ({required Object percent}) => '${percent} Ð±Ñ€Ð¾ÑÐ¸Ð»Ð¸',
+			'explore.stats.comments' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: '${n} ÐºÐ¾Ð¼Ð¼ÐµÐ½Ñ‚Ð°Ñ€Ð¸Ð¹', few: '${n} ÐºÐ¾Ð¼Ð¼ÐµÐ½Ñ‚Ð°Ñ€Ð¸Ñ', many: '${n} ÐºÐ¾Ð¼Ð¼ÐµÐ½Ñ‚Ð°Ñ€Ð¸ÐµÐ²', other: '${n} ÐºÐ¾Ð¼Ð¼ÐµÐ½Ñ‚Ð°Ñ€Ð¸ÐµÐ²', ), 
+			'explore.stats.votes' => ({required Object n}) => '${n} Ð³Ð¾Ð»Ð¾ÑÐ¾Ð²',
+			'explore.stats.watching' => ({required Object n}) => '${n} ÑÐ¼Ð¾Ñ‚Ñ€ÑÑ‚',
+			'explore.stats.completed' => ({required Object n}) => '${n} Ð·Ð°Ð²ÐµÑ€ÑˆÐ¸Ð»Ð¸',
+			'explore.stats.onHold' => ({required Object n}) => '${n} Ð¾Ñ‚Ð»Ð¾Ð¶Ð¸Ð»Ð¸',
+			'explore.stats.dropped' => ({required Object n}) => '${n} Ð±Ñ€Ð¾ÑÐ¸Ð»Ð¸',
+			'explore.season.winter' => 'Ð—Ð¸Ð¼Ð°',
+			'explore.season.spring' => 'Ð’ÐµÑÐ½Ð°',
+			'explore.season.summer' => 'Ð›ÐµÑ‚Ð¾',
+			'explore.season.fall' => 'ÐžÑÐµÐ½ÑŒ',
 			'explore.season.withYear' => ({required Object season, required Object year}) => '${season} ${year}',
-			'explore.format.tv' => 'ТВ',
-			'explore.format.tvShort' => 'Короткометражное ТВ',
-			'explore.format.movie' => 'Фильм',
-			'explore.format.special' => 'Спецвыпуск',
+			'explore.format.tv' => 'Ð¢Ð’',
+			'explore.format.tvShort' => 'ÐšÐ¾Ñ€Ð¾Ñ‚ÐºÐ¾Ð¼ÐµÑ‚Ñ€Ð°Ð¶Ð½Ð¾Ðµ Ð¢Ð’',
+			'explore.format.movie' => 'Ð¤Ð¸Ð»ÑŒÐ¼',
+			'explore.format.special' => 'Ð¡Ð¿ÐµÑ†Ð²Ñ‹Ð¿ÑƒÑÐº',
 			'explore.format.ova' => 'OVA',
 			'explore.format.ona' => 'ONA',
-			'explore.format.music' => 'Музыка',
-			'explore.format.other' => 'Другое',
-			'explore.sourceMaterial.original' => 'Оригинал',
-			'explore.sourceMaterial.manga' => 'Манга',
-			'explore.sourceMaterial.lightNovel' => 'Ранобэ',
-			'explore.sourceMaterial.novel' => 'Новелла',
-			'explore.sourceMaterial.visualNovel' => 'Визуальная новелла',
-			'explore.sourceMaterial.game' => 'Игра',
-			'explore.sourceMaterial.webComic' => 'Веб-комикс',
-			'explore.sourceMaterial.musicRelease' => 'Музыка',
-			'explore.sourceMaterial.otherMedia' => 'Другое',
-			'explore.creditRole.actor' => 'Актёр',
-			'explore.creditRole.director' => 'Режиссёр',
-			'explore.creditRole.writer' => 'Сценарист',
-			'explore.creditRole.producer' => 'Продюсер',
-			'explore.creditRole.creator' => 'Создатель',
-			'explore.creditRole.composer' => 'Композитор',
-			'explore.relation.prequel' => 'Приквел',
-			'explore.relation.sequel' => 'Сиквел',
-			'explore.relation.sideStory' => 'Побочная история',
-			'explore.relation.spinOff' => 'Спин-офф',
-			'explore.relation.alternativeVersion' => 'Альтернативная версия',
-			'explore.relation.summary' => 'Краткое изложение',
-			'explore.relation.parentStory' => 'Основная история',
-			'explore.relation.adaptation' => 'Адаптация',
-			'explore.relation.other' => 'Связано',
-			'explore.broadcast' => ({required Object day, required Object time}) => 'Выходит ${day} в ${time}',
-			'explore.broadcastWithZone' => ({required Object day, required Object time, required Object timezone}) => 'Выходит ${day} в ${time} ${timezone}',
-			'explore.detail.originalTitle' => 'Оригинальное название',
-			'explore.detail.alsoKnownAs' => 'Также известен как',
-			'explore.detail.studios' => 'Студии',
-			'explore.detail.country' => 'Страна',
-			'explore.detail.language' => 'Язык',
-			'explore.detail.released' => 'Выпущено',
-			'explore.detail.physicalRelease' => 'На диске',
-			'explore.detail.ended' => 'Завершено',
-			'explore.detail.addedOn' => ({required Object date}) => 'Добавлено ${date}',
-			'explore.detail.yourRating' => 'Ваша оценка',
-			'explore.detail.budget' => 'Бюджет',
-			'explore.detail.revenue' => 'Сборы',
-			'explore.detail.contentAdvisory' => 'Возрастные ограничения',
-			'explore.detail.tags' => 'Теги',
-			'explore.detail.revealSpoilerTags' => 'Показать теги со спойлерами',
-			'explore.detail.links' => 'Ссылки',
-			'explore.detail.watchOn' => 'Смотреть на',
-			'explore.detail.watchTrailer' => 'Смотреть трейлер',
-			'explore.detail.openOn' => ({required Object site}) => 'Открыть на ${site}',
-			'explore.detail.trailerUnavailable' => 'Не удалось открыть трейлер на этом устройстве',
-			'explore.detail.linkUnavailable' => 'Не удалось открыть ссылку на этом устройстве',
-			'explore.detail.crew' => 'Съёмочная группа',
-			'explore.detail.ratings' => 'Рейтинги',
-			'explore.detail.schedule' => 'Расписание',
-			'explore.detail.recommendedByUsers' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: 'Рекомендуют ${n} пользователь', few: 'Рекомендуют ${n} пользователя', many: 'Рекомендуют ${n} пользователей', other: 'Рекомендуют ${n} пользователей', ), 
-			'explore.detail.recommendedBy' => ({required Object who}) => 'Рекомендовано: ${who}',
-			'explore.detail.favoritedBy' => ({required Object who}) => 'В избранном у ${who}',
-			'explore.detail.unairedEpisodes' => ({required Object n}) => '${n} ещё не вышли',
-			'explore.detail.recommendedByPercent' => ({required Object percent}) => 'Рекомендуют ${percent} зрителей',
-			'explore.detail.relatedTitles' => 'Связанные названия',
-			'explore.detail.background' => 'Фон',
-			'explore.totalResults' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: '${n} результат', few: '${n} результата', many: '${n} результатов', other: '${n} результатов', ), 
-			'liveTv.title' => 'ТВ в прямом эфире',
-			'liveTv.guide' => 'Программа',
-			'liveTv.noChannels' => 'Нет доступных каналов',
-			'liveTv.noDvr' => 'DVR не настроен ни на одном сервере',
-			'liveTv.serverUnavailable' => 'Сервер прямого эфира недоступен.',
-			'liveTv.serverNotConnected' => 'Сервер прямого эфира не подключён.',
-			'liveTv.noPrograms' => 'Нет данных о программах',
-			'liveTv.liveStreamFailed' => 'Не удалось запустить прямой эфир',
-			'liveTv.unknownProgram' => 'Неизвестная программа',
-			'liveTv.unknownHub' => 'Неизвестно',
-			'liveTv.unknownError' => 'Неизвестная ошибка',
-			'liveTv.channelNumber' => ({required Object number}) => 'Канал ${number}',
-			'liveTv.unknownChannel' => 'Неизвестный канал',
-			'liveTv.live' => 'ЭФИР',
-			'liveTv.reloadGuide' => 'Перезагрузить программу',
-			'liveTv.searchGuide' => 'Поиск в программе',
-			'liveTv.searchHint' => 'Поиск каналов и программ',
-			'liveTv.searchNoResults' => ({required Object query}) => 'Нет совпадений по запросу "${query}"',
-			'liveTv.channelsSection' => 'Каналы',
-			'liveTv.programsSection' => 'Программы',
-			'liveTv.now' => 'Сейчас',
-			'liveTv.today' => 'Сегодня',
-			'liveTv.tomorrow' => 'Завтра',
-			'liveTv.midnight' => 'Полночь',
-			'liveTv.overnight' => 'Ночь',
-			'liveTv.morning' => 'Утро',
-			'liveTv.daytime' => 'День',
-			'liveTv.evening' => 'Вечер',
-			'liveTv.lateNight' => 'Поздний вечер',
-			'liveTv.whatsOn' => 'Что идёт',
-			'liveTv.watchChannel' => 'Смотреть канал',
-			'liveTv.favorites' => 'Избранное',
-			'liveTv.reorderFavorites' => 'Изменить порядок избранного',
-			'liveTv.noFavoriteChannels' => 'Нет избранных каналов',
-			'liveTv.noFavoriteChannelsHint' => 'Покажите все каналы, затем нажмите и удерживайте канал, чтобы добавить его в избранное.',
-			'liveTv.showAllChannels' => 'Показать все каналы',
-			'liveTv.favoritesLoadFailed' => 'Не удалось загрузить избранное. Проверьте подключение и повторите попытку.',
-			'liveTv.favoritesUpdateFailed' => 'Не удалось обновить избранное. Проверьте подключение и повторите попытку.',
-			'liveTv.joinSession' => 'Присоединиться к текущему сеансу',
-			'liveTv.watchFromStart' => ({required Object minutes}) => 'Смотреть сначала (${minutes} мин. назад)',
-			'liveTv.watchLive' => 'Смотреть в прямом эфире',
-			'liveTv.goToLive' => 'К прямому эфиру',
-			'liveTv.record' => 'Запись',
-			'liveTv.recordEpisode' => 'Записать эпизод',
-			'liveTv.recordSeries' => 'Записать сериал',
-			'liveTv.recordOptions' => 'Параметры записи',
-			'liveTv.saveTo' => 'Сохранить в',
-			'liveTv.recordings' => 'Записи',
-			'liveTv.scheduledRecordings' => 'Запланировано',
-			'liveTv.recordingRules' => 'Правила записи',
-			'liveTv.noScheduledRecordings' => 'Нет запланированных записей',
-			'liveTv.manageRecording' => 'Управление записью',
-			'liveTv.cancelRecording' => 'Отменить запись',
-			'liveTv.cancelRecordingTitle' => 'Отменить эту запись?',
-			'liveTv.cancelRecordingMessage' => ({required Object title}) => '${title} больше не будет записываться.',
-			'liveTv.deleteRule' => 'Удалить правило',
-			'liveTv.deleteRuleTitle' => 'Удалить правило записи?',
-			'liveTv.deleteRuleMessage' => ({required Object title}) => 'Будущие эпизоды ${title} не будут записаны.',
-			'liveTv.recordingScheduled' => 'Запись запланирована',
-			'liveTv.alreadyScheduled' => 'Эта передача уже запланирована',
-			'liveTv.dvrAdminRequired' => 'Настройки DVR требуют учётной записи администратора',
-			'liveTv.recordingFailed' => 'Не удалось запланировать запись',
-			'liveTv.recordingTargetMissing' => 'Не удалось определить библиотеку записи',
-			'liveTv.recordNotAvailable' => 'Запись недоступна для этой передачи',
-			'liveTv.recordingCancelled' => 'Запись отменена',
-			'liveTv.recordingRuleDeleted' => 'Правило записи удалено',
-			'liveTv.processRecordingRules' => 'Пересчитать правила',
-			'liveTv.recordingInProgress' => 'Идёт запись',
-			'liveTv.recordingsCount' => ({required Object count}) => 'Запланировано: ${count}',
-			'liveTv.editRule' => 'Изменить правило',
-			'liveTv.editRuleAction' => 'Изменить',
-			'liveTv.recordingRuleUpdated' => 'Правило записи обновлено',
-			'liveTv.guideReloadRequested' => 'Запрошено обновление гайда',
-			'liveTv.guideReloadFailed' => 'Не удалось обновить программу',
-			'liveTv.rulesProcessRequested' => 'Запрошен пересчёт правил',
-			'liveTv.rulesProcessFailed' => 'Не удалось повторно применить правила записи',
-			'liveTv.recordShow' => 'Записать передачу',
-			'liveTv.recordSettings.startEarly' => 'Начинать раньше (секунды)',
-			'liveTv.recordSettings.endLate' => 'Заканчивать позже (секунды)',
-			'liveTv.recordSettings.newOnly' => 'Только новые эпизоды',
-			'liveTv.recordSettings.anyChannel' => 'Записывать на любом канале',
-			'liveTv.recordSettings.anyTime' => 'Записывать в любое время',
-			'liveTv.recordSettings.skipInLibrary' => 'Пропускать эпизоды, уже имеющиеся в библиотеке',
-			'liveTv.recordSettings.keepUpTo' => 'Сколько эпизодов хранить',
+			'explore.format.music' => 'ÐœÑƒÐ·Ñ‹ÐºÐ°',
+			'explore.format.other' => 'Ð”Ñ€ÑƒÐ³Ð¾Ðµ',
+			'explore.sourceMaterial.original' => 'ÐžÑ€Ð¸Ð³Ð¸Ð½Ð°Ð»',
+			'explore.sourceMaterial.manga' => 'ÐœÐ°Ð½Ð³Ð°',
+			'explore.sourceMaterial.lightNovel' => 'Ð Ð°Ð½Ð¾Ð±Ñ',
+			'explore.sourceMaterial.novel' => 'ÐÐ¾Ð²ÐµÐ»Ð»Ð°',
+			'explore.sourceMaterial.visualNovel' => 'Ð’Ð¸Ð·ÑƒÐ°Ð»ÑŒÐ½Ð°Ñ Ð½Ð¾Ð²ÐµÐ»Ð»Ð°',
+			'explore.sourceMaterial.game' => 'Ð˜Ð³Ñ€Ð°',
+			'explore.sourceMaterial.webComic' => 'Ð’ÐµÐ±-ÐºÐ¾Ð¼Ð¸ÐºÑ',
+			'explore.sourceMaterial.musicRelease' => 'ÐœÑƒÐ·Ñ‹ÐºÐ°',
+			'explore.sourceMaterial.otherMedia' => 'Ð”Ñ€ÑƒÐ³Ð¾Ðµ',
+			'explore.creditRole.actor' => 'ÐÐºÑ‚Ñ‘Ñ€',
+			'explore.creditRole.director' => 'Ð ÐµÐ¶Ð¸ÑÑÑ‘Ñ€',
+			'explore.creditRole.writer' => 'Ð¡Ñ†ÐµÐ½Ð°Ñ€Ð¸ÑÑ‚',
+			'explore.creditRole.producer' => 'ÐŸÑ€Ð¾Ð´ÑŽÑÐµÑ€',
+			'explore.creditRole.creator' => 'Ð¡Ð¾Ð·Ð´Ð°Ñ‚ÐµÐ»ÑŒ',
+			'explore.creditRole.composer' => 'ÐšÐ¾Ð¼Ð¿Ð¾Ð·Ð¸Ñ‚Ð¾Ñ€',
+			'explore.relation.prequel' => 'ÐŸÑ€Ð¸ÐºÐ²ÐµÐ»',
+			'explore.relation.sequel' => 'Ð¡Ð¸ÐºÐ²ÐµÐ»',
+			'explore.relation.sideStory' => 'ÐŸÐ¾Ð±Ð¾Ñ‡Ð½Ð°Ñ Ð¸ÑÑ‚Ð¾Ñ€Ð¸Ñ',
+			'explore.relation.spinOff' => 'Ð¡Ð¿Ð¸Ð½-Ð¾Ñ„Ñ„',
+			'explore.relation.alternativeVersion' => 'ÐÐ»ÑŒÑ‚ÐµÑ€Ð½Ð°Ñ‚Ð¸Ð²Ð½Ð°Ñ Ð²ÐµÑ€ÑÐ¸Ñ',
+			'explore.relation.summary' => 'ÐšÑ€Ð°Ñ‚ÐºÐ¾Ðµ Ð¸Ð·Ð»Ð¾Ð¶ÐµÐ½Ð¸Ðµ',
+			'explore.relation.parentStory' => 'ÐžÑÐ½Ð¾Ð²Ð½Ð°Ñ Ð¸ÑÑ‚Ð¾Ñ€Ð¸Ñ',
+			'explore.relation.adaptation' => 'ÐÐ´Ð°Ð¿Ñ‚Ð°Ñ†Ð¸Ñ',
+			'explore.relation.other' => 'Ð¡Ð²ÑÐ·Ð°Ð½Ð¾',
+			'explore.broadcast' => ({required Object day, required Object time}) => 'Ð’Ñ‹Ñ…Ð¾Ð´Ð¸Ñ‚ ${day} Ð² ${time}',
+			'explore.broadcastWithZone' => ({required Object day, required Object time, required Object timezone}) => 'Ð’Ñ‹Ñ…Ð¾Ð´Ð¸Ñ‚ ${day} Ð² ${time} ${timezone}',
+			'explore.detail.originalTitle' => 'ÐžÑ€Ð¸Ð³Ð¸Ð½Ð°Ð»ÑŒÐ½Ð¾Ðµ Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ðµ',
+			'explore.detail.alsoKnownAs' => 'Ð¢Ð°ÐºÐ¶Ðµ Ð¸Ð·Ð²ÐµÑÑ‚ÐµÐ½ ÐºÐ°Ðº',
+			'explore.detail.studios' => 'Ð¡Ñ‚ÑƒÐ´Ð¸Ð¸',
+			'explore.detail.country' => 'Ð¡Ñ‚Ñ€Ð°Ð½Ð°',
+			'explore.detail.language' => 'Ð¯Ð·Ñ‹Ðº',
+			'explore.detail.released' => 'Ð’Ñ‹Ð¿ÑƒÑ‰ÐµÐ½Ð¾',
+			'explore.detail.physicalRelease' => 'ÐÐ° Ð´Ð¸ÑÐºÐµ',
+			'explore.detail.ended' => 'Ð—Ð°Ð²ÐµÑ€ÑˆÐµÐ½Ð¾',
+			'explore.detail.addedOn' => ({required Object date}) => 'Ð”Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¾ ${date}',
+			'explore.detail.yourRating' => 'Ð’Ð°ÑˆÐ° Ð¾Ñ†ÐµÐ½ÐºÐ°',
+			'explore.detail.budget' => 'Ð‘ÑŽÐ´Ð¶ÐµÑ‚',
+			'explore.detail.revenue' => 'Ð¡Ð±Ð¾Ñ€Ñ‹',
+			'explore.detail.contentAdvisory' => 'Ð’Ð¾Ð·Ñ€Ð°ÑÑ‚Ð½Ñ‹Ðµ Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ð¸Ñ',
+			'explore.detail.tags' => 'Ð¢ÐµÐ³Ð¸',
+			'explore.detail.revealSpoilerTags' => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ Ñ‚ÐµÐ³Ð¸ ÑÐ¾ ÑÐ¿Ð¾Ð¹Ð»ÐµÑ€Ð°Ð¼Ð¸',
+			'explore.detail.links' => 'Ð¡ÑÑ‹Ð»ÐºÐ¸',
+			'explore.detail.watchOn' => 'Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ð½Ð°',
+			'explore.detail.watchTrailer' => 'Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ñ‚Ñ€ÐµÐ¹Ð»ÐµÑ€',
+			'explore.detail.openOn' => ({required Object site}) => 'ÐžÑ‚ÐºÑ€Ñ‹Ñ‚ÑŒ Ð½Ð° ${site}',
+			'explore.detail.trailerUnavailable' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚ÑŒ Ñ‚Ñ€ÐµÐ¹Ð»ÐµÑ€ Ð½Ð° ÑÑ‚Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ',
+			'explore.detail.linkUnavailable' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚ÑŒ ÑÑÑ‹Ð»ÐºÑƒ Ð½Ð° ÑÑ‚Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ',
+			'explore.detail.crew' => 'Ð¡ÑŠÑ‘Ð¼Ð¾Ñ‡Ð½Ð°Ñ Ð³Ñ€ÑƒÐ¿Ð¿Ð°',
+			'explore.detail.ratings' => 'Ð ÐµÐ¹Ñ‚Ð¸Ð½Ð³Ð¸',
+			'explore.detail.schedule' => 'Ð Ð°ÑÐ¿Ð¸ÑÐ°Ð½Ð¸Ðµ',
+			'explore.detail.recommendedByUsers' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÑŽÑ‚ ${n} Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»ÑŒ', few: 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÑŽÑ‚ ${n} Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»Ñ', many: 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÑŽÑ‚ ${n} Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»ÐµÐ¹', other: 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÑŽÑ‚ ${n} Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»ÐµÐ¹', ), 
+			'explore.detail.recommendedBy' => ({required Object who}) => 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´Ð¾Ð²Ð°Ð½Ð¾: ${who}',
+			'explore.detail.favoritedBy' => ({required Object who}) => 'Ð’ Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ð¼ Ñƒ ${who}',
+			'explore.detail.unairedEpisodes' => ({required Object n}) => '${n} ÐµÑ‰Ñ‘ Ð½Ðµ Ð²Ñ‹ÑˆÐ»Ð¸',
+			'explore.detail.recommendedByPercent' => ({required Object percent}) => 'Ð ÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑƒÑŽÑ‚ ${percent} Ð·Ñ€Ð¸Ñ‚ÐµÐ»ÐµÐ¹',
+			'explore.detail.relatedTitles' => 'Ð¡Ð²ÑÐ·Ð°Ð½Ð½Ñ‹Ðµ Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ñ',
+			'explore.detail.background' => 'Ð¤Ð¾Ð½',
+			'explore.totalResults' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: '${n} Ñ€ÐµÐ·ÑƒÐ»ÑŒÑ‚Ð°Ñ‚', few: '${n} Ñ€ÐµÐ·ÑƒÐ»ÑŒÑ‚Ð°Ñ‚Ð°', many: '${n} Ñ€ÐµÐ·ÑƒÐ»ÑŒÑ‚Ð°Ñ‚Ð¾Ð²', other: '${n} Ñ€ÐµÐ·ÑƒÐ»ÑŒÑ‚Ð°Ñ‚Ð¾Ð²', ), 
+			'liveTv.title' => 'Ð¢Ð’ Ð² Ð¿Ñ€ÑÐ¼Ð¾Ð¼ ÑÑ„Ð¸Ñ€Ðµ',
+			'liveTv.guide' => 'ÐŸÑ€Ð¾Ð³Ñ€Ð°Ð¼Ð¼Ð°',
+			'liveTv.noChannels' => 'ÐÐµÑ‚ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹Ñ… ÐºÐ°Ð½Ð°Ð»Ð¾Ð²',
+			'liveTv.noDvr' => 'DVR Ð½Ðµ Ð½Ð°ÑÑ‚Ñ€Ð¾ÐµÐ½ Ð½Ð¸ Ð½Ð° Ð¾Ð´Ð½Ð¾Ð¼ ÑÐµÑ€Ð²ÐµÑ€Ðµ',
+			'liveTv.serverUnavailable' => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð¿Ñ€ÑÐ¼Ð¾Ð³Ð¾ ÑÑ„Ð¸Ñ€Ð° Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½.',
+			'liveTv.serverNotConnected' => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð¿Ñ€ÑÐ¼Ð¾Ð³Ð¾ ÑÑ„Ð¸Ñ€Ð° Ð½Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ñ‘Ð½.',
+			'liveTv.noPrograms' => 'ÐÐµÑ‚ Ð´Ð°Ð½Ð½Ñ‹Ñ… Ð¾ Ð¿Ñ€Ð¾Ð³Ñ€Ð°Ð¼Ð¼Ð°Ñ…',
+			'liveTv.liveStreamFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ Ð¿Ñ€ÑÐ¼Ð¾Ð¹ ÑÑ„Ð¸Ñ€',
+			'liveTv.unknownProgram' => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ð°Ñ Ð¿Ñ€Ð¾Ð³Ñ€Ð°Ð¼Ð¼Ð°',
+			'liveTv.unknownHub' => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ð¾',
+			'liveTv.unknownError' => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ð°Ñ Ð¾ÑˆÐ¸Ð±ÐºÐ°',
+			'liveTv.channelNumber' => ({required Object number}) => 'ÐšÐ°Ð½Ð°Ð» ${number}',
+			'liveTv.unknownChannel' => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ñ‹Ð¹ ÐºÐ°Ð½Ð°Ð»',
+			'liveTv.live' => 'Ð­Ð¤Ð˜Ð ',
+			'liveTv.reloadGuide' => 'ÐŸÐµÑ€ÐµÐ·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾Ð³Ñ€Ð°Ð¼Ð¼Ñƒ',
+			'liveTv.searchGuide' => 'ÐŸÐ¾Ð¸ÑÐº Ð² Ð¿Ñ€Ð¾Ð³Ñ€Ð°Ð¼Ð¼Ðµ',
+			'liveTv.searchHint' => 'ÐŸÐ¾Ð¸ÑÐº ÐºÐ°Ð½Ð°Ð»Ð¾Ð² Ð¸ Ð¿Ñ€Ð¾Ð³Ñ€Ð°Ð¼Ð¼',
+			'liveTv.searchNoResults' => ({required Object query}) => 'ÐÐµÑ‚ ÑÐ¾Ð²Ð¿Ð°Ð´ÐµÐ½Ð¸Ð¹ Ð¿Ð¾ Ð·Ð°Ð¿Ñ€Ð¾ÑÑƒ "${query}"',
+			'liveTv.channelsSection' => 'ÐšÐ°Ð½Ð°Ð»Ñ‹',
+			'liveTv.programsSection' => 'ÐŸÑ€Ð¾Ð³Ñ€Ð°Ð¼Ð¼Ñ‹',
+			'liveTv.now' => 'Ð¡ÐµÐ¹Ñ‡Ð°Ñ',
+			'liveTv.today' => 'Ð¡ÐµÐ³Ð¾Ð´Ð½Ñ',
+			'liveTv.tomorrow' => 'Ð—Ð°Ð²Ñ‚Ñ€Ð°',
+			'liveTv.midnight' => 'ÐŸÐ¾Ð»Ð½Ð¾Ñ‡ÑŒ',
+			'liveTv.overnight' => 'ÐÐ¾Ñ‡ÑŒ',
+			'liveTv.morning' => 'Ð£Ñ‚Ñ€Ð¾',
+			'liveTv.daytime' => 'Ð”ÐµÐ½ÑŒ',
+			'liveTv.evening' => 'Ð’ÐµÑ‡ÐµÑ€',
+			'liveTv.lateNight' => 'ÐŸÐ¾Ð·Ð´Ð½Ð¸Ð¹ Ð²ÐµÑ‡ÐµÑ€',
+			'liveTv.whatsOn' => 'Ð§Ñ‚Ð¾ Ð¸Ð´Ñ‘Ñ‚',
+			'liveTv.watchChannel' => 'Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ ÐºÐ°Ð½Ð°Ð»',
+			'liveTv.favorites' => 'Ð˜Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ðµ',
+			'liveTv.reorderFavorites' => 'Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð¿Ð¾Ñ€ÑÐ´Ð¾Ðº Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ð³Ð¾',
+			'liveTv.noFavoriteChannels' => 'ÐÐµÑ‚ Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ñ‹Ñ… ÐºÐ°Ð½Ð°Ð»Ð¾Ð²',
+			'liveTv.noFavoriteChannelsHint' => 'ÐŸÐ¾ÐºÐ°Ð¶Ð¸Ñ‚Ðµ Ð²ÑÐµ ÐºÐ°Ð½Ð°Ð»Ñ‹, Ð·Ð°Ñ‚ÐµÐ¼ Ð½Ð°Ð¶Ð¼Ð¸Ñ‚Ðµ Ð¸ ÑƒÐ´ÐµÑ€Ð¶Ð¸Ð²Ð°Ð¹Ñ‚Ðµ ÐºÐ°Ð½Ð°Ð», Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð´Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ ÐµÐ³Ð¾ Ð² Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ðµ.',
+			'liveTv.showAllChannels' => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ Ð²ÑÐµ ÐºÐ°Ð½Ð°Ð»Ñ‹',
+			'liveTv.favoritesLoadFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ðµ. ÐŸÑ€Ð¾Ð²ÐµÑ€ÑŒÑ‚Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð¸ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ.',
+			'liveTv.favoritesUpdateFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¸Ð·Ð±Ñ€Ð°Ð½Ð½Ð¾Ðµ. ÐŸÑ€Ð¾Ð²ÐµÑ€ÑŒÑ‚Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð¸ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ.',
+			'liveTv.joinSession' => 'ÐŸÑ€Ð¸ÑÐ¾ÐµÐ´Ð¸Ð½Ð¸Ñ‚ÑŒÑÑ Ðº Ñ‚ÐµÐºÑƒÑ‰ÐµÐ¼Ñƒ ÑÐµÐ°Ð½ÑÑƒ',
+			'liveTv.watchFromStart' => ({required Object minutes}) => 'Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ ÑÐ½Ð°Ñ‡Ð°Ð»Ð° (${minutes} Ð¼Ð¸Ð½. Ð½Ð°Ð·Ð°Ð´)',
+			'liveTv.watchLive' => 'Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ð² Ð¿Ñ€ÑÐ¼Ð¾Ð¼ ÑÑ„Ð¸Ñ€Ðµ',
+			'liveTv.goToLive' => 'Ðš Ð¿Ñ€ÑÐ¼Ð¾Ð¼Ñƒ ÑÑ„Ð¸Ñ€Ñƒ',
+			'liveTv.record' => 'Ð—Ð°Ð¿Ð¸ÑÑŒ',
+			'liveTv.recordEpisode' => 'Ð—Ð°Ð¿Ð¸ÑÐ°Ñ‚ÑŒ ÑÐ¿Ð¸Ð·Ð¾Ð´',
+			'liveTv.recordSeries' => 'Ð—Ð°Ð¿Ð¸ÑÐ°Ñ‚ÑŒ ÑÐµÑ€Ð¸Ð°Ð»',
+			'liveTv.recordOptions' => 'ÐŸÐ°Ñ€Ð°Ð¼ÐµÑ‚Ñ€Ñ‹ Ð·Ð°Ð¿Ð¸ÑÐ¸',
+			'liveTv.saveTo' => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ Ð²',
+			'liveTv.recordings' => 'Ð—Ð°Ð¿Ð¸ÑÐ¸',
+			'liveTv.scheduledRecordings' => 'Ð—Ð°Ð¿Ð»Ð°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¾',
+			'liveTv.recordingRules' => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð° Ð·Ð°Ð¿Ð¸ÑÐ¸',
+			'liveTv.noScheduledRecordings' => 'ÐÐµÑ‚ Ð·Ð°Ð¿Ð»Ð°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð½Ñ‹Ñ… Ð·Ð°Ð¿Ð¸ÑÐµÐ¹',
+			'liveTv.manageRecording' => 'Ð£Ð¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ Ð·Ð°Ð¿Ð¸ÑÑŒÑŽ',
+			'liveTv.cancelRecording' => 'ÐžÑ‚Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð·Ð°Ð¿Ð¸ÑÑŒ',
+			'liveTv.cancelRecordingTitle' => 'ÐžÑ‚Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ ÑÑ‚Ñƒ Ð·Ð°Ð¿Ð¸ÑÑŒ?',
+			'liveTv.cancelRecordingMessage' => ({required Object title}) => '${title} Ð±Ð¾Ð»ÑŒÑˆÐµ Ð½Ðµ Ð±ÑƒÐ´ÐµÑ‚ Ð·Ð°Ð¿Ð¸ÑÑ‹Ð²Ð°Ñ‚ÑŒÑÑ.',
+			'liveTv.deleteRule' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð°Ð²Ð¸Ð»Ð¾',
+			'liveTv.deleteRuleTitle' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð°Ð²Ð¸Ð»Ð¾ Ð·Ð°Ð¿Ð¸ÑÐ¸?',
+			'liveTv.deleteRuleMessage' => ({required Object title}) => 'Ð‘ÑƒÐ´ÑƒÑ‰Ð¸Ðµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹ ${title} Ð½Ðµ Ð±ÑƒÐ´ÑƒÑ‚ Ð·Ð°Ð¿Ð¸ÑÐ°Ð½Ñ‹.',
+			'liveTv.recordingScheduled' => 'Ð—Ð°Ð¿Ð¸ÑÑŒ Ð·Ð°Ð¿Ð»Ð°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð°',
+			'liveTv.alreadyScheduled' => 'Ð­Ñ‚Ð° Ð¿ÐµÑ€ÐµÐ´Ð°Ñ‡Ð° ÑƒÐ¶Ðµ Ð·Ð°Ð¿Ð»Ð°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð°',
+			'liveTv.dvrAdminRequired' => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ DVR Ñ‚Ñ€ÐµÐ±ÑƒÑŽÑ‚ ÑƒÑ‡Ñ‘Ñ‚Ð½Ð¾Ð¹ Ð·Ð°Ð¿Ð¸ÑÐ¸ Ð°Ð´Ð¼Ð¸Ð½Ð¸ÑÑ‚Ñ€Ð°Ñ‚Ð¾Ñ€Ð°',
+			'liveTv.recordingFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿Ð»Ð°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð·Ð°Ð¿Ð¸ÑÑŒ',
+			'liveTv.recordingTargetMissing' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ð¿Ñ€ÐµÐ´ÐµÐ»Ð¸Ñ‚ÑŒ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÑƒ Ð·Ð°Ð¿Ð¸ÑÐ¸',
+			'liveTv.recordNotAvailable' => 'Ð—Ð°Ð¿Ð¸ÑÑŒ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð° Ð´Ð»Ñ ÑÑ‚Ð¾Ð¹ Ð¿ÐµÑ€ÐµÐ´Ð°Ñ‡Ð¸',
+			'liveTv.recordingCancelled' => 'Ð—Ð°Ð¿Ð¸ÑÑŒ Ð¾Ñ‚Ð¼ÐµÐ½ÐµÐ½Ð°',
+			'liveTv.recordingRuleDeleted' => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð¾ Ð·Ð°Ð¿Ð¸ÑÐ¸ ÑƒÐ´Ð°Ð»ÐµÐ½Ð¾',
+			'liveTv.processRecordingRules' => 'ÐŸÐµÑ€ÐµÑÑ‡Ð¸Ñ‚Ð°Ñ‚ÑŒ Ð¿Ñ€Ð°Ð²Ð¸Ð»Ð°',
+			'liveTv.recordingInProgress' => 'Ð˜Ð´Ñ‘Ñ‚ Ð·Ð°Ð¿Ð¸ÑÑŒ',
+			'liveTv.recordingsCount' => ({required Object count}) => 'Ð—Ð°Ð¿Ð»Ð°Ð½Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¾: ${count}',
+			'liveTv.editRule' => 'Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð°Ð²Ð¸Ð»Ð¾',
+			'liveTv.editRuleAction' => 'Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ',
+			'liveTv.recordingRuleUpdated' => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð¾ Ð·Ð°Ð¿Ð¸ÑÐ¸ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¾',
+			'liveTv.guideReloadRequested' => 'Ð—Ð°Ð¿Ñ€Ð¾ÑˆÐµÐ½Ð¾ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ðµ Ð³Ð°Ð¹Ð´Ð°',
+			'liveTv.guideReloadFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾Ð³Ñ€Ð°Ð¼Ð¼Ñƒ',
+			'liveTv.rulesProcessRequested' => 'Ð—Ð°Ð¿Ñ€Ð¾ÑˆÐµÐ½ Ð¿ÐµÑ€ÐµÑÑ‡Ñ‘Ñ‚ Ð¿Ñ€Ð°Ð²Ð¸Ð»',
+			'liveTv.rulesProcessFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð½Ð¾ Ð¿Ñ€Ð¸Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð°Ð²Ð¸Ð»Ð° Ð·Ð°Ð¿Ð¸ÑÐ¸',
+			'liveTv.recordShow' => 'Ð—Ð°Ð¿Ð¸ÑÐ°Ñ‚ÑŒ Ð¿ÐµÑ€ÐµÐ´Ð°Ñ‡Ñƒ',
+			'liveTv.recordSettings.startEarly' => 'ÐÐ°Ñ‡Ð¸Ð½Ð°Ñ‚ÑŒ Ñ€Ð°Ð½ÑŒÑˆÐµ (ÑÐµÐºÑƒÐ½Ð´Ñ‹)',
+			'liveTv.recordSettings.endLate' => 'Ð—Ð°ÐºÐ°Ð½Ñ‡Ð¸Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾Ð·Ð¶Ðµ (ÑÐµÐºÑƒÐ½Ð´Ñ‹)',
+			'liveTv.recordSettings.newOnly' => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ Ð½Ð¾Ð²Ñ‹Ðµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹',
+			'liveTv.recordSettings.anyChannel' => 'Ð—Ð°Ð¿Ð¸ÑÑ‹Ð²Ð°Ñ‚ÑŒ Ð½Ð° Ð»ÑŽÐ±Ð¾Ð¼ ÐºÐ°Ð½Ð°Ð»Ðµ',
+			'liveTv.recordSettings.anyTime' => 'Ð—Ð°Ð¿Ð¸ÑÑ‹Ð²Ð°Ñ‚ÑŒ Ð² Ð»ÑŽÐ±Ð¾Ðµ Ð²Ñ€ÐµÐ¼Ñ',
+			'liveTv.recordSettings.skipInLibrary' => 'ÐŸÑ€Ð¾Ð¿ÑƒÑÐºÐ°Ñ‚ÑŒ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹, ÑƒÐ¶Ðµ Ð¸Ð¼ÐµÑŽÑ‰Ð¸ÐµÑÑ Ð² Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐµ',
+			'liveTv.recordSettings.keepUpTo' => 'Ð¡ÐºÐ¾Ð»ÑŒÐºÐ¾ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð² Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ',
 			_ => null,
 		} ?? switch (path) {
-			'liveTv.recordSettings.keepUpToHint' => '0 — хранить все эпизоды',
-			'liveTv.startingInMinutes' => ({required Object minutes}) => 'Начало через ${minutes} мин',
-			'liveTv.dayAtTime' => ({required Object day, required Object time}) => '${day} в ${time}',
-			'liveTv.invalidPlaybackData' => ({required Object product}) => '${product} вернул некорректные данные для воспроизведения ТВ в прямом эфире',
-			'liveTv.failedToStartChannel' => 'Не удалось запустить канал в прямом эфире',
-			'liveTv.failedToBuildStreamUrl' => 'Не удалось сформировать URL потока',
-			'liveTv.playbackStartFailed' => ({required Object reason}) => 'Не удалось запустить канал: ${reason}',
-			'liveTv.channelSwitchFailed' => ({required Object reason}) => 'Не удалось переключить канал: ${reason}',
-			'collections.title' => 'Коллекции',
-			'collections.collection' => 'Коллекция',
-			'collections.empty' => 'Коллекция пуста',
-			'collections.deleteCollection' => 'Удалить коллекцию',
-			'collections.deleteConfirm' => ({required Object title}) => 'Удалить "${title}"? Это нельзя отменить.',
-			'collections.deleted' => 'Коллекция удалена',
-			'collections.deleteFailed' => 'Не удалось удалить коллекцию',
-			'collections.deleteFailedWithError' => ({required Object error}) => 'Не удалось удалить коллекцию: ${error}',
-			'collections.selectCollection' => 'Выбрать коллекцию',
-			'collections.collectionName' => 'Название коллекции',
-			'collections.enterCollectionName' => 'Введите название коллекции',
-			'collections.addedToCollection' => 'Добавлено в коллекцию',
-			'collections.errorAddingToCollection' => 'Не удалось добавить в коллекцию',
-			'collections.created' => 'Коллекция создана',
-			'collections.removeFromCollection' => 'Удалить из коллекции',
-			'collections.removeFromCollectionConfirm' => ({required Object title}) => 'Удалить "${title}" из этой коллекции?',
-			'collections.removedFromCollection' => 'Удалено из коллекции',
-			'collections.removeFromCollectionFailed' => 'Не удалось удалить из коллекции',
-			'collections.removeFromCollectionError' => ({required Object error}) => 'Ошибка удаления из коллекции: ${error}',
-			'collections.searchCollections' => 'Поиск коллекций...',
-			'playlists.title' => 'Плейлисты',
-			'playlists.playlist' => 'Плейлист',
-			'playlists.noPlaylists' => 'Плейлисты не найдены',
-			'playlists.create' => 'Создать плейлист',
-			'playlists.playlistName' => 'Название плейлиста',
-			'playlists.enterPlaylistName' => 'Введите название плейлиста',
-			'playlists.delete' => 'Удалить плейлист',
-			'playlists.removeItem' => 'Удалить из плейлиста',
-			'playlists.smartPlaylist' => 'Умный плейлист',
-			'playlists.itemCount' => ({required Object count}) => '${count} элементов',
-			'playlists.oneItem' => '1 элемент',
-			'playlists.emptyPlaylist' => 'Этот плейлист пуст',
-			'playlists.deleteConfirm' => 'Удалить плейлист?',
-			'playlists.deleteMessage' => ({required Object name}) => 'Вы уверены, что хотите удалить "${name}"?',
-			'playlists.created' => 'Плейлист создан',
-			'playlists.deleted' => 'Плейлист удалён',
-			'playlists.itemAdded' => 'Добавлено в плейлист',
-			'playlists.itemRemoved' => 'Удалено из плейлиста',
-			'playlists.selectPlaylist' => 'Выбрать плейлист',
-			'playlists.searchPlaylists' => 'Поиск плейлистов...',
-			'playlists.errorCreating' => 'Не удалось создать плейлист',
-			'playlists.errorDeleting' => 'Не удалось удалить плейлист',
-			'playlists.errorLoading' => 'Не удалось загрузить плейлисты',
-			'playlists.errorAdding' => 'Не удалось добавить в плейлист',
-			'playlists.errorReordering' => 'Не удалось переупорядочить элемент плейлиста',
-			'playlists.errorRemoving' => 'Не удалось удалить из плейлиста',
-			'music.goToAlbum' => 'Перейти к альбому',
-			'music.goToArtist' => 'Перейти к исполнителю',
-			'music.instantMix' => 'Быстрый микс',
-			'music.playNext' => 'Воспроизвести следующим',
-			'music.addToQueue' => 'Добавить в очередь',
-			'music.discNumber' => ({required Object n}) => 'Диск ${n}',
-			'music.trackCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: '${n} трек', few: '${n} трека', many: '${n} треков', other: '${n} трека', ), 
-			'music.nowPlaying' => 'Сейчас играет',
-			'music.playingFrom' => ({required Object title}) => 'Воспроизведение из ${title}',
-			'music.queue' => 'Очередь',
-			'music.clearQueue' => 'Очистить очередь',
-			'music.lyrics' => 'Текст песни',
-			'music.noLyrics' => 'Текст песни недоступен',
-			'music.sleepTimer' => 'Таймер сна',
-			'music.sleepTimerEndOfTrack' => 'Конец трека',
-			'music.sleepTimerMinutes' => ({required Object n}) => '${n} минут',
-			'music.stopPlayback' => 'Остановить воспроизведение',
-			'music.previousTrack' => 'Предыдущий трек',
-			'music.nextTrack' => 'Следующий трек',
-			'music.repeat' => 'Повтор',
-			'music.repeatAll' => 'Повторять все',
-			'music.repeatOne' => 'Повторять один',
-			'music.instantMixNoServer' => 'Нет доступного сервера для мгновенного микса',
-			'music.instantMixFailed' => 'Не удалось загрузить быстрый микс',
-			'music.instantMixEmpty' => 'Быстрый микс не нашёл ни одного трека',
-			'music.noAudioUrl' => ({required Object track}) => 'Для трека ${track} нет доступного URL аудио',
-			'music.discography.singlesAndEps' => 'Синглы и EP',
-			'music.discography.live' => 'Концертные',
-			'music.discography.compilations' => 'Сборники',
-			'watchTogether.title' => 'Смотреть вместе',
-			'watchTogether.description' => 'Смотрите контент синхронно с друзьями и семьёй',
-			'watchTogether.createRoom' => 'Создать комнату',
-			'watchTogether.creatingRoom' => 'Создание комнаты...',
-			'watchTogether.joinRoom' => 'Войти в комнату',
-			'watchTogether.joiningRoom' => 'Вход в комнату...',
-			'watchTogether.connecting' => 'Подключение...',
-			'watchTogether.relayPublic' => 'Комнаты используют публичные серверы ретрансляции Open Watch Party.',
-			'watchTogether.relayCustom' => ({required Object url}) => 'Комнаты используют ваш сервер ретрансляции: ${url}.',
-			'watchTogether.recentRooms' => 'Недавние комнаты',
-			'watchTogether.roomActions' => 'Действия с комнатой',
-			'watchTogether.renameRoom' => 'Переименовать комнату',
-			'watchTogether.removeRoom' => 'Удалить',
-			'watchTogether.enterRoomCode' => 'Введите код из 6 символов, полученный от организатора.',
-			'watchTogether.roomCode' => 'Код комнаты',
-			'watchTogether.paste' => 'Вставить',
-			'watchTogether.noCodeInClipboard' => 'В буфере обмена нет кода комнаты',
-			'watchTogether.copyCode' => 'Скопировать код',
-			'watchTogether.codeCopied' => 'Код комнаты скопирован',
-			'watchTogether.shareInvite' => 'Поделиться приглашением',
-			'watchTogether.inviteCopied' => 'Приглашение скопировано. Вставьте его в сообщение.',
-			'watchTogether.inviteMessage' => ({required Object code}) => 'Присоединяйтесь к совместному просмотру в Plezy: откройте «Смотреть вместе», выберите «Войти в комнату» и введите ${code}.',
-			'watchTogether.openSessionControls' => 'Открыть управление сессией «Смотреть вместе»',
-			'watchTogether.reconnecting' => 'Переподключение...',
-			'watchTogether.reconnectingDescription' => 'Соединение прервалось. Вы автоматически вернётесь в комнату.',
-			'watchTogether.connected' => 'Подключено',
-			'watchTogether.disconnected' => 'Отключено',
-			'watchTogether.youAreHost' => 'Вы — организатор',
-			'watchTogether.hostedBy' => ({required Object name}) => 'Организатор: ${name}',
-			'watchTogether.hostControlsPlayback' => 'Организатор управляет воспроизведением',
-			'watchTogether.anyoneCanControl' => 'Любой может управлять воспроизведением',
-			'watchTogether.roomLocked' => 'Комната заблокирована',
-			'watchTogether.nowPlaying' => 'Сейчас воспроизводится',
-			'watchTogether.nothingPlaying' => 'Ничего не воспроизводится',
-			'watchTogether.nothingPlayingHost' => 'Включите что-нибудь из любой библиотеки, чтобы показать это комнате.',
-			'watchTogether.nothingPlayingGuest' => 'Когда организатор что-нибудь включит, оно откроется здесь.',
-			'watchTogether.notShareable' => 'Для этого видео нет совпадения в каталоге, поэтому воспроизвести его смогут только те, у кого есть доступ к тому же серверу.',
-			'watchTogether.searching' => 'Поиск этого видео в ваших библиотеках...',
-			'watchTogether.yourCopy' => 'Ваша копия',
-			'watchTogether.sharingYourCopy' => 'Вы делитесь своей копией',
-			'watchTogether.playingOtherLength' => ({required Object difference}) => 'Воспроизводится ваша копия — ${difference}',
-			'watchTogether.mismatchTitle' => 'Длительность вашей копии отличается',
-			'watchTogether.mismatchDescription' => ({required Object difference}) => 'Наиболее подходящая из ваших копий ${difference}, чем видео в комнате. Возможно, это другая версия или монтаж.',
-			'watchTogether.playAnyway' => 'Всё равно воспроизвести',
-			'watchTogether.chooseAnotherCopy' => 'Выбрать другую копию',
-			'watchTogether.dontPlay' => 'Не воспроизводить',
-			'watchTogether.unavailableTitle' => 'У вас нет этого видео',
-			'watchTogether.unavailableDescription' => 'Plezy не удалось найти его в ваших библиотеках. Выберите копию вручную или повторите поиск.',
-			'watchTogether.chooseCopy' => 'Выбрать копию',
-			'watchTogether.searchAgain' => 'Повторить поиск',
-			'watchTogether.noCandidates' => 'В ваших библиотеках не найдено ни одной копии.',
-			'watchTogether.choiceFailed' => 'Не удалось воспроизвести эту копию для комнаты',
-			'watchTogether.lengthLonger' => ({required Object duration}) => 'на ${duration} длиннее',
-			'watchTogether.lengthShorter' => ({required Object duration}) => 'на ${duration} короче',
-			'watchTogether.lengthSame' => 'длительность совпадает',
-			'watchTogether.lengthUnknown' => 'длительность неизвестна',
-			'watchTogether.joinCurrentPlayback' => 'Присоединиться к текущему воспроизведению',
-			'watchTogether.joinCurrentPlaybackDescription' => 'Вернуться к материалу, который сейчас смотрит организатор',
-			'watchTogether.stopMedia' => 'Остановить видео для всех',
-			'watchTogether.syncOffset' => 'Смещение синхронизации',
-			'watchTogether.syncOffsetDescription' => 'Сдвиньте своё видео, если оно опережает комнату или отстаёт от неё.',
-			'watchTogether.offsetHint' => ({required Object difference}) => 'Ваша копия ${difference}, чем видео в комнате.',
-			'watchTogether.applyDifference' => ({required Object offset}) => 'Применить ${offset}',
-			'watchTogether.offsetMinusSecond' => '-1 с',
-			'watchTogether.offsetMinusTenth' => '-100 мс',
-			'watchTogether.offsetPlusTenth' => '+100 мс',
-			'watchTogether.offsetPlusSecond' => '+1 с',
-			'watchTogether.participants' => 'Участники',
-			'watchTogether.participantCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: '${n} участник', few: '${n} участника', many: '${n} участников', other: '${n} участника', ), 
-			'watchTogether.hostBadge' => 'ОРГАНИЗАТОР',
-			'watchTogether.nameYou' => ({required Object name}) => '${name} (вы)',
-			'watchTogether.playerIdle' => 'Бездействует',
-			'watchTogether.playerLoading' => 'Загрузка',
-			'watchTogether.playerReady' => 'Готов',
-			'watchTogether.playerBuffering' => 'Буферизация',
-			'watchTogether.matchSearching' => 'Поиск',
-			'watchTogether.matchMatched' => 'Видео есть',
-			'watchTogether.matchMismatched' => 'Другая длительность',
-			'watchTogether.matchUnavailable' => 'Видео нет',
-			'watchTogether.participantOffset' => ({required Object offset}) => 'Смещение ${offset}',
-			'watchTogether.makeHost' => 'Назначить организатором',
-			'watchTogether.makeHostQuestion' => 'Передать роль организатора?',
-			'watchTogether.makeHostConfirm' => ({required Object name}) => '${name} будет управлять воспроизведением и вести сессию для всех.',
-			'watchTogether.transfer' => 'Передать',
-			'watchTogether.removeParticipant' => 'Исключить из комнаты',
-			'watchTogether.removeParticipantQuestion' => ({required Object name}) => 'Исключить ${name}?',
-			'watchTogether.removeParticipantConfirm' => ({required Object name}) => '${name} покинет комнату. Участник сможет снова войти по коду, если вы не заблокируете комнату.',
-			'watchTogether.remove' => 'Исключить',
-			'watchTogether.roomSettings' => 'Настройки комнаты',
-			'watchTogether.letEveryoneControl' => 'Разрешить всем управлять воспроизведением',
-			'watchTogether.lockRoom' => 'Заблокировать комнату',
-			'watchTogether.lockRoomDescription' => 'Новые участники не смогут войти',
-			'watchTogether.leaveRoom' => 'Покинуть комнату',
-			'watchTogether.leaveRoomQuestion' => 'Покинуть комнату?',
-			'watchTogether.leaveRoomConfirm' => 'Вы сможете вернуться по коду комнаты.',
-			'watchTogether.leave' => 'Покинуть',
-			'watchTogether.endRoom' => 'Закрыть комнату',
-			'watchTogether.endRoomQuestion' => 'Закрыть комнату?',
-			'watchTogether.endRoomConfirm' => 'Комната будет закрыта для всех.',
-			'watchTogether.end' => 'Завершить',
-			'watchTogether.playBlockedTitle' => 'Воспроизведение не началось',
-			'watchTogether.playBlockedDescription' => 'Нажмите «Воспроизвести», чтобы смотреть вместе с комнатой.',
-			'watchTogether.notices.pressedPlay' => ({required Object name}) => '${name} запустил воспроизведение',
-			'watchTogether.notices.playbackStarted' => 'Воспроизведение началось',
-			'watchTogether.notices.paused' => ({required Object name}) => '${name} поставил на паузу',
-			'watchTogether.notices.playbackPaused' => 'Воспроизведение приостановлено',
-			'watchTogether.notices.jumpedTo' => ({required Object name, required Object position}) => '${name} перемотал на ${position}',
-			'watchTogether.notices.roomJumpedTo' => ({required Object position}) => 'Перемотка на ${position}',
-			'watchTogether.notices.changedSpeed' => ({required Object name, required Object speed}) => '${name} установил скорость ${speed}',
-			'watchTogether.notices.speedChanged' => ({required Object speed}) => 'Установлена скорость ${speed}',
-			'watchTogether.notices.startedMedia' => ({required Object name, required Object title}) => '${name} включил «${title}»',
-			'watchTogether.notices.mediaStarted' => ({required Object title}) => 'Воспроизводится «${title}»',
-			'watchTogether.notices.stoppedMedia' => ({required Object name}) => '${name} остановил видео',
-			'watchTogether.notices.mediaStopped' => 'Видео остановлено',
-			'watchTogether.notices.waitingFor' => ({required Object name}) => 'Ожидание ${name}...',
-			'watchTogether.notices.waitingForSomeone' => 'Ожидание отстающих участников...',
-			'watchTogether.notices.finished' => 'Завершено',
-			'watchTogether.notices.hostChangedTo' => ({required Object name}) => '${name} теперь организатор',
-			'watchTogether.notices.youAreNowHost' => 'Теперь вы — организатор',
-			'watchTogether.notices.joined' => ({required Object name}) => '${name} присоединился',
-			'watchTogether.notices.left' => ({required Object name}) => '${name} вышел',
-			'watchTogether.notices.controlRefused' => 'Управлять воспроизведением может только организатор',
-			'watchTogether.notices.searchFailed' => 'На некоторых серверах не удалось выполнить поиск видео комнаты',
-			'watchTogether.notices.playBlocked' => 'Нажмите «Воспроизвести», чтобы начать',
-			'watchTogether.notices.shareFailed' => 'Не удалось поделиться этим видео с комнатой',
-			'watchTogether.notices.downloadNotShared' => 'Загрузки не передаются в комнату, пока их сервер не в сети',
-			'watchTogether.notices.openFailed' => 'Не удалось открыть видео комнаты',
-			'watchTogether.ended.ended' => 'Организатор закрыл комнату',
-			'watchTogether.ended.kicked' => 'Вас исключили из комнаты',
-			'watchTogether.ended.expired' => 'Срок действия комнаты истёк',
-			'watchTogether.ended.replaced' => 'Вы вошли в эту комнату на другом устройстве',
-			'watchTogether.ended.lost' => 'Соединение с комнатой потеряно',
-			'watchTogether.errors.invalidCode' => 'Это не код комнаты. Код состоит из 6 букв и цифр, без 0, 1, I, L и O.',
-			'watchTogether.errors.roomNotFound' => 'Комнаты с таким кодом нет. Возможно, она уже закрыта.',
-			'watchTogether.errors.roomFull' => 'Эта комната заполнена.',
-			'watchTogether.errors.roomLocked' => 'Организатор заблокировал эту комнату.',
-			'watchTogether.errors.relayFull' => 'Сервис «Смотреть вместе» сейчас перегружен. Попробуйте позже.',
-			'watchTogether.errors.unreachable' => 'Не удалось подключиться к серверу ретрансляции «Смотреть вместе». Проверьте подключение.',
-			'watchTogether.errors.rateLimited' => 'Слишком много попыток. Подождите немного и попробуйте снова.',
-			'watchTogether.errors.clientBlocked' => 'Эта версия Plezy не может использовать сервер ретрансляции. Обновите приложение.',
-			'watchTogether.errors.forbidden' => 'Это может сделать только организатор.',
-			'watchTogether.errors.notInRoom' => 'Вы не в комнате.',
-			'watchTogether.errors.alreadyInRoom' => 'Вы уже в комнате.',
-			'watchTogether.errors.resumeFailed' => 'Не удалось вернуться в комнату.',
-			'watchTogether.errors.unsupported' => 'Сервер ретрансляции это не поддерживает.',
-			'watchTogether.errors.generic' => 'Что-то пошло не так. Попробуйте снова.',
-			'watchTogether.untitledEpisode' => ({required Object number}) => 'Эпизод ${number}',
-			'downloads.title' => 'Загрузки',
-			'downloads.manage' => 'Управление',
-			'downloads.tvShows' => 'Сериалы',
-			'downloads.movies' => 'Фильмы',
-			'downloads.music' => 'Музыка',
-			'downloads.tracksQueued' => ({required Object count}) => '${count} треков в очереди на загрузку',
-			'downloads.noDownloads' => 'Загрузок пока нет',
-			'downloads.noDownloadsDescription' => 'Загруженный контент появится здесь для просмотра офлайн',
-			'downloads.downloadNow' => 'Загрузить',
-			'downloads.deleteDownload' => 'Удалить загрузку',
-			'downloads.retryDownload' => 'Повторить загрузку',
-			'downloads.downloadQueued' => 'Загрузка поставлена в очередь',
-			'downloads.downloadResumed' => 'Загрузка возобновлена',
-			'downloads.serverErrorBitrate' => 'Ошибка сервера: файл может превышать установленное на сервере ограничение битрейта',
-			'downloads.storageFull' => 'Загрузки остановлены, чтобы сохранить свободное место. Освободите место или выберите другое расположение для загрузок и повторите попытку.',
-			'downloads.storageUnavailable' => 'Загрузки остановлены, так как не удалось проверить доступное место. Проверьте место загрузки и повторите попытку.',
-			'downloads.episodesQueued' => ({required Object count}) => '${count} эпизодов поставлено в очередь загрузки',
-			'downloads.downloadDeleted' => 'Загрузка удалена',
-			'downloads.deleteConfirm' => ({required Object title}) => 'Удалить "${title}" с этого устройства?',
-			'downloads.deleteCollectionDownloads' => 'Удалить загрузки',
-			'downloads.deleteCollectionDownloadsConfirm' => ({required Object title}) => 'Удалить все загрузки из «${title}» с этого устройства?',
-			'downloads.collectionDownloadsDeleted' => 'Загрузки удалены',
-			'downloads.cancelledDownloadTitle' => 'Загрузка отменена',
-			'downloads.cancelledDownloadMessage' => 'Эта загрузка была отменена. Что вы хотите сделать?',
-			'downloads.allEpisodesAlreadyDownloaded' => 'Все эпизоды уже загружены',
-			'downloads.resumeDownload' => 'Возобновить загрузку',
-			'downloads.cancelledDownload' => 'Загрузка отменена',
-			'downloads.syncingFile' => ({required Object file, required Object status}) => '${file} (синхронизация ${status})',
-			'downloads.downloadedFileClickToComplete' => ({required Object file}) => '${file} загружен — нажмите, чтобы завершить',
-			'downloads.partialDownloadClickToComplete' => 'Частично загружено — нажмите, чтобы завершить',
-			'downloads.deleting' => 'Удаление...',
-			'downloads.deletingWithProgress' => ({required Object title, required Object current, required Object total}) => 'Удаление ${title}... (${current} из ${total})',
-			'downloads.queuedTooltip' => 'В очереди',
-			'downloads.queuedFilesTooltip' => ({required Object files}) => 'В очереди: ${files}',
-			'downloads.downloadingTooltip' => 'Загрузка...',
-			'downloads.downloadingFilesTooltip' => ({required Object files}) => 'Загрузка ${files}',
-			'downloads.noDownloadsTree' => 'Нет загрузок',
-			'downloads.pauseAll' => 'Приостановить все',
-			'downloads.resumeAll' => 'Возобновить все',
-			'downloads.retryAll' => 'Повторить все',
-			'downloads.retryFailed' => 'Повторить неудачные загрузки',
-			'downloads.deleteAll' => 'Удалить все',
-			'downloads.selectVersion' => 'Выбрать версию',
-			'downloads.allEpisodes' => 'Все эпизоды',
-			'downloads.unwatchedOnly' => 'Только непросмотренные',
-			'downloads.nextNUnwatched' => ({required Object count}) => 'Следующие ${count} непросмотренных',
-			'downloads.customAmount' => 'Указать количество...',
-			'downloads.includeSpecials' => 'Включить спецвыпуски',
-			'downloads.howManyEpisodes' => 'Сколько эпизодов?',
-			'downloads.invalidEpisodeCount' => 'Введите допустимое количество эпизодов.',
-			'downloads.keepSynced' => 'Синхронизировать',
-			'downloads.downloadOnce' => 'Скачать один раз',
-			'downloads.keepNUnwatched' => ({required Object count}) => 'Хранить ${count} непросмотренных',
-			'downloads.editSyncRule' => 'Редактировать правило синхронизации',
-			'downloads.removeSyncRule' => 'Удалить правило синхронизации',
-			'downloads.removeSyncRuleConfirm' => ({required Object title}) => 'Прекратить синхронизацию «${title}»? Скачанные эпизоды будут сохранены.',
-			'downloads.removeListSyncRuleConfirm' => ({required Object title}) => 'Прекратить синхронизацию "${title}"?',
-			'downloads.deleteSyncRuleDownloads' => 'Также удалить связанные загрузки',
-			'downloads.deleteSyncRuleDownloadsDescription' => 'Загрузки, используемые другим правилом синхронизации или профилем, будут сохранены.',
-			'downloads.syncRuleCreated' => ({required Object count}) => 'Правило синхронизации создано — хранится ${count} непросмотренных эпизодов',
-			'downloads.syncRuleUpdated' => 'Правило синхронизации обновлено',
-			'downloads.syncRuleRemoved' => 'Правило синхронизации удалено',
-			'downloads.syncRuleAndDownloadsRemoved' => 'Правило синхронизации и связанные загрузки удалены',
-			'downloads.syncRuleCleanupBusy' => 'Правила синхронизации сейчас обновляются. Попробуйте снова чуть позже.',
-			'downloads.syncRuleCleanupUnavailable' => 'Не удалось надёжно определить связанные загрузки. Переподключите сервер и повторите попытку либо удалите правило без удаления загрузок.',
-			'downloads.syncedNewEpisodes' => ({required Object count, required Object title}) => 'Синхронизировано ${count} новых эпизодов для ${title}',
-			'downloads.activeSyncRules' => 'Правила синхронизации',
-			'downloads.noSyncRules' => 'Нет правил синхронизации',
-			'downloads.manageSyncRule' => 'Управление синхронизацией',
-			'downloads.editEpisodeCount' => 'Количество эпизодов',
-			'downloads.editSyncFilter' => 'Фильтр синхронизации',
-			'downloads.syncAllItems' => 'Синхронизация всех элементов',
-			'downloads.syncUnwatchedItems' => 'Синхронизация непросмотренных элементов',
-			'downloads.syncRuleServerContext' => ({required Object server, required Object status}) => 'Сервер: ${server} • ${status}',
-			'downloads.syncRuleAvailable' => 'Доступен',
-			'downloads.syncRuleOffline' => 'Офлайн',
-			'downloads.syncRuleSignInRequired' => 'Требуется вход',
-			'downloads.syncRuleAccessDenied' => 'Доступ запрещён',
-			'downloads.syncRuleNotAvailableForProfile' => 'Недоступно для текущего профиля',
-			'downloads.syncRuleUnknownServer' => 'Неизвестный сервер',
-			'downloads.syncRuleListCreated' => 'Правило синхронизации создано',
-			'downloads.backgroundWarning.bannerBlocked' => 'Загрузки остановятся, когда вы выйдете из приложения',
-			'downloads.backgroundWarning.bannerDegraded' => 'Фоновые загрузки могут быть ограничены',
-			'downloads.backgroundWarning.bannerAction' => 'Подробнее',
-			'downloads.backgroundWarning.sheetTitle' => 'Фоновые загрузки заблокированы',
-			'downloads.backgroundWarning.sheetTitleDegraded' => 'Фоновые загрузки могут быть ограничены',
-			'downloads.backgroundWarning.sheetIntro' => 'Android не позволяет Plezy стабильно выполнять загрузки в фоновом режиме.',
-			'downloads.backgroundWarning.sheetIntroDegraded' => 'Ваше устройство ограничивает время, когда Plezy может выполнять загрузки в фоновом режиме.',
-			'downloads.backgroundWarning.reasonBackgroundRestricted' => 'Фоновая работа Plezy ограничена. В настройках расхода заряда батареи или фоновой работы выберите «Без ограничений».',
-			'downloads.backgroundWarning.reasonStandbyRestricted' => 'Android перевёл Plezy в режим ожидания с ограничениями. Для расхода заряда батареи выберите «Без ограничений».',
-			'downloads.backgroundWarning.reasonDownloadChannelBlocked' => 'Уведомления о загрузках отключены, поэтому ход загрузок и элементы управления могут быть недоступны.',
-			'downloads.backgroundWarning.reasonNotificationsDisabled' => 'Уведомления отключены. В Android 13 и более новых версиях они необходимы для длительных фоновых загрузок.',
-			'downloads.backgroundWarning.reasonDataSaver' => 'Экономия трафика включена, поэтому фоновые загрузки через мобильную сеть заблокированы. Загрузки по Wi-Fi должны работать.',
-			'downloads.backgroundWarning.reasonOemUnknown' => 'Загрузки неоднократно останавливались, пока Plezy работал в фоне. Проверьте настройки расхода заряда батареи или фоновой работы для Plezy.',
-			'downloads.backgroundWarning.openSettings' => 'Открыть настройки',
-			'downloads.backgroundWarning.stillNotWorking' => 'Помощь для вашего устройства',
-			'downloads.backgroundWarning.stillNotWorkingDescription' => 'Посмотрите инструкции для своего устройства. Если проблема не исчезнет, отправьте лог через Настройки › Просмотр логов.',
-			'downloads.backgroundWarning.dialogTitle' => 'Загрузки могут не завершиться',
-			'downloads.backgroundWarning.dialogDownloadAnyway' => 'Всё равно скачать',
-			'downloads.backgroundWarning.dialogFixFirst' => 'Сначала исправить',
-			'downloads.backgroundWarning.statusTile' => 'Фоновые загрузки',
-			'downloads.backgroundWarning.statusOk' => 'Работа в фоне разрешена',
-			'downloads.backgroundWarning.statusBlocked' => 'Заблокировано настройками системы',
-			'downloads.backgroundWarning.statusDegraded' => 'Ограничено настройками системы',
-			'downloads.backgroundWarning.statusUnknown' => 'Ещё не проверено',
-			'downloads.backgroundWarning.settingsUnavailable' => 'Не удалось открыть системные настройки на этом устройстве',
-			'downloads.backgroundWarning.linkUnavailable' => 'Не удалось открыть dontkillmyapp.com на этом устройстве',
-			'downloads.options' => 'Параметры загрузок',
-			'downloads.groupings.library' => 'Библиотека',
-			'downloads.groupings.collections' => 'Коллекции',
-			'downloads.unknownLibrary' => 'Неизвестная библиотека',
-			'downloads.unknownShow' => 'Неизвестный сериал',
-			'downloads.unknownSeason' => 'Неизвестный сезон',
-			'downloads.unknownAlbum' => 'Неизвестный альбом',
-			'downloads.completedOfTotal' => ({required Object completed, required Object total}) => 'Завершено: ${completed}/${total}',
-			'downloads.errorFileNotFound' => 'Файл не найден (404)',
-			'downloads.errorDownloadNotAllowed' => 'Сервер не разрешает загрузку (403)',
-			'downloads.errorDownloadFailed' => 'Не удалось выполнить загрузку',
-			'downloads.errorDownloadFailedWithReason' => ({required Object reason}) => 'Не удалось выполнить загрузку: ${reason}',
-			'downloads.errorHttpStatus' => ({required Object status}) => 'Не удалось выполнить загрузку (HTTP ${status})',
-			'downloads.errorPostProcessing' => ({required Object reason}) => 'Не удалось выполнить постобработку: ${reason}',
-			'downloads.reasonFileNotSaved' => 'не удалось сохранить файл на этом устройстве',
-			'downloads.reasonCannotResume' => 'не удалось возобновить частичную загрузку',
-			'downloads.reasonDeviceStorageFull' => 'на этом устройстве закончилось место',
-			'downloads.notificationDownloading' => 'Загрузка...',
-			'downloads.notificationComplete' => 'Загрузка завершена',
-			'downloads.notificationPaused' => 'Загрузка приостановлена',
-			'shaders.title' => 'Шейдеры',
-			'shaders.noShaderDescription' => 'Без улучшения видео',
-			'shaders.nvscalerDescription' => 'Масштабирование NVIDIA для более чёткого видео',
-			'shaders.artcnnVariantNeutral' => 'Нейтральный',
-			'shaders.artcnnVariantDenoise' => 'Шумоподавление',
-			'shaders.artcnnVariantDenoiseSharpen' => 'Шумоподавление + резкость',
-			'shaders.qualityFast' => 'Быстрый',
-			'shaders.qualityHQ' => 'Высокое качество',
-			'shaders.mode' => 'Режим',
-			'shaders.importShader' => 'Импортировать шейдер',
-			'shaders.customShaderDescription' => 'Пользовательский GLSL шейдер',
-			'shaders.shaderImported' => 'Шейдер импортирован',
-			'shaders.shaderImportFailed' => 'Не удалось импортировать шейдер',
-			'shaders.deleteShader' => 'Удалить шейдер',
-			'shaders.deleteShaderConfirm' => ({required Object name}) => 'Удалить "${name}"?',
-			'companionRemote.title' => 'Пульт управления',
-			'companionRemote.connectedTo' => ({required Object name}) => 'Подключено к ${name}',
-			'companionRemote.unknownDevice' => 'Неизвестное устройство',
-			'companionRemote.session.startingServer' => 'Запуск удалённого сервера...',
-			'companionRemote.session.hostAddress' => 'Адрес хоста',
-			'companionRemote.session.connected' => 'Подключено',
-			'companionRemote.session.serverRunning' => 'Удалённый сервер активен',
-			'companionRemote.session.serverStopped' => 'Удалённый сервер остановлен',
-			'companionRemote.session.serverRunningDescription' => 'Мобильные устройства в вашей сети могут подключаться к этому приложению',
-			'companionRemote.session.serverStoppedDescription' => 'Запустите сервер, чтобы разрешить подключение мобильных устройств',
-			'companionRemote.session.usePhoneToControl' => 'Используйте мобильное устройство для управления этим приложением',
-			'companionRemote.session.startServer' => 'Запустить сервер',
-			'companionRemote.session.stopServer' => 'Остановить сервер',
-			'companionRemote.session.minimize' => 'Свернуть',
-			'companionRemote.session.manualAddressHint' => 'Адрес для подключения вручную:',
-			'companionRemote.pairing.discoveryDescription' => 'Устройства Plezy с тем же аккаунтом Plex появятся здесь',
+			'liveTv.recordSettings.keepUpToHint' => '0 â€” Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ Ð²ÑÐµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹',
+			'liveTv.startingInMinutes' => ({required Object minutes}) => 'ÐÐ°Ñ‡Ð°Ð»Ð¾ Ñ‡ÐµÑ€ÐµÐ· ${minutes} Ð¼Ð¸Ð½',
+			'liveTv.dayAtTime' => ({required Object day, required Object time}) => '${day} Ð² ${time}',
+			'liveTv.invalidPlaybackData' => ({required Object product}) => '${product} Ð²ÐµÑ€Ð½ÑƒÐ» Ð½ÐµÐºÐ¾Ñ€Ñ€ÐµÐºÑ‚Ð½Ñ‹Ðµ Ð´Ð°Ð½Ð½Ñ‹Ðµ Ð´Ð»Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ Ð¢Ð’ Ð² Ð¿Ñ€ÑÐ¼Ð¾Ð¼ ÑÑ„Ð¸Ñ€Ðµ',
+			'liveTv.failedToStartChannel' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ ÐºÐ°Ð½Ð°Ð» Ð² Ð¿Ñ€ÑÐ¼Ð¾Ð¼ ÑÑ„Ð¸Ñ€Ðµ',
+			'liveTv.failedToBuildStreamUrl' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÑ„Ð¾Ñ€Ð¼Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ URL Ð¿Ð¾Ñ‚Ð¾ÐºÐ°',
+			'liveTv.playbackStartFailed' => ({required Object reason}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ ÐºÐ°Ð½Ð°Ð»: ${reason}',
+			'liveTv.channelSwitchFailed' => ({required Object reason}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿ÐµÑ€ÐµÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ ÐºÐ°Ð½Ð°Ð»: ${reason}',
+			'collections.title' => 'ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸',
+			'collections.collection' => 'ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ñ',
+			'collections.empty' => 'ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ñ Ð¿ÑƒÑÑ‚Ð°',
+			'collections.deleteCollection' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸ÑŽ',
+			'collections.deleteConfirm' => ({required Object title}) => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ "${title}"? Ð­Ñ‚Ð¾ Ð½ÐµÐ»ÑŒÐ·Ñ Ð¾Ñ‚Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ.',
+			'collections.deleted' => 'ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ñ ÑƒÐ´Ð°Ð»ÐµÐ½Ð°',
+			'collections.deleteFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸ÑŽ',
+			'collections.deleteFailedWithError' => ({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸ÑŽ: ${error}',
+			'collections.selectCollection' => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸ÑŽ',
+			'collections.collectionName' => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸',
+			'collections.enterCollectionName' => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ðµ ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸',
+			'collections.addedToCollection' => 'Ð”Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¾ Ð² ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸ÑŽ',
+			'collections.errorAddingToCollection' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð´Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð² ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸ÑŽ',
+			'collections.created' => 'ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ñ ÑÐ¾Ð·Ð´Ð°Ð½Ð°',
+			'collections.removeFromCollection' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¸Ð· ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸',
+			'collections.removeFromCollectionConfirm' => ({required Object title}) => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ "${title}" Ð¸Ð· ÑÑ‚Ð¾Ð¹ ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸?',
+			'collections.removedFromCollection' => 'Ð£Ð´Ð°Ð»ÐµÐ½Ð¾ Ð¸Ð· ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸',
+			'collections.removeFromCollectionFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¸Ð· ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸',
+			'collections.removeFromCollectionError' => ({required Object error}) => 'ÐžÑˆÐ¸Ð±ÐºÐ° ÑƒÐ´Ð°Ð»ÐµÐ½Ð¸Ñ Ð¸Ð· ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸: ${error}',
+			'collections.searchCollections' => 'ÐŸÐ¾Ð¸ÑÐº ÐºÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¹...',
+			'playlists.title' => 'ÐŸÐ»ÐµÐ¹Ð»Ð¸ÑÑ‚Ñ‹',
+			'playlists.playlist' => 'ÐŸÐ»ÐµÐ¹Ð»Ð¸ÑÑ‚',
+			'playlists.noPlaylists' => 'ÐŸÐ»ÐµÐ¹Ð»Ð¸ÑÑ‚Ñ‹ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹',
+			'playlists.create' => 'Ð¡Ð¾Ð·Ð´Ð°Ñ‚ÑŒ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚',
+			'playlists.playlistName' => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚Ð°',
+			'playlists.enterPlaylistName' => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ðµ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚Ð°',
+			'playlists.delete' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚',
+			'playlists.removeItem' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¸Ð· Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚Ð°',
+			'playlists.smartPlaylist' => 'Ð£Ð¼Ð½Ñ‹Ð¹ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚',
+			'playlists.itemCount' => ({required Object count}) => '${count} ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð¾Ð²',
+			'playlists.oneItem' => '1 ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚',
+			'playlists.emptyPlaylist' => 'Ð­Ñ‚Ð¾Ñ‚ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚ Ð¿ÑƒÑÑ‚',
+			'playlists.deleteConfirm' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚?',
+			'playlists.deleteMessage' => ({required Object name}) => 'Ð’Ñ‹ ÑƒÐ²ÐµÑ€ÐµÐ½Ñ‹, Ñ‡Ñ‚Ð¾ Ñ…Ð¾Ñ‚Ð¸Ñ‚Ðµ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ "${name}"?',
+			'playlists.created' => 'ÐŸÐ»ÐµÐ¹Ð»Ð¸ÑÑ‚ ÑÐ¾Ð·Ð´Ð°Ð½',
+			'playlists.deleted' => 'ÐŸÐ»ÐµÐ¹Ð»Ð¸ÑÑ‚ ÑƒÐ´Ð°Ð»Ñ‘Ð½',
+			'playlists.itemAdded' => 'Ð”Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¾ Ð² Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚',
+			'playlists.itemRemoved' => 'Ð£Ð´Ð°Ð»ÐµÐ½Ð¾ Ð¸Ð· Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚Ð°',
+			'playlists.selectPlaylist' => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚',
+			'playlists.searchPlaylists' => 'ÐŸÐ¾Ð¸ÑÐº Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚Ð¾Ð²...',
+			'playlists.errorCreating' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ¾Ð·Ð´Ð°Ñ‚ÑŒ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚',
+			'playlists.errorDeleting' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚',
+			'playlists.errorLoading' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚Ñ‹',
+			'playlists.errorAdding' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð´Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð² Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚',
+			'playlists.errorReordering' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿ÐµÑ€ÐµÑƒÐ¿Ð¾Ñ€ÑÐ´Ð¾Ñ‡Ð¸Ñ‚ÑŒ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚ Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚Ð°',
+			'playlists.errorRemoving' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¸Ð· Ð¿Ð»ÐµÐ¹Ð»Ð¸ÑÑ‚Ð°',
+			'music.goToAlbum' => 'ÐŸÐµÑ€ÐµÐ¹Ñ‚Ð¸ Ðº Ð°Ð»ÑŒÐ±Ð¾Ð¼Ñƒ',
+			'music.goToArtist' => 'ÐŸÐµÑ€ÐµÐ¹Ñ‚Ð¸ Ðº Ð¸ÑÐ¿Ð¾Ð»Ð½Ð¸Ñ‚ÐµÐ»ÑŽ',
+			'music.instantMix' => 'Ð‘Ñ‹ÑÑ‚Ñ€Ñ‹Ð¹ Ð¼Ð¸ÐºÑ',
+			'music.playNext' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸ ÑÐ»ÐµÐ´ÑƒÑŽÑ‰Ð¸Ð¼',
+			'music.addToQueue' => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð² Ð¾Ñ‡ÐµÑ€ÐµÐ´ÑŒ',
+			'music.discNumber' => ({required Object n}) => 'Ð”Ð¸ÑÐº ${n}',
+			'music.trackCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: '${n} Ñ‚Ñ€ÐµÐº', few: '${n} Ñ‚Ñ€ÐµÐºÐ°', many: '${n} Ñ‚Ñ€ÐµÐºÐ¾Ð²', other: '${n} Ñ‚Ñ€ÐµÐºÐ°', ), 
+			'music.nowPlaying' => 'Ð¡ÐµÐ¹Ñ‡Ð°Ñ Ð¸Ð³Ñ€Ð°ÐµÑ‚',
+			'music.playingFrom' => ({required Object title}) => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð¸Ð· ${title}',
+			'music.queue' => 'ÐžÑ‡ÐµÑ€ÐµÐ´ÑŒ',
+			'music.clearQueue' => 'ÐžÑ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ Ð¾Ñ‡ÐµÑ€ÐµÐ´ÑŒ',
+			'music.lyrics' => 'Ð¢ÐµÐºÑÑ‚ Ð¿ÐµÑÐ½Ð¸',
+			'music.noLyrics' => 'Ð¢ÐµÐºÑÑ‚ Ð¿ÐµÑÐ½Ð¸ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½',
+			'music.sleepTimer' => 'Ð¢Ð°Ð¹Ð¼ÐµÑ€ ÑÐ½Ð°',
+			'music.sleepTimerEndOfTrack' => 'ÐšÐ¾Ð½ÐµÑ† Ñ‚Ñ€ÐµÐºÐ°',
+			'music.sleepTimerMinutes' => ({required Object n}) => '${n} Ð¼Ð¸Ð½ÑƒÑ‚',
+			'music.stopPlayback' => 'ÐžÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ',
+			'music.previousTrack' => 'ÐŸÑ€ÐµÐ´Ñ‹Ð´ÑƒÑ‰Ð¸Ð¹ Ñ‚Ñ€ÐµÐº',
+			'music.nextTrack' => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð¸Ð¹ Ñ‚Ñ€ÐµÐº',
+			'music.repeat' => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€',
+			'music.repeatAll' => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€ÑÑ‚ÑŒ Ð²ÑÐµ',
+			'music.repeatOne' => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€ÑÑ‚ÑŒ Ð¾Ð´Ð¸Ð½',
+			'music.instantMixNoServer' => 'ÐÐµÑ‚ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾Ð³Ð¾ ÑÐµÑ€Ð²ÐµÑ€Ð° Ð´Ð»Ñ Ð¼Ð³Ð½Ð¾Ð²ÐµÐ½Ð½Ð¾Ð³Ð¾ Ð¼Ð¸ÐºÑÐ°',
+			'music.instantMixFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð±Ñ‹ÑÑ‚Ñ€Ñ‹Ð¹ Ð¼Ð¸ÐºÑ',
+			'music.instantMixEmpty' => 'Ð‘Ñ‹ÑÑ‚Ñ€Ñ‹Ð¹ Ð¼Ð¸ÐºÑ Ð½Ðµ Ð½Ð°ÑˆÑ‘Ð» Ð½Ð¸ Ð¾Ð´Ð½Ð¾Ð³Ð¾ Ñ‚Ñ€ÐµÐºÐ°',
+			'music.noAudioUrl' => ({required Object track}) => 'Ð”Ð»Ñ Ñ‚Ñ€ÐµÐºÐ° ${track} Ð½ÐµÑ‚ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾Ð³Ð¾ URL Ð°ÑƒÐ´Ð¸Ð¾',
+			'music.discography.singlesAndEps' => 'Ð¡Ð¸Ð½Ð³Ð»Ñ‹ Ð¸ EP',
+			'music.discography.live' => 'ÐšÐ¾Ð½Ñ†ÐµÑ€Ñ‚Ð½Ñ‹Ðµ',
+			'music.discography.compilations' => 'Ð¡Ð±Ð¾Ñ€Ð½Ð¸ÐºÐ¸',
+			'watchTogether.title' => 'Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ð²Ð¼ÐµÑÑ‚Ðµ',
+			'watchTogether.description' => 'Ð¡Ð¼Ð¾Ñ‚Ñ€Ð¸Ñ‚Ðµ ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð½Ð¾ Ñ Ð´Ñ€ÑƒÐ·ÑŒÑÐ¼Ð¸ Ð¸ ÑÐµÐ¼ÑŒÑ‘Ð¹',
+			'watchTogether.createRoom' => 'Ð¡Ð¾Ð·Ð´Ð°Ñ‚ÑŒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ',
+			'watchTogether.creatingRoom' => 'Ð¡Ð¾Ð·Ð´Ð°Ð½Ð¸Ðµ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹...',
+			'watchTogether.joinRoom' => 'Ð’Ð¾Ð¹Ñ‚Ð¸ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ',
+			'watchTogether.joiningRoom' => 'Ð’Ñ…Ð¾Ð´ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ...',
+			'watchTogether.connecting' => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ...',
+			'watchTogether.relayPublic' => 'ÐšÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÑŽÑ‚ Ð¿ÑƒÐ±Ð»Ð¸Ñ‡Ð½Ñ‹Ðµ ÑÐµÑ€Ð²ÐµÑ€Ñ‹ Ñ€ÐµÑ‚Ñ€Ð°Ð½ÑÐ»ÑÑ†Ð¸Ð¸ Open Watch Party.',
+			'watchTogether.relayCustom' => ({required Object url}) => 'ÐšÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÑŽÑ‚ Ð²Ð°Ñˆ ÑÐµÑ€Ð²ÐµÑ€ Ñ€ÐµÑ‚Ñ€Ð°Ð½ÑÐ»ÑÑ†Ð¸Ð¸: ${url}.',
+			'watchTogether.recentRooms' => 'ÐÐµÐ´Ð°Ð²Ð½Ð¸Ðµ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹',
+			'watchTogether.roomActions' => 'Ð”ÐµÐ¹ÑÑ‚Ð²Ð¸Ñ Ñ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ð¾Ð¹',
+			'watchTogether.renameRoom' => 'ÐŸÐµÑ€ÐµÐ¸Ð¼ÐµÐ½Ð¾Ð²Ð°Ñ‚ÑŒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ',
+			'watchTogether.removeRoom' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ',
+			'watchTogether.enterRoomCode' => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ ÐºÐ¾Ð´ Ð¸Ð· 6 ÑÐ¸Ð¼Ð²Ð¾Ð»Ð¾Ð², Ð¿Ð¾Ð»ÑƒÑ‡ÐµÐ½Ð½Ñ‹Ð¹ Ð¾Ñ‚ Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€Ð°.',
+			'watchTogether.roomCode' => 'ÐšÐ¾Ð´ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹',
+			'watchTogether.paste' => 'Ð’ÑÑ‚Ð°Ð²Ð¸Ñ‚ÑŒ',
+			'watchTogether.noCodeInClipboard' => 'Ð’ Ð±ÑƒÑ„ÐµÑ€Ðµ Ð¾Ð±Ð¼ÐµÐ½Ð° Ð½ÐµÑ‚ ÐºÐ¾Ð´Ð° ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹',
+			'watchTogether.copyCode' => 'Ð¡ÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ ÐºÐ¾Ð´',
+			'watchTogether.codeCopied' => 'ÐšÐ¾Ð´ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹ ÑÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½',
+			'watchTogether.shareInvite' => 'ÐŸÐ¾Ð´ÐµÐ»Ð¸Ñ‚ÑŒÑÑ Ð¿Ñ€Ð¸Ð³Ð»Ð°ÑˆÐµÐ½Ð¸ÐµÐ¼',
+			'watchTogether.inviteCopied' => 'ÐŸÑ€Ð¸Ð³Ð»Ð°ÑˆÐµÐ½Ð¸Ðµ ÑÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¾. Ð’ÑÑ‚Ð°Ð²ÑŒÑ‚Ðµ ÐµÐ³Ð¾ Ð² ÑÐ¾Ð¾Ð±Ñ‰ÐµÐ½Ð¸Ðµ.',
+			'watchTogether.inviteMessage' => ({required Object code}) => 'ÐŸÑ€Ð¸ÑÐ¾ÐµÐ´Ð¸Ð½ÑÐ¹Ñ‚ÐµÑÑŒ Ðº ÑÐ¾Ð²Ð¼ÐµÑÑ‚Ð½Ð¾Ð¼Ñƒ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ñƒ Ð² Frenzy: Ð¾Ñ‚ÐºÑ€Ð¾Ð¹Ñ‚Ðµ Â«Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ð²Ð¼ÐµÑÑ‚ÐµÂ», Ð²Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ Â«Ð’Ð¾Ð¹Ñ‚Ð¸ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚ÑƒÂ» Ð¸ Ð²Ð²ÐµÐ´Ð¸Ñ‚Ðµ ${code}.',
+			'watchTogether.openSessionControls' => 'ÐžÑ‚ÐºÑ€Ñ‹Ñ‚ÑŒ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ ÑÐµÑÑÐ¸ÐµÐ¹ Â«Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ð²Ð¼ÐµÑÑ‚ÐµÂ»',
+			'watchTogether.reconnecting' => 'ÐŸÐµÑ€ÐµÐ¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ...',
+			'watchTogether.reconnectingDescription' => 'Ð¡Ð¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ðµ Ð¿Ñ€ÐµÑ€Ð²Ð°Ð»Ð¾ÑÑŒ. Ð’Ñ‹ Ð°Ð²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ Ð²ÐµÑ€Ð½Ñ‘Ñ‚ÐµÑÑŒ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ.',
+			'watchTogether.connected' => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾',
+			'watchTogether.disconnected' => 'ÐžÑ‚ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾',
+			'watchTogether.youAreHost' => 'Ð’Ñ‹ â€” Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€',
+			'watchTogether.hostedBy' => ({required Object name}) => 'ÐžÑ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€: ${name}',
+			'watchTogether.hostControlsPlayback' => 'ÐžÑ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÑÐµÑ‚ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸ÐµÐ¼',
+			'watchTogether.anyoneCanControl' => 'Ð›ÑŽÐ±Ð¾Ð¹ Ð¼Ð¾Ð¶ÐµÑ‚ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÑÑ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸ÐµÐ¼',
+			'watchTogether.roomLocked' => 'ÐšÐ¾Ð¼Ð½Ð°Ñ‚Ð° Ð·Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ð½Ð°',
+			'watchTogether.nowPlaying' => 'Ð¡ÐµÐ¹Ñ‡Ð°Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑÑ',
+			'watchTogether.nothingPlaying' => 'ÐÐ¸Ñ‡ÐµÐ³Ð¾ Ð½Ðµ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑÑ',
+			'watchTogether.nothingPlayingHost' => 'Ð’ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ Ñ‡Ñ‚Ð¾-Ð½Ð¸Ð±ÑƒÐ´ÑŒ Ð¸Ð· Ð»ÑŽÐ±Ð¾Ð¹ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¿Ð¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ ÑÑ‚Ð¾ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ðµ.',
+			'watchTogether.nothingPlayingGuest' => 'ÐšÐ¾Ð³Ð´Ð° Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€ Ñ‡Ñ‚Ð¾-Ð½Ð¸Ð±ÑƒÐ´ÑŒ Ð²ÐºÐ»ÑŽÑ‡Ð¸Ñ‚, Ð¾Ð½Ð¾ Ð¾Ñ‚ÐºÑ€Ð¾ÐµÑ‚ÑÑ Ð·Ð´ÐµÑÑŒ.',
+			'watchTogether.notShareable' => 'Ð”Ð»Ñ ÑÑ‚Ð¾Ð³Ð¾ Ð²Ð¸Ð´ÐµÐ¾ Ð½ÐµÑ‚ ÑÐ¾Ð²Ð¿Ð°Ð´ÐµÐ½Ð¸Ñ Ð² ÐºÐ°Ñ‚Ð°Ð»Ð¾Ð³Ðµ, Ð¿Ð¾ÑÑ‚Ð¾Ð¼Ñƒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸ ÐµÐ³Ð¾ ÑÐ¼Ð¾Ð³ÑƒÑ‚ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ñ‚Ðµ, Ñƒ ÐºÐ¾Ð³Ð¾ ÐµÑÑ‚ÑŒ Ð´Ð¾ÑÑ‚ÑƒÐ¿ Ðº Ñ‚Ð¾Ð¼Ñƒ Ð¶Ðµ ÑÐµÑ€Ð²ÐµÑ€Ñƒ.',
+			'watchTogether.searching' => 'ÐŸÐ¾Ð¸ÑÐº ÑÑ‚Ð¾Ð³Ð¾ Ð²Ð¸Ð´ÐµÐ¾ Ð² Ð²Ð°ÑˆÐ¸Ñ… Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°Ñ…...',
+			'watchTogether.yourCopy' => 'Ð’Ð°ÑˆÐ° ÐºÐ¾Ð¿Ð¸Ñ',
+			'watchTogether.sharingYourCopy' => 'Ð’Ñ‹ Ð´ÐµÐ»Ð¸Ñ‚ÐµÑÑŒ ÑÐ²Ð¾ÐµÐ¹ ÐºÐ¾Ð¿Ð¸ÐµÐ¹',
+			'watchTogether.playingOtherLength' => ({required Object difference}) => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑÑ Ð²Ð°ÑˆÐ° ÐºÐ¾Ð¿Ð¸Ñ â€” ${difference}',
+			'watchTogether.mismatchTitle' => 'Ð”Ð»Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚ÑŒ Ð²Ð°ÑˆÐµÐ¹ ÐºÐ¾Ð¿Ð¸Ð¸ Ð¾Ñ‚Ð»Ð¸Ñ‡Ð°ÐµÑ‚ÑÑ',
+			'watchTogether.mismatchDescription' => ({required Object difference}) => 'ÐÐ°Ð¸Ð±Ð¾Ð»ÐµÐµ Ð¿Ð¾Ð´Ñ…Ð¾Ð´ÑÑ‰Ð°Ñ Ð¸Ð· Ð²Ð°ÑˆÐ¸Ñ… ÐºÐ¾Ð¿Ð¸Ð¹ ${difference}, Ñ‡ÐµÐ¼ Ð²Ð¸Ð´ÐµÐ¾ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ðµ. Ð’Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾, ÑÑ‚Ð¾ Ð´Ñ€ÑƒÐ³Ð°Ñ Ð²ÐµÑ€ÑÐ¸Ñ Ð¸Ð»Ð¸ Ð¼Ð¾Ð½Ñ‚Ð°Ð¶.',
+			'watchTogether.playAnyway' => 'Ð’ÑÑ‘ Ñ€Ð°Ð²Ð½Ð¾ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸',
+			'watchTogether.chooseAnotherCopy' => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ð´Ñ€ÑƒÐ³ÑƒÑŽ ÐºÐ¾Ð¿Ð¸ÑŽ',
+			'watchTogether.dontPlay' => 'ÐÐµ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑŒ',
+			'watchTogether.unavailableTitle' => 'Ð£ Ð²Ð°Ñ Ð½ÐµÑ‚ ÑÑ‚Ð¾Ð³Ð¾ Ð²Ð¸Ð´ÐµÐ¾',
+			'watchTogether.unavailableDescription' => 'Frenzy Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð½Ð°Ð¹Ñ‚Ð¸ ÐµÐ³Ð¾ Ð² Ð²Ð°ÑˆÐ¸Ñ… Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°Ñ…. Ð’Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ ÐºÐ¾Ð¿Ð¸ÑŽ Ð²Ñ€ÑƒÑ‡Ð½ÑƒÑŽ Ð¸Ð»Ð¸ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚Ðµ Ð¿Ð¾Ð¸ÑÐº.',
+			'watchTogether.chooseCopy' => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ ÐºÐ¾Ð¿Ð¸ÑŽ',
+			'watchTogether.searchAgain' => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð¸ÑÐº',
+			'watchTogether.noCandidates' => 'Ð’ Ð²Ð°ÑˆÐ¸Ñ… Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°Ñ… Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ð¾ Ð½Ð¸ Ð¾Ð´Ð½Ð¾Ð¹ ÐºÐ¾Ð¿Ð¸Ð¸.',
+			'watchTogether.choiceFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸ ÑÑ‚Ñƒ ÐºÐ¾Ð¿Ð¸ÑŽ Ð´Ð»Ñ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹',
+			'watchTogether.lengthLonger' => ({required Object duration}) => 'Ð½Ð° ${duration} Ð´Ð»Ð¸Ð½Ð½ÐµÐµ',
+			'watchTogether.lengthShorter' => ({required Object duration}) => 'Ð½Ð° ${duration} ÐºÐ¾Ñ€Ð¾Ñ‡Ðµ',
+			'watchTogether.lengthSame' => 'Ð´Ð»Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚ÑŒ ÑÐ¾Ð²Ð¿Ð°Ð´Ð°ÐµÑ‚',
+			'watchTogether.lengthUnknown' => 'Ð´Ð»Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚ÑŒ Ð½ÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ð°',
+			'watchTogether.joinCurrentPlayback' => 'ÐŸÑ€Ð¸ÑÐ¾ÐµÐ´Ð¸Ð½Ð¸Ñ‚ÑŒÑÑ Ðº Ñ‚ÐµÐºÑƒÑ‰ÐµÐ¼Ñƒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸ÑŽ',
+			'watchTogether.joinCurrentPlaybackDescription' => 'Ð’ÐµÑ€Ð½ÑƒÑ‚ÑŒÑÑ Ðº Ð¼Ð°Ñ‚ÐµÑ€Ð¸Ð°Ð»Ñƒ, ÐºÐ¾Ñ‚Ð¾Ñ€Ñ‹Ð¹ ÑÐµÐ¹Ñ‡Ð°Ñ ÑÐ¼Ð¾Ñ‚Ñ€Ð¸Ñ‚ Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€',
+			'watchTogether.stopMedia' => 'ÐžÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð²Ð¸Ð´ÐµÐ¾ Ð´Ð»Ñ Ð²ÑÐµÑ…',
+			'watchTogether.syncOffset' => 'Ð¡Ð¼ÐµÑ‰ÐµÐ½Ð¸Ðµ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸',
+			'watchTogether.syncOffsetDescription' => 'Ð¡Ð´Ð²Ð¸Ð½ÑŒÑ‚Ðµ ÑÐ²Ð¾Ñ‘ Ð²Ð¸Ð´ÐµÐ¾, ÐµÑÐ»Ð¸ Ð¾Ð½Ð¾ Ð¾Ð¿ÐµÑ€ÐµÐ¶Ð°ÐµÑ‚ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ Ð¸Ð»Ð¸ Ð¾Ñ‚ÑÑ‚Ð°Ñ‘Ñ‚ Ð¾Ñ‚ Ð½ÐµÑ‘.',
+			'watchTogether.offsetHint' => ({required Object difference}) => 'Ð’Ð°ÑˆÐ° ÐºÐ¾Ð¿Ð¸Ñ ${difference}, Ñ‡ÐµÐ¼ Ð²Ð¸Ð´ÐµÐ¾ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ðµ.',
+			'watchTogether.applyDifference' => ({required Object offset}) => 'ÐŸÑ€Ð¸Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ ${offset}',
+			'watchTogether.offsetMinusSecond' => '-1 Ñ',
+			'watchTogether.offsetMinusTenth' => '-100 Ð¼Ñ',
+			'watchTogether.offsetPlusTenth' => '+100 Ð¼Ñ',
+			'watchTogether.offsetPlusSecond' => '+1 Ñ',
+			'watchTogether.participants' => 'Ð£Ñ‡Ð°ÑÑ‚Ð½Ð¸ÐºÐ¸',
+			'watchTogether.participantCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ru'))(n, one: '${n} ÑƒÑ‡Ð°ÑÑ‚Ð½Ð¸Ðº', few: '${n} ÑƒÑ‡Ð°ÑÑ‚Ð½Ð¸ÐºÐ°', many: '${n} ÑƒÑ‡Ð°ÑÑ‚Ð½Ð¸ÐºÐ¾Ð²', other: '${n} ÑƒÑ‡Ð°ÑÑ‚Ð½Ð¸ÐºÐ°', ), 
+			'watchTogether.hostBadge' => 'ÐžÐ Ð“ÐÐÐ˜Ð—ÐÐ¢ÐžÐ ',
+			'watchTogether.nameYou' => ({required Object name}) => '${name} (Ð²Ñ‹)',
+			'watchTogether.playerIdle' => 'Ð‘ÐµÐ·Ð´ÐµÐ¹ÑÑ‚Ð²ÑƒÐµÑ‚',
+			'watchTogether.playerLoading' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ°',
+			'watchTogether.playerReady' => 'Ð“Ð¾Ñ‚Ð¾Ð²',
+			'watchTogether.playerBuffering' => 'Ð‘ÑƒÑ„ÐµÑ€Ð¸Ð·Ð°Ñ†Ð¸Ñ',
+			'watchTogether.matchSearching' => 'ÐŸÐ¾Ð¸ÑÐº',
+			'watchTogether.matchMatched' => 'Ð’Ð¸Ð´ÐµÐ¾ ÐµÑÑ‚ÑŒ',
+			'watchTogether.matchMismatched' => 'Ð”Ñ€ÑƒÐ³Ð°Ñ Ð´Ð»Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚ÑŒ',
+			'watchTogether.matchUnavailable' => 'Ð’Ð¸Ð´ÐµÐ¾ Ð½ÐµÑ‚',
+			'watchTogether.participantOffset' => ({required Object offset}) => 'Ð¡Ð¼ÐµÑ‰ÐµÐ½Ð¸Ðµ ${offset}',
+			'watchTogether.makeHost' => 'ÐÐ°Ð·Ð½Ð°Ñ‡Ð¸Ñ‚ÑŒ Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€Ð¾Ð¼',
+			'watchTogether.makeHostQuestion' => 'ÐŸÐµÑ€ÐµÐ´Ð°Ñ‚ÑŒ Ñ€Ð¾Ð»ÑŒ Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€Ð°?',
+			'watchTogether.makeHostConfirm' => ({required Object name}) => '${name} Ð±ÑƒÐ´ÐµÑ‚ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÑÑ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸ÐµÐ¼ Ð¸ Ð²ÐµÑÑ‚Ð¸ ÑÐµÑÑÐ¸ÑŽ Ð´Ð»Ñ Ð²ÑÐµÑ….',
+			'watchTogether.transfer' => 'ÐŸÐµÑ€ÐµÐ´Ð°Ñ‚ÑŒ',
+			'watchTogether.removeParticipant' => 'Ð˜ÑÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Ð¸Ð· ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹',
+			'watchTogether.removeParticipantQuestion' => ({required Object name}) => 'Ð˜ÑÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ ${name}?',
+			'watchTogether.removeParticipantConfirm' => ({required Object name}) => '${name} Ð¿Ð¾ÐºÐ¸Ð½ÐµÑ‚ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ. Ð£Ñ‡Ð°ÑÑ‚Ð½Ð¸Ðº ÑÐ¼Ð¾Ð¶ÐµÑ‚ ÑÐ½Ð¾Ð²Ð° Ð²Ð¾Ð¹Ñ‚Ð¸ Ð¿Ð¾ ÐºÐ¾Ð´Ñƒ, ÐµÑÐ»Ð¸ Ð²Ñ‹ Ð½Ðµ Ð·Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€ÑƒÐµÑ‚Ðµ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ.',
+			'watchTogether.remove' => 'Ð˜ÑÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ',
+			'watchTogether.roomSettings' => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹',
+			'watchTogether.letEveryoneControl' => 'Ð Ð°Ð·Ñ€ÐµÑˆÐ¸Ñ‚ÑŒ Ð²ÑÐµÐ¼ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÑÑ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸ÐµÐ¼',
+			'watchTogether.lockRoom' => 'Ð—Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ',
+			'watchTogether.lockRoomDescription' => 'ÐÐ¾Ð²Ñ‹Ðµ ÑƒÑ‡Ð°ÑÑ‚Ð½Ð¸ÐºÐ¸ Ð½Ðµ ÑÐ¼Ð¾Ð³ÑƒÑ‚ Ð²Ð¾Ð¹Ñ‚Ð¸',
+			'watchTogether.leaveRoom' => 'ÐŸÐ¾ÐºÐ¸Ð½ÑƒÑ‚ÑŒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ',
+			'watchTogether.leaveRoomQuestion' => 'ÐŸÐ¾ÐºÐ¸Ð½ÑƒÑ‚ÑŒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ?',
+			'watchTogether.leaveRoomConfirm' => 'Ð’Ñ‹ ÑÐ¼Ð¾Ð¶ÐµÑ‚Ðµ Ð²ÐµÑ€Ð½ÑƒÑ‚ÑŒÑÑ Ð¿Ð¾ ÐºÐ¾Ð´Ñƒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹.',
+			'watchTogether.leave' => 'ÐŸÐ¾ÐºÐ¸Ð½ÑƒÑ‚ÑŒ',
+			'watchTogether.endRoom' => 'Ð—Ð°ÐºÑ€Ñ‹Ñ‚ÑŒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ',
+			'watchTogether.endRoomQuestion' => 'Ð—Ð°ÐºÑ€Ñ‹Ñ‚ÑŒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ?',
+			'watchTogether.endRoomConfirm' => 'ÐšÐ¾Ð¼Ð½Ð°Ñ‚Ð° Ð±ÑƒÐ´ÐµÑ‚ Ð·Ð°ÐºÑ€Ñ‹Ñ‚Ð° Ð´Ð»Ñ Ð²ÑÐµÑ….',
+			'watchTogether.end' => 'Ð—Ð°Ð²ÐµÑ€ÑˆÐ¸Ñ‚ÑŒ',
+			'watchTogether.playBlockedTitle' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð½Ðµ Ð½Ð°Ñ‡Ð°Ð»Ð¾ÑÑŒ',
+			'watchTogether.playBlockedDescription' => 'ÐÐ°Ð¶Ð¼Ð¸Ñ‚Ðµ Â«Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸Â», Ñ‡Ñ‚Ð¾Ð±Ñ‹ ÑÐ¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ð²Ð¼ÐµÑÑ‚Ðµ Ñ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ð¾Ð¹.',
+			'watchTogether.notices.pressedPlay' => ({required Object name}) => '${name} Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ð» Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ',
+			'watchTogether.notices.playbackStarted' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð½Ð°Ñ‡Ð°Ð»Ð¾ÑÑŒ',
+			'watchTogether.notices.paused' => ({required Object name}) => '${name} Ð¿Ð¾ÑÑ‚Ð°Ð²Ð¸Ð» Ð½Ð° Ð¿Ð°ÑƒÐ·Ñƒ',
+			'watchTogether.notices.playbackPaused' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ Ð¿Ñ€Ð¸Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð¾',
+			'watchTogether.notices.jumpedTo' => ({required Object name, required Object position}) => '${name} Ð¿ÐµÑ€ÐµÐ¼Ð¾Ñ‚Ð°Ð» Ð½Ð° ${position}',
+			'watchTogether.notices.roomJumpedTo' => ({required Object position}) => 'ÐŸÐµÑ€ÐµÐ¼Ð¾Ñ‚ÐºÐ° Ð½Ð° ${position}',
+			'watchTogether.notices.changedSpeed' => ({required Object name, required Object speed}) => '${name} ÑƒÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ð» ÑÐºÐ¾Ñ€Ð¾ÑÑ‚ÑŒ ${speed}',
+			'watchTogether.notices.speedChanged' => ({required Object speed}) => 'Ð£ÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð° ÑÐºÐ¾Ñ€Ð¾ÑÑ‚ÑŒ ${speed}',
+			'watchTogether.notices.startedMedia' => ({required Object name, required Object title}) => '${name} Ð²ÐºÐ»ÑŽÑ‡Ð¸Ð» Â«${title}Â»',
+			'watchTogether.notices.mediaStarted' => ({required Object title}) => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÑÑ Â«${title}Â»',
+			'watchTogether.notices.stoppedMedia' => ({required Object name}) => '${name} Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ð» Ð²Ð¸Ð´ÐµÐ¾',
+			'watchTogether.notices.mediaStopped' => 'Ð’Ð¸Ð´ÐµÐ¾ Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð¾',
+			'watchTogether.notices.waitingFor' => ({required Object name}) => 'ÐžÐ¶Ð¸Ð´Ð°Ð½Ð¸Ðµ ${name}...',
+			'watchTogether.notices.waitingForSomeone' => 'ÐžÐ¶Ð¸Ð´Ð°Ð½Ð¸Ðµ Ð¾Ñ‚ÑÑ‚Ð°ÑŽÑ‰Ð¸Ñ… ÑƒÑ‡Ð°ÑÑ‚Ð½Ð¸ÐºÐ¾Ð²...',
+			'watchTogether.notices.finished' => 'Ð—Ð°Ð²ÐµÑ€ÑˆÐµÐ½Ð¾',
+			'watchTogether.notices.hostChangedTo' => ({required Object name}) => '${name} Ñ‚ÐµÐ¿ÐµÑ€ÑŒ Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€',
+			'watchTogether.notices.youAreNowHost' => 'Ð¢ÐµÐ¿ÐµÑ€ÑŒ Ð²Ñ‹ â€” Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€',
+			'watchTogether.notices.joined' => ({required Object name}) => '${name} Ð¿Ñ€Ð¸ÑÐ¾ÐµÐ´Ð¸Ð½Ð¸Ð»ÑÑ',
+			'watchTogether.notices.left' => ({required Object name}) => '${name} Ð²Ñ‹ÑˆÐµÐ»',
+			'watchTogether.notices.controlRefused' => 'Ð£Ð¿Ñ€Ð°Ð²Ð»ÑÑ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸ÐµÐ¼ Ð¼Ð¾Ð¶ÐµÑ‚ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€',
+			'watchTogether.notices.searchFailed' => 'ÐÐ° Ð½ÐµÐºÐ¾Ñ‚Ð¾Ñ€Ñ‹Ñ… ÑÐµÑ€Ð²ÐµÑ€Ð°Ñ… Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ñ‹Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð¸ÑÐº Ð²Ð¸Ð´ÐµÐ¾ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹',
+			'watchTogether.notices.playBlocked' => 'ÐÐ°Ð¶Ð¼Ð¸Ñ‚Ðµ Â«Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸Â», Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð½Ð°Ñ‡Ð°Ñ‚ÑŒ',
+			'watchTogether.notices.shareFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ð¾Ð´ÐµÐ»Ð¸Ñ‚ÑŒÑÑ ÑÑ‚Ð¸Ð¼ Ð²Ð¸Ð´ÐµÐ¾ Ñ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ð¾Ð¹',
+			'watchTogether.notices.downloadNotShared' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð½Ðµ Ð¿ÐµÑ€ÐµÐ´Ð°ÑŽÑ‚ÑÑ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ, Ð¿Ð¾ÐºÐ° Ð¸Ñ… ÑÐµÑ€Ð²ÐµÑ€ Ð½Ðµ Ð² ÑÐµÑ‚Ð¸',
+			'watchTogether.notices.openFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚ÑŒ Ð²Ð¸Ð´ÐµÐ¾ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹',
+			'watchTogether.ended.ended' => 'ÐžÑ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€ Ð·Ð°ÐºÑ€Ñ‹Ð» ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ',
+			'watchTogether.ended.kicked' => 'Ð’Ð°Ñ Ð¸ÑÐºÐ»ÑŽÑ‡Ð¸Ð»Ð¸ Ð¸Ð· ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹',
+			'watchTogether.ended.expired' => 'Ð¡Ñ€Ð¾Ðº Ð´ÐµÐ¹ÑÑ‚Ð²Ð¸Ñ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹ Ð¸ÑÑ‚Ñ‘Ðº',
+			'watchTogether.ended.replaced' => 'Ð’Ñ‹ Ð²Ð¾ÑˆÐ»Ð¸ Ð² ÑÑ‚Ñƒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ Ð½Ð° Ð´Ñ€ÑƒÐ³Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ',
+			'watchTogether.ended.lost' => 'Ð¡Ð¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ðµ Ñ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ð¾Ð¹ Ð¿Ð¾Ñ‚ÐµÑ€ÑÐ½Ð¾',
+			'watchTogether.errors.invalidCode' => 'Ð­Ñ‚Ð¾ Ð½Ðµ ÐºÐ¾Ð´ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹. ÐšÐ¾Ð´ ÑÐ¾ÑÑ‚Ð¾Ð¸Ñ‚ Ð¸Ð· 6 Ð±ÑƒÐºÐ² Ð¸ Ñ†Ð¸Ñ„Ñ€, Ð±ÐµÐ· 0, 1, I, L Ð¸ O.',
+			'watchTogether.errors.roomNotFound' => 'ÐšÐ¾Ð¼Ð½Ð°Ñ‚Ñ‹ Ñ Ñ‚Ð°ÐºÐ¸Ð¼ ÐºÐ¾Ð´Ð¾Ð¼ Ð½ÐµÑ‚. Ð’Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾, Ð¾Ð½Ð° ÑƒÐ¶Ðµ Ð·Ð°ÐºÑ€Ñ‹Ñ‚Ð°.',
+			'watchTogether.errors.roomFull' => 'Ð­Ñ‚Ð° ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ð° Ð·Ð°Ð¿Ð¾Ð»Ð½ÐµÐ½Ð°.',
+			'watchTogether.errors.roomLocked' => 'ÐžÑ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€ Ð·Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ð» ÑÑ‚Ñƒ ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ.',
+			'watchTogether.errors.relayFull' => 'Ð¡ÐµÑ€Ð²Ð¸Ñ Â«Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ð²Ð¼ÐµÑÑ‚ÐµÂ» ÑÐµÐ¹Ñ‡Ð°Ñ Ð¿ÐµÑ€ÐµÐ³Ñ€ÑƒÐ¶ÐµÐ½. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ Ð¿Ð¾Ð·Ð¶Ðµ.',
+			'watchTogether.errors.unreachable' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒÑÑ Ðº ÑÐµÑ€Ð²ÐµÑ€Ñƒ Ñ€ÐµÑ‚Ñ€Ð°Ð½ÑÐ»ÑÑ†Ð¸Ð¸ Â«Ð¡Ð¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ Ð²Ð¼ÐµÑÑ‚ÐµÂ». ÐŸÑ€Ð¾Ð²ÐµÑ€ÑŒÑ‚Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ.',
+			'watchTogether.errors.rateLimited' => 'Ð¡Ð»Ð¸ÑˆÐºÐ¾Ð¼ Ð¼Ð½Ð¾Ð³Ð¾ Ð¿Ð¾Ð¿Ñ‹Ñ‚Ð¾Ðº. ÐŸÐ¾Ð´Ð¾Ð¶Ð´Ð¸Ñ‚Ðµ Ð½ÐµÐ¼Ð½Ð¾Ð³Ð¾ Ð¸ Ð¿Ð¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.',
+			'watchTogether.errors.clientBlocked' => 'Ð­Ñ‚Ð° Ð²ÐµÑ€ÑÐ¸Ñ Frenzy Ð½Ðµ Ð¼Ð¾Ð¶ÐµÑ‚ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ ÑÐµÑ€Ð²ÐµÑ€ Ñ€ÐµÑ‚Ñ€Ð°Ð½ÑÐ»ÑÑ†Ð¸Ð¸. ÐžÐ±Ð½Ð¾Ð²Ð¸Ñ‚Ðµ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ðµ.',
+			'watchTogether.errors.forbidden' => 'Ð­Ñ‚Ð¾ Ð¼Ð¾Ð¶ÐµÑ‚ ÑÐ´ÐµÐ»Ð°Ñ‚ÑŒ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð¾Ñ€Ð³Ð°Ð½Ð¸Ð·Ð°Ñ‚Ð¾Ñ€.',
+			'watchTogether.errors.notInRoom' => 'Ð’Ñ‹ Ð½Ðµ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ðµ.',
+			'watchTogether.errors.alreadyInRoom' => 'Ð’Ñ‹ ÑƒÐ¶Ðµ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ðµ.',
+			'watchTogether.errors.resumeFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²ÐµÑ€Ð½ÑƒÑ‚ÑŒÑÑ Ð² ÐºÐ¾Ð¼Ð½Ð°Ñ‚Ñƒ.',
+			'watchTogether.errors.unsupported' => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ñ€ÐµÑ‚Ñ€Ð°Ð½ÑÐ»ÑÑ†Ð¸Ð¸ ÑÑ‚Ð¾ Ð½Ðµ Ð¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÑ‚.',
+			'watchTogether.errors.generic' => 'Ð§Ñ‚Ð¾-Ñ‚Ð¾ Ð¿Ð¾ÑˆÐ»Ð¾ Ð½Ðµ Ñ‚Ð°Ðº. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.',
+			'watchTogether.untitledEpisode' => ({required Object number}) => 'Ð­Ð¿Ð¸Ð·Ð¾Ð´ ${number}',
+			'downloads.title' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸',
+			'downloads.manage' => 'Ð£Ð¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ',
+			'downloads.tvShows' => 'Ð¡ÐµÑ€Ð¸Ð°Ð»Ñ‹',
+			'downloads.movies' => 'Ð¤Ð¸Ð»ÑŒÐ¼Ñ‹',
+			'downloads.music' => 'ÐœÑƒÐ·Ñ‹ÐºÐ°',
+			'downloads.tracksQueued' => ({required Object count}) => '${count} Ñ‚Ñ€ÐµÐºÐ¾Ð² Ð² Ð¾Ñ‡ÐµÑ€ÐµÐ´Ð¸ Ð½Ð° Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ',
+			'downloads.noDownloads' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·Ð¾Ðº Ð¿Ð¾ÐºÐ° Ð½ÐµÑ‚',
+			'downloads.noDownloadsDescription' => 'Ð—Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½Ð½Ñ‹Ð¹ ÐºÐ¾Ð½Ñ‚ÐµÐ½Ñ‚ Ð¿Ð¾ÑÐ²Ð¸Ñ‚ÑÑ Ð·Ð´ÐµÑÑŒ Ð´Ð»Ñ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð° Ð¾Ñ„Ð»Ð°Ð¹Ð½',
+			'downloads.downloadNow' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ',
+			'downloads.deleteDownload' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ',
+			'downloads.retryDownload' => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ',
+			'downloads.downloadQueued' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð° Ð² Ð¾Ñ‡ÐµÑ€ÐµÐ´ÑŒ',
+			'downloads.downloadResumed' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ð²Ð¾Ð·Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð°',
+			'downloads.serverErrorBitrate' => 'ÐžÑˆÐ¸Ð±ÐºÐ° ÑÐµÑ€Ð²ÐµÑ€Ð°: Ñ„Ð°Ð¹Ð» Ð¼Ð¾Ð¶ÐµÑ‚ Ð¿Ñ€ÐµÐ²Ñ‹ÑˆÐ°Ñ‚ÑŒ ÑƒÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð½Ð¾Ðµ Ð½Ð° ÑÐµÑ€Ð²ÐµÑ€Ðµ Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ð¸Ðµ Ð±Ð¸Ñ‚Ñ€ÐµÐ¹Ñ‚Ð°',
+			'downloads.storageFull' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ñ‹, Ñ‡Ñ‚Ð¾Ð±Ñ‹ ÑÐ¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ ÑÐ²Ð¾Ð±Ð¾Ð´Ð½Ð¾Ðµ Ð¼ÐµÑÑ‚Ð¾. ÐžÑÐ²Ð¾Ð±Ð¾Ð´Ð¸Ñ‚Ðµ Ð¼ÐµÑÑ‚Ð¾ Ð¸Ð»Ð¸ Ð²Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ Ð´Ñ€ÑƒÐ³Ð¾Ðµ Ñ€Ð°ÑÐ¿Ð¾Ð»Ð¾Ð¶ÐµÐ½Ð¸Ðµ Ð´Ð»Ñ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¾Ðº Ð¸ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ.',
+			'downloads.storageUnavailable' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ñ‹, Ñ‚Ð°Ðº ÐºÐ°Ðº Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¾Ð²ÐµÑ€Ð¸Ñ‚ÑŒ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾Ðµ Ð¼ÐµÑÑ‚Ð¾. ÐŸÑ€Ð¾Ð²ÐµÑ€ÑŒÑ‚Ðµ Ð¼ÐµÑÑ‚Ð¾ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¸ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ.',
+			'downloads.episodesQueued' => ({required Object count}) => '${count} ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð² Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð¾ Ð² Ð¾Ñ‡ÐµÑ€ÐµÐ´ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸',
+			'downloads.downloadDeleted' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° ÑƒÐ´Ð°Ð»ÐµÐ½Ð°',
+			'downloads.deleteConfirm' => ({required Object title}) => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ "${title}" Ñ ÑÑ‚Ð¾Ð³Ð¾ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°?',
+			'downloads.deleteCollectionDownloads' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸',
+			'downloads.deleteCollectionDownloadsConfirm' => ({required Object title}) => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð²ÑÐµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¸Ð· Â«${title}Â» Ñ ÑÑ‚Ð¾Ð³Ð¾ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°?',
+			'downloads.collectionDownloadsDeleted' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹',
+			'downloads.cancelledDownloadTitle' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ð¾Ñ‚Ð¼ÐµÐ½ÐµÐ½Ð°',
+			'downloads.cancelledDownloadMessage' => 'Ð­Ñ‚Ð° Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ð±Ñ‹Ð»Ð° Ð¾Ñ‚Ð¼ÐµÐ½ÐµÐ½Ð°. Ð§Ñ‚Ð¾ Ð²Ñ‹ Ñ…Ð¾Ñ‚Ð¸Ñ‚Ðµ ÑÐ´ÐµÐ»Ð°Ñ‚ÑŒ?',
+			'downloads.allEpisodesAlreadyDownloaded' => 'Ð’ÑÐµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹ ÑƒÐ¶Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½Ñ‹',
+			'downloads.resumeDownload' => 'Ð’Ð¾Ð·Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ',
+			'downloads.cancelledDownload' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ð¾Ñ‚Ð¼ÐµÐ½ÐµÐ½Ð°',
+			'downloads.syncingFile' => ({required Object file, required Object status}) => '${file} (ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ñ ${status})',
+			'downloads.downloadedFileClickToComplete' => ({required Object file}) => '${file} Ð·Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½ â€” Ð½Ð°Ð¶Ð¼Ð¸Ñ‚Ðµ, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð·Ð°Ð²ÐµÑ€ÑˆÐ¸Ñ‚ÑŒ',
+			'downloads.partialDownloadClickToComplete' => 'Ð§Ð°ÑÑ‚Ð¸Ñ‡Ð½Ð¾ Ð·Ð°Ð³Ñ€ÑƒÐ¶ÐµÐ½Ð¾ â€” Ð½Ð°Ð¶Ð¼Ð¸Ñ‚Ðµ, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð·Ð°Ð²ÐµÑ€ÑˆÐ¸Ñ‚ÑŒ',
+			'downloads.deleting' => 'Ð£Ð´Ð°Ð»ÐµÐ½Ð¸Ðµ...',
+			'downloads.deletingWithProgress' => ({required Object title, required Object current, required Object total}) => 'Ð£Ð´Ð°Ð»ÐµÐ½Ð¸Ðµ ${title}... (${current} Ð¸Ð· ${total})',
+			'downloads.queuedTooltip' => 'Ð’ Ð¾Ñ‡ÐµÑ€ÐµÐ´Ð¸',
+			'downloads.queuedFilesTooltip' => ({required Object files}) => 'Ð’ Ð¾Ñ‡ÐµÑ€ÐµÐ´Ð¸: ${files}',
+			'downloads.downloadingTooltip' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ°...',
+			'downloads.downloadingFilesTooltip' => ({required Object files}) => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° ${files}',
+			'downloads.noDownloadsTree' => 'ÐÐµÑ‚ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¾Ðº',
+			'downloads.pauseAll' => 'ÐŸÑ€Ð¸Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð²ÑÐµ',
+			'downloads.resumeAll' => 'Ð’Ð¾Ð·Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð²ÑÐµ',
+			'downloads.retryAll' => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚ÑŒ Ð²ÑÐµ',
+			'downloads.retryFailed' => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚ÑŒ Ð½ÐµÑƒÐ´Ð°Ñ‡Ð½Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸',
+			'downloads.deleteAll' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð²ÑÐµ',
+			'downloads.selectVersion' => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ð²ÐµÑ€ÑÐ¸ÑŽ',
+			'downloads.allEpisodes' => 'Ð’ÑÐµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹',
+			'downloads.unwatchedOnly' => 'Ð¢Ð¾Ð»ÑŒÐºÐ¾ Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ðµ',
+			'downloads.nextNUnwatched' => ({required Object count}) => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð¸Ðµ ${count} Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ…',
+			'downloads.customAmount' => 'Ð£ÐºÐ°Ð·Ð°Ñ‚ÑŒ ÐºÐ¾Ð»Ð¸Ñ‡ÐµÑÑ‚Ð²Ð¾...',
+			'downloads.includeSpecials' => 'Ð’ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ ÑÐ¿ÐµÑ†Ð²Ñ‹Ð¿ÑƒÑÐºÐ¸',
+			'downloads.howManyEpisodes' => 'Ð¡ÐºÐ¾Ð»ÑŒÐºÐ¾ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²?',
+			'downloads.invalidEpisodeCount' => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð´Ð¾Ð¿ÑƒÑÑ‚Ð¸Ð¼Ð¾Ðµ ÐºÐ¾Ð»Ð¸Ñ‡ÐµÑÑ‚Ð²Ð¾ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð².',
+			'downloads.keepSynced' => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ',
+			'downloads.downloadOnce' => 'Ð¡ÐºÐ°Ñ‡Ð°Ñ‚ÑŒ Ð¾Ð´Ð¸Ð½ Ñ€Ð°Ð·',
+			'downloads.keepNUnwatched' => ({required Object count}) => 'Ð¥Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ ${count} Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ…',
+			'downloads.editSyncRule' => 'Ð ÐµÐ´Ð°ÐºÑ‚Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð¿Ñ€Ð°Ð²Ð¸Ð»Ð¾ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸',
+			'downloads.removeSyncRule' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð°Ð²Ð¸Ð»Ð¾ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸',
+			'downloads.removeSyncRuleConfirm' => ({required Object title}) => 'ÐŸÑ€ÐµÐºÑ€Ð°Ñ‚Ð¸Ñ‚ÑŒ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸ÑŽ Â«${title}Â»? Ð¡ÐºÐ°Ñ‡Ð°Ð½Ð½Ñ‹Ðµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹ Ð±ÑƒÐ´ÑƒÑ‚ ÑÐ¾Ñ…Ñ€Ð°Ð½ÐµÐ½Ñ‹.',
+			'downloads.removeListSyncRuleConfirm' => ({required Object title}) => 'ÐŸÑ€ÐµÐºÑ€Ð°Ñ‚Ð¸Ñ‚ÑŒ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸ÑŽ "${title}"?',
+			'downloads.deleteSyncRuleDownloads' => 'Ð¢Ð°ÐºÐ¶Ðµ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÐ²ÑÐ·Ð°Ð½Ð½Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸',
+			'downloads.deleteSyncRuleDownloadsDescription' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸, Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐµÐ¼Ñ‹Ðµ Ð´Ñ€ÑƒÐ³Ð¸Ð¼ Ð¿Ñ€Ð°Ð²Ð¸Ð»Ð¾Ð¼ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸ Ð¸Ð»Ð¸ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÐµÐ¼, Ð±ÑƒÐ´ÑƒÑ‚ ÑÐ¾Ñ…Ñ€Ð°Ð½ÐµÐ½Ñ‹.',
+			'downloads.syncRuleCreated' => ({required Object count}) => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð¾ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸ ÑÐ¾Ð·Ð´Ð°Ð½Ð¾ â€” Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑÑ ${count} Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ… ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²',
+			'downloads.syncRuleUpdated' => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð¾ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¾',
+			'downloads.syncRuleRemoved' => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð¾ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸ ÑƒÐ´Ð°Ð»ÐµÐ½Ð¾',
+			'downloads.syncRuleAndDownloadsRemoved' => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð¾ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸ Ð¸ ÑÐ²ÑÐ·Ð°Ð½Ð½Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ ÑƒÐ´Ð°Ð»ÐµÐ½Ñ‹',
+			'downloads.syncRuleCleanupBusy' => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð° ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸ ÑÐµÐ¹Ñ‡Ð°Ñ Ð¾Ð±Ð½Ð¾Ð²Ð»ÑÑŽÑ‚ÑÑ. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð° Ñ‡ÑƒÑ‚ÑŒ Ð¿Ð¾Ð·Ð¶Ðµ.',
+			'downloads.syncRuleCleanupUnavailable' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð½Ð°Ð´Ñ‘Ð¶Ð½Ð¾ Ð¾Ð¿Ñ€ÐµÐ´ÐµÐ»Ð¸Ñ‚ÑŒ ÑÐ²ÑÐ·Ð°Ð½Ð½Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸. ÐŸÐµÑ€ÐµÐ¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ ÑÐµÑ€Ð²ÐµÑ€ Ð¸ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚Ðµ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÑƒ Ð»Ð¸Ð±Ð¾ ÑƒÐ´Ð°Ð»Ð¸Ñ‚Ðµ Ð¿Ñ€Ð°Ð²Ð¸Ð»Ð¾ Ð±ÐµÐ· ÑƒÐ´Ð°Ð»ÐµÐ½Ð¸Ñ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¾Ðº.',
+			'downloads.syncedNewEpisodes' => ({required Object count, required Object title}) => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¾ ${count} Ð½Ð¾Ð²Ñ‹Ñ… ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð² Ð´Ð»Ñ ${title}',
+			'downloads.activeSyncRules' => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð° ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸',
+			'downloads.noSyncRules' => 'ÐÐµÑ‚ Ð¿Ñ€Ð°Ð²Ð¸Ð» ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸',
+			'downloads.manageSyncRule' => 'Ð£Ð¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸ÐµÐ¹',
+			'downloads.editEpisodeCount' => 'ÐšÐ¾Ð»Ð¸Ñ‡ÐµÑÑ‚Ð²Ð¾ ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²',
+			'downloads.editSyncFilter' => 'Ð¤Ð¸Ð»ÑŒÑ‚Ñ€ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸',
+			'downloads.syncAllItems' => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ñ Ð²ÑÐµÑ… ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð¾Ð²',
+			'downloads.syncUnwatchedItems' => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ñ Ð½ÐµÐ¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ñ… ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð¾Ð²',
+			'downloads.syncRuleServerContext' => ({required Object server, required Object status}) => 'Ð¡ÐµÑ€Ð²ÐµÑ€: ${server} â€¢ ${status}',
+			'downloads.syncRuleAvailable' => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½',
+			'downloads.syncRuleOffline' => 'ÐžÑ„Ð»Ð°Ð¹Ð½',
+			'downloads.syncRuleSignInRequired' => 'Ð¢Ñ€ÐµÐ±ÑƒÐµÑ‚ÑÑ Ð²Ñ…Ð¾Ð´',
+			'downloads.syncRuleAccessDenied' => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿ Ð·Ð°Ð¿Ñ€ÐµÑ‰Ñ‘Ð½',
+			'downloads.syncRuleNotAvailableForProfile' => 'ÐÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ Ð´Ð»Ñ Ñ‚ÐµÐºÑƒÑ‰ÐµÐ³Ð¾ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ',
+			'downloads.syncRuleUnknownServer' => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ñ‹Ð¹ ÑÐµÑ€Ð²ÐµÑ€',
+			'downloads.syncRuleListCreated' => 'ÐŸÑ€Ð°Ð²Ð¸Ð»Ð¾ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ð¸ ÑÐ¾Ð·Ð´Ð°Ð½Ð¾',
+			'downloads.backgroundWarning.bannerBlocked' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²ÑÑ‚ÑÑ, ÐºÐ¾Ð³Ð´Ð° Ð²Ñ‹ Ð²Ñ‹Ð¹Ð´ÐµÑ‚Ðµ Ð¸Ð· Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ',
+			'downloads.backgroundWarning.bannerDegraded' => 'Ð¤Ð¾Ð½Ð¾Ð²Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¼Ð¾Ð³ÑƒÑ‚ Ð±Ñ‹Ñ‚ÑŒ Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ñ‹',
+			'downloads.backgroundWarning.bannerAction' => 'ÐŸÐ¾Ð´Ñ€Ð¾Ð±Ð½ÐµÐµ',
+			'downloads.backgroundWarning.sheetTitle' => 'Ð¤Ð¾Ð½Ð¾Ð²Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð·Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ð½Ñ‹',
+			'downloads.backgroundWarning.sheetTitleDegraded' => 'Ð¤Ð¾Ð½Ð¾Ð²Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¼Ð¾Ð³ÑƒÑ‚ Ð±Ñ‹Ñ‚ÑŒ Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ñ‹',
+			'downloads.backgroundWarning.sheetIntro' => 'Android Ð½Ðµ Ð¿Ð¾Ð·Ð²Ð¾Ð»ÑÐµÑ‚ Frenzy ÑÑ‚Ð°Ð±Ð¸Ð»ÑŒÐ½Ð¾ Ð²Ñ‹Ð¿Ð¾Ð»Ð½ÑÑ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð² Ñ„Ð¾Ð½Ð¾Ð²Ð¾Ð¼ Ñ€ÐµÐ¶Ð¸Ð¼Ðµ.',
+			'downloads.backgroundWarning.sheetIntroDegraded' => 'Ð’Ð°ÑˆÐµ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð¾ Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡Ð¸Ð²Ð°ÐµÑ‚ Ð²Ñ€ÐµÐ¼Ñ, ÐºÐ¾Ð³Ð´Ð° Frenzy Ð¼Ð¾Ð¶ÐµÑ‚ Ð²Ñ‹Ð¿Ð¾Ð»Ð½ÑÑ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð² Ñ„Ð¾Ð½Ð¾Ð²Ð¾Ð¼ Ñ€ÐµÐ¶Ð¸Ð¼Ðµ.',
+			'downloads.backgroundWarning.reasonBackgroundRestricted' => 'Ð¤Ð¾Ð½Ð¾Ð²Ð°Ñ Ñ€Ð°Ð±Ð¾Ñ‚Ð° Frenzy Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ð°. Ð’ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ°Ñ… Ñ€Ð°ÑÑ…Ð¾Ð´Ð° Ð·Ð°Ñ€ÑÐ´Ð° Ð±Ð°Ñ‚Ð°Ñ€ÐµÐ¸ Ð¸Ð»Ð¸ Ñ„Ð¾Ð½Ð¾Ð²Ð¾Ð¹ Ñ€Ð°Ð±Ð¾Ñ‚Ñ‹ Ð²Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ Â«Ð‘ÐµÐ· Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ð¸Ð¹Â».',
+			'downloads.backgroundWarning.reasonStandbyRestricted' => 'Android Ð¿ÐµÑ€ÐµÐ²Ñ‘Ð» Frenzy Ð² Ñ€ÐµÐ¶Ð¸Ð¼ Ð¾Ð¶Ð¸Ð´Ð°Ð½Ð¸Ñ Ñ Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ð¸ÑÐ¼Ð¸. Ð”Ð»Ñ Ñ€Ð°ÑÑ…Ð¾Ð´Ð° Ð·Ð°Ñ€ÑÐ´Ð° Ð±Ð°Ñ‚Ð°Ñ€ÐµÐ¸ Ð²Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ Â«Ð‘ÐµÐ· Ð¾Ð³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ð¸Ð¹Â».',
+			'downloads.backgroundWarning.reasonDownloadChannelBlocked' => 'Ð£Ð²ÐµÐ´Ð¾Ð¼Ð»ÐµÐ½Ð¸Ñ Ð¾ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ°Ñ… Ð¾Ñ‚ÐºÐ»ÑŽÑ‡ÐµÐ½Ñ‹, Ð¿Ð¾ÑÑ‚Ð¾Ð¼Ñƒ Ñ…Ð¾Ð´ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¾Ðº Ð¸ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ñ‹ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ Ð¼Ð¾Ð³ÑƒÑ‚ Ð±Ñ‹Ñ‚ÑŒ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹.',
+			'downloads.backgroundWarning.reasonNotificationsDisabled' => 'Ð£Ð²ÐµÐ´Ð¾Ð¼Ð»ÐµÐ½Ð¸Ñ Ð¾Ñ‚ÐºÐ»ÑŽÑ‡ÐµÐ½Ñ‹. Ð’ Android 13 Ð¸ Ð±Ð¾Ð»ÐµÐµ Ð½Ð¾Ð²Ñ‹Ñ… Ð²ÐµÑ€ÑÐ¸ÑÑ… Ð¾Ð½Ð¸ Ð½ÐµÐ¾Ð±Ñ…Ð¾Ð´Ð¸Ð¼Ñ‹ Ð´Ð»Ñ Ð´Ð»Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ñ… Ñ„Ð¾Ð½Ð¾Ð²Ñ‹Ñ… Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¾Ðº.',
+			'downloads.backgroundWarning.reasonDataSaver' => 'Ð­ÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ Ñ‚Ñ€Ð°Ñ„Ð¸ÐºÐ° Ð²ÐºÐ»ÑŽÑ‡ÐµÐ½Ð°, Ð¿Ð¾ÑÑ‚Ð¾Ð¼Ñƒ Ñ„Ð¾Ð½Ð¾Ð²Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ñ‡ÐµÑ€ÐµÐ· Ð¼Ð¾Ð±Ð¸Ð»ÑŒÐ½ÑƒÑŽ ÑÐµÑ‚ÑŒ Ð·Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ð½Ñ‹. Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¿Ð¾ Wi-Fi Ð´Ð¾Ð»Ð¶Ð½Ñ‹ Ñ€Ð°Ð±Ð¾Ñ‚Ð°Ñ‚ÑŒ.',
+			'downloads.backgroundWarning.reasonOemUnknown' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð½ÐµÐ¾Ð´Ð½Ð¾ÐºÑ€Ð°Ñ‚Ð½Ð¾ Ð¾ÑÑ‚Ð°Ð½Ð°Ð²Ð»Ð¸Ð²Ð°Ð»Ð¸ÑÑŒ, Ð¿Ð¾ÐºÐ° Frenzy Ñ€Ð°Ð±Ð¾Ñ‚Ð°Ð» Ð² Ñ„Ð¾Ð½Ðµ. ÐŸÑ€Ð¾Ð²ÐµÑ€ÑŒÑ‚Ðµ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ñ€Ð°ÑÑ…Ð¾Ð´Ð° Ð·Ð°Ñ€ÑÐ´Ð° Ð±Ð°Ñ‚Ð°Ñ€ÐµÐ¸ Ð¸Ð»Ð¸ Ñ„Ð¾Ð½Ð¾Ð²Ð¾Ð¹ Ñ€Ð°Ð±Ð¾Ñ‚Ñ‹ Ð´Ð»Ñ Frenzy.',
+			'downloads.backgroundWarning.openSettings' => 'ÐžÑ‚ÐºÑ€Ñ‹Ñ‚ÑŒ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸',
+			'downloads.backgroundWarning.stillNotWorking' => 'ÐŸÐ¾Ð¼Ð¾Ñ‰ÑŒ Ð´Ð»Ñ Ð²Ð°ÑˆÐµÐ³Ð¾ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°',
+			'downloads.backgroundWarning.stillNotWorkingDescription' => 'ÐŸÐ¾ÑÐ¼Ð¾Ñ‚Ñ€Ð¸Ñ‚Ðµ Ð¸Ð½ÑÑ‚Ñ€ÑƒÐºÑ†Ð¸Ð¸ Ð´Ð»Ñ ÑÐ²Ð¾ÐµÐ³Ð¾ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°. Ð•ÑÐ»Ð¸ Ð¿Ñ€Ð¾Ð±Ð»ÐµÐ¼Ð° Ð½Ðµ Ð¸ÑÑ‡ÐµÐ·Ð½ÐµÑ‚, Ð¾Ñ‚Ð¿Ñ€Ð°Ð²ÑŒÑ‚Ðµ Ð»Ð¾Ð³ Ñ‡ÐµÑ€ÐµÐ· ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ â€º ÐŸÑ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ Ð»Ð¾Ð³Ð¾Ð².',
+			'downloads.backgroundWarning.dialogTitle' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¼Ð¾Ð³ÑƒÑ‚ Ð½Ðµ Ð·Ð°Ð²ÐµÑ€ÑˆÐ¸Ñ‚ÑŒÑÑ',
+			'downloads.backgroundWarning.dialogDownloadAnyway' => 'Ð’ÑÑ‘ Ñ€Ð°Ð²Ð½Ð¾ ÑÐºÐ°Ñ‡Ð°Ñ‚ÑŒ',
+			'downloads.backgroundWarning.dialogFixFirst' => 'Ð¡Ð½Ð°Ñ‡Ð°Ð»Ð° Ð¸ÑÐ¿Ñ€Ð°Ð²Ð¸Ñ‚ÑŒ',
+			'downloads.backgroundWarning.statusTile' => 'Ð¤Ð¾Ð½Ð¾Ð²Ñ‹Ðµ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸',
+			'downloads.backgroundWarning.statusOk' => 'Ð Ð°Ð±Ð¾Ñ‚Ð° Ð² Ñ„Ð¾Ð½Ðµ Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð°',
+			'downloads.backgroundWarning.statusBlocked' => 'Ð—Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ð½Ð¾ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ°Ð¼Ð¸ ÑÐ¸ÑÑ‚ÐµÐ¼Ñ‹',
+			'downloads.backgroundWarning.statusDegraded' => 'ÐžÐ³Ñ€Ð°Ð½Ð¸Ñ‡ÐµÐ½Ð¾ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ°Ð¼Ð¸ ÑÐ¸ÑÑ‚ÐµÐ¼Ñ‹',
+			'downloads.backgroundWarning.statusUnknown' => 'Ð•Ñ‰Ñ‘ Ð½Ðµ Ð¿Ñ€Ð¾Ð²ÐµÑ€ÐµÐ½Ð¾',
+			'downloads.backgroundWarning.settingsUnavailable' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚ÑŒ ÑÐ¸ÑÑ‚ÐµÐ¼Ð½Ñ‹Ðµ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸ Ð½Ð° ÑÑ‚Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ',
+			'downloads.backgroundWarning.linkUnavailable' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚ÑŒ dontkillmyapp.com Ð½Ð° ÑÑ‚Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ',
+			'downloads.options' => 'ÐŸÐ°Ñ€Ð°Ð¼ÐµÑ‚Ñ€Ñ‹ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¾Ðº',
+			'downloads.groupings.library' => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°',
+			'downloads.groupings.collections' => 'ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ð¸',
+			'downloads.unknownLibrary' => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ð°Ñ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ°',
+			'downloads.unknownShow' => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ñ‹Ð¹ ÑÐµÑ€Ð¸Ð°Ð»',
+			'downloads.unknownSeason' => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ñ‹Ð¹ ÑÐµÐ·Ð¾Ð½',
+			'downloads.unknownAlbum' => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ñ‹Ð¹ Ð°Ð»ÑŒÐ±Ð¾Ð¼',
+			'downloads.completedOfTotal' => ({required Object completed, required Object total}) => 'Ð—Ð°Ð²ÐµÑ€ÑˆÐµÐ½Ð¾: ${completed}/${total}',
+			'downloads.errorFileNotFound' => 'Ð¤Ð°Ð¹Ð» Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½ (404)',
+			'downloads.errorDownloadNotAllowed' => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð½Ðµ Ñ€Ð°Ð·Ñ€ÐµÑˆÐ°ÐµÑ‚ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ (403)',
+			'downloads.errorDownloadFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ñ‹Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ',
+			'downloads.errorDownloadFailedWithReason' => ({required Object reason}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ñ‹Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ: ${reason}',
+			'downloads.errorHttpStatus' => ({required Object status}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ñ‹Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ (HTTP ${status})',
+			'downloads.errorPostProcessing' => ({required Object reason}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ñ‹Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÑŒ Ð¿Ð¾ÑÑ‚Ð¾Ð±Ñ€Ð°Ð±Ð¾Ñ‚ÐºÑƒ: ${reason}',
+			'downloads.reasonFileNotSaved' => 'Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ Ñ„Ð°Ð¹Ð» Ð½Ð° ÑÑ‚Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ',
+			'downloads.reasonCannotResume' => 'Ð½Ðµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ð¾Ð·Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ñ‡Ð°ÑÑ‚Ð¸Ñ‡Ð½ÑƒÑŽ Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÑƒ',
+			'downloads.reasonDeviceStorageFull' => 'Ð½Ð° ÑÑ‚Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ Ð·Ð°ÐºÐ¾Ð½Ñ‡Ð¸Ð»Ð¾ÑÑŒ Ð¼ÐµÑÑ‚Ð¾',
+			'downloads.notificationDownloading' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ°...',
+			'downloads.notificationComplete' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ð·Ð°Ð²ÐµÑ€ÑˆÐµÐ½Ð°',
+			'downloads.notificationPaused' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ° Ð¿Ñ€Ð¸Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½Ð°',
+			'shaders.title' => 'Ð¨ÐµÐ¹Ð´ÐµÑ€Ñ‹',
+			'shaders.noShaderDescription' => 'Ð‘ÐµÐ· ÑƒÐ»ÑƒÑ‡ÑˆÐµÐ½Ð¸Ñ Ð²Ð¸Ð´ÐµÐ¾',
+			'shaders.nvscalerDescription' => 'ÐœÐ°ÑÑˆÑ‚Ð°Ð±Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ NVIDIA Ð´Ð»Ñ Ð±Ð¾Ð»ÐµÐµ Ñ‡Ñ‘Ñ‚ÐºÐ¾Ð³Ð¾ Ð²Ð¸Ð´ÐµÐ¾',
+			'shaders.artcnnVariantNeutral' => 'ÐÐµÐ¹Ñ‚Ñ€Ð°Ð»ÑŒÐ½Ñ‹Ð¹',
+			'shaders.artcnnVariantDenoise' => 'Ð¨ÑƒÐ¼Ð¾Ð¿Ð¾Ð´Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ',
+			'shaders.artcnnVariantDenoiseSharpen' => 'Ð¨ÑƒÐ¼Ð¾Ð¿Ð¾Ð´Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ + Ñ€ÐµÐ·ÐºÐ¾ÑÑ‚ÑŒ',
+			'shaders.qualityFast' => 'Ð‘Ñ‹ÑÑ‚Ñ€Ñ‹Ð¹',
+			'shaders.qualityHQ' => 'Ð’Ñ‹ÑÐ¾ÐºÐ¾Ðµ ÐºÐ°Ñ‡ÐµÑÑ‚Ð²Ð¾',
+			'shaders.mode' => 'Ð ÐµÐ¶Ð¸Ð¼',
+			'shaders.importShader' => 'Ð˜Ð¼Ð¿Ð¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ ÑˆÐµÐ¹Ð´ÐµÑ€',
+			'shaders.customShaderDescription' => 'ÐŸÐ¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»ÑŒÑÐºÐ¸Ð¹ GLSL ÑˆÐµÐ¹Ð´ÐµÑ€',
+			'shaders.shaderImported' => 'Ð¨ÐµÐ¹Ð´ÐµÑ€ Ð¸Ð¼Ð¿Ð¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²Ð°Ð½',
+			'shaders.shaderImportFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¸Ð¼Ð¿Ð¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ ÑˆÐµÐ¹Ð´ÐµÑ€',
+			'shaders.deleteShader' => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑˆÐµÐ¹Ð´ÐµÑ€',
+			'shaders.deleteShaderConfirm' => ({required Object name}) => 'Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ "${name}"?',
+			'companionRemote.title' => 'ÐŸÑƒÐ»ÑŒÑ‚ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ',
+			'companionRemote.connectedTo' => ({required Object name}) => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾ Ðº ${name}',
+			'companionRemote.unknownDevice' => 'ÐÐµÐ¸Ð·Ð²ÐµÑÑ‚Ð½Ð¾Ðµ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð¾',
+			'companionRemote.session.startingServer' => 'Ð—Ð°Ð¿ÑƒÑÐº ÑƒÐ´Ð°Ð»Ñ‘Ð½Ð½Ð¾Ð³Ð¾ ÑÐµÑ€Ð²ÐµÑ€Ð°...',
+			'companionRemote.session.hostAddress' => 'ÐÐ´Ñ€ÐµÑ Ñ…Ð¾ÑÑ‚Ð°',
+			'companionRemote.session.connected' => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾',
+			'companionRemote.session.serverRunning' => 'Ð£Ð´Ð°Ð»Ñ‘Ð½Ð½Ñ‹Ð¹ ÑÐµÑ€Ð²ÐµÑ€ Ð°ÐºÑ‚Ð¸Ð²ÐµÐ½',
+			'companionRemote.session.serverStopped' => 'Ð£Ð´Ð°Ð»Ñ‘Ð½Ð½Ñ‹Ð¹ ÑÐµÑ€Ð²ÐµÑ€ Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½',
+			'companionRemote.session.serverRunningDescription' => 'ÐœÐ¾Ð±Ð¸Ð»ÑŒÐ½Ñ‹Ðµ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð° Ð² Ð²Ð°ÑˆÐµÐ¹ ÑÐµÑ‚Ð¸ Ð¼Ð¾Ð³ÑƒÑ‚ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð°Ñ‚ÑŒÑÑ Ðº ÑÑ‚Ð¾Ð¼Ñƒ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸ÑŽ',
+			'companionRemote.session.serverStoppedDescription' => 'Ð—Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚Ðµ ÑÐµÑ€Ð²ÐµÑ€, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ñ€Ð°Ð·Ñ€ÐµÑˆÐ¸Ñ‚ÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð¼Ð¾Ð±Ð¸Ð»ÑŒÐ½Ñ‹Ñ… ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²',
+			'companionRemote.session.usePhoneToControl' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐ¹Ñ‚Ðµ Ð¼Ð¾Ð±Ð¸Ð»ÑŒÐ½Ð¾Ðµ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð¾ Ð´Ð»Ñ ÑƒÐ¿Ñ€Ð°Ð²Ð»ÐµÐ½Ð¸Ñ ÑÑ‚Ð¸Ð¼ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸ÐµÐ¼',
+			'companionRemote.session.startServer' => 'Ð—Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ ÑÐµÑ€Ð²ÐµÑ€',
+			'companionRemote.session.stopServer' => 'ÐžÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ ÑÐµÑ€Ð²ÐµÑ€',
+			'companionRemote.session.minimize' => 'Ð¡Ð²ÐµÑ€Ð½ÑƒÑ‚ÑŒ',
+			'companionRemote.session.manualAddressHint' => 'ÐÐ´Ñ€ÐµÑ Ð´Ð»Ñ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ Ð²Ñ€ÑƒÑ‡Ð½ÑƒÑŽ:',
+			'companionRemote.pairing.discoveryDescription' => 'Ð£ÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð° Frenzy Ñ Ñ‚ÐµÐ¼ Ð¶Ðµ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚Ð¾Ð¼ Plex Ð¿Ð¾ÑÐ²ÑÑ‚ÑÑ Ð·Ð´ÐµÑÑŒ',
 			'companionRemote.pairing.hostAddressHint' => '192.168.1.100:48632',
-			'companionRemote.pairing.connecting' => 'Подключение...',
-			'companionRemote.pairing.searchingForDevices' => 'Поиск устройств...',
-			'companionRemote.pairing.noDevicesFound' => 'Устройства в вашей сети не найдены',
-			'companionRemote.pairing.noDevicesHint' => 'Откройте Plezy на компьютере и подключите оба устройства к одной сети Wi-Fi',
-			'companionRemote.pairing.availableDevices' => 'Доступные устройства',
-			'companionRemote.pairing.manualConnection' => 'Ручное подключение',
-			'companionRemote.pairing.cryptoInitFailed' => 'Не удалось установить защищённое соединение. Сначала войдите в Plex.',
-			'companionRemote.pairing.validationHostRequired' => 'Введите адрес хоста',
-			'companionRemote.pairing.validationHostFormat' => 'Формат должен быть IP:порт (например, 192.168.1.100:48632)',
-			'companionRemote.pairing.connectionTimedOut' => 'Время подключения истекло. Используйте одну сеть на обоих устройствах.',
-			'companionRemote.pairing.sessionNotFound' => 'Устройство не найдено. Убедитесь, что Plezy запущен на хосте.',
-			'companionRemote.pairing.authFailed' => 'Аутентификация не удалась. На обоих устройствах нужен один аккаунт Plex.',
-			'companionRemote.pairing.failedToConnect' => ({required Object error}) => 'Не удалось подключиться: ${error}',
-			'companionRemote.remote.disconnectConfirm' => 'Отключиться от удалённой сессии?',
-			'companionRemote.remote.reconnecting' => 'Переподключение...',
-			'companionRemote.remote.attemptOf' => ({required Object current}) => 'Попытка ${current} из 5',
-			'companionRemote.remote.retryNow' => 'Повторить сейчас',
-			'companionRemote.remote.tabRemote' => 'Пульт',
-			'companionRemote.remote.tabPlay' => 'Воспроизведение',
-			'companionRemote.remote.tabMore' => 'Ещё',
-			'companionRemote.remote.menu' => 'Меню',
-			'companionRemote.remote.tabNavigation' => 'Навигация',
-			'companionRemote.remote.tabDiscover' => 'Обзор',
-			'companionRemote.remote.tabLibraries' => 'Библиотеки',
-			'companionRemote.remote.tabSearch' => 'Поиск',
-			'companionRemote.remote.tabDownloads' => 'Загрузки',
-			'companionRemote.remote.tabSettings' => 'Настройки',
-			'companionRemote.remote.previous' => 'Предыдущий',
-			'companionRemote.remote.playPause' => 'Воспроизведение/Пауза',
-			'companionRemote.remote.next' => 'Следующий',
-			'companionRemote.remote.seekBack' => 'Назад',
-			'companionRemote.remote.stop' => 'Стоп',
-			'companionRemote.remote.seekForward' => 'Вперёд',
-			'companionRemote.remote.volume' => 'Громкость',
-			'companionRemote.remote.volumeDown' => 'Тише',
-			'companionRemote.remote.volumeUp' => 'Громче',
-			'companionRemote.remote.fullscreen' => 'Полноэкранный',
-			'companionRemote.remote.subtitles' => 'Субтитры',
-			'companionRemote.remote.audio' => 'Аудио',
-			'companionRemote.remote.searchHint' => 'Поиск на десктопе...',
-			'companionRemote.errors.noNetworkInterface' => 'Сетевой интерфейс не найден',
-			'companionRemote.errors.authenticationFailed' => 'Ошибка аутентификации',
-			'companionRemote.errors.serverStartFailed' => ({required Object error}) => 'Не удалось запустить удалённый сервер: ${error}',
-			'companionRemote.errors.commandFailed' => ({required Object error}) => 'Не удалось отправить удалённую команду: ${error}',
-			'companionRemote.errors.joinTimedOut' => 'Время подключения к сеансу истекло',
-			'companionRemote.errors.failedToConnectAnyAddress' => 'Не удалось подключиться ни к одному адресу',
-			'companionRemote.errors.connectionLostAfterAttempts' => ({required Object attempts}) => 'Соединение потеряно после ${attempts} попыток',
-			'companionRemote.errors.connectionLost' => 'Соединение потеряно',
-			'companionRemote.closedBeforeAuth' => 'Соединение было закрыто до аутентификации',
-			'videoSettings.playbackSpeed' => 'Скорость воспроизведения',
-			'videoSettings.normalSpeed' => 'Обычная',
-			'videoSettings.sleepTimerActive' => ({required Object duration}) => 'Активен (${duration})',
-			'videoSettings.zoom' => 'Масштаб',
-			'videoSettings.sleepTimer' => 'Таймер сна',
-			'videoSettings.audioSync' => 'Синхронизация аудио',
-			'videoSettings.subtitleSync' => 'Синхронизация субтитров',
+			'companionRemote.pairing.connecting' => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ...',
+			'companionRemote.pairing.searchingForDevices' => 'ÐŸÐ¾Ð¸ÑÐº ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²...',
+			'companionRemote.pairing.noDevicesFound' => 'Ð£ÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð° Ð² Ð²Ð°ÑˆÐµÐ¹ ÑÐµÑ‚Ð¸ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ñ‹',
+			'companionRemote.pairing.noDevicesHint' => 'ÐžÑ‚ÐºÑ€Ð¾Ð¹Ñ‚Ðµ Frenzy Ð½Ð° ÐºÐ¾Ð¼Ð¿ÑŒÑŽÑ‚ÐµÑ€Ðµ Ð¸ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ Ð¾Ð±Ð° ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð° Ðº Ð¾Ð´Ð½Ð¾Ð¹ ÑÐµÑ‚Ð¸ Wi-Fi',
+			'companionRemote.pairing.availableDevices' => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹Ðµ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°',
+			'companionRemote.pairing.manualConnection' => 'Ð ÑƒÑ‡Ð½Ð¾Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ',
+			'companionRemote.pairing.cryptoInitFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑƒÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð·Ð°Ñ‰Ð¸Ñ‰Ñ‘Ð½Ð½Ð¾Ðµ ÑÐ¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ðµ. Ð¡Ð½Ð°Ñ‡Ð°Ð»Ð° Ð²Ð¾Ð¹Ð´Ð¸Ñ‚Ðµ Ð² Plex.',
+			'companionRemote.pairing.validationHostRequired' => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð°Ð´Ñ€ÐµÑ Ñ…Ð¾ÑÑ‚Ð°',
+			'companionRemote.pairing.validationHostFormat' => 'Ð¤Ð¾Ñ€Ð¼Ð°Ñ‚ Ð´Ð¾Ð»Ð¶ÐµÐ½ Ð±Ñ‹Ñ‚ÑŒ IP:Ð¿Ð¾Ñ€Ñ‚ (Ð½Ð°Ð¿Ñ€Ð¸Ð¼ÐµÑ€, 192.168.1.100:48632)',
+			'companionRemote.pairing.connectionTimedOut' => 'Ð’Ñ€ÐµÐ¼Ñ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ Ð¸ÑÑ‚ÐµÐºÐ»Ð¾. Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐ¹Ñ‚Ðµ Ð¾Ð´Ð½Ñƒ ÑÐµÑ‚ÑŒ Ð½Ð° Ð¾Ð±Ð¾Ð¸Ñ… ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°Ñ….',
+			'companionRemote.pairing.sessionNotFound' => 'Ð£ÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð¾ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ð¾. Ð£Ð±ÐµÐ´Ð¸Ñ‚ÐµÑÑŒ, Ñ‡Ñ‚Ð¾ Frenzy Ð·Ð°Ð¿ÑƒÑ‰ÐµÐ½ Ð½Ð° Ñ…Ð¾ÑÑ‚Ðµ.',
+			'companionRemote.pairing.authFailed' => 'ÐÑƒÑ‚ÐµÐ½Ñ‚Ð¸Ñ„Ð¸ÐºÐ°Ñ†Ð¸Ñ Ð½Ðµ ÑƒÐ´Ð°Ð»Ð°ÑÑŒ. ÐÐ° Ð¾Ð±Ð¾Ð¸Ñ… ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð°Ñ… Ð½ÑƒÐ¶ÐµÐ½ Ð¾Ð´Ð¸Ð½ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚ Plex.',
+			'companionRemote.pairing.failedToConnect' => ({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒÑÑ: ${error}',
+			'companionRemote.remote.disconnectConfirm' => 'ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒÑÑ Ð¾Ñ‚ ÑƒÐ´Ð°Ð»Ñ‘Ð½Ð½Ð¾Ð¹ ÑÐµÑÑÐ¸Ð¸?',
+			'companionRemote.remote.reconnecting' => 'ÐŸÐµÑ€ÐµÐ¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ...',
+			'companionRemote.remote.attemptOf' => ({required Object current}) => 'ÐŸÐ¾Ð¿Ñ‹Ñ‚ÐºÐ° ${current} Ð¸Ð· 5',
+			'companionRemote.remote.retryNow' => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚ÑŒ ÑÐµÐ¹Ñ‡Ð°Ñ',
+			'companionRemote.remote.tabRemote' => 'ÐŸÑƒÐ»ÑŒÑ‚',
+			'companionRemote.remote.tabPlay' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ',
+			'companionRemote.remote.tabMore' => 'Ð•Ñ‰Ñ‘',
+			'companionRemote.remote.menu' => 'ÐœÐµÐ½ÑŽ',
+			'companionRemote.remote.tabNavigation' => 'ÐÐ°Ð²Ð¸Ð³Ð°Ñ†Ð¸Ñ',
+			'companionRemote.remote.tabDiscover' => 'ÐžÐ±Ð·Ð¾Ñ€',
+			'companionRemote.remote.tabLibraries' => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸',
+			'companionRemote.remote.tabSearch' => 'ÐŸÐ¾Ð¸ÑÐº',
+			'companionRemote.remote.tabDownloads' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸',
+			'companionRemote.remote.tabSettings' => 'ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸',
+			'companionRemote.remote.previous' => 'ÐŸÑ€ÐµÐ´Ñ‹Ð´ÑƒÑ‰Ð¸Ð¹',
+			'companionRemote.remote.playPause' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ðµ/ÐŸÐ°ÑƒÐ·Ð°',
+			'companionRemote.remote.next' => 'Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð¸Ð¹',
+			'companionRemote.remote.seekBack' => 'ÐÐ°Ð·Ð°Ð´',
+			'companionRemote.remote.stop' => 'Ð¡Ñ‚Ð¾Ð¿',
+			'companionRemote.remote.seekForward' => 'Ð’Ð¿ÐµÑ€Ñ‘Ð´',
+			'companionRemote.remote.volume' => 'Ð“Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚ÑŒ',
+			'companionRemote.remote.volumeDown' => 'Ð¢Ð¸ÑˆÐµ',
+			'companionRemote.remote.volumeUp' => 'Ð“Ñ€Ð¾Ð¼Ñ‡Ðµ',
+			'companionRemote.remote.fullscreen' => 'ÐŸÐ¾Ð»Ð½Ð¾ÑÐºÑ€Ð°Ð½Ð½Ñ‹Ð¹',
+			'companionRemote.remote.subtitles' => 'Ð¡ÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ñ‹',
+			'companionRemote.remote.audio' => 'ÐÑƒÐ´Ð¸Ð¾',
+			'companionRemote.remote.searchHint' => 'ÐŸÐ¾Ð¸ÑÐº Ð½Ð° Ð´ÐµÑÐºÑ‚Ð¾Ð¿Ðµ...',
+			'companionRemote.errors.noNetworkInterface' => 'Ð¡ÐµÑ‚ÐµÐ²Ð¾Ð¹ Ð¸Ð½Ñ‚ÐµÑ€Ñ„ÐµÐ¹Ñ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½',
+			'companionRemote.errors.authenticationFailed' => 'ÐžÑˆÐ¸Ð±ÐºÐ° Ð°ÑƒÑ‚ÐµÐ½Ñ‚Ð¸Ñ„Ð¸ÐºÐ°Ñ†Ð¸Ð¸',
+			'companionRemote.errors.serverStartFailed' => ({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ ÑƒÐ´Ð°Ð»Ñ‘Ð½Ð½Ñ‹Ð¹ ÑÐµÑ€Ð²ÐµÑ€: ${error}',
+			'companionRemote.errors.commandFailed' => ({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‚Ð¿Ñ€Ð°Ð²Ð¸Ñ‚ÑŒ ÑƒÐ´Ð°Ð»Ñ‘Ð½Ð½ÑƒÑŽ ÐºÐ¾Ð¼Ð°Ð½Ð´Ñƒ: ${error}',
+			'companionRemote.errors.joinTimedOut' => 'Ð’Ñ€ÐµÐ¼Ñ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ñ Ðº ÑÐµÐ°Ð½ÑÑƒ Ð¸ÑÑ‚ÐµÐºÐ»Ð¾',
+			'companionRemote.errors.failedToConnectAnyAddress' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒÑÑ Ð½Ð¸ Ðº Ð¾Ð´Ð½Ð¾Ð¼Ñƒ Ð°Ð´Ñ€ÐµÑÑƒ',
+			'companionRemote.errors.connectionLostAfterAttempts' => ({required Object attempts}) => 'Ð¡Ð¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ðµ Ð¿Ð¾Ñ‚ÐµÑ€ÑÐ½Ð¾ Ð¿Ð¾ÑÐ»Ðµ ${attempts} Ð¿Ð¾Ð¿Ñ‹Ñ‚Ð¾Ðº',
+			'companionRemote.errors.connectionLost' => 'Ð¡Ð¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ðµ Ð¿Ð¾Ñ‚ÐµÑ€ÑÐ½Ð¾',
+			'companionRemote.closedBeforeAuth' => 'Ð¡Ð¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ðµ Ð±Ñ‹Ð»Ð¾ Ð·Ð°ÐºÑ€Ñ‹Ñ‚Ð¾ Ð´Ð¾ Ð°ÑƒÑ‚ÐµÐ½Ñ‚Ð¸Ñ„Ð¸ÐºÐ°Ñ†Ð¸Ð¸',
+			'videoSettings.playbackSpeed' => 'Ð¡ÐºÐ¾Ñ€Ð¾ÑÑ‚ÑŒ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ',
+			'videoSettings.normalSpeed' => 'ÐžÐ±Ñ‹Ñ‡Ð½Ð°Ñ',
+			'videoSettings.sleepTimerActive' => ({required Object duration}) => 'ÐÐºÑ‚Ð¸Ð²ÐµÐ½ (${duration})',
+			'videoSettings.zoom' => 'ÐœÐ°ÑÑˆÑ‚Ð°Ð±',
+			'videoSettings.sleepTimer' => 'Ð¢Ð°Ð¹Ð¼ÐµÑ€ ÑÐ½Ð°',
+			'videoSettings.audioSync' => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ñ Ð°ÑƒÐ´Ð¸Ð¾',
+			'videoSettings.subtitleSync' => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ñ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²',
 			'videoSettings.hdr' => 'HDR',
-			'videoSettings.hdrUnsupported' => 'HDR здесь недоступен: этот композитор рабочего стола или видеовыход не поддерживает его передачу.',
-			'videoSettings.hdrToneMapping' => 'Тональное отображение HDR',
-			'videoSettings.hdrToneMappingCompositor' => 'Композитор',
-			'videoSettings.hdrToneMappingCompositorDescription' => 'Передавать метаданные HDR источника без изменений, чтобы тональное отображение выполнял композитор рабочего стола.',
-			'videoSettings.hdrToneMappingPlayer' => 'Проигрыватель',
-			'videoSettings.hdrToneMappingPlayerDescription' => 'Выполнять тональное отображение в проигрывателе с учётом пиковой яркости дисплея, а затем передавать результат композитору.',
-			'videoSettings.hdrToneMappingFailed' => 'Не удалось изменить тональное отображение HDR — предыдущий режим по-прежнему активен.',
-			'videoSettings.audioOutput' => 'Аудиовыход',
-			'videoSettings.performanceOverlay' => 'Оверлей производительности',
+			'videoSettings.hdrUnsupported' => 'HDR Ð·Ð´ÐµÑÑŒ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿ÐµÐ½: ÑÑ‚Ð¾Ñ‚ ÐºÐ¾Ð¼Ð¿Ð¾Ð·Ð¸Ñ‚Ð¾Ñ€ Ñ€Ð°Ð±Ð¾Ñ‡ÐµÐ³Ð¾ ÑÑ‚Ð¾Ð»Ð° Ð¸Ð»Ð¸ Ð²Ð¸Ð´ÐµÐ¾Ð²Ñ‹Ñ…Ð¾Ð´ Ð½Ðµ Ð¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÑ‚ ÐµÐ³Ð¾ Ð¿ÐµÑ€ÐµÐ´Ð°Ñ‡Ñƒ.',
+			'videoSettings.hdrToneMapping' => 'Ð¢Ð¾Ð½Ð°Ð»ÑŒÐ½Ð¾Ðµ Ð¾Ñ‚Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ HDR',
+			'videoSettings.hdrToneMappingCompositor' => 'ÐšÐ¾Ð¼Ð¿Ð¾Ð·Ð¸Ñ‚Ð¾Ñ€',
+			'videoSettings.hdrToneMappingCompositorDescription' => 'ÐŸÐµÑ€ÐµÐ´Ð°Ð²Ð°Ñ‚ÑŒ Ð¼ÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ðµ HDR Ð¸ÑÑ‚Ð¾Ñ‡Ð½Ð¸ÐºÐ° Ð±ÐµÐ· Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ð¹, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ñ‚Ð¾Ð½Ð°Ð»ÑŒÐ½Ð¾Ðµ Ð¾Ñ‚Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ Ð²Ñ‹Ð¿Ð¾Ð»Ð½ÑÐ» ÐºÐ¾Ð¼Ð¿Ð¾Ð·Ð¸Ñ‚Ð¾Ñ€ Ñ€Ð°Ð±Ð¾Ñ‡ÐµÐ³Ð¾ ÑÑ‚Ð¾Ð»Ð°.',
+			'videoSettings.hdrToneMappingPlayer' => 'ÐŸÑ€Ð¾Ð¸Ð³Ñ€Ñ‹Ð²Ð°Ñ‚ÐµÐ»ÑŒ',
+			'videoSettings.hdrToneMappingPlayerDescription' => 'Ð’Ñ‹Ð¿Ð¾Ð»Ð½ÑÑ‚ÑŒ Ñ‚Ð¾Ð½Ð°Ð»ÑŒÐ½Ð¾Ðµ Ð¾Ñ‚Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ Ð² Ð¿Ñ€Ð¾Ð¸Ð³Ñ€Ñ‹Ð²Ð°Ñ‚ÐµÐ»Ðµ Ñ ÑƒÑ‡Ñ‘Ñ‚Ð¾Ð¼ Ð¿Ð¸ÐºÐ¾Ð²Ð¾Ð¹ ÑÑ€ÐºÐ¾ÑÑ‚Ð¸ Ð´Ð¸ÑÐ¿Ð»ÐµÑ, Ð° Ð·Ð°Ñ‚ÐµÐ¼ Ð¿ÐµÑ€ÐµÐ´Ð°Ð²Ð°Ñ‚ÑŒ Ñ€ÐµÐ·ÑƒÐ»ÑŒÑ‚Ð°Ñ‚ ÐºÐ¾Ð¼Ð¿Ð¾Ð·Ð¸Ñ‚Ð¾Ñ€Ñƒ.',
+			'videoSettings.hdrToneMappingFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¸Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ñ‚Ð¾Ð½Ð°Ð»ÑŒÐ½Ð¾Ðµ Ð¾Ñ‚Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ HDR â€” Ð¿Ñ€ÐµÐ´Ñ‹Ð´ÑƒÑ‰Ð¸Ð¹ Ñ€ÐµÐ¶Ð¸Ð¼ Ð¿Ð¾-Ð¿Ñ€ÐµÐ¶Ð½ÐµÐ¼Ñƒ Ð°ÐºÑ‚Ð¸Ð²ÐµÐ½.',
+			'videoSettings.audioOutput' => 'ÐÑƒÐ´Ð¸Ð¾Ð²Ñ‹Ñ…Ð¾Ð´',
+			'videoSettings.performanceOverlay' => 'ÐžÐ²ÐµÑ€Ð»ÐµÐ¹ Ð¿Ñ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚Ð¸',
 			'videoSettings.audioOutputDolbyAtmos' => 'Dolby Atmos',
 			'videoSettings.audioOutputDolbyAudio' => 'Dolby Audio',
-			'videoSettings.audioOutputSurround' => 'Объёмный звук',
-			'videoSettings.audioOutputSpatial' => 'Пространственное аудио',
-			'videoSettings.audioOutputStereo' => 'Стерео',
-			'videoSettings.audioNormalization' => 'Нормализация громкости',
-			'videoSettings.audioNormalizationDisablesPassthrough' => 'Декодирует аудио в PCM; сквозной вывод отключён, пока эта опция включена',
-			'performanceOverlay.color' => 'Цвет',
-			'performanceOverlay.performance' => 'Производительность',
-			'performanceOverlay.buffer' => 'Буфер',
-			'performanceOverlay.app' => 'Приложение',
-			'performanceOverlay.decoder' => 'Декодер',
-			'performanceOverlay.rawDecoder' => 'Raw-декодер',
-			'performanceOverlay.tunneling' => 'Туннелирование',
-			'performanceOverlay.passthrough' => 'Сквозной вывод',
-			'performanceOverlay.aspect' => 'Соотношение',
-			'performanceOverlay.rotation' => 'Поворот',
-			'performanceOverlay.dvSource' => 'Источник DV',
-			'performanceOverlay.dvPath' => 'Путь DV',
-			'performanceOverlay.dvRouteDecoder' => 'Декодер Dolby Vision',
-			'performanceOverlay.dvRouteDecoderP81' => 'Декодер Dolby Vision (P7→8.1)',
-			'performanceOverlay.dvRouteBaseLayer' => 'Базовый слой',
-			'performanceOverlay.dvRouteBaseLayerHdr10' => 'Базовый слой HDR10',
-			'performanceOverlay.dvRouteBaseLayerHlg' => 'Базовый слой HLG',
-			'performanceOverlay.dvRouteBaseLayerSdr' => 'Базовый слой SDR',
-			'performanceOverlay.dvRouteReshaped' => 'Решейпинг по RPU (gpu-next)',
-			'performanceOverlay.p7Conversion' => 'Конв. P7',
-			'performanceOverlay.sampleRate' => 'Частота дискр.',
-			'performanceOverlay.pixelFormat' => 'Формат пикселей',
-			'performanceOverlay.hwFormat' => 'Формат HW',
-			'performanceOverlay.matrix' => 'Матрица',
-			'performanceOverlay.primaries' => 'Основные цвета',
-			'performanceOverlay.transfer' => 'Передача',
-			'performanceOverlay.renderFps' => 'FPS рендера',
-			'performanceOverlay.displayFps' => 'FPS дисплея',
-			'performanceOverlay.avSync' => 'A/V синхр.',
-			'performanceOverlay.dropped' => 'Пропущено',
+			'videoSettings.audioOutputSurround' => 'ÐžÐ±ÑŠÑ‘Ð¼Ð½Ñ‹Ð¹ Ð·Ð²ÑƒÐº',
+			'videoSettings.audioOutputSpatial' => 'ÐŸÑ€Ð¾ÑÑ‚Ñ€Ð°Ð½ÑÑ‚Ð²ÐµÐ½Ð½Ð¾Ðµ Ð°ÑƒÐ´Ð¸Ð¾',
+			'videoSettings.audioOutputStereo' => 'Ð¡Ñ‚ÐµÑ€ÐµÐ¾',
+			'videoSettings.audioNormalization' => 'ÐÐ¾Ñ€Ð¼Ð°Ð»Ð¸Ð·Ð°Ñ†Ð¸Ñ Ð³Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚Ð¸',
+			'videoSettings.audioNormalizationDisablesPassthrough' => 'Ð”ÐµÐºÐ¾Ð´Ð¸Ñ€ÑƒÐµÑ‚ Ð°ÑƒÐ´Ð¸Ð¾ Ð² PCM; ÑÐºÐ²Ð¾Ð·Ð½Ð¾Ð¹ Ð²Ñ‹Ð²Ð¾Ð´ Ð¾Ñ‚ÐºÐ»ÑŽÑ‡Ñ‘Ð½, Ð¿Ð¾ÐºÐ° ÑÑ‚Ð° Ð¾Ð¿Ñ†Ð¸Ñ Ð²ÐºÐ»ÑŽÑ‡ÐµÐ½Ð°',
+			'performanceOverlay.color' => 'Ð¦Ð²ÐµÑ‚',
+			'performanceOverlay.performance' => 'ÐŸÑ€Ð¾Ð¸Ð·Ð²Ð¾Ð´Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾ÑÑ‚ÑŒ',
+			'performanceOverlay.buffer' => 'Ð‘ÑƒÑ„ÐµÑ€',
+			'performanceOverlay.app' => 'ÐŸÑ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ðµ',
+			'performanceOverlay.decoder' => 'Ð”ÐµÐºÐ¾Ð´ÐµÑ€',
+			'performanceOverlay.rawDecoder' => 'Raw-Ð´ÐµÐºÐ¾Ð´ÐµÑ€',
+			'performanceOverlay.tunneling' => 'Ð¢ÑƒÐ½Ð½ÐµÐ»Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ',
+			'performanceOverlay.passthrough' => 'Ð¡ÐºÐ²Ð¾Ð·Ð½Ð¾Ð¹ Ð²Ñ‹Ð²Ð¾Ð´',
+			'performanceOverlay.aspect' => 'Ð¡Ð¾Ð¾Ñ‚Ð½Ð¾ÑˆÐµÐ½Ð¸Ðµ',
+			'performanceOverlay.rotation' => 'ÐŸÐ¾Ð²Ð¾Ñ€Ð¾Ñ‚',
+			'performanceOverlay.dvSource' => 'Ð˜ÑÑ‚Ð¾Ñ‡Ð½Ð¸Ðº DV',
+			'performanceOverlay.dvPath' => 'ÐŸÑƒÑ‚ÑŒ DV',
+			'performanceOverlay.dvRouteDecoder' => 'Ð”ÐµÐºÐ¾Ð´ÐµÑ€ Dolby Vision',
+			'performanceOverlay.dvRouteDecoderP81' => 'Ð”ÐµÐºÐ¾Ð´ÐµÑ€ Dolby Vision (P7â†’8.1)',
+			'performanceOverlay.dvRouteBaseLayer' => 'Ð‘Ð°Ð·Ð¾Ð²Ñ‹Ð¹ ÑÐ»Ð¾Ð¹',
+			'performanceOverlay.dvRouteBaseLayerHdr10' => 'Ð‘Ð°Ð·Ð¾Ð²Ñ‹Ð¹ ÑÐ»Ð¾Ð¹ HDR10',
+			'performanceOverlay.dvRouteBaseLayerHlg' => 'Ð‘Ð°Ð·Ð¾Ð²Ñ‹Ð¹ ÑÐ»Ð¾Ð¹ HLG',
+			'performanceOverlay.dvRouteBaseLayerSdr' => 'Ð‘Ð°Ð·Ð¾Ð²Ñ‹Ð¹ ÑÐ»Ð¾Ð¹ SDR',
+			'performanceOverlay.dvRouteReshaped' => 'Ð ÐµÑˆÐµÐ¹Ð¿Ð¸Ð½Ð³ Ð¿Ð¾ RPU (gpu-next)',
+			'performanceOverlay.p7Conversion' => 'ÐšÐ¾Ð½Ð². P7',
+			'performanceOverlay.sampleRate' => 'Ð§Ð°ÑÑ‚Ð¾Ñ‚Ð° Ð´Ð¸ÑÐºÑ€.',
+			'performanceOverlay.pixelFormat' => 'Ð¤Ð¾Ñ€Ð¼Ð°Ñ‚ Ð¿Ð¸ÐºÑÐµÐ»ÐµÐ¹',
+			'performanceOverlay.hwFormat' => 'Ð¤Ð¾Ñ€Ð¼Ð°Ñ‚ HW',
+			'performanceOverlay.matrix' => 'ÐœÐ°Ñ‚Ñ€Ð¸Ñ†Ð°',
+			'performanceOverlay.primaries' => 'ÐžÑÐ½Ð¾Ð²Ð½Ñ‹Ðµ Ñ†Ð²ÐµÑ‚Ð°',
+			'performanceOverlay.transfer' => 'ÐŸÐµÑ€ÐµÐ´Ð°Ñ‡Ð°',
+			'performanceOverlay.renderFps' => 'FPS Ñ€ÐµÐ½Ð´ÐµÑ€Ð°',
+			'performanceOverlay.displayFps' => 'FPS Ð´Ð¸ÑÐ¿Ð»ÐµÑ',
+			'performanceOverlay.avSync' => 'A/V ÑÐ¸Ð½Ñ…Ñ€.',
+			'performanceOverlay.dropped' => 'ÐŸÑ€Ð¾Ð¿ÑƒÑ‰ÐµÐ½Ð¾',
 			'performanceOverlay.dvRpus' => 'DV RPU',
-			'performanceOverlay.dvRpuAverage' => 'Сред. DV RPU',
-			'performanceOverlay.dvSampleAverage' => 'Сред. сэмпл DV',
-			'performanceOverlay.maxLuma' => 'Макс. яркость',
-			'performanceOverlay.minLuma' => 'Мин. яркость',
+			'performanceOverlay.dvRpuAverage' => 'Ð¡Ñ€ÐµÐ´. DV RPU',
+			'performanceOverlay.dvSampleAverage' => 'Ð¡Ñ€ÐµÐ´. ÑÑÐ¼Ð¿Ð» DV',
+			'performanceOverlay.maxLuma' => 'ÐœÐ°ÐºÑ. ÑÑ€ÐºÐ¾ÑÑ‚ÑŒ',
+			'performanceOverlay.minLuma' => 'ÐœÐ¸Ð½. ÑÑ€ÐºÐ¾ÑÑ‚ÑŒ',
 			'performanceOverlay.maxCll' => 'MaxCLL',
 			'performanceOverlay.maxFall' => 'MaxFALL',
-			'performanceOverlay.cacheUsed' => 'Кэш использован',
-			'performanceOverlay.cacheLimit' => 'Лимит кэша',
-			'performanceOverlay.speed' => 'Скорость',
-			'performanceOverlay.player' => 'Плеер',
-			'performanceOverlay.memory' => 'Память',
-			'performanceOverlay.uiFps' => 'FPS интерфейса',
+			'performanceOverlay.cacheUsed' => 'ÐšÑÑˆ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ð½',
+			'performanceOverlay.cacheLimit' => 'Ð›Ð¸Ð¼Ð¸Ñ‚ ÐºÑÑˆÐ°',
+			'performanceOverlay.speed' => 'Ð¡ÐºÐ¾Ñ€Ð¾ÑÑ‚ÑŒ',
+			'performanceOverlay.player' => 'ÐŸÐ»ÐµÐµÑ€',
+			'performanceOverlay.memory' => 'ÐŸÐ°Ð¼ÑÑ‚ÑŒ',
+			'performanceOverlay.uiFps' => 'FPS Ð¸Ð½Ñ‚ÐµÑ€Ñ„ÐµÐ¹ÑÐ°',
 			'performanceOverlay.fps' => 'FPS',
-			'performanceOverlay.decoderAndroidHw' => 'Android, аппаратный',
-			'performanceOverlay.decoderNvidiaHw' => 'NVIDIA, аппаратный',
-			'performanceOverlay.decoderQualcommHw' => 'Qualcomm, аппаратный',
-			'performanceOverlay.decoderMediatekHw' => 'MediaTek, аппаратный',
-			'performanceOverlay.decoderExynosHw' => 'Exynos, аппаратный',
-			'performanceOverlay.decoderSoftware' => 'Программный',
+			'performanceOverlay.decoderAndroidHw' => 'Android, Ð°Ð¿Ð¿Ð°Ñ€Ð°Ñ‚Ð½Ñ‹Ð¹',
+			'performanceOverlay.decoderNvidiaHw' => 'NVIDIA, Ð°Ð¿Ð¿Ð°Ñ€Ð°Ñ‚Ð½Ñ‹Ð¹',
+			'performanceOverlay.decoderQualcommHw' => 'Qualcomm, Ð°Ð¿Ð¿Ð°Ñ€Ð°Ñ‚Ð½Ñ‹Ð¹',
+			'performanceOverlay.decoderMediatekHw' => 'MediaTek, Ð°Ð¿Ð¿Ð°Ñ€Ð°Ñ‚Ð½Ñ‹Ð¹',
+			'performanceOverlay.decoderExynosHw' => 'Exynos, Ð°Ð¿Ð¿Ð°Ñ€Ð°Ñ‚Ð½Ñ‹Ð¹',
+			'performanceOverlay.decoderSoftware' => 'ÐŸÑ€Ð¾Ð³Ñ€Ð°Ð¼Ð¼Ð½Ñ‹Ð¹',
 			_ => null,
 		} ?? switch (path) {
-			'performanceOverlay.decoderHardware' => 'Аппаратный',
-			'performanceOverlay.tunnelingActive' => 'Активно',
-			'performanceOverlay.dvRpuFailed' => ({required Object converted, required Object failures}) => '${converted} (ошибок: ${failures})',
-			'externalPlayer.title' => 'Внешний плеер',
-			'externalPlayer.useExternalPlayer' => 'Использовать внешний плеер',
-			'externalPlayer.useExternalPlayerDescription' => 'Открывать видео в другом приложении',
-			'externalPlayer.selectPlayer' => 'Выбрать плеер',
-			'externalPlayer.customPlayers' => 'Свои плееры',
-			'externalPlayer.systemDefault' => 'Системный по умолчанию',
-			'externalPlayer.addCustomPlayer' => 'Добавить свой плеер',
-			'externalPlayer.playerName' => 'Название плеера',
-			'externalPlayer.playerNameHint' => 'Мой плеер',
-			'externalPlayer.playerCommand' => 'Команда',
-			'externalPlayer.playerPackage' => 'Имя пакета',
-			'externalPlayer.playerUrlScheme' => 'URL-схема',
-			'externalPlayer.off' => 'Выкл.',
-			'externalPlayer.launchFailed' => 'Не удалось открыть внешний плеер',
-			'externalPlayer.appNotInstalled' => ({required Object name}) => '${name} не установлен',
-			'externalPlayer.playInExternalPlayer' => 'Воспроизвести во внешнем плеере',
-			'metadataEdit.editMetadata' => 'Редактировать...',
-			'metadataEdit.screenTitle' => 'Редактировать метаданные',
-			'metadataEdit.basicInfo' => 'Основная информация',
-			'metadataEdit.artwork' => 'Обложка',
-			'metadataEdit.advancedSettings' => 'Дополнительные настройки',
-			'metadataEdit.title' => 'Название',
-			'metadataEdit.sortTitle' => 'Название для сортировки',
-			'metadataEdit.originalTitle' => 'Оригинальное название',
-			'metadataEdit.releaseDate' => 'Дата выпуска',
-			'metadataEdit.contentRating' => 'Возрастной рейтинг',
-			'metadataEdit.studio' => 'Студия',
-			'metadataEdit.tagline' => 'Слоган',
-			'metadataEdit.summary' => 'Описание',
-			'metadataEdit.poster' => 'Постер',
-			'metadataEdit.background' => 'Фон',
-			'metadataEdit.logo' => 'Логотип',
-			'metadataEdit.squareArt' => 'Квадратное изображение',
-			'metadataEdit.selectPoster' => 'Выбрать постер',
-			'metadataEdit.selectBackground' => 'Выбрать фон',
-			'metadataEdit.selectLogo' => 'Выбрать логотип',
-			'metadataEdit.selectSquareArt' => 'Выбрать квадратное изображение',
-			'metadataEdit.fromUrl' => 'По URL',
-			'metadataEdit.uploadFile' => 'Загрузить файл',
-			'metadataEdit.enterImageUrl' => 'Введите URL изображения',
-			'metadataEdit.imageUrl' => 'URL изображения',
-			'metadataEdit.metadataUpdated' => 'Метаданные обновлены',
-			'metadataEdit.metadataUpdateFailed' => 'Не удалось обновить метаданные',
-			'metadataEdit.artworkUpdated' => 'Обложка обновлена',
-			'metadataEdit.artworkUpdateFailed' => 'Не удалось обновить обложку',
-			'metadataEdit.noArtworkAvailable' => 'Обложки недоступны',
-			'metadataEdit.artworkOption' => ({required Object index}) => 'Вариант обложки ${index}',
-			'metadataEdit.selectedArtworkOption' => ({required Object index}) => 'Вариант обложки ${index}, выбран',
-			'metadataEdit.notSet' => 'Не задано',
-			'metadataEdit.libraryDefault' => 'По умолчанию библиотеки',
-			'metadataEdit.accountDefault' => 'По умолчанию аккаунта',
-			'metadataEdit.seriesDefault' => 'По умолчанию сериала',
-			'metadataEdit.episodeSorting' => 'Сортировка эпизодов',
-			'metadataEdit.oldestFirst' => 'Сначала старые',
-			'metadataEdit.newestFirst' => 'Сначала новые',
-			'metadataEdit.keep' => 'Сохранять',
-			'metadataEdit.allEpisodes' => 'Все эпизоды',
-			'metadataEdit.latestEpisodes' => ({required Object count}) => '${count} последних эпизодов',
-			'metadataEdit.latestEpisode' => 'Последний эпизод',
-			'metadataEdit.episodesAddedPastDays' => ({required Object count}) => 'Эпизоды, добавленные за последние ${count} дней',
-			'metadataEdit.deleteAfterPlaying' => 'Удалять эпизоды после просмотра',
-			'metadataEdit.never' => 'Никогда',
-			'metadataEdit.afterADay' => 'Через день',
-			'metadataEdit.afterAWeek' => 'Через неделю',
-			'metadataEdit.afterAMonth' => 'Через месяц',
-			'metadataEdit.onNextRefresh' => 'При следующем обновлении',
-			'metadataEdit.seasons' => 'Сезоны',
-			'metadataEdit.show' => 'Показать',
-			'metadataEdit.hide' => 'Скрыть',
-			'metadataEdit.episodeOrdering' => 'Порядок эпизодов',
-			'metadataEdit.tmdbAiring' => 'The Movie Database (по дате выхода)',
-			'metadataEdit.tvdbAiring' => 'TheTVDB (по дате выхода)',
-			'metadataEdit.tvdbAbsolute' => 'TheTVDB (абсолютный порядок)',
-			'metadataEdit.metadataLanguage' => 'Язык метаданных',
-			'metadataEdit.useOriginalTitle' => 'Использовать оригинальное название',
-			'metadataEdit.preferredAudioLanguage' => 'Предпочитаемый язык аудио',
-			'metadataEdit.preferredSubtitleLanguage' => 'Предпочитаемый язык субтитров',
-			'metadataEdit.subtitleMode' => 'Автовыбор субтитров',
-			'metadataEdit.manuallySelected' => 'Выбор вручную',
-			'metadataEdit.shownWithForeignAudio' => 'Показывать при иноязычном аудио',
-			'metadataEdit.alwaysEnabled' => 'Всегда включены',
-			'metadataEdit.tags' => 'Теги',
-			'metadataEdit.addTag' => 'Добавить тег',
-			'metadataEdit.genre' => 'Жанр',
-			'metadataEdit.director' => 'Режиссёр',
-			'metadataEdit.writer' => 'Сценарист',
-			'metadataEdit.producer' => 'Продюсер',
-			'metadataEdit.country' => 'Страна',
-			'metadataEdit.collection' => 'Коллекция',
-			'metadataEdit.label' => 'Метка',
-			'metadataEdit.quickTag' => 'Быстрый тег...',
-			'matchScreen.match' => 'Сопоставить...',
-			'matchScreen.fixMatch' => 'Исправить сопоставление...',
-			'matchScreen.unmatch' => 'Сбросить сопоставление',
-			'matchScreen.unmatchConfirm' => 'Очистить это совпадение? Plex будет считать его несопоставленным до повторного сопоставления.',
-			'matchScreen.unmatchSuccess' => 'Сопоставление сброшено',
-			'matchScreen.unmatchFailed' => 'Не удалось сбросить сопоставление',
-			'matchScreen.matchApplied' => 'Сопоставление применено',
-			'matchScreen.matchFailed' => 'Не удалось применить сопоставление',
-			'matchScreen.titleHint' => 'Название',
-			'matchScreen.yearHint' => 'Год',
-			'matchScreen.search' => 'Поиск',
-			'matchScreen.noMatchesFound' => 'Совпадений не найдено',
-			'serverTasks.title' => 'Задачи сервера',
-			'serverTasks.failedToLoad' => 'Не удалось загрузить задачи',
-			'serverTasks.noTasks' => 'Нет выполняемых задач',
+			'performanceOverlay.decoderHardware' => 'ÐÐ¿Ð¿Ð°Ñ€Ð°Ñ‚Ð½Ñ‹Ð¹',
+			'performanceOverlay.tunnelingActive' => 'ÐÐºÑ‚Ð¸Ð²Ð½Ð¾',
+			'performanceOverlay.dvRpuFailed' => ({required Object converted, required Object failures}) => '${converted} (Ð¾ÑˆÐ¸Ð±Ð¾Ðº: ${failures})',
+			'externalPlayer.title' => 'Ð’Ð½ÐµÑˆÐ½Ð¸Ð¹ Ð¿Ð»ÐµÐµÑ€',
+			'externalPlayer.useExternalPlayer' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð²Ð½ÐµÑˆÐ½Ð¸Ð¹ Ð¿Ð»ÐµÐµÑ€',
+			'externalPlayer.useExternalPlayerDescription' => 'ÐžÑ‚ÐºÑ€Ñ‹Ð²Ð°Ñ‚ÑŒ Ð²Ð¸Ð´ÐµÐ¾ Ð² Ð´Ñ€ÑƒÐ³Ð¾Ð¼ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ð¸',
+			'externalPlayer.selectPlayer' => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ð¿Ð»ÐµÐµÑ€',
+			'externalPlayer.customPlayers' => 'Ð¡Ð²Ð¾Ð¸ Ð¿Ð»ÐµÐµÑ€Ñ‹',
+			'externalPlayer.systemDefault' => 'Ð¡Ð¸ÑÑ‚ÐµÐ¼Ð½Ñ‹Ð¹ Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ',
+			'externalPlayer.addCustomPlayer' => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ ÑÐ²Ð¾Ð¹ Ð¿Ð»ÐµÐµÑ€',
+			'externalPlayer.playerName' => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ Ð¿Ð»ÐµÐµÑ€Ð°',
+			'externalPlayer.playerNameHint' => 'ÐœÐ¾Ð¹ Ð¿Ð»ÐµÐµÑ€',
+			'externalPlayer.playerCommand' => 'ÐšÐ¾Ð¼Ð°Ð½Ð´Ð°',
+			'externalPlayer.playerPackage' => 'Ð˜Ð¼Ñ Ð¿Ð°ÐºÐµÑ‚Ð°',
+			'externalPlayer.playerUrlScheme' => 'URL-ÑÑ…ÐµÐ¼Ð°',
+			'externalPlayer.off' => 'Ð’Ñ‹ÐºÐ».',
+			'externalPlayer.launchFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚ÑŒ Ð²Ð½ÐµÑˆÐ½Ð¸Ð¹ Ð¿Ð»ÐµÐµÑ€',
+			'externalPlayer.appNotInstalled' => ({required Object name}) => '${name} Ð½Ðµ ÑƒÑÑ‚Ð°Ð½Ð¾Ð²Ð»ÐµÐ½',
+			'externalPlayer.playInExternalPlayer' => 'Ð’Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÑÑ‚Ð¸ Ð²Ð¾ Ð²Ð½ÐµÑˆÐ½ÐµÐ¼ Ð¿Ð»ÐµÐµÑ€Ðµ',
+			'metadataEdit.editMetadata' => 'Ð ÐµÐ´Ð°ÐºÑ‚Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ...',
+			'metadataEdit.screenTitle' => 'Ð ÐµÐ´Ð°ÐºÑ‚Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð¼ÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ðµ',
+			'metadataEdit.basicInfo' => 'ÐžÑÐ½Ð¾Ð²Ð½Ð°Ñ Ð¸Ð½Ñ„Ð¾Ñ€Ð¼Ð°Ñ†Ð¸Ñ',
+			'metadataEdit.artwork' => 'ÐžÐ±Ð»Ð¾Ð¶ÐºÐ°',
+			'metadataEdit.advancedSettings' => 'Ð”Ð¾Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ñ‹Ðµ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸',
+			'metadataEdit.title' => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ',
+			'metadataEdit.sortTitle' => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ Ð´Ð»Ñ ÑÐ¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²ÐºÐ¸',
+			'metadataEdit.originalTitle' => 'ÐžÑ€Ð¸Ð³Ð¸Ð½Ð°Ð»ÑŒÐ½Ð¾Ðµ Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ðµ',
+			'metadataEdit.releaseDate' => 'Ð”Ð°Ñ‚Ð° Ð²Ñ‹Ð¿ÑƒÑÐºÐ°',
+			'metadataEdit.contentRating' => 'Ð’Ð¾Ð·Ñ€Ð°ÑÑ‚Ð½Ð¾Ð¹ Ñ€ÐµÐ¹Ñ‚Ð¸Ð½Ð³',
+			'metadataEdit.studio' => 'Ð¡Ñ‚ÑƒÐ´Ð¸Ñ',
+			'metadataEdit.tagline' => 'Ð¡Ð»Ð¾Ð³Ð°Ð½',
+			'metadataEdit.summary' => 'ÐžÐ¿Ð¸ÑÐ°Ð½Ð¸Ðµ',
+			'metadataEdit.poster' => 'ÐŸÐ¾ÑÑ‚ÐµÑ€',
+			'metadataEdit.background' => 'Ð¤Ð¾Ð½',
+			'metadataEdit.logo' => 'Ð›Ð¾Ð³Ð¾Ñ‚Ð¸Ð¿',
+			'metadataEdit.squareArt' => 'ÐšÐ²Ð°Ð´Ñ€Ð°Ñ‚Ð½Ð¾Ðµ Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ',
+			'metadataEdit.selectPoster' => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ð¿Ð¾ÑÑ‚ÐµÑ€',
+			'metadataEdit.selectBackground' => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ñ„Ð¾Ð½',
+			'metadataEdit.selectLogo' => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ð»Ð¾Ð³Ð¾Ñ‚Ð¸Ð¿',
+			'metadataEdit.selectSquareArt' => 'Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ ÐºÐ²Ð°Ð´Ñ€Ð°Ñ‚Ð½Ð¾Ðµ Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ',
+			'metadataEdit.fromUrl' => 'ÐŸÐ¾ URL',
+			'metadataEdit.uploadFile' => 'Ð—Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ñ„Ð°Ð¹Ð»',
+			'metadataEdit.enterImageUrl' => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ URL Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ñ',
+			'metadataEdit.imageUrl' => 'URL Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ñ',
+			'metadataEdit.metadataUpdated' => 'ÐœÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ðµ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ñ‹',
+			'metadataEdit.metadataUpdateFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¼ÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ðµ',
+			'metadataEdit.artworkUpdated' => 'ÐžÐ±Ð»Ð¾Ð¶ÐºÐ° Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð°',
+			'metadataEdit.artworkUpdateFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ð±Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ Ð¾Ð±Ð»Ð¾Ð¶ÐºÑƒ',
+			'metadataEdit.noArtworkAvailable' => 'ÐžÐ±Ð»Ð¾Ð¶ÐºÐ¸ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹',
+			'metadataEdit.artworkOption' => ({required Object index}) => 'Ð’Ð°Ñ€Ð¸Ð°Ð½Ñ‚ Ð¾Ð±Ð»Ð¾Ð¶ÐºÐ¸ ${index}',
+			'metadataEdit.selectedArtworkOption' => ({required Object index}) => 'Ð’Ð°Ñ€Ð¸Ð°Ð½Ñ‚ Ð¾Ð±Ð»Ð¾Ð¶ÐºÐ¸ ${index}, Ð²Ñ‹Ð±Ñ€Ð°Ð½',
+			'metadataEdit.notSet' => 'ÐÐµ Ð·Ð°Ð´Ð°Ð½Ð¾',
+			'metadataEdit.libraryDefault' => 'ÐŸÐ¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸',
+			'metadataEdit.accountDefault' => 'ÐŸÐ¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚Ð°',
+			'metadataEdit.seriesDefault' => 'ÐŸÐ¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ ÑÐµÑ€Ð¸Ð°Ð»Ð°',
+			'metadataEdit.episodeSorting' => 'Ð¡Ð¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²ÐºÐ° ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²',
+			'metadataEdit.oldestFirst' => 'Ð¡Ð½Ð°Ñ‡Ð°Ð»Ð° ÑÑ‚Ð°Ñ€Ñ‹Ðµ',
+			'metadataEdit.newestFirst' => 'Ð¡Ð½Ð°Ñ‡Ð°Ð»Ð° Ð½Ð¾Ð²Ñ‹Ðµ',
+			'metadataEdit.keep' => 'Ð¡Ð¾Ñ…Ñ€Ð°Ð½ÑÑ‚ÑŒ',
+			'metadataEdit.allEpisodes' => 'Ð’ÑÐµ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹',
+			'metadataEdit.latestEpisodes' => ({required Object count}) => '${count} Ð¿Ð¾ÑÐ»ÐµÐ´Ð½Ð¸Ñ… ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²',
+			'metadataEdit.latestEpisode' => 'ÐŸÐ¾ÑÐ»ÐµÐ´Ð½Ð¸Ð¹ ÑÐ¿Ð¸Ð·Ð¾Ð´',
+			'metadataEdit.episodesAddedPastDays' => ({required Object count}) => 'Ð­Ð¿Ð¸Ð·Ð¾Ð´Ñ‹, Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð½Ñ‹Ðµ Ð·Ð° Ð¿Ð¾ÑÐ»ÐµÐ´Ð½Ð¸Ðµ ${count} Ð´Ð½ÐµÐ¹',
+			'metadataEdit.deleteAfterPlaying' => 'Ð£Ð´Ð°Ð»ÑÑ‚ÑŒ ÑÐ¿Ð¸Ð·Ð¾Ð´Ñ‹ Ð¿Ð¾ÑÐ»Ðµ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°',
+			'metadataEdit.never' => 'ÐÐ¸ÐºÐ¾Ð³Ð´Ð°',
+			'metadataEdit.afterADay' => 'Ð§ÐµÑ€ÐµÐ· Ð´ÐµÐ½ÑŒ',
+			'metadataEdit.afterAWeek' => 'Ð§ÐµÑ€ÐµÐ· Ð½ÐµÐ´ÐµÐ»ÑŽ',
+			'metadataEdit.afterAMonth' => 'Ð§ÐµÑ€ÐµÐ· Ð¼ÐµÑÑÑ†',
+			'metadataEdit.onNextRefresh' => 'ÐŸÑ€Ð¸ ÑÐ»ÐµÐ´ÑƒÑŽÑ‰ÐµÐ¼ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½Ð¸Ð¸',
+			'metadataEdit.seasons' => 'Ð¡ÐµÐ·Ð¾Ð½Ñ‹',
+			'metadataEdit.show' => 'ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ',
+			'metadataEdit.hide' => 'Ð¡ÐºÑ€Ñ‹Ñ‚ÑŒ',
+			'metadataEdit.episodeOrdering' => 'ÐŸÐ¾Ñ€ÑÐ´Ð¾Ðº ÑÐ¿Ð¸Ð·Ð¾Ð´Ð¾Ð²',
+			'metadataEdit.tmdbAiring' => 'The Movie Database (Ð¿Ð¾ Ð´Ð°Ñ‚Ðµ Ð²Ñ‹Ñ…Ð¾Ð´Ð°)',
+			'metadataEdit.tvdbAiring' => 'TheTVDB (Ð¿Ð¾ Ð´Ð°Ñ‚Ðµ Ð²Ñ‹Ñ…Ð¾Ð´Ð°)',
+			'metadataEdit.tvdbAbsolute' => 'TheTVDB (Ð°Ð±ÑÐ¾Ð»ÑŽÑ‚Ð½Ñ‹Ð¹ Ð¿Ð¾Ñ€ÑÐ´Ð¾Ðº)',
+			'metadataEdit.metadataLanguage' => 'Ð¯Ð·Ñ‹Ðº Ð¼ÐµÑ‚Ð°Ð´Ð°Ð½Ð½Ñ‹Ñ…',
+			'metadataEdit.useOriginalTitle' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð¾Ñ€Ð¸Ð³Ð¸Ð½Ð°Ð»ÑŒÐ½Ð¾Ðµ Ð½Ð°Ð·Ð²Ð°Ð½Ð¸Ðµ',
+			'metadataEdit.preferredAudioLanguage' => 'ÐŸÑ€ÐµÐ´Ð¿Ð¾Ñ‡Ð¸Ñ‚Ð°ÐµÐ¼Ñ‹Ð¹ ÑÐ·Ñ‹Ðº Ð°ÑƒÐ´Ð¸Ð¾',
+			'metadataEdit.preferredSubtitleLanguage' => 'ÐŸÑ€ÐµÐ´Ð¿Ð¾Ñ‡Ð¸Ñ‚Ð°ÐµÐ¼Ñ‹Ð¹ ÑÐ·Ñ‹Ðº ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²',
+			'metadataEdit.subtitleMode' => 'ÐÐ²Ñ‚Ð¾Ð²Ñ‹Ð±Ð¾Ñ€ ÑÑƒÐ±Ñ‚Ð¸Ñ‚Ñ€Ð¾Ð²',
+			'metadataEdit.manuallySelected' => 'Ð’Ñ‹Ð±Ð¾Ñ€ Ð²Ñ€ÑƒÑ‡Ð½ÑƒÑŽ',
+			'metadataEdit.shownWithForeignAudio' => 'ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ð¿Ñ€Ð¸ Ð¸Ð½Ð¾ÑÐ·Ñ‹Ñ‡Ð½Ð¾Ð¼ Ð°ÑƒÐ´Ð¸Ð¾',
+			'metadataEdit.alwaysEnabled' => 'Ð’ÑÐµÐ³Ð´Ð° Ð²ÐºÐ»ÑŽÑ‡ÐµÐ½Ñ‹',
+			'metadataEdit.tags' => 'Ð¢ÐµÐ³Ð¸',
+			'metadataEdit.addTag' => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ñ‚ÐµÐ³',
+			'metadataEdit.genre' => 'Ð–Ð°Ð½Ñ€',
+			'metadataEdit.director' => 'Ð ÐµÐ¶Ð¸ÑÑÑ‘Ñ€',
+			'metadataEdit.writer' => 'Ð¡Ñ†ÐµÐ½Ð°Ñ€Ð¸ÑÑ‚',
+			'metadataEdit.producer' => 'ÐŸÑ€Ð¾Ð´ÑŽÑÐµÑ€',
+			'metadataEdit.country' => 'Ð¡Ñ‚Ñ€Ð°Ð½Ð°',
+			'metadataEdit.collection' => 'ÐšÐ¾Ð»Ð»ÐµÐºÑ†Ð¸Ñ',
+			'metadataEdit.label' => 'ÐœÐµÑ‚ÐºÐ°',
+			'metadataEdit.quickTag' => 'Ð‘Ñ‹ÑÑ‚Ñ€Ñ‹Ð¹ Ñ‚ÐµÐ³...',
+			'matchScreen.match' => 'Ð¡Ð¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð¸Ñ‚ÑŒ...',
+			'matchScreen.fixMatch' => 'Ð˜ÑÐ¿Ñ€Ð°Ð²Ð¸Ñ‚ÑŒ ÑÐ¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ...',
+			'matchScreen.unmatch' => 'Ð¡Ð±Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ ÑÐ¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ',
+			'matchScreen.unmatchConfirm' => 'ÐžÑ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ ÑÑ‚Ð¾ ÑÐ¾Ð²Ð¿Ð°Ð´ÐµÐ½Ð¸Ðµ? Plex Ð±ÑƒÐ´ÐµÑ‚ ÑÑ‡Ð¸Ñ‚Ð°Ñ‚ÑŒ ÐµÐ³Ð¾ Ð½ÐµÑÐ¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð½Ñ‹Ð¼ Ð´Ð¾ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð½Ð¾Ð³Ð¾ ÑÐ¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð¸Ñ.',
+			'matchScreen.unmatchSuccess' => 'Ð¡Ð¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ ÑÐ±Ñ€Ð¾ÑˆÐµÐ½Ð¾',
+			'matchScreen.unmatchFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ±Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ ÑÐ¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ',
+			'matchScreen.matchApplied' => 'Ð¡Ð¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ Ð¿Ñ€Ð¸Ð¼ÐµÐ½ÐµÐ½Ð¾',
+			'matchScreen.matchFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ñ€Ð¸Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ ÑÐ¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ',
+			'matchScreen.titleHint' => 'ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ',
+			'matchScreen.yearHint' => 'Ð“Ð¾Ð´',
+			'matchScreen.search' => 'ÐŸÐ¾Ð¸ÑÐº',
+			'matchScreen.noMatchesFound' => 'Ð¡Ð¾Ð²Ð¿Ð°Ð´ÐµÐ½Ð¸Ð¹ Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ð¾',
+			'serverTasks.title' => 'Ð—Ð°Ð´Ð°Ñ‡Ð¸ ÑÐµÑ€Ð²ÐµÑ€Ð°',
+			'serverTasks.failedToLoad' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð·Ð°Ð´Ð°Ñ‡Ð¸',
+			'serverTasks.noTasks' => 'ÐÐµÑ‚ Ð²Ñ‹Ð¿Ð¾Ð»Ð½ÑÐµÐ¼Ñ‹Ñ… Ð·Ð°Ð´Ð°Ñ‡',
 			'trakt.title' => 'Trakt',
-			'trakt.connected' => 'Подключено',
-			'trakt.connectedAs' => ({required Object username}) => 'Подключено как @${username}',
-			'trakt.disconnectConfirm' => 'Отключить аккаунт Trakt?',
-			'trakt.disconnectConfirmBody' => 'Plezy перестанет отправлять события в Trakt. Можно подключить снова в любое время.',
-			'trakt.scrobble' => 'Скробблинг в реальном времени',
-			'trakt.scrobbleDescription' => 'Отправлять события воспроизведения, паузы и остановки в Trakt во время просмотра.',
-			'trakt.watchedSync' => 'Синхронизация статуса просмотра',
-			'trakt.watchedSyncDescription' => 'Когда вы отмечаете элементы как просмотренные в Plezy, они отмечаются и в Trakt.',
+			'trakt.connected' => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾',
+			'trakt.connectedAs' => ({required Object username}) => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾ ÐºÐ°Ðº @${username}',
+			'trakt.disconnectConfirm' => 'ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚ Trakt?',
+			'trakt.disconnectConfirmBody' => 'Frenzy Ð¿ÐµÑ€ÐµÑÑ‚Ð°Ð½ÐµÑ‚ Ð¾Ñ‚Ð¿Ñ€Ð°Ð²Ð»ÑÑ‚ÑŒ ÑÐ¾Ð±Ñ‹Ñ‚Ð¸Ñ Ð² Trakt. ÐœÐ¾Ð¶Ð½Ð¾ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ ÑÐ½Ð¾Ð²Ð° Ð² Ð»ÑŽÐ±Ð¾Ðµ Ð²Ñ€ÐµÐ¼Ñ.',
+			'trakt.scrobble' => 'Ð¡ÐºÑ€Ð¾Ð±Ð±Ð»Ð¸Ð½Ð³ Ð² Ñ€ÐµÐ°Ð»ÑŒÐ½Ð¾Ð¼ Ð²Ñ€ÐµÐ¼ÐµÐ½Ð¸',
+			'trakt.scrobbleDescription' => 'ÐžÑ‚Ð¿Ñ€Ð°Ð²Ð»ÑÑ‚ÑŒ ÑÐ¾Ð±Ñ‹Ñ‚Ð¸Ñ Ð²Ð¾ÑÐ¿Ñ€Ð¾Ð¸Ð·Ð²ÐµÐ´ÐµÐ½Ð¸Ñ, Ð¿Ð°ÑƒÐ·Ñ‹ Ð¸ Ð¾ÑÑ‚Ð°Ð½Ð¾Ð²ÐºÐ¸ Ð² Trakt Ð²Ð¾ Ð²Ñ€ÐµÐ¼Ñ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°.',
+			'trakt.watchedSync' => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ñ ÑÑ‚Ð°Ñ‚ÑƒÑÐ° Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð°',
+			'trakt.watchedSyncDescription' => 'ÐšÐ¾Ð³Ð´Ð° Ð²Ñ‹ Ð¾Ñ‚Ð¼ÐµÑ‡Ð°ÐµÑ‚Ðµ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ñ‹ ÐºÐ°Ðº Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÐ½Ð½Ñ‹Ðµ Ð² Frenzy, Ð¾Ð½Ð¸ Ð¾Ñ‚Ð¼ÐµÑ‡Ð°ÑŽÑ‚ÑÑ Ð¸ Ð² Trakt.',
 			'seerr.title' => 'Seerr',
-			'seerr.connectTitle' => 'Подключить Seerr',
-			'seerr.serverUrl' => 'URL сервера',
-			'seerr.serverUrlHelper' => 'Адрес вашего экземпляра Seerr',
-			'seerr.checkServer' => 'Продолжить',
-			'seerr.signInWithJellyfin' => 'Войти через Jellyfin',
-			'seerr.signInWithEmby' => 'Войти через Emby',
-			'seerr.signInWithLocal' => 'Использовать локальную учётную запись',
-			'seerr.email' => 'Эл. почта',
-			'seerr.noSignInMethods' => 'Этот экземпляр Seerr не предлагает способа входа, поддерживаемого Plezy.',
-			'seerr.instance' => 'Экземпляр',
-			'seerr.disconnectConfirm' => 'Отключить Seerr?',
-			'seerr.disconnectConfirmBody' => 'Plezy забудет этот экземпляр Seerr. Подключитесь снова в любое время.',
-			'seerr.request' => 'Запросить',
-			'seerr.request4k' => 'Запросить в 4K',
-			'seerr.seasons' => 'Сезоны',
-			'seerr.allSeasons' => 'Все сезоны',
-			'seerr.advancedOptions' => 'Дополнительно',
-			'seerr.destinationServer' => 'Целевой сервер',
-			'seerr.qualityProfile' => 'Профиль качества',
-			'seerr.rootFolder' => 'Корневая папка',
-			'seerr.languageProfile' => 'Языковой профиль',
-			'seerr.tags' => 'Теги',
-			'seerr.noTags' => 'Нет тегов',
-			'seerr.defaultOption' => ({required Object name}) => '${name} (по умолчанию)',
-			'seerr.animeNote' => 'Этот сериал — аниме.',
-			'seerr.requestSubmitted' => 'Запрос отправлен',
-			'seerr.requestFailed' => ({required Object error}) => 'Ошибка запроса: ${error}',
-			'seerr.requestsLoadFailed' => 'Не удалось загрузить параметры запроса',
-			'seerr.nothingToRequest' => 'Всё уже доступно или запрошено.',
-			'seerr.statusAvailable' => 'Доступно',
-			'seerr.statusPartiallyAvailable' => 'Частично доступно',
-			'seerr.statusRequested' => 'Запрошено',
-			'seerr.statusProcessing' => 'Обработка',
-			'seerr.statusBlocklisted' => 'В списке блокировки',
-			'seerr.couldNotReach' => ({required Object url, required Object error}) => 'Не удалось связаться с ${url}: ${error}',
-			'seerr.noInstanceAtUrl' => ({required Object url, required Object status}) => 'По адресу ${url} нет экземпляра Seerr (HTTP ${status})',
-			'seerr.behindAuthProxy' => 'Вместо Seerr ответил аутентифицирующий обратный прокси (SSO или HTTP-аутентификация). Plezy не может войти через него: разрешите пути /api/v1 Seerr обходить прокси для этого приложения или используйте адрес, ведущий к Seerr напрямую.',
-			'seerr.invalidUrl' => 'Введите адрес сервера, например https://seerr.example.com',
-			'seerr.quickConnectUnsupported' => 'Этот экземпляр Seerr не поддерживает Quick Connect. Нужна версия Seerr 3.4 или новее.',
-			'seerr.notInitialized' => 'Первоначальная настройка этого экземпляра Seerr не завершена',
-			'seerr.noPlexTokenForReauth' => 'Нет токена Plex для повторного входа',
-			'seerr.noStoredCredentials' => 'Нет сохранённых учётных данных для повторного входа',
-			'seerr.signInRejected' => 'Вход был отклонён',
-			'seerr.noSessionCookie' => 'Seerr не выдал cookie-файл сеанса',
-			'seerr.freshCookieRejected' => 'Seerr отклонил новый cookie-файл сеанса',
-			'seerr.noUserInformation' => 'Seerr не вернул сведения о пользователе',
-			'seerr.sessionRejectedAfterReauth' => 'Сеанс был отклонён после повторного входа',
-			'seerr.permissionDenied' => 'Seerr отклонил это действие: у вашей учётной записи больше нет необходимого разрешения',
-			'seerr.permissionRevoked' => 'У вас больше нет разрешения запрашивать это',
-			'services.title' => 'Сервисы',
-			'services.hubSubtitle' => 'Синхронизируйте прогресс просмотра и запрашивайте новые фильмы и сериалы.',
-			'services.integrations' => 'Интеграции',
-			'services.notConnected' => 'Не подключено',
-			'services.connectedAs' => ({required Object username}) => 'Подключено как @${username}',
-			'services.scrobble' => 'Автоматически отслеживать прогресс',
-			'services.scrobbleDescription' => 'Обновляет список, когда вы заканчиваете эпизод или фильм.',
-			'services.disconnectConfirm' => ({required Object service}) => 'Отключить ${service}?',
-			'services.disconnectConfirmBody' => ({required Object service}) => 'Plezy перестанет обновлять ${service}. Подключите снова в любое время.',
-			'services.connectFailed' => ({required Object service}) => 'Не удалось подключиться к ${service}. Попробуйте ещё раз.',
+			'seerr.connectTitle' => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Seerr',
+			'seerr.serverUrl' => 'URL ÑÐµÑ€Ð²ÐµÑ€Ð°',
+			'seerr.serverUrlHelper' => 'ÐÐ´Ñ€ÐµÑ Ð²Ð°ÑˆÐµÐ³Ð¾ ÑÐºÐ·ÐµÐ¼Ð¿Ð»ÑÑ€Ð° Seerr',
+			'seerr.checkServer' => 'ÐŸÑ€Ð¾Ð´Ð¾Ð»Ð¶Ð¸Ñ‚ÑŒ',
+			'seerr.signInWithJellyfin' => 'Ð’Ð¾Ð¹Ñ‚Ð¸ Ñ‡ÐµÑ€ÐµÐ· Jellyfin',
+			'seerr.signInWithEmby' => 'Ð’Ð¾Ð¹Ñ‚Ð¸ Ñ‡ÐµÑ€ÐµÐ· Emby',
+			'seerr.signInWithLocal' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð»Ð¾ÐºÐ°Ð»ÑŒÐ½ÑƒÑŽ ÑƒÑ‡Ñ‘Ñ‚Ð½ÑƒÑŽ Ð·Ð°Ð¿Ð¸ÑÑŒ',
+			'seerr.email' => 'Ð­Ð». Ð¿Ð¾Ñ‡Ñ‚Ð°',
+			'seerr.noSignInMethods' => 'Ð­Ñ‚Ð¾Ñ‚ ÑÐºÐ·ÐµÐ¼Ð¿Ð»ÑÑ€ Seerr Ð½Ðµ Ð¿Ñ€ÐµÐ´Ð»Ð°Ð³Ð°ÐµÑ‚ ÑÐ¿Ð¾ÑÐ¾Ð±Ð° Ð²Ñ…Ð¾Ð´Ð°, Ð¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÐ¼Ð¾Ð³Ð¾ Frenzy.',
+			'seerr.instance' => 'Ð­ÐºÐ·ÐµÐ¼Ð¿Ð»ÑÑ€',
+			'seerr.disconnectConfirm' => 'ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Seerr?',
+			'seerr.disconnectConfirmBody' => 'Frenzy Ð·Ð°Ð±ÑƒÐ´ÐµÑ‚ ÑÑ‚Ð¾Ñ‚ ÑÐºÐ·ÐµÐ¼Ð¿Ð»ÑÑ€ Seerr. ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÐµÑÑŒ ÑÐ½Ð¾Ð²Ð° Ð² Ð»ÑŽÐ±Ð¾Ðµ Ð²Ñ€ÐµÐ¼Ñ.',
+			'seerr.request' => 'Ð—Ð°Ð¿Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ',
+			'seerr.request4k' => 'Ð—Ð°Ð¿Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ Ð² 4K',
+			'seerr.seasons' => 'Ð¡ÐµÐ·Ð¾Ð½Ñ‹',
+			'seerr.allSeasons' => 'Ð’ÑÐµ ÑÐµÐ·Ð¾Ð½Ñ‹',
+			'seerr.advancedOptions' => 'Ð”Ð¾Ð¿Ð¾Ð»Ð½Ð¸Ñ‚ÐµÐ»ÑŒÐ½Ð¾',
+			'seerr.destinationServer' => 'Ð¦ÐµÐ»ÐµÐ²Ð¾Ð¹ ÑÐµÑ€Ð²ÐµÑ€',
+			'seerr.qualityProfile' => 'ÐŸÑ€Ð¾Ñ„Ð¸Ð»ÑŒ ÐºÐ°Ñ‡ÐµÑÑ‚Ð²Ð°',
+			'seerr.rootFolder' => 'ÐšÐ¾Ñ€Ð½ÐµÐ²Ð°Ñ Ð¿Ð°Ð¿ÐºÐ°',
+			'seerr.languageProfile' => 'Ð¯Ð·Ñ‹ÐºÐ¾Ð²Ð¾Ð¹ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑŒ',
+			'seerr.tags' => 'Ð¢ÐµÐ³Ð¸',
+			'seerr.noTags' => 'ÐÐµÑ‚ Ñ‚ÐµÐ³Ð¾Ð²',
+			'seerr.defaultOption' => ({required Object name}) => '${name} (Ð¿Ð¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ)',
+			'seerr.animeNote' => 'Ð­Ñ‚Ð¾Ñ‚ ÑÐµÑ€Ð¸Ð°Ð» â€” Ð°Ð½Ð¸Ð¼Ðµ.',
+			'seerr.requestSubmitted' => 'Ð—Ð°Ð¿Ñ€Ð¾Ñ Ð¾Ñ‚Ð¿Ñ€Ð°Ð²Ð»ÐµÐ½',
+			'seerr.requestFailed' => ({required Object error}) => 'ÐžÑˆÐ¸Ð±ÐºÐ° Ð·Ð°Ð¿Ñ€Ð¾ÑÐ°: ${error}',
+			'seerr.requestsLoadFailed' => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ð³Ñ€ÑƒÐ·Ð¸Ñ‚ÑŒ Ð¿Ð°Ñ€Ð°Ð¼ÐµÑ‚Ñ€Ñ‹ Ð·Ð°Ð¿Ñ€Ð¾ÑÐ°',
+			'seerr.nothingToRequest' => 'Ð’ÑÑ‘ ÑƒÐ¶Ðµ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾ Ð¸Ð»Ð¸ Ð·Ð°Ð¿Ñ€Ð¾ÑˆÐµÐ½Ð¾.',
+			'seerr.statusAvailable' => 'Ð”Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾',
+			'seerr.statusPartiallyAvailable' => 'Ð§Ð°ÑÑ‚Ð¸Ñ‡Ð½Ð¾ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾',
+			'seerr.statusRequested' => 'Ð—Ð°Ð¿Ñ€Ð¾ÑˆÐµÐ½Ð¾',
+			'seerr.statusProcessing' => 'ÐžÐ±Ñ€Ð°Ð±Ð¾Ñ‚ÐºÐ°',
+			'seerr.statusBlocklisted' => 'Ð’ ÑÐ¿Ð¸ÑÐºÐµ Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²ÐºÐ¸',
+			'seerr.couldNotReach' => ({required Object url, required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ²ÑÐ·Ð°Ñ‚ÑŒÑÑ Ñ ${url}: ${error}',
+			'seerr.noInstanceAtUrl' => ({required Object url, required Object status}) => 'ÐŸÐ¾ Ð°Ð´Ñ€ÐµÑÑƒ ${url} Ð½ÐµÑ‚ ÑÐºÐ·ÐµÐ¼Ð¿Ð»ÑÑ€Ð° Seerr (HTTP ${status})',
+			'seerr.behindAuthProxy' => 'Ð’Ð¼ÐµÑÑ‚Ð¾ Seerr Ð¾Ñ‚Ð²ÐµÑ‚Ð¸Ð» Ð°ÑƒÑ‚ÐµÐ½Ñ‚Ð¸Ñ„Ð¸Ñ†Ð¸Ñ€ÑƒÑŽÑ‰Ð¸Ð¹ Ð¾Ð±Ñ€Ð°Ñ‚Ð½Ñ‹Ð¹ Ð¿Ñ€Ð¾ÐºÑÐ¸ (SSO Ð¸Ð»Ð¸ HTTP-Ð°ÑƒÑ‚ÐµÐ½Ñ‚Ð¸Ñ„Ð¸ÐºÐ°Ñ†Ð¸Ñ). Frenzy Ð½Ðµ Ð¼Ð¾Ð¶ÐµÑ‚ Ð²Ð¾Ð¹Ñ‚Ð¸ Ñ‡ÐµÑ€ÐµÐ· Ð½ÐµÐ³Ð¾: Ñ€Ð°Ð·Ñ€ÐµÑˆÐ¸Ñ‚Ðµ Ð¿ÑƒÑ‚Ð¸ /api/v1 Seerr Ð¾Ð±Ñ…Ð¾Ð´Ð¸Ñ‚ÑŒ Ð¿Ñ€Ð¾ÐºÑÐ¸ Ð´Ð»Ñ ÑÑ‚Ð¾Ð³Ð¾ Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ñ Ð¸Ð»Ð¸ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐ¹Ñ‚Ðµ Ð°Ð´Ñ€ÐµÑ, Ð²ÐµÐ´ÑƒÑ‰Ð¸Ð¹ Ðº Seerr Ð½Ð°Ð¿Ñ€ÑÐ¼ÑƒÑŽ.',
+			'seerr.invalidUrl' => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð°Ð´Ñ€ÐµÑ ÑÐµÑ€Ð²ÐµÑ€Ð°, Ð½Ð°Ð¿Ñ€Ð¸Ð¼ÐµÑ€ https://seerr.example.com',
+			'seerr.quickConnectUnsupported' => 'Ð­Ñ‚Ð¾Ñ‚ ÑÐºÐ·ÐµÐ¼Ð¿Ð»ÑÑ€ Seerr Ð½Ðµ Ð¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÑ‚ Quick Connect. ÐÑƒÐ¶Ð½Ð° Ð²ÐµÑ€ÑÐ¸Ñ Seerr 3.4 Ð¸Ð»Ð¸ Ð½Ð¾Ð²ÐµÐµ.',
+			'seerr.notInitialized' => 'ÐŸÐµÑ€Ð²Ð¾Ð½Ð°Ñ‡Ð°Ð»ÑŒÐ½Ð°Ñ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ° ÑÑ‚Ð¾Ð³Ð¾ ÑÐºÐ·ÐµÐ¼Ð¿Ð»ÑÑ€Ð° Seerr Ð½Ðµ Ð·Ð°Ð²ÐµÑ€ÑˆÐµÐ½Ð°',
+			'seerr.noPlexTokenForReauth' => 'ÐÐµÑ‚ Ñ‚Ð¾ÐºÐµÐ½Ð° Plex Ð´Ð»Ñ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð½Ð¾Ð³Ð¾ Ð²Ñ…Ð¾Ð´Ð°',
+			'seerr.noStoredCredentials' => 'ÐÐµÑ‚ ÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ñ… ÑƒÑ‡Ñ‘Ñ‚Ð½Ñ‹Ñ… Ð´Ð°Ð½Ð½Ñ‹Ñ… Ð´Ð»Ñ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð½Ð¾Ð³Ð¾ Ð²Ñ…Ð¾Ð´Ð°',
+			'seerr.signInRejected' => 'Ð’Ñ…Ð¾Ð´ Ð±Ñ‹Ð» Ð¾Ñ‚ÐºÐ»Ð¾Ð½Ñ‘Ð½',
+			'seerr.noSessionCookie' => 'Seerr Ð½Ðµ Ð²Ñ‹Ð´Ð°Ð» cookie-Ñ„Ð°Ð¹Ð» ÑÐµÐ°Ð½ÑÐ°',
+			'seerr.freshCookieRejected' => 'Seerr Ð¾Ñ‚ÐºÐ»Ð¾Ð½Ð¸Ð» Ð½Ð¾Ð²Ñ‹Ð¹ cookie-Ñ„Ð°Ð¹Ð» ÑÐµÐ°Ð½ÑÐ°',
+			'seerr.noUserInformation' => 'Seerr Ð½Ðµ Ð²ÐµÑ€Ð½ÑƒÐ» ÑÐ²ÐµÐ´ÐµÐ½Ð¸Ñ Ð¾ Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»Ðµ',
+			'seerr.sessionRejectedAfterReauth' => 'Ð¡ÐµÐ°Ð½Ñ Ð±Ñ‹Ð» Ð¾Ñ‚ÐºÐ»Ð¾Ð½Ñ‘Ð½ Ð¿Ð¾ÑÐ»Ðµ Ð¿Ð¾Ð²Ñ‚Ð¾Ñ€Ð½Ð¾Ð³Ð¾ Ð²Ñ…Ð¾Ð´Ð°',
+			'seerr.permissionDenied' => 'Seerr Ð¾Ñ‚ÐºÐ»Ð¾Ð½Ð¸Ð» ÑÑ‚Ð¾ Ð´ÐµÐ¹ÑÑ‚Ð²Ð¸Ðµ: Ñƒ Ð²Ð°ÑˆÐµÐ¹ ÑƒÑ‡Ñ‘Ñ‚Ð½Ð¾Ð¹ Ð·Ð°Ð¿Ð¸ÑÐ¸ Ð±Ð¾Ð»ÑŒÑˆÐµ Ð½ÐµÑ‚ Ð½ÐµÐ¾Ð±Ñ…Ð¾Ð´Ð¸Ð¼Ð¾Ð³Ð¾ Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ñ',
+			'seerr.permissionRevoked' => 'Ð£ Ð²Ð°Ñ Ð±Ð¾Ð»ÑŒÑˆÐµ Ð½ÐµÑ‚ Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¸Ñ Ð·Ð°Ð¿Ñ€Ð°ÑˆÐ¸Ð²Ð°Ñ‚ÑŒ ÑÑ‚Ð¾',
+			'services.title' => 'Ð¡ÐµÑ€Ð²Ð¸ÑÑ‹',
+			'services.hubSubtitle' => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð¸Ñ€ÑƒÐ¹Ñ‚Ðµ Ð¿Ñ€Ð¾Ð³Ñ€ÐµÑÑ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð° Ð¸ Ð·Ð°Ð¿Ñ€Ð°ÑˆÐ¸Ð²Ð°Ð¹Ñ‚Ðµ Ð½Ð¾Ð²Ñ‹Ðµ Ñ„Ð¸Ð»ÑŒÐ¼Ñ‹ Ð¸ ÑÐµÑ€Ð¸Ð°Ð»Ñ‹.',
+			'services.integrations' => 'Ð˜Ð½Ñ‚ÐµÐ³Ñ€Ð°Ñ†Ð¸Ð¸',
+			'services.notConnected' => 'ÐÐµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾',
+			'services.connectedAs' => ({required Object username}) => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾ ÐºÐ°Ðº @${username}',
+			'services.scrobble' => 'ÐÐ²Ñ‚Ð¾Ð¼Ð°Ñ‚Ð¸Ñ‡ÐµÑÐºÐ¸ Ð¾Ñ‚ÑÐ»ÐµÐ¶Ð¸Ð²Ð°Ñ‚ÑŒ Ð¿Ñ€Ð¾Ð³Ñ€ÐµÑÑ',
+			'services.scrobbleDescription' => 'ÐžÐ±Ð½Ð¾Ð²Ð»ÑÐµÑ‚ ÑÐ¿Ð¸ÑÐ¾Ðº, ÐºÐ¾Ð³Ð´Ð° Ð²Ñ‹ Ð·Ð°ÐºÐ°Ð½Ñ‡Ð¸Ð²Ð°ÐµÑ‚Ðµ ÑÐ¿Ð¸Ð·Ð¾Ð´ Ð¸Ð»Ð¸ Ñ„Ð¸Ð»ÑŒÐ¼.',
+			'services.disconnectConfirm' => ({required Object service}) => 'ÐžÑ‚ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ ${service}?',
+			'services.disconnectConfirmBody' => ({required Object service}) => 'Frenzy Ð¿ÐµÑ€ÐµÑÑ‚Ð°Ð½ÐµÑ‚ Ð¾Ð±Ð½Ð¾Ð²Ð»ÑÑ‚ÑŒ ${service}. ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð° Ð² Ð»ÑŽÐ±Ð¾Ðµ Ð²Ñ€ÐµÐ¼Ñ.',
+			'services.connectFailed' => ({required Object service}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒÑÑ Ðº ${service}. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÐµÑ‰Ñ‘ Ñ€Ð°Ð·.',
 			'services.names.mal' => 'MyAnimeList',
 			'services.names.anilist' => 'AniList',
 			'services.names.simkl' => 'Simkl',
 			'services.names.seerr' => 'Seerr',
 			'services.names.mdblist' => 'MDBList',
-			'services.simklReconnect.title' => 'Переподключить Simkl',
-			'services.simklReconnect.subtitle' => 'Simkl прекращает поддержку способа входа, который использует это подключение. При переподключении откроется simkl.com, чтобы подтвердить доступ для Plezy — Plezy никогда не видит ваш пароль. История просмотров останется в Simkl.',
-			'services.deviceCode.title' => ({required Object service}) => 'Активируйте Plezy в ${service}',
-			'services.deviceCode.instructions' => 'Отсканируйте QR-код или перейдите по адресу ниже и введите этот код:',
-			'services.deviceCode.openToActivate' => ({required Object service}) => 'Открыть ${service} для активации',
-			'services.deviceCode.copyCode' => 'Скопировать код активации',
-			'services.deviceCode.waitingForAuthorization' => 'Ожидание авторизации…',
-			'services.deviceCode.codeCopied' => 'Код скопирован',
-			'services.oauthProxy.title' => ({required Object service}) => 'Войти в ${service}',
-			'services.oauthProxy.body' => 'Отсканируйте этот QR-код или откройте URL на любом устройстве.',
-			'services.oauthProxy.openToSignIn' => ({required Object service}) => 'Открыть ${service} для входа',
-			'services.pendingAuth.copyUrl' => 'Скопировать URL для входа',
-			'services.pendingAuth.urlCopied' => 'URL скопирован',
-			'services.libraryFilter.title' => 'Фильтр библиотек',
-			'services.libraryFilter.subtitleAllSyncing' => 'Синхронизация всех библиотек',
-			'services.libraryFilter.subtitleNoneSyncing' => 'Ничего не синхронизируется',
-			'services.libraryFilter.subtitleBlocked' => ({required Object count}) => '${count} заблокировано',
-			'services.libraryFilter.subtitleAllowed' => ({required Object count}) => '${count} разрешено',
-			'services.libraryFilter.mode' => 'Режим фильтра',
-			'services.libraryFilter.modeBlacklist' => 'Чёрный список',
-			'services.libraryFilter.modeWhitelist' => 'Белый список',
-			'services.libraryFilter.modeHintBlacklist' => 'Синхронизировать все библиотеки, кроме отмеченных ниже.',
-			'services.libraryFilter.modeHintWhitelist' => 'Синхронизировать только библиотеки, отмеченные ниже.',
-			'services.libraryFilter.libraries' => 'Библиотеки',
-			'services.libraryFilter.noLibraries' => 'Библиотеки недоступны',
-			'addServer.addMediaBrowserTitle' => ({required Object product}) => 'Добавить сервер ${product}',
-			'addServer.serverUrls' => 'URL-адреса сервера',
-			'addServer.serverUrlsHelper' => 'Можно указать несколько URL через запятую.',
-			'addServer.findServer' => 'Найти сервер',
-			'addServer.searchingLocalMediaBrowserServers' => ({required Object product}) => 'Поиск локальных серверов ${product}...',
-			'addServer.localMediaBrowserServers' => ({required Object product}) => 'Локальные серверы ${product}',
-			'addServer.username' => 'Имя пользователя',
-			'addServer.password' => 'Пароль',
-			'addServer.signIn' => 'Войти',
-			'addServer.change' => 'Изменить',
-			'addServer.required' => 'Обязательно',
-			'addServer.couldNotReachServer' => ({required Object error}) => 'Не удалось связаться с сервером: ${error}',
-			'addServer.signInFailed' => ({required Object error}) => 'Не удалось войти: ${error}',
-			'addServer.quickConnectFailed' => ({required Object error}) => 'Quick Connect не удался: ${error}',
-			'addServer.addPlexTitle' => 'Войти через Plex',
-			'addServer.pinExpired' => 'Срок действия PIN истёк до входа. Попробуйте снова.',
-			'addServer.failedToRegisterAccount' => ({required Object error}) => 'Не удалось зарегистрировать учётную запись: ${error}',
-			'addServer.enterMediaBrowserUrlError' => ({required Object product}) => 'Введите URL вашего сервера ${product}',
-			'addServer.addConnectionTitle' => 'Добавить подключение',
-			'addServer.addConnectionTitleScoped' => ({required Object name}) => 'Добавить в ${name}',
-			'addServer.signInWithPlexCard' => 'Войти через Plex',
-			'addServer.signInWithPlexCardSubtitle' => 'Авторизуйте это устройство. Общие серверы будут добавлены.',
-			'addServer.signInWithPlexCardSubtitleScoped' => 'Авторизуйте аккаунт Plex. Пользователи Home станут профилями.',
-			'addServer.connectToMediaBrowserCard' => ({required Object product}) => 'Подключиться к ${product}',
-			'addServer.connectToMediaBrowserCardSubtitle' => 'Введите URL сервера, имя пользователя и пароль.',
-			'addServer.connectToMediaBrowserCardSubtitleScoped' => ({required Object product, required Object name}) => 'Войдите на свой сервер ${product}. Будет привязано к ${name}.',
-			'addServer.borrowFromAnotherProfile' => 'Использовать подключение другого профиля',
-			'addServer.borrowFromAnotherProfileSubtitle' => 'Повторно используйте подключение другого профиля. Для защищённых профилей потребуется PIN.',
-			'addServer.invalidCredentials' => 'Неверное имя пользователя или пароль',
-			'addServer.authResponseNotJson' => 'Ответ аутентификации не является допустимым JSON',
-			'addServer.authResponseIncomplete' => 'Ответ сервера при входе оказался неполным',
-			'addServer.quickConnectRejected' => 'Quick Connect был отклонён сервером',
-			'addServer.quickConnectNotJson' => 'Ответ Quick Connect не является допустимым JSON',
-			'addServer.quickConnectMissingFields' => 'В ответе Quick Connect отсутствует код или секрет',
-			'addServer.quickConnectPollRejected' => 'Опрос Quick Connect был отклонён сервером',
-			'addServer.serverTimedOut' => 'Сервер не ответил вовремя',
-			'addServer.responseNotJson' => 'Ответ сервера не является допустимым JSON',
-			'addServer.responseMissingIdentity' => ({required Object product}) => 'В ответе отсутствует идентификатор или имя сервера. Это точно сервер ${product}?',
-			'addServer.probeFailed' => ({required Object error}) => 'Не удалось связаться с сервером: ${error}',
-			'addServer.enterAtLeastOneUrl' => ({required Object product}) => 'Введите хотя бы один URL сервера ${product}',
-			'addServer.noReachableServer' => ({required Object product}) => 'Не найдено ни одного доступного сервера ${product}',
-			'addServer.urlsPointToDifferentServers' => ({required Object product}) => 'Эти URL указывают на разные серверы ${product}',
-			'addServer.urlDoesNotMatchServer' => ({required Object product}) => 'Этот URL не соответствует серверу ${product}',
-			'addServer.redirectUnsupported' => 'Сервер перенаправил на неподдерживаемый URL',
-			'addServer.redirectDifferentHost' => ({required Object product}) => 'Сервер перенаправил на другой хост. Введите конечный URL ${product} напрямую.',
-			'addServer.redirectInsecure' => 'Сервер перенаправил с HTTPS на небезопасный URL',
-			'addServer.redirectUnsupportedEnterFinal' => ({required Object product}) => 'Сервер перенаправил на неподдерживаемый URL. Введите конечный URL ${product} напрямую.',
+			'services.simklReconnect.title' => 'ÐŸÐµÑ€ÐµÐ¿Ð¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒ Simkl',
+			'services.simklReconnect.subtitle' => 'Simkl Ð¿Ñ€ÐµÐºÑ€Ð°Ñ‰Ð°ÐµÑ‚ Ð¿Ð¾Ð´Ð´ÐµÑ€Ð¶ÐºÑƒ ÑÐ¿Ð¾ÑÐ¾Ð±Ð° Ð²Ñ…Ð¾Ð´Ð°, ÐºÐ¾Ñ‚Ð¾Ñ€Ñ‹Ð¹ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐµÑ‚ ÑÑ‚Ð¾ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ. ÐŸÑ€Ð¸ Ð¿ÐµÑ€ÐµÐ¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ð¸ Ð¾Ñ‚ÐºÑ€Ð¾ÐµÑ‚ÑÑ simkl.com, Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¿Ð¾Ð´Ñ‚Ð²ÐµÑ€Ð´Ð¸Ñ‚ÑŒ Ð´Ð¾ÑÑ‚ÑƒÐ¿ Ð´Ð»Ñ Frenzy â€” Frenzy Ð½Ð¸ÐºÐ¾Ð³Ð´Ð° Ð½Ðµ Ð²Ð¸Ð´Ð¸Ñ‚ Ð²Ð°Ñˆ Ð¿Ð°Ñ€Ð¾Ð»ÑŒ. Ð˜ÑÑ‚Ð¾Ñ€Ð¸Ñ Ð¿Ñ€Ð¾ÑÐ¼Ð¾Ñ‚Ñ€Ð¾Ð² Ð¾ÑÑ‚Ð°Ð½ÐµÑ‚ÑÑ Ð² Simkl.',
+			'services.deviceCode.title' => ({required Object service}) => 'ÐÐºÑ‚Ð¸Ð²Ð¸Ñ€ÑƒÐ¹Ñ‚Ðµ Frenzy Ð² ${service}',
+			'services.deviceCode.instructions' => 'ÐžÑ‚ÑÐºÐ°Ð½Ð¸Ñ€ÑƒÐ¹Ñ‚Ðµ QR-ÐºÐ¾Ð´ Ð¸Ð»Ð¸ Ð¿ÐµÑ€ÐµÐ¹Ð´Ð¸Ñ‚Ðµ Ð¿Ð¾ Ð°Ð´Ñ€ÐµÑÑƒ Ð½Ð¸Ð¶Ðµ Ð¸ Ð²Ð²ÐµÐ´Ð¸Ñ‚Ðµ ÑÑ‚Ð¾Ñ‚ ÐºÐ¾Ð´:',
+			'services.deviceCode.openToActivate' => ({required Object service}) => 'ÐžÑ‚ÐºÑ€Ñ‹Ñ‚ÑŒ ${service} Ð´Ð»Ñ Ð°ÐºÑ‚Ð¸Ð²Ð°Ñ†Ð¸Ð¸',
+			'services.deviceCode.copyCode' => 'Ð¡ÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ ÐºÐ¾Ð´ Ð°ÐºÑ‚Ð¸Ð²Ð°Ñ†Ð¸Ð¸',
+			'services.deviceCode.waitingForAuthorization' => 'ÐžÐ¶Ð¸Ð´Ð°Ð½Ð¸Ðµ Ð°Ð²Ñ‚Ð¾Ñ€Ð¸Ð·Ð°Ñ†Ð¸Ð¸â€¦',
+			'services.deviceCode.codeCopied' => 'ÐšÐ¾Ð´ ÑÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½',
+			'services.oauthProxy.title' => ({required Object service}) => 'Ð’Ð¾Ð¹Ñ‚Ð¸ Ð² ${service}',
+			'services.oauthProxy.body' => 'ÐžÑ‚ÑÐºÐ°Ð½Ð¸Ñ€ÑƒÐ¹Ñ‚Ðµ ÑÑ‚Ð¾Ñ‚ QR-ÐºÐ¾Ð´ Ð¸Ð»Ð¸ Ð¾Ñ‚ÐºÑ€Ð¾Ð¹Ñ‚Ðµ URL Ð½Ð° Ð»ÑŽÐ±Ð¾Ð¼ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ðµ.',
+			'services.oauthProxy.openToSignIn' => ({required Object service}) => 'ÐžÑ‚ÐºÑ€Ñ‹Ñ‚ÑŒ ${service} Ð´Ð»Ñ Ð²Ñ…Ð¾Ð´Ð°',
+			'services.pendingAuth.copyUrl' => 'Ð¡ÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ URL Ð´Ð»Ñ Ð²Ñ…Ð¾Ð´Ð°',
+			'services.pendingAuth.urlCopied' => 'URL ÑÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½',
+			'services.libraryFilter.title' => 'Ð¤Ð¸Ð»ÑŒÑ‚Ñ€ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐº',
+			'services.libraryFilter.subtitleAllSyncing' => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð°Ñ†Ð¸Ñ Ð²ÑÐµÑ… Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐº',
+			'services.libraryFilter.subtitleNoneSyncing' => 'ÐÐ¸Ñ‡ÐµÐ³Ð¾ Ð½Ðµ ÑÐ¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð¸Ñ€ÑƒÐµÑ‚ÑÑ',
+			'services.libraryFilter.subtitleBlocked' => ({required Object count}) => '${count} Ð·Ð°Ð±Ð»Ð¾ÐºÐ¸Ñ€Ð¾Ð²Ð°Ð½Ð¾',
+			'services.libraryFilter.subtitleAllowed' => ({required Object count}) => '${count} Ñ€Ð°Ð·Ñ€ÐµÑˆÐµÐ½Ð¾',
+			'services.libraryFilter.mode' => 'Ð ÐµÐ¶Ð¸Ð¼ Ñ„Ð¸Ð»ÑŒÑ‚Ñ€Ð°',
+			'services.libraryFilter.modeBlacklist' => 'Ð§Ñ‘Ñ€Ð½Ñ‹Ð¹ ÑÐ¿Ð¸ÑÐ¾Ðº',
+			'services.libraryFilter.modeWhitelist' => 'Ð‘ÐµÐ»Ñ‹Ð¹ ÑÐ¿Ð¸ÑÐ¾Ðº',
+			'services.libraryFilter.modeHintBlacklist' => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð²ÑÐµ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸, ÐºÑ€Ð¾Ð¼Ðµ Ð¾Ñ‚Ð¼ÐµÑ‡ÐµÐ½Ð½Ñ‹Ñ… Ð½Ð¸Ð¶Ðµ.',
+			'services.libraryFilter.modeHintWhitelist' => 'Ð¡Ð¸Ð½Ñ…Ñ€Ð¾Ð½Ð¸Ð·Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð±Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸, Ð¾Ñ‚Ð¼ÐµÑ‡ÐµÐ½Ð½Ñ‹Ðµ Ð½Ð¸Ð¶Ðµ.',
+			'services.libraryFilter.libraries' => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸',
+			'services.libraryFilter.noLibraries' => 'Ð‘Ð¸Ð±Ð»Ð¸Ð¾Ñ‚ÐµÐºÐ¸ Ð½ÐµÐ´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹',
+			'addServer.addMediaBrowserTitle' => ({required Object product}) => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ ÑÐµÑ€Ð²ÐµÑ€ ${product}',
+			'addServer.serverUrls' => 'URL-Ð°Ð´Ñ€ÐµÑÐ° ÑÐµÑ€Ð²ÐµÑ€Ð°',
+			'addServer.serverUrlsHelper' => 'ÐœÐ¾Ð¶Ð½Ð¾ ÑƒÐºÐ°Ð·Ð°Ñ‚ÑŒ Ð½ÐµÑÐºÐ¾Ð»ÑŒÐºÐ¾ URL Ñ‡ÐµÑ€ÐµÐ· Ð·Ð°Ð¿ÑÑ‚ÑƒÑŽ.',
+			'addServer.findServer' => 'ÐÐ°Ð¹Ñ‚Ð¸ ÑÐµÑ€Ð²ÐµÑ€',
+			'addServer.searchingLocalMediaBrowserServers' => ({required Object product}) => 'ÐŸÐ¾Ð¸ÑÐº Ð»Ð¾ÐºÐ°Ð»ÑŒÐ½Ñ‹Ñ… ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð² ${product}...',
+			'addServer.localMediaBrowserServers' => ({required Object product}) => 'Ð›Ð¾ÐºÐ°Ð»ÑŒÐ½Ñ‹Ðµ ÑÐµÑ€Ð²ÐµÑ€Ñ‹ ${product}',
+			'addServer.username' => 'Ð˜Ð¼Ñ Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»Ñ',
+			'addServer.password' => 'ÐŸÐ°Ñ€Ð¾Ð»ÑŒ',
+			'addServer.signIn' => 'Ð’Ð¾Ð¹Ñ‚Ð¸',
+			'addServer.change' => 'Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ',
+			'addServer.required' => 'ÐžÐ±ÑÐ·Ð°Ñ‚ÐµÐ»ÑŒÐ½Ð¾',
+			'addServer.couldNotReachServer' => ({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ²ÑÐ·Ð°Ñ‚ÑŒÑÑ Ñ ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð¼: ${error}',
+			'addServer.signInFailed' => ({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð²Ð¾Ð¹Ñ‚Ð¸: ${error}',
+			'addServer.quickConnectFailed' => ({required Object error}) => 'Quick Connect Ð½Ðµ ÑƒÐ´Ð°Ð»ÑÑ: ${error}',
+			'addServer.addPlexTitle' => 'Ð’Ð¾Ð¹Ñ‚Ð¸ Ñ‡ÐµÑ€ÐµÐ· Plex',
+			'addServer.pinExpired' => 'Ð¡Ñ€Ð¾Ðº Ð´ÐµÐ¹ÑÑ‚Ð²Ð¸Ñ PIN Ð¸ÑÑ‚Ñ‘Ðº Ð´Ð¾ Ð²Ñ…Ð¾Ð´Ð°. ÐŸÐ¾Ð¿Ñ€Ð¾Ð±ÑƒÐ¹Ñ‚Ðµ ÑÐ½Ð¾Ð²Ð°.',
+			'addServer.failedToRegisterAccount' => ({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð·Ð°Ñ€ÐµÐ³Ð¸ÑÑ‚Ñ€Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ ÑƒÑ‡Ñ‘Ñ‚Ð½ÑƒÑŽ Ð·Ð°Ð¿Ð¸ÑÑŒ: ${error}',
+			'addServer.enterMediaBrowserUrlError' => ({required Object product}) => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ URL Ð²Ð°ÑˆÐµÐ³Ð¾ ÑÐµÑ€Ð²ÐµÑ€Ð° ${product}',
+			'addServer.addConnectionTitle' => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ',
+			'addServer.addConnectionTitleScoped' => ({required Object name}) => 'Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ Ð² ${name}',
+			'addServer.signInWithPlexCard' => 'Ð’Ð¾Ð¹Ñ‚Ð¸ Ñ‡ÐµÑ€ÐµÐ· Plex',
+			'addServer.signInWithPlexCardSubtitle' => 'ÐÐ²Ñ‚Ð¾Ñ€Ð¸Ð·ÑƒÐ¹Ñ‚Ðµ ÑÑ‚Ð¾ ÑƒÑÑ‚Ñ€Ð¾Ð¹ÑÑ‚Ð²Ð¾. ÐžÐ±Ñ‰Ð¸Ðµ ÑÐµÑ€Ð²ÐµÑ€Ñ‹ Ð±ÑƒÐ´ÑƒÑ‚ Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ñ‹.',
+			'addServer.signInWithPlexCardSubtitleScoped' => 'ÐÐ²Ñ‚Ð¾Ñ€Ð¸Ð·ÑƒÐ¹Ñ‚Ðµ Ð°ÐºÐºÐ°ÑƒÐ½Ñ‚ Plex. ÐŸÐ¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»Ð¸ Home ÑÑ‚Ð°Ð½ÑƒÑ‚ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÑÐ¼Ð¸.',
+			'addServer.connectToMediaBrowserCard' => ({required Object product}) => 'ÐŸÐ¾Ð´ÐºÐ»ÑŽÑ‡Ð¸Ñ‚ÑŒÑÑ Ðº ${product}',
+			'addServer.connectToMediaBrowserCardSubtitle' => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ URL ÑÐµÑ€Ð²ÐµÑ€Ð°, Ð¸Ð¼Ñ Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»Ñ Ð¸ Ð¿Ð°Ñ€Ð¾Ð»ÑŒ.',
+			'addServer.connectToMediaBrowserCardSubtitleScoped' => ({required Object product, required Object name}) => 'Ð’Ð¾Ð¹Ð´Ð¸Ñ‚Ðµ Ð½Ð° ÑÐ²Ð¾Ð¹ ÑÐµÑ€Ð²ÐµÑ€ ${product}. Ð‘ÑƒÐ´ÐµÑ‚ Ð¿Ñ€Ð¸Ð²ÑÐ·Ð°Ð½Ð¾ Ðº ${name}.',
+			'addServer.borrowFromAnotherProfile' => 'Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð´Ñ€ÑƒÐ³Ð¾Ð³Ð¾ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ',
+			'addServer.borrowFromAnotherProfileSubtitle' => 'ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð½Ð¾ Ð¸ÑÐ¿Ð¾Ð»ÑŒÐ·ÑƒÐ¹Ñ‚Ðµ Ð¿Ð¾Ð´ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ Ð´Ñ€ÑƒÐ³Ð¾Ð³Ð¾ Ð¿Ñ€Ð¾Ñ„Ð¸Ð»Ñ. Ð”Ð»Ñ Ð·Ð°Ñ‰Ð¸Ñ‰Ñ‘Ð½Ð½Ñ‹Ñ… Ð¿Ñ€Ð¾Ñ„Ð¸Ð»ÐµÐ¹ Ð¿Ð¾Ñ‚Ñ€ÐµÐ±ÑƒÐµÑ‚ÑÑ PIN.',
+			'addServer.invalidCredentials' => 'ÐÐµÐ²ÐµÑ€Ð½Ð¾Ðµ Ð¸Ð¼Ñ Ð¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÐµÐ»Ñ Ð¸Ð»Ð¸ Ð¿Ð°Ñ€Ð¾Ð»ÑŒ',
+			'addServer.authResponseNotJson' => 'ÐžÑ‚Ð²ÐµÑ‚ Ð°ÑƒÑ‚ÐµÐ½Ñ‚Ð¸Ñ„Ð¸ÐºÐ°Ñ†Ð¸Ð¸ Ð½Ðµ ÑÐ²Ð»ÑÐµÑ‚ÑÑ Ð´Ð¾Ð¿ÑƒÑÑ‚Ð¸Ð¼Ñ‹Ð¼ JSON',
+			'addServer.authResponseIncomplete' => 'ÐžÑ‚Ð²ÐµÑ‚ ÑÐµÑ€Ð²ÐµÑ€Ð° Ð¿Ñ€Ð¸ Ð²Ñ…Ð¾Ð´Ðµ Ð¾ÐºÐ°Ð·Ð°Ð»ÑÑ Ð½ÐµÐ¿Ð¾Ð»Ð½Ñ‹Ð¼',
+			'addServer.quickConnectRejected' => 'Quick Connect Ð±Ñ‹Ð» Ð¾Ñ‚ÐºÐ»Ð¾Ð½Ñ‘Ð½ ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð¼',
+			'addServer.quickConnectNotJson' => 'ÐžÑ‚Ð²ÐµÑ‚ Quick Connect Ð½Ðµ ÑÐ²Ð»ÑÐµÑ‚ÑÑ Ð´Ð¾Ð¿ÑƒÑÑ‚Ð¸Ð¼Ñ‹Ð¼ JSON',
+			'addServer.quickConnectMissingFields' => 'Ð’ Ð¾Ñ‚Ð²ÐµÑ‚Ðµ Quick Connect Ð¾Ñ‚ÑÑƒÑ‚ÑÑ‚Ð²ÑƒÐµÑ‚ ÐºÐ¾Ð´ Ð¸Ð»Ð¸ ÑÐµÐºÑ€ÐµÑ‚',
+			'addServer.quickConnectPollRejected' => 'ÐžÐ¿Ñ€Ð¾Ñ Quick Connect Ð±Ñ‹Ð» Ð¾Ñ‚ÐºÐ»Ð¾Ð½Ñ‘Ð½ ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð¼',
+			'addServer.serverTimedOut' => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð½Ðµ Ð¾Ñ‚Ð²ÐµÑ‚Ð¸Ð» Ð²Ð¾Ð²Ñ€ÐµÐ¼Ñ',
+			'addServer.responseNotJson' => 'ÐžÑ‚Ð²ÐµÑ‚ ÑÐµÑ€Ð²ÐµÑ€Ð° Ð½Ðµ ÑÐ²Ð»ÑÐµÑ‚ÑÑ Ð´Ð¾Ð¿ÑƒÑÑ‚Ð¸Ð¼Ñ‹Ð¼ JSON',
+			'addServer.responseMissingIdentity' => ({required Object product}) => 'Ð’ Ð¾Ñ‚Ð²ÐµÑ‚Ðµ Ð¾Ñ‚ÑÑƒÑ‚ÑÑ‚Ð²ÑƒÐµÑ‚ Ð¸Ð´ÐµÐ½Ñ‚Ð¸Ñ„Ð¸ÐºÐ°Ñ‚Ð¾Ñ€ Ð¸Ð»Ð¸ Ð¸Ð¼Ñ ÑÐµÑ€Ð²ÐµÑ€Ð°. Ð­Ñ‚Ð¾ Ñ‚Ð¾Ñ‡Ð½Ð¾ ÑÐµÑ€Ð²ÐµÑ€ ${product}?',
+			'addServer.probeFailed' => ({required Object error}) => 'ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ ÑÐ²ÑÐ·Ð°Ñ‚ÑŒÑÑ Ñ ÑÐµÑ€Ð²ÐµÑ€Ð¾Ð¼: ${error}',
+			'addServer.enterAtLeastOneUrl' => ({required Object product}) => 'Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ñ…Ð¾Ñ‚Ñ Ð±Ñ‹ Ð¾Ð´Ð¸Ð½ URL ÑÐµÑ€Ð²ÐµÑ€Ð° ${product}',
+			'addServer.noReachableServer' => ({required Object product}) => 'ÐÐµ Ð½Ð°Ð¹Ð´ÐµÐ½Ð¾ Ð½Ð¸ Ð¾Ð´Ð½Ð¾Ð³Ð¾ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ð¾Ð³Ð¾ ÑÐµÑ€Ð²ÐµÑ€Ð° ${product}',
+			'addServer.urlsPointToDifferentServers' => ({required Object product}) => 'Ð­Ñ‚Ð¸ URL ÑƒÐºÐ°Ð·Ñ‹Ð²Ð°ÑŽÑ‚ Ð½Ð° Ñ€Ð°Ð·Ð½Ñ‹Ðµ ÑÐµÑ€Ð²ÐµÑ€Ñ‹ ${product}',
+			'addServer.urlDoesNotMatchServer' => ({required Object product}) => 'Ð­Ñ‚Ð¾Ñ‚ URL Ð½Ðµ ÑÐ¾Ð¾Ñ‚Ð²ÐµÑ‚ÑÑ‚Ð²ÑƒÐµÑ‚ ÑÐµÑ€Ð²ÐµÑ€Ñƒ ${product}',
+			'addServer.redirectUnsupported' => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð¿ÐµÑ€ÐµÐ½Ð°Ð¿Ñ€Ð°Ð²Ð¸Ð» Ð½Ð° Ð½ÐµÐ¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÐ¼Ñ‹Ð¹ URL',
+			'addServer.redirectDifferentHost' => ({required Object product}) => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð¿ÐµÑ€ÐµÐ½Ð°Ð¿Ñ€Ð°Ð²Ð¸Ð» Ð½Ð° Ð´Ñ€ÑƒÐ³Ð¾Ð¹ Ñ…Ð¾ÑÑ‚. Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ ÐºÐ¾Ð½ÐµÑ‡Ð½Ñ‹Ð¹ URL ${product} Ð½Ð°Ð¿Ñ€ÑÐ¼ÑƒÑŽ.',
+			'addServer.redirectInsecure' => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð¿ÐµÑ€ÐµÐ½Ð°Ð¿Ñ€Ð°Ð²Ð¸Ð» Ñ HTTPS Ð½Ð° Ð½ÐµÐ±ÐµÐ·Ð¾Ð¿Ð°ÑÐ½Ñ‹Ð¹ URL',
+			'addServer.redirectUnsupportedEnterFinal' => ({required Object product}) => 'Ð¡ÐµÑ€Ð²ÐµÑ€ Ð¿ÐµÑ€ÐµÐ½Ð°Ð¿Ñ€Ð°Ð²Ð¸Ð» Ð½Ð° Ð½ÐµÐ¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÐµÐ¼Ñ‹Ð¹ URL. Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ ÐºÐ¾Ð½ÐµÑ‡Ð½Ñ‹Ð¹ URL ${product} Ð½Ð°Ð¿Ñ€ÑÐ¼ÑƒÑŽ.',
 			_ => null,
 		};
 	}

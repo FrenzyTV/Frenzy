@@ -1,4 +1,4 @@
-///
+﻿///
 /// Generated file. Do not edit.
 ///
 // coverage:ignore-file
@@ -102,7 +102,7 @@ class _Translations$app$sv extends Translations$app$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Plezy';
+	@override String get title => 'Frenzy';
 }
 
 // Path: appIcon
@@ -115,11 +115,11 @@ class _Translations$appIcon$sv extends Translations$appIcon$en {
 	@override String get title => 'Appikon';
 	@override String get defaultIcon => 'Standard';
 	@override String get current => 'Aktuell ikon';
-	@override String get locked => 'Ingår i Tema- och ikonpaketet';
-	@override String get lockedHint => 'Alternativa ikoner ingår i Tema- och ikonpaketet.';
+	@override String get locked => 'IngÃ¥r i Tema- och ikonpaketet';
+	@override String get lockedHint => 'Alternativa ikoner ingÃ¥r i Tema- och ikonpaketet.';
 	@override String get changeFailed => 'Kunde inte byta appikon';
-	@override String get launcherHint => 'Den nya ikonen visas på hemskärmen när du lämnar Plezy.';
-	@override String get tvLauncherHint => 'Den nya bannern visas när du lämnar Plezy. Android TV kan fortsätta visa den gamla tills TV:n startas om.';
+	@override String get launcherHint => 'Den nya ikonen visas pÃ¥ hemskÃ¤rmen nÃ¤r du lÃ¤mnar Frenzy.';
+	@override String get tvLauncherHint => 'Den nya bannern visas nÃ¤r du lÃ¤mnar Frenzy. Android TV kan fortsÃ¤tta visa den gamla tills TV:n startas om.';
 	@override late final _Translations$appIcon$names$sv names = _Translations$appIcon$names$sv._(_root);
 }
 
@@ -133,19 +133,19 @@ class _Translations$auth$sv extends Translations$auth$en {
 	@override String get signInWithPlex => 'Logga in med Plex';
 	@override String get showQRCode => 'Visa QR-kod';
 	@override String get authenticate => 'Verifiera';
-	@override String get authenticationTimeout => 'Autentiseringen tog för lång tid. Försök igen.';
-	@override String get scanQRToSignIn => 'Skanna QR-koden för att logga in';
-	@override String get waitingForAuth => 'Väntar på autentisering...\nLogga in från din webbläsare.';
-	@override String get useBrowser => 'Använd webbläsare';
+	@override String get authenticationTimeout => 'Autentiseringen tog fÃ¶r lÃ¥ng tid. FÃ¶rsÃ¶k igen.';
+	@override String get scanQRToSignIn => 'Skanna QR-koden fÃ¶r att logga in';
+	@override String get waitingForAuth => 'VÃ¤ntar pÃ¥ autentisering...\nLogga in frÃ¥n din webblÃ¤sare.';
+	@override String get useBrowser => 'AnvÃ¤nd webblÃ¤sare';
 	@override String get or => 'eller';
 	@override String connectToMediaBrowser({required Object product}) => 'Anslut till ${product}';
 	@override String get quickConnect => 'Quick Connect';
-	@override String get useQuickConnect => 'Använd Quick Connect';
-	@override String get quickConnectInstructions => 'Öppna Quick Connect i Jellyfin och ange den här koden.';
-	@override String get quickConnectWaiting => 'Väntar på godkännande…';
+	@override String get useQuickConnect => 'AnvÃ¤nd Quick Connect';
+	@override String get quickConnectInstructions => 'Ã–ppna Quick Connect i Jellyfin och ange den hÃ¤r koden.';
+	@override String get quickConnectWaiting => 'VÃ¤ntar pÃ¥ godkÃ¤nnandeâ€¦';
 	@override String get quickConnectCancel => 'Avbryt';
-	@override String get quickConnectExpired => 'Quick Connect har gått ut. Försök igen.';
-	@override String get localDataRecoveryRequired => 'Plezy kunde inte återställa lokala inloggningsuppgifter och väntande uppspelningsdata på ett säkert sätt. Logga in igen.';
+	@override String get quickConnectExpired => 'Quick Connect har gÃ¥tt ut. FÃ¶rsÃ¶k igen.';
+	@override String get localDataRecoveryRequired => 'Frenzy kunde inte Ã¥terstÃ¤lla lokala inloggningsuppgifter och vÃ¤ntande uppspelningsdata pÃ¥ ett sÃ¤kert sÃ¤tt. Logga in igen.';
 	@override String get pinCheckRejected => 'Plex PIN-kontrollen avvisades';
 }
 
@@ -158,50 +158,50 @@ class _Translations$common$sv extends Translations$common$en {
 	// Translations
 	@override String get cancel => 'Avbryt';
 	@override String get save => 'Spara';
-	@override String get close => 'Stäng';
+	@override String get close => 'StÃ¤ng';
 	@override String get clear => 'Rensa';
-	@override String get reset => 'Återställ';
+	@override String get reset => 'Ã…terstÃ¤ll';
 	@override String get later => 'Senare';
 	@override String get submit => 'Skicka';
-	@override String get confirm => 'Bekräfta';
-	@override String get retry => 'Försök igen';
+	@override String get confirm => 'BekrÃ¤fta';
+	@override String get retry => 'FÃ¶rsÃ¶k igen';
 	@override String get logout => 'Logga ut';
-	@override String get unknown => 'Okänd';
+	@override String get unknown => 'OkÃ¤nd';
 	@override String get refresh => 'Uppdatera';
 	@override String get yes => 'Ja';
 	@override String get no => 'Nej';
 	@override String get delete => 'Ta bort';
 	@override String get edit => 'Redigera';
 	@override String get shuffle => 'Blanda';
-	@override String get addTo => 'Lägg till i...';
+	@override String get addTo => 'LÃ¤gg till i...';
 	@override String get createNew => 'Skapa ny';
 	@override String get connect => 'Anslut';
-	@override String get disconnect => 'Koppla från';
+	@override String get disconnect => 'Koppla frÃ¥n';
 	@override String get play => 'Spela';
 	@override String get pause => 'Pausa';
-	@override String get resume => 'Återuppta';
+	@override String get resume => 'Ã…teruppta';
 	@override String get error => 'Fel';
-	@override String get search => 'Sök';
+	@override String get search => 'SÃ¶k';
 	@override String get home => 'Hem';
 	@override String get back => 'Tillbaka';
-	@override String get settings => 'Inställningar';
-	@override String get mute => 'Stäng av ljudet';
+	@override String get settings => 'InstÃ¤llningar';
+	@override String get mute => 'StÃ¤ng av ljudet';
 	@override String get ok => 'OK';
 	@override String get off => 'Av';
 	@override String get options => 'Alternativ';
-	@override String seasonNumber({required Object number}) => 'Säsong ${number}';
+	@override String seasonNumber({required Object number}) => 'SÃ¤song ${number}';
 	@override String episodeNumberTitle({required Object number, required Object title}) => 'Avsnitt ${number} - ${title}';
 	@override String chapterNumber({required Object number}) => 'Kapitel ${number}';
-	@override String get reconnect => 'Återanslut';
+	@override String get reconnect => 'Ã…teranslut';
 	@override String get viewAll => 'Visa alla';
-	@override String get checkingNetwork => 'Kontrollerar nätverk...';
+	@override String get checkingNetwork => 'Kontrollerar nÃ¤tverk...';
 	@override String get loadingServers => 'Laddar servrar...';
 	@override String get connectingToServers => 'Ansluter till servrar...';
-	@override String get startingOfflineMode => 'Startar offlineläge...';
+	@override String get startingOfflineMode => 'Startar offlinelÃ¤ge...';
 	@override String get loading => 'Laddar...';
-	@override String get fullscreen => 'Helskärm';
-	@override String get exitFullscreen => 'Avsluta helskärm';
-	@override String get pressBackAgainToExit => 'Tryck bakåt igen för att avsluta';
+	@override String get fullscreen => 'HelskÃ¤rm';
+	@override String get exitFullscreen => 'Avsluta helskÃ¤rm';
+	@override String get pressBackAgainToExit => 'Tryck bakÃ¥t igen fÃ¶r att avsluta';
 	@override late final _Translations$common$ratingSource$sv ratingSource = _Translations$common$ratingSource$sv._(_root);
 	@override String get notAvailable => 'N/A';
 	@override String get url => 'URL';
@@ -218,7 +218,7 @@ class _Translations$screens$sv extends Translations$screens$en {
 	// Translations
 	@override String get licenses => 'Licenser';
 	@override String get switchProfile => 'Byt profil';
-	@override String get subtitleStyling => 'Utseende för undertexter';
+	@override String get subtitleStyling => 'Utseende fÃ¶r undertexter';
 	@override String get mpvConfig => 'mpv.conf';
 	@override String get logs => 'Loggar';
 }
@@ -230,13 +230,13 @@ class _Translations$update$sv extends Translations$update$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get available => 'Uppdatering tillgänglig';
-	@override String versionAvailable({required Object version}) => 'Version ${version} är tillgänglig';
+	@override String get available => 'Uppdatering tillgÃ¤nglig';
+	@override String versionAvailable({required Object version}) => 'Version ${version} Ã¤r tillgÃ¤nglig';
 	@override String currentVersion({required Object version}) => 'Nuvarande: ${version}';
-	@override String get skipVersion => 'Hoppa över denna version';
+	@override String get skipVersion => 'Hoppa Ã¶ver denna version';
 	@override String get viewRelease => 'Visa versionsinformation';
 	@override String get latestVersion => 'Du har den senaste versionen';
-	@override String get checkFailed => 'Det gick inte att söka efter uppdateringar';
+	@override String get checkFailed => 'Det gick inte att sÃ¶ka efter uppdateringar';
 }
 
 // Path: supporter
@@ -247,22 +247,22 @@ class _Translations$supporter$sv extends Translations$supporter$en {
 
 	// Translations
 	@override String get title => 'Tema- och ikonpaket';
-	@override String get intro => 'Ett valfritt engångsköp med kosmetiska extrafunktioner:';
-	@override String get presetThemes => 'Förinställda teman';
-	@override String get presetThemesDescription => 'Glöd, Glaciär, Skog, Plommon och Papper';
+	@override String get intro => 'Ett valfritt engÃ¥ngskÃ¶p med kosmetiska extrafunktioner:';
+	@override String get presetThemes => 'FÃ¶rinstÃ¤llda teman';
+	@override String get presetThemesDescription => 'GlÃ¶d, GlaciÃ¤r, Skog, Plommon och Papper';
 	@override String get customTheme => 'Anpassat tema';
-	@override String get customThemeDescription => 'Välj alla färger själv';
+	@override String get customThemeDescription => 'VÃ¤lj alla fÃ¤rger sjÃ¤lv';
 	@override String get appIcons => 'Appikoner';
-	@override String get appIconsDescription => 'Välj en alternativ Plezy-ikon';
-	@override String buy({required Object price}) => 'Köp för ${price}';
-	@override String get loadingPrice => 'Hämtar pris...';
-	@override String get restore => 'Återställ köp';
-	@override String get pending => 'Ditt köp väntar på betalning eller godkännande. Extrafunktionerna låses upp så snart butiken har slutfört det.';
-	@override String get thankYouTitle => 'Tack för ditt köp';
-	@override String get thankYouBody => 'Tema- och ikonpaketet är upplåst.';
-	@override String get tileSubtitle => 'Lås upp teman och appikoner med ett engångsköp';
-	@override String get tileSubtitleThemesOnly => 'Lås upp teman med ett engångsköp';
-	@override String get tileUnlocked => 'Upplåst — tack för ditt köp';
+	@override String get appIconsDescription => 'VÃ¤lj en alternativ Frenzy-ikon';
+	@override String buy({required Object price}) => 'KÃ¶p fÃ¶r ${price}';
+	@override String get loadingPrice => 'HÃ¤mtar pris...';
+	@override String get restore => 'Ã…terstÃ¤ll kÃ¶p';
+	@override String get pending => 'Ditt kÃ¶p vÃ¤ntar pÃ¥ betalning eller godkÃ¤nnande. Extrafunktionerna lÃ¥ses upp sÃ¥ snart butiken har slutfÃ¶rt det.';
+	@override String get thankYouTitle => 'Tack fÃ¶r ditt kÃ¶p';
+	@override String get thankYouBody => 'Tema- och ikonpaketet Ã¤r upplÃ¥st.';
+	@override String get tileSubtitle => 'LÃ¥s upp teman och appikoner med ett engÃ¥ngskÃ¶p';
+	@override String get tileSubtitleThemesOnly => 'LÃ¥s upp teman med ett engÃ¥ngskÃ¶p';
+	@override String get tileUnlocked => 'UpplÃ¥st â€” tack fÃ¶r ditt kÃ¶p';
 	@override late final _Translations$supporter$errors$sv errors = _Translations$supporter$errors$sv._(_root);
 }
 
@@ -273,20 +273,20 @@ class _Translations$settings$sv extends Translations$settings$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Inställningar';
-	@override String get supportDeveloper => 'Stöd Plezy';
-	@override String get supportDeveloperDescription => 'Donera via Liberapay för att finansiera utvecklingen';
-	@override String get language => 'Språk';
+	@override String get title => 'InstÃ¤llningar';
+	@override String get supportDeveloper => 'StÃ¶d Frenzy';
+	@override String get supportDeveloperDescription => 'Donera via Liberapay fÃ¶r att finansiera utvecklingen';
+	@override String get language => 'SprÃ¥k';
 	@override String get theme => 'Tema';
 	@override String get appearance => 'Utseende';
 	@override String get videoPlayback => 'Videouppspelning';
 	@override String get videoPlaybackDescription => 'Konfigurera uppspelningsbeteende';
 	@override String get advanced => 'Avancerat';
-	@override String get episodePosterMode => 'Stil för avsnittsaffisch';
+	@override String get episodePosterMode => 'Stil fÃ¶r avsnittsaffisch';
 	@override String get seriesPoster => 'Serieaffisch';
-	@override String get seasonPoster => 'Säsongsaffisch';
+	@override String get seasonPoster => 'SÃ¤songsaffisch';
 	@override String get episodeThumbnail => 'Miniatyr';
-	@override String get showHeroSectionDescription => 'Visa en karusell med utvalt innehåll på startsidan';
+	@override String get showHeroSectionDescription => 'Visa en karusell med utvalt innehÃ¥ll pÃ¥ startsidan';
 	@override String get secondsLabel => 'Sekunder';
 	@override String get minutesLabel => 'Minuter';
 	@override String get secondsShort => 's';
@@ -294,10 +294,10 @@ class _Translations$settings$sv extends Translations$settings$en {
 	@override String durationHint({required Object min, required Object max}) => 'Ange tid (${min}-${max})';
 	@override String get systemTheme => 'System';
 	@override String get lightTheme => 'Ljust';
-	@override String get darkTheme => 'Mörkt';
+	@override String get darkTheme => 'MÃ¶rkt';
 	@override String get oledTheme => 'OLED';
-	@override String get emberTheme => 'Glöd';
-	@override String get glacierTheme => 'Glaciär';
+	@override String get emberTheme => 'GlÃ¶d';
+	@override String get glacierTheme => 'GlaciÃ¤r';
 	@override String get forestTheme => 'Skog';
 	@override String get plumTheme => 'Plommon';
 	@override String get paperTheme => 'Papper';
@@ -305,310 +305,310 @@ class _Translations$settings$sv extends Translations$settings$en {
 	@override String get displayScale => 'Skalning';
 	@override String get compact => 'Kompakt';
 	@override String get comfortable => 'Luftig';
-	@override String get gridSpacing => 'Rutnätsavstånd';
-	@override String get gridSpacingTight => 'Tätt';
+	@override String get gridSpacing => 'RutnÃ¤tsavstÃ¥nd';
+	@override String get gridSpacingTight => 'TÃ¤tt';
 	@override String get gridSpacingNormal => 'Normal';
 	@override String get gridSpacingSpacious => 'Rymligt';
-	@override String get tvCornerSpotlightBackdrop => 'Bakgrundsbild för utvalt innehåll i hörnet';
-	@override String get tvCornerSpotlightBackdropDescription => 'Visa bakgrundsbilden för utvalt innehåll i övre högra hörnet i stället för över hela skärmen';
-	@override String get viewMode => 'Visningsläge';
-	@override String get gridView => 'Rutnät';
+	@override String get tvCornerSpotlightBackdrop => 'Bakgrundsbild fÃ¶r utvalt innehÃ¥ll i hÃ¶rnet';
+	@override String get tvCornerSpotlightBackdropDescription => 'Visa bakgrundsbilden fÃ¶r utvalt innehÃ¥ll i Ã¶vre hÃ¶gra hÃ¶rnet i stÃ¤llet fÃ¶r Ã¶ver hela skÃ¤rmen';
+	@override String get viewMode => 'VisningslÃ¤ge';
+	@override String get gridView => 'RutnÃ¤t';
 	@override String get listView => 'Lista';
-	@override String get showHeroSection => 'Visa utvalt innehåll';
-	@override String get continueWatchingAction => 'Åtgärd för Fortsätt titta';
+	@override String get showHeroSection => 'Visa utvalt innehÃ¥ll';
+	@override String get continueWatchingAction => 'Ã…tgÃ¤rd fÃ¶r FortsÃ¤tt titta';
 	@override String get continueWatchingPlay => 'Spela';
-	@override String get continueWatchingDetails => 'Öppna detaljer';
-	@override String get episodeAction => 'Åtgärd för avsnitt';
+	@override String get continueWatchingDetails => 'Ã–ppna detaljer';
+	@override String get episodeAction => 'Ã…tgÃ¤rd fÃ¶r avsnitt';
 	@override String get episodePlay => 'Spela';
-	@override String get episodeDetails => 'Öppna detaljer';
-	@override String get useGlobalHubs => 'Använd startsidans layout';
-	@override String get useGlobalHubsDescription => 'Visa en gemensam layout på startsidan. Annars används bibliotekens rekommendationer.';
-	@override String get showServerNameOnHubs => 'Visa servernamn i innehållssektioner';
-	@override String get showServerNameOnHubsDescription => 'Visa alltid servernamnet i innehållssektionernas rubriker.';
+	@override String get episodeDetails => 'Ã–ppna detaljer';
+	@override String get useGlobalHubs => 'AnvÃ¤nd startsidans layout';
+	@override String get useGlobalHubsDescription => 'Visa en gemensam layout pÃ¥ startsidan. Annars anvÃ¤nds bibliotekens rekommendationer.';
+	@override String get showServerNameOnHubs => 'Visa servernamn i innehÃ¥llssektioner';
+	@override String get showServerNameOnHubsDescription => 'Visa alltid servernamnet i innehÃ¥llssektionernas rubriker.';
 	@override String get groupLibrariesByServer => 'Gruppera bibliotek efter server';
-	@override String get groupLibrariesByServerDescription => 'Gruppera biblioteken i sidofältet under respektive medieserver.';
-	@override String get alwaysKeepSidebarOpen => 'Håll alltid sidofältet öppet';
-	@override String get alwaysKeepSidebarOpenDescription => 'Sidofältet förblir utfällt och innehållsytan anpassas efter det';
+	@override String get groupLibrariesByServerDescription => 'Gruppera biblioteken i sidofÃ¤ltet under respektive medieserver.';
+	@override String get alwaysKeepSidebarOpen => 'HÃ¥ll alltid sidofÃ¤ltet Ã¶ppet';
+	@override String get alwaysKeepSidebarOpenDescription => 'SidofÃ¤ltet fÃ¶rblir utfÃ¤llt och innehÃ¥llsytan anpassas efter det';
 	@override String get showUnwatchedCount => 'Visa antal osedda';
-	@override String get showUnwatchedCountDescription => 'Visa antal osedda avsnitt för serier och säsonger';
+	@override String get showUnwatchedCountDescription => 'Visa antal osedda avsnitt fÃ¶r serier och sÃ¤songer';
 	@override String get showWatchedIndicators => 'Visa seddmarkeringar';
-	@override String get showWatchedIndicatorsDescription => 'Visa en bock på sedda filmer, serier och avsnitt';
-	@override String get showEpisodeNumberOnCards => 'Visa avsnittsnummer på kort';
-	@override String get showEpisodeNumberOnCardsDescription => 'Visa säsongs- och avsnittsnummer på avsnittskort';
-	@override String get showSeasonPostersOnTabs => 'Visa säsongsaffischer på flikar';
-	@override String get showSeasonPostersOnTabsDescription => 'Visa affischen för varje säsong ovanför dess flik';
-	@override String get tvFullCardLayout => 'Heltäckande TV-kort';
-	@override String get tvFullCardLayoutDescription => 'Använd TV-kort med enbart bild och skådespelarnamn ovanpå';
+	@override String get showWatchedIndicatorsDescription => 'Visa en bock pÃ¥ sedda filmer, serier och avsnitt';
+	@override String get showEpisodeNumberOnCards => 'Visa avsnittsnummer pÃ¥ kort';
+	@override String get showEpisodeNumberOnCardsDescription => 'Visa sÃ¤songs- och avsnittsnummer pÃ¥ avsnittskort';
+	@override String get showSeasonPostersOnTabs => 'Visa sÃ¤songsaffischer pÃ¥ flikar';
+	@override String get showSeasonPostersOnTabsDescription => 'Visa affischen fÃ¶r varje sÃ¤song ovanfÃ¶r dess flik';
+	@override String get tvFullCardLayout => 'HeltÃ¤ckande TV-kort';
+	@override String get tvFullCardLayoutDescription => 'AnvÃ¤nd TV-kort med enbart bild och skÃ¥despelarnamn ovanpÃ¥';
 	@override String get focusGlow => 'Fokusmarkering';
 	@override String get focusGlowDescription => 'Visa ett mjukt sken runt kortet som har fokus';
 	@override String get visualEffects => 'Visuella effekter';
 	@override String get visualEffectsAuto => 'Automatiskt';
-	@override String get visualEffectsAutoDescription => 'Minska effekterna automatiskt på enheter med begränsad prestanda';
-	@override String get visualEffectsFull => 'Fullständiga';
+	@override String get visualEffectsAutoDescription => 'Minska effekterna automatiskt pÃ¥ enheter med begrÃ¤nsad prestanda';
+	@override String get visualEffectsFull => 'FullstÃ¤ndiga';
 	@override String get visualEffectsReduced => 'Minskade';
-	@override String get visualEffectsReducedDescription => 'Färre animationer och grafik med lägre upplösning';
-	@override String get hideSpoilers => 'Dölj spoilers för osedda avsnitt';
-	@override String get hideSpoilersDescription => 'Gör miniatyrbilder och beskrivningar oskarpa för osedda avsnitt';
+	@override String get visualEffectsReducedDescription => 'FÃ¤rre animationer och grafik med lÃ¤gre upplÃ¶sning';
+	@override String get hideSpoilers => 'DÃ¶lj spoilers fÃ¶r osedda avsnitt';
+	@override String get hideSpoilersDescription => 'GÃ¶r miniatyrbilder och beskrivningar oskarpa fÃ¶r osedda avsnitt';
 	@override String get playerBackend => 'Uppspelningsmotor';
 	@override String get exoPlayer => 'ExoPlayer';
 	@override String get mpv => 'mpv';
-	@override String get hardwareDecoding => 'Hårdvaruavkodning';
-	@override String get hardwareDecodingDescription => 'Använd hårdvaruacceleration när tillgängligt';
+	@override String get hardwareDecoding => 'HÃ¥rdvaruavkodning';
+	@override String get hardwareDecodingDescription => 'AnvÃ¤nd hÃ¥rdvaruacceleration nÃ¤r tillgÃ¤ngligt';
 	@override String get playbackBuffer => 'Uppspelningsbuffert';
 	@override String get playbackBufferAuto => 'Auto (rekommenderas)';
 	@override String get playbackBufferLarge => 'Stor';
 	@override String get playbackBufferExtraLarge => 'Extra stor';
-	@override String get playbackBufferDescription => 'Buffrar mer mot instabila anslutningar. Begränsas även av buffertstorleken.';
+	@override String get playbackBufferDescription => 'Buffrar mer mot instabila anslutningar. BegrÃ¤nsas Ã¤ven av buffertstorleken.';
 	@override String get defaultQualityTitle => 'Standardkvalitet';
-	@override String get cellularQualityTitle => 'Standardkvalitet på mobildata';
+	@override String get cellularQualityTitle => 'Standardkvalitet pÃ¥ mobildata';
 	@override String get cellularQualitySameAsDefault => 'Samma som standardkvalitet';
 	@override String get directPlayCoveredQuality => 'Spela mindre videor i originalkvalitet';
-	@override String get directPlayCoveredQualityDescription => 'Direktspela videor som redan ligger inom kvalitetsgränsen i stället för att transkoda dem';
+	@override String get directPlayCoveredQualityDescription => 'Direktspela videor som redan ligger inom kvalitetsgrÃ¤nsen i stÃ¤llet fÃ¶r att transkoda dem';
 	@override String get videoCodecs => 'Videokodekar';
 	@override String get videoCodecsDescription => 'Kodekar utan bock transkodas av servern';
 	@override String get videoCodecsAlwaysAccepted => 'Accepteras alltid';
 	@override String get musicQualityTitle => 'Musikkvalitet';
-	@override String get subtitleStyling => 'Utseende för undertexter';
+	@override String get subtitleStyling => 'Utseende fÃ¶r undertexter';
 	@override String get subtitleStylingDescription => 'Anpassa undertexternas utseende';
 	@override String get smallSkipDuration => 'Litet hoppsteg';
 	@override String get largeSkipDuration => 'Stort hoppsteg';
-	@override String get rewindOnResume => 'Spola tillbaka vid återupptagning';
+	@override String get rewindOnResume => 'Spola tillbaka vid Ã¥terupptagning';
 	@override String secondsUnit({required Object seconds}) => '${seconds} sekunder';
-	@override String get defaultSleepTimer => 'Förvald insomningstimer';
+	@override String get defaultSleepTimer => 'FÃ¶rvald insomningstimer';
 	@override String minutesUnit({required Object minutes}) => '${minutes} minuter';
-	@override String get rememberTrackSelections => 'Kom ihåg spårval per serie/film';
-	@override String get rememberTrackSelectionsDescription => 'Kom ihåg ljud- och undertextval per titel';
-	@override String get rememberTrackSelectionsBackendRule => 'Plex sparar varje val på servern per fil; Jellyfin aktiverar även kontots Kom ihåg val; Emby stöds inte';
-	@override String get followServerTrackSelections => 'Använd serverns spårval per avsnitt';
-	@override String get followServerTrackSelectionsDescription => 'Vid avsnittsbyte används ljudet och undertexterna som valts på servern i stället för att föra över det aktuella valet';
-	@override String get resumeMusicOnLaunch => 'Kom ihåg musiksession';
-	@override String get resumeMusicOnLaunchDescription => 'Öppna den senaste låten pausad där den slutade när appen startar';
-	@override String get showChapterMarkersOnTimeline => 'Visa kapitelmarkörer på tidslinjen';
-	@override String get showChapterMarkersOnTimelineDescription => 'Dela upp tidslinjen vid kapitelgränser';
+	@override String get rememberTrackSelections => 'Kom ihÃ¥g spÃ¥rval per serie/film';
+	@override String get rememberTrackSelectionsDescription => 'Kom ihÃ¥g ljud- och undertextval per titel';
+	@override String get rememberTrackSelectionsBackendRule => 'Plex sparar varje val pÃ¥ servern per fil; Jellyfin aktiverar Ã¤ven kontots Kom ihÃ¥g val; Emby stÃ¶ds inte';
+	@override String get followServerTrackSelections => 'AnvÃ¤nd serverns spÃ¥rval per avsnitt';
+	@override String get followServerTrackSelectionsDescription => 'Vid avsnittsbyte anvÃ¤nds ljudet och undertexterna som valts pÃ¥ servern i stÃ¤llet fÃ¶r att fÃ¶ra Ã¶ver det aktuella valet';
+	@override String get resumeMusicOnLaunch => 'Kom ihÃ¥g musiksession';
+	@override String get resumeMusicOnLaunchDescription => 'Ã–ppna den senaste lÃ¥ten pausad dÃ¤r den slutade nÃ¤r appen startar';
+	@override String get showChapterMarkersOnTimeline => 'Visa kapitelmarkÃ¶rer pÃ¥ tidslinjen';
+	@override String get showChapterMarkersOnTimelineDescription => 'Dela upp tidslinjen vid kapitelgrÃ¤nser';
 	@override String get specialsOrdering => 'Specialavsnitt i episodordning';
 	@override String get specialsOrderingDescription => 'Var specialavsnitt spelas upp i seriens visningsordning';
-	@override String get specialsOrderingServer => 'Följ serverordningen';
-	@override String get specialsOrderingAirDate => 'Infoga efter sändningsdatum';
-	@override String get specialsOrderingLast => 'Efter vanliga säsonger';
-	@override String get clickVideoTogglesPlayback => 'Klicka på videon för att spela upp eller pausa';
-	@override String get clickVideoTogglesPlaybackDescription => 'Klicka på videon för att spela upp eller pausa i stället för att visa kontrollerna.';
+	@override String get specialsOrderingServer => 'FÃ¶lj serverordningen';
+	@override String get specialsOrderingAirDate => 'Infoga efter sÃ¤ndningsdatum';
+	@override String get specialsOrderingLast => 'Efter vanliga sÃ¤songer';
+	@override String get clickVideoTogglesPlayback => 'Klicka pÃ¥ videon fÃ¶r att spela upp eller pausa';
+	@override String get clickVideoTogglesPlaybackDescription => 'Klicka pÃ¥ videon fÃ¶r att spela upp eller pausa i stÃ¤llet fÃ¶r att visa kontrollerna.';
 	@override String get videoPlayerControls => 'Videospelarens kontroller';
-	@override String get keyboardShortcuts => 'Tangentbordsgenvägar';
-	@override String get keyboardShortcutsDescription => 'Anpassa tangentbordsgenvägar';
+	@override String get keyboardShortcuts => 'TangentbordsgenvÃ¤gar';
+	@override String get keyboardShortcutsDescription => 'Anpassa tangentbordsgenvÃ¤gar';
 	@override String get videoPlayerNavigation => 'Navigering i videospelaren';
-	@override String get videoPlayerNavigationDescription => 'Använd piltangenter för att navigera videospelarens kontroller';
-	@override String get watchTogetherRelay => 'Reläserver för Titta tillsammans';
-	@override String get watchTogetherRelayDescription => 'Offentliga Open Watch Party-reläservrar om du inte anger en egen';
+	@override String get videoPlayerNavigationDescription => 'AnvÃ¤nd piltangenter fÃ¶r att navigera videospelarens kontroller';
+	@override String get watchTogetherRelay => 'RelÃ¤server fÃ¶r Titta tillsammans';
+	@override String get watchTogetherRelayDescription => 'Offentliga Open Watch Party-relÃ¤servrar om du inte anger en egen';
 	@override String get watchTogetherRelayHint => 'https://mitt-rela.exempel.se';
-	@override String get watchTogetherRelayInvalid => 'Ange en giltig HTTP- eller HTTPS-bas-URL för reläservern.';
+	@override String get watchTogetherRelayInvalid => 'Ange en giltig HTTP- eller HTTPS-bas-URL fÃ¶r relÃ¤servern.';
 	@override String get crashReporting => 'Kraschrapportering';
-	@override String get crashReportingDescription => 'Skicka kraschrapporter för att förbättra appen';
-	@override String get debugLogging => 'Felsökningsloggning';
-	@override String get debugLoggingDescription => 'Aktivera detaljerad loggning för felsökning';
+	@override String get crashReportingDescription => 'Skicka kraschrapporter fÃ¶r att fÃ¶rbÃ¤ttra appen';
+	@override String get debugLogging => 'FelsÃ¶kningsloggning';
+	@override String get debugLoggingDescription => 'Aktivera detaljerad loggning fÃ¶r felsÃ¶kning';
 	@override String get viewLogs => 'Visa loggar';
 	@override String get viewLogsDescription => 'Visa appens loggar';
 	@override String get clearImageCache => 'Rensa bildcache';
-	@override String get clearImageCacheDescription => 'Rensa cachad grafik och miniatyrer. Bilder kan laddas långsammare tills de hämtas igen.';
+	@override String get clearImageCacheDescription => 'Rensa cachad grafik och miniatyrer. Bilder kan laddas lÃ¥ngsammare tills de hÃ¤mtas igen.';
 	@override String get clearImageCacheSuccess => 'Bildcachen har rensats';
-	@override String get resetSettings => 'Återställ inställningarna';
-	@override String get resetSettingsDescription => 'Återställ standardinställningarna. Det går inte att ångra.';
-	@override String get resetSettingsSuccess => 'Inställningarna har återställts';
-	@override String get backup => 'Säkerhetskopia';
-	@override String get exportSettings => 'Exportera inställningar';
-	@override String get exportSettingsDescription => 'Spara dina inställningar till en fil';
-	@override String get exportSettingsSuccess => 'Inställningar exporterade';
-	@override String get importSettings => 'Importera inställningar';
-	@override String get importSettingsDescription => 'Återställ inställningar från en fil';
-	@override String get importSettingsConfirm => 'Detta ersätter dina nuvarande inställningar. Fortsätta?';
-	@override String get importSettingsSuccess => 'Inställningar importerade';
-	@override String get importSettingsInvalidFile => 'Filen är inte en giltig export av Plezy-inställningar';
-	@override String get importSettingsNoUser => 'Logga in innan du importerar inställningar';
-	@override String get shortcutsReset => 'Genvägarna har återställts till standard';
-	@override String get resetShortcutsConfirm => 'Detta ersätter dina anpassade genvägar med standardgenvägarna. Fortsätta?';
+	@override String get resetSettings => 'Ã…terstÃ¤ll instÃ¤llningarna';
+	@override String get resetSettingsDescription => 'Ã…terstÃ¤ll standardinstÃ¤llningarna. Det gÃ¥r inte att Ã¥ngra.';
+	@override String get resetSettingsSuccess => 'InstÃ¤llningarna har Ã¥terstÃ¤llts';
+	@override String get backup => 'SÃ¤kerhetskopia';
+	@override String get exportSettings => 'Exportera instÃ¤llningar';
+	@override String get exportSettingsDescription => 'Spara dina instÃ¤llningar till en fil';
+	@override String get exportSettingsSuccess => 'InstÃ¤llningar exporterade';
+	@override String get importSettings => 'Importera instÃ¤llningar';
+	@override String get importSettingsDescription => 'Ã…terstÃ¤ll instÃ¤llningar frÃ¥n en fil';
+	@override String get importSettingsConfirm => 'Detta ersÃ¤tter dina nuvarande instÃ¤llningar. FortsÃ¤tta?';
+	@override String get importSettingsSuccess => 'InstÃ¤llningar importerade';
+	@override String get importSettingsInvalidFile => 'Filen Ã¤r inte en giltig export av Frenzy-instÃ¤llningar';
+	@override String get importSettingsNoUser => 'Logga in innan du importerar instÃ¤llningar';
+	@override String get shortcutsReset => 'GenvÃ¤garna har Ã¥terstÃ¤llts till standard';
+	@override String get resetShortcutsConfirm => 'Detta ersÃ¤tter dina anpassade genvÃ¤gar med standardgenvÃ¤garna. FortsÃ¤tta?';
 	@override String get about => 'Om';
 	@override String get aboutDescription => 'Appinformation och licenser';
 	@override String get updates => 'Uppdateringar';
-	@override String get updateAvailable => 'Uppdatering tillgänglig';
+	@override String get updateAvailable => 'Uppdatering tillgÃ¤nglig';
 	@override String get checkForUpdates => 'Kontrollera uppdateringar';
 	@override String get autoCheckUpdatesOnStartup => 'Kontrollera uppdateringar automatiskt vid start';
-	@override String get autoCheckUpdatesOnStartupDescription => 'Meddela när en uppdatering finns vid start';
+	@override String get autoCheckUpdatesOnStartupDescription => 'Meddela nÃ¤r en uppdatering finns vid start';
 	@override String get validationErrorEnterNumber => 'Ange ett giltigt tal';
-	@override String validationErrorDuration({required Object min, required Object max, required Object unit}) => 'Tiden måste vara mellan ${min} och ${max} ${unit}';
-	@override String shortcutAlreadyAssigned({required Object action}) => 'Genvägen används redan för ${action}';
-	@override String shortcutUpdated({required Object action}) => 'Genvägen för ${action} har uppdaterats';
-	@override String get saveFailed => 'Det gick inte att spara ändringarna. Försök igen.';
-	@override String get autoPlayAndSkip => 'Autouppspelning och hoppa över';
-	@override String get autoPlayNextEpisode => 'Spela nästa avsnitt automatiskt';
-	@override String get autoPlayNextEpisodeDescription => 'Starta nästa avsnitt automatiskt när det aktuella avsnittet slutar';
-	@override String get shuffleStartsFromBeginning => 'Blanda från början';
-	@override String get shuffleStartsFromBeginningDescription => 'Starta varje avsnitt från början vid blandad uppspelning i stället för att återuppta';
-	@override String get playNextCountdown => 'Nedräkning för nästa avsnitt';
+	@override String validationErrorDuration({required Object min, required Object max, required Object unit}) => 'Tiden mÃ¥ste vara mellan ${min} och ${max} ${unit}';
+	@override String shortcutAlreadyAssigned({required Object action}) => 'GenvÃ¤gen anvÃ¤nds redan fÃ¶r ${action}';
+	@override String shortcutUpdated({required Object action}) => 'GenvÃ¤gen fÃ¶r ${action} har uppdaterats';
+	@override String get saveFailed => 'Det gick inte att spara Ã¤ndringarna. FÃ¶rsÃ¶k igen.';
+	@override String get autoPlayAndSkip => 'Autouppspelning och hoppa Ã¶ver';
+	@override String get autoPlayNextEpisode => 'Spela nÃ¤sta avsnitt automatiskt';
+	@override String get autoPlayNextEpisodeDescription => 'Starta nÃ¤sta avsnitt automatiskt nÃ¤r det aktuella avsnittet slutar';
+	@override String get shuffleStartsFromBeginning => 'Blanda frÃ¥n bÃ¶rjan';
+	@override String get shuffleStartsFromBeginningDescription => 'Starta varje avsnitt frÃ¥n bÃ¶rjan vid blandad uppspelning i stÃ¤llet fÃ¶r att Ã¥teruppta';
+	@override String get playNextCountdown => 'NedrÃ¤kning fÃ¶r nÃ¤sta avsnitt';
 	@override String get playNextCountdownImmediate => 'Spela direkt';
-	@override String get skipIntroMode => 'Hoppa över intro';
-	@override String get skipIntroModeOffDescription => 'Spela intron som vanligt utan knapp för att hoppa över';
-	@override String get skipIntroModeButtonDescription => 'Visa en knapp för att hoppa över när ett intro börjar';
-	@override String get skipIntroModeAutoDescription => 'Hoppa över intron automatiskt efter fördröjningen nedan';
-	@override String get skipCreditsMode => 'Hoppa över eftertexter';
-	@override String get skipCreditsModeOffDescription => 'Spela eftertexterna som vanligt utan knapp för att hoppa över';
-	@override String get skipCreditsModeButtonDescription => 'Visa en knapp för att hoppa över när eftertexterna börjar';
-	@override String get skipCreditsModeAutoDescription => 'Hoppa över eftertexterna automatiskt och spela nästa avsnitt';
+	@override String get skipIntroMode => 'Hoppa Ã¶ver intro';
+	@override String get skipIntroModeOffDescription => 'Spela intron som vanligt utan knapp fÃ¶r att hoppa Ã¶ver';
+	@override String get skipIntroModeButtonDescription => 'Visa en knapp fÃ¶r att hoppa Ã¶ver nÃ¤r ett intro bÃ¶rjar';
+	@override String get skipIntroModeAutoDescription => 'Hoppa Ã¶ver intron automatiskt efter fÃ¶rdrÃ¶jningen nedan';
+	@override String get skipCreditsMode => 'Hoppa Ã¶ver eftertexter';
+	@override String get skipCreditsModeOffDescription => 'Spela eftertexterna som vanligt utan knapp fÃ¶r att hoppa Ã¶ver';
+	@override String get skipCreditsModeButtonDescription => 'Visa en knapp fÃ¶r att hoppa Ã¶ver nÃ¤r eftertexterna bÃ¶rjar';
+	@override String get skipCreditsModeAutoDescription => 'Hoppa Ã¶ver eftertexterna automatiskt och spela nÃ¤sta avsnitt';
 	@override String get skipMarkerModeOff => 'Av';
 	@override String get skipMarkerModeButton => 'Visa knapp';
 	@override String get skipMarkerModeAuto => 'Automatiskt';
-	@override String get forceSkipMarkerFallback => 'Tvinga reservmarkörer';
-	@override String get forceSkipMarkerFallbackDescription => 'Använd mönster i kapiteltitlar även när Plex har markörer';
-	@override String get autoSkipDelay => 'Fördröjning före automatiskt hopp';
-	@override String autoSkipDelayDescription({required Object seconds}) => 'Vänta ${seconds} sekunder innan innehållet hoppas över automatiskt';
-	@override String get introPattern => 'Intromarkörsmönster';
-	@override String get introPatternDescription => 'Reguljärt uttryck för att matcha intromarkörer i kapiteltitlar';
-	@override String get creditsPattern => 'Eftertextmarkörsmönster';
-	@override String get creditsPatternDescription => 'Reguljärt uttryck för att matcha eftertextmarkörer i kapiteltitlar';
-	@override String get invalidRegex => 'Ogiltigt reguljärt uttryck';
-	@override String get regex => 'Reguljärt uttryck';
+	@override String get forceSkipMarkerFallback => 'Tvinga reservmarkÃ¶rer';
+	@override String get forceSkipMarkerFallbackDescription => 'AnvÃ¤nd mÃ¶nster i kapiteltitlar Ã¤ven nÃ¤r Plex har markÃ¶rer';
+	@override String get autoSkipDelay => 'FÃ¶rdrÃ¶jning fÃ¶re automatiskt hopp';
+	@override String autoSkipDelayDescription({required Object seconds}) => 'VÃ¤nta ${seconds} sekunder innan innehÃ¥llet hoppas Ã¶ver automatiskt';
+	@override String get introPattern => 'IntromarkÃ¶rsmÃ¶nster';
+	@override String get introPatternDescription => 'ReguljÃ¤rt uttryck fÃ¶r att matcha intromarkÃ¶rer i kapiteltitlar';
+	@override String get creditsPattern => 'EftertextmarkÃ¶rsmÃ¶nster';
+	@override String get creditsPatternDescription => 'ReguljÃ¤rt uttryck fÃ¶r att matcha eftertextmarkÃ¶rer i kapiteltitlar';
+	@override String get invalidRegex => 'Ogiltigt reguljÃ¤rt uttryck';
+	@override String get regex => 'ReguljÃ¤rt uttryck';
 	@override String get downloads => 'Nedladdningar';
-	@override String get downloadLocationDescription => 'Välj var nedladdat innehåll ska lagras';
+	@override String get downloadLocationDescription => 'VÃ¤lj var nedladdat innehÃ¥ll ska lagras';
 	@override String get downloadLocationDefault => 'Standard (appens lagring)';
 	@override String get downloadLocationCustom => 'Anpassad plats';
-	@override String get selectFolder => 'Välj mapp';
-	@override String get resetToDefault => 'Återställ standard';
+	@override String get selectFolder => 'VÃ¤lj mapp';
+	@override String get resetToDefault => 'Ã…terstÃ¤ll standard';
 	@override String currentPath({required Object path}) => 'Aktuell: ${path}';
-	@override String get downloadLocationChanged => 'Nedladdningsplats ändrad';
-	@override String get downloadLocationReset => 'Nedladdningsplats återställd till standard';
-	@override String get downloadLocationInvalid => 'Vald mapp är inte skrivbar';
-	@override String get downloadLocationPickerUnavailable => 'Mappval är inte tillgängligt på den här enheten';
+	@override String get downloadLocationChanged => 'Nedladdningsplats Ã¤ndrad';
+	@override String get downloadLocationReset => 'Nedladdningsplats Ã¥terstÃ¤lld till standard';
+	@override String get downloadLocationInvalid => 'Vald mapp Ã¤r inte skrivbar';
+	@override String get downloadLocationPickerUnavailable => 'Mappval Ã¤r inte tillgÃ¤ngligt pÃ¥ den hÃ¤r enheten';
 	@override String get downloadOnWifiOnly => 'Ladda endast ned via wifi';
-	@override String get downloadOnWifiOnlyDescription => 'Förhindra nedladdningar via mobildata';
+	@override String get downloadOnWifiOnlyDescription => 'FÃ¶rhindra nedladdningar via mobildata';
 	@override String get autoRemoveWatchedDownloads => 'Ta automatiskt bort sedda nedladdningar';
 	@override String get autoRemoveWatchedDownloadsDescription => 'Ta automatiskt bort sedda nedladdningar';
-	@override String get cellularDownloadBlocked => 'Nedladdningar blockeras via mobilnätet. Använd wifi eller ändra inställningen.';
+	@override String get cellularDownloadBlocked => 'Nedladdningar blockeras via mobilnÃ¤tet. AnvÃ¤nd wifi eller Ã¤ndra instÃ¤llningen.';
 	@override String get maxVolume => 'Maxvolym';
-	@override String get maxVolumeDescription => 'Tillåt att volymen höjs över 100 % för innehåll med låg ljudnivå';
+	@override String get maxVolumeDescription => 'TillÃ¥t att volymen hÃ¶js Ã¶ver 100 % fÃ¶r innehÃ¥ll med lÃ¥g ljudnivÃ¥';
 	@override String maxVolumePercent({required Object percent}) => '${percent} %';
 	@override String get discordRichPresence => 'Discord Rich Presence';
-	@override String get discordRichPresenceDescription => 'Visa vad du tittar på i Discord';
-	@override String get services => 'Tjänster';
+	@override String get discordRichPresenceDescription => 'Visa vad du tittar pÃ¥ i Discord';
+	@override String get services => 'TjÃ¤nster';
 	@override String get servicesDescription => 'Anslut Trakt, MyAnimeList, Seerr med mera';
-	@override String get manageLibrariesDescription => 'Ordna om och dölj bibliotek';
-	@override String get companionRemoteServer => 'Server för fjärrkontroll';
-	@override String get companionRemoteServerDescription => 'Tillåt att mobila enheter i nätverket styr appen';
-	@override String get companionRemoteServerStartFailed => 'Kunde inte starta servern för fjärrkontroll';
-	@override String get companionRemoteServerStopFailed => 'Kunde inte stoppa servern för fjärrkontroll';
+	@override String get manageLibrariesDescription => 'Ordna om och dÃ¶lj bibliotek';
+	@override String get companionRemoteServer => 'Server fÃ¶r fjÃ¤rrkontroll';
+	@override String get companionRemoteServerDescription => 'TillÃ¥t att mobila enheter i nÃ¤tverket styr appen';
+	@override String get companionRemoteServerStartFailed => 'Kunde inte starta servern fÃ¶r fjÃ¤rrkontroll';
+	@override String get companionRemoteServerStopFailed => 'Kunde inte stoppa servern fÃ¶r fjÃ¤rrkontroll';
 	@override String get autoPip => 'Automatisk bild-i-bild';
-	@override String get autoPipDescription => 'Aktivera bild-i-bild om du lämnar appen under uppspelning';
-	@override String get matchContentFrameRate => 'Matcha innehållets bildfrekvens';
-	@override String get matchContentFrameRateDescription => 'Matcha skärmens uppdateringsfrekvens med videoinnehållet';
-	@override String get matchContentResolution => 'Anpassa till innehållets upplösning';
-	@override String get matchContentResolutionDescription => 'Växlar skärmen till videons ursprungliga upplösning så att din TV sköter uppskalningen. Menyer och undertexter skalas också upp under uppspelning';
+	@override String get autoPipDescription => 'Aktivera bild-i-bild om du lÃ¤mnar appen under uppspelning';
+	@override String get matchContentFrameRate => 'Matcha innehÃ¥llets bildfrekvens';
+	@override String get matchContentFrameRateDescription => 'Matcha skÃ¤rmens uppdateringsfrekvens med videoinnehÃ¥llet';
+	@override String get matchContentResolution => 'Anpassa till innehÃ¥llets upplÃ¶sning';
+	@override String get matchContentResolutionDescription => 'VÃ¤xlar skÃ¤rmen till videons ursprungliga upplÃ¶sning sÃ¥ att din TV skÃ¶ter uppskalningen. Menyer och undertexter skalas ocksÃ¥ upp under uppspelning';
 	@override String get matchRefreshRate => 'Matcha uppdateringsfrekvens';
-	@override String get matchRefreshRateDescription => 'Matcha skärmens uppdateringsfrekvens i helskärm';
-	@override String get matchDynamicRange => 'Matcha dynamiskt omfång';
-	@override String get matchDynamicRangeDescription => 'Slå på HDR för HDR-innehåll och sedan tillbaka till SDR';
-	@override String get displaySwitchDelay => 'Fördröjning vid skärmbyte';
+	@override String get matchRefreshRateDescription => 'Matcha skÃ¤rmens uppdateringsfrekvens i helskÃ¤rm';
+	@override String get matchDynamicRange => 'Matcha dynamiskt omfÃ¥ng';
+	@override String get matchDynamicRangeDescription => 'SlÃ¥ pÃ¥ HDR fÃ¶r HDR-innehÃ¥ll och sedan tillbaka till SDR';
+	@override String get displaySwitchDelay => 'FÃ¶rdrÃ¶jning vid skÃ¤rmbyte';
 	@override String get tunneledPlayback => 'Tunneluppspelning';
-	@override String get tunneledPlaybackDescription => 'Använd videotunnling. Inaktivera om HDR-uppspelning visar svart video eller rörelser hackar.';
-	@override String get audioPassthrough => 'Ljudgenomströmning';
-	@override String get audioPassthroughDescription => 'Skicka Dolby-/DTS-ljud till receivern eller TV:n utan omkodning så att surroundljudet bevaras. Stäng av om inget ljud hörs.';
-	@override String get audioPassthroughDescriptionApple => 'Använd Apples inbyggda Dolby-avkodare för Dolby Digital Plus, inklusive Atmos. DTS och TrueHD spelas fortfarande upp som flerkanaligt PCM-ljud. Stäng av om inget ljud hörs.';
-	@override String get audioPassthroughDescriptionAppleSpatial => 'Använd Apples inbyggda Dolby-avkodare för Dolby Digital Plus, inklusive Atmos. På iOS, iPadOS och tvOS 26 eller senare spelas TrueHD Atmos och DTS:X upp som rumsligt ljud. Övriga DTS- och TrueHD-spår spelas upp som flerkanaligt PCM-ljud. Stäng av om inget ljud hörs.';
-	@override String get audioPassthroughOverriddenByNormalization => 'Av medan ljudstyrkenormalisering är på';
+	@override String get tunneledPlaybackDescription => 'AnvÃ¤nd videotunnling. Inaktivera om HDR-uppspelning visar svart video eller rÃ¶relser hackar.';
+	@override String get audioPassthrough => 'LjudgenomstrÃ¶mning';
+	@override String get audioPassthroughDescription => 'Skicka Dolby-/DTS-ljud till receivern eller TV:n utan omkodning sÃ¥ att surroundljudet bevaras. StÃ¤ng av om inget ljud hÃ¶rs.';
+	@override String get audioPassthroughDescriptionApple => 'AnvÃ¤nd Apples inbyggda Dolby-avkodare fÃ¶r Dolby Digital Plus, inklusive Atmos. DTS och TrueHD spelas fortfarande upp som flerkanaligt PCM-ljud. StÃ¤ng av om inget ljud hÃ¶rs.';
+	@override String get audioPassthroughDescriptionAppleSpatial => 'AnvÃ¤nd Apples inbyggda Dolby-avkodare fÃ¶r Dolby Digital Plus, inklusive Atmos. PÃ¥ iOS, iPadOS och tvOS 26 eller senare spelas TrueHD Atmos och DTS:X upp som rumsligt ljud. Ã–vriga DTS- och TrueHD-spÃ¥r spelas upp som flerkanaligt PCM-ljud. StÃ¤ng av om inget ljud hÃ¶rs.';
+	@override String get audioPassthroughOverriddenByNormalization => 'Av medan ljudstyrkenormalisering Ã¤r pÃ¥';
 	@override String get audioChannelLimit => 'Ljudkanaler';
-	@override String get audioChannelLimitDescription => 'Mixa ned avkodat ljud för högtalare, hörlurar eller HDMI-uppsättningar som inte kan spela upp alla kanaler';
+	@override String get audioChannelLimitDescription => 'Mixa ned avkodat ljud fÃ¶r hÃ¶gtalare, hÃ¶rlurar eller HDMI-uppsÃ¤ttningar som inte kan spela upp alla kanaler';
 	@override String get audioChannelLimitOriginal => 'Original';
-	@override String get audioChannelLimitOriginalDescription => 'Spela upp alla kanaler i spåret';
+	@override String get audioChannelLimitOriginalDescription => 'Spela upp alla kanaler i spÃ¥ret';
 	@override String get audioChannelLimitSurround51 => 'Upp till 5.1';
-	@override String get audioChannelLimitSurround51Description => 'Mixa ned 7.1 till 5.1 för TV-apparater och receivrar som bara tar emot 5.1 PCM. Genomströmning påverkas inte.';
+	@override String get audioChannelLimitSurround51Description => 'Mixa ned 7.1 till 5.1 fÃ¶r TV-apparater och receivrar som bara tar emot 5.1 PCM. GenomstrÃ¶mning pÃ¥verkas inte.';
 	@override String get audioChannelLimitStereo => 'Stereo';
-	@override String get audioChannelLimitStereoDescription => 'Mixa ned till två kanaler för stereohögtalare eller hörlurar. Stänger av genomströmning.';
-	@override String get downmixCenterBoost => 'Förstärkning av centerkanal';
+	@override String get audioChannelLimitStereoDescription => 'Mixa ned till tvÃ¥ kanaler fÃ¶r stereohÃ¶gtalare eller hÃ¶rlurar. StÃ¤nger av genomstrÃ¶mning.';
+	@override String get downmixCenterBoost => 'FÃ¶rstÃ¤rkning av centerkanal';
 	@override String downmixCenterBoostValue({required Object db}) => '${db} dB';
-	@override String get downmixCenterBoostLabel => 'Förstärkning (dB)';
+	@override String get downmixCenterBoostLabel => 'FÃ¶rstÃ¤rkning (dB)';
 	@override String get downmixCenterBoostShort => 'dB';
 	@override String get audioDownmixNormalize => 'Normalisera ljudstyrka vid nedmixning';
-	@override String get audioDownmixNormalizeDescription => 'Sänk ljudnivån för att förhindra klippning. Stäng av för att behålla originalvolymen (starka ljud kan då bli förvrängda).';
+	@override String get audioDownmixNormalizeDescription => 'SÃ¤nk ljudnivÃ¥n fÃ¶r att fÃ¶rhindra klippning. StÃ¤ng av fÃ¶r att behÃ¥lla originalvolymen (starka ljud kan dÃ¥ bli fÃ¶rvrÃ¤ngda).';
 	@override String get dvConversionMode => 'Dolby Vision-konvertering';
-	@override String get dvConversionModeDescription => 'Välj hur Dolby Vision Profile 7-filer hanteras.';
+	@override String get dvConversionModeDescription => 'VÃ¤lj hur Dolby Vision Profile 7-filer hanteras.';
 	@override String get dvConversionAuto => 'Auto';
 	@override String get dvConversionNative => 'Inbyggt / inaktiverat';
-	@override String get dvConversionDv81 => 'P7 → P8.1';
-	@override String get dvConversionHevcStrip => 'P7 → HEVC';
-	@override String get dvConversionAutoDescription => 'Identifiera enhetens funktioner och använd det normala reservbeteendet';
-	@override String get dvConversionNativeDescription => 'Tvinga inbyggd DV7 och förhindra nya försök med DV-konvertering';
+	@override String get dvConversionDv81 => 'P7 â†’ P8.1';
+	@override String get dvConversionHevcStrip => 'P7 â†’ HEVC';
+	@override String get dvConversionAutoDescription => 'Identifiera enhetens funktioner och anvÃ¤nd det normala reservbeteendet';
+	@override String get dvConversionNativeDescription => 'Tvinga inbyggd DV7 och fÃ¶rhindra nya fÃ¶rsÃ¶k med DV-konvertering';
 	@override String get dvConversionDv81Description => 'Tvinga direkt RPU-konvertering till Dolby Vision-profil 8.1';
-	@override String get dvConversionHevcStripDescription => 'Ta bort Dolby Visions RPU-/EL-lager och använd vanlig HEVC';
+	@override String get dvConversionHevcStripDescription => 'Ta bort Dolby Visions RPU-/EL-lager och anvÃ¤nd vanlig HEVC';
 	@override String get disableDolbyVision => 'Inaktivera Dolby Vision';
-	@override String get disableDolbyVisionDescription => 'Spela upp filens HDR10- eller HLG-lager i stället för Dolby Vision när det finns';
+	@override String get disableDolbyVisionDescription => 'Spela upp filens HDR10- eller HLG-lager i stÃ¤llet fÃ¶r Dolby Vision nÃ¤r det finns';
 	@override String get hdrSdrConversion => 'HDR till SDR-konvertering';
-	@override String get hdrSdrConversionDescription => 'Välj vad som konverterar HDR-video när skärmen inte kan visa HDR.';
+	@override String get hdrSdrConversionDescription => 'VÃ¤lj vad som konverterar HDR-video nÃ¤r skÃ¤rmen inte kan visa HDR.';
 	@override String get hdrSdrConversionAuto => 'Auto';
-	@override String get hdrSdrConversionAutoDescription => 'Enhet på Android 9 och senare, spelare på äldre versioner';
+	@override String get hdrSdrConversionAutoDescription => 'Enhet pÃ¥ Android 9 och senare, spelare pÃ¥ Ã¤ldre versioner';
 	@override String get hdrSdrConversionDevice => 'Enhet';
-	@override String get hdrSdrConversionDeviceDescription => 'Enhetens videohårdvara konverterar. Snabbast, men färgerna beror på enheten';
+	@override String get hdrSdrConversionDeviceDescription => 'Enhetens videohÃ¥rdvara konverterar. Snabbast, men fÃ¤rgerna beror pÃ¥ enheten';
 	@override String get hdrSdrConversionPlayer => 'Spelare';
-	@override String get hdrSdrConversionPlayerDescription => 'Spelaren konverterar. Jämna färger, men 4K kan hacka på enklare tv-boxar';
+	@override String get hdrSdrConversionPlayerDescription => 'Spelaren konverterar. JÃ¤mna fÃ¤rger, men 4K kan hacka pÃ¥ enklare tv-boxar';
 	@override String get deinterlace => 'Deinterlacing';
-	@override String get deinterlaceDescription => 'Ta bort kamningsartefakter från interlaced video (endast mpv)';
+	@override String get deinterlaceDescription => 'Ta bort kamningsartefakter frÃ¥n interlaced video (endast mpv)';
 	@override String get deinterlaceOff => 'Av';
 	@override String get deinterlaceOffDescription => 'Visa interlaced video som den avkodas';
 	@override String get deinterlaceVideo => 'Video';
-	@override String get deinterlaceVideoDescription => 'Gör varje fält till en hel bildruta. För video inspelad för TV, som sport, nyheter och konserter';
+	@override String get deinterlaceVideoDescription => 'GÃ¶r varje fÃ¤lt till en hel bildruta. FÃ¶r video inspelad fÃ¶r TV, som sport, nyheter och konserter';
 	@override String get deinterlaceFilm => 'Film';
-	@override String get deinterlaceFilmDescription => 'Återställ originalbildrutorna i film och animation som telecinerats till 29,97 fps, vanligt på NTSC-DVD:er. Video inspelad för TV hackar. Live-TV använder Video';
-	@override String get requireProfileSelectionOnOpen => 'Fråga efter profil vid appstart';
-	@override String get requireProfileSelectionOnOpenDescription => 'Visa profilval varje gång appen öppnas';
-	@override String get forceTvMode => 'Tvinga TV-läge';
-	@override String get forceTvModeDescription => 'Tvinga TV-layout. För enheter som inte upptäcks automatiskt. Kräver omstart.';
-	@override String get startInFullscreen => 'Starta i helskärm';
-	@override String get startInFullscreenDescription => 'Öppna Plezy i helskärm vid start';
-	@override String get exitFullscreenOnPlayerClose => 'Avsluta helskärm vid stängning av spelare';
-	@override String get exitFullscreenOnPlayerCloseDescription => 'Avslutar automatiskt helskärmsläge när videospelaren stängs';
-	@override String get autoHidePerformanceOverlay => 'Dölj prestandainformation automatiskt';
+	@override String get deinterlaceFilmDescription => 'Ã…terstÃ¤ll originalbildrutorna i film och animation som telecinerats till 29,97 fps, vanligt pÃ¥ NTSC-DVD:er. Video inspelad fÃ¶r TV hackar. Live-TV anvÃ¤nder Video';
+	@override String get requireProfileSelectionOnOpen => 'FrÃ¥ga efter profil vid appstart';
+	@override String get requireProfileSelectionOnOpenDescription => 'Visa profilval varje gÃ¥ng appen Ã¶ppnas';
+	@override String get forceTvMode => 'Tvinga TV-lÃ¤ge';
+	@override String get forceTvModeDescription => 'Tvinga TV-layout. FÃ¶r enheter som inte upptÃ¤cks automatiskt. KrÃ¤ver omstart.';
+	@override String get startInFullscreen => 'Starta i helskÃ¤rm';
+	@override String get startInFullscreenDescription => 'Ã–ppna Frenzy i helskÃ¤rm vid start';
+	@override String get exitFullscreenOnPlayerClose => 'Avsluta helskÃ¤rm vid stÃ¤ngning av spelare';
+	@override String get exitFullscreenOnPlayerCloseDescription => 'Avslutar automatiskt helskÃ¤rmslÃ¤ge nÃ¤r videospelaren stÃ¤ngs';
+	@override String get autoHidePerformanceOverlay => 'DÃ¶lj prestandainformation automatiskt';
 	@override String get autoHidePerformanceOverlayDescription => 'Tona bort prestandainformationen tillsammans med uppspelningskontrollerna';
-	@override String get showNavBarLabels => 'Visa navigeringsfältets etiketter';
-	@override String get showNavBarLabelsDescription => 'Visa textetiketter under navigeringsfältets ikoner';
+	@override String get showNavBarLabels => 'Visa navigeringsfÃ¤ltets etiketter';
+	@override String get showNavBarLabelsDescription => 'Visa textetiketter under navigeringsfÃ¤ltets ikoner';
 	@override String get startupSection => 'Startsida';
 	@override String get showExploreTab => 'Visa fliken Utforska';
-	@override String get showExploreTabDescription => 'Visa fliken Utforska med innehåll från Plex Discover och anslutna spårningstjänster';
-	@override String get liveTvDefaultFavorites => 'Öppna med favoriter';
-	@override String get liveTvDefaultFavoritesDescription => 'Visa endast favoritkanaler när Live-TV öppnas';
-	@override String get general => 'Allmänt';
-	@override String get generalDescription => 'Språk, start och fönsterbeteende';
-	@override String get languageAndRegion => 'Språk och region';
+	@override String get showExploreTabDescription => 'Visa fliken Utforska med innehÃ¥ll frÃ¥n Plex Discover och anslutna spÃ¥rningstjÃ¤nster';
+	@override String get liveTvDefaultFavorites => 'Ã–ppna med favoriter';
+	@override String get liveTvDefaultFavoritesDescription => 'Visa endast favoritkanaler nÃ¤r Live-TV Ã¶ppnas';
+	@override String get general => 'AllmÃ¤nt';
+	@override String get generalDescription => 'SprÃ¥k, start och fÃ¶nsterbeteende';
+	@override String get languageAndRegion => 'SprÃ¥k och region';
 	@override String get startup => 'Start';
-	@override String get display => 'Skärm';
+	@override String get display => 'SkÃ¤rm';
 	@override String get libraryAndCards => 'Bibliotek och kort';
-	@override String get homeScreen => 'Hemskärm';
+	@override String get homeScreen => 'HemskÃ¤rm';
 	@override String get navigation => 'Navigering';
-	@override String get window => 'Fönster';
+	@override String get window => 'FÃ¶nster';
 	@override String get liveTv => 'Live-TV';
 	@override String get player => 'Spelare';
-	@override String get videoAndDisplay => 'Video och skärm';
+	@override String get videoAndDisplay => 'Video och skÃ¤rm';
 	@override String get audio => 'Ljud';
 	@override String get quality => 'Kvalitet';
 	@override String get subtitles => 'Undertexter';
-	@override String get seekAndTiming => 'Spolning och tidsinställningar';
+	@override String get seekAndTiming => 'Spolning och tidsinstÃ¤llningar';
 	@override String get behavior => 'Beteende';
 	@override String get gestures => 'Gester';
-	@override String get gestureBrightnessSwipe => 'Svep för ljusstyrka';
-	@override String get gestureBrightnessSwipeDescription => 'Svep uppåt eller nedåt i vänsterkanten för att justera ljusstyrkan';
-	@override String get gestureVolumeSwipe => 'Svep för volym';
-	@override String get gestureVolumeSwipeDescription => 'Svep uppåt eller nedåt i högerkanten för att justera volymen';
-	@override String get gesturePinchToZoom => 'Nyp för att zooma';
-	@override String get gesturePinchToZoomDescription => 'Nyp på videon för att zooma in eller ut';
-	@override String get rememberBrightnessLevel => 'Kom ihåg ljusstyrkan';
-	@override String get rememberBrightnessLevelDescription => 'Starta uppspelningen med ljusstyrkan från det senaste svepet';
+	@override String get gestureBrightnessSwipe => 'Svep fÃ¶r ljusstyrka';
+	@override String get gestureBrightnessSwipeDescription => 'Svep uppÃ¥t eller nedÃ¥t i vÃ¤nsterkanten fÃ¶r att justera ljusstyrkan';
+	@override String get gestureVolumeSwipe => 'Svep fÃ¶r volym';
+	@override String get gestureVolumeSwipeDescription => 'Svep uppÃ¥t eller nedÃ¥t i hÃ¶gerkanten fÃ¶r att justera volymen';
+	@override String get gesturePinchToZoom => 'Nyp fÃ¶r att zooma';
+	@override String get gesturePinchToZoomDescription => 'Nyp pÃ¥ videon fÃ¶r att zooma in eller ut';
+	@override String get rememberBrightnessLevel => 'Kom ihÃ¥g ljusstyrkan';
+	@override String get rememberBrightnessLevelDescription => 'Starta uppspelningen med ljusstyrkan frÃ¥n det senaste svepet';
 	@override String get controls => 'Kontroller';
-	@override String get rememberPlayerChanges => 'Kom ihåg spelarändringar';
-	@override String get rememberPlayerChangesDescription => 'Var en ändring under uppspelning sparas och tillämpas igen';
+	@override String get rememberPlayerChanges => 'Kom ihÃ¥g spelarÃ¤ndringar';
+	@override String get rememberPlayerChangesDescription => 'Var en Ã¤ndring under uppspelning sparas och tillÃ¤mpas igen';
 	@override String get scopePlaybackSpeed => 'Uppspelningshastighet';
-	@override String get scopeShaderPreset => 'Förinställning för shader';
-	@override String get scopeAspectRatio => 'Bildförhållande';
+	@override String get scopeShaderPreset => 'FÃ¶rinstÃ¤llning fÃ¶r shader';
+	@override String get scopeAspectRatio => 'BildfÃ¶rhÃ¥llande';
 	@override String get scopeZoom => 'Zoom';
 	@override String get scopeSyncOffsets => 'Synkronisering av ljud och undertexter';
 	@override String get playerScopeOff => 'Spara inte';
-	@override String get playerScopeGlobal => 'Överallt';
+	@override String get playerScopeGlobal => 'Ã–verallt';
 	@override String get playerScopeLibrary => 'Per bibliotek';
 	@override String get playerScopeTitle => 'Per serie eller film';
-	@override String get exportDialogTitle => 'Exportera Plezy-inställningar';
+	@override String get exportDialogTitle => 'Exportera Frenzy-instÃ¤llningar';
 }
 
 // Path: themeEditor
@@ -619,32 +619,32 @@ class _Translations$themeEditor$sv extends Translations$themeEditor$en {
 
 	// Translations
 	@override String get builtIn => 'Inbyggda';
-	@override String get presets => 'Förinställda';
+	@override String get presets => 'FÃ¶rinstÃ¤llda';
 	@override String get custom => 'Anpassat';
-	@override String get customEmpty => 'Inte skapat ännu';
+	@override String get customEmpty => 'Inte skapat Ã¤nnu';
 	@override String get editCustom => 'Redigera anpassat tema';
-	@override String get editCustomDescription => 'Välj alla färger själv';
-	@override String get locked => 'Lås upp med Tema- och ikonpaketet';
-	@override String get savedLocked => 'Sparat — låses upp med Tema- och ikonpaketet';
+	@override String get editCustomDescription => 'VÃ¤lj alla fÃ¤rger sjÃ¤lv';
+	@override String get locked => 'LÃ¥s upp med Tema- och ikonpaketet';
+	@override String get savedLocked => 'Sparat â€” lÃ¥ses upp med Tema- och ikonpaketet';
 	@override String get title => 'Anpassat tema';
-	@override String get startFrom => 'Utgå från';
-	@override String get startFromDescription => 'Kopiera alla färger från ett annat tema';
-	@override String get colors => 'Färger';
-	@override String get preview => 'Förhandsgranskning';
+	@override String get startFrom => 'UtgÃ¥ frÃ¥n';
+	@override String get startFromDescription => 'Kopiera alla fÃ¤rger frÃ¥n ett annat tema';
+	@override String get colors => 'FÃ¤rger';
+	@override String get preview => 'FÃ¶rhandsgranskning';
 	@override late final _Translations$themeEditor$slots$sv slots = _Translations$themeEditor$slots$sv._(_root);
 	@override String get opacity => 'Opacitet';
 	@override String get hexHint => '#RRGGBB eller #AARRGGBB';
-	@override String get fromOtherThemes => 'Från andra teman';
+	@override String get fromOtherThemes => 'FrÃ¥n andra teman';
 	@override String swatchLabel({required Object color, required Object theme}) => '${color} (${theme})';
 	@override late final _Translations$themeEditor$contrast$sv contrast = _Translations$themeEditor$contrast$sv._(_root);
 	@override String lowContrast({required Object pair, required Object ratio, required Object minimum}) => '${pair}: ${ratio}:1, under det rekommenderade ${minimum}:1';
-	@override String get discardTitle => 'Släng ändringarna?';
-	@override String get discardMessage => 'Dina osparade färgändringar går förlorade.';
-	@override String get discard => 'Släng';
+	@override String get discardTitle => 'SlÃ¤ng Ã¤ndringarna?';
+	@override String get discardMessage => 'Dina osparade fÃ¤rgÃ¤ndringar gÃ¥r fÃ¶rlorade.';
+	@override String get discard => 'SlÃ¤ng';
 	@override String previewCardTitle({required Object number}) => 'Avsnitt ${number}';
 	@override String previewCardSubtitle({required Object minutes}) => '${minutes} min kvar';
 	@override String get previewSwitch => 'Autouppspelning';
-	@override String get previewMutedText => 'Sekundär text ser ut så här';
+	@override String get previewMutedText => 'SekundÃ¤r text ser ut sÃ¥ hÃ¤r';
 }
 
 // Path: search
@@ -654,10 +654,10 @@ class _Translations$search$sv extends Translations$search$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get hint => 'Sök filmer, serier, musik...';
-	@override String get tryDifferentTerm => 'Prova en annan sökterm';
-	@override String get searchYourMedia => 'Sök i dina media';
-	@override String get enterTitleActorOrKeyword => 'Ange en titel, skådespelare eller nyckelord';
+	@override String get hint => 'SÃ¶k filmer, serier, musik...';
+	@override String get tryDifferentTerm => 'Prova en annan sÃ¶kterm';
+	@override String get searchYourMedia => 'SÃ¶k i dina media';
+	@override String get enterTitleActorOrKeyword => 'Ange en titel, skÃ¥despelare eller nyckelord';
 	@override String get people => 'Personer';
 }
 
@@ -668,12 +668,12 @@ class _Translations$hotkeys$sv extends Translations$hotkeys$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String setShortcutFor({required Object actionName}) => 'Sätt genväg för ${actionName}';
-	@override String get clearShortcut => 'Rensa genväg';
-	@override String get noShortcutSet => 'Ingen genväg angiven';
-	@override String get currentShortcut => 'Aktuell genväg:';
-	@override String get pressToRecord => 'Välj för att registrera en genväg';
-	@override String get recordingShortcut => 'Tryck på genvägen nu';
+	@override String setShortcutFor({required Object actionName}) => 'SÃ¤tt genvÃ¤g fÃ¶r ${actionName}';
+	@override String get clearShortcut => 'Rensa genvÃ¤g';
+	@override String get noShortcutSet => 'Ingen genvÃ¤g angiven';
+	@override String get currentShortcut => 'Aktuell genvÃ¤g:';
+	@override String get pressToRecord => 'VÃ¤lj fÃ¶r att registrera en genvÃ¤g';
+	@override String get recordingShortcut => 'Tryck pÃ¥ genvÃ¤gen nu';
 	@override late final _Translations$hotkeys$actions$sv actions = _Translations$hotkeys$actions$sv._(_root);
 }
 
@@ -685,25 +685,25 @@ class _Translations$fileInfo$sv extends Translations$fileInfo$en {
 
 	// Translations
 	@override String get title => 'Filinformation';
-	@override String get overview => 'Översikt';
+	@override String get overview => 'Ã–versikt';
 	@override String get video => 'Video';
 	@override String get audio => 'Ljud';
 	@override String get subtitles => 'Undertexter';
-	@override String get images => 'Inbäddade bilder';
-	@override String get dataStreams => 'Dataströmmar';
-	@override String get lyrics => 'Sångtexter';
+	@override String get images => 'InbÃ¤ddade bilder';
+	@override String get dataStreams => 'DatastrÃ¶mmar';
+	@override String get lyrics => 'SÃ¥ngtexter';
 	@override String get file => 'Fil';
 	@override String get attachments => 'Bilagor';
 	@override String get delivery => 'Leverans';
 	@override String versionCounter({required Object index, required Object count}) => 'Version ${index} av ${count}';
 	@override String fileCounter({required Object index, required Object count}) => 'Fil ${index} av ${count}';
-	@override String get noStreams => 'Servern rapporterade inga strömmar för den här filen.';
-	@override String get copyPath => 'Kopiera sökväg';
-	@override String get pathCopied => 'Filsökväg kopierad';
+	@override String get noStreams => 'Servern rapporterade inga strÃ¶mmar fÃ¶r den hÃ¤r filen.';
+	@override String get copyPath => 'Kopiera sÃ¶kvÃ¤g';
+	@override String get pathCopied => 'FilsÃ¶kvÃ¤g kopierad';
 	@override String get codec => 'Kodek';
 	@override String get codecTag => 'Codec-tagg';
-	@override String get resolution => 'Upplösning';
-	@override String get codedResolution => 'Kodad upplösning';
+	@override String get resolution => 'UpplÃ¶sning';
+	@override String get codedResolution => 'Kodad upplÃ¶sning';
 	@override String get bitrate => 'Bithastighet';
 	@override String get frameRate => 'Bildfrekvens';
 	@override String get rotation => 'Rotation';
@@ -711,90 +711,90 @@ class _Translations$fileInfo$sv extends Translations$fileInfo$en {
 	@override String get audioDescription => 'Ljudbeskrivning';
 	@override String get headerCompression => 'Headerkomprimering';
 	@override String get sidecarFile => 'Sidecar-fil';
-	@override String get transportTimestamp => 'Transporttidsstämpel';
+	@override String get transportTimestamp => 'TransporttidsstÃ¤mpel';
 	@override String get displayOffset => 'Visningsoffset';
-	@override String get previewFailureCode => 'Kod för förhandsgranskningsfel';
-	@override String get previewRetries => 'Omförsök för förhandsgranskning';
-	@override String get aspectRatio => 'Bildförhållande';
-	@override String get pixelAspectRatio => 'Pixelförhållande';
+	@override String get previewFailureCode => 'Kod fÃ¶r fÃ¶rhandsgranskningsfel';
+	@override String get previewRetries => 'OmfÃ¶rsÃ¶k fÃ¶r fÃ¶rhandsgranskning';
+	@override String get aspectRatio => 'BildfÃ¶rhÃ¥llande';
+	@override String get pixelAspectRatio => 'PixelfÃ¶rhÃ¥llande';
 	@override String get profile => 'Profil';
-	@override String get level => 'Nivå';
+	@override String get level => 'NivÃ¥';
 	@override String get bitDepth => 'Bitdjup';
 	@override String get pixelFormat => 'Pixelformat';
-	@override String get colorSpace => 'Färgrymd';
-	@override String get colorRange => 'Färgområde';
-	@override String get colorPrimaries => 'Färgprimärer';
-	@override String get colorTransfer => 'Färgöverföring';
+	@override String get colorSpace => 'FÃ¤rgrymd';
+	@override String get colorRange => 'FÃ¤rgomrÃ¥de';
+	@override String get colorPrimaries => 'FÃ¤rgprimÃ¤rer';
+	@override String get colorTransfer => 'FÃ¤rgÃ¶verfÃ¶ring';
 	@override String get chromaSubsampling => 'Krominansnedsampling';
 	@override String get chromaLocation => 'Kroma-placering';
-	@override String get scanType => 'Skanningsläge';
+	@override String get scanType => 'SkanningslÃ¤ge';
 	@override String get interlaced => 'Interlaced';
 	@override String get anamorphic => 'Anamorfisk';
 	@override String get referenceFrames => 'Referensbildrutor';
-	@override String get dynamicRange => 'Dynamiskt omfång';
+	@override String get dynamicRange => 'Dynamiskt omfÃ¥ng';
 	@override String get dolbyVision => 'Dolby Vision';
-	@override String get dolbyVisionLevel => 'Dolby Vision-nivå';
+	@override String get dolbyVisionLevel => 'Dolby Vision-nivÃ¥';
 	@override String get dolbyVisionVersion => 'Dolby Vision-version';
 	@override String get dolbyVisionLayers => 'Dolby Vision-lager';
-	@override String get baseLayerCompatibility => 'Kompatibilitet för baslager';
-	@override String get avcBitstream => 'AVC-bitström';
-	@override String get nalLengthSize => 'NAL-längdstorlek';
+	@override String get baseLayerCompatibility => 'Kompatibilitet fÃ¶r baslager';
+	@override String get avcBitstream => 'AVC-bitstrÃ¶m';
+	@override String get nalLengthSize => 'NAL-lÃ¤ngdstorlek';
 	@override String get scalingMatrix => 'Anpassad skalningsmatris';
-	@override String get streamIdentifier => 'Strömidentifierare';
-	@override String get streamIndex => 'Strömindex';
-	@override String get streamId => 'Ström-ID';
-	@override String get language => 'Språk';
-	@override String get languageCode => 'Språkkod';
-	@override String get streamTitle => 'Spårnamn';
+	@override String get streamIdentifier => 'StrÃ¶midentifierare';
+	@override String get streamIndex => 'StrÃ¶mindex';
+	@override String get streamId => 'StrÃ¶m-ID';
+	@override String get language => 'SprÃ¥k';
+	@override String get languageCode => 'SprÃ¥kkod';
+	@override String get streamTitle => 'SpÃ¥rnamn';
 	@override String get channels => 'Kanaler';
 	@override String get sampleRate => 'Samplingsfrekvens';
 	@override String get spatialAudio => 'Rumsligt ljud';
 	@override String get textBased => 'Textbaserad';
 	@override String get subtitleFormat => 'Sidecar-format';
-	@override String get provider => 'Leverantör';
-	@override String get matchScore => 'Matchningspoäng';
+	@override String get provider => 'LeverantÃ¶r';
+	@override String get matchScore => 'MatchningspoÃ¤ng';
 	@override String get externalDelivery => 'Kan levereras separat';
-	@override String get sidecarPath => 'Sidecar-sökväg';
-	@override String get sourceStream => 'Kopierad från';
-	@override String get temporary => 'Tillfällig';
+	@override String get sidecarPath => 'Sidecar-sÃ¶kvÃ¤g';
+	@override String get sourceStream => 'Kopierad frÃ¥n';
+	@override String get temporary => 'TillfÃ¤llig';
 	@override String get timeBase => 'Tidsbas';
 	@override String get overallBitrate => 'Total bithastighet';
-	@override String get path => 'Sökväg';
+	@override String get path => 'SÃ¶kvÃ¤g';
 	@override String get fileName => 'Filnamn';
 	@override String get size => 'Storlek';
 	@override String get totalSize => 'Total storlek';
 	@override String get container => 'Container';
 	@override String get duration => 'Varaktighet';
-	@override String get previewThumbnails => 'Förhandsgranskningsminiatyrer';
-	@override String get previewIndex => 'Förhandsgranskningsindex';
-	@override String get packetLength => 'Paketlängd';
+	@override String get previewThumbnails => 'FÃ¶rhandsgranskningsminiatyrer';
+	@override String get previewIndex => 'FÃ¶rhandsgranskningsindex';
+	@override String get packetLength => 'PaketlÃ¤ngd';
 	@override String get filePresent => 'Fil finns';
-	@override String get fileReadable => 'Läsbar av servern';
-	@override String get streamPath => 'Strömsökväg';
-	@override String get optimizedForStreaming => 'Optimerad för streaming';
-	@override String get has64bitOffsets => '64-bitars offsetvärden';
+	@override String get fileReadable => 'LÃ¤sbar av servern';
+	@override String get streamPath => 'StrÃ¶msÃ¶kvÃ¤g';
+	@override String get optimizedForStreaming => 'Optimerad fÃ¶r streaming';
+	@override String get has64bitOffsets => '64-bitars offsetvÃ¤rden';
 	@override String get protocol => 'Protokoll';
 	@override String get mediaType => 'Mediatyp';
-	@override String get sourceKind => 'Källtyp';
+	@override String get sourceKind => 'KÃ¤lltyp';
 	@override String get optimizedVersion => 'Optimerad version';
-	@override String get optimizationTarget => 'Optimeringsmål';
+	@override String get optimizationTarget => 'OptimeringsmÃ¥l';
 	@override String get deletedAt => 'Raderad';
-	@override String get remoteSource => 'Fjärrkälla';
-	@override String get infiniteStream => 'Oändlig ström';
+	@override String get remoteSource => 'FjÃ¤rrkÃ¤lla';
+	@override String get infiniteStream => 'OÃ¤ndlig strÃ¶m';
 	@override String get directPlay => 'Direktuppspelning';
-	@override String get directStream => 'Direktströmning';
+	@override String get directStream => 'DirektstrÃ¶mning';
 	@override String get transcoding => 'Transkodning';
 	@override String get etag => 'ETag';
 	@override String get versionId => 'Versions-ID';
 	@override String get fileId => 'Fil-ID';
-	@override String get defaultAudioTrack => 'Standardljudspår';
-	@override String get defaultSubtitleTrack => 'Standardundertextspår';
+	@override String get defaultAudioTrack => 'StandardljudspÃ¥r';
+	@override String get defaultSubtitleTrack => 'StandardundertextspÃ¥r';
 	@override String get subtitlesOff => 'Av';
 	@override String get flagDefault => 'Standard';
 	@override String get flagForced => 'Forcerad';
 	@override String get flagSelected => 'Vald';
 	@override String get flagExternal => 'Extern';
-	@override String get flagHearingImpaired => 'Hörselskadade';
+	@override String get flagHearingImpaired => 'HÃ¶rselskadade';
 	@override String get flagDub => 'Dubbad';
 	@override String get flagOriginal => 'Original';
 	@override String get channelsMono => 'Mono';
@@ -810,26 +810,26 @@ class _Translations$mediaMenu$sv extends Translations$mediaMenu$en {
 	// Translations
 	@override String get markAsWatched => 'Markera som sedd';
 	@override String get markAsUnwatched => 'Markera som osedd';
-	@override String get removeFromContinueWatching => 'Ta bort från Fortsätt titta';
+	@override String get removeFromContinueWatching => 'Ta bort frÃ¥n FortsÃ¤tt titta';
 	@override String get viewDetails => 'Visa detaljer';
-	@override String get goToSeries => 'Gå till serie';
+	@override String get goToSeries => 'GÃ¥ till serie';
 	@override String get shufflePlay => 'Blanda uppspelning';
-	@override String get shuffleNotAvailableOffline => 'Blandad uppspelning är inte tillgänglig offline';
+	@override String get shuffleNotAvailableOffline => 'Blandad uppspelning Ã¤r inte tillgÃ¤nglig offline';
 	@override String get fileInfo => 'Filinformation';
-	@override String get deleteEpisodeFromServer => 'Ta bort avsnitt från servern';
-	@override String get deleteSeasonFromServer => 'Ta bort säsong från servern';
-	@override String get deleteShowFromServer => 'Ta bort serie från servern';
-	@override String get deleteMovieFromServer => 'Ta bort film från servern';
-	@override String get deleteEpisodeTitle => 'Ta bort det här avsnittet?';
-	@override String get deleteSeasonTitle => 'Ta bort den här säsongen?';
-	@override String get deleteShowTitle => 'Ta bort den här serien?';
-	@override String get deleteMovieTitle => 'Ta bort den här filmen?';
+	@override String get deleteEpisodeFromServer => 'Ta bort avsnitt frÃ¥n servern';
+	@override String get deleteSeasonFromServer => 'Ta bort sÃ¤song frÃ¥n servern';
+	@override String get deleteShowFromServer => 'Ta bort serie frÃ¥n servern';
+	@override String get deleteMovieFromServer => 'Ta bort film frÃ¥n servern';
+	@override String get deleteEpisodeTitle => 'Ta bort det hÃ¤r avsnittet?';
+	@override String get deleteSeasonTitle => 'Ta bort den hÃ¤r sÃ¤songen?';
+	@override String get deleteShowTitle => 'Ta bort den hÃ¤r serien?';
+	@override String get deleteMovieTitle => 'Ta bort den hÃ¤r filmen?';
 	@override String get deleteEpisodeConfirm => 'Ta bort avsnitt';
-	@override String get deleteSeasonConfirm => 'Ta bort säsong';
+	@override String get deleteSeasonConfirm => 'Ta bort sÃ¤song';
 	@override String get deleteShowConfirm => 'Ta bort serie';
 	@override String get deleteMovieConfirm => 'Ta bort film';
-	@override String get deleteAnyway => 'Ta bort ändå';
-	@override String confirmDeleteTarget({required Object title}) => 'Ta bort ${title} permanent från servern?';
+	@override String get deleteAnyway => 'Ta bort Ã¤ndÃ¥';
+	@override String confirmDeleteTarget({required Object title}) => 'Ta bort ${title} permanent frÃ¥n servern?';
 	@override String get deleteMultipleWarning => 'Detta omfattar alla avsnitt och deras filer.';
 	@override String deleteEpisodeCountWarning({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n,
 		one: 'Detta tar bort ${n} avsnitt i den, och dess fil.',
@@ -840,15 +840,15 @@ class _Translations$mediaMenu$sv extends Translations$mediaMenu$en {
 		other: 'Detta objekt lagras i ${n} filer, och alla kommer att tas bort.',
 	);
 	@override String deleteSharedFileHeading({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n,
-		one: '${n} annat avsnitt lagras i samma fil och kommer också att tas bort:',
-		other: '${n} andra avsnitt lagras i samma fil och kommer också att tas bort:',
+		one: '${n} annat avsnitt lagras i samma fil och kommer ocksÃ¥ att tas bort:',
+		other: '${n} andra avsnitt lagras i samma fil och kommer ocksÃ¥ att tas bort:',
 	);
-	@override String get deleteScopeUnverifiedProbeFailed => 'Plezy kunde inte kontrollera vilka filer detta tar bort, så det kan ta bort mer än objektet ovan. Avbryt och försök igen, eller ta bort ändå.';
-	@override String get deleteScopeUnverifiedNoFileInfo => 'Din server tillhandahöll inte filinformation för detta objekt, så Plezy kan inte kontrollera vilka filer detta tar bort. Det kan ta bort mer än objektet ovan.';
+	@override String get deleteScopeUnverifiedProbeFailed => 'Frenzy kunde inte kontrollera vilka filer detta tar bort, sÃ¥ det kan ta bort mer Ã¤n objektet ovan. Avbryt och fÃ¶rsÃ¶k igen, eller ta bort Ã¤ndÃ¥.';
+	@override String get deleteScopeUnverifiedNoFileInfo => 'Din server tillhandahÃ¶ll inte filinformation fÃ¶r detta objekt, sÃ¥ Frenzy kan inte kontrollera vilka filer detta tar bort. Det kan ta bort mer Ã¤n objektet ovan.';
 	@override String get mediaDeletedSuccessfully => 'Medieobjektet har tagits bort';
 	@override String get mediaFailedToDelete => 'Det gick inte att ta bort medieobjektet';
-	@override String get rate => 'Betygsätt';
-	@override String get playFromBeginning => 'Spela från början';
+	@override String get rate => 'BetygsÃ¤tt';
+	@override String get playFromBeginning => 'Spela frÃ¥n bÃ¶rjan';
 	@override String get playVersion => 'Spela version...';
 }
 
@@ -859,13 +859,13 @@ class _Translations$rateSheet$sv extends Translations$rateSheet$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Betygsätt';
+	@override String get title => 'BetygsÃ¤tt';
 	@override String get server => 'Server';
 	@override String get favorite => 'Favorit';
 	@override String get favorited => 'Tillagd i favoriter';
 	@override String get saved => 'Sparat';
 	@override String get notAvailable => 'Ingen matchning hittades';
-	@override String get noConnectedServices => 'Anslut en tjänst i Inställningar för att betygsätta där.';
+	@override String get noConnectedServices => 'Anslut en tjÃ¤nst i InstÃ¤llningar fÃ¶r att betygsÃ¤tta dÃ¤r.';
 }
 
 // Path: accessibility
@@ -882,19 +882,19 @@ class _Translations$accessibility$sv extends Translations$accessibility$en {
 	@override String get mediaCardWatched => 'sedd';
 	@override String mediaCardPartiallyWatched({required Object percent}) => 'sett till ${percent} procent';
 	@override String get mediaCardUnwatched => 'osedd';
-	@override String get tapToPlay => 'Tryck för att spela upp';
+	@override String get tapToPlay => 'Tryck fÃ¶r att spela upp';
 	@override String get decrease => 'Minska';
-	@override String get increase => 'Öka';
+	@override String get increase => 'Ã–ka';
 	@override String decreaseValue({required Object label}) => 'Minska ${label}';
-	@override String increaseValue({required Object label}) => 'Öka ${label}';
+	@override String increaseValue({required Object label}) => 'Ã–ka ${label}';
 	@override String get hue => 'Nyans';
-	@override String get saturation => 'Mättnad';
+	@override String get saturation => 'MÃ¤ttnad';
 	@override String get brightness => 'Ljusstyrka';
-	@override String get hexColor => 'Hexfärg';
+	@override String get hexColor => 'HexfÃ¤rg';
 	@override String get expandText => 'Expandera text';
-	@override String get collapseText => 'Fäll ihop text';
+	@override String get collapseText => 'FÃ¤ll ihop text';
 	@override String get alphabetNavigation => 'Alfabetisk navigering';
-	@override String get alphabetScrollHint => 'Svep uppåt eller nedåt för att gå mellan bokstäver';
+	@override String get alphabetScrollHint => 'Svep uppÃ¥t eller nedÃ¥t fÃ¶r att gÃ¥ mellan bokstÃ¤ver';
 	@override String rowColumnPosition({required Object row, required Object rowCount, required Object column, required Object columnCount}) => 'Rad ${row} av ${rowCount}, kolumn ${column} av ${columnCount}';
 	@override String rowPosition({required Object row, required Object rowCount}) => 'Rad ${row} av ${rowCount}';
 	@override String get autoScrollPlay => 'Starta automatisk rullning';
@@ -924,7 +924,7 @@ class _Translations$audioTracks$sv extends Translations$audioTracks$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String track({required Object n}) => 'Ljudspår ${n}';
+	@override String track({required Object n}) => 'LjudspÃ¥r ${n}';
 }
 
 // Path: videoControls
@@ -937,11 +937,11 @@ class _Translations$videoControls$sv extends Translations$videoControls$en {
 	@override String get audioLabel => 'Ljud';
 	@override String get subtitlesLabel => 'Undertexter';
 	@override String addTime({required Object amount, required Object unit}) => '+${amount}${unit}';
-	@override String get letterbox => 'Brevlådeformat';
-	@override String get fillScreen => 'Fyll skärmen';
-	@override String get stretch => 'Sträck ut';
-	@override String get lockRotation => 'Lås skärmrotationen';
-	@override String get unlockRotation => 'Lås upp skärmrotationen';
+	@override String get letterbox => 'BrevlÃ¥deformat';
+	@override String get fillScreen => 'Fyll skÃ¤rmen';
+	@override String get stretch => 'StrÃ¤ck ut';
+	@override String get lockRotation => 'LÃ¥s skÃ¤rmrotationen';
+	@override String get unlockRotation => 'LÃ¥s upp skÃ¤rmrotationen';
 	@override String get timerActive => 'Timer aktiv';
 	@override String playbackWillPauseIn({required Object duration}) => 'Uppspelningen pausas om ${duration}';
 	@override String get sleepTimerEndOfVideo => 'Slutet av aktuell video';
@@ -950,25 +950,25 @@ class _Translations$videoControls$sv extends Translations$videoControls$en {
 	@override String get playbackWillPauseAtEnd => 'Uppspelningen pausas i slutet av denna video';
 	@override String get stillWatching => 'Tittar du fortfarande?';
 	@override String pausingIn({required Object seconds}) => 'Pausar om ${seconds}s';
-	@override String get continueWatching => 'Fortsätt';
-	@override String get autoPlayNext => 'Spela nästa automatiskt';
-	@override String get playNext => 'Spela nästa';
+	@override String get continueWatching => 'FortsÃ¤tt';
+	@override String get autoPlayNext => 'Spela nÃ¤sta automatiskt';
+	@override String get playNext => 'Spela nÃ¤sta';
 	@override String get playButton => 'Spela';
 	@override String get pauseButton => 'Pausa';
 	@override String get playbackPaused => 'Pausad';
 	@override String get playbackResumed => 'Spelar';
 	@override String get loadingVideo => 'Laddar video';
 	@override String get showPlaybackControls => 'Visa uppspelningskontroller';
-	@override String get hidePlaybackControls => 'Dölj uppspelningskontroller';
-	@override String seekBackwardButton({required Object seconds}) => 'Spola bakåt ${seconds} sekunder';
-	@override String seekForwardButton({required Object seconds}) => 'Spola framåt ${seconds} sekunder';
-	@override String get previousButton => 'Föregående avsnitt';
-	@override String get nextButton => 'Nästa avsnitt';
-	@override String get previousChapterButton => 'Föregående kapitel';
-	@override String get nextChapterButton => 'Nästa kapitel';
-	@override String get muteButton => 'Stäng av ljudet';
-	@override String get unmuteButton => 'Slå på ljudet';
-	@override String get settingsButton => 'Uppspelningsinställningar';
+	@override String get hidePlaybackControls => 'DÃ¶lj uppspelningskontroller';
+	@override String seekBackwardButton({required Object seconds}) => 'Spola bakÃ¥t ${seconds} sekunder';
+	@override String seekForwardButton({required Object seconds}) => 'Spola framÃ¥t ${seconds} sekunder';
+	@override String get previousButton => 'FÃ¶regÃ¥ende avsnitt';
+	@override String get nextButton => 'NÃ¤sta avsnitt';
+	@override String get previousChapterButton => 'FÃ¶regÃ¥ende kapitel';
+	@override String get nextChapterButton => 'NÃ¤sta kapitel';
+	@override String get muteButton => 'StÃ¤ng av ljudet';
+	@override String get unmuteButton => 'SlÃ¥ pÃ¥ ljudet';
+	@override String get settingsButton => 'UppspelningsinstÃ¤llningar';
 	@override String get tracksButton => 'Ljud och undertexter';
 	@override String get chaptersButton => 'Kapitel';
 	@override String get versionQualityButton => 'Version och kvalitet';
@@ -976,44 +976,44 @@ class _Translations$videoControls$sv extends Translations$videoControls$en {
 	@override String get qualityColumnHeader => 'Kvalitet';
 	@override String get qualityOriginal => 'Original';
 	@override String qualityPresetLabel({required Object resolution, required Object bitrate}) => '${resolution}p ${bitrate} Mbps';
-	@override String get transcodeUnavailableFallback => 'Transkodning otillgänglig — spelar upp i originalkvalitet';
-	@override String get subtitleUnavailableFallback => 'De valda undertexterna kunde inte läsas in — uppspelningen fortsätter utan undertexter';
-	@override String get pipButton => 'Bild-i-bild-läge';
-	@override String get aspectRatioButton => 'Bildförhållande';
+	@override String get transcodeUnavailableFallback => 'Transkodning otillgÃ¤nglig â€” spelar upp i originalkvalitet';
+	@override String get subtitleUnavailableFallback => 'De valda undertexterna kunde inte lÃ¤sas in â€” uppspelningen fortsÃ¤tter utan undertexter';
+	@override String get pipButton => 'Bild-i-bild-lÃ¤ge';
+	@override String get aspectRatioButton => 'BildfÃ¶rhÃ¥llande';
 	@override String get ambientLighting => 'Ambientbelysning';
-	@override String get fullscreenButton => 'Aktivera helskärm';
-	@override String get exitFullscreenButton => 'Avsluta helskärm';
-	@override String get alwaysOnTopButton => 'Alltid överst';
-	@override String get rotationLockButton => 'Rotationslås';
-	@override String get lockScreen => 'Lås skärm';
-	@override String get screenLockButton => 'Skärmlås';
+	@override String get fullscreenButton => 'Aktivera helskÃ¤rm';
+	@override String get exitFullscreenButton => 'Avsluta helskÃ¤rm';
+	@override String get alwaysOnTopButton => 'Alltid Ã¶verst';
+	@override String get rotationLockButton => 'RotationslÃ¥s';
+	@override String get lockScreen => 'LÃ¥s skÃ¤rm';
+	@override String get screenLockButton => 'SkÃ¤rmlÃ¥s';
 	@override String get timelineSlider => 'Videotidslinje';
-	@override String get volumeSlider => 'Volymnivå';
+	@override String get volumeSlider => 'VolymnivÃ¥';
 	@override String endsAt({required Object time}) => 'Slutar kl. ${time}';
 	@override String get pipActive => 'Spelas upp i bild-i-bild';
 	@override String get pipFailed => 'Bild-i-bild kunde inte starta';
-	@override String get screenshotSaved => 'Skärmbild sparad';
-	@override String get screenshotFailed => 'Kunde inte ta skärmbild';
+	@override String get screenshotSaved => 'SkÃ¤rmbild sparad';
+	@override String get screenshotFailed => 'Kunde inte ta skÃ¤rmbild';
 	@override String zoomPercent({required Object percent}) => 'Zoom ${percent}%';
 	@override String volumePercent({required Object percent}) => 'Volym ${percent}%';
 	@override late final _Translations$videoControls$pipErrors$sv pipErrors = _Translations$videoControls$pipErrors$sv._(_root);
 	@override String get chapters => 'Kapitel';
-	@override String get noChaptersAvailable => 'Inga kapitel tillgängliga';
-	@override String get queue => 'Kö';
-	@override String get noQueueItems => 'Inga objekt i kön';
-	@override String get noAudioDevicesAvailable => 'Inga ljudenheter tillgängliga';
-	@override String get searchSubtitles => 'Sök undertexter';
-	@override String get language => 'Språk';
+	@override String get noChaptersAvailable => 'Inga kapitel tillgÃ¤ngliga';
+	@override String get queue => 'KÃ¶';
+	@override String get noQueueItems => 'Inga objekt i kÃ¶n';
+	@override String get noAudioDevicesAvailable => 'Inga ljudenheter tillgÃ¤ngliga';
+	@override String get searchSubtitles => 'SÃ¶k undertexter';
+	@override String get language => 'SprÃ¥k';
 	@override String get noSubtitlesFound => 'Inga undertexter hittades';
 	@override String get subtitleDownloaded => 'Undertexten har laddats ned';
-	@override String get subtitleDownloadedNotApplied => 'Undertexten laddades ned men kunde inte väljas';
+	@override String get subtitleDownloadedNotApplied => 'Undertexten laddades ned men kunde inte vÃ¤ljas';
 	@override String get subtitleDownloadFailed => 'Det gick inte att ladda ned undertexten';
-	@override String get subtitleDownloadTimedOut => 'Undertexten dök inte upp i tid. Nedladdningen kan ha misslyckats';
-	@override String get searchLanguages => 'Sök språk...';
-	@override String get skipIntro => 'Hoppa över intro';
-	@override String get skipCredits => 'Hoppa över eftertexter';
-	@override String get nextEpisode => 'Nästa avsnitt';
-	@override String subtitleTrack({required Object n}) => 'Spår ${n}';
+	@override String get subtitleDownloadTimedOut => 'Undertexten dÃ¶k inte upp i tid. Nedladdningen kan ha misslyckats';
+	@override String get searchLanguages => 'SÃ¶k sprÃ¥k...';
+	@override String get skipIntro => 'Hoppa Ã¶ver intro';
+	@override String get skipCredits => 'Hoppa Ã¶ver eftertexter';
+	@override String get nextEpisode => 'NÃ¤sta avsnitt';
+	@override String subtitleTrack({required Object n}) => 'SpÃ¥r ${n}';
 	@override String subtitleFile({required Object name}) => 'Undertext ${name}';
 	@override String forcedTrack({required Object label}) => '${label} (Forcerad)';
 	@override String get osdSubtitlesOff => 'Undertexter: Av';
@@ -1030,74 +1030,74 @@ class _Translations$messages$sv extends Translations$messages$en {
 	// Translations
 	@override String get markedAsWatched => 'Markerad som sedd';
 	@override String get markedAsUnwatched => 'Markerad som osedd';
-	@override String get markedAsWatchedOffline => 'Markerad som sedd (synkroniseras när online)';
-	@override String get markedAsUnwatchedOffline => 'Markerad som osedd (synkroniseras när online)';
+	@override String get markedAsWatchedOffline => 'Markerad som sedd (synkroniseras nÃ¤r online)';
+	@override String get markedAsUnwatchedOffline => 'Markerad som osedd (synkroniseras nÃ¤r online)';
 	@override String autoRemovedWatchedDownload({required Object title}) => 'Automatiskt borttagen: ${title}';
 	@override String autoRemovedWatchedDownloads({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n,
 		one: 'Tog automatiskt bort ${n} sedd nedladdning',
 		other: 'Tog automatiskt bort ${n} sedda nedladdningar',
 	);
-	@override String get removedFromContinueWatching => 'Borttagen från Fortsätt titta';
+	@override String get removedFromContinueWatching => 'Borttagen frÃ¥n FortsÃ¤tt titta';
 	@override String errorLoading({required Object error}) => 'Fel: ${error}';
-	@override String get searchPartialResults => 'Vissa mediaservrar kunde inte sökas. Visar tillgängliga resultat.';
-	@override String get streamInterrupted => 'Strömmen avbröts. Tryck på uppspelning eller spola för att försöka igen.';
-	@override String get liveStreamInterrupted => 'Liveströmmen avbröts. Tryck på uppspelning för att försöka igen.';
-	@override String get fileInfoNotAvailable => 'Filinformation är inte tillgänglig';
-	@override String get playbackAuthenticationRequired => 'Logga in på medieservern igen för att spela upp objektet.';
-	@override String get playbackServerUnavailable => 'Medieservern är inte tillgänglig. Försök igen senare.';
+	@override String get searchPartialResults => 'Vissa mediaservrar kunde inte sÃ¶kas. Visar tillgÃ¤ngliga resultat.';
+	@override String get streamInterrupted => 'StrÃ¶mmen avbrÃ¶ts. Tryck pÃ¥ uppspelning eller spola fÃ¶r att fÃ¶rsÃ¶ka igen.';
+	@override String get liveStreamInterrupted => 'LivestrÃ¶mmen avbrÃ¶ts. Tryck pÃ¥ uppspelning fÃ¶r att fÃ¶rsÃ¶ka igen.';
+	@override String get fileInfoNotAvailable => 'Filinformation Ã¤r inte tillgÃ¤nglig';
+	@override String get playbackAuthenticationRequired => 'Logga in pÃ¥ medieservern igen fÃ¶r att spela upp objektet.';
+	@override String get playbackServerUnavailable => 'Medieservern Ã¤r inte tillgÃ¤nglig. FÃ¶rsÃ¶k igen senare.';
 	@override String get playbackDataInvalid => 'Servern returnerade ogiltig uppspelningsinformation.';
-	@override String get playbackCancelled => 'Uppspelningen avbröts.';
+	@override String get playbackCancelled => 'Uppspelningen avbrÃ¶ts.';
 	@override String get playbackFailed => 'Det gick inte att starta uppspelningen.';
 	@override String playbackFailedDetail({required Object error}) => 'Det gick inte att starta uppspelningen: ${error}';
-	@override String get audioOutputFailed => 'Ljudutgången slutade svara. Kontrollera ljudanslutningen till TV:n eller receivern; om andra appar också saknar ljud, starta om enheten.';
-	@override String get mediaUnavailable => 'Det här innehållet är inte längre tillgängligt.';
+	@override String get audioOutputFailed => 'LjudutgÃ¥ngen slutade svara. Kontrollera ljudanslutningen till TV:n eller receivern; om andra appar ocksÃ¥ saknar ljud, starta om enheten.';
+	@override String get mediaUnavailable => 'Det hÃ¤r innehÃ¥llet Ã¤r inte lÃ¤ngre tillgÃ¤ngligt.';
 	@override String errorLoadingFileInfo({required Object error}) => 'Fel vid laddning av filinformation: ${error}';
 	@override String get errorLoadingSeries => 'Fel vid laddning av serie';
-	@override String get musicNotSupported => 'Musikuppspelning stöds inte ännu';
-	@override String get noDescriptionAvailable => 'Ingen beskrivning tillgänglig';
-	@override String get noProfilesAvailable => 'Inga profiler tillgängliga';
-	@override String get contactAdminForProfiles => 'Kontakta din serveradministratör för att lägga till profiler';
-	@override String get unableToDetermineLibrarySection => 'Kan inte avgöra biblioteksavdelningen för detta objekt';
+	@override String get musicNotSupported => 'Musikuppspelning stÃ¶ds inte Ã¤nnu';
+	@override String get noDescriptionAvailable => 'Ingen beskrivning tillgÃ¤nglig';
+	@override String get noProfilesAvailable => 'Inga profiler tillgÃ¤ngliga';
+	@override String get contactAdminForProfiles => 'Kontakta din serveradministratÃ¶r fÃ¶r att lÃ¤gga till profiler';
+	@override String get unableToDetermineLibrarySection => 'Kan inte avgÃ¶ra biblioteksavdelningen fÃ¶r detta objekt';
 	@override String get logsCleared => 'Loggar rensade';
 	@override String get logsCopied => 'Loggar kopierade till urklipp';
-	@override String get noLogsAvailable => 'Inga loggar tillgängliga';
+	@override String get noLogsAvailable => 'Inga loggar tillgÃ¤ngliga';
 	@override String libraryScanning({required Object title}) => 'Skannar "${title}"...';
-	@override String libraryScanStarted({required Object title}) => 'Biblioteksskanningen har startat för "${title}"';
+	@override String libraryScanStarted({required Object title}) => 'Biblioteksskanningen har startat fÃ¶r "${title}"';
 	@override String libraryScanFailed({required Object error}) => 'Det gick inte att skanna biblioteket: ${error}';
-	@override String metadataRefreshing({required Object title}) => 'Uppdaterar metadata för "${title}"...';
-	@override String metadataRefreshStarted({required Object title}) => 'Metadatauppdateringen har startat för "${title}"';
+	@override String metadataRefreshing({required Object title}) => 'Uppdaterar metadata fÃ¶r "${title}"...';
+	@override String metadataRefreshStarted({required Object title}) => 'Metadatauppdateringen har startat fÃ¶r "${title}"';
 	@override String metadataRefreshFailed({required Object error}) => 'Det gick inte att uppdatera metadata: ${error}';
-	@override String get logoutConfirm => 'Är du säker på att du vill logga ut?';
-	@override String get noSeasonsFound => 'Inga säsonger hittades';
-	@override String get seasonsLoadFailed => 'Det gick inte att läsa in säsonger';
-	@override String get noEpisodesFound => 'Inga avsnitt hittades i första säsongen';
+	@override String get logoutConfirm => 'Ã„r du sÃ¤ker pÃ¥ att du vill logga ut?';
+	@override String get noSeasonsFound => 'Inga sÃ¤songer hittades';
+	@override String get seasonsLoadFailed => 'Det gick inte att lÃ¤sa in sÃ¤songer';
+	@override String get noEpisodesFound => 'Inga avsnitt hittades i fÃ¶rsta sÃ¤songen';
 	@override String get noEpisodesFoundGeneral => 'Inga avsnitt hittades';
-	@override String get episodesLoadFailed => 'Det gick inte att läsa in avsnitt';
+	@override String get episodesLoadFailed => 'Det gick inte att lÃ¤sa in avsnitt';
 	@override String get noResultsFound => 'Inga resultat hittades';
-	@override String sleepTimerSet({required Object label}) => 'Sovtimer inställd för ${label}';
-	@override String get noItemsAvailable => 'Inga objekt tillgängliga';
-	@override String get failedToCreatePlayQueueNoItems => 'Det gick inte att skapa en uppspelningskö – inga objekt';
+	@override String sleepTimerSet({required Object label}) => 'Sovtimer instÃ¤lld fÃ¶r ${label}';
+	@override String get noItemsAvailable => 'Inga objekt tillgÃ¤ngliga';
+	@override String get failedToCreatePlayQueueNoItems => 'Det gick inte att skapa en uppspelningskÃ¶ â€“ inga objekt';
 	@override String failedPlayback({required Object action, required Object error}) => 'Det gick inte att ${action}: ${error}';
 	@override String get switchingToCompatiblePlayer => 'Byter till kompatibel spelare...';
 	@override String get serverLimitTitle => 'Uppspelningen misslyckades';
-	@override String get serverLimitBody => 'Serverfel (HTTP 500). En bandbredds-/transkodningsgräns avvisade troligen sessionen. Be ägaren justera den.';
-	@override String get mediaUnreadableTitle => 'Filen är otillgänglig';
-	@override String get mediaUnreadableBody => 'Servern hittade objektet men kunde inte läsa dess fil (HTTP 404). Filen har troligen flyttats, tagits bort eller så är dess lagring offline. Be serverägaren kontrollera filen och skanna om biblioteket.';
-	@override String get serverBusyTitle => 'Strömmen är inte tillgänglig';
-	@override String get serverBusyBody => 'Servern nekade upprepade gånger att strömma den här filen (HTTP 503). Den kan hålla på att startas om eller vara upptagen, eller så kan lagringen där filen finns vara offline. Försök igen om en stund – om det fortsätter, be serverns ägare att kontrollera servern och lagringen där filen finns.';
-	@override String get playbackNotAllowedTitle => 'Uppspelning tillåts inte';
-	@override String get playbackNotAllowedBody => 'Servern vägrade att strömma det här objektet (HTTP 403). Ditt konto kanske inte har behörighet att spela upp det, eller så tillåter servern kanske bara uppspelning i sitt lokala nätverk.';
+	@override String get serverLimitBody => 'Serverfel (HTTP 500). En bandbredds-/transkodningsgrÃ¤ns avvisade troligen sessionen. Be Ã¤garen justera den.';
+	@override String get mediaUnreadableTitle => 'Filen Ã¤r otillgÃ¤nglig';
+	@override String get mediaUnreadableBody => 'Servern hittade objektet men kunde inte lÃ¤sa dess fil (HTTP 404). Filen har troligen flyttats, tagits bort eller sÃ¥ Ã¤r dess lagring offline. Be serverÃ¤garen kontrollera filen och skanna om biblioteket.';
+	@override String get serverBusyTitle => 'StrÃ¶mmen Ã¤r inte tillgÃ¤nglig';
+	@override String get serverBusyBody => 'Servern nekade upprepade gÃ¥nger att strÃ¶mma den hÃ¤r filen (HTTP 503). Den kan hÃ¥lla pÃ¥ att startas om eller vara upptagen, eller sÃ¥ kan lagringen dÃ¤r filen finns vara offline. FÃ¶rsÃ¶k igen om en stund â€“ om det fortsÃ¤tter, be serverns Ã¤gare att kontrollera servern och lagringen dÃ¤r filen finns.';
+	@override String get playbackNotAllowedTitle => 'Uppspelning tillÃ¥ts inte';
+	@override String get playbackNotAllowedBody => 'Servern vÃ¤grade att strÃ¶mma det hÃ¤r objektet (HTTP 403). Ditt konto kanske inte har behÃ¶righet att spela upp det, eller sÃ¥ tillÃ¥ter servern kanske bara uppspelning i sitt lokala nÃ¤tverk.';
 	@override String get logsUploaded => 'Loggarna har laddats upp';
 	@override String get logsUploadFailed => 'Det gick inte att ladda upp loggarna';
 	@override String get logId => 'Logg-ID';
-	@override String get burnedSubtitlesUseMenu => 'Undertexterna är inbrända i den här strömmen. Ändra dem via undertextmenyn.';
-	@override String get noVideoUrl => 'Ingen video-URL är tillgänglig';
-	@override String get playbackNoMediaSources => 'Servern returnerade inga spelbara mediekällor';
+	@override String get burnedSubtitlesUseMenu => 'Undertexterna Ã¤r inbrÃ¤nda i den hÃ¤r strÃ¶mmen. Ã„ndra dem via undertextmenyn.';
+	@override String get noVideoUrl => 'Ingen video-URL Ã¤r tillgÃ¤nglig';
+	@override String get playbackNoMediaSources => 'Servern returnerade inga spelbara mediekÃ¤llor';
 	@override String get playbackDataNotPrepared => 'Uppspelningen startades innan uppspelningsinformationen var klar';
-	@override String get streamSelectionUnavailable => 'Val av ström är inte tillgängligt för den här källan';
-	@override String get streamSelectionFailed => 'Kunde inte tillämpa de valda strömmarna';
-	@override String get trackSelectionNotRemembered => 'Det här spårvalet gäller bara den aktuella uppspelningen.';
-	@override String get serverUnavailableForProfile => 'Ingen server är tillgänglig för den aktiva profilen';
+	@override String get streamSelectionUnavailable => 'Val av strÃ¶m Ã¤r inte tillgÃ¤ngligt fÃ¶r den hÃ¤r kÃ¤llan';
+	@override String get streamSelectionFailed => 'Kunde inte tillÃ¤mpa de valda strÃ¶mmarna';
+	@override String get trackSelectionNotRemembered => 'Det hÃ¤r spÃ¥rvalet gÃ¤ller bara den aktuella uppspelningen.';
+	@override String get serverUnavailableForProfile => 'Ingen server Ã¤r tillgÃ¤nglig fÃ¶r den aktiva profilen';
 }
 
 // Path: subtitlingStyling
@@ -1111,27 +1111,27 @@ class _Translations$subtitlingStyling$sv extends Translations$subtitlingStyling$
 	@override String get border => 'Kantlinje';
 	@override String get background => 'Bakgrund';
 	@override String get fontSize => 'Teckenstorlek';
-	@override String get textColor => 'Textfärg';
+	@override String get textColor => 'TextfÃ¤rg';
 	@override String get borderSize => 'Kantstorlek';
-	@override String get borderColor => 'Kantfärg';
+	@override String get borderColor => 'KantfÃ¤rg';
 	@override String get backgroundOpacity => 'Bakgrundens opacitet';
-	@override String get backgroundColor => 'Bakgrundsfärg';
+	@override String get backgroundColor => 'BakgrundsfÃ¤rg';
 	@override String get position => 'Position';
-	@override String get assOverride => 'ASS-åsidosättning';
+	@override String get assOverride => 'ASS-Ã¥sidosÃ¤ttning';
 	@override String get overrideScale => 'Skala';
 	@override String get overrideForce => 'Tvinga';
 	@override String get overrideStrip => 'Ta bort formatering';
-	@override String get positionTop => 'Överst';
+	@override String get positionTop => 'Ã–verst';
 	@override String get positionBottom => 'Nederst';
-	@override String get useMargins => 'Använd marginaler';
-	@override String get useMarginsDescription => 'Tillåt textundertexter i utrymmet utanför videon. Formaterade undertexter kan behålla sin ursprungliga placering.';
-	@override String get anchorToScreen => 'Förankra vid skärmen';
-	@override String get anchorToScreenDescription => 'Visa textbaserade undertexter i de svarta fälten under bredbildsvideon';
+	@override String get useMargins => 'AnvÃ¤nd marginaler';
+	@override String get useMarginsDescription => 'TillÃ¥t textundertexter i utrymmet utanfÃ¶r videon. Formaterade undertexter kan behÃ¥lla sin ursprungliga placering.';
+	@override String get anchorToScreen => 'FÃ¶rankra vid skÃ¤rmen';
+	@override String get anchorToScreenDescription => 'Visa textbaserade undertexter i de svarta fÃ¤lten under bredbildsvideon';
 	@override String get bold => 'Fet';
 	@override String get italic => 'Kursiv';
-	@override String get renderResolution => 'Renderingsupplösning';
-	@override String get renderResolutionScreen => 'Skärmupplösning';
-	@override String get renderResolutionVideo => 'Videoupplösning';
+	@override String get renderResolution => 'RenderingsupplÃ¶sning';
+	@override String get renderResolutionScreen => 'SkÃ¤rmupplÃ¶sning';
+	@override String get renderResolutionVideo => 'VideoupplÃ¶sning';
 }
 
 // Path: mpvConfig
@@ -1142,23 +1142,23 @@ class _Translations$mpvConfig$sv extends Translations$mpvConfig$en {
 
 	// Translations
 	@override String get title => 'mpv.conf';
-	@override String get description => 'Avancerade inställningar för videospelaren';
-	@override String get presets => 'Förval';
-	@override String get noPresets => 'Inga sparade förval';
-	@override String get saveAsPreset => 'Spara som förval...';
-	@override String get presetName => 'Förvalnamn';
-	@override String get presetNameHint => 'Ange ett namn för detta förval';
+	@override String get description => 'Avancerade instÃ¤llningar fÃ¶r videospelaren';
+	@override String get presets => 'FÃ¶rval';
+	@override String get noPresets => 'Inga sparade fÃ¶rval';
+	@override String get saveAsPreset => 'Spara som fÃ¶rval...';
+	@override String get presetName => 'FÃ¶rvalnamn';
+	@override String get presetNameHint => 'Ange ett namn fÃ¶r detta fÃ¶rval';
 	@override String get loadPreset => 'Ladda';
 	@override String get deletePreset => 'Ta bort';
-	@override String get presetSaved => 'Förval sparat';
-	@override String get presetLoaded => 'Förval laddat';
-	@override String get presetDeleted => 'Förval borttaget';
-	@override String get confirmDeletePreset => 'Är du säker på att du vill ta bort detta förval?';
+	@override String get presetSaved => 'FÃ¶rval sparat';
+	@override String get presetLoaded => 'FÃ¶rval laddat';
+	@override String get presetDeleted => 'FÃ¶rval borttaget';
+	@override String get confirmDeletePreset => 'Ã„r du sÃ¤ker pÃ¥ att du vill ta bort detta fÃ¶rval?';
 	@override String get configPlaceholder => 'gpu-api=vulkan\nhwdec=auto\n# comment';
 	@override String get lineHint => 'option=value';
-	@override String get addLine => 'Lägg till rad';
+	@override String get addLine => 'LÃ¤gg till rad';
 	@override String get removeLine => 'Ta bort rad';
-	@override String get embeddedVoHint => 'vo, gpu-context och gpu-api ignoreras på Linux: inbäddad video renderas alltid via vo=libmpv på videoplanet, och gpu-next (som compute-shaders som ArtCNN behöver) kan inte köras inbäddat.';
+	@override String get embeddedVoHint => 'vo, gpu-context och gpu-api ignoreras pÃ¥ Linux: inbÃ¤ddad video renderas alltid via vo=libmpv pÃ¥ videoplanet, och gpu-next (som compute-shaders som ArtCNN behÃ¶ver) kan inte kÃ¶ras inbÃ¤ddat.';
 }
 
 // Path: dialog
@@ -1168,7 +1168,7 @@ class _Translations$dialog$sv extends Translations$dialog$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get confirmAction => 'Bekräfta åtgärd';
+	@override String get confirmAction => 'BekrÃ¤fta Ã¥tgÃ¤rd';
 }
 
 // Path: profiles
@@ -1178,71 +1178,71 @@ class _Translations$profiles$sv extends Translations$profiles$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get addPlezyProfile => 'Lägg till Plezy-profil';
-	@override String get switchingProfile => 'Byter profil…';
+	@override String get addPlezyProfile => 'LÃ¤gg till Frenzy-profil';
+	@override String get switchingProfile => 'Byter profilâ€¦';
 	@override String get deleteThisProfileTitle => 'Ta bort denna profil?';
-	@override String deleteThisProfileMessage({required Object displayName}) => 'Ta bort ${displayName}. Anslutningar påverkas inte.';
+	@override String deleteThisProfileMessage({required Object displayName}) => 'Ta bort ${displayName}. Anslutningar pÃ¥verkas inte.';
 	@override String get active => 'Aktiv';
 	@override String get manage => 'Hantera';
 	@override String get delete => 'Ta bort';
 	@override String get signOut => 'Logga ut';
-	@override String get signOutPlexTitle => 'Logga ut från Plex?';
-	@override String signOutPlexMessage({required Object displayName}) => 'Ta bort ${displayName} och alla Plex Home-användare? Du kan logga in igen när som helst.';
-	@override String get signOutPlexDeleteDownloads => 'Ta även bort nedladdningar';
-	@override String get signOutPlexDeleteDownloadsDescription => 'Annars ligger de kvar på den här enheten och kommer tillbaka när du loggar in på det här kontot igen.';
-	@override String get signedOutPlex => 'Utloggad från Plex.';
+	@override String get signOutPlexTitle => 'Logga ut frÃ¥n Plex?';
+	@override String signOutPlexMessage({required Object displayName}) => 'Ta bort ${displayName} och alla Plex Home-anvÃ¤ndare? Du kan logga in igen nÃ¤r som helst.';
+	@override String get signOutPlexDeleteDownloads => 'Ta Ã¤ven bort nedladdningar';
+	@override String get signOutPlexDeleteDownloadsDescription => 'Annars ligger de kvar pÃ¥ den hÃ¤r enheten och kommer tillbaka nÃ¤r du loggar in pÃ¥ det hÃ¤r kontot igen.';
+	@override String get signedOutPlex => 'Utloggad frÃ¥n Plex.';
 	@override String get signOutFailed => 'Utloggningen misslyckades.';
 	@override String get sectionTitle => 'Profiler';
-	@override String get summarySingle => 'Lägg till profiler för att kombinera hanterade användare och lokala identiteter';
-	@override String summaryMultipleWithActive({required Object count, required Object activeName}) => '${count} profiler · aktiv: ${activeName}';
+	@override String get summarySingle => 'LÃ¤gg till profiler fÃ¶r att kombinera hanterade anvÃ¤ndare och lokala identiteter';
+	@override String summaryMultipleWithActive({required Object count, required Object activeName}) => '${count} profiler Â· aktiv: ${activeName}';
 	@override String summaryMultiple({required Object count}) => '${count} profiler';
 	@override String get removeConnectionTitle => 'Ta bort anslutningen?';
-	@override String removeConnectionMessage({required Object connectionLabel, required Object displayName}) => 'Ta bort åtkomsten till ${connectionLabel} för ${displayName}. Andra profiler behåller den.';
+	@override String removeConnectionMessage({required Object connectionLabel, required Object displayName}) => 'Ta bort Ã¥tkomsten till ${connectionLabel} fÃ¶r ${displayName}. Andra profiler behÃ¥ller den.';
 	@override String get deleteProfileTitle => 'Ta bort profilen?';
-	@override String deleteProfileMessage({required Object displayName}) => 'Ta bort ${displayName} och profilens anslutningar. Servrarna förblir tillgängliga.';
+	@override String deleteProfileMessage({required Object displayName}) => 'Ta bort ${displayName} och profilens anslutningar. Servrarna fÃ¶rblir tillgÃ¤ngliga.';
 	@override String get profileNameLabel => 'Profilnamn';
 	@override String get pinProtectionLabel => 'PIN-skydd';
-	@override String get pinManagedByPlex => 'PIN hanteras av Plex. Redigera på plex.tv.';
-	@override String get noPinSetEditOnPlex => 'Ingen PIN angiven. För att kräva en, redigera Home-användaren på plex.tv.';
+	@override String get pinManagedByPlex => 'PIN hanteras av Plex. Redigera pÃ¥ plex.tv.';
+	@override String get noPinSetEditOnPlex => 'Ingen PIN angiven. FÃ¶r att krÃ¤va en, redigera Home-anvÃ¤ndaren pÃ¥ plex.tv.';
 	@override String get setPin => 'Ange PIN';
 	@override String get setPinTitle => 'Ange PIN';
-	@override String get confirmPinTitle => 'Bekräfta PIN';
+	@override String get confirmPinTitle => 'BekrÃ¤fta PIN';
 	@override String get pinSet => 'PIN angiven';
-	@override String get changePin => 'Ändra';
+	@override String get changePin => 'Ã„ndra';
 	@override String get removePin => 'Ta bort';
 	@override String get connectionsLabel => 'Anslutningar';
-	@override String get add => 'Lägg till';
+	@override String get add => 'LÃ¤gg till';
 	@override String get deleteProfileButton => 'Ta bort profil';
-	@override String get noConnectionsHint => 'Inga anslutningar — lägg till en för att använda den här profilen.';
+	@override String get noConnectionsHint => 'Inga anslutningar â€” lÃ¤gg till en fÃ¶r att anvÃ¤nda den hÃ¤r profilen.';
 	@override String get noConnections => 'Inga anslutningar';
 	@override String get plexHomeAccount => 'Plex Home-konto';
 	@override String plexAccountChip({required Object account}) => 'Plex-konto: ${account}';
 	@override String plexAccountUserChip({required Object user, required Object account}) => '${user} via ${account}';
 	@override String get connectionDefault => 'Standard';
 	@override String connectionAs({required Object displayName}) => 'som ${displayName}';
-	@override String get makeDefault => 'Gör till standard';
+	@override String get makeDefault => 'GÃ¶r till standard';
 	@override String get removeConnection => 'Ta bort';
 	@override String get profileRenamed => 'Profilen har bytt namn.';
-	@override String borrowAddTo({required Object displayName}) => 'Lägg till i ${displayName}';
-	@override String get borrowExplain => 'Låna en annan profils anslutning. PIN-skyddade profiler kräver en PIN.';
-	@override String get borrowEmpty => 'Inget att låna ännu.';
-	@override String get borrowEmptySubtitle => 'Anslut Plex, Jellyfin eller Emby till en annan profil först.';
-	@override String get borrowLoadFailed => 'Det gick inte att läsa in tillgängliga anslutningar. Försök igen.';
-	@override String borrowFromProfile({required Object displayName}) => 'Från ${displayName}';
-	@override String get borrowConnectionBorrowed => 'Anslutning lånad.';
-	@override String get borrowFailed => 'Kunde inte låna anslutningen.';
+	@override String borrowAddTo({required Object displayName}) => 'LÃ¤gg till i ${displayName}';
+	@override String get borrowExplain => 'LÃ¥na en annan profils anslutning. PIN-skyddade profiler krÃ¤ver en PIN.';
+	@override String get borrowEmpty => 'Inget att lÃ¥na Ã¤nnu.';
+	@override String get borrowEmptySubtitle => 'Anslut Plex, Jellyfin eller Emby till en annan profil fÃ¶rst.';
+	@override String get borrowLoadFailed => 'Det gick inte att lÃ¤sa in tillgÃ¤ngliga anslutningar. FÃ¶rsÃ¶k igen.';
+	@override String borrowFromProfile({required Object displayName}) => 'FrÃ¥n ${displayName}';
+	@override String get borrowConnectionBorrowed => 'Anslutning lÃ¥nad.';
+	@override String get borrowFailed => 'Kunde inte lÃ¥na anslutningen.';
 	@override String get incorrectPin => 'Fel PIN.';
-	@override String get incorrectPinTryAgain => 'Fel PIN. Försök igen.';
-	@override String get sourceProfileMissingParentAccount => 'Källprofilen saknar sitt överordnade konto.';
-	@override String get failedToLoadHomeUsers => 'Kunde inte läsa in dina Plex Home-användare. Kontrollera anslutningen och försök igen.';
+	@override String get incorrectPinTryAgain => 'Fel PIN. FÃ¶rsÃ¶k igen.';
+	@override String get sourceProfileMissingParentAccount => 'KÃ¤llprofilen saknar sitt Ã¶verordnade konto.';
+	@override String get failedToLoadHomeUsers => 'Kunde inte lÃ¤sa in dina Plex Home-anvÃ¤ndare. Kontrollera anslutningen och fÃ¶rsÃ¶k igen.';
 	@override String get failedToVerifyPin => 'Kunde inte verifiera PIN.';
 	@override String get newProfile => 'Ny profil';
-	@override String get profileNameHint => 't.ex. Gäster, Barn eller Familjerum';
+	@override String get profileNameHint => 't.ex. GÃ¤ster, Barn eller Familjerum';
 	@override String get pinProtectionOptional => 'PIN-skydd (valfritt)';
-	@override String get pinExplain => 'En fyrsiffrig PIN-kod krävs för att byta profil.';
-	@override String get continueButton => 'Fortsätt';
-	@override String get pinsDontMatch => 'PIN-koderna stämmer inte överens';
-	@override String get tokenIdentityMismatch => 'Plex-profiltoken kopplades till en oväntad server';
+	@override String get pinExplain => 'En fyrsiffrig PIN-kod krÃ¤vs fÃ¶r att byta profil.';
+	@override String get continueButton => 'FortsÃ¤tt';
+	@override String get pinsDontMatch => 'PIN-koderna stÃ¤mmer inte Ã¶verens';
+	@override String get tokenIdentityMismatch => 'Plex-profiltoken kopplades till en ovÃ¤ntad server';
 }
 
 // Path: connections
@@ -1253,16 +1253,16 @@ class _Translations$connections$sv extends Translations$connections$en {
 
 	// Translations
 	@override String get sectionTitle => 'Anslutningar';
-	@override String get addConnection => 'Lägg till anslutning';
+	@override String get addConnection => 'LÃ¤gg till anslutning';
 	@override String get addConnectionSubtitleNoProfile => 'Logga in med Plex eller anslut en Jellyfin- eller Emby-server';
-	@override String addConnectionSubtitleScoped({required Object displayName}) => 'Lägg till för ${displayName}: Plex, Jellyfin, Emby eller en annan profilanslutning';
-	@override String sessionExpiredOne({required Object name}) => 'Sessionen har gått ut för ${name}';
-	@override String sessionExpiredMany({required Object count}) => 'Sessionen har gått ut för ${count} servrar';
-	@override String accessDeniedOne({required Object name}) => '${name} nekade åtkomst för det här kontot';
-	@override String accessDeniedMany({required Object count}) => '${count} servrar nekade åtkomst för det här kontot';
+	@override String addConnectionSubtitleScoped({required Object displayName}) => 'LÃ¤gg till fÃ¶r ${displayName}: Plex, Jellyfin, Emby eller en annan profilanslutning';
+	@override String sessionExpiredOne({required Object name}) => 'Sessionen har gÃ¥tt ut fÃ¶r ${name}';
+	@override String sessionExpiredMany({required Object count}) => 'Sessionen har gÃ¥tt ut fÃ¶r ${count} servrar';
+	@override String accessDeniedOne({required Object name}) => '${name} nekade Ã¥tkomst fÃ¶r det hÃ¤r kontot';
+	@override String accessDeniedMany({required Object count}) => '${count} servrar nekade Ã¥tkomst fÃ¶r det hÃ¤r kontot';
 	@override String get signInAgain => 'Logga in igen';
 	@override String editMediaBrowserTitle({required Object product}) => 'Redigera ${product}-anslutning';
-	@override String editMediaBrowserIntro({required Object serverName}) => 'Lägg till eller ta bort URL:er för ${serverName}. Plezy använder den nåbara URL:en med lägst latens.';
+	@override String editMediaBrowserIntro({required Object serverName}) => 'LÃ¤gg till eller ta bort URL:er fÃ¶r ${serverName}. Frenzy anvÃ¤nder den nÃ¥bara URL:en med lÃ¤gst latens.';
 }
 
 // Path: accountPreferences
@@ -1272,22 +1272,22 @@ class _Translations$accountPreferences$sv extends Translations$accountPreference
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get sectionTitle => 'Kontoinställningar';
-	@override String hubSubtitleSingle({required Object account}) => 'Ljud-, undertext- och biblioteksalternativ sparade på ${account}';
-	@override String hubSubtitleMultiple({required Object count}) => 'Ljud-, undertext- och biblioteksalternativ sparade på ${count} konton';
-	@override String get pickAccount => 'Varje konto lagrar sina egna inställningar. Välj det du vill redigera.';
-	@override String get storedOnAccount => 'Dessa alternativ sparas på själva kontot, så alla appar som är inloggade på det använder dem — inklusive Plezy på dina andra enheter.';
+	@override String get sectionTitle => 'KontoinstÃ¤llningar';
+	@override String hubSubtitleSingle({required Object account}) => 'Ljud-, undertext- och biblioteksalternativ sparade pÃ¥ ${account}';
+	@override String hubSubtitleMultiple({required Object count}) => 'Ljud-, undertext- och biblioteksalternativ sparade pÃ¥ ${count} konton';
+	@override String get pickAccount => 'Varje konto lagrar sina egna instÃ¤llningar. VÃ¤lj det du vill redigera.';
+	@override String get storedOnAccount => 'Dessa alternativ sparas pÃ¥ sjÃ¤lva kontot, sÃ¥ alla appar som Ã¤r inloggade pÃ¥ det anvÃ¤nder dem â€” inklusive Frenzy pÃ¥ dina andra enheter.';
 	@override String get noAccounts => 'Inga konton att konfigurera';
-	@override String get noAccountsHint => 'Logga in på Plex, eller anslut en Jellyfin- eller Emby-server, så visas de inställningar som lagras på det kontot här.';
-	@override String get unavailable => 'Det går inte att nå detta konto';
-	@override String get loadFailed => 'Det gick inte att läsa in dessa inställningar';
+	@override String get noAccountsHint => 'Logga in pÃ¥ Plex, eller anslut en Jellyfin- eller Emby-server, sÃ¥ visas de instÃ¤llningar som lagras pÃ¥ det kontot hÃ¤r.';
+	@override String get unavailable => 'Det gÃ¥r inte att nÃ¥ detta konto';
+	@override String get loadFailed => 'Det gick inte att lÃ¤sa in dessa instÃ¤llningar';
 	@override String get noPreference => 'Ingen preferens';
 	@override String get notSet => 'Inte angiven';
 	@override late final _Translations$accountPreferences$groups$sv groups = _Translations$accountPreferences$groups$sv._(_root);
-	@override String get preferredAudioLanguage => 'Föredraget ljudspråk';
-	@override String get autoSelectAudio => 'Välj ljud efter språk';
-	@override String get autoSelectAudioDescription => 'Av behåller det ljudspår som filen markerar som standard.';
-	@override String get preferredSubtitleLanguage => 'Föredraget undertextspråk';
+	@override String get preferredAudioLanguage => 'FÃ¶redraget ljudsprÃ¥k';
+	@override String get autoSelectAudio => 'VÃ¤lj ljud efter sprÃ¥k';
+	@override String get autoSelectAudioDescription => 'Av behÃ¥ller det ljudspÃ¥r som filen markerar som standard.';
+	@override String get preferredSubtitleLanguage => 'FÃ¶redraget undertextsprÃ¥k';
 	@override String get subtitleMode => 'Aktivera undertexter';
 	@override late final _Translations$accountPreferences$subtitleModes$sv subtitleModes = _Translations$accountPreferences$subtitleModes$sv._(_root);
 	@override String get subtitleAccessibility => 'SDH-undertexter';
@@ -1295,13 +1295,13 @@ class _Translations$accountPreferences$sv extends Translations$accountPreference
 	@override String get forcedSubtitles => 'Forcerade undertexter';
 	@override late final _Translations$accountPreferences$forcedSubtitleOptions$sv forcedSubtitleOptions = _Translations$accountPreferences$forcedSubtitleOptions$sv._(_root);
 	@override String get displayMissingEpisodes => 'Visa saknade avsnitt';
-	@override String get displayMissingEpisodesDescription => 'Lista avsnitt som servern känner till men som saknar fil.';
-	@override String get hidePlayedInLatest => 'Dölj sedda objekt i Senaste';
-	@override String get hidePlayedInLatestDescription => 'Lämna objekt du redan har sett utanför serverns Senaste-rader.';
+	@override String get displayMissingEpisodesDescription => 'Lista avsnitt som servern kÃ¤nner till men som saknar fil.';
+	@override String get hidePlayedInLatest => 'DÃ¶lj sedda objekt i Senaste';
+	@override String get hidePlayedInLatestDescription => 'LÃ¤mna objekt du redan har sett utanfÃ¶r serverns Senaste-rader.';
 	@override String get displayCollectionsView => 'Visa vyn Samlingar';
 	@override String get displayCollectionsViewDescription => 'Visa serverns Samlingar-vy tillsammans med dina bibliotek.';
-	@override String get rewatchingInNextUp => 'Behåll omtittade serier i Nästa';
-	@override String get rewatchingInNextUpDescription => 'När du har sett klart en serie och börjar om följer Nästa med i omtittningen i stället för att släppa serien.';
+	@override String get rewatchingInNextUp => 'BehÃ¥ll omtittade serier i NÃ¤sta';
+	@override String get rewatchingInNextUpDescription => 'NÃ¤r du har sett klart en serie och bÃ¶rjar om fÃ¶ljer NÃ¤sta med i omtittningen i stÃ¤llet fÃ¶r att slÃ¤ppa serien.';
 	@override String get watchedIndicator => 'Seddmarkeringar';
 	@override late final _Translations$accountPreferences$watchedIndicatorOptions$sv watchedIndicatorOptions = _Translations$accountPreferences$watchedIndicatorOptions$sv._(_root);
 	@override String get mediaReviewsVisibility => 'Betyg och recensioner';
@@ -1315,30 +1315,30 @@ class _Translations$discover$sv extends Translations$discover$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Upptäck';
-	@override String get noContentAvailable => 'Inget innehåll tillgängligt';
-	@override String get addMediaToLibraries => 'Lägg till medieinnehåll i dina bibliotek';
-	@override String get continueWatching => 'Fortsätt titta';
-	@override String continueWatchingIn({required Object library}) => 'Fortsätt titta i ${library}';
-	@override String get nextUp => 'Nästa';
-	@override String nextUpIn({required Object library}) => 'Nästa i ${library}';
+	@override String get title => 'UpptÃ¤ck';
+	@override String get noContentAvailable => 'Inget innehÃ¥ll tillgÃ¤ngligt';
+	@override String get addMediaToLibraries => 'LÃ¤gg till medieinnehÃ¥ll i dina bibliotek';
+	@override String get continueWatching => 'FortsÃ¤tt titta';
+	@override String continueWatchingIn({required Object library}) => 'FortsÃ¤tt titta i ${library}';
+	@override String get nextUp => 'NÃ¤sta';
+	@override String nextUpIn({required Object library}) => 'NÃ¤sta i ${library}';
 	@override String get recentlyAdded => 'Nyligen tillagda';
 	@override String recentlyAddedIn({required Object library}) => 'Nyligen tillagda i ${library}';
 	@override String latestAlbumsIn({required Object library}) => 'Senaste albumen i ${library}';
 	@override String recentlyPlayedIn({required Object library}) => 'Nyligen spelade i ${library}';
 	@override String mostPlayedIn({required Object library}) => 'Mest spelade i ${library}';
 	@override String playEpisode({required Object season, required Object episode}) => 'S${season}E${episode}';
-	@override String get overview => 'Översikt';
-	@override String get cast => 'Rollbesättning';
+	@override String get overview => 'Ã–versikt';
+	@override String get cast => 'RollbesÃ¤ttning';
 	@override String get extras => 'Trailrar och extramaterial';
 	@override String get studio => 'Studio';
 	@override String get rating => 'Betyg';
-	@override String get director => 'Regissör';
-	@override String get directors => 'Regissörer';
+	@override String get director => 'RegissÃ¶r';
+	@override String get directors => 'RegissÃ¶rer';
 	@override String get movie => 'Film';
 	@override String get tvShow => 'TV-serie';
 	@override String minutesLeft({required Object minutes}) => '${minutes} min kvar';
-	@override String get moreLikeThis => 'Mer liknande innehåll';
+	@override String get moreLikeThis => 'Mer liknande innehÃ¥ll';
 	@override String titleCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n,
 		one: '${n} titel',
 		other: '${n} titlar',
@@ -1353,25 +1353,25 @@ class _Translations$errors$sv extends Translations$errors$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String searchFailed({required Object error}) => 'Sökningen misslyckades: ${error}';
-	@override String get searchUnavailable => 'Sökningen kunde inte nå någon medieserver.';
-	@override String connectionTimeout({required Object context}) => 'Anslutningen tog för lång tid när ${context} lästes in';
+	@override String searchFailed({required Object error}) => 'SÃ¶kningen misslyckades: ${error}';
+	@override String get searchUnavailable => 'SÃ¶kningen kunde inte nÃ¥ nÃ¥gon medieserver.';
+	@override String connectionTimeout({required Object context}) => 'Anslutningen tog fÃ¶r lÃ¥ng tid nÃ¤r ${context} lÃ¤stes in';
 	@override String get connectionFailed => 'Det gick inte att ansluta till medieservern';
-	@override String unableToLoad({required Object context}) => 'Det gick inte att läsa in ${context}. Försök igen.';
-	@override String get noClientAvailable => 'Ingen klient är tillgänglig';
+	@override String unableToLoad({required Object context}) => 'Det gick inte att lÃ¤sa in ${context}. FÃ¶rsÃ¶k igen.';
+	@override String get noClientAvailable => 'Ingen klient Ã¤r tillgÃ¤nglig';
 	@override String get pleaseEnterToken => 'Ange en token';
 	@override String get invalidToken => 'Ogiltig token';
 	@override String failedToVerifyToken({required Object error}) => 'Det gick inte att verifiera token: ${error}';
 	@override String failedToSwitchProfile({required Object displayName}) => 'Det gick inte att byta till ${displayName}';
 	@override String failedToDeleteProfile({required Object displayName}) => 'Det gick inte att ta bort ${displayName}';
 	@override String get failedToRate => 'Det gick inte att uppdatera betyget';
-	@override String get reasonTimedOut => 'anslutningen tog för lång tid';
-	@override String get reasonUnreachable => 'det gick inte att nå servern';
-	@override String get reasonRefused => 'servern nekade begäran';
-	@override String get reasonNotFound => 'objektet finns inte längre på servern';
+	@override String get reasonTimedOut => 'anslutningen tog fÃ¶r lÃ¥ng tid';
+	@override String get reasonUnreachable => 'det gick inte att nÃ¥ servern';
+	@override String get reasonRefused => 'servern nekade begÃ¤ran';
+	@override String get reasonNotFound => 'objektet finns inte lÃ¤ngre pÃ¥ servern';
 	@override String get reasonServerError => 'servern rapporterade ett fel';
-	@override String get reasonCancelled => 'begäran avbröts';
-	@override String get reasonUnexpected => 'ett oväntat fel uppstod';
+	@override String get reasonCancelled => 'begÃ¤ran avbrÃ¶ts';
+	@override String get reasonUnexpected => 'ett ovÃ¤ntat fel uppstod';
 }
 
 // Path: libraries
@@ -1388,38 +1388,38 @@ class _Translations$libraries$sv extends Translations$libraries$en {
 	@override String get analyze => 'Analysera';
 	@override String get analyzeLibrary => 'Analysera bibliotek';
 	@override String get refreshMetadata => 'Uppdatera metadata';
-	@override String get emptyTrash => 'Töm papperskorg';
-	@override String emptyingTrash({required Object title}) => 'Tömmer papperskorgen för "${title}"...';
-	@override String trashEmptied({required Object title}) => 'Papperskorgen har tömts för "${title}"';
-	@override String failedToEmptyTrash({required Object error}) => 'Det gick inte att tömma papperskorgen: ${error}';
+	@override String get emptyTrash => 'TÃ¶m papperskorg';
+	@override String emptyingTrash({required Object title}) => 'TÃ¶mmer papperskorgen fÃ¶r "${title}"...';
+	@override String trashEmptied({required Object title}) => 'Papperskorgen har tÃ¶mts fÃ¶r "${title}"';
+	@override String failedToEmptyTrash({required Object error}) => 'Det gick inte att tÃ¶mma papperskorgen: ${error}';
 	@override String analyzing({required Object title}) => 'Analyserar "${title}"...';
-	@override String analysisStarted({required Object title}) => 'Analysen har startat för "${title}"';
+	@override String analysisStarted({required Object title}) => 'Analysen har startat fÃ¶r "${title}"';
 	@override String failedToAnalyze({required Object error}) => 'Det gick inte att analysera biblioteket: ${error}';
 	@override String get noLibrariesFound => 'Inga bibliotek hittades';
-	@override String get allLibrariesHidden => 'Alla bibliotek är dolda';
+	@override String get allLibrariesHidden => 'Alla bibliotek Ã¤r dolda';
 	@override String hiddenLibrariesCount({required Object count}) => 'Dolda bibliotek (${count})';
-	@override String get thisLibraryIsEmpty => 'Detta bibliotek är tomt';
+	@override String get thisLibraryIsEmpty => 'Detta bibliotek Ã¤r tomt';
 	@override String get noItemsMatchFilters => 'Inga objekt matchar de aktiva filtren';
-	@override String get resetFilters => 'Återställ filter';
+	@override String get resetFilters => 'Ã…terstÃ¤ll filter';
 	@override String get all => 'Alla';
 	@override String get clearAll => 'Rensa alla';
-	@override String scanLibraryConfirm({required Object title}) => 'Är du säker på att du vill skanna "${title}"?';
-	@override String analyzeLibraryConfirm({required Object title}) => 'Är du säker på att du vill analysera "${title}"?';
-	@override String refreshMetadataConfirm({required Object title}) => 'Är du säker på att du vill uppdatera metadata för "${title}"?';
-	@override String emptyTrashConfirm({required Object title}) => 'Är du säker på att du vill tömma papperskorgen för "${title}"?';
+	@override String scanLibraryConfirm({required Object title}) => 'Ã„r du sÃ¤ker pÃ¥ att du vill skanna "${title}"?';
+	@override String analyzeLibraryConfirm({required Object title}) => 'Ã„r du sÃ¤ker pÃ¥ att du vill analysera "${title}"?';
+	@override String refreshMetadataConfirm({required Object title}) => 'Ã„r du sÃ¤ker pÃ¥ att du vill uppdatera metadata fÃ¶r "${title}"?';
+	@override String emptyTrashConfirm({required Object title}) => 'Ã„r du sÃ¤ker pÃ¥ att du vill tÃ¶mma papperskorgen fÃ¶r "${title}"?';
 	@override String get manageLibraries => 'Hantera bibliotek';
 	@override String get sort => 'Sortera';
 	@override String get sortBy => 'Sortera efter';
 	@override String get filters => 'Filter';
-	@override String get confirmActionMessage => 'Är du säker på att du vill utföra denna åtgärd?';
+	@override String get confirmActionMessage => 'Ã„r du sÃ¤ker pÃ¥ att du vill utfÃ¶ra denna Ã¥tgÃ¤rd?';
 	@override String get showLibrary => 'Visa bibliotek';
-	@override String get hideLibrary => 'Dölj bibliotek';
+	@override String get hideLibrary => 'DÃ¶lj bibliotek';
 	@override String get libraryOptions => 'Biblioteksalternativ';
-	@override String get content => 'bibliotekets innehåll';
-	@override String get selectLibrary => 'Välj bibliotek';
+	@override String get content => 'bibliotekets innehÃ¥ll';
+	@override String get selectLibrary => 'VÃ¤lj bibliotek';
 	@override String filtersWithCount({required Object count}) => 'Filter (${count})';
-	@override String get noRecommendations => 'Inga rekommendationer tillgängliga';
-	@override String get noCollections => 'Inga samlingar i det här biblioteket';
+	@override String get noRecommendations => 'Inga rekommendationer tillgÃ¤ngliga';
+	@override String get noCollections => 'Inga samlingar i det hÃ¤r biblioteket';
 	@override String get noFoldersFound => 'Inga mappar hittades';
 	@override String get folders => 'mappar';
 	@override late final _Translations$libraries$tabs$sv tabs = _Translations$libraries$tabs$sv._(_root);
@@ -1437,10 +1437,10 @@ class _Translations$about$sv extends Translations$about$en {
 
 	// Translations
 	@override String get title => 'Om';
-	@override String get openSourceLicenses => 'Licenser för öppen källkod';
+	@override String get openSourceLicenses => 'Licenser fÃ¶r Ã¶ppen kÃ¤llkod';
 	@override String versionLabel({required Object version}) => 'Version ${version}';
-	@override String get appDescription => 'En vacker Plex-, Jellyfin- och Emby-klient för Flutter';
-	@override String get viewLicensesDescription => 'Visa licenser för tredjepartsbibliotek';
+	@override String get appDescription => 'En vacker Plex-, Jellyfin- och Emby-klient fÃ¶r Flutter';
+	@override String get viewLicensesDescription => 'Visa licenser fÃ¶r tredjepartsbibliotek';
 }
 
 // Path: serverSelection
@@ -1450,9 +1450,9 @@ class _Translations$serverSelection$sv extends Translations$serverSelection$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String noServersFoundForAccount({required Object username, required Object email}) => 'Inga servrar hittades för ${username} (${email})';
-	@override String failedToLoadServers({required Object error}) => 'Det gick inte att läsa in servrar: ${error}';
-	@override String get noValidServers => 'Inga användbara servrar hittades på det här kontot';
+	@override String noServersFoundForAccount({required Object username, required Object email}) => 'Inga servrar hittades fÃ¶r ${username} (${email})';
+	@override String failedToLoadServers({required Object error}) => 'Det gick inte att lÃ¤sa in servrar: ${error}';
+	@override String get noValidServers => 'Inga anvÃ¤ndbara servrar hittades pÃ¥ det hÃ¤r kontot';
 }
 
 // Path: hubDetail
@@ -1463,8 +1463,8 @@ class _Translations$hubDetail$sv extends Translations$hubDetail$en {
 
 	// Translations
 	@override String get title => 'Titel';
-	@override String get releaseYear => 'Utgivningsår';
-	@override String get dateAdded => 'Tilläggsdatum';
+	@override String get releaseYear => 'UtgivningsÃ¥r';
+	@override String get dateAdded => 'TillÃ¤ggsdatum';
 	@override String get rating => 'Betyg';
 	@override String get noItemsFound => 'Inga objekt hittades';
 }
@@ -1488,36 +1488,36 @@ class _Translations$startup$sv extends Translations$startup$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get failedTitle => 'Plezy kunde inte starta';
-	@override String get failedBody => 'Något gick fel under starten. Detaljerna nedan visar vad som misslyckades.';
-	@override String get failedBodyRepairable => 'Plezys sparade inställningsfil är skadad och måste byggas om innan Plezy kan starta. Att försöka igen hjälper inte — välj Reparera lagring.';
+	@override String get failedTitle => 'Frenzy kunde inte starta';
+	@override String get failedBody => 'NÃ¥got gick fel under starten. Detaljerna nedan visar vad som misslyckades.';
+	@override String get failedBodyRepairable => 'Plezys sparade instÃ¤llningsfil Ã¤r skadad och mÃ¥ste byggas om innan Frenzy kan starta. Att fÃ¶rsÃ¶ka igen hjÃ¤lper inte â€” vÃ¤lj Reparera lagring.';
 	@override String get phaseLabel => 'Steg';
 	@override String get showDetails => 'Visa detaljer';
-	@override String get hideDetails => 'Dölj detaljer';
+	@override String get hideDetails => 'DÃ¶lj detaljer';
 	@override String get copyDetails => 'Kopiera detaljer';
 	@override String get detailsCopied => 'Detaljer kopierade till urklipp';
 	@override String get uploadDetails => 'Ladda upp detaljer';
 	@override String get repairStorage => 'Reparera lagring';
 	@override String get repairTitle => 'Reparera lagrade data?';
-	@override String get repairBodyCommon => 'Plezys inställningsfil är skadad och kan inte läsas. Reparationen återställer alla inställningar till standard.';
-	@override String get repairBodyOneCredential => 'En sparad inloggning är skadad och kan inte läsas. Reparationen tar bort endast den; dina andra inställningar lämnas orörda.';
-	@override String get repairBodySignInsKept => 'Dina servrar och profiler bör förbli inloggade.';
-	@override String get repairBodySignInsLost => 'Nyckeln som skyddar dina sparade inloggningar kan inte återställas från den här filen, så du måste logga in på varje server och profil igen. Inget på din medieserver påverkas.';
-	@override String get repairBodySessionsUncertain => 'Trackers (MAL, AniList, Simkl, Trakt) och Seerr lagras separat och kan överleva eller inte. Plezy berättar exakt vad som behållits.';
+	@override String get repairBodyCommon => 'Plezys instÃ¤llningsfil Ã¤r skadad och kan inte lÃ¤sas. Reparationen Ã¥terstÃ¤ller alla instÃ¤llningar till standard.';
+	@override String get repairBodyOneCredential => 'En sparad inloggning Ã¤r skadad och kan inte lÃ¤sas. Reparationen tar bort endast den; dina andra instÃ¤llningar lÃ¤mnas orÃ¶rda.';
+	@override String get repairBodySignInsKept => 'Dina servrar och profiler bÃ¶r fÃ¶rbli inloggade.';
+	@override String get repairBodySignInsLost => 'Nyckeln som skyddar dina sparade inloggningar kan inte Ã¥terstÃ¤llas frÃ¥n den hÃ¤r filen, sÃ¥ du mÃ¥ste logga in pÃ¥ varje server och profil igen. Inget pÃ¥ din medieserver pÃ¥verkas.';
+	@override String get repairBodySessionsUncertain => 'Trackers (MAL, AniList, Simkl, Trakt) och Seerr lagras separat och kan Ã¶verleva eller inte. Frenzy berÃ¤ttar exakt vad som behÃ¥llits.';
 	@override String get repairConfirm => 'Reparera';
 	@override String get repairSucceeded => 'Lagringen reparerad';
-	@override String get repairNeedsRestart => 'Lagringen reparerad — omstart krävs';
-	@override String get restartRequiredBody => 'Dina data reparerades, men Plezy måste starta om innan de kan användas. Stäng Plezy och öppna det igen.';
-	@override String get quitPlezy => 'Avsluta Plezy';
+	@override String get repairNeedsRestart => 'Lagringen reparerad â€” omstart krÃ¤vs';
+	@override String get restartRequiredBody => 'Dina data reparerades, men Frenzy mÃ¥ste starta om innan de kan anvÃ¤ndas. StÃ¤ng Frenzy och Ã¶ppna det igen.';
+	@override String get quitPlezy => 'Avsluta Frenzy';
 	@override String get repairFailed => 'Reparationen misslyckades';
-	@override String get repairKeptSignIns => 'Dina servrar och profiler är fortfarande inloggade.';
-	@override String get repairLostSignIns => 'Nyckeln som skyddar dina sparade inloggningar kunde inte återställas. Du måste logga in på varje server och profil igen.';
-	@override String get repairLostSessions => 'Minst en tracker- eller Seerr-anslutning förlorades och måste återanslutas.';
+	@override String get repairKeptSignIns => 'Dina servrar och profiler Ã¤r fortfarande inloggade.';
+	@override String get repairLostSignIns => 'Nyckeln som skyddar dina sparade inloggningar kunde inte Ã¥terstÃ¤llas. Du mÃ¥ste logga in pÃ¥ varje server och profil igen.';
+	@override String get repairLostSessions => 'Minst en tracker- eller Seerr-anslutning fÃ¶rlorades och mÃ¥ste Ã¥teranslutas.';
 	@override String get backupTitle => 'En kopia av den skadade filen sparades';
-	@override String get backupWarning => 'Den innehåller dina inloggningsuppgifter. Ladda inte upp eller dela den.';
+	@override String get backupWarning => 'Den innehÃ¥ller dina inloggningsuppgifter. Ladda inte upp eller dela den.';
 	@override String get deleteBackup => 'Ta bort kopia';
 	@override String get backupDeleted => 'Kopian borttagen.';
-	@override String get previousFailureTitle => 'Plezy kunde inte starta förra gången';
+	@override String get previousFailureTitle => 'Frenzy kunde inte starta fÃ¶rra gÃ¥ngen';
 }
 
 // Path: licenses
@@ -1554,21 +1554,21 @@ class _Translations$explore$sv extends Translations$explore$en {
 
 	// Translations
 	@override String get title => 'Utforska';
-	@override String get selectSource => 'Välj källa';
+	@override String get selectSource => 'VÃ¤lj kÃ¤lla';
 	@override late final _Translations$explore$rows$sv rows = _Translations$explore$rows$sv._(_root);
 	@override late final _Translations$explore$status$sv status = _Translations$explore$status$sv._(_root);
 	@override String episodeCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n,
 		one: '${n} avsnitt',
 		other: '${n} avsnitt',
 	);
-	@override String get cast => 'Rollbesättning';
-	@override String get characters => 'Karaktärer';
-	@override String get addToWatchlist => 'Lägg till i bevakningslista';
-	@override String get removeFromWatchlist => 'Ta bort från bevakningslista';
+	@override String get cast => 'RollbesÃ¤ttning';
+	@override String get characters => 'KaraktÃ¤rer';
+	@override String get addToWatchlist => 'LÃ¤gg till i bevakningslista';
+	@override String get removeFromWatchlist => 'Ta bort frÃ¥n bevakningslista';
 	@override String get addedToWatchlist => 'Tillagd i bevakningslistan';
-	@override String get removedFromWatchlist => 'Borttagen från bevakningslistan';
+	@override String get removedFromWatchlist => 'Borttagen frÃ¥n bevakningslistan';
 	@override String get watchlistUpdateFailed => 'Det gick inte att uppdatera bevakningslistan';
-	@override String get watchlistNoMatch => 'Det gick inte att matcha det här objektet mot en bevakningslista';
+	@override String get watchlistNoMatch => 'Det gick inte att matcha det hÃ¤r objektet mot en bevakningslista';
 	@override String get notInLibrary => 'Finns inte i ditt bibliotek';
 	@override String get inTheseLibraries => 'I dessa bibliotek';
 	@override String get checkingLibrary => 'Kontrollerar ditt bibliotek...';
@@ -1576,12 +1576,12 @@ class _Translations$explore$sv extends Translations$explore$en {
 		one: 'Kunde inte kontrollera ${n} server',
 		other: 'Kunde inte kontrollera ${n} servrar',
 	);
-	@override String get emptyTitle => 'Inget här ännu';
-	@override String emptyMessage({required Object source}) => 'Rader från ${source} visas här när de har innehåll.';
-	@override String searchHint({required Object source}) => 'Sök i ${source}';
-	@override String searchEmpty({required Object query}) => 'Inga resultat för "${query}"';
-	@override String searchPrompt({required Object source}) => 'Sök efter filmer och serier på ${source}.';
-	@override String get searchFailed => 'Sökningen misslyckades. Kontrollera din anslutning och försök igen.';
+	@override String get emptyTitle => 'Inget hÃ¤r Ã¤nnu';
+	@override String emptyMessage({required Object source}) => 'Rader frÃ¥n ${source} visas hÃ¤r nÃ¤r de har innehÃ¥ll.';
+	@override String searchHint({required Object source}) => 'SÃ¶k i ${source}';
+	@override String searchEmpty({required Object query}) => 'Inga resultat fÃ¶r "${query}"';
+	@override String searchPrompt({required Object source}) => 'SÃ¶k efter filmer och serier pÃ¥ ${source}.';
+	@override String get searchFailed => 'SÃ¶kningen misslyckades. Kontrollera din anslutning och fÃ¶rsÃ¶k igen.';
 	@override late final _Translations$explore$badge$sv badge = _Translations$explore$badge$sv._(_root);
 	@override late final _Translations$explore$stats$sv stats = _Translations$explore$stats$sv._(_root);
 	@override late final _Translations$explore$season$sv season = _Translations$explore$season$sv._(_root);
@@ -1589,8 +1589,8 @@ class _Translations$explore$sv extends Translations$explore$en {
 	@override late final _Translations$explore$sourceMaterial$sv sourceMaterial = _Translations$explore$sourceMaterial$sv._(_root);
 	@override late final _Translations$explore$creditRole$sv creditRole = _Translations$explore$creditRole$sv._(_root);
 	@override late final _Translations$explore$relation$sv relation = _Translations$explore$relation$sv._(_root);
-	@override String broadcast({required Object day, required Object time}) => 'Sänds ${day} kl. ${time}';
-	@override String broadcastWithZone({required Object day, required Object time, required Object timezone}) => 'Sänds ${day} kl. ${time} ${timezone}';
+	@override String broadcast({required Object day, required Object time}) => 'SÃ¤nds ${day} kl. ${time}';
+	@override String broadcastWithZone({required Object day, required Object time, required Object timezone}) => 'SÃ¤nds ${day} kl. ${time} ${timezone}';
 	@override late final _Translations$explore$detail$sv detail = _Translations$explore$detail$sv._(_root);
 	@override String totalResults({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n,
 		one: '${n} resultat',
@@ -1607,22 +1607,22 @@ class _Translations$liveTv$sv extends Translations$liveTv$en {
 	// Translations
 	@override String get title => 'Live-TV';
 	@override String get guide => 'Programguide';
-	@override String get noChannels => 'Inga kanaler tillgängliga';
-	@override String get noDvr => 'Ingen DVR har konfigurerats på någon server';
-	@override String get serverUnavailable => 'Live-TV-servern är inte tillgänglig.';
-	@override String get serverNotConnected => 'Live-TV-servern är inte ansluten.';
-	@override String get noPrograms => 'Ingen programinformation är tillgänglig';
-	@override String get liveStreamFailed => 'Liveströmmen kunde inte startas';
-	@override String get unknownProgram => 'Okänt program';
-	@override String get unknownHub => 'Okänt';
-	@override String get unknownError => 'Okänt fel';
+	@override String get noChannels => 'Inga kanaler tillgÃ¤ngliga';
+	@override String get noDvr => 'Ingen DVR har konfigurerats pÃ¥ nÃ¥gon server';
+	@override String get serverUnavailable => 'Live-TV-servern Ã¤r inte tillgÃ¤nglig.';
+	@override String get serverNotConnected => 'Live-TV-servern Ã¤r inte ansluten.';
+	@override String get noPrograms => 'Ingen programinformation Ã¤r tillgÃ¤nglig';
+	@override String get liveStreamFailed => 'LivestrÃ¶mmen kunde inte startas';
+	@override String get unknownProgram => 'OkÃ¤nt program';
+	@override String get unknownHub => 'OkÃ¤nt';
+	@override String get unknownError => 'OkÃ¤nt fel';
 	@override String channelNumber({required Object number}) => 'Kanal ${number}';
-	@override String get unknownChannel => 'Okänd kanal';
+	@override String get unknownChannel => 'OkÃ¤nd kanal';
 	@override String get live => 'LIVE';
 	@override String get reloadGuide => 'Ladda om programguide';
-	@override String get searchGuide => 'Sök i programguiden';
-	@override String get searchHint => 'Sök kanaler och program';
-	@override String searchNoResults({required Object query}) => 'Inga träffar för "${query}"';
+	@override String get searchGuide => 'SÃ¶k i programguiden';
+	@override String get searchHint => 'SÃ¶k kanaler och program';
+	@override String searchNoResults({required Object query}) => 'Inga trÃ¤ffar fÃ¶r "${query}"';
 	@override String get channelsSection => 'Kanaler';
 	@override String get programsSection => 'Program';
 	@override String get now => 'Nu';
@@ -1632,21 +1632,21 @@ class _Translations$liveTv$sv extends Translations$liveTv$en {
 	@override String get overnight => 'Natt';
 	@override String get morning => 'Morgon';
 	@override String get daytime => 'Dagtid';
-	@override String get evening => 'Kväll';
-	@override String get lateNight => 'Sen kväll';
-	@override String get whatsOn => 'På TV nu';
-	@override String get watchChannel => 'Titta på kanal';
+	@override String get evening => 'KvÃ¤ll';
+	@override String get lateNight => 'Sen kvÃ¤ll';
+	@override String get whatsOn => 'PÃ¥ TV nu';
+	@override String get watchChannel => 'Titta pÃ¥ kanal';
 	@override String get favorites => 'Favoriter';
 	@override String get reorderFavorites => 'Ordna om favoriter';
 	@override String get noFavoriteChannels => 'Inga favoritkanaler';
-	@override String get noFavoriteChannelsHint => 'Visa alla kanaler och tryck sedan länge på en kanal för att lägga till den som favorit.';
+	@override String get noFavoriteChannelsHint => 'Visa alla kanaler och tryck sedan lÃ¤nge pÃ¥ en kanal fÃ¶r att lÃ¤gga till den som favorit.';
 	@override String get showAllChannels => 'Visa alla kanaler';
-	@override String get favoritesLoadFailed => 'Det gick inte att läsa in favoriter. Kontrollera anslutningen och försök igen.';
-	@override String get favoritesUpdateFailed => 'Det gick inte att uppdatera favoriterna. Kontrollera anslutningen och försök igen.';
-	@override String get joinSession => 'Gå med i pågående session';
-	@override String watchFromStart({required Object minutes}) => 'Titta från början (${minutes} min sedan)';
+	@override String get favoritesLoadFailed => 'Det gick inte att lÃ¤sa in favoriter. Kontrollera anslutningen och fÃ¶rsÃ¶k igen.';
+	@override String get favoritesUpdateFailed => 'Det gick inte att uppdatera favoriterna. Kontrollera anslutningen och fÃ¶rsÃ¶k igen.';
+	@override String get joinSession => 'GÃ¥ med i pÃ¥gÃ¥ende session';
+	@override String watchFromStart({required Object minutes}) => 'Titta frÃ¥n bÃ¶rjan (${minutes} min sedan)';
 	@override String get watchLive => 'Titta live';
-	@override String get goToLive => 'Gå till live';
+	@override String get goToLive => 'GÃ¥ till live';
 	@override String get record => 'Spela in';
 	@override String get recordEpisode => 'Spela in avsnitt';
 	@override String get recordSeries => 'Spela in serie';
@@ -1659,35 +1659,35 @@ class _Translations$liveTv$sv extends Translations$liveTv$en {
 	@override String get manageRecording => 'Hantera inspelning';
 	@override String get cancelRecording => 'Avbryt inspelning';
 	@override String get cancelRecordingTitle => 'Avbryt denna inspelning?';
-	@override String cancelRecordingMessage({required Object title}) => '${title} kommer inte längre att spelas in.';
+	@override String cancelRecordingMessage({required Object title}) => '${title} kommer inte lÃ¤ngre att spelas in.';
 	@override String get deleteRule => 'Ta bort regel';
 	@override String get deleteRuleTitle => 'Ta bort inspelningsregel?';
 	@override String deleteRuleMessage({required Object title}) => 'Kommande avsnitt av ${title} kommer inte att spelas in.';
 	@override String get recordingScheduled => 'Inspelning schemalagd';
-	@override String get alreadyScheduled => 'Detta program är redan schemalagt';
-	@override String get dvrAdminRequired => 'DVR-inställningar kräver ett administratörskonto';
-	@override String get recordingFailed => 'Det gick inte att schemalägga inspelning';
+	@override String get alreadyScheduled => 'Detta program Ã¤r redan schemalagt';
+	@override String get dvrAdminRequired => 'DVR-instÃ¤llningar krÃ¤ver ett administratÃ¶rskonto';
+	@override String get recordingFailed => 'Det gick inte att schemalÃ¤gga inspelning';
 	@override String get recordingTargetMissing => 'Det gick inte att hitta inspelningsbibliotek';
-	@override String get recordNotAvailable => 'Inspelning är inte tillgänglig för detta program';
+	@override String get recordNotAvailable => 'Inspelning Ã¤r inte tillgÃ¤nglig fÃ¶r detta program';
 	@override String get recordingCancelled => 'Inspelningen har avbrutits';
 	@override String get recordingRuleDeleted => 'Inspelningsregeln har tagits bort';
-	@override String get processRecordingRules => 'Utvärdera regler igen';
+	@override String get processRecordingRules => 'UtvÃ¤rdera regler igen';
 	@override String get recordingInProgress => 'Spelar in nu';
 	@override String recordingsCount({required Object count}) => '${count} schemalagda';
 	@override String get editRule => 'Redigera regel';
 	@override String get editRuleAction => 'Redigera';
 	@override String get recordingRuleUpdated => 'Inspelningsregel uppdaterad';
-	@override String get guideReloadRequested => 'Uppdatering av programguiden har begärts';
+	@override String get guideReloadRequested => 'Uppdatering av programguiden har begÃ¤rts';
 	@override String get guideReloadFailed => 'Programguiden kunde inte uppdateras';
-	@override String get rulesProcessRequested => 'Ny regelutvärdering har begärts';
-	@override String get rulesProcessFailed => 'Inspelningsreglerna kunde inte köras om';
+	@override String get rulesProcessRequested => 'Ny regelutvÃ¤rdering har begÃ¤rts';
+	@override String get rulesProcessFailed => 'Inspelningsreglerna kunde inte kÃ¶ras om';
 	@override String get recordShow => 'Spela in program';
 	@override late final _Translations$liveTv$recordSettings$sv recordSettings = _Translations$liveTv$recordSettings$sv._(_root);
-	@override String startingInMinutes({required Object minutes}) => 'Börjar om ${minutes} min';
+	@override String startingInMinutes({required Object minutes}) => 'BÃ¶rjar om ${minutes} min';
 	@override String dayAtTime({required Object day, required Object time}) => '${day} kl. ${time}';
-	@override String invalidPlaybackData({required Object product}) => '${product} returnerade ogiltiga uppspelningsdata för Live-TV';
+	@override String invalidPlaybackData({required Object product}) => '${product} returnerade ogiltiga uppspelningsdata fÃ¶r Live-TV';
 	@override String get failedToStartChannel => 'Kunde inte starta livekanalen';
-	@override String get failedToBuildStreamUrl => 'Kunde inte skapa strömmens URL';
+	@override String get failedToBuildStreamUrl => 'Kunde inte skapa strÃ¶mmens URL';
 	@override String playbackStartFailed({required Object reason}) => 'Det gick inte att starta kanalen: ${reason}';
 	@override String channelSwitchFailed({required Object reason}) => 'Det gick inte att byta kanal: ${reason}';
 }
@@ -1701,24 +1701,24 @@ class _Translations$collections$sv extends Translations$collections$en {
 	// Translations
 	@override String get title => 'Samlingar';
 	@override String get collection => 'Samling';
-	@override String get empty => 'Samlingen är tom';
+	@override String get empty => 'Samlingen Ã¤r tom';
 	@override String get deleteCollection => 'Ta bort samling';
-	@override String deleteConfirm({required Object title}) => 'Ta bort "${title}"? Detta kan inte ångras.';
+	@override String deleteConfirm({required Object title}) => 'Ta bort "${title}"? Detta kan inte Ã¥ngras.';
 	@override String get deleted => 'Samling borttagen';
 	@override String get deleteFailed => 'Det gick inte att ta bort samlingen';
 	@override String deleteFailedWithError({required Object error}) => 'Det gick inte att ta bort samlingen: ${error}';
-	@override String get selectCollection => 'Välj samling';
+	@override String get selectCollection => 'VÃ¤lj samling';
 	@override String get collectionName => 'Samlingsnamn';
 	@override String get enterCollectionName => 'Ange samlingsnamn';
 	@override String get addedToCollection => 'Objektet har lagts till i samlingen';
-	@override String get errorAddingToCollection => 'Det gick inte att lägga till objektet i samlingen';
+	@override String get errorAddingToCollection => 'Det gick inte att lÃ¤gga till objektet i samlingen';
 	@override String get created => 'Samlingen har skapats';
-	@override String get removeFromCollection => 'Ta bort från samlingen';
-	@override String removeFromCollectionConfirm({required Object title}) => 'Ta bort "${title}" från den här samlingen?';
-	@override String get removedFromCollection => 'Objektet har tagits bort från samlingen';
-	@override String get removeFromCollectionFailed => 'Det gick inte att ta bort objektet från samlingen';
-	@override String removeFromCollectionError({required Object error}) => 'Fel när objektet skulle tas bort från samlingen: ${error}';
-	@override String get searchCollections => 'Sök samlingar...';
+	@override String get removeFromCollection => 'Ta bort frÃ¥n samlingen';
+	@override String removeFromCollectionConfirm({required Object title}) => 'Ta bort "${title}" frÃ¥n den hÃ¤r samlingen?';
+	@override String get removedFromCollection => 'Objektet har tagits bort frÃ¥n samlingen';
+	@override String get removeFromCollectionFailed => 'Det gick inte att ta bort objektet frÃ¥n samlingen';
+	@override String removeFromCollectionError({required Object error}) => 'Fel nÃ¤r objektet skulle tas bort frÃ¥n samlingen: ${error}';
+	@override String get searchCollections => 'SÃ¶k samlingar...';
 }
 
 // Path: playlists
@@ -1735,25 +1735,25 @@ class _Translations$playlists$sv extends Translations$playlists$en {
 	@override String get playlistName => 'Spellistans namn';
 	@override String get enterPlaylistName => 'Ange spellistans namn';
 	@override String get delete => 'Ta bort spellista';
-	@override String get removeItem => 'Ta bort från spellista';
+	@override String get removeItem => 'Ta bort frÃ¥n spellista';
 	@override String get smartPlaylist => 'Smart spellista';
 	@override String itemCount({required Object count}) => '${count} objekt';
 	@override String get oneItem => '1 objekt';
-	@override String get emptyPlaylist => 'Denna spellista är tom';
+	@override String get emptyPlaylist => 'Denna spellista Ã¤r tom';
 	@override String get deleteConfirm => 'Ta bort spellista?';
-	@override String deleteMessage({required Object name}) => 'Är du säker på att du vill ta bort "${name}"?';
+	@override String deleteMessage({required Object name}) => 'Ã„r du sÃ¤ker pÃ¥ att du vill ta bort "${name}"?';
 	@override String get created => 'Spellistan har skapats';
 	@override String get deleted => 'Spellistan har tagits bort';
 	@override String get itemAdded => 'Objektet har lagts till i spellistan';
-	@override String get itemRemoved => 'Objektet har tagits bort från spellistan';
-	@override String get selectPlaylist => 'Välj spellista';
-	@override String get searchPlaylists => 'Sök i spellistor...';
+	@override String get itemRemoved => 'Objektet har tagits bort frÃ¥n spellistan';
+	@override String get selectPlaylist => 'VÃ¤lj spellista';
+	@override String get searchPlaylists => 'SÃ¶k i spellistor...';
 	@override String get errorCreating => 'Det gick inte att skapa spellistan';
 	@override String get errorDeleting => 'Det gick inte att ta bort spellistan';
-	@override String get errorLoading => 'Det gick inte att läsa in spellistor';
-	@override String get errorAdding => 'Det gick inte att lägga till objektet i spellistan';
+	@override String get errorLoading => 'Det gick inte att lÃ¤sa in spellistor';
+	@override String get errorAdding => 'Det gick inte att lÃ¤gga till objektet i spellistan';
 	@override String get errorReordering => 'Det gick inte att flytta objektet i spellistan';
-	@override String get errorRemoving => 'Det gick inte att ta bort objektet från spellistan';
+	@override String get errorRemoving => 'Det gick inte att ta bort objektet frÃ¥n spellistan';
 }
 
 // Path: music
@@ -1763,35 +1763,35 @@ class _Translations$music$sv extends Translations$music$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get goToAlbum => 'Gå till album';
-	@override String get goToArtist => 'Gå till artist';
+	@override String get goToAlbum => 'GÃ¥ till album';
+	@override String get goToArtist => 'GÃ¥ till artist';
 	@override String get instantMix => 'Snabbmix';
-	@override String get playNext => 'Spela härnäst';
-	@override String get addToQueue => 'Lägg till i kö';
+	@override String get playNext => 'Spela hÃ¤rnÃ¤st';
+	@override String get addToQueue => 'LÃ¤gg till i kÃ¶';
 	@override String discNumber({required Object n}) => 'Skiva ${n}';
 	@override String trackCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n,
-		one: '${n} låt',
-		other: '${n} låtar',
+		one: '${n} lÃ¥t',
+		other: '${n} lÃ¥tar',
 	);
 	@override String get nowPlaying => 'Spelas nu';
-	@override String playingFrom({required Object title}) => 'Spelar från ${title}';
-	@override String get queue => 'Kö';
-	@override String get clearQueue => 'Rensa kön';
-	@override String get lyrics => 'Låttext';
-	@override String get noLyrics => 'Ingen låttext tillgänglig';
+	@override String playingFrom({required Object title}) => 'Spelar frÃ¥n ${title}';
+	@override String get queue => 'KÃ¶';
+	@override String get clearQueue => 'Rensa kÃ¶n';
+	@override String get lyrics => 'LÃ¥ttext';
+	@override String get noLyrics => 'Ingen lÃ¥ttext tillgÃ¤nglig';
 	@override String get sleepTimer => 'Insomningstimer';
-	@override String get sleepTimerEndOfTrack => 'Slutet av låten';
+	@override String get sleepTimerEndOfTrack => 'Slutet av lÃ¥ten';
 	@override String sleepTimerMinutes({required Object n}) => '${n} minuter';
 	@override String get stopPlayback => 'Stoppa uppspelning';
-	@override String get previousTrack => 'Föregående låt';
-	@override String get nextTrack => 'Nästa låt';
+	@override String get previousTrack => 'FÃ¶regÃ¥ende lÃ¥t';
+	@override String get nextTrack => 'NÃ¤sta lÃ¥t';
 	@override String get repeat => 'Upprepa';
 	@override String get repeatAll => 'Upprepa alla';
-	@override String get repeatOne => 'Upprepa en låt';
-	@override String get instantMixNoServer => 'Ingen server är tillgänglig för en snabbmix';
-	@override String get instantMixFailed => 'Det gick inte att läsa in snabbmixen';
-	@override String get instantMixEmpty => 'Snabbmixen innehöll inga låtar';
-	@override String noAudioUrl({required Object track}) => 'Ingen ljud-URL är tillgänglig för ${track}';
+	@override String get repeatOne => 'Upprepa en lÃ¥t';
+	@override String get instantMixNoServer => 'Ingen server Ã¤r tillgÃ¤nglig fÃ¶r en snabbmix';
+	@override String get instantMixFailed => 'Det gick inte att lÃ¤sa in snabbmixen';
+	@override String get instantMixEmpty => 'Snabbmixen innehÃ¶ll inga lÃ¥tar';
+	@override String noAudioUrl({required Object track}) => 'Ingen ljud-URL Ã¤r tillgÃ¤nglig fÃ¶r ${track}';
 	@override late final _Translations$music$discography$sv discography = _Translations$music$discography$sv._(_root);
 }
 
@@ -1803,68 +1803,68 @@ class _Translations$watchTogether$sv extends Translations$watchTogether$en {
 
 	// Translations
 	@override String get title => 'Titta tillsammans';
-	@override String get description => 'Titta på innehåll synkroniserat med vänner och familj';
+	@override String get description => 'Titta pÃ¥ innehÃ¥ll synkroniserat med vÃ¤nner och familj';
 	@override String get createRoom => 'Skapa rum';
 	@override String get creatingRoom => 'Skapar rum...';
-	@override String get joinRoom => 'Gå med i rum';
-	@override String get joiningRoom => 'Går med i rum...';
+	@override String get joinRoom => 'GÃ¥ med i rum';
+	@override String get joiningRoom => 'GÃ¥r med i rum...';
 	@override String get connecting => 'Ansluter...';
-	@override String get relayPublic => 'Rummen använder de offentliga Open Watch Party-reläservrarna.';
-	@override String relayCustom({required Object url}) => 'Rummen använder din reläserver på ${url}.';
+	@override String get relayPublic => 'Rummen anvÃ¤nder de offentliga Open Watch Party-relÃ¤servrarna.';
+	@override String relayCustom({required Object url}) => 'Rummen anvÃ¤nder din relÃ¤server pÃ¥ ${url}.';
 	@override String get recentRooms => 'Senaste rummen';
-	@override String get roomActions => 'Rumsåtgärder';
-	@override String get renameRoom => 'Byt namn på rummet';
+	@override String get roomActions => 'RumsÃ¥tgÃ¤rder';
+	@override String get renameRoom => 'Byt namn pÃ¥ rummet';
 	@override String get removeRoom => 'Ta bort';
-	@override String get enterRoomCode => 'Ange den 6 tecken långa koden från värden.';
+	@override String get enterRoomCode => 'Ange den 6 tecken lÃ¥nga koden frÃ¥n vÃ¤rden.';
 	@override String get roomCode => 'Rumskod';
 	@override String get paste => 'Klistra in';
-	@override String get noCodeInClipboard => 'Urklippet innehåller ingen rumskod';
+	@override String get noCodeInClipboard => 'Urklippet innehÃ¥ller ingen rumskod';
 	@override String get copyCode => 'Kopiera kod';
 	@override String get codeCopied => 'Rumskod kopierad';
 	@override String get shareInvite => 'Dela inbjudan';
 	@override String get inviteCopied => 'Inbjudan kopierad. Klistra in den i ett meddelande.';
-	@override String inviteMessage({required Object code}) => 'Gå med i mitt Titta tillsammans-rum i Plezy: öppna Titta tillsammans, välj Gå med i rum och ange ${code}.';
-	@override String get openSessionControls => 'Öppna sessionskontroller för Titta tillsammans';
-	@override String get reconnecting => 'Återansluter...';
-	@override String get reconnectingDescription => 'Anslutningen bröts. Du går automatiskt med i rummet igen.';
+	@override String inviteMessage({required Object code}) => 'GÃ¥ med i mitt Titta tillsammans-rum i Frenzy: Ã¶ppna Titta tillsammans, vÃ¤lj GÃ¥ med i rum och ange ${code}.';
+	@override String get openSessionControls => 'Ã–ppna sessionskontroller fÃ¶r Titta tillsammans';
+	@override String get reconnecting => 'Ã…teransluter...';
+	@override String get reconnectingDescription => 'Anslutningen brÃ¶ts. Du gÃ¥r automatiskt med i rummet igen.';
 	@override String get connected => 'Ansluten';
-	@override String get disconnected => 'Frånkopplad';
-	@override String get youAreHost => 'Du är värden';
-	@override String hostedBy({required Object name}) => 'Värd: ${name}';
-	@override String get hostControlsPlayback => 'Värden styr uppspelningen';
+	@override String get disconnected => 'FrÃ¥nkopplad';
+	@override String get youAreHost => 'Du Ã¤r vÃ¤rden';
+	@override String hostedBy({required Object name}) => 'VÃ¤rd: ${name}';
+	@override String get hostControlsPlayback => 'VÃ¤rden styr uppspelningen';
 	@override String get anyoneCanControl => 'Alla kan styra uppspelningen';
-	@override String get roomLocked => 'Rummet är låst';
+	@override String get roomLocked => 'Rummet Ã¤r lÃ¥st';
 	@override String get nowPlaying => 'Spelas nu';
 	@override String get nothingPlaying => 'Inget spelas';
-	@override String get nothingPlayingHost => 'Spela något från valfritt bibliotek för att dela det med rummet.';
-	@override String get nothingPlayingGuest => 'När värden spelar något öppnas det här.';
-	@override String get notShareable => 'Den här videon saknar katalogmatchning, så bara personer med åtkomst till samma server kan spela upp den.';
+	@override String get nothingPlayingHost => 'Spela nÃ¥got frÃ¥n valfritt bibliotek fÃ¶r att dela det med rummet.';
+	@override String get nothingPlayingGuest => 'NÃ¤r vÃ¤rden spelar nÃ¥got Ã¶ppnas det hÃ¤r.';
+	@override String get notShareable => 'Den hÃ¤r videon saknar katalogmatchning, sÃ¥ bara personer med Ã¥tkomst till samma server kan spela upp den.';
 	@override String get searching => 'Letar efter videon i dina bibliotek...';
 	@override String get yourCopy => 'Din kopia';
 	@override String get sharingYourCopy => 'Du delar din kopia';
 	@override String playingOtherLength({required Object difference}) => 'Spelar din kopia, ${difference}';
-	@override String get mismatchTitle => 'Din kopia har en annan längd';
-	@override String mismatchDescription({required Object difference}) => 'Din närmaste kopia är ${difference} än rummets video. Det kan vara en annan klippning eller version.';
-	@override String get playAnyway => 'Spela ändå';
-	@override String get chooseAnotherCopy => 'Välj en annan kopia';
+	@override String get mismatchTitle => 'Din kopia har en annan lÃ¤ngd';
+	@override String mismatchDescription({required Object difference}) => 'Din nÃ¤rmaste kopia Ã¤r ${difference} Ã¤n rummets video. Det kan vara en annan klippning eller version.';
+	@override String get playAnyway => 'Spela Ã¤ndÃ¥';
+	@override String get chooseAnotherCopy => 'VÃ¤lj en annan kopia';
 	@override String get dontPlay => 'Spela inte';
-	@override String get unavailableTitle => 'Du har inte den här videon';
-	@override String get unavailableDescription => 'Plezy hittade den inte i dina bibliotek. Välj en kopia själv eller sök igen.';
-	@override String get chooseCopy => 'Välj en kopia';
-	@override String get searchAgain => 'Sök igen';
+	@override String get unavailableTitle => 'Du har inte den hÃ¤r videon';
+	@override String get unavailableDescription => 'Frenzy hittade den inte i dina bibliotek. VÃ¤lj en kopia sjÃ¤lv eller sÃ¶k igen.';
+	@override String get chooseCopy => 'VÃ¤lj en kopia';
+	@override String get searchAgain => 'SÃ¶k igen';
 	@override String get noCandidates => 'Inga kopior hittades i dina bibliotek.';
-	@override String get choiceFailed => 'Kunde inte spela den här kopian för rummet';
-	@override String lengthLonger({required Object duration}) => '${duration} längre';
+	@override String get choiceFailed => 'Kunde inte spela den hÃ¤r kopian fÃ¶r rummet';
+	@override String lengthLonger({required Object duration}) => '${duration} lÃ¤ngre';
 	@override String lengthShorter({required Object duration}) => '${duration} kortare';
-	@override String get lengthSame => 'Samma längd';
-	@override String get lengthUnknown => 'Okänd längd';
-	@override String get joinCurrentPlayback => 'Gå med i aktuell uppspelning';
-	@override String get joinCurrentPlaybackDescription => 'Hoppa tillbaka till det värden tittar på just nu';
-	@override String get stopMedia => 'Stoppa videon för alla';
-	@override String get syncOffset => 'Synkförskjutning';
-	@override String get syncOffsetDescription => 'Förskjut din video om den ligger före eller efter rummet.';
-	@override String offsetHint({required Object difference}) => 'Din kopia är ${difference} än rummets video.';
-	@override String applyDifference({required Object offset}) => 'Använd ${offset}';
+	@override String get lengthSame => 'Samma lÃ¤ngd';
+	@override String get lengthUnknown => 'OkÃ¤nd lÃ¤ngd';
+	@override String get joinCurrentPlayback => 'GÃ¥ med i aktuell uppspelning';
+	@override String get joinCurrentPlaybackDescription => 'Hoppa tillbaka till det vÃ¤rden tittar pÃ¥ just nu';
+	@override String get stopMedia => 'Stoppa videon fÃ¶r alla';
+	@override String get syncOffset => 'SynkfÃ¶rskjutning';
+	@override String get syncOffsetDescription => 'FÃ¶rskjut din video om den ligger fÃ¶re eller efter rummet.';
+	@override String offsetHint({required Object difference}) => 'Din kopia Ã¤r ${difference} Ã¤n rummets video.';
+	@override String applyDifference({required Object offset}) => 'AnvÃ¤nd ${offset}';
 	@override String get offsetMinusSecond => '-1 s';
 	@override String get offsetMinusTenth => '-100 ms';
 	@override String get offsetPlusTenth => '+100 ms';
@@ -1874,39 +1874,39 @@ class _Translations$watchTogether$sv extends Translations$watchTogether$en {
 		one: '${n} deltagare',
 		other: '${n} deltagare',
 	);
-	@override String get hostBadge => 'VÄRD';
+	@override String get hostBadge => 'VÃ„RD';
 	@override String nameYou({required Object name}) => '${name} (du)';
 	@override String get playerIdle => 'Inaktiv';
 	@override String get playerLoading => 'Laddar';
 	@override String get playerReady => 'Redo';
 	@override String get playerBuffering => 'Buffrar';
-	@override String get matchSearching => 'Söker';
+	@override String get matchSearching => 'SÃ¶ker';
 	@override String get matchMatched => 'Har videon';
-	@override String get matchMismatched => 'Annan längd';
+	@override String get matchMismatched => 'Annan lÃ¤ngd';
 	@override String get matchUnavailable => 'Har inte videon';
-	@override String participantOffset({required Object offset}) => 'Förskjutning ${offset}';
-	@override String get makeHost => 'Gör till värd';
-	@override String get makeHostQuestion => 'Överför värdskapet?';
-	@override String makeHostConfirm({required Object name}) => '${name} kommer att styra uppspelningen och driva sessionen för alla.';
-	@override String get transfer => 'Överför';
-	@override String get removeParticipant => 'Ta bort från rummet';
+	@override String participantOffset({required Object offset}) => 'FÃ¶rskjutning ${offset}';
+	@override String get makeHost => 'GÃ¶r till vÃ¤rd';
+	@override String get makeHostQuestion => 'Ã–verfÃ¶r vÃ¤rdskapet?';
+	@override String makeHostConfirm({required Object name}) => '${name} kommer att styra uppspelningen och driva sessionen fÃ¶r alla.';
+	@override String get transfer => 'Ã–verfÃ¶r';
+	@override String get removeParticipant => 'Ta bort frÃ¥n rummet';
 	@override String removeParticipantQuestion({required Object name}) => 'Ta bort ${name}?';
-	@override String removeParticipantConfirm({required Object name}) => '${name} lämnar rummet och kan gå med igen med koden om du inte låser rummet.';
+	@override String removeParticipantConfirm({required Object name}) => '${name} lÃ¤mnar rummet och kan gÃ¥ med igen med koden om du inte lÃ¥ser rummet.';
 	@override String get remove => 'Ta bort';
-	@override String get roomSettings => 'Rumsinställningar';
-	@override String get letEveryoneControl => 'Låt alla styra uppspelningen';
-	@override String get lockRoom => 'Lås rummet';
-	@override String get lockRoomDescription => 'Inga nya deltagare kan gå med';
-	@override String get leaveRoom => 'Lämna rummet';
-	@override String get leaveRoomQuestion => 'Lämna rummet?';
-	@override String get leaveRoomConfirm => 'Du kan gå med igen med rumskoden.';
-	@override String get leave => 'Lämna';
+	@override String get roomSettings => 'RumsinstÃ¤llningar';
+	@override String get letEveryoneControl => 'LÃ¥t alla styra uppspelningen';
+	@override String get lockRoom => 'LÃ¥s rummet';
+	@override String get lockRoomDescription => 'Inga nya deltagare kan gÃ¥ med';
+	@override String get leaveRoom => 'LÃ¤mna rummet';
+	@override String get leaveRoomQuestion => 'LÃ¤mna rummet?';
+	@override String get leaveRoomConfirm => 'Du kan gÃ¥ med igen med rumskoden.';
+	@override String get leave => 'LÃ¤mna';
 	@override String get endRoom => 'Avsluta rummet';
 	@override String get endRoomQuestion => 'Avsluta rummet?';
-	@override String get endRoomConfirm => 'Detta avslutar rummet för alla.';
+	@override String get endRoomConfirm => 'Detta avslutar rummet fÃ¶r alla.';
 	@override String get end => 'Avsluta';
 	@override String get playBlockedTitle => 'Uppspelningen startade inte';
-	@override String get playBlockedDescription => 'Tryck på spela för att börja titta med rummet.';
+	@override String get playBlockedDescription => 'Tryck pÃ¥ spela fÃ¶r att bÃ¶rja titta med rummet.';
 	@override late final _Translations$watchTogether$notices$sv notices = _Translations$watchTogether$notices$sv._(_root);
 	@override late final _Translations$watchTogether$ended$sv ended = _Translations$watchTogether$ended$sv._(_root);
 	@override late final _Translations$watchTogether$errors$sv errors = _Translations$watchTogether$errors$sv._(_root);
@@ -1925,67 +1925,67 @@ class _Translations$downloads$sv extends Translations$downloads$en {
 	@override String get tvShows => 'TV-serier';
 	@override String get movies => 'Filmer';
 	@override String get music => 'Musik';
-	@override String tracksQueued({required Object count}) => '${count} låtar i nedladdningskö';
-	@override String get noDownloads => 'Inga nedladdningar ännu';
-	@override String get noDownloadsDescription => 'Nedladdat innehåll visas här så att du kan titta offline';
+	@override String tracksQueued({required Object count}) => '${count} lÃ¥tar i nedladdningskÃ¶';
+	@override String get noDownloads => 'Inga nedladdningar Ã¤nnu';
+	@override String get noDownloadsDescription => 'Nedladdat innehÃ¥ll visas hÃ¤r sÃ¥ att du kan titta offline';
 	@override String get downloadNow => 'Ladda ner';
 	@override String get deleteDownload => 'Ta bort nedladdning';
-	@override String get retryDownload => 'Försök igen';
-	@override String get downloadQueued => 'Nedladdning köad';
-	@override String get downloadResumed => 'Nedladdning återupptagen';
-	@override String get serverErrorBitrate => 'Serverfel: filen kan överskrida serverns bithastighetsgräns';
-	@override String get storageFull => 'Nedladdningarna stoppades för att skydda det lediga lagringsutrymmet. Frigör utrymme eller välj en annan nedladdningsplats och försök igen.';
-	@override String get storageUnavailable => 'Nedladdningarna stoppades eftersom det lediga lagringsutrymmet inte kunde kontrolleras. Kontrollera nedladdningsplatsen och försök igen.';
-	@override String episodesQueued({required Object count}) => '${count} avsnitt köade för nedladdning';
+	@override String get retryDownload => 'FÃ¶rsÃ¶k igen';
+	@override String get downloadQueued => 'Nedladdning kÃ¶ad';
+	@override String get downloadResumed => 'Nedladdning Ã¥terupptagen';
+	@override String get serverErrorBitrate => 'Serverfel: filen kan Ã¶verskrida serverns bithastighetsgrÃ¤ns';
+	@override String get storageFull => 'Nedladdningarna stoppades fÃ¶r att skydda det lediga lagringsutrymmet. FrigÃ¶r utrymme eller vÃ¤lj en annan nedladdningsplats och fÃ¶rsÃ¶k igen.';
+	@override String get storageUnavailable => 'Nedladdningarna stoppades eftersom det lediga lagringsutrymmet inte kunde kontrolleras. Kontrollera nedladdningsplatsen och fÃ¶rsÃ¶k igen.';
+	@override String episodesQueued({required Object count}) => '${count} avsnitt kÃ¶ade fÃ¶r nedladdning';
 	@override String get downloadDeleted => 'Nedladdning borttagen';
-	@override String deleteConfirm({required Object title}) => 'Ta bort "${title}" från den här enheten?';
+	@override String deleteConfirm({required Object title}) => 'Ta bort "${title}" frÃ¥n den hÃ¤r enheten?';
 	@override String get deleteCollectionDownloads => 'Ta bort nedladdningar';
-	@override String deleteCollectionDownloadsConfirm({required Object title}) => 'Ta bort alla nedladdningar i "${title}" från den här enheten?';
+	@override String deleteCollectionDownloadsConfirm({required Object title}) => 'Ta bort alla nedladdningar i "${title}" frÃ¥n den hÃ¤r enheten?';
 	@override String get collectionDownloadsDeleted => 'Nedladdningar borttagna';
 	@override String get cancelledDownloadTitle => 'Avbruten nedladdning';
-	@override String get cancelledDownloadMessage => 'Den här nedladdningen avbröts. Vad vill du göra?';
-	@override String get allEpisodesAlreadyDownloaded => 'Alla avsnitt är redan nedladdade';
-	@override String get resumeDownload => 'Återuppta nedladdning';
+	@override String get cancelledDownloadMessage => 'Den hÃ¤r nedladdningen avbrÃ¶ts. Vad vill du gÃ¶ra?';
+	@override String get allEpisodesAlreadyDownloaded => 'Alla avsnitt Ã¤r redan nedladdade';
+	@override String get resumeDownload => 'Ã…teruppta nedladdning';
 	@override String get cancelledDownload => 'Avbruten nedladdning';
 	@override String syncingFile({required Object file, required Object status}) => '${file} (synkroniserar ${status})';
-	@override String downloadedFileClickToComplete({required Object file}) => '${file} nedladdad – klicka för att slutföra';
-	@override String get partialDownloadClickToComplete => 'Delvis nedladdad – klicka för att slutföra';
+	@override String downloadedFileClickToComplete({required Object file}) => '${file} nedladdad â€“ klicka fÃ¶r att slutfÃ¶ra';
+	@override String get partialDownloadClickToComplete => 'Delvis nedladdad â€“ klicka fÃ¶r att slutfÃ¶ra';
 	@override String get deleting => 'Tar bort...';
 	@override String deletingWithProgress({required Object title, required Object current, required Object total}) => 'Tar bort ${title}... (${current} av ${total})';
-	@override String get queuedTooltip => 'I kö';
-	@override String queuedFilesTooltip({required Object files}) => 'I kö: ${files}';
+	@override String get queuedTooltip => 'I kÃ¶';
+	@override String queuedFilesTooltip({required Object files}) => 'I kÃ¶: ${files}';
 	@override String get downloadingTooltip => 'Laddar ned...';
 	@override String downloadingFilesTooltip({required Object files}) => 'Laddar ned ${files}';
 	@override String get noDownloadsTree => 'Inga nedladdningar';
 	@override String get pauseAll => 'Pausa alla';
-	@override String get resumeAll => 'Återuppta alla';
-	@override String get retryAll => 'Försök igen med alla';
-	@override String get retryFailed => 'Försök igen med misslyckade nedladdningar';
+	@override String get resumeAll => 'Ã…teruppta alla';
+	@override String get retryAll => 'FÃ¶rsÃ¶k igen med alla';
+	@override String get retryFailed => 'FÃ¶rsÃ¶k igen med misslyckade nedladdningar';
 	@override String get deleteAll => 'Ta bort alla';
-	@override String get selectVersion => 'Välj version';
+	@override String get selectVersion => 'VÃ¤lj version';
 	@override String get allEpisodes => 'Alla avsnitt';
 	@override String get unwatchedOnly => 'Endast osedda';
-	@override String nextNUnwatched({required Object count}) => 'Nästa ${count} osedda';
+	@override String nextNUnwatched({required Object count}) => 'NÃ¤sta ${count} osedda';
 	@override String get customAmount => 'Ange antal...';
 	@override String get includeSpecials => 'Inkludera specialavsnitt';
-	@override String get howManyEpisodes => 'Hur många avsnitt?';
+	@override String get howManyEpisodes => 'Hur mÃ¥nga avsnitt?';
 	@override String get invalidEpisodeCount => 'Ange ett giltigt antal avsnitt.';
-	@override String get keepSynced => 'Håll synkroniserad';
-	@override String get downloadOnce => 'Ladda ner en gång';
-	@override String keepNUnwatched({required Object count}) => 'Behåll ${count} osedda';
+	@override String get keepSynced => 'HÃ¥ll synkroniserad';
+	@override String get downloadOnce => 'Ladda ner en gÃ¥ng';
+	@override String keepNUnwatched({required Object count}) => 'BehÃ¥ll ${count} osedda';
 	@override String get editSyncRule => 'Redigera synkregel';
 	@override String get removeSyncRule => 'Ta bort synkregel';
-	@override String removeSyncRuleConfirm({required Object title}) => 'Sluta synkronisera "${title}"? Nedladdade avsnitt behålls.';
+	@override String removeSyncRuleConfirm({required Object title}) => 'Sluta synkronisera "${title}"? Nedladdade avsnitt behÃ¥lls.';
 	@override String removeListSyncRuleConfirm({required Object title}) => 'Sluta synkronisera "${title}"?';
-	@override String get deleteSyncRuleDownloads => 'Ta även bort associerade nedladdningar';
-	@override String get deleteSyncRuleDownloadsDescription => 'Nedladdningar som används av en annan synkregel eller profil behålls.';
-	@override String syncRuleCreated({required Object count}) => 'Synkregel skapad — behåller ${count} osedda avsnitt';
+	@override String get deleteSyncRuleDownloads => 'Ta Ã¤ven bort associerade nedladdningar';
+	@override String get deleteSyncRuleDownloadsDescription => 'Nedladdningar som anvÃ¤nds av en annan synkregel eller profil behÃ¥lls.';
+	@override String syncRuleCreated({required Object count}) => 'Synkregel skapad â€” behÃ¥ller ${count} osedda avsnitt';
 	@override String get syncRuleUpdated => 'Synkregel uppdaterad';
 	@override String get syncRuleRemoved => 'Synkregel borttagen';
 	@override String get syncRuleAndDownloadsRemoved => 'Synkregel och associerade nedladdningar borttagna';
-	@override String get syncRuleCleanupBusy => 'Synkregler uppdateras just nu. Försök igen om en liten stund.';
-	@override String get syncRuleCleanupUnavailable => 'Associerade nedladdningar kunde inte identifieras på ett säkert sätt. Återanslut servern och försök igen, eller ta bort regeln utan att ta bort nedladdningar.';
-	@override String syncedNewEpisodes({required Object count, required Object title}) => 'Synkroniserade ${count} nya avsnitt för ${title}';
+	@override String get syncRuleCleanupBusy => 'Synkregler uppdateras just nu. FÃ¶rsÃ¶k igen om en liten stund.';
+	@override String get syncRuleCleanupUnavailable => 'Associerade nedladdningar kunde inte identifieras pÃ¥ ett sÃ¤kert sÃ¤tt. Ã…teranslut servern och fÃ¶rsÃ¶k igen, eller ta bort regeln utan att ta bort nedladdningar.';
+	@override String syncedNewEpisodes({required Object count, required Object title}) => 'Synkroniserade ${count} nya avsnitt fÃ¶r ${title}';
 	@override String get activeSyncRules => 'Synkregler';
 	@override String get noSyncRules => 'Inga synkregler';
 	@override String get manageSyncRule => 'Hantera synkronisering';
@@ -1993,33 +1993,33 @@ class _Translations$downloads$sv extends Translations$downloads$en {
 	@override String get editSyncFilter => 'Synkroniseringsfilter';
 	@override String get syncAllItems => 'Synkroniserar alla objekt';
 	@override String get syncUnwatchedItems => 'Synkroniserar osedda objekt';
-	@override String syncRuleServerContext({required Object server, required Object status}) => 'Server: ${server} • ${status}';
-	@override String get syncRuleAvailable => 'Tillgänglig';
+	@override String syncRuleServerContext({required Object server, required Object status}) => 'Server: ${server} â€¢ ${status}';
+	@override String get syncRuleAvailable => 'TillgÃ¤nglig';
 	@override String get syncRuleOffline => 'Offline';
-	@override String get syncRuleSignInRequired => 'Inloggning krävs';
-	@override String get syncRuleAccessDenied => 'Åtkomst nekad';
-	@override String get syncRuleNotAvailableForProfile => 'Inte tillgänglig för aktuell profil';
-	@override String get syncRuleUnknownServer => 'Okänd server';
+	@override String get syncRuleSignInRequired => 'Inloggning krÃ¤vs';
+	@override String get syncRuleAccessDenied => 'Ã…tkomst nekad';
+	@override String get syncRuleNotAvailableForProfile => 'Inte tillgÃ¤nglig fÃ¶r aktuell profil';
+	@override String get syncRuleUnknownServer => 'OkÃ¤nd server';
 	@override String get syncRuleListCreated => 'Synkroniseringsregel skapad';
 	@override late final _Translations$downloads$backgroundWarning$sv backgroundWarning = _Translations$downloads$backgroundWarning$sv._(_root);
-	@override String get options => 'Alternativ för nedladdningar';
+	@override String get options => 'Alternativ fÃ¶r nedladdningar';
 	@override late final _Translations$downloads$groupings$sv groupings = _Translations$downloads$groupings$sv._(_root);
-	@override String get unknownLibrary => 'Okänt bibliotek';
-	@override String get unknownShow => 'Okänd serie';
-	@override String get unknownSeason => 'Okänd säsong';
-	@override String get unknownAlbum => 'Okänt album';
-	@override String completedOfTotal({required Object completed, required Object total}) => '${completed}/${total} slutförda';
+	@override String get unknownLibrary => 'OkÃ¤nt bibliotek';
+	@override String get unknownShow => 'OkÃ¤nd serie';
+	@override String get unknownSeason => 'OkÃ¤nd sÃ¤song';
+	@override String get unknownAlbum => 'OkÃ¤nt album';
+	@override String completedOfTotal({required Object completed, required Object total}) => '${completed}/${total} slutfÃ¶rda';
 	@override String get errorFileNotFound => 'Filen hittades inte (404)';
-	@override String get errorDownloadNotAllowed => 'Servern tillåter inte nedladdning (403)';
+	@override String get errorDownloadNotAllowed => 'Servern tillÃ¥ter inte nedladdning (403)';
 	@override String get errorDownloadFailed => 'Nedladdningen misslyckades';
 	@override String errorDownloadFailedWithReason({required Object reason}) => 'Nedladdningen misslyckades: ${reason}';
 	@override String errorHttpStatus({required Object status}) => 'Nedladdningen misslyckades (HTTP ${status})';
 	@override String errorPostProcessing({required Object reason}) => 'Efterbehandlingen misslyckades: ${reason}';
-	@override String get reasonFileNotSaved => 'filen kunde inte sparas på den här enheten';
-	@override String get reasonCannotResume => 'den delvisa nedladdningen kunde inte återupptas';
-	@override String get reasonDeviceStorageFull => 'den här enheten har slut på lagringsutrymme';
+	@override String get reasonFileNotSaved => 'filen kunde inte sparas pÃ¥ den hÃ¤r enheten';
+	@override String get reasonCannotResume => 'den delvisa nedladdningen kunde inte Ã¥terupptas';
+	@override String get reasonDeviceStorageFull => 'den hÃ¤r enheten har slut pÃ¥ lagringsutrymme';
 	@override String get notificationDownloading => 'Laddar ned...';
-	@override String get notificationComplete => 'Nedladdningen är klar';
+	@override String get notificationComplete => 'Nedladdningen Ã¤r klar';
 	@override String get notificationPaused => 'Nedladdningen har pausats';
 }
 
@@ -2031,14 +2031,14 @@ class _Translations$shaders$sv extends Translations$shaders$en {
 
 	// Translations
 	@override String get title => 'Shaders';
-	@override String get noShaderDescription => 'Ingen videoförbättring';
-	@override String get nvscalerDescription => 'NVIDIA-bildskalning för skarpare video';
+	@override String get noShaderDescription => 'Ingen videofÃ¶rbÃ¤ttring';
+	@override String get nvscalerDescription => 'NVIDIA-bildskalning fÃ¶r skarpare video';
 	@override String get artcnnVariantNeutral => 'Neutral';
 	@override String get artcnnVariantDenoise => 'Brusreducering';
-	@override String get artcnnVariantDenoiseSharpen => 'Brusreducering + skärpa';
+	@override String get artcnnVariantDenoiseSharpen => 'Brusreducering + skÃ¤rpa';
 	@override String get qualityFast => 'Snabb';
-	@override String get qualityHQ => 'Hög kvalitet';
-	@override String get mode => 'Läge';
+	@override String get qualityHQ => 'HÃ¶g kvalitet';
+	@override String get mode => 'LÃ¤ge';
 	@override String get importShader => 'Importera shader';
 	@override String get customShaderDescription => 'Anpassad GLSL-shader';
 	@override String get shaderImported => 'Shadern har importerats';
@@ -2054,14 +2054,14 @@ class _Translations$companionRemote$sv extends Translations$companionRemote$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Fjärrkontroll';
+	@override String get title => 'FjÃ¤rrkontroll';
 	@override String connectedTo({required Object name}) => 'Ansluten till ${name}';
-	@override String get unknownDevice => 'Okänd enhet';
+	@override String get unknownDevice => 'OkÃ¤nd enhet';
 	@override late final _Translations$companionRemote$session$sv session = _Translations$companionRemote$session$sv._(_root);
 	@override late final _Translations$companionRemote$pairing$sv pairing = _Translations$companionRemote$pairing$sv._(_root);
 	@override late final _Translations$companionRemote$remote$sv remote = _Translations$companionRemote$remote$sv._(_root);
 	@override late final _Translations$companionRemote$errors$sv errors = _Translations$companionRemote$errors$sv._(_root);
-	@override String get closedBeforeAuth => 'Anslutningen stängdes före autentiseringen';
+	@override String get closedBeforeAuth => 'Anslutningen stÃ¤ngdes fÃ¶re autentiseringen';
 }
 
 // Path: videoSettings
@@ -2079,22 +2079,22 @@ class _Translations$videoSettings$sv extends Translations$videoSettings$en {
 	@override String get audioSync => 'Ljudsynkronisering';
 	@override String get subtitleSync => 'Undertextsynkronisering';
 	@override String get hdr => 'HDR';
-	@override String get hdrUnsupported => 'HDR kan inte användas här – skrivbordets kompositionshanterare eller videoutgången kan inte överföra det.';
+	@override String get hdrUnsupported => 'HDR kan inte anvÃ¤ndas hÃ¤r â€“ skrivbordets kompositionshanterare eller videoutgÃ¥ngen kan inte Ã¶verfÃ¶ra det.';
 	@override String get hdrToneMapping => 'HDR-tonmappning';
 	@override String get hdrToneMappingCompositor => 'Kompositionshanterare';
-	@override String get hdrToneMappingCompositorDescription => 'Vidarebefordra källans HDR-metadata och låt skrivbordets kompositionshanterare tonmappa dem.';
+	@override String get hdrToneMappingCompositorDescription => 'Vidarebefordra kÃ¤llans HDR-metadata och lÃ¥t skrivbordets kompositionshanterare tonmappa dem.';
 	@override String get hdrToneMappingPlayer => 'Spelare';
-	@override String get hdrToneMappingPlayerDescription => 'Tonmappa till skärmens maximala ljusstyrka i spelaren och informera sedan kompositionshanteraren om resultatet.';
-	@override String get hdrToneMappingFailed => 'Det gick inte att ändra HDR-tonmappningen – det föregående läget är fortfarande aktivt.';
-	@override String get audioOutput => 'Ljudutgång';
-	@override String get performanceOverlay => 'Prestandaöverlägg';
+	@override String get hdrToneMappingPlayerDescription => 'Tonmappa till skÃ¤rmens maximala ljusstyrka i spelaren och informera sedan kompositionshanteraren om resultatet.';
+	@override String get hdrToneMappingFailed => 'Det gick inte att Ã¤ndra HDR-tonmappningen â€“ det fÃ¶regÃ¥ende lÃ¤get Ã¤r fortfarande aktivt.';
+	@override String get audioOutput => 'LjudutgÃ¥ng';
+	@override String get performanceOverlay => 'PrestandaÃ¶verlÃ¤gg';
 	@override String get audioOutputDolbyAtmos => 'Dolby Atmos';
 	@override String get audioOutputDolbyAudio => 'Dolby Audio';
 	@override String get audioOutputSurround => 'Surround';
 	@override String get audioOutputSpatial => 'Rumsligt ljud';
 	@override String get audioOutputStereo => 'Stereo';
 	@override String get audioNormalization => 'Normalisera ljudstyrka';
-	@override String get audioNormalizationDisablesPassthrough => 'Avkodar ljudet till PCM; genomströmning är av medan detta är på';
+	@override String get audioNormalizationDisablesPassthrough => 'Avkodar ljudet till PCM; genomstrÃ¶mning Ã¤r av medan detta Ã¤r pÃ¥';
 }
 
 // Path: performanceOverlay
@@ -2104,20 +2104,20 @@ class _Translations$performanceOverlay$sv extends Translations$performanceOverla
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get color => 'Färg';
+	@override String get color => 'FÃ¤rg';
 	@override String get performance => 'Prestanda';
 	@override String get buffer => 'Buffert';
 	@override String get app => 'App';
 	@override String get decoder => 'Dekoder';
-	@override String get rawDecoder => 'Rå dekoder';
+	@override String get rawDecoder => 'RÃ¥ dekoder';
 	@override String get tunneling => 'Tunnling';
-	@override String get passthrough => 'Genomströmning';
+	@override String get passthrough => 'GenomstrÃ¶mning';
 	@override String get aspect => 'Bildformat';
 	@override String get rotation => 'Rotation';
-	@override String get dvSource => 'DV-källa';
-	@override String get dvPath => 'DV-sökväg';
+	@override String get dvSource => 'DV-kÃ¤lla';
+	@override String get dvPath => 'DV-sÃ¶kvÃ¤g';
 	@override String get dvRouteDecoder => 'Dolby Vision-dekoder';
-	@override String get dvRouteDecoderP81 => 'Dolby Vision-dekoder (P7→8.1)';
+	@override String get dvRouteDecoderP81 => 'Dolby Vision-dekoder (P7â†’8.1)';
 	@override String get dvRouteBaseLayer => 'Baslager';
 	@override String get dvRouteBaseLayerHdr10 => 'HDR10-baslager';
 	@override String get dvRouteBaseLayerHlg => 'HLG-baslager';
@@ -2128,10 +2128,10 @@ class _Translations$performanceOverlay$sv extends Translations$performanceOverla
 	@override String get pixelFormat => 'Pixelformat';
 	@override String get hwFormat => 'HW-format';
 	@override String get matrix => 'Matris';
-	@override String get primaries => 'Primärfärger';
-	@override String get transfer => 'Överföring';
+	@override String get primaries => 'PrimÃ¤rfÃ¤rger';
+	@override String get transfer => 'Ã–verfÃ¶ring';
 	@override String get renderFps => 'Renderings-FPS';
-	@override String get displayFps => 'Skärm-FPS';
+	@override String get displayFps => 'SkÃ¤rm-FPS';
 	@override String get avSync => 'A/V-synk';
 	@override String get dropped => 'Tappade bildrutor';
 	@override String get dvRpus => 'DV-RPU:er';
@@ -2141,8 +2141,8 @@ class _Translations$performanceOverlay$sv extends Translations$performanceOverla
 	@override String get minLuma => 'Min luma';
 	@override String get maxCll => 'MaxCLL';
 	@override String get maxFall => 'MaxFALL';
-	@override String get cacheUsed => 'Använt cacheminne';
-	@override String get cacheLimit => 'Cachegräns';
+	@override String get cacheUsed => 'AnvÃ¤nt cacheminne';
+	@override String get cacheLimit => 'CachegrÃ¤ns';
 	@override String get speed => 'Hastighet';
 	@override String get player => 'Spelare';
 	@override String get memory => 'Minne';
@@ -2167,20 +2167,20 @@ class _Translations$externalPlayer$sv extends Translations$externalPlayer$en {
 
 	// Translations
 	@override String get title => 'Extern spelare';
-	@override String get useExternalPlayer => 'Använd extern spelare';
-	@override String get useExternalPlayerDescription => 'Öppna videor i en annan app';
-	@override String get selectPlayer => 'Välj spelare';
+	@override String get useExternalPlayer => 'AnvÃ¤nd extern spelare';
+	@override String get useExternalPlayerDescription => 'Ã–ppna videor i en annan app';
+	@override String get selectPlayer => 'VÃ¤lj spelare';
 	@override String get customPlayers => 'Anpassade spelare';
 	@override String get systemDefault => 'Systemstandard';
-	@override String get addCustomPlayer => 'Lägg till anpassad spelare';
+	@override String get addCustomPlayer => 'LÃ¤gg till anpassad spelare';
 	@override String get playerName => 'Spelarnamn';
 	@override String get playerNameHint => 'Min spelare';
 	@override String get playerCommand => 'Kommando';
 	@override String get playerPackage => 'Paketnamn';
 	@override String get playerUrlScheme => 'URL-schema';
 	@override String get off => 'Av';
-	@override String get launchFailed => 'Kunde inte öppna extern spelare';
-	@override String appNotInstalled({required Object name}) => '${name} är inte installerad';
+	@override String get launchFailed => 'Kunde inte Ã¶ppna extern spelare';
+	@override String appNotInstalled({required Object name}) => '${name} Ã¤r inte installerad';
 	@override String get playInExternalPlayer => 'Spela i extern spelare';
 }
 
@@ -2193,14 +2193,14 @@ class _Translations$metadataEdit$sv extends Translations$metadataEdit$en {
 	// Translations
 	@override String get editMetadata => 'Redigera...';
 	@override String get screenTitle => 'Redigera metadata';
-	@override String get basicInfo => 'Grundläggande information';
+	@override String get basicInfo => 'GrundlÃ¤ggande information';
 	@override String get artwork => 'Bildmaterial';
-	@override String get advancedSettings => 'Avancerade inställningar';
+	@override String get advancedSettings => 'Avancerade instÃ¤llningar';
 	@override String get title => 'Titel';
 	@override String get sortTitle => 'Sorteringstitel';
 	@override String get originalTitle => 'Originaltitel';
 	@override String get releaseDate => 'Utgivningsdatum';
-	@override String get contentRating => 'Åldersgräns';
+	@override String get contentRating => 'Ã…ldersgrÃ¤ns';
 	@override String get studio => 'Studio';
 	@override String get tagline => 'Slogan';
 	@override String get summary => 'Sammanfattning';
@@ -2208,11 +2208,11 @@ class _Translations$metadataEdit$sv extends Translations$metadataEdit$en {
 	@override String get background => 'Bakgrund';
 	@override String get logo => 'Logotyp';
 	@override String get squareArt => 'Kvadratisk bild';
-	@override String get selectPoster => 'Välj affisch';
-	@override String get selectBackground => 'Välj bakgrund';
-	@override String get selectLogo => 'Välj logotyp';
-	@override String get selectSquareArt => 'Välj kvadratisk bild';
-	@override String get fromUrl => 'Från URL';
+	@override String get selectPoster => 'VÃ¤lj affisch';
+	@override String get selectBackground => 'VÃ¤lj bakgrund';
+	@override String get selectLogo => 'VÃ¤lj logotyp';
+	@override String get selectSquareArt => 'VÃ¤lj kvadratisk bild';
+	@override String get fromUrl => 'FrÃ¥n URL';
 	@override String get uploadFile => 'Ladda upp fil';
 	@override String get enterImageUrl => 'Ange bild-URL';
 	@override String get imageUrl => 'Bild-URL';
@@ -2220,7 +2220,7 @@ class _Translations$metadataEdit$sv extends Translations$metadataEdit$en {
 	@override String get metadataUpdateFailed => 'Det gick inte att uppdatera metadata';
 	@override String get artworkUpdated => 'Bildmaterialet har uppdaterats';
 	@override String get artworkUpdateFailed => 'Det gick inte att uppdatera bildmaterialet';
-	@override String get noArtworkAvailable => 'Inget bildmaterial är tillgängligt';
+	@override String get noArtworkAvailable => 'Inget bildmaterial Ã¤r tillgÃ¤ngligt';
 	@override String artworkOption({required Object index}) => 'Bildalternativ ${index}';
 	@override String selectedArtworkOption({required Object index}) => 'Bildalternativ ${index}, valt';
 	@override String get notSet => 'Inte angiven';
@@ -2228,9 +2228,9 @@ class _Translations$metadataEdit$sv extends Translations$metadataEdit$en {
 	@override String get accountDefault => 'Kontostandard';
 	@override String get seriesDefault => 'Seriestandard';
 	@override String get episodeSorting => 'Avsnittsortering';
-	@override String get oldestFirst => 'Äldst först';
-	@override String get newestFirst => 'Nyast först';
-	@override String get keep => 'Behåll';
+	@override String get oldestFirst => 'Ã„ldst fÃ¶rst';
+	@override String get newestFirst => 'Nyast fÃ¶rst';
+	@override String get keep => 'BehÃ¥ll';
 	@override String get allEpisodes => 'Alla avsnitt';
 	@override String latestEpisodes({required Object count}) => '${count} senaste avsnitten';
 	@override String get latestEpisode => 'Senaste avsnittet';
@@ -2239,28 +2239,28 @@ class _Translations$metadataEdit$sv extends Translations$metadataEdit$en {
 	@override String get never => 'Aldrig';
 	@override String get afterADay => 'Efter en dag';
 	@override String get afterAWeek => 'Efter en vecka';
-	@override String get afterAMonth => 'Efter en månad';
-	@override String get onNextRefresh => 'Vid nästa uppdatering';
-	@override String get seasons => 'Säsonger';
+	@override String get afterAMonth => 'Efter en mÃ¥nad';
+	@override String get onNextRefresh => 'Vid nÃ¤sta uppdatering';
+	@override String get seasons => 'SÃ¤songer';
 	@override String get show => 'Visa';
-	@override String get hide => 'Dölj';
+	@override String get hide => 'DÃ¶lj';
 	@override String get episodeOrdering => 'Avsnittsordning';
-	@override String get tmdbAiring => 'The Movie Database (Sändning)';
-	@override String get tvdbAiring => 'TheTVDB (Sändning)';
+	@override String get tmdbAiring => 'The Movie Database (SÃ¤ndning)';
+	@override String get tvdbAiring => 'TheTVDB (SÃ¤ndning)';
 	@override String get tvdbAbsolute => 'TheTVDB (Absolut)';
-	@override String get metadataLanguage => 'Metadataspråk';
-	@override String get useOriginalTitle => 'Använd originaltitel';
-	@override String get preferredAudioLanguage => 'Föredraget ljudspråk';
-	@override String get preferredSubtitleLanguage => 'Föredraget undertextspråk';
-	@override String get subtitleMode => 'Läge för automatiskt undertextval';
+	@override String get metadataLanguage => 'MetadatasprÃ¥k';
+	@override String get useOriginalTitle => 'AnvÃ¤nd originaltitel';
+	@override String get preferredAudioLanguage => 'FÃ¶redraget ljudsprÃ¥k';
+	@override String get preferredSubtitleLanguage => 'FÃ¶redraget undertextsprÃ¥k';
+	@override String get subtitleMode => 'LÃ¤ge fÃ¶r automatiskt undertextval';
 	@override String get manuallySelected => 'Manuellt vald';
-	@override String get shownWithForeignAudio => 'Visas med ljud på främmande språk';
+	@override String get shownWithForeignAudio => 'Visas med ljud pÃ¥ frÃ¤mmande sprÃ¥k';
 	@override String get alwaysEnabled => 'Alltid aktiverad';
 	@override String get tags => 'Taggar';
-	@override String get addTag => 'Lägg till tagg';
+	@override String get addTag => 'LÃ¤gg till tagg';
 	@override String get genre => 'Genre';
-	@override String get director => 'Regissör';
-	@override String get writer => 'Manusförfattare';
+	@override String get director => 'RegissÃ¶r';
+	@override String get writer => 'ManusfÃ¶rfattare';
 	@override String get producer => 'Producent';
 	@override String get country => 'Land';
 	@override String get collection => 'Samling';
@@ -2276,16 +2276,16 @@ class _Translations$matchScreen$sv extends Translations$matchScreen$en {
 
 	// Translations
 	@override String get match => 'Matcha...';
-	@override String get fixMatch => 'Rätta matchning...';
+	@override String get fixMatch => 'RÃ¤tta matchning...';
 	@override String get unmatch => 'Ta bort matchning';
 	@override String get unmatchConfirm => 'Rensa denna matchning? Plex behandlar den som omatchad tills den matchas igen.';
 	@override String get unmatchSuccess => 'Matchning borttagen';
 	@override String get unmatchFailed => 'Det gick inte att ta bort matchningen';
-	@override String get matchApplied => 'Matchning tillämpad';
-	@override String get matchFailed => 'Det gick inte att tillämpa matchningen';
+	@override String get matchApplied => 'Matchning tillÃ¤mpad';
+	@override String get matchFailed => 'Det gick inte att tillÃ¤mpa matchningen';
 	@override String get titleHint => 'Titel';
-	@override String get yearHint => 'År';
-	@override String get search => 'Sök';
+	@override String get yearHint => 'Ã…r';
+	@override String get search => 'SÃ¶k';
 	@override String get noMatchesFound => 'Inga matchningar hittades';
 }
 
@@ -2298,7 +2298,7 @@ class _Translations$serverTasks$sv extends Translations$serverTasks$en {
 	// Translations
 	@override String get title => 'Serveruppgifter';
 	@override String get failedToLoad => 'Kunde inte ladda uppgifter';
-	@override String get noTasks => 'Inga pågående uppgifter';
+	@override String get noTasks => 'Inga pÃ¥gÃ¥ende uppgifter';
 }
 
 // Path: trakt
@@ -2311,12 +2311,12 @@ class _Translations$trakt$sv extends Translations$trakt$en {
 	@override String get title => 'Trakt';
 	@override String get connected => 'Ansluten';
 	@override String connectedAs({required Object username}) => 'Ansluten som @${username}';
-	@override String get disconnectConfirm => 'Koppla från Trakt-konto?';
-	@override String get disconnectConfirmBody => 'Plezy slutar skicka händelser till Trakt. Du kan återansluta när som helst.';
-	@override String get scrobble => 'Realtidsspårning';
-	@override String get scrobbleDescription => 'Skicka händelser för uppspelning, paus och stopp till Trakt under uppspelningen.';
+	@override String get disconnectConfirm => 'Koppla frÃ¥n Trakt-konto?';
+	@override String get disconnectConfirmBody => 'Frenzy slutar skicka hÃ¤ndelser till Trakt. Du kan Ã¥teransluta nÃ¤r som helst.';
+	@override String get scrobble => 'RealtidsspÃ¥rning';
+	@override String get scrobbleDescription => 'Skicka hÃ¤ndelser fÃ¶r uppspelning, paus och stopp till Trakt under uppspelningen.';
 	@override String get watchedSync => 'Synkronisera seddstatus';
-	@override String get watchedSyncDescription => 'När du markerar objekt som sedda i Plezy markeras de även som sedda på Trakt.';
+	@override String get watchedSyncDescription => 'NÃ¤r du markerar objekt som sedda i Frenzy markeras de Ã¤ven som sedda pÃ¥ Trakt.';
 }
 
 // Path: seerr
@@ -2330,52 +2330,52 @@ class _Translations$seerr$sv extends Translations$seerr$en {
 	@override String get connectTitle => 'Anslut Seerr';
 	@override String get serverUrl => 'Server-URL';
 	@override String get serverUrlHelper => 'Adressen till din Seerr-instans';
-	@override String get checkServer => 'Fortsätt';
+	@override String get checkServer => 'FortsÃ¤tt';
 	@override String get signInWithJellyfin => 'Logga in med Jellyfin';
 	@override String get signInWithEmby => 'Logga in med Emby';
-	@override String get signInWithLocal => 'Använd ett lokalt konto';
+	@override String get signInWithLocal => 'AnvÃ¤nd ett lokalt konto';
 	@override String get email => 'E-post';
-	@override String get noSignInMethods => 'Den här Seerr-instansen erbjuder ingen inloggningsmetod som Plezy stöder.';
+	@override String get noSignInMethods => 'Den hÃ¤r Seerr-instansen erbjuder ingen inloggningsmetod som Frenzy stÃ¶der.';
 	@override String get instance => 'Instans';
-	@override String get disconnectConfirm => 'Koppla från Seerr?';
-	@override String get disconnectConfirmBody => 'Plezy glömmer den här Seerr-instansen. Återanslut när som helst.';
-	@override String get request => 'Begär';
-	@override String get request4k => 'Begär i 4K';
-	@override String get seasons => 'Säsonger';
-	@override String get allSeasons => 'Alla säsonger';
+	@override String get disconnectConfirm => 'Koppla frÃ¥n Seerr?';
+	@override String get disconnectConfirmBody => 'Frenzy glÃ¶mmer den hÃ¤r Seerr-instansen. Ã…teranslut nÃ¤r som helst.';
+	@override String get request => 'BegÃ¤r';
+	@override String get request4k => 'BegÃ¤r i 4K';
+	@override String get seasons => 'SÃ¤songer';
+	@override String get allSeasons => 'Alla sÃ¤songer';
 	@override String get advancedOptions => 'Avancerat';
-	@override String get destinationServer => 'Målserver';
+	@override String get destinationServer => 'MÃ¥lserver';
 	@override String get qualityProfile => 'Kvalitetsprofil';
 	@override String get rootFolder => 'Rotmapp';
-	@override String get languageProfile => 'Språkprofil';
+	@override String get languageProfile => 'SprÃ¥kprofil';
 	@override String get tags => 'Taggar';
 	@override String get noTags => 'Inga taggar';
 	@override String defaultOption({required Object name}) => '${name} (standard)';
-	@override String get animeNote => 'Den här serien är en anime.';
-	@override String get requestSubmitted => 'Begäran skickad';
-	@override String requestFailed({required Object error}) => 'Begäran kunde inte genomföras: ${error}';
-	@override String get requestsLoadFailed => 'Det gick inte att läsa in alternativ för begäran';
-	@override String get nothingToRequest => 'Allt är redan tillgängligt eller begärt.';
-	@override String get statusAvailable => 'Tillgänglig';
-	@override String get statusPartiallyAvailable => 'Delvis tillgänglig';
-	@override String get statusRequested => 'Begärd';
+	@override String get animeNote => 'Den hÃ¤r serien Ã¤r en anime.';
+	@override String get requestSubmitted => 'BegÃ¤ran skickad';
+	@override String requestFailed({required Object error}) => 'BegÃ¤ran kunde inte genomfÃ¶ras: ${error}';
+	@override String get requestsLoadFailed => 'Det gick inte att lÃ¤sa in alternativ fÃ¶r begÃ¤ran';
+	@override String get nothingToRequest => 'Allt Ã¤r redan tillgÃ¤ngligt eller begÃ¤rt.';
+	@override String get statusAvailable => 'TillgÃ¤nglig';
+	@override String get statusPartiallyAvailable => 'Delvis tillgÃ¤nglig';
+	@override String get statusRequested => 'BegÃ¤rd';
 	@override String get statusProcessing => 'Bearbetas';
-	@override String get statusBlocklisted => 'På blockeringslistan';
-	@override String couldNotReach({required Object url, required Object error}) => 'Kunde inte nå ${url}: ${error}';
-	@override String noInstanceAtUrl({required Object url, required Object status}) => 'Det finns ingen Seerr-instans på ${url} (HTTP ${status})';
-	@override String get behindAuthProxy => 'En autentiserande reverse proxy (SSO eller HTTP-autentisering) svarade i stället för Seerr. Plezy kan inte logga in genom den: låt Seerrs sökväg /api/v1 kringgå proxyn för den här appen, eller använd en adress som når Seerr direkt.';
+	@override String get statusBlocklisted => 'PÃ¥ blockeringslistan';
+	@override String couldNotReach({required Object url, required Object error}) => 'Kunde inte nÃ¥ ${url}: ${error}';
+	@override String noInstanceAtUrl({required Object url, required Object status}) => 'Det finns ingen Seerr-instans pÃ¥ ${url} (HTTP ${status})';
+	@override String get behindAuthProxy => 'En autentiserande reverse proxy (SSO eller HTTP-autentisering) svarade i stÃ¤llet fÃ¶r Seerr. Frenzy kan inte logga in genom den: lÃ¥t Seerrs sÃ¶kvÃ¤g /api/v1 kringgÃ¥ proxyn fÃ¶r den hÃ¤r appen, eller anvÃ¤nd en adress som nÃ¥r Seerr direkt.';
 	@override String get invalidUrl => 'Ange en serveradress, t.ex. https://seerr.example.com';
-	@override String get quickConnectUnsupported => 'Den här Seerr-instansen stöder inte Quick Connect. Den kräver Seerr 3.4 eller nyare.';
-	@override String get notInitialized => 'Den här Seerr-instansen har inte slutfört den inledande konfigurationen';
-	@override String get noPlexTokenForReauth => 'Det finns ingen Plex-token tillgänglig för att logga in igen';
-	@override String get noStoredCredentials => 'Det finns inga sparade inloggningsuppgifter för att logga in igen';
+	@override String get quickConnectUnsupported => 'Den hÃ¤r Seerr-instansen stÃ¶der inte Quick Connect. Den krÃ¤ver Seerr 3.4 eller nyare.';
+	@override String get notInitialized => 'Den hÃ¤r Seerr-instansen har inte slutfÃ¶rt den inledande konfigurationen';
+	@override String get noPlexTokenForReauth => 'Det finns ingen Plex-token tillgÃ¤nglig fÃ¶r att logga in igen';
+	@override String get noStoredCredentials => 'Det finns inga sparade inloggningsuppgifter fÃ¶r att logga in igen';
 	@override String get signInRejected => 'Inloggningen avvisades';
 	@override String get noSessionCookie => 'Seerr skapade ingen sessionscookie';
 	@override String get freshCookieRejected => 'Seerr avvisade den nya sessionscookien';
-	@override String get noUserInformation => 'Seerr returnerade ingen användarinformation';
+	@override String get noUserInformation => 'Seerr returnerade ingen anvÃ¤ndarinformation';
 	@override String get sessionRejectedAfterReauth => 'Sessionen avvisades efter den nya inloggningen';
-	@override String get permissionDenied => 'Seerr nekade åtgärden: ditt konto har inte längre den behörighet som krävs';
-	@override String get permissionRevoked => 'Du har inte längre behörighet att begära detta';
+	@override String get permissionDenied => 'Seerr nekade Ã¥tgÃ¤rden: ditt konto har inte lÃ¤ngre den behÃ¶righet som krÃ¤vs';
+	@override String get permissionRevoked => 'Du har inte lÃ¤ngre behÃ¶righet att begÃ¤ra detta';
 }
 
 // Path: services
@@ -2385,16 +2385,16 @@ class _Translations$services$sv extends Translations$services$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Tjänster';
-	@override String get hubSubtitle => 'Synkronisera visningsstatus och begär nya titlar.';
+	@override String get title => 'TjÃ¤nster';
+	@override String get hubSubtitle => 'Synkronisera visningsstatus och begÃ¤r nya titlar.';
 	@override String get integrations => 'Integrationer';
 	@override String get notConnected => 'Inte ansluten';
 	@override String connectedAs({required Object username}) => 'Ansluten som @${username}';
-	@override String get scrobble => 'Spåra uppspelningen automatiskt';
-	@override String get scrobbleDescription => 'Uppdatera din lista när du har sett klart ett avsnitt eller en film.';
-	@override String disconnectConfirm({required Object service}) => 'Koppla från ${service}?';
-	@override String disconnectConfirmBody({required Object service}) => 'Plezy slutar uppdatera ${service}. Återanslut när som helst.';
-	@override String connectFailed({required Object service}) => 'Kunde inte ansluta till ${service}. Försök igen.';
+	@override String get scrobble => 'SpÃ¥ra uppspelningen automatiskt';
+	@override String get scrobbleDescription => 'Uppdatera din lista nÃ¤r du har sett klart ett avsnitt eller en film.';
+	@override String disconnectConfirm({required Object service}) => 'Koppla frÃ¥n ${service}?';
+	@override String disconnectConfirmBody({required Object service}) => 'Frenzy slutar uppdatera ${service}. Ã…teranslut nÃ¤r som helst.';
+	@override String connectFailed({required Object service}) => 'Kunde inte ansluta till ${service}. FÃ¶rsÃ¶k igen.';
 	@override late final _Translations$services$names$sv names = _Translations$services$names$sv._(_root);
 	@override late final _Translations$services$simklReconnect$sv simklReconnect = _Translations$services$simklReconnect$sv._(_root);
 	@override late final _Translations$services$deviceCode$sv deviceCode = _Translations$services$deviceCode$sv._(_root);
@@ -2410,53 +2410,53 @@ class _Translations$addServer$sv extends Translations$addServer$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String addMediaBrowserTitle({required Object product}) => 'Lägg till ${product}-server';
+	@override String addMediaBrowserTitle({required Object product}) => 'LÃ¤gg till ${product}-server';
 	@override String get serverUrls => 'Server-URL:er';
-	@override String get serverUrlsHelper => 'Du kan ange flera URL:er avgränsade med kommatecken.';
+	@override String get serverUrlsHelper => 'Du kan ange flera URL:er avgrÃ¤nsade med kommatecken.';
 	@override String get findServer => 'Hitta server';
-	@override String searchingLocalMediaBrowserServers({required Object product}) => 'Söker efter lokala ${product}-servrar...';
+	@override String searchingLocalMediaBrowserServers({required Object product}) => 'SÃ¶ker efter lokala ${product}-servrar...';
 	@override String localMediaBrowserServers({required Object product}) => 'Lokala ${product}-servrar';
-	@override String get username => 'Användarnamn';
-	@override String get password => 'Lösenord';
+	@override String get username => 'AnvÃ¤ndarnamn';
+	@override String get password => 'LÃ¶senord';
 	@override String get signIn => 'Logga in';
-	@override String get change => 'Ändra';
-	@override String get required => 'Krävs';
-	@override String couldNotReachServer({required Object error}) => 'Kunde inte nå servern: ${error}';
+	@override String get change => 'Ã„ndra';
+	@override String get required => 'KrÃ¤vs';
+	@override String couldNotReachServer({required Object error}) => 'Kunde inte nÃ¥ servern: ${error}';
 	@override String signInFailed({required Object error}) => 'Det gick inte att logga in: ${error}';
 	@override String quickConnectFailed({required Object error}) => 'Quick Connect misslyckades: ${error}';
 	@override String get addPlexTitle => 'Logga in med Plex';
-	@override String get pinExpired => 'PIN-koden gick ut innan inloggning. Försök igen.';
+	@override String get pinExpired => 'PIN-koden gick ut innan inloggning. FÃ¶rsÃ¶k igen.';
 	@override String failedToRegisterAccount({required Object error}) => 'Kunde inte registrera kontot: ${error}';
 	@override String enterMediaBrowserUrlError({required Object product}) => 'Ange din ${product}-server-URL';
-	@override String get addConnectionTitle => 'Lägg till anslutning';
-	@override String addConnectionTitleScoped({required Object name}) => 'Lägg till i ${name}';
+	@override String get addConnectionTitle => 'LÃ¤gg till anslutning';
+	@override String addConnectionTitleScoped({required Object name}) => 'LÃ¤gg till i ${name}';
 	@override String get signInWithPlexCard => 'Logga in med Plex';
-	@override String get signInWithPlexCardSubtitle => 'Auktorisera den här enheten. Delade servrar läggs till.';
-	@override String get signInWithPlexCardSubtitleScoped => 'Auktorisera ett Plex-konto. Home-användare blir profiler.';
+	@override String get signInWithPlexCardSubtitle => 'Auktorisera den hÃ¤r enheten. Delade servrar lÃ¤ggs till.';
+	@override String get signInWithPlexCardSubtitleScoped => 'Auktorisera ett Plex-konto. Home-anvÃ¤ndare blir profiler.';
 	@override String connectToMediaBrowserCard({required Object product}) => 'Anslut till ${product}';
-	@override String get connectToMediaBrowserCardSubtitle => 'Ange din server-URL, användarnamn och lösenord.';
-	@override String connectToMediaBrowserCardSubtitleScoped({required Object product, required Object name}) => 'Logga in på din ${product}-server. Knyts till ${name}.';
-	@override String get borrowFromAnotherProfile => 'Låna från en annan profil';
-	@override String get borrowFromAnotherProfileSubtitle => 'Återanvänd en annan profils anslutning. PIN-skyddade profiler kräver en PIN.';
-	@override String get invalidCredentials => 'Ogiltigt användarnamn eller lösenord';
+	@override String get connectToMediaBrowserCardSubtitle => 'Ange din server-URL, anvÃ¤ndarnamn och lÃ¶senord.';
+	@override String connectToMediaBrowserCardSubtitleScoped({required Object product, required Object name}) => 'Logga in pÃ¥ din ${product}-server. Knyts till ${name}.';
+	@override String get borrowFromAnotherProfile => 'LÃ¥na frÃ¥n en annan profil';
+	@override String get borrowFromAnotherProfileSubtitle => 'Ã…teranvÃ¤nd en annan profils anslutning. PIN-skyddade profiler krÃ¤ver en PIN.';
+	@override String get invalidCredentials => 'Ogiltigt anvÃ¤ndarnamn eller lÃ¶senord';
 	@override String get authResponseNotJson => 'Autentiseringssvaret var inte ett giltigt JSON-svar';
-	@override String get authResponseIncomplete => 'Inloggningssvaret från servern var ofullständigt';
+	@override String get authResponseIncomplete => 'Inloggningssvaret frÃ¥n servern var ofullstÃ¤ndigt';
 	@override String get quickConnectRejected => 'Quick Connect avvisades av servern';
 	@override String get quickConnectNotJson => 'Quick Connect-svaret var inte ett giltigt JSON-svar';
 	@override String get quickConnectMissingFields => 'Quick Connect-svaret saknar en kod eller hemlig nyckel';
-	@override String get quickConnectPollRejected => 'Servern avvisade avsökningen för Quick Connect';
+	@override String get quickConnectPollRejected => 'Servern avvisade avsÃ¶kningen fÃ¶r Quick Connect';
 	@override String get serverTimedOut => 'Servern svarade inte i tid';
 	@override String get responseNotJson => 'Serversvaret var inte ett giltigt JSON-svar';
-	@override String responseMissingIdentity({required Object product}) => 'Svaret saknar ett ID eller servernamn – är det här en ${product}-server?';
-	@override String probeFailed({required Object error}) => 'Kunde inte nå servern: ${error}';
-	@override String enterAtLeastOneUrl({required Object product}) => 'Ange minst en server-URL för ${product}';
-	@override String noReachableServer({required Object product}) => 'Ingen nåbar ${product}-server hittades';
-	@override String urlsPointToDifferentServers({required Object product}) => 'De här URL:erna pekar på olika servrar för ${product}';
-	@override String urlDoesNotMatchServer({required Object product}) => 'Den här URL:en stämmer inte överens med ${product}-servern';
-	@override String get redirectUnsupported => 'Servern omdirigerade till en URL som inte stöds';
-	@override String redirectDifferentHost({required Object product}) => 'Servern omdirigerade till en annan värd. Ange den slutliga URL:en för ${product} direkt.';
-	@override String get redirectInsecure => 'Servern omdirigerade från HTTPS till en osäker URL';
-	@override String redirectUnsupportedEnterFinal({required Object product}) => 'Servern omdirigerade till en URL som inte stöds. Ange den slutliga URL:en för ${product} direkt.';
+	@override String responseMissingIdentity({required Object product}) => 'Svaret saknar ett ID eller servernamn â€“ Ã¤r det hÃ¤r en ${product}-server?';
+	@override String probeFailed({required Object error}) => 'Kunde inte nÃ¥ servern: ${error}';
+	@override String enterAtLeastOneUrl({required Object product}) => 'Ange minst en server-URL fÃ¶r ${product}';
+	@override String noReachableServer({required Object product}) => 'Ingen nÃ¥bar ${product}-server hittades';
+	@override String urlsPointToDifferentServers({required Object product}) => 'De hÃ¤r URL:erna pekar pÃ¥ olika servrar fÃ¶r ${product}';
+	@override String urlDoesNotMatchServer({required Object product}) => 'Den hÃ¤r URL:en stÃ¤mmer inte Ã¶verens med ${product}-servern';
+	@override String get redirectUnsupported => 'Servern omdirigerade till en URL som inte stÃ¶ds';
+	@override String redirectDifferentHost({required Object product}) => 'Servern omdirigerade till en annan vÃ¤rd. Ange den slutliga URL:en fÃ¶r ${product} direkt.';
+	@override String get redirectInsecure => 'Servern omdirigerade frÃ¥n HTTPS till en osÃ¤ker URL';
+	@override String redirectUnsupportedEnterFinal({required Object product}) => 'Servern omdirigerade till en URL som inte stÃ¶ds. Ange den slutliga URL:en fÃ¶r ${product} direkt.';
 }
 
 // Path: appIcon.names
@@ -2467,14 +2467,14 @@ class _Translations$appIcon$names$sv extends Translations$appIcon$names$en {
 
 	// Translations
 	@override String get midnight => 'Midnatt';
-	@override String get ember => 'Glöd';
+	@override String get ember => 'GlÃ¶d';
 	@override String get paper => 'Papper';
 	@override String get oled => 'OLED';
 	@override String get line => 'Linje';
 	@override String get ocean => 'Hav';
 	@override String get ultraviolet => 'Ultraviolett';
 	@override String get matcha => 'Matcha';
-	@override String get sunset => 'Solnedgång';
+	@override String get sunset => 'SolnedgÃ¥ng';
 	@override String get gold => 'Guld';
 	@override String get titanium => 'Titan';
 	@override String get glass => 'Glas';
@@ -2522,11 +2522,11 @@ class _Translations$common$mediaKind$sv extends Translations$common$mediaKind$en
 	// Translations
 	@override String get movie => 'Film';
 	@override String get show => 'Serie';
-	@override String get season => 'Säsong';
+	@override String get season => 'SÃ¤song';
 	@override String get episode => 'Avsnitt';
 	@override String get artist => 'Artist';
 	@override String get album => 'Album';
-	@override String get track => 'Låt';
+	@override String get track => 'LÃ¥t';
 	@override String get collection => 'Samling';
 	@override String get playlist => 'Spellista';
 	@override String get clip => 'Klipp';
@@ -2541,12 +2541,12 @@ class _Translations$supporter$errors$sv extends Translations$supporter$errors$en
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get storeUnavailable => 'Köp är inte tillgängliga. Kontrollera att du är inloggad i butiken och att köp är tillåtna på den här enheten.';
-	@override String get productNotFound => 'Tema- och ikonpaketet är inte tillgängligt i din butik just nu.';
-	@override String get productQueryFailed => 'Kunde inte hämta priset. Kontrollera anslutningen och försök igen.';
-	@override String get purchaseFailed => 'Köpet gick inte igenom. Försök igen.';
-	@override String get restoreFailed => 'Kunde inte nå butiken för att återställa ditt köp. Försök igen.';
-	@override String get nothingToRestore => 'Inget köp av Tema- och ikonpaketet hittades för det här butikskontot.';
+	@override String get storeUnavailable => 'KÃ¶p Ã¤r inte tillgÃ¤ngliga. Kontrollera att du Ã¤r inloggad i butiken och att kÃ¶p Ã¤r tillÃ¥tna pÃ¥ den hÃ¤r enheten.';
+	@override String get productNotFound => 'Tema- och ikonpaketet Ã¤r inte tillgÃ¤ngligt i din butik just nu.';
+	@override String get productQueryFailed => 'Kunde inte hÃ¤mta priset. Kontrollera anslutningen och fÃ¶rsÃ¶k igen.';
+	@override String get purchaseFailed => 'KÃ¶pet gick inte igenom. FÃ¶rsÃ¶k igen.';
+	@override String get restoreFailed => 'Kunde inte nÃ¥ butiken fÃ¶r att Ã¥terstÃ¤lla ditt kÃ¶p. FÃ¶rsÃ¶k igen.';
+	@override String get nothingToRestore => 'Inget kÃ¶p av Tema- och ikonpaketet hittades fÃ¶r det hÃ¤r butikskontot.';
 }
 
 // Path: themeEditor.slots
@@ -2560,8 +2560,8 @@ class _Translations$themeEditor$slots$sv extends Translations$themeEditor$slots$
 	@override String get surface => 'Yta';
 	@override String get outline => 'Kontur';
 	@override String get text => 'Text';
-	@override String get textMuted => 'Sekundär text';
-	@override String get accent => 'Accentfärg';
+	@override String get textMuted => 'SekundÃ¤r text';
+	@override String get accent => 'AccentfÃ¤rg';
 }
 
 // Path: themeEditor.contrast
@@ -2571,13 +2571,13 @@ class _Translations$themeEditor$contrast$sv extends Translations$themeEditor$con
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get textOnBg => 'Text på bakgrund';
-	@override String get textOnSurface => 'Text på yta';
-	@override String get textMutedOnBg => 'Sekundär text på bakgrund';
-	@override String get textMutedOnSurface => 'Sekundär text på yta';
-	@override String get accentOnBg => 'Accentfärg på bakgrund';
-	@override String get accentOnSurface => 'Accentfärg på yta';
-	@override String get labelOnAccent => 'Knapptext på accentfärg';
+	@override String get textOnBg => 'Text pÃ¥ bakgrund';
+	@override String get textOnSurface => 'Text pÃ¥ yta';
+	@override String get textMutedOnBg => 'SekundÃ¤r text pÃ¥ bakgrund';
+	@override String get textMutedOnSurface => 'SekundÃ¤r text pÃ¥ yta';
+	@override String get accentOnBg => 'AccentfÃ¤rg pÃ¥ bakgrund';
+	@override String get accentOnSurface => 'AccentfÃ¤rg pÃ¥ yta';
+	@override String get labelOnAccent => 'Knapptext pÃ¥ accentfÃ¤rg';
 }
 
 // Path: hotkeys.actions
@@ -2588,30 +2588,30 @@ class _Translations$hotkeys$actions$sv extends Translations$hotkeys$actions$en {
 
 	// Translations
 	@override String get playPause => 'Spela/Pausa';
-	@override String get volumeUp => 'Höj volym';
-	@override String get volumeDown => 'Sänk volym';
-	@override String seekForward({required Object seconds}) => 'Spola framåt (${seconds}s)';
-	@override String seekBackward({required Object seconds}) => 'Spola bakåt (${seconds}s)';
-	@override String get fullscreenToggle => 'Växla helskärm';
-	@override String get muteToggle => 'Växla ljud av';
-	@override String get subtitleToggle => 'Växla undertexter';
-	@override String get audioTrackNext => 'Nästa ljudspår';
-	@override String get subtitleTrackNext => 'Nästa undertextspår';
-	@override String get chapterNext => 'Nästa kapitel';
-	@override String get chapterPrevious => 'Föregående kapitel';
-	@override String get episodeNext => 'Nästa avsnitt';
-	@override String get episodePrevious => 'Föregående avsnitt';
-	@override String get speedIncrease => 'Öka hastighet';
+	@override String get volumeUp => 'HÃ¶j volym';
+	@override String get volumeDown => 'SÃ¤nk volym';
+	@override String seekForward({required Object seconds}) => 'Spola framÃ¥t (${seconds}s)';
+	@override String seekBackward({required Object seconds}) => 'Spola bakÃ¥t (${seconds}s)';
+	@override String get fullscreenToggle => 'VÃ¤xla helskÃ¤rm';
+	@override String get muteToggle => 'VÃ¤xla ljud av';
+	@override String get subtitleToggle => 'VÃ¤xla undertexter';
+	@override String get audioTrackNext => 'NÃ¤sta ljudspÃ¥r';
+	@override String get subtitleTrackNext => 'NÃ¤sta undertextspÃ¥r';
+	@override String get chapterNext => 'NÃ¤sta kapitel';
+	@override String get chapterPrevious => 'FÃ¶regÃ¥ende kapitel';
+	@override String get episodeNext => 'NÃ¤sta avsnitt';
+	@override String get episodePrevious => 'FÃ¶regÃ¥ende avsnitt';
+	@override String get speedIncrease => 'Ã–ka hastighet';
 	@override String get speedDecrease => 'Minska hastighet';
-	@override String get speedReset => 'Återställ hastighet';
+	@override String get speedReset => 'Ã…terstÃ¤ll hastighet';
 	@override String get zoomIn => 'Zooma in';
 	@override String get zoomOut => 'Zooma ut';
-	@override String get zoomReset => 'Återställ zoom';
-	@override String get subSeekNext => 'Hoppa till nästa undertext';
-	@override String get subSeekPrev => 'Hoppa till föregående undertext';
-	@override String get shaderToggle => 'Växla shaders';
-	@override String get skipMarker => 'Hoppa över intro/eftertexter';
-	@override String get screenshot => 'Ta skärmbild';
+	@override String get zoomReset => 'Ã…terstÃ¤ll zoom';
+	@override String get subSeekNext => 'Hoppa till nÃ¤sta undertext';
+	@override String get subSeekPrev => 'Hoppa till fÃ¶regÃ¥ende undertext';
+	@override String get shaderToggle => 'VÃ¤xla shaders';
+	@override String get skipMarker => 'Hoppa Ã¶ver intro/eftertexter';
+	@override String get screenshot => 'Ta skÃ¤rmbild';
 }
 
 // Path: videoControls.pipErrors
@@ -2621,13 +2621,13 @@ class _Translations$videoControls$pipErrors$sv extends Translations$videoControl
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get androidVersion => 'Kräver Android 8.0 eller nyare';
-	@override String get iosVersion => 'Kräver iOS 15.0 eller nyare';
-	@override String get permissionDisabled => 'Bild-i-bild är inaktiverat. Aktivera det i systeminställningarna.';
-	@override String get notSupported => 'Denna enhet stöder inte bild-i-bild-läge';
-	@override String get voSwitchFailed => 'Kunde inte byta videoutgång för bild-i-bild';
+	@override String get androidVersion => 'KrÃ¤ver Android 8.0 eller nyare';
+	@override String get iosVersion => 'KrÃ¤ver iOS 15.0 eller nyare';
+	@override String get permissionDisabled => 'Bild-i-bild Ã¤r inaktiverat. Aktivera det i systeminstÃ¤llningarna.';
+	@override String get notSupported => 'Denna enhet stÃ¶der inte bild-i-bild-lÃ¤ge';
+	@override String get voSwitchFailed => 'Kunde inte byta videoutgÃ¥ng fÃ¶r bild-i-bild';
 	@override String get failed => 'Bild-i-bild kunde inte starta';
-	@override String get prepareFailed => 'Bild-i-bild kunde inte förberedas';
+	@override String get prepareFailed => 'Bild-i-bild kunde inte fÃ¶rberedas';
 	@override String unknown({required Object error}) => 'Ett fel uppstod: ${error}';
 }
 
@@ -2651,15 +2651,15 @@ class _Translations$accountPreferences$subtitleModes$sv extends Translations$acc
 
 	// Translations
 	@override String get none => 'Manuellt vald';
-	@override String get noneDescription => 'Slår aldrig på undertexter av sig själv.';
-	@override String get defaultMode => 'Följ spårens flaggor';
-	@override String get defaultModeDescription => 'Använd de standard- och forcerade flaggor som lagras på varje undertextspår.';
+	@override String get noneDescription => 'SlÃ¥r aldrig pÃ¥ undertexter av sig sjÃ¤lv.';
+	@override String get defaultMode => 'FÃ¶lj spÃ¥rens flaggor';
+	@override String get defaultModeDescription => 'AnvÃ¤nd de standard- och forcerade flaggor som lagras pÃ¥ varje undertextspÃ¥r.';
 	@override String get always => 'Alltid aktiverad';
-	@override String get alwaysDescription => 'Slå på ett undertextspår på det föredragna språket när ett sådant finns.';
+	@override String get alwaysDescription => 'SlÃ¥ pÃ¥ ett undertextspÃ¥r pÃ¥ det fÃ¶redragna sprÃ¥ket nÃ¤r ett sÃ¥dant finns.';
 	@override String get onlyForced => 'Endast forcerade undertexter';
-	@override String get onlyForcedDescription => 'Ladda endast spår som är markerade som forcerade.';
-	@override String get smart => 'Visas med ljud på främmande språk';
-	@override String get smartDescription => 'Slå på undertexter endast när ljudet är på ett annat språk.';
+	@override String get onlyForcedDescription => 'Ladda endast spÃ¥r som Ã¤r markerade som forcerade.';
+	@override String get smart => 'Visas med ljud pÃ¥ frÃ¤mmande sprÃ¥k';
+	@override String get smartDescription => 'SlÃ¥ pÃ¥ undertexter endast nÃ¤r ljudet Ã¤r pÃ¥ ett annat sprÃ¥k.';
 }
 
 // Path: accountPreferences.subtitleAccessibilityOptions
@@ -2669,8 +2669,8 @@ class _Translations$accountPreferences$subtitleAccessibilityOptions$sv extends T
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get preferNonSdh => 'Föredra icke-SDH-undertexter';
-	@override String get preferSdh => 'Föredra SDH-undertexter';
+	@override String get preferNonSdh => 'FÃ¶redra icke-SDH-undertexter';
+	@override String get preferSdh => 'FÃ¶redra SDH-undertexter';
 	@override String get onlySdh => 'Endast SDH-undertexter';
 	@override String get onlyNonSdh => 'Endast icke-SDH-undertexter';
 }
@@ -2682,8 +2682,8 @@ class _Translations$accountPreferences$forcedSubtitleOptions$sv extends Translat
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get preferNonForced => 'Föredra icke-forcerade undertexter';
-	@override String get preferForced => 'Föredra forcerade undertexter';
+	@override String get preferNonForced => 'FÃ¶redra icke-forcerade undertexter';
+	@override String get preferForced => 'FÃ¶redra forcerade undertexter';
 	@override String get onlyForced => 'Endast forcerade undertexter';
 	@override String get onlyNonForced => 'Endast icke-forcerade undertexter';
 }
@@ -2708,8 +2708,8 @@ class _Translations$accountPreferences$mediaReviewsOptions$sv extends Translatio
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get usersAndCritics => 'Användare och kritiker';
-	@override String get usersOnly => 'Endast användare';
+	@override String get usersAndCritics => 'AnvÃ¤ndare och kritiker';
+	@override String get usersOnly => 'Endast anvÃ¤ndare';
 	@override String get criticsOnly => 'Endast kritiker';
 	@override String get nobody => 'Dolda';
 }
@@ -2721,11 +2721,11 @@ class _Translations$discover$person$sv extends Translations$discover$person$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get born => 'Född';
-	@override String get died => 'Död';
-	@override String get birthplace => 'Födelseort';
-	@override String dateWithAge({required Object date, required Object age}) => '${date} (${age} år)';
-	@override String dateWithAgeAtDeath({required Object date, required Object age}) => '${date} (blev ${age} år)';
+	@override String get born => 'FÃ¶dd';
+	@override String get died => 'DÃ¶d';
+	@override String get birthplace => 'FÃ¶delseort';
+	@override String dateWithAge({required Object date, required Object age}) => '${date} (${age} Ã¥r)';
+	@override String dateWithAgeAtDeath({required Object date, required Object age}) => '${date} (blev ${age} Ã¥r)';
 }
 
 // Path: libraries.tabs
@@ -2736,7 +2736,7 @@ class _Translations$libraries$tabs$sv extends Translations$libraries$tabs$en {
 
 	// Translations
 	@override String get recommended => 'Rekommenderat';
-	@override String get browse => 'Bläddra';
+	@override String get browse => 'BlÃ¤ddra';
 	@override String get collections => 'Samlingar';
 	@override String get playlists => 'Spellistor';
 }
@@ -2752,11 +2752,11 @@ class _Translations$libraries$groupings$sv extends Translations$libraries$groupi
 	@override String get all => 'Alla';
 	@override String get movies => 'Filmer';
 	@override String get shows => 'Serier';
-	@override String get seasons => 'Säsonger';
+	@override String get seasons => 'SÃ¤songer';
 	@override String get episodes => 'Avsnitt';
 	@override String get artists => 'Artister';
 	@override String get albums => 'Album';
-	@override String get tracks => 'Låtar';
+	@override String get tracks => 'LÃ¥tar';
 	@override String get folders => 'Mappar';
 }
 
@@ -2768,13 +2768,13 @@ class _Translations$libraries$filterCategories$sv extends Translations$libraries
 
 	// Translations
 	@override String get genre => 'Genre';
-	@override String get year => 'År';
-	@override String get contentRating => 'Åldersgräns';
+	@override String get year => 'Ã…r';
+	@override String get contentRating => 'Ã…ldersgrÃ¤ns';
 	@override String get tag => 'Tagg';
 	@override String get unwatched => 'Osedda';
 	@override String get unplayed => 'Ospelat';
 	@override String get favorites => 'Favoriter';
-	@override String get filePath => 'Filsökväg';
+	@override String get filePath => 'FilsÃ¶kvÃ¤g';
 }
 
 // Path: libraries.sortLabels
@@ -2788,22 +2788,22 @@ class _Translations$libraries$sortLabels$sv extends Translations$libraries$sortL
 	@override String get dateAdded => 'Tillagd';
 	@override String get releaseDate => 'Releasedatum';
 	@override String get rating => 'Betyg';
-	@override String get communityRating => 'Användarbetyg';
+	@override String get communityRating => 'AnvÃ¤ndarbetyg';
 	@override String get criticRating => 'Kritikerbetyg';
-	@override String get userRating => 'Användarbetyg';
+	@override String get userRating => 'AnvÃ¤ndarbetyg';
 	@override String get datePlayed => 'Speldatum';
 	@override String get playCount => 'Antal spelningar';
-	@override String get productionYear => 'Produktionsår';
+	@override String get productionYear => 'ProduktionsÃ¥r';
 	@override String get runtime => 'Speltid';
 	@override String get officialRating => 'Officiell klassificering';
-	@override String get premiereDate => 'Premiärdatum';
+	@override String get premiereDate => 'PremiÃ¤rdatum';
 	@override String get startDate => 'Startdatum';
-	@override String get airTime => 'Sändningstid';
+	@override String get airTime => 'SÃ¤ndningstid';
 	@override String get studio => 'Studio';
-	@override String get random => 'Slumpmässigt';
+	@override String get random => 'SlumpmÃ¤ssigt';
 	@override String get dateShared => 'Delningsdatum';
-	@override String get latestEpisodeAirDate => 'Senaste avsnittets sändningsdatum';
-	@override String get lastEpisodeDateAdded => 'Datum då senaste avsnittet lades till';
+	@override String get latestEpisodeAirDate => 'Senaste avsnittets sÃ¤ndningsdatum';
+	@override String get lastEpisodeDateAdded => 'Datum dÃ¥ senaste avsnittet lades till';
 	@override String get dateDownloaded => 'Nedladdningsdatum';
 	@override String get size => 'Storlek';
 	@override String get library => 'Bibliotek';
@@ -2824,24 +2824,24 @@ class _Translations$libraries$advancedFilters$sv extends Translations$libraries$
 	@override String not({required Object value}) => 'Inte ${value}';
 	@override String valueCount({required Object count}) => '${count} valda';
 	@override String valueCountExcluded({required Object count}) => '${count} exkluderade';
-	@override String get searchValues => 'Sök värden';
-	@override String get noValues => 'Inga värden';
-	@override String get matchContains => 'Innehåller';
-	@override String get matchNotContains => 'Innehåller inte';
-	@override String get matchIs => 'Är';
-	@override String get matchIsNot => 'Är inte';
-	@override String get matchBeginsWith => 'Börjar med';
+	@override String get searchValues => 'SÃ¶k vÃ¤rden';
+	@override String get noValues => 'Inga vÃ¤rden';
+	@override String get matchContains => 'InnehÃ¥ller';
+	@override String get matchNotContains => 'InnehÃ¥ller inte';
+	@override String get matchIs => 'Ã„r';
+	@override String get matchIsNot => 'Ã„r inte';
+	@override String get matchBeginsWith => 'BÃ¶rjar med';
 	@override String get matchEndsWith => 'Slutar med';
-	@override String get textHint => 'Skriv för att matcha';
-	@override String get from => 'Från';
+	@override String get textHint => 'Skriv fÃ¶r att matcha';
+	@override String get from => 'FrÃ¥n';
 	@override String get to => 'Till';
 	@override String range({required Object from, required Object to}) => '${from} till ${to}';
-	@override String atLeast({required Object value}) => '${value} och uppåt';
+	@override String atLeast({required Object value}) => '${value} och uppÃ¥t';
 	@override String atMost({required Object value}) => 'Upp till ${value}';
 	@override String dateLastDays({required Object count}) => 'Senaste ${count} dagarna';
-	@override String get dateLastYear => 'Senaste året';
-	@override String dateOlderThanDays({required Object count}) => 'Äldre än ${count} dagar';
-	@override String get dateOlderThanYear => 'Äldre än ett år';
+	@override String get dateLastYear => 'Senaste Ã¥ret';
+	@override String dateOlderThanDays({required Object count}) => 'Ã„ldre Ã¤n ${count} dagar';
+	@override String get dateOlderThanYear => 'Ã„ldre Ã¤n ett Ã¥r';
 }
 
 // Path: explore.rows
@@ -2854,14 +2854,14 @@ class _Translations$explore$rows$sv extends Translations$explore$rows$en {
 	@override String get watchlist => 'Bevakningslista';
 	@override String get recommendedMovies => 'Rekommenderade filmer';
 	@override String get recommendedShows => 'Rekommenderade serier';
-	@override String get trendingMovies => 'Populära filmer just nu';
-	@override String get trendingShows => 'Populära serier just nu';
-	@override String get popularMovies => 'Populära filmer';
-	@override String get popularShows => 'Populära serier';
-	@override String get trendingAnime => 'Populär anime just nu';
-	@override String get suggestedAnime => 'Föreslagen anime';
-	@override String get airingAnime => 'Bästa anime som sänds nu';
-	@override String get popularAnime => 'Mest populära anime';
+	@override String get trendingMovies => 'PopulÃ¤ra filmer just nu';
+	@override String get trendingShows => 'PopulÃ¤ra serier just nu';
+	@override String get popularMovies => 'PopulÃ¤ra filmer';
+	@override String get popularShows => 'PopulÃ¤ra serier';
+	@override String get trendingAnime => 'PopulÃ¤r anime just nu';
+	@override String get suggestedAnime => 'FÃ¶reslagen anime';
+	@override String get airingAnime => 'BÃ¤sta anime som sÃ¤nds nu';
+	@override String get popularAnime => 'Mest populÃ¤ra anime';
 	@override String get trending => 'Trendar nu';
 	@override String get upcomingMovies => 'Kommande filmer';
 	@override String get upcomingShows => 'Kommande serier';
@@ -2874,7 +2874,7 @@ class _Translations$explore$status$sv extends Translations$explore$status$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get airing => 'Pågår';
+	@override String get airing => 'PÃ¥gÃ¥r';
 	@override String get ended => 'Avslutad';
 	@override String get canceled => 'Nedlagd';
 	@override String get upcoming => 'Kommande';
@@ -2887,24 +2887,24 @@ class _Translations$explore$badge$sv extends Translations$explore$badge$en {
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String rankPopular({required Object n}) => '#${n} populär';
-	@override String rankAiring({required Object n}) => '#${n} sänds nu';
-	@override String rankRated({required Object n}) => '#${n} bäst betygsatta';
+	@override String rankPopular({required Object n}) => '#${n} populÃ¤r';
+	@override String rankAiring({required Object n}) => '#${n} sÃ¤nds nu';
+	@override String rankRated({required Object n}) => '#${n} bÃ¤st betygsatta';
 	@override String rankTrending({required Object n}) => '#${n} trendar';
 	@override String rankSeasonal({required Object n, required Object season}) => '#${n} i ${season}';
 	@override String watchingNow({required Object n}) => '${n} tittar nu';
-	@override String get available => 'Tillgänglig';
-	@override String get partiallyAvailable => 'Delvis tillgänglig';
-	@override String get availableIn4k => '4K tillgängligt';
-	@override String get requested => 'Begärd';
-	@override String get pendingApproval => 'Väntar på godkännande';
+	@override String get available => 'TillgÃ¤nglig';
+	@override String get partiallyAvailable => 'Delvis tillgÃ¤nglig';
+	@override String get availableIn4k => '4K tillgÃ¤ngligt';
+	@override String get requested => 'BegÃ¤rd';
+	@override String get pendingApproval => 'VÃ¤ntar pÃ¥ godkÃ¤nnande';
 	@override String get processing => 'Bearbetas';
 	@override String get declined => 'Avvisad';
-	@override String get requestFailed => 'Begäran misslyckades';
-	@override String get requested4k => '4K begärd';
-	@override String seasonsAvailable({required Object available, required Object total}) => '${available}/${total} säsonger';
+	@override String get requestFailed => 'BegÃ¤ran misslyckades';
+	@override String get requested4k => '4K begÃ¤rd';
+	@override String seasonsAvailable({required Object available, required Object total}) => '${available}/${total} sÃ¤songer';
 	@override String nextEpisodeIn({required Object episode, required Object duration}) => 'Avsnitt ${episode} om ${duration}';
-	@override String nextAiringIn({required Object duration}) => 'Nästa om ${duration}';
+	@override String nextAiringIn({required Object duration}) => 'NÃ¤sta om ${duration}';
 	@override String episodesShort({required Object n}) => '${n} avsn.';
 	@override String minutesPerEpisode({required Object n}) => '${n} min/avsn';
 	@override String get adult => '18+';
@@ -2920,8 +2920,8 @@ class _Translations$explore$stats$sv extends Translations$explore$stats$en {
 	@override String listed({required Object n}) => '${n} listade';
 	@override String viewersDay({required Object n}) => '${n} tittade idag';
 	@override String viewersWeek({required Object n}) => '${n} tittade denna vecka';
-	@override String viewersMonth({required Object n}) => '${n} tittade denna månad';
-	@override String viewersYear({required Object n}) => '${n} tittade i år';
+	@override String viewersMonth({required Object n}) => '${n} tittade denna mÃ¥nad';
+	@override String viewersYear({required Object n}) => '${n} tittade i Ã¥r';
 	@override String viewersAllTime({required Object n}) => '${n} tittare';
 	@override String planning({required Object n}) => '${n} planerar att titta';
 	@override String favorited({required Object n}) => '${n} favoriter';
@@ -2930,10 +2930,10 @@ class _Translations$explore$stats$sv extends Translations$explore$stats$en {
 		one: '${n} kommentar',
 		other: '${n} kommentarer',
 	);
-	@override String votes({required Object n}) => '${n} röster';
-	@override String watching({required Object n}) => '${n} tittar på den';
+	@override String votes({required Object n}) => '${n} rÃ¶ster';
+	@override String watching({required Object n}) => '${n} tittar pÃ¥ den';
 	@override String completed({required Object n}) => '${n} avslutade';
-	@override String onHold({required Object n}) => '${n} på paus';
+	@override String onHold({required Object n}) => '${n} pÃ¥ paus';
 	@override String dropped({required Object n}) => '${n} hoppade av';
 }
 
@@ -2945,9 +2945,9 @@ class _Translations$explore$season$sv extends Translations$explore$season$en {
 
 	// Translations
 	@override String get winter => 'Vinter';
-	@override String get spring => 'Vår';
+	@override String get spring => 'VÃ¥r';
 	@override String get summer => 'Sommar';
-	@override String get fall => 'Höst';
+	@override String get fall => 'HÃ¶st';
 	@override String withYear({required Object season, required Object year}) => '${season} ${year}';
 }
 
@@ -2993,12 +2993,12 @@ class _Translations$explore$creditRole$sv extends Translations$explore$creditRol
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get actor => 'Skådespelare';
-	@override String get director => 'Regissör';
-	@override String get writer => 'Författare';
+	@override String get actor => 'SkÃ¥despelare';
+	@override String get director => 'RegissÃ¶r';
+	@override String get writer => 'FÃ¶rfattare';
 	@override String get producer => 'Producent';
 	@override String get creator => 'Skapare';
-	@override String get composer => 'Kompositör';
+	@override String get composer => 'KompositÃ¶r';
 }
 
 // Path: explore.relation
@@ -3009,12 +3009,12 @@ class _Translations$explore$relation$sv extends Translations$explore$relation$en
 
 	// Translations
 	@override String get prequel => 'Prequel';
-	@override String get sequel => 'Uppföljare';
+	@override String get sequel => 'UppfÃ¶ljare';
 	@override String get sideStory => 'Bihistoria';
 	@override String get spinOff => 'Spin-off';
 	@override String get alternativeVersion => 'Alternativ version';
 	@override String get summary => 'Sammanfattning';
-	@override String get parentStory => 'Huvudberättelse';
+	@override String get parentStory => 'HuvudberÃ¤ttelse';
 	@override String get adaptation => 'Adaption';
 	@override String get other => 'Relaterat';
 }
@@ -3027,36 +3027,36 @@ class _Translations$explore$detail$sv extends Translations$explore$detail$en {
 
 	// Translations
 	@override String get originalTitle => 'Originaltitel';
-	@override String get alsoKnownAs => 'Även känd som';
+	@override String get alsoKnownAs => 'Ã„ven kÃ¤nd som';
 	@override String get studios => 'Studior';
 	@override String get country => 'Land';
-	@override String get language => 'Språk';
-	@override String get released => 'Släppt';
-	@override String get physicalRelease => 'På skiva';
+	@override String get language => 'SprÃ¥k';
+	@override String get released => 'SlÃ¤ppt';
+	@override String get physicalRelease => 'PÃ¥ skiva';
 	@override String get ended => 'Avslutad';
 	@override String addedOn({required Object date}) => 'Tillagd ${date}';
 	@override String get yourRating => 'Ditt betyg';
 	@override String get budget => 'Budget';
-	@override String get revenue => 'Intäkter';
-	@override String get contentAdvisory => 'Åldersvägledning';
+	@override String get revenue => 'IntÃ¤kter';
+	@override String get contentAdvisory => 'Ã…ldersvÃ¤gledning';
 	@override String get tags => 'Taggar';
 	@override String get revealSpoilerTags => 'Visa spoiler-taggar';
-	@override String get links => 'Länkar';
-	@override String get watchOn => 'Titta på';
-	@override String get watchTrailer => 'Titta på trailer';
-	@override String openOn({required Object site}) => 'Öppna på ${site}';
-	@override String get trailerUnavailable => 'Det gick inte att öppna trailern på den här enheten';
-	@override String get linkUnavailable => 'Det gick inte att öppna länken på den här enheten';
-	@override String get crew => 'Besättning';
+	@override String get links => 'LÃ¤nkar';
+	@override String get watchOn => 'Titta pÃ¥';
+	@override String get watchTrailer => 'Titta pÃ¥ trailer';
+	@override String openOn({required Object site}) => 'Ã–ppna pÃ¥ ${site}';
+	@override String get trailerUnavailable => 'Det gick inte att Ã¶ppna trailern pÃ¥ den hÃ¤r enheten';
+	@override String get linkUnavailable => 'Det gick inte att Ã¶ppna lÃ¤nken pÃ¥ den hÃ¤r enheten';
+	@override String get crew => 'BesÃ¤ttning';
 	@override String get ratings => 'Betyg';
 	@override String get schedule => 'Schema';
 	@override String recommendedByUsers({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n,
-		one: 'Rekommenderad av ${n} användare',
-		other: 'Rekommenderad av ${n} användare',
+		one: 'Rekommenderad av ${n} anvÃ¤ndare',
+		other: 'Rekommenderad av ${n} anvÃ¤ndare',
 	);
 	@override String recommendedBy({required Object who}) => 'Rekommenderad av ${who}';
 	@override String favoritedBy({required Object who}) => 'Favoritmarkerad av ${who}';
-	@override String unairedEpisodes({required Object n}) => '${n} inte sända ännu';
+	@override String unairedEpisodes({required Object n}) => '${n} inte sÃ¤nda Ã¤nnu';
 	@override String recommendedByPercent({required Object percent}) => 'Rekommenderad av ${percent} av tittarna';
 	@override String get relatedTitles => 'Relaterade titlar';
 	@override String get background => 'Bakgrund';
@@ -3069,14 +3069,14 @@ class _Translations$liveTv$recordSettings$sv extends Translations$liveTv$recordS
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get startEarly => 'Börja tidigare (sekunder)';
+	@override String get startEarly => 'BÃ¶rja tidigare (sekunder)';
 	@override String get endLate => 'Sluta senare (sekunder)';
 	@override String get newOnly => 'Endast nya avsnitt';
-	@override String get anyChannel => 'Spela in på alla kanaler';
-	@override String get anyTime => 'Spela in när som helst';
-	@override String get skipInLibrary => 'Hoppa över avsnitt som redan finns i biblioteket';
-	@override String get keepUpTo => 'Avsnitt att behålla';
-	@override String get keepUpToHint => '0 behåller alla avsnitt';
+	@override String get anyChannel => 'Spela in pÃ¥ alla kanaler';
+	@override String get anyTime => 'Spela in nÃ¤r som helst';
+	@override String get skipInLibrary => 'Hoppa Ã¶ver avsnitt som redan finns i biblioteket';
+	@override String get keepUpTo => 'Avsnitt att behÃ¥lla';
+	@override String get keepUpToHint => '0 behÃ¥ller alla avsnitt';
 }
 
 // Path: music.discography
@@ -3098,31 +3098,31 @@ class _Translations$watchTogether$notices$sv extends Translations$watchTogether$
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String pressedPlay({required Object name}) => '${name} tryckte på spela';
+	@override String pressedPlay({required Object name}) => '${name} tryckte pÃ¥ spela';
 	@override String get playbackStarted => 'Uppspelningen startade';
 	@override String paused({required Object name}) => '${name} pausade';
 	@override String get playbackPaused => 'Uppspelningen pausades';
 	@override String jumpedTo({required Object name, required Object position}) => '${name} hoppade till ${position}';
 	@override String roomJumpedTo({required Object position}) => 'Hoppade till ${position}';
-	@override String changedSpeed({required Object name, required Object speed}) => '${name} ändrade hastigheten till ${speed}';
-	@override String speedChanged({required Object speed}) => 'Hastigheten ändrad till ${speed}';
+	@override String changedSpeed({required Object name, required Object speed}) => '${name} Ã¤ndrade hastigheten till ${speed}';
+	@override String speedChanged({required Object speed}) => 'Hastigheten Ã¤ndrad till ${speed}';
 	@override String startedMedia({required Object name, required Object title}) => '${name} startade ${title}';
 	@override String mediaStarted({required Object title}) => 'Spelar nu ${title}';
 	@override String stoppedMedia({required Object name}) => '${name} stoppade videon';
 	@override String get mediaStopped => 'Videon stoppades';
-	@override String waitingFor({required Object name}) => 'Väntar på ${name}...';
-	@override String get waitingForSomeone => 'Väntar på att någon ska komma ikapp...';
-	@override String get finished => 'Uppspelningen är slut';
-	@override String hostChangedTo({required Object name}) => '${name} är nu värden';
-	@override String get youAreNowHost => 'Du är nu värden';
+	@override String waitingFor({required Object name}) => 'VÃ¤ntar pÃ¥ ${name}...';
+	@override String get waitingForSomeone => 'VÃ¤ntar pÃ¥ att nÃ¥gon ska komma ikapp...';
+	@override String get finished => 'Uppspelningen Ã¤r slut';
+	@override String hostChangedTo({required Object name}) => '${name} Ã¤r nu vÃ¤rden';
+	@override String get youAreNowHost => 'Du Ã¤r nu vÃ¤rden';
 	@override String joined({required Object name}) => '${name} gick med';
-	@override String left({required Object name}) => '${name} lämnade';
-	@override String get controlRefused => 'Bara värden kan styra uppspelningen';
-	@override String get searchFailed => 'Vissa servrar kunde inte genomsökas efter rummets video';
-	@override String get playBlocked => 'Tryck på spela för att starta';
-	@override String get shareFailed => 'Kunde inte dela den här videon med rummet';
-	@override String get downloadNotShared => 'Nedladdningar delas inte med rummet medan deras server är offline';
-	@override String get openFailed => 'Kunde inte öppna rummets video';
+	@override String left({required Object name}) => '${name} lÃ¤mnade';
+	@override String get controlRefused => 'Bara vÃ¤rden kan styra uppspelningen';
+	@override String get searchFailed => 'Vissa servrar kunde inte genomsÃ¶kas efter rummets video';
+	@override String get playBlocked => 'Tryck pÃ¥ spela fÃ¶r att starta';
+	@override String get shareFailed => 'Kunde inte dela den hÃ¤r videon med rummet';
+	@override String get downloadNotShared => 'Nedladdningar delas inte med rummet medan deras server Ã¤r offline';
+	@override String get openFailed => 'Kunde inte Ã¶ppna rummets video';
 }
 
 // Path: watchTogether.ended
@@ -3132,11 +3132,11 @@ class _Translations$watchTogether$ended$sv extends Translations$watchTogether$en
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get ended => 'Värden avslutade rummet';
-	@override String get kicked => 'Du togs bort från rummet';
-	@override String get expired => 'Rummet har gått ut';
-	@override String get replaced => 'Du gick med i det här rummet på en annan enhet';
-	@override String get lost => 'Anslutningen till rummet bröts';
+	@override String get ended => 'VÃ¤rden avslutade rummet';
+	@override String get kicked => 'Du togs bort frÃ¥n rummet';
+	@override String get expired => 'Rummet har gÃ¥tt ut';
+	@override String get replaced => 'Du gick med i det hÃ¤r rummet pÃ¥ en annan enhet';
+	@override String get lost => 'Anslutningen till rummet brÃ¶ts';
 }
 
 // Path: watchTogether.errors
@@ -3146,20 +3146,20 @@ class _Translations$watchTogether$errors$sv extends Translations$watchTogether$e
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get invalidCode => 'Det är inte en rumskod. Koder består av 6 bokstäver och siffror, utan 0, 1, I, L eller O.';
+	@override String get invalidCode => 'Det Ã¤r inte en rumskod. Koder bestÃ¥r av 6 bokstÃ¤ver och siffror, utan 0, 1, I, L eller O.';
 	@override String get roomNotFound => 'Inget rum har den koden. Det kan ha avslutats.';
-	@override String get roomFull => 'Rummet är fullt.';
-	@override String get roomLocked => 'Värden har låst rummet.';
-	@override String get relayFull => 'Titta tillsammans är hårt belastat just nu. Försök igen senare.';
-	@override String get unreachable => 'Kunde inte nå reläservern för Titta tillsammans. Kontrollera anslutningen.';
-	@override String get rateLimited => 'För många försök. Vänta en stund och försök igen.';
-	@override String get clientBlocked => 'Den här versionen av Plezy kan inte använda reläservern. Uppdatera appen.';
-	@override String get forbidden => 'Bara värden kan göra det.';
-	@override String get notInRoom => 'Du är inte i något rum.';
-	@override String get alreadyInRoom => 'Du är redan i ett rum.';
-	@override String get resumeFailed => 'Kunde inte gå med i rummet igen.';
-	@override String get unsupported => 'Reläservern stöder inte detta.';
-	@override String get generic => 'Något gick fel. Försök igen.';
+	@override String get roomFull => 'Rummet Ã¤r fullt.';
+	@override String get roomLocked => 'VÃ¤rden har lÃ¥st rummet.';
+	@override String get relayFull => 'Titta tillsammans Ã¤r hÃ¥rt belastat just nu. FÃ¶rsÃ¶k igen senare.';
+	@override String get unreachable => 'Kunde inte nÃ¥ relÃ¤servern fÃ¶r Titta tillsammans. Kontrollera anslutningen.';
+	@override String get rateLimited => 'FÃ¶r mÃ¥nga fÃ¶rsÃ¶k. VÃ¤nta en stund och fÃ¶rsÃ¶k igen.';
+	@override String get clientBlocked => 'Den hÃ¤r versionen av Frenzy kan inte anvÃ¤nda relÃ¤servern. Uppdatera appen.';
+	@override String get forbidden => 'Bara vÃ¤rden kan gÃ¶ra det.';
+	@override String get notInRoom => 'Du Ã¤r inte i nÃ¥got rum.';
+	@override String get alreadyInRoom => 'Du Ã¤r redan i ett rum.';
+	@override String get resumeFailed => 'Kunde inte gÃ¥ med i rummet igen.';
+	@override String get unsupported => 'RelÃ¤servern stÃ¶der inte detta.';
+	@override String get generic => 'NÃ¥got gick fel. FÃ¶rsÃ¶k igen.';
 }
 
 // Path: downloads.backgroundWarning
@@ -3169,32 +3169,32 @@ class _Translations$downloads$backgroundWarning$sv extends Translations$download
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get bannerBlocked => 'Nedladdningar stoppas när du lämnar appen';
-	@override String get bannerDegraded => 'Bakgrundsnedladdningar kan begränsas';
+	@override String get bannerBlocked => 'Nedladdningar stoppas nÃ¤r du lÃ¤mnar appen';
+	@override String get bannerDegraded => 'Bakgrundsnedladdningar kan begrÃ¤nsas';
 	@override String get bannerAction => 'Detaljer';
-	@override String get sheetTitle => 'Bakgrundsnedladdningar är blockerade';
-	@override String get sheetTitleDegraded => 'Bakgrundsnedladdningar kan begränsas';
-	@override String get sheetIntro => 'Android hindrar Plezy från att ladda ned tillförlitligt i bakgrunden.';
-	@override String get sheetIntroDegraded => 'Din enhet begränsar när Plezy kan ladda ned i bakgrunden.';
-	@override String get reasonBackgroundRestricted => 'Plezys bakgrundsanvändning är begränsad. Ställ in batteri- eller bakgrundsanvändningen på "Obegränsad".';
-	@override String get reasonStandbyRestricted => 'Android har satt Plezy i ett begränsat vänteläge. Ställ in batterianvändningen på "Obegränsad".';
-	@override String get reasonDownloadChannelBlocked => 'Aviseringar om nedladdningar är avstängda, så förlopp och kontroller kanske inte är tillgängliga.';
-	@override String get reasonNotificationsDisabled => 'Aviseringar är avstängda. På Android 13 eller senare krävs de för långa bakgrundsnedladdningar.';
-	@override String get reasonDataSaver => 'Databesparing är aktiverad, vilket blockerar bakgrundsnedladdningar via mobildata. Nedladdningar bör fortfarande fungera via Wi-Fi.';
-	@override String get reasonOemUnknown => 'Nedladdningar stoppades upprepade gånger när Plezy kördes i bakgrunden. Kontrollera Plezys inställningar för batteri- eller bakgrundsanvändning.';
-	@override String get openSettings => 'Öppna inställningar';
-	@override String get stillNotWorking => 'Enhetsspecifik hjälp';
-	@override String get stillNotWorkingDescription => 'Se anvisningar för din enhet eller skicka en logg från Inställningar › Visa loggar om problemet kvarstår.';
-	@override String get dialogTitle => 'Nedladdningar kanske inte slutförs';
-	@override String get dialogDownloadAnyway => 'Ladda ned ändå';
-	@override String get dialogFixFirst => 'Åtgärda först';
+	@override String get sheetTitle => 'Bakgrundsnedladdningar Ã¤r blockerade';
+	@override String get sheetTitleDegraded => 'Bakgrundsnedladdningar kan begrÃ¤nsas';
+	@override String get sheetIntro => 'Android hindrar Frenzy frÃ¥n att ladda ned tillfÃ¶rlitligt i bakgrunden.';
+	@override String get sheetIntroDegraded => 'Din enhet begrÃ¤nsar nÃ¤r Frenzy kan ladda ned i bakgrunden.';
+	@override String get reasonBackgroundRestricted => 'Plezys bakgrundsanvÃ¤ndning Ã¤r begrÃ¤nsad. StÃ¤ll in batteri- eller bakgrundsanvÃ¤ndningen pÃ¥ "ObegrÃ¤nsad".';
+	@override String get reasonStandbyRestricted => 'Android har satt Frenzy i ett begrÃ¤nsat vÃ¤ntelÃ¤ge. StÃ¤ll in batterianvÃ¤ndningen pÃ¥ "ObegrÃ¤nsad".';
+	@override String get reasonDownloadChannelBlocked => 'Aviseringar om nedladdningar Ã¤r avstÃ¤ngda, sÃ¥ fÃ¶rlopp och kontroller kanske inte Ã¤r tillgÃ¤ngliga.';
+	@override String get reasonNotificationsDisabled => 'Aviseringar Ã¤r avstÃ¤ngda. PÃ¥ Android 13 eller senare krÃ¤vs de fÃ¶r lÃ¥nga bakgrundsnedladdningar.';
+	@override String get reasonDataSaver => 'Databesparing Ã¤r aktiverad, vilket blockerar bakgrundsnedladdningar via mobildata. Nedladdningar bÃ¶r fortfarande fungera via Wi-Fi.';
+	@override String get reasonOemUnknown => 'Nedladdningar stoppades upprepade gÃ¥nger nÃ¤r Frenzy kÃ¶rdes i bakgrunden. Kontrollera Plezys instÃ¤llningar fÃ¶r batteri- eller bakgrundsanvÃ¤ndning.';
+	@override String get openSettings => 'Ã–ppna instÃ¤llningar';
+	@override String get stillNotWorking => 'Enhetsspecifik hjÃ¤lp';
+	@override String get stillNotWorkingDescription => 'Se anvisningar fÃ¶r din enhet eller skicka en logg frÃ¥n InstÃ¤llningar â€º Visa loggar om problemet kvarstÃ¥r.';
+	@override String get dialogTitle => 'Nedladdningar kanske inte slutfÃ¶rs';
+	@override String get dialogDownloadAnyway => 'Ladda ned Ã¤ndÃ¥';
+	@override String get dialogFixFirst => 'Ã…tgÃ¤rda fÃ¶rst';
 	@override String get statusTile => 'Bakgrundsnedladdningar';
-	@override String get statusOk => 'Får köras i bakgrunden';
-	@override String get statusBlocked => 'Blockeras av systeminställningar';
-	@override String get statusDegraded => 'Begränsas av systeminställningar';
-	@override String get statusUnknown => 'Inte kontrollerat än';
-	@override String get settingsUnavailable => 'Det gick inte att öppna systeminställningarna på den här enheten';
-	@override String get linkUnavailable => 'Det gick inte att öppna dontkillmyapp.com på den här enheten';
+	@override String get statusOk => 'FÃ¥r kÃ¶ras i bakgrunden';
+	@override String get statusBlocked => 'Blockeras av systeminstÃ¤llningar';
+	@override String get statusDegraded => 'BegrÃ¤nsas av systeminstÃ¤llningar';
+	@override String get statusUnknown => 'Inte kontrollerat Ã¤n';
+	@override String get settingsUnavailable => 'Det gick inte att Ã¶ppna systeminstÃ¤llningarna pÃ¥ den hÃ¤r enheten';
+	@override String get linkUnavailable => 'Det gick inte att Ã¶ppna dontkillmyapp.com pÃ¥ den hÃ¤r enheten';
 }
 
 // Path: downloads.groupings
@@ -3215,14 +3215,14 @@ class _Translations$companionRemote$session$sv extends Translations$companionRem
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get startingServer => 'Startar fjärrserver...';
-	@override String get hostAddress => 'Värdadress';
+	@override String get startingServer => 'Startar fjÃ¤rrserver...';
+	@override String get hostAddress => 'VÃ¤rdadress';
 	@override String get connected => 'Ansluten';
-	@override String get serverRunning => 'Fjärrserver aktiv';
-	@override String get serverStopped => 'Fjärrserver stoppad';
-	@override String get serverRunningDescription => 'Mobila enheter i nätverket kan ansluta till appen';
-	@override String get serverStoppedDescription => 'Starta servern så att mobila enheter kan ansluta';
-	@override String get usePhoneToControl => 'Använd din mobila enhet för att styra appen';
+	@override String get serverRunning => 'FjÃ¤rrserver aktiv';
+	@override String get serverStopped => 'FjÃ¤rrserver stoppad';
+	@override String get serverRunningDescription => 'Mobila enheter i nÃ¤tverket kan ansluta till appen';
+	@override String get serverStoppedDescription => 'Starta servern sÃ¥ att mobila enheter kan ansluta';
+	@override String get usePhoneToControl => 'AnvÃ¤nd din mobila enhet fÃ¶r att styra appen';
 	@override String get startServer => 'Starta server';
 	@override String get stopServer => 'Stoppa server';
 	@override String get minimize => 'Minimera';
@@ -3236,20 +3236,20 @@ class _Translations$companionRemote$pairing$sv extends Translations$companionRem
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get discoveryDescription => 'Plezy-enheter med samma Plex-konto visas här';
+	@override String get discoveryDescription => 'Frenzy-enheter med samma Plex-konto visas hÃ¤r';
 	@override String get hostAddressHint => '192.168.1.100:48632';
 	@override String get connecting => 'Ansluter...';
-	@override String get searchingForDevices => 'Söker efter enheter...';
-	@override String get noDevicesFound => 'Inga enheter hittades i ditt nätverk';
-	@override String get noDevicesHint => 'Öppna Plezy på datorn och använd samma wifi';
-	@override String get availableDevices => 'Tillgängliga enheter';
+	@override String get searchingForDevices => 'SÃ¶ker efter enheter...';
+	@override String get noDevicesFound => 'Inga enheter hittades i ditt nÃ¤tverk';
+	@override String get noDevicesHint => 'Ã–ppna Frenzy pÃ¥ datorn och anvÃ¤nd samma wifi';
+	@override String get availableDevices => 'TillgÃ¤ngliga enheter';
 	@override String get manualConnection => 'Manuell anslutning';
-	@override String get cryptoInitFailed => 'Kunde inte starta säker anslutning. Logga in på Plex först.';
-	@override String get validationHostRequired => 'Ange värdadress';
-	@override String get validationHostFormat => 'Formatet måste vara IP:port (t.ex. 192.168.1.100:48632)';
-	@override String get connectionTimedOut => 'Anslutningen tog för lång tid. Använd samma nätverk på båda enheterna.';
-	@override String get sessionNotFound => 'Enheten hittades inte. Kontrollera att Plezy körs på värden.';
-	@override String get authFailed => 'Autentiseringen misslyckades. Båda enheterna måste använda samma Plex-konto.';
+	@override String get cryptoInitFailed => 'Kunde inte starta sÃ¤ker anslutning. Logga in pÃ¥ Plex fÃ¶rst.';
+	@override String get validationHostRequired => 'Ange vÃ¤rdadress';
+	@override String get validationHostFormat => 'Formatet mÃ¥ste vara IP:port (t.ex. 192.168.1.100:48632)';
+	@override String get connectionTimedOut => 'Anslutningen tog fÃ¶r lÃ¥ng tid. AnvÃ¤nd samma nÃ¤tverk pÃ¥ bÃ¥da enheterna.';
+	@override String get sessionNotFound => 'Enheten hittades inte. Kontrollera att Frenzy kÃ¶rs pÃ¥ vÃ¤rden.';
+	@override String get authFailed => 'Autentiseringen misslyckades. BÃ¥da enheterna mÃ¥ste anvÃ¤nda samma Plex-konto.';
 	@override String failedToConnect({required Object error}) => 'Kunde inte ansluta: ${error}';
 }
 
@@ -3260,33 +3260,33 @@ class _Translations$companionRemote$remote$sv extends Translations$companionRemo
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get disconnectConfirm => 'Vill du koppla från fjärrsessionen?';
-	@override String get reconnecting => 'Återansluter...';
-	@override String attemptOf({required Object current}) => 'Försök ${current} av 5';
-	@override String get retryNow => 'Försök nu';
-	@override String get tabRemote => 'Fjärrkontroll';
+	@override String get disconnectConfirm => 'Vill du koppla frÃ¥n fjÃ¤rrsessionen?';
+	@override String get reconnecting => 'Ã…teransluter...';
+	@override String attemptOf({required Object current}) => 'FÃ¶rsÃ¶k ${current} av 5';
+	@override String get retryNow => 'FÃ¶rsÃ¶k nu';
+	@override String get tabRemote => 'FjÃ¤rrkontroll';
 	@override String get tabPlay => 'Spela';
 	@override String get tabMore => 'Mer';
 	@override String get menu => 'Meny';
 	@override String get tabNavigation => 'Fliknavigering';
-	@override String get tabDiscover => 'Upptäck';
+	@override String get tabDiscover => 'UpptÃ¤ck';
 	@override String get tabLibraries => 'Bibliotek';
-	@override String get tabSearch => 'Sök';
+	@override String get tabSearch => 'SÃ¶k';
 	@override String get tabDownloads => 'Nedladdningar';
-	@override String get tabSettings => 'Inställningar';
-	@override String get previous => 'Föregående';
+	@override String get tabSettings => 'InstÃ¤llningar';
+	@override String get previous => 'FÃ¶regÃ¥ende';
 	@override String get playPause => 'Spela/Pausa';
-	@override String get next => 'Nästa';
-	@override String get seekBack => 'Spola bakåt';
+	@override String get next => 'NÃ¤sta';
+	@override String get seekBack => 'Spola bakÃ¥t';
 	@override String get stop => 'Stopp';
-	@override String get seekForward => 'Spola framåt';
+	@override String get seekForward => 'Spola framÃ¥t';
 	@override String get volume => 'Volym';
 	@override String get volumeDown => 'Ner';
 	@override String get volumeUp => 'Upp';
-	@override String get fullscreen => 'Helskärm';
+	@override String get fullscreen => 'HelskÃ¤rm';
 	@override String get subtitles => 'Undertexter';
 	@override String get audio => 'Ljud';
-	@override String get searchHint => 'Sök på datorn...';
+	@override String get searchHint => 'SÃ¶k pÃ¥ datorn...';
 }
 
 // Path: companionRemote.errors
@@ -3296,14 +3296,14 @@ class _Translations$companionRemote$errors$sv extends Translations$companionRemo
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get noNetworkInterface => 'Inget nätverksgränssnitt hittades';
+	@override String get noNetworkInterface => 'Inget nÃ¤tverksgrÃ¤nssnitt hittades';
 	@override String get authenticationFailed => 'Autentiseringen misslyckades';
-	@override String serverStartFailed({required Object error}) => 'Det gick inte att starta fjärrservern: ${error}';
-	@override String commandFailed({required Object error}) => 'Det gick inte att skicka fjärrkommandot: ${error}';
-	@override String get joinTimedOut => 'Det tog för lång tid att ansluta till sessionen';
-	@override String get failedToConnectAnyAddress => 'Det gick inte att ansluta till någon adress';
-	@override String connectionLostAfterAttempts({required Object attempts}) => 'Anslutningen bröts efter ${attempts} försök';
-	@override String get connectionLost => 'Anslutningen bröts';
+	@override String serverStartFailed({required Object error}) => 'Det gick inte att starta fjÃ¤rrservern: ${error}';
+	@override String commandFailed({required Object error}) => 'Det gick inte att skicka fjÃ¤rrkommandot: ${error}';
+	@override String get joinTimedOut => 'Det tog fÃ¶r lÃ¥ng tid att ansluta till sessionen';
+	@override String get failedToConnectAnyAddress => 'Det gick inte att ansluta till nÃ¥gon adress';
+	@override String connectionLostAfterAttempts({required Object attempts}) => 'Anslutningen brÃ¶ts efter ${attempts} fÃ¶rsÃ¶k';
+	@override String get connectionLost => 'Anslutningen brÃ¶ts';
 }
 
 // Path: services.names
@@ -3327,8 +3327,8 @@ class _Translations$services$simklReconnect$sv extends Translations$services$sim
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Återanslut Simkl';
-	@override String get subtitle => 'Simkl fasar ut inloggningsmetoden som den här anslutningen använder. Vid återanslutning öppnas simkl.com så att du kan godkänna Plezy — Plezy ser aldrig ditt lösenord. Din visningshistorik finns kvar på Simkl.';
+	@override String get title => 'Ã…teranslut Simkl';
+	@override String get subtitle => 'Simkl fasar ut inloggningsmetoden som den hÃ¤r anslutningen anvÃ¤nder. Vid Ã¥teranslutning Ã¶ppnas simkl.com sÃ¥ att du kan godkÃ¤nna Frenzy â€” Frenzy ser aldrig ditt lÃ¶senord. Din visningshistorik finns kvar pÃ¥ Simkl.';
 }
 
 // Path: services.deviceCode
@@ -3338,11 +3338,11 @@ class _Translations$services$deviceCode$sv extends Translations$services$deviceC
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String title({required Object service}) => 'Aktivera Plezy på ${service}';
-	@override String get instructions => 'Skanna QR-koden eller gå till adressen nedan och ange den här koden:';
-	@override String openToActivate({required Object service}) => 'Öppna ${service} för att aktivera';
+	@override String title({required Object service}) => 'Aktivera Frenzy pÃ¥ ${service}';
+	@override String get instructions => 'Skanna QR-koden eller gÃ¥ till adressen nedan och ange den hÃ¤r koden:';
+	@override String openToActivate({required Object service}) => 'Ã–ppna ${service} fÃ¶r att aktivera';
 	@override String get copyCode => 'Kopiera aktiveringskod';
-	@override String get waitingForAuthorization => 'Väntar på auktorisering…';
+	@override String get waitingForAuthorization => 'VÃ¤ntar pÃ¥ auktoriseringâ€¦';
 	@override String get codeCopied => 'Kod kopierad';
 }
 
@@ -3353,9 +3353,9 @@ class _Translations$services$oauthProxy$sv extends Translations$services$oauthPr
 	final TranslationsSv _root; // ignore: unused_field
 
 	// Translations
-	@override String title({required Object service}) => 'Logga in på ${service}';
-	@override String get body => 'Skanna den här QR-koden eller öppna URL:en på valfri enhet.';
-	@override String openToSignIn({required Object service}) => 'Öppna ${service} för att logga in';
+	@override String title({required Object service}) => 'Logga in pÃ¥ ${service}';
+	@override String get body => 'Skanna den hÃ¤r QR-koden eller Ã¶ppna URL:en pÃ¥ valfri enhet.';
+	@override String openToSignIn({required Object service}) => 'Ã–ppna ${service} fÃ¶r att logga in';
 }
 
 // Path: services.pendingAuth
@@ -3380,14 +3380,14 @@ class _Translations$services$libraryFilter$sv extends Translations$services$libr
 	@override String get subtitleAllSyncing => 'Synkroniserar alla bibliotek';
 	@override String get subtitleNoneSyncing => 'Ingenting synkroniseras';
 	@override String subtitleBlocked({required Object count}) => '${count} blockerade';
-	@override String subtitleAllowed({required Object count}) => '${count} tillåtna';
-	@override String get mode => 'Filterläge';
+	@override String subtitleAllowed({required Object count}) => '${count} tillÃ¥tna';
+	@override String get mode => 'FilterlÃ¤ge';
 	@override String get modeBlacklist => 'Blockeringslista';
-	@override String get modeWhitelist => 'Tillåtelselista';
+	@override String get modeWhitelist => 'TillÃ¥telselista';
 	@override String get modeHintBlacklist => 'Synkronisera alla bibliotek utom de som markeras nedan.';
 	@override String get modeHintWhitelist => 'Synkronisera endast de bibliotek som markeras nedan.';
 	@override String get libraries => 'Bibliotek';
-	@override String get noLibraries => 'Inga bibliotek tillgängliga';
+	@override String get noLibraries => 'Inga bibliotek tillgÃ¤ngliga';
 }
 
 /// The flat map containing all translations for locale <sv>.
@@ -3398,24 +3398,24 @@ class _Translations$services$libraryFilter$sv extends Translations$services$libr
 extension on TranslationsSv {
 	dynamic _flatMapFunction(String path) {
 		return switch (path) {
-			'app.title' => 'Plezy',
+			'app.title' => 'Frenzy',
 			'appIcon.title' => 'Appikon',
 			'appIcon.defaultIcon' => 'Standard',
 			'appIcon.current' => 'Aktuell ikon',
-			'appIcon.locked' => 'Ingår i Tema- och ikonpaketet',
-			'appIcon.lockedHint' => 'Alternativa ikoner ingår i Tema- och ikonpaketet.',
+			'appIcon.locked' => 'IngÃ¥r i Tema- och ikonpaketet',
+			'appIcon.lockedHint' => 'Alternativa ikoner ingÃ¥r i Tema- och ikonpaketet.',
 			'appIcon.changeFailed' => 'Kunde inte byta appikon',
-			'appIcon.launcherHint' => 'Den nya ikonen visas på hemskärmen när du lämnar Plezy.',
-			'appIcon.tvLauncherHint' => 'Den nya bannern visas när du lämnar Plezy. Android TV kan fortsätta visa den gamla tills TV:n startas om.',
+			'appIcon.launcherHint' => 'Den nya ikonen visas pÃ¥ hemskÃ¤rmen nÃ¤r du lÃ¤mnar Frenzy.',
+			'appIcon.tvLauncherHint' => 'Den nya bannern visas nÃ¤r du lÃ¤mnar Frenzy. Android TV kan fortsÃ¤tta visa den gamla tills TV:n startas om.',
 			'appIcon.names.midnight' => 'Midnatt',
-			'appIcon.names.ember' => 'Glöd',
+			'appIcon.names.ember' => 'GlÃ¶d',
 			'appIcon.names.paper' => 'Papper',
 			'appIcon.names.oled' => 'OLED',
 			'appIcon.names.line' => 'Linje',
 			'appIcon.names.ocean' => 'Hav',
 			'appIcon.names.ultraviolet' => 'Ultraviolett',
 			'appIcon.names.matcha' => 'Matcha',
-			'appIcon.names.sunset' => 'Solnedgång',
+			'appIcon.names.sunset' => 'SolnedgÃ¥ng',
 			'appIcon.names.gold' => 'Guld',
 			'appIcon.names.titanium' => 'Titan',
 			'appIcon.names.glass' => 'Glas',
@@ -3433,66 +3433,66 @@ extension on TranslationsSv {
 			'auth.signInWithPlex' => 'Logga in med Plex',
 			'auth.showQRCode' => 'Visa QR-kod',
 			'auth.authenticate' => 'Verifiera',
-			'auth.authenticationTimeout' => 'Autentiseringen tog för lång tid. Försök igen.',
-			'auth.scanQRToSignIn' => 'Skanna QR-koden för att logga in',
-			'auth.waitingForAuth' => 'Väntar på autentisering...\nLogga in från din webbläsare.',
-			'auth.useBrowser' => 'Använd webbläsare',
+			'auth.authenticationTimeout' => 'Autentiseringen tog fÃ¶r lÃ¥ng tid. FÃ¶rsÃ¶k igen.',
+			'auth.scanQRToSignIn' => 'Skanna QR-koden fÃ¶r att logga in',
+			'auth.waitingForAuth' => 'VÃ¤ntar pÃ¥ autentisering...\nLogga in frÃ¥n din webblÃ¤sare.',
+			'auth.useBrowser' => 'AnvÃ¤nd webblÃ¤sare',
 			'auth.or' => 'eller',
 			'auth.connectToMediaBrowser' => ({required Object product}) => 'Anslut till ${product}',
 			'auth.quickConnect' => 'Quick Connect',
-			'auth.useQuickConnect' => 'Använd Quick Connect',
-			'auth.quickConnectInstructions' => 'Öppna Quick Connect i Jellyfin och ange den här koden.',
-			'auth.quickConnectWaiting' => 'Väntar på godkännande…',
+			'auth.useQuickConnect' => 'AnvÃ¤nd Quick Connect',
+			'auth.quickConnectInstructions' => 'Ã–ppna Quick Connect i Jellyfin och ange den hÃ¤r koden.',
+			'auth.quickConnectWaiting' => 'VÃ¤ntar pÃ¥ godkÃ¤nnandeâ€¦',
 			'auth.quickConnectCancel' => 'Avbryt',
-			'auth.quickConnectExpired' => 'Quick Connect har gått ut. Försök igen.',
-			'auth.localDataRecoveryRequired' => 'Plezy kunde inte återställa lokala inloggningsuppgifter och väntande uppspelningsdata på ett säkert sätt. Logga in igen.',
+			'auth.quickConnectExpired' => 'Quick Connect har gÃ¥tt ut. FÃ¶rsÃ¶k igen.',
+			'auth.localDataRecoveryRequired' => 'Frenzy kunde inte Ã¥terstÃ¤lla lokala inloggningsuppgifter och vÃ¤ntande uppspelningsdata pÃ¥ ett sÃ¤kert sÃ¤tt. Logga in igen.',
 			'auth.pinCheckRejected' => 'Plex PIN-kontrollen avvisades',
 			'common.cancel' => 'Avbryt',
 			'common.save' => 'Spara',
-			'common.close' => 'Stäng',
+			'common.close' => 'StÃ¤ng',
 			'common.clear' => 'Rensa',
-			'common.reset' => 'Återställ',
+			'common.reset' => 'Ã…terstÃ¤ll',
 			'common.later' => 'Senare',
 			'common.submit' => 'Skicka',
-			'common.confirm' => 'Bekräfta',
-			'common.retry' => 'Försök igen',
+			'common.confirm' => 'BekrÃ¤fta',
+			'common.retry' => 'FÃ¶rsÃ¶k igen',
 			'common.logout' => 'Logga ut',
-			'common.unknown' => 'Okänd',
+			'common.unknown' => 'OkÃ¤nd',
 			'common.refresh' => 'Uppdatera',
 			'common.yes' => 'Ja',
 			'common.no' => 'Nej',
 			'common.delete' => 'Ta bort',
 			'common.edit' => 'Redigera',
 			'common.shuffle' => 'Blanda',
-			'common.addTo' => 'Lägg till i...',
+			'common.addTo' => 'LÃ¤gg till i...',
 			'common.createNew' => 'Skapa ny',
 			'common.connect' => 'Anslut',
-			'common.disconnect' => 'Koppla från',
+			'common.disconnect' => 'Koppla frÃ¥n',
 			'common.play' => 'Spela',
 			'common.pause' => 'Pausa',
-			'common.resume' => 'Återuppta',
+			'common.resume' => 'Ã…teruppta',
 			'common.error' => 'Fel',
-			'common.search' => 'Sök',
+			'common.search' => 'SÃ¶k',
 			'common.home' => 'Hem',
 			'common.back' => 'Tillbaka',
-			'common.settings' => 'Inställningar',
-			'common.mute' => 'Stäng av ljudet',
+			'common.settings' => 'InstÃ¤llningar',
+			'common.mute' => 'StÃ¤ng av ljudet',
 			'common.ok' => 'OK',
 			'common.off' => 'Av',
 			'common.options' => 'Alternativ',
-			'common.seasonNumber' => ({required Object number}) => 'Säsong ${number}',
+			'common.seasonNumber' => ({required Object number}) => 'SÃ¤song ${number}',
 			'common.episodeNumberTitle' => ({required Object number, required Object title}) => 'Avsnitt ${number} - ${title}',
 			'common.chapterNumber' => ({required Object number}) => 'Kapitel ${number}',
-			'common.reconnect' => 'Återanslut',
+			'common.reconnect' => 'Ã…teranslut',
 			'common.viewAll' => 'Visa alla',
-			'common.checkingNetwork' => 'Kontrollerar nätverk...',
+			'common.checkingNetwork' => 'Kontrollerar nÃ¤tverk...',
 			'common.loadingServers' => 'Laddar servrar...',
 			'common.connectingToServers' => 'Ansluter till servrar...',
-			'common.startingOfflineMode' => 'Startar offlineläge...',
+			'common.startingOfflineMode' => 'Startar offlinelÃ¤ge...',
 			'common.loading' => 'Laddar...',
-			'common.fullscreen' => 'Helskärm',
-			'common.exitFullscreen' => 'Avsluta helskärm',
-			'common.pressBackAgainToExit' => 'Tryck bakåt igen för att avsluta',
+			'common.fullscreen' => 'HelskÃ¤rm',
+			'common.exitFullscreen' => 'Avsluta helskÃ¤rm',
+			'common.pressBackAgainToExit' => 'Tryck bakÃ¥t igen fÃ¶r att avsluta',
 			'common.ratingSource.critic' => 'Kritiker',
 			'common.ratingSource.audience' => 'Publik',
 			'common.ratingSource.imdb' => 'IMDb',
@@ -3511,11 +3511,11 @@ extension on TranslationsSv {
 			'common.letterKeys' => 'ABC',
 			'common.mediaKind.movie' => 'Film',
 			'common.mediaKind.show' => 'Serie',
-			'common.mediaKind.season' => 'Säsong',
+			'common.mediaKind.season' => 'SÃ¤song',
 			'common.mediaKind.episode' => 'Avsnitt',
 			'common.mediaKind.artist' => 'Artist',
 			'common.mediaKind.album' => 'Album',
-			'common.mediaKind.track' => 'Låt',
+			'common.mediaKind.track' => 'LÃ¥t',
 			'common.mediaKind.collection' => 'Samling',
 			'common.mediaKind.playlist' => 'Spellista',
 			'common.mediaKind.clip' => 'Klipp',
@@ -3523,53 +3523,53 @@ extension on TranslationsSv {
 			'common.mediaKind.folder' => 'Mapp',
 			'screens.licenses' => 'Licenser',
 			'screens.switchProfile' => 'Byt profil',
-			'screens.subtitleStyling' => 'Utseende för undertexter',
+			'screens.subtitleStyling' => 'Utseende fÃ¶r undertexter',
 			'screens.mpvConfig' => 'mpv.conf',
 			'screens.logs' => 'Loggar',
-			'update.available' => 'Uppdatering tillgänglig',
-			'update.versionAvailable' => ({required Object version}) => 'Version ${version} är tillgänglig',
+			'update.available' => 'Uppdatering tillgÃ¤nglig',
+			'update.versionAvailable' => ({required Object version}) => 'Version ${version} Ã¤r tillgÃ¤nglig',
 			'update.currentVersion' => ({required Object version}) => 'Nuvarande: ${version}',
-			'update.skipVersion' => 'Hoppa över denna version',
+			'update.skipVersion' => 'Hoppa Ã¶ver denna version',
 			'update.viewRelease' => 'Visa versionsinformation',
 			'update.latestVersion' => 'Du har den senaste versionen',
-			'update.checkFailed' => 'Det gick inte att söka efter uppdateringar',
+			'update.checkFailed' => 'Det gick inte att sÃ¶ka efter uppdateringar',
 			'supporter.title' => 'Tema- och ikonpaket',
-			'supporter.intro' => 'Ett valfritt engångsköp med kosmetiska extrafunktioner:',
-			'supporter.presetThemes' => 'Förinställda teman',
-			'supporter.presetThemesDescription' => 'Glöd, Glaciär, Skog, Plommon och Papper',
+			'supporter.intro' => 'Ett valfritt engÃ¥ngskÃ¶p med kosmetiska extrafunktioner:',
+			'supporter.presetThemes' => 'FÃ¶rinstÃ¤llda teman',
+			'supporter.presetThemesDescription' => 'GlÃ¶d, GlaciÃ¤r, Skog, Plommon och Papper',
 			'supporter.customTheme' => 'Anpassat tema',
-			'supporter.customThemeDescription' => 'Välj alla färger själv',
+			'supporter.customThemeDescription' => 'VÃ¤lj alla fÃ¤rger sjÃ¤lv',
 			'supporter.appIcons' => 'Appikoner',
-			'supporter.appIconsDescription' => 'Välj en alternativ Plezy-ikon',
-			'supporter.buy' => ({required Object price}) => 'Köp för ${price}',
-			'supporter.loadingPrice' => 'Hämtar pris...',
-			'supporter.restore' => 'Återställ köp',
-			'supporter.pending' => 'Ditt köp väntar på betalning eller godkännande. Extrafunktionerna låses upp så snart butiken har slutfört det.',
-			'supporter.thankYouTitle' => 'Tack för ditt köp',
-			'supporter.thankYouBody' => 'Tema- och ikonpaketet är upplåst.',
-			'supporter.tileSubtitle' => 'Lås upp teman och appikoner med ett engångsköp',
-			'supporter.tileSubtitleThemesOnly' => 'Lås upp teman med ett engångsköp',
-			'supporter.tileUnlocked' => 'Upplåst — tack för ditt köp',
-			'supporter.errors.storeUnavailable' => 'Köp är inte tillgängliga. Kontrollera att du är inloggad i butiken och att köp är tillåtna på den här enheten.',
-			'supporter.errors.productNotFound' => 'Tema- och ikonpaketet är inte tillgängligt i din butik just nu.',
-			'supporter.errors.productQueryFailed' => 'Kunde inte hämta priset. Kontrollera anslutningen och försök igen.',
-			'supporter.errors.purchaseFailed' => 'Köpet gick inte igenom. Försök igen.',
-			'supporter.errors.restoreFailed' => 'Kunde inte nå butiken för att återställa ditt köp. Försök igen.',
-			'supporter.errors.nothingToRestore' => 'Inget köp av Tema- och ikonpaketet hittades för det här butikskontot.',
-			'settings.title' => 'Inställningar',
-			'settings.supportDeveloper' => 'Stöd Plezy',
-			'settings.supportDeveloperDescription' => 'Donera via Liberapay för att finansiera utvecklingen',
-			'settings.language' => 'Språk',
+			'supporter.appIconsDescription' => 'VÃ¤lj en alternativ Frenzy-ikon',
+			'supporter.buy' => ({required Object price}) => 'KÃ¶p fÃ¶r ${price}',
+			'supporter.loadingPrice' => 'HÃ¤mtar pris...',
+			'supporter.restore' => 'Ã…terstÃ¤ll kÃ¶p',
+			'supporter.pending' => 'Ditt kÃ¶p vÃ¤ntar pÃ¥ betalning eller godkÃ¤nnande. Extrafunktionerna lÃ¥ses upp sÃ¥ snart butiken har slutfÃ¶rt det.',
+			'supporter.thankYouTitle' => 'Tack fÃ¶r ditt kÃ¶p',
+			'supporter.thankYouBody' => 'Tema- och ikonpaketet Ã¤r upplÃ¥st.',
+			'supporter.tileSubtitle' => 'LÃ¥s upp teman och appikoner med ett engÃ¥ngskÃ¶p',
+			'supporter.tileSubtitleThemesOnly' => 'LÃ¥s upp teman med ett engÃ¥ngskÃ¶p',
+			'supporter.tileUnlocked' => 'UpplÃ¥st â€” tack fÃ¶r ditt kÃ¶p',
+			'supporter.errors.storeUnavailable' => 'KÃ¶p Ã¤r inte tillgÃ¤ngliga. Kontrollera att du Ã¤r inloggad i butiken och att kÃ¶p Ã¤r tillÃ¥tna pÃ¥ den hÃ¤r enheten.',
+			'supporter.errors.productNotFound' => 'Tema- och ikonpaketet Ã¤r inte tillgÃ¤ngligt i din butik just nu.',
+			'supporter.errors.productQueryFailed' => 'Kunde inte hÃ¤mta priset. Kontrollera anslutningen och fÃ¶rsÃ¶k igen.',
+			'supporter.errors.purchaseFailed' => 'KÃ¶pet gick inte igenom. FÃ¶rsÃ¶k igen.',
+			'supporter.errors.restoreFailed' => 'Kunde inte nÃ¥ butiken fÃ¶r att Ã¥terstÃ¤lla ditt kÃ¶p. FÃ¶rsÃ¶k igen.',
+			'supporter.errors.nothingToRestore' => 'Inget kÃ¶p av Tema- och ikonpaketet hittades fÃ¶r det hÃ¤r butikskontot.',
+			'settings.title' => 'InstÃ¤llningar',
+			'settings.supportDeveloper' => 'StÃ¶d Frenzy',
+			'settings.supportDeveloperDescription' => 'Donera via Liberapay fÃ¶r att finansiera utvecklingen',
+			'settings.language' => 'SprÃ¥k',
 			'settings.theme' => 'Tema',
 			'settings.appearance' => 'Utseende',
 			'settings.videoPlayback' => 'Videouppspelning',
 			'settings.videoPlaybackDescription' => 'Konfigurera uppspelningsbeteende',
 			'settings.advanced' => 'Avancerat',
-			'settings.episodePosterMode' => 'Stil för avsnittsaffisch',
+			'settings.episodePosterMode' => 'Stil fÃ¶r avsnittsaffisch',
 			'settings.seriesPoster' => 'Serieaffisch',
-			'settings.seasonPoster' => 'Säsongsaffisch',
+			'settings.seasonPoster' => 'SÃ¤songsaffisch',
 			'settings.episodeThumbnail' => 'Miniatyr',
-			'settings.showHeroSectionDescription' => 'Visa en karusell med utvalt innehåll på startsidan',
+			'settings.showHeroSectionDescription' => 'Visa en karusell med utvalt innehÃ¥ll pÃ¥ startsidan',
 			'settings.secondsLabel' => 'Sekunder',
 			'settings.minutesLabel' => 'Minuter',
 			'settings.secondsShort' => 's',
@@ -3577,10 +3577,10 @@ extension on TranslationsSv {
 			'settings.durationHint' => ({required Object min, required Object max}) => 'Ange tid (${min}-${max})',
 			'settings.systemTheme' => 'System',
 			'settings.lightTheme' => 'Ljust',
-			'settings.darkTheme' => 'Mörkt',
+			'settings.darkTheme' => 'MÃ¶rkt',
 			'settings.oledTheme' => 'OLED',
-			'settings.emberTheme' => 'Glöd',
-			'settings.glacierTheme' => 'Glaciär',
+			'settings.emberTheme' => 'GlÃ¶d',
+			'settings.glacierTheme' => 'GlaciÃ¤r',
 			'settings.forestTheme' => 'Skog',
 			'settings.plumTheme' => 'Plommon',
 			'settings.paperTheme' => 'Papper',
@@ -3588,406 +3588,406 @@ extension on TranslationsSv {
 			'settings.displayScale' => 'Skalning',
 			'settings.compact' => 'Kompakt',
 			'settings.comfortable' => 'Luftig',
-			'settings.gridSpacing' => 'Rutnätsavstånd',
-			'settings.gridSpacingTight' => 'Tätt',
+			'settings.gridSpacing' => 'RutnÃ¤tsavstÃ¥nd',
+			'settings.gridSpacingTight' => 'TÃ¤tt',
 			'settings.gridSpacingNormal' => 'Normal',
 			'settings.gridSpacingSpacious' => 'Rymligt',
-			'settings.tvCornerSpotlightBackdrop' => 'Bakgrundsbild för utvalt innehåll i hörnet',
-			'settings.tvCornerSpotlightBackdropDescription' => 'Visa bakgrundsbilden för utvalt innehåll i övre högra hörnet i stället för över hela skärmen',
-			'settings.viewMode' => 'Visningsläge',
-			'settings.gridView' => 'Rutnät',
+			'settings.tvCornerSpotlightBackdrop' => 'Bakgrundsbild fÃ¶r utvalt innehÃ¥ll i hÃ¶rnet',
+			'settings.tvCornerSpotlightBackdropDescription' => 'Visa bakgrundsbilden fÃ¶r utvalt innehÃ¥ll i Ã¶vre hÃ¶gra hÃ¶rnet i stÃ¤llet fÃ¶r Ã¶ver hela skÃ¤rmen',
+			'settings.viewMode' => 'VisningslÃ¤ge',
+			'settings.gridView' => 'RutnÃ¤t',
 			'settings.listView' => 'Lista',
-			'settings.showHeroSection' => 'Visa utvalt innehåll',
-			'settings.continueWatchingAction' => 'Åtgärd för Fortsätt titta',
+			'settings.showHeroSection' => 'Visa utvalt innehÃ¥ll',
+			'settings.continueWatchingAction' => 'Ã…tgÃ¤rd fÃ¶r FortsÃ¤tt titta',
 			'settings.continueWatchingPlay' => 'Spela',
-			'settings.continueWatchingDetails' => 'Öppna detaljer',
-			'settings.episodeAction' => 'Åtgärd för avsnitt',
+			'settings.continueWatchingDetails' => 'Ã–ppna detaljer',
+			'settings.episodeAction' => 'Ã…tgÃ¤rd fÃ¶r avsnitt',
 			'settings.episodePlay' => 'Spela',
-			'settings.episodeDetails' => 'Öppna detaljer',
-			'settings.useGlobalHubs' => 'Använd startsidans layout',
-			'settings.useGlobalHubsDescription' => 'Visa en gemensam layout på startsidan. Annars används bibliotekens rekommendationer.',
-			'settings.showServerNameOnHubs' => 'Visa servernamn i innehållssektioner',
-			'settings.showServerNameOnHubsDescription' => 'Visa alltid servernamnet i innehållssektionernas rubriker.',
+			'settings.episodeDetails' => 'Ã–ppna detaljer',
+			'settings.useGlobalHubs' => 'AnvÃ¤nd startsidans layout',
+			'settings.useGlobalHubsDescription' => 'Visa en gemensam layout pÃ¥ startsidan. Annars anvÃ¤nds bibliotekens rekommendationer.',
+			'settings.showServerNameOnHubs' => 'Visa servernamn i innehÃ¥llssektioner',
+			'settings.showServerNameOnHubsDescription' => 'Visa alltid servernamnet i innehÃ¥llssektionernas rubriker.',
 			'settings.groupLibrariesByServer' => 'Gruppera bibliotek efter server',
-			'settings.groupLibrariesByServerDescription' => 'Gruppera biblioteken i sidofältet under respektive medieserver.',
-			'settings.alwaysKeepSidebarOpen' => 'Håll alltid sidofältet öppet',
-			'settings.alwaysKeepSidebarOpenDescription' => 'Sidofältet förblir utfällt och innehållsytan anpassas efter det',
+			'settings.groupLibrariesByServerDescription' => 'Gruppera biblioteken i sidofÃ¤ltet under respektive medieserver.',
+			'settings.alwaysKeepSidebarOpen' => 'HÃ¥ll alltid sidofÃ¤ltet Ã¶ppet',
+			'settings.alwaysKeepSidebarOpenDescription' => 'SidofÃ¤ltet fÃ¶rblir utfÃ¤llt och innehÃ¥llsytan anpassas efter det',
 			'settings.showUnwatchedCount' => 'Visa antal osedda',
-			'settings.showUnwatchedCountDescription' => 'Visa antal osedda avsnitt för serier och säsonger',
+			'settings.showUnwatchedCountDescription' => 'Visa antal osedda avsnitt fÃ¶r serier och sÃ¤songer',
 			'settings.showWatchedIndicators' => 'Visa seddmarkeringar',
-			'settings.showWatchedIndicatorsDescription' => 'Visa en bock på sedda filmer, serier och avsnitt',
-			'settings.showEpisodeNumberOnCards' => 'Visa avsnittsnummer på kort',
-			'settings.showEpisodeNumberOnCardsDescription' => 'Visa säsongs- och avsnittsnummer på avsnittskort',
-			'settings.showSeasonPostersOnTabs' => 'Visa säsongsaffischer på flikar',
-			'settings.showSeasonPostersOnTabsDescription' => 'Visa affischen för varje säsong ovanför dess flik',
-			'settings.tvFullCardLayout' => 'Heltäckande TV-kort',
-			'settings.tvFullCardLayoutDescription' => 'Använd TV-kort med enbart bild och skådespelarnamn ovanpå',
+			'settings.showWatchedIndicatorsDescription' => 'Visa en bock pÃ¥ sedda filmer, serier och avsnitt',
+			'settings.showEpisodeNumberOnCards' => 'Visa avsnittsnummer pÃ¥ kort',
+			'settings.showEpisodeNumberOnCardsDescription' => 'Visa sÃ¤songs- och avsnittsnummer pÃ¥ avsnittskort',
+			'settings.showSeasonPostersOnTabs' => 'Visa sÃ¤songsaffischer pÃ¥ flikar',
+			'settings.showSeasonPostersOnTabsDescription' => 'Visa affischen fÃ¶r varje sÃ¤song ovanfÃ¶r dess flik',
+			'settings.tvFullCardLayout' => 'HeltÃ¤ckande TV-kort',
+			'settings.tvFullCardLayoutDescription' => 'AnvÃ¤nd TV-kort med enbart bild och skÃ¥despelarnamn ovanpÃ¥',
 			'settings.focusGlow' => 'Fokusmarkering',
 			'settings.focusGlowDescription' => 'Visa ett mjukt sken runt kortet som har fokus',
 			'settings.visualEffects' => 'Visuella effekter',
 			'settings.visualEffectsAuto' => 'Automatiskt',
-			'settings.visualEffectsAutoDescription' => 'Minska effekterna automatiskt på enheter med begränsad prestanda',
-			'settings.visualEffectsFull' => 'Fullständiga',
+			'settings.visualEffectsAutoDescription' => 'Minska effekterna automatiskt pÃ¥ enheter med begrÃ¤nsad prestanda',
+			'settings.visualEffectsFull' => 'FullstÃ¤ndiga',
 			'settings.visualEffectsReduced' => 'Minskade',
-			'settings.visualEffectsReducedDescription' => 'Färre animationer och grafik med lägre upplösning',
-			'settings.hideSpoilers' => 'Dölj spoilers för osedda avsnitt',
-			'settings.hideSpoilersDescription' => 'Gör miniatyrbilder och beskrivningar oskarpa för osedda avsnitt',
+			'settings.visualEffectsReducedDescription' => 'FÃ¤rre animationer och grafik med lÃ¤gre upplÃ¶sning',
+			'settings.hideSpoilers' => 'DÃ¶lj spoilers fÃ¶r osedda avsnitt',
+			'settings.hideSpoilersDescription' => 'GÃ¶r miniatyrbilder och beskrivningar oskarpa fÃ¶r osedda avsnitt',
 			'settings.playerBackend' => 'Uppspelningsmotor',
 			'settings.exoPlayer' => 'ExoPlayer',
 			'settings.mpv' => 'mpv',
-			'settings.hardwareDecoding' => 'Hårdvaruavkodning',
-			'settings.hardwareDecodingDescription' => 'Använd hårdvaruacceleration när tillgängligt',
+			'settings.hardwareDecoding' => 'HÃ¥rdvaruavkodning',
+			'settings.hardwareDecodingDescription' => 'AnvÃ¤nd hÃ¥rdvaruacceleration nÃ¤r tillgÃ¤ngligt',
 			'settings.playbackBuffer' => 'Uppspelningsbuffert',
 			'settings.playbackBufferAuto' => 'Auto (rekommenderas)',
 			'settings.playbackBufferLarge' => 'Stor',
 			'settings.playbackBufferExtraLarge' => 'Extra stor',
-			'settings.playbackBufferDescription' => 'Buffrar mer mot instabila anslutningar. Begränsas även av buffertstorleken.',
+			'settings.playbackBufferDescription' => 'Buffrar mer mot instabila anslutningar. BegrÃ¤nsas Ã¤ven av buffertstorleken.',
 			'settings.defaultQualityTitle' => 'Standardkvalitet',
-			'settings.cellularQualityTitle' => 'Standardkvalitet på mobildata',
+			'settings.cellularQualityTitle' => 'Standardkvalitet pÃ¥ mobildata',
 			'settings.cellularQualitySameAsDefault' => 'Samma som standardkvalitet',
 			'settings.directPlayCoveredQuality' => 'Spela mindre videor i originalkvalitet',
-			'settings.directPlayCoveredQualityDescription' => 'Direktspela videor som redan ligger inom kvalitetsgränsen i stället för att transkoda dem',
+			'settings.directPlayCoveredQualityDescription' => 'Direktspela videor som redan ligger inom kvalitetsgrÃ¤nsen i stÃ¤llet fÃ¶r att transkoda dem',
 			'settings.videoCodecs' => 'Videokodekar',
 			'settings.videoCodecsDescription' => 'Kodekar utan bock transkodas av servern',
 			'settings.videoCodecsAlwaysAccepted' => 'Accepteras alltid',
 			'settings.musicQualityTitle' => 'Musikkvalitet',
-			'settings.subtitleStyling' => 'Utseende för undertexter',
+			'settings.subtitleStyling' => 'Utseende fÃ¶r undertexter',
 			'settings.subtitleStylingDescription' => 'Anpassa undertexternas utseende',
 			'settings.smallSkipDuration' => 'Litet hoppsteg',
 			'settings.largeSkipDuration' => 'Stort hoppsteg',
-			'settings.rewindOnResume' => 'Spola tillbaka vid återupptagning',
+			'settings.rewindOnResume' => 'Spola tillbaka vid Ã¥terupptagning',
 			'settings.secondsUnit' => ({required Object seconds}) => '${seconds} sekunder',
-			'settings.defaultSleepTimer' => 'Förvald insomningstimer',
+			'settings.defaultSleepTimer' => 'FÃ¶rvald insomningstimer',
 			'settings.minutesUnit' => ({required Object minutes}) => '${minutes} minuter',
-			'settings.rememberTrackSelections' => 'Kom ihåg spårval per serie/film',
-			'settings.rememberTrackSelectionsDescription' => 'Kom ihåg ljud- och undertextval per titel',
-			'settings.rememberTrackSelectionsBackendRule' => 'Plex sparar varje val på servern per fil; Jellyfin aktiverar även kontots Kom ihåg val; Emby stöds inte',
-			'settings.followServerTrackSelections' => 'Använd serverns spårval per avsnitt',
-			'settings.followServerTrackSelectionsDescription' => 'Vid avsnittsbyte används ljudet och undertexterna som valts på servern i stället för att föra över det aktuella valet',
-			'settings.resumeMusicOnLaunch' => 'Kom ihåg musiksession',
-			'settings.resumeMusicOnLaunchDescription' => 'Öppna den senaste låten pausad där den slutade när appen startar',
-			'settings.showChapterMarkersOnTimeline' => 'Visa kapitelmarkörer på tidslinjen',
-			'settings.showChapterMarkersOnTimelineDescription' => 'Dela upp tidslinjen vid kapitelgränser',
+			'settings.rememberTrackSelections' => 'Kom ihÃ¥g spÃ¥rval per serie/film',
+			'settings.rememberTrackSelectionsDescription' => 'Kom ihÃ¥g ljud- och undertextval per titel',
+			'settings.rememberTrackSelectionsBackendRule' => 'Plex sparar varje val pÃ¥ servern per fil; Jellyfin aktiverar Ã¤ven kontots Kom ihÃ¥g val; Emby stÃ¶ds inte',
+			'settings.followServerTrackSelections' => 'AnvÃ¤nd serverns spÃ¥rval per avsnitt',
+			'settings.followServerTrackSelectionsDescription' => 'Vid avsnittsbyte anvÃ¤nds ljudet och undertexterna som valts pÃ¥ servern i stÃ¤llet fÃ¶r att fÃ¶ra Ã¶ver det aktuella valet',
+			'settings.resumeMusicOnLaunch' => 'Kom ihÃ¥g musiksession',
+			'settings.resumeMusicOnLaunchDescription' => 'Ã–ppna den senaste lÃ¥ten pausad dÃ¤r den slutade nÃ¤r appen startar',
+			'settings.showChapterMarkersOnTimeline' => 'Visa kapitelmarkÃ¶rer pÃ¥ tidslinjen',
+			'settings.showChapterMarkersOnTimelineDescription' => 'Dela upp tidslinjen vid kapitelgrÃ¤nser',
 			'settings.specialsOrdering' => 'Specialavsnitt i episodordning',
 			'settings.specialsOrderingDescription' => 'Var specialavsnitt spelas upp i seriens visningsordning',
-			'settings.specialsOrderingServer' => 'Följ serverordningen',
-			'settings.specialsOrderingAirDate' => 'Infoga efter sändningsdatum',
-			'settings.specialsOrderingLast' => 'Efter vanliga säsonger',
-			'settings.clickVideoTogglesPlayback' => 'Klicka på videon för att spela upp eller pausa',
-			'settings.clickVideoTogglesPlaybackDescription' => 'Klicka på videon för att spela upp eller pausa i stället för att visa kontrollerna.',
+			'settings.specialsOrderingServer' => 'FÃ¶lj serverordningen',
+			'settings.specialsOrderingAirDate' => 'Infoga efter sÃ¤ndningsdatum',
+			'settings.specialsOrderingLast' => 'Efter vanliga sÃ¤songer',
+			'settings.clickVideoTogglesPlayback' => 'Klicka pÃ¥ videon fÃ¶r att spela upp eller pausa',
+			'settings.clickVideoTogglesPlaybackDescription' => 'Klicka pÃ¥ videon fÃ¶r att spela upp eller pausa i stÃ¤llet fÃ¶r att visa kontrollerna.',
 			'settings.videoPlayerControls' => 'Videospelarens kontroller',
-			'settings.keyboardShortcuts' => 'Tangentbordsgenvägar',
-			'settings.keyboardShortcutsDescription' => 'Anpassa tangentbordsgenvägar',
+			'settings.keyboardShortcuts' => 'TangentbordsgenvÃ¤gar',
+			'settings.keyboardShortcutsDescription' => 'Anpassa tangentbordsgenvÃ¤gar',
 			'settings.videoPlayerNavigation' => 'Navigering i videospelaren',
-			'settings.videoPlayerNavigationDescription' => 'Använd piltangenter för att navigera videospelarens kontroller',
-			'settings.watchTogetherRelay' => 'Reläserver för Titta tillsammans',
-			'settings.watchTogetherRelayDescription' => 'Offentliga Open Watch Party-reläservrar om du inte anger en egen',
+			'settings.videoPlayerNavigationDescription' => 'AnvÃ¤nd piltangenter fÃ¶r att navigera videospelarens kontroller',
+			'settings.watchTogetherRelay' => 'RelÃ¤server fÃ¶r Titta tillsammans',
+			'settings.watchTogetherRelayDescription' => 'Offentliga Open Watch Party-relÃ¤servrar om du inte anger en egen',
 			'settings.watchTogetherRelayHint' => 'https://mitt-rela.exempel.se',
-			'settings.watchTogetherRelayInvalid' => 'Ange en giltig HTTP- eller HTTPS-bas-URL för reläservern.',
+			'settings.watchTogetherRelayInvalid' => 'Ange en giltig HTTP- eller HTTPS-bas-URL fÃ¶r relÃ¤servern.',
 			'settings.crashReporting' => 'Kraschrapportering',
-			'settings.crashReportingDescription' => 'Skicka kraschrapporter för att förbättra appen',
-			'settings.debugLogging' => 'Felsökningsloggning',
-			'settings.debugLoggingDescription' => 'Aktivera detaljerad loggning för felsökning',
+			'settings.crashReportingDescription' => 'Skicka kraschrapporter fÃ¶r att fÃ¶rbÃ¤ttra appen',
+			'settings.debugLogging' => 'FelsÃ¶kningsloggning',
+			'settings.debugLoggingDescription' => 'Aktivera detaljerad loggning fÃ¶r felsÃ¶kning',
 			'settings.viewLogs' => 'Visa loggar',
 			'settings.viewLogsDescription' => 'Visa appens loggar',
 			'settings.clearImageCache' => 'Rensa bildcache',
-			'settings.clearImageCacheDescription' => 'Rensa cachad grafik och miniatyrer. Bilder kan laddas långsammare tills de hämtas igen.',
+			'settings.clearImageCacheDescription' => 'Rensa cachad grafik och miniatyrer. Bilder kan laddas lÃ¥ngsammare tills de hÃ¤mtas igen.',
 			'settings.clearImageCacheSuccess' => 'Bildcachen har rensats',
-			'settings.resetSettings' => 'Återställ inställningarna',
-			'settings.resetSettingsDescription' => 'Återställ standardinställningarna. Det går inte att ångra.',
-			'settings.resetSettingsSuccess' => 'Inställningarna har återställts',
-			'settings.backup' => 'Säkerhetskopia',
-			'settings.exportSettings' => 'Exportera inställningar',
-			'settings.exportSettingsDescription' => 'Spara dina inställningar till en fil',
-			'settings.exportSettingsSuccess' => 'Inställningar exporterade',
-			'settings.importSettings' => 'Importera inställningar',
-			'settings.importSettingsDescription' => 'Återställ inställningar från en fil',
-			'settings.importSettingsConfirm' => 'Detta ersätter dina nuvarande inställningar. Fortsätta?',
-			'settings.importSettingsSuccess' => 'Inställningar importerade',
-			'settings.importSettingsInvalidFile' => 'Filen är inte en giltig export av Plezy-inställningar',
-			'settings.importSettingsNoUser' => 'Logga in innan du importerar inställningar',
-			'settings.shortcutsReset' => 'Genvägarna har återställts till standard',
-			'settings.resetShortcutsConfirm' => 'Detta ersätter dina anpassade genvägar med standardgenvägarna. Fortsätta?',
+			'settings.resetSettings' => 'Ã…terstÃ¤ll instÃ¤llningarna',
+			'settings.resetSettingsDescription' => 'Ã…terstÃ¤ll standardinstÃ¤llningarna. Det gÃ¥r inte att Ã¥ngra.',
+			'settings.resetSettingsSuccess' => 'InstÃ¤llningarna har Ã¥terstÃ¤llts',
+			'settings.backup' => 'SÃ¤kerhetskopia',
+			'settings.exportSettings' => 'Exportera instÃ¤llningar',
+			'settings.exportSettingsDescription' => 'Spara dina instÃ¤llningar till en fil',
+			'settings.exportSettingsSuccess' => 'InstÃ¤llningar exporterade',
+			'settings.importSettings' => 'Importera instÃ¤llningar',
+			'settings.importSettingsDescription' => 'Ã…terstÃ¤ll instÃ¤llningar frÃ¥n en fil',
+			'settings.importSettingsConfirm' => 'Detta ersÃ¤tter dina nuvarande instÃ¤llningar. FortsÃ¤tta?',
+			'settings.importSettingsSuccess' => 'InstÃ¤llningar importerade',
+			'settings.importSettingsInvalidFile' => 'Filen Ã¤r inte en giltig export av Frenzy-instÃ¤llningar',
+			'settings.importSettingsNoUser' => 'Logga in innan du importerar instÃ¤llningar',
+			'settings.shortcutsReset' => 'GenvÃ¤garna har Ã¥terstÃ¤llts till standard',
+			'settings.resetShortcutsConfirm' => 'Detta ersÃ¤tter dina anpassade genvÃ¤gar med standardgenvÃ¤garna. FortsÃ¤tta?',
 			'settings.about' => 'Om',
 			'settings.aboutDescription' => 'Appinformation och licenser',
 			'settings.updates' => 'Uppdateringar',
-			'settings.updateAvailable' => 'Uppdatering tillgänglig',
+			'settings.updateAvailable' => 'Uppdatering tillgÃ¤nglig',
 			'settings.checkForUpdates' => 'Kontrollera uppdateringar',
 			'settings.autoCheckUpdatesOnStartup' => 'Kontrollera uppdateringar automatiskt vid start',
-			'settings.autoCheckUpdatesOnStartupDescription' => 'Meddela när en uppdatering finns vid start',
+			'settings.autoCheckUpdatesOnStartupDescription' => 'Meddela nÃ¤r en uppdatering finns vid start',
 			'settings.validationErrorEnterNumber' => 'Ange ett giltigt tal',
-			'settings.validationErrorDuration' => ({required Object min, required Object max, required Object unit}) => 'Tiden måste vara mellan ${min} och ${max} ${unit}',
-			'settings.shortcutAlreadyAssigned' => ({required Object action}) => 'Genvägen används redan för ${action}',
-			'settings.shortcutUpdated' => ({required Object action}) => 'Genvägen för ${action} har uppdaterats',
-			'settings.saveFailed' => 'Det gick inte att spara ändringarna. Försök igen.',
-			'settings.autoPlayAndSkip' => 'Autouppspelning och hoppa över',
-			'settings.autoPlayNextEpisode' => 'Spela nästa avsnitt automatiskt',
-			'settings.autoPlayNextEpisodeDescription' => 'Starta nästa avsnitt automatiskt när det aktuella avsnittet slutar',
-			'settings.shuffleStartsFromBeginning' => 'Blanda från början',
-			'settings.shuffleStartsFromBeginningDescription' => 'Starta varje avsnitt från början vid blandad uppspelning i stället för att återuppta',
-			'settings.playNextCountdown' => 'Nedräkning för nästa avsnitt',
+			'settings.validationErrorDuration' => ({required Object min, required Object max, required Object unit}) => 'Tiden mÃ¥ste vara mellan ${min} och ${max} ${unit}',
+			'settings.shortcutAlreadyAssigned' => ({required Object action}) => 'GenvÃ¤gen anvÃ¤nds redan fÃ¶r ${action}',
+			'settings.shortcutUpdated' => ({required Object action}) => 'GenvÃ¤gen fÃ¶r ${action} har uppdaterats',
+			'settings.saveFailed' => 'Det gick inte att spara Ã¤ndringarna. FÃ¶rsÃ¶k igen.',
+			'settings.autoPlayAndSkip' => 'Autouppspelning och hoppa Ã¶ver',
+			'settings.autoPlayNextEpisode' => 'Spela nÃ¤sta avsnitt automatiskt',
+			'settings.autoPlayNextEpisodeDescription' => 'Starta nÃ¤sta avsnitt automatiskt nÃ¤r det aktuella avsnittet slutar',
+			'settings.shuffleStartsFromBeginning' => 'Blanda frÃ¥n bÃ¶rjan',
+			'settings.shuffleStartsFromBeginningDescription' => 'Starta varje avsnitt frÃ¥n bÃ¶rjan vid blandad uppspelning i stÃ¤llet fÃ¶r att Ã¥teruppta',
+			'settings.playNextCountdown' => 'NedrÃ¤kning fÃ¶r nÃ¤sta avsnitt',
 			'settings.playNextCountdownImmediate' => 'Spela direkt',
-			'settings.skipIntroMode' => 'Hoppa över intro',
-			'settings.skipIntroModeOffDescription' => 'Spela intron som vanligt utan knapp för att hoppa över',
-			'settings.skipIntroModeButtonDescription' => 'Visa en knapp för att hoppa över när ett intro börjar',
-			'settings.skipIntroModeAutoDescription' => 'Hoppa över intron automatiskt efter fördröjningen nedan',
-			'settings.skipCreditsMode' => 'Hoppa över eftertexter',
-			'settings.skipCreditsModeOffDescription' => 'Spela eftertexterna som vanligt utan knapp för att hoppa över',
-			'settings.skipCreditsModeButtonDescription' => 'Visa en knapp för att hoppa över när eftertexterna börjar',
-			'settings.skipCreditsModeAutoDescription' => 'Hoppa över eftertexterna automatiskt och spela nästa avsnitt',
+			'settings.skipIntroMode' => 'Hoppa Ã¶ver intro',
+			'settings.skipIntroModeOffDescription' => 'Spela intron som vanligt utan knapp fÃ¶r att hoppa Ã¶ver',
+			'settings.skipIntroModeButtonDescription' => 'Visa en knapp fÃ¶r att hoppa Ã¶ver nÃ¤r ett intro bÃ¶rjar',
+			'settings.skipIntroModeAutoDescription' => 'Hoppa Ã¶ver intron automatiskt efter fÃ¶rdrÃ¶jningen nedan',
+			'settings.skipCreditsMode' => 'Hoppa Ã¶ver eftertexter',
+			'settings.skipCreditsModeOffDescription' => 'Spela eftertexterna som vanligt utan knapp fÃ¶r att hoppa Ã¶ver',
+			'settings.skipCreditsModeButtonDescription' => 'Visa en knapp fÃ¶r att hoppa Ã¶ver nÃ¤r eftertexterna bÃ¶rjar',
+			'settings.skipCreditsModeAutoDescription' => 'Hoppa Ã¶ver eftertexterna automatiskt och spela nÃ¤sta avsnitt',
 			'settings.skipMarkerModeOff' => 'Av',
 			'settings.skipMarkerModeButton' => 'Visa knapp',
 			'settings.skipMarkerModeAuto' => 'Automatiskt',
-			'settings.forceSkipMarkerFallback' => 'Tvinga reservmarkörer',
-			'settings.forceSkipMarkerFallbackDescription' => 'Använd mönster i kapiteltitlar även när Plex har markörer',
-			'settings.autoSkipDelay' => 'Fördröjning före automatiskt hopp',
-			'settings.autoSkipDelayDescription' => ({required Object seconds}) => 'Vänta ${seconds} sekunder innan innehållet hoppas över automatiskt',
-			'settings.introPattern' => 'Intromarkörsmönster',
-			'settings.introPatternDescription' => 'Reguljärt uttryck för att matcha intromarkörer i kapiteltitlar',
-			'settings.creditsPattern' => 'Eftertextmarkörsmönster',
-			'settings.creditsPatternDescription' => 'Reguljärt uttryck för att matcha eftertextmarkörer i kapiteltitlar',
-			'settings.invalidRegex' => 'Ogiltigt reguljärt uttryck',
-			'settings.regex' => 'Reguljärt uttryck',
+			'settings.forceSkipMarkerFallback' => 'Tvinga reservmarkÃ¶rer',
+			'settings.forceSkipMarkerFallbackDescription' => 'AnvÃ¤nd mÃ¶nster i kapiteltitlar Ã¤ven nÃ¤r Plex har markÃ¶rer',
+			'settings.autoSkipDelay' => 'FÃ¶rdrÃ¶jning fÃ¶re automatiskt hopp',
+			'settings.autoSkipDelayDescription' => ({required Object seconds}) => 'VÃ¤nta ${seconds} sekunder innan innehÃ¥llet hoppas Ã¶ver automatiskt',
+			'settings.introPattern' => 'IntromarkÃ¶rsmÃ¶nster',
+			'settings.introPatternDescription' => 'ReguljÃ¤rt uttryck fÃ¶r att matcha intromarkÃ¶rer i kapiteltitlar',
+			'settings.creditsPattern' => 'EftertextmarkÃ¶rsmÃ¶nster',
+			'settings.creditsPatternDescription' => 'ReguljÃ¤rt uttryck fÃ¶r att matcha eftertextmarkÃ¶rer i kapiteltitlar',
+			'settings.invalidRegex' => 'Ogiltigt reguljÃ¤rt uttryck',
+			'settings.regex' => 'ReguljÃ¤rt uttryck',
 			'settings.downloads' => 'Nedladdningar',
-			'settings.downloadLocationDescription' => 'Välj var nedladdat innehåll ska lagras',
+			'settings.downloadLocationDescription' => 'VÃ¤lj var nedladdat innehÃ¥ll ska lagras',
 			'settings.downloadLocationDefault' => 'Standard (appens lagring)',
 			'settings.downloadLocationCustom' => 'Anpassad plats',
-			'settings.selectFolder' => 'Välj mapp',
-			'settings.resetToDefault' => 'Återställ standard',
+			'settings.selectFolder' => 'VÃ¤lj mapp',
+			'settings.resetToDefault' => 'Ã…terstÃ¤ll standard',
 			'settings.currentPath' => ({required Object path}) => 'Aktuell: ${path}',
-			'settings.downloadLocationChanged' => 'Nedladdningsplats ändrad',
-			'settings.downloadLocationReset' => 'Nedladdningsplats återställd till standard',
-			'settings.downloadLocationInvalid' => 'Vald mapp är inte skrivbar',
-			'settings.downloadLocationPickerUnavailable' => 'Mappval är inte tillgängligt på den här enheten',
+			'settings.downloadLocationChanged' => 'Nedladdningsplats Ã¤ndrad',
+			'settings.downloadLocationReset' => 'Nedladdningsplats Ã¥terstÃ¤lld till standard',
+			'settings.downloadLocationInvalid' => 'Vald mapp Ã¤r inte skrivbar',
+			'settings.downloadLocationPickerUnavailable' => 'Mappval Ã¤r inte tillgÃ¤ngligt pÃ¥ den hÃ¤r enheten',
 			'settings.downloadOnWifiOnly' => 'Ladda endast ned via wifi',
-			'settings.downloadOnWifiOnlyDescription' => 'Förhindra nedladdningar via mobildata',
+			'settings.downloadOnWifiOnlyDescription' => 'FÃ¶rhindra nedladdningar via mobildata',
 			'settings.autoRemoveWatchedDownloads' => 'Ta automatiskt bort sedda nedladdningar',
 			'settings.autoRemoveWatchedDownloadsDescription' => 'Ta automatiskt bort sedda nedladdningar',
-			'settings.cellularDownloadBlocked' => 'Nedladdningar blockeras via mobilnätet. Använd wifi eller ändra inställningen.',
+			'settings.cellularDownloadBlocked' => 'Nedladdningar blockeras via mobilnÃ¤tet. AnvÃ¤nd wifi eller Ã¤ndra instÃ¤llningen.',
 			'settings.maxVolume' => 'Maxvolym',
-			'settings.maxVolumeDescription' => 'Tillåt att volymen höjs över 100 % för innehåll med låg ljudnivå',
+			'settings.maxVolumeDescription' => 'TillÃ¥t att volymen hÃ¶js Ã¶ver 100 % fÃ¶r innehÃ¥ll med lÃ¥g ljudnivÃ¥',
 			'settings.maxVolumePercent' => ({required Object percent}) => '${percent} %',
 			'settings.discordRichPresence' => 'Discord Rich Presence',
-			'settings.discordRichPresenceDescription' => 'Visa vad du tittar på i Discord',
-			'settings.services' => 'Tjänster',
+			'settings.discordRichPresenceDescription' => 'Visa vad du tittar pÃ¥ i Discord',
+			'settings.services' => 'TjÃ¤nster',
 			'settings.servicesDescription' => 'Anslut Trakt, MyAnimeList, Seerr med mera',
-			'settings.manageLibrariesDescription' => 'Ordna om och dölj bibliotek',
-			'settings.companionRemoteServer' => 'Server för fjärrkontroll',
-			'settings.companionRemoteServerDescription' => 'Tillåt att mobila enheter i nätverket styr appen',
-			'settings.companionRemoteServerStartFailed' => 'Kunde inte starta servern för fjärrkontroll',
-			'settings.companionRemoteServerStopFailed' => 'Kunde inte stoppa servern för fjärrkontroll',
+			'settings.manageLibrariesDescription' => 'Ordna om och dÃ¶lj bibliotek',
+			'settings.companionRemoteServer' => 'Server fÃ¶r fjÃ¤rrkontroll',
+			'settings.companionRemoteServerDescription' => 'TillÃ¥t att mobila enheter i nÃ¤tverket styr appen',
+			'settings.companionRemoteServerStartFailed' => 'Kunde inte starta servern fÃ¶r fjÃ¤rrkontroll',
+			'settings.companionRemoteServerStopFailed' => 'Kunde inte stoppa servern fÃ¶r fjÃ¤rrkontroll',
 			'settings.autoPip' => 'Automatisk bild-i-bild',
-			'settings.autoPipDescription' => 'Aktivera bild-i-bild om du lämnar appen under uppspelning',
-			'settings.matchContentFrameRate' => 'Matcha innehållets bildfrekvens',
-			'settings.matchContentFrameRateDescription' => 'Matcha skärmens uppdateringsfrekvens med videoinnehållet',
-			'settings.matchContentResolution' => 'Anpassa till innehållets upplösning',
-			'settings.matchContentResolutionDescription' => 'Växlar skärmen till videons ursprungliga upplösning så att din TV sköter uppskalningen. Menyer och undertexter skalas också upp under uppspelning',
+			'settings.autoPipDescription' => 'Aktivera bild-i-bild om du lÃ¤mnar appen under uppspelning',
+			'settings.matchContentFrameRate' => 'Matcha innehÃ¥llets bildfrekvens',
+			'settings.matchContentFrameRateDescription' => 'Matcha skÃ¤rmens uppdateringsfrekvens med videoinnehÃ¥llet',
+			'settings.matchContentResolution' => 'Anpassa till innehÃ¥llets upplÃ¶sning',
+			'settings.matchContentResolutionDescription' => 'VÃ¤xlar skÃ¤rmen till videons ursprungliga upplÃ¶sning sÃ¥ att din TV skÃ¶ter uppskalningen. Menyer och undertexter skalas ocksÃ¥ upp under uppspelning',
 			'settings.matchRefreshRate' => 'Matcha uppdateringsfrekvens',
-			'settings.matchRefreshRateDescription' => 'Matcha skärmens uppdateringsfrekvens i helskärm',
-			'settings.matchDynamicRange' => 'Matcha dynamiskt omfång',
-			'settings.matchDynamicRangeDescription' => 'Slå på HDR för HDR-innehåll och sedan tillbaka till SDR',
-			'settings.displaySwitchDelay' => 'Fördröjning vid skärmbyte',
+			'settings.matchRefreshRateDescription' => 'Matcha skÃ¤rmens uppdateringsfrekvens i helskÃ¤rm',
+			'settings.matchDynamicRange' => 'Matcha dynamiskt omfÃ¥ng',
+			'settings.matchDynamicRangeDescription' => 'SlÃ¥ pÃ¥ HDR fÃ¶r HDR-innehÃ¥ll och sedan tillbaka till SDR',
+			'settings.displaySwitchDelay' => 'FÃ¶rdrÃ¶jning vid skÃ¤rmbyte',
 			'settings.tunneledPlayback' => 'Tunneluppspelning',
-			'settings.tunneledPlaybackDescription' => 'Använd videotunnling. Inaktivera om HDR-uppspelning visar svart video eller rörelser hackar.',
-			'settings.audioPassthrough' => 'Ljudgenomströmning',
-			'settings.audioPassthroughDescription' => 'Skicka Dolby-/DTS-ljud till receivern eller TV:n utan omkodning så att surroundljudet bevaras. Stäng av om inget ljud hörs.',
-			'settings.audioPassthroughDescriptionApple' => 'Använd Apples inbyggda Dolby-avkodare för Dolby Digital Plus, inklusive Atmos. DTS och TrueHD spelas fortfarande upp som flerkanaligt PCM-ljud. Stäng av om inget ljud hörs.',
-			'settings.audioPassthroughDescriptionAppleSpatial' => 'Använd Apples inbyggda Dolby-avkodare för Dolby Digital Plus, inklusive Atmos. På iOS, iPadOS och tvOS 26 eller senare spelas TrueHD Atmos och DTS:X upp som rumsligt ljud. Övriga DTS- och TrueHD-spår spelas upp som flerkanaligt PCM-ljud. Stäng av om inget ljud hörs.',
-			'settings.audioPassthroughOverriddenByNormalization' => 'Av medan ljudstyrkenormalisering är på',
+			'settings.tunneledPlaybackDescription' => 'AnvÃ¤nd videotunnling. Inaktivera om HDR-uppspelning visar svart video eller rÃ¶relser hackar.',
+			'settings.audioPassthrough' => 'LjudgenomstrÃ¶mning',
+			'settings.audioPassthroughDescription' => 'Skicka Dolby-/DTS-ljud till receivern eller TV:n utan omkodning sÃ¥ att surroundljudet bevaras. StÃ¤ng av om inget ljud hÃ¶rs.',
+			'settings.audioPassthroughDescriptionApple' => 'AnvÃ¤nd Apples inbyggda Dolby-avkodare fÃ¶r Dolby Digital Plus, inklusive Atmos. DTS och TrueHD spelas fortfarande upp som flerkanaligt PCM-ljud. StÃ¤ng av om inget ljud hÃ¶rs.',
+			'settings.audioPassthroughDescriptionAppleSpatial' => 'AnvÃ¤nd Apples inbyggda Dolby-avkodare fÃ¶r Dolby Digital Plus, inklusive Atmos. PÃ¥ iOS, iPadOS och tvOS 26 eller senare spelas TrueHD Atmos och DTS:X upp som rumsligt ljud. Ã–vriga DTS- och TrueHD-spÃ¥r spelas upp som flerkanaligt PCM-ljud. StÃ¤ng av om inget ljud hÃ¶rs.',
+			'settings.audioPassthroughOverriddenByNormalization' => 'Av medan ljudstyrkenormalisering Ã¤r pÃ¥',
 			'settings.audioChannelLimit' => 'Ljudkanaler',
-			'settings.audioChannelLimitDescription' => 'Mixa ned avkodat ljud för högtalare, hörlurar eller HDMI-uppsättningar som inte kan spela upp alla kanaler',
+			'settings.audioChannelLimitDescription' => 'Mixa ned avkodat ljud fÃ¶r hÃ¶gtalare, hÃ¶rlurar eller HDMI-uppsÃ¤ttningar som inte kan spela upp alla kanaler',
 			'settings.audioChannelLimitOriginal' => 'Original',
-			'settings.audioChannelLimitOriginalDescription' => 'Spela upp alla kanaler i spåret',
+			'settings.audioChannelLimitOriginalDescription' => 'Spela upp alla kanaler i spÃ¥ret',
 			'settings.audioChannelLimitSurround51' => 'Upp till 5.1',
-			'settings.audioChannelLimitSurround51Description' => 'Mixa ned 7.1 till 5.1 för TV-apparater och receivrar som bara tar emot 5.1 PCM. Genomströmning påverkas inte.',
+			'settings.audioChannelLimitSurround51Description' => 'Mixa ned 7.1 till 5.1 fÃ¶r TV-apparater och receivrar som bara tar emot 5.1 PCM. GenomstrÃ¶mning pÃ¥verkas inte.',
 			'settings.audioChannelLimitStereo' => 'Stereo',
-			'settings.audioChannelLimitStereoDescription' => 'Mixa ned till två kanaler för stereohögtalare eller hörlurar. Stänger av genomströmning.',
-			'settings.downmixCenterBoost' => 'Förstärkning av centerkanal',
+			'settings.audioChannelLimitStereoDescription' => 'Mixa ned till tvÃ¥ kanaler fÃ¶r stereohÃ¶gtalare eller hÃ¶rlurar. StÃ¤nger av genomstrÃ¶mning.',
+			'settings.downmixCenterBoost' => 'FÃ¶rstÃ¤rkning av centerkanal',
 			'settings.downmixCenterBoostValue' => ({required Object db}) => '${db} dB',
-			'settings.downmixCenterBoostLabel' => 'Förstärkning (dB)',
+			'settings.downmixCenterBoostLabel' => 'FÃ¶rstÃ¤rkning (dB)',
 			'settings.downmixCenterBoostShort' => 'dB',
 			'settings.audioDownmixNormalize' => 'Normalisera ljudstyrka vid nedmixning',
-			'settings.audioDownmixNormalizeDescription' => 'Sänk ljudnivån för att förhindra klippning. Stäng av för att behålla originalvolymen (starka ljud kan då bli förvrängda).',
+			'settings.audioDownmixNormalizeDescription' => 'SÃ¤nk ljudnivÃ¥n fÃ¶r att fÃ¶rhindra klippning. StÃ¤ng av fÃ¶r att behÃ¥lla originalvolymen (starka ljud kan dÃ¥ bli fÃ¶rvrÃ¤ngda).',
 			'settings.dvConversionMode' => 'Dolby Vision-konvertering',
-			'settings.dvConversionModeDescription' => 'Välj hur Dolby Vision Profile 7-filer hanteras.',
+			'settings.dvConversionModeDescription' => 'VÃ¤lj hur Dolby Vision Profile 7-filer hanteras.',
 			'settings.dvConversionAuto' => 'Auto',
 			'settings.dvConversionNative' => 'Inbyggt / inaktiverat',
-			'settings.dvConversionDv81' => 'P7 → P8.1',
-			'settings.dvConversionHevcStrip' => 'P7 → HEVC',
-			'settings.dvConversionAutoDescription' => 'Identifiera enhetens funktioner och använd det normala reservbeteendet',
-			'settings.dvConversionNativeDescription' => 'Tvinga inbyggd DV7 och förhindra nya försök med DV-konvertering',
+			'settings.dvConversionDv81' => 'P7 â†’ P8.1',
+			'settings.dvConversionHevcStrip' => 'P7 â†’ HEVC',
+			'settings.dvConversionAutoDescription' => 'Identifiera enhetens funktioner och anvÃ¤nd det normala reservbeteendet',
+			'settings.dvConversionNativeDescription' => 'Tvinga inbyggd DV7 och fÃ¶rhindra nya fÃ¶rsÃ¶k med DV-konvertering',
 			'settings.dvConversionDv81Description' => 'Tvinga direkt RPU-konvertering till Dolby Vision-profil 8.1',
-			'settings.dvConversionHevcStripDescription' => 'Ta bort Dolby Visions RPU-/EL-lager och använd vanlig HEVC',
+			'settings.dvConversionHevcStripDescription' => 'Ta bort Dolby Visions RPU-/EL-lager och anvÃ¤nd vanlig HEVC',
 			'settings.disableDolbyVision' => 'Inaktivera Dolby Vision',
-			'settings.disableDolbyVisionDescription' => 'Spela upp filens HDR10- eller HLG-lager i stället för Dolby Vision när det finns',
+			'settings.disableDolbyVisionDescription' => 'Spela upp filens HDR10- eller HLG-lager i stÃ¤llet fÃ¶r Dolby Vision nÃ¤r det finns',
 			'settings.hdrSdrConversion' => 'HDR till SDR-konvertering',
-			'settings.hdrSdrConversionDescription' => 'Välj vad som konverterar HDR-video när skärmen inte kan visa HDR.',
+			'settings.hdrSdrConversionDescription' => 'VÃ¤lj vad som konverterar HDR-video nÃ¤r skÃ¤rmen inte kan visa HDR.',
 			'settings.hdrSdrConversionAuto' => 'Auto',
-			'settings.hdrSdrConversionAutoDescription' => 'Enhet på Android 9 och senare, spelare på äldre versioner',
+			'settings.hdrSdrConversionAutoDescription' => 'Enhet pÃ¥ Android 9 och senare, spelare pÃ¥ Ã¤ldre versioner',
 			'settings.hdrSdrConversionDevice' => 'Enhet',
-			'settings.hdrSdrConversionDeviceDescription' => 'Enhetens videohårdvara konverterar. Snabbast, men färgerna beror på enheten',
+			'settings.hdrSdrConversionDeviceDescription' => 'Enhetens videohÃ¥rdvara konverterar. Snabbast, men fÃ¤rgerna beror pÃ¥ enheten',
 			'settings.hdrSdrConversionPlayer' => 'Spelare',
-			'settings.hdrSdrConversionPlayerDescription' => 'Spelaren konverterar. Jämna färger, men 4K kan hacka på enklare tv-boxar',
+			'settings.hdrSdrConversionPlayerDescription' => 'Spelaren konverterar. JÃ¤mna fÃ¤rger, men 4K kan hacka pÃ¥ enklare tv-boxar',
 			'settings.deinterlace' => 'Deinterlacing',
-			'settings.deinterlaceDescription' => 'Ta bort kamningsartefakter från interlaced video (endast mpv)',
+			'settings.deinterlaceDescription' => 'Ta bort kamningsartefakter frÃ¥n interlaced video (endast mpv)',
 			'settings.deinterlaceOff' => 'Av',
 			'settings.deinterlaceOffDescription' => 'Visa interlaced video som den avkodas',
 			'settings.deinterlaceVideo' => 'Video',
-			'settings.deinterlaceVideoDescription' => 'Gör varje fält till en hel bildruta. För video inspelad för TV, som sport, nyheter och konserter',
+			'settings.deinterlaceVideoDescription' => 'GÃ¶r varje fÃ¤lt till en hel bildruta. FÃ¶r video inspelad fÃ¶r TV, som sport, nyheter och konserter',
 			'settings.deinterlaceFilm' => 'Film',
-			'settings.deinterlaceFilmDescription' => 'Återställ originalbildrutorna i film och animation som telecinerats till 29,97 fps, vanligt på NTSC-DVD:er. Video inspelad för TV hackar. Live-TV använder Video',
-			'settings.requireProfileSelectionOnOpen' => 'Fråga efter profil vid appstart',
-			'settings.requireProfileSelectionOnOpenDescription' => 'Visa profilval varje gång appen öppnas',
-			'settings.forceTvMode' => 'Tvinga TV-läge',
-			'settings.forceTvModeDescription' => 'Tvinga TV-layout. För enheter som inte upptäcks automatiskt. Kräver omstart.',
-			'settings.startInFullscreen' => 'Starta i helskärm',
-			'settings.startInFullscreenDescription' => 'Öppna Plezy i helskärm vid start',
-			'settings.exitFullscreenOnPlayerClose' => 'Avsluta helskärm vid stängning av spelare',
-			'settings.exitFullscreenOnPlayerCloseDescription' => 'Avslutar automatiskt helskärmsläge när videospelaren stängs',
-			'settings.autoHidePerformanceOverlay' => 'Dölj prestandainformation automatiskt',
+			'settings.deinterlaceFilmDescription' => 'Ã…terstÃ¤ll originalbildrutorna i film och animation som telecinerats till 29,97 fps, vanligt pÃ¥ NTSC-DVD:er. Video inspelad fÃ¶r TV hackar. Live-TV anvÃ¤nder Video',
+			'settings.requireProfileSelectionOnOpen' => 'FrÃ¥ga efter profil vid appstart',
+			'settings.requireProfileSelectionOnOpenDescription' => 'Visa profilval varje gÃ¥ng appen Ã¶ppnas',
+			'settings.forceTvMode' => 'Tvinga TV-lÃ¤ge',
+			'settings.forceTvModeDescription' => 'Tvinga TV-layout. FÃ¶r enheter som inte upptÃ¤cks automatiskt. KrÃ¤ver omstart.',
+			'settings.startInFullscreen' => 'Starta i helskÃ¤rm',
+			'settings.startInFullscreenDescription' => 'Ã–ppna Frenzy i helskÃ¤rm vid start',
+			'settings.exitFullscreenOnPlayerClose' => 'Avsluta helskÃ¤rm vid stÃ¤ngning av spelare',
+			'settings.exitFullscreenOnPlayerCloseDescription' => 'Avslutar automatiskt helskÃ¤rmslÃ¤ge nÃ¤r videospelaren stÃ¤ngs',
+			'settings.autoHidePerformanceOverlay' => 'DÃ¶lj prestandainformation automatiskt',
 			'settings.autoHidePerformanceOverlayDescription' => 'Tona bort prestandainformationen tillsammans med uppspelningskontrollerna',
-			'settings.showNavBarLabels' => 'Visa navigeringsfältets etiketter',
-			'settings.showNavBarLabelsDescription' => 'Visa textetiketter under navigeringsfältets ikoner',
+			'settings.showNavBarLabels' => 'Visa navigeringsfÃ¤ltets etiketter',
+			'settings.showNavBarLabelsDescription' => 'Visa textetiketter under navigeringsfÃ¤ltets ikoner',
 			'settings.startupSection' => 'Startsida',
 			'settings.showExploreTab' => 'Visa fliken Utforska',
-			'settings.showExploreTabDescription' => 'Visa fliken Utforska med innehåll från Plex Discover och anslutna spårningstjänster',
-			'settings.liveTvDefaultFavorites' => 'Öppna med favoriter',
-			'settings.liveTvDefaultFavoritesDescription' => 'Visa endast favoritkanaler när Live-TV öppnas',
-			'settings.general' => 'Allmänt',
-			'settings.generalDescription' => 'Språk, start och fönsterbeteende',
-			'settings.languageAndRegion' => 'Språk och region',
+			'settings.showExploreTabDescription' => 'Visa fliken Utforska med innehÃ¥ll frÃ¥n Plex Discover och anslutna spÃ¥rningstjÃ¤nster',
+			'settings.liveTvDefaultFavorites' => 'Ã–ppna med favoriter',
+			'settings.liveTvDefaultFavoritesDescription' => 'Visa endast favoritkanaler nÃ¤r Live-TV Ã¶ppnas',
+			'settings.general' => 'AllmÃ¤nt',
+			'settings.generalDescription' => 'SprÃ¥k, start och fÃ¶nsterbeteende',
+			'settings.languageAndRegion' => 'SprÃ¥k och region',
 			'settings.startup' => 'Start',
-			'settings.display' => 'Skärm',
+			'settings.display' => 'SkÃ¤rm',
 			'settings.libraryAndCards' => 'Bibliotek och kort',
-			'settings.homeScreen' => 'Hemskärm',
+			'settings.homeScreen' => 'HemskÃ¤rm',
 			'settings.navigation' => 'Navigering',
-			'settings.window' => 'Fönster',
+			'settings.window' => 'FÃ¶nster',
 			'settings.liveTv' => 'Live-TV',
 			'settings.player' => 'Spelare',
-			'settings.videoAndDisplay' => 'Video och skärm',
+			'settings.videoAndDisplay' => 'Video och skÃ¤rm',
 			'settings.audio' => 'Ljud',
 			'settings.quality' => 'Kvalitet',
 			'settings.subtitles' => 'Undertexter',
-			'settings.seekAndTiming' => 'Spolning och tidsinställningar',
+			'settings.seekAndTiming' => 'Spolning och tidsinstÃ¤llningar',
 			'settings.behavior' => 'Beteende',
 			'settings.gestures' => 'Gester',
-			'settings.gestureBrightnessSwipe' => 'Svep för ljusstyrka',
-			'settings.gestureBrightnessSwipeDescription' => 'Svep uppåt eller nedåt i vänsterkanten för att justera ljusstyrkan',
-			'settings.gestureVolumeSwipe' => 'Svep för volym',
-			'settings.gestureVolumeSwipeDescription' => 'Svep uppåt eller nedåt i högerkanten för att justera volymen',
-			'settings.gesturePinchToZoom' => 'Nyp för att zooma',
-			'settings.gesturePinchToZoomDescription' => 'Nyp på videon för att zooma in eller ut',
-			'settings.rememberBrightnessLevel' => 'Kom ihåg ljusstyrkan',
-			'settings.rememberBrightnessLevelDescription' => 'Starta uppspelningen med ljusstyrkan från det senaste svepet',
+			'settings.gestureBrightnessSwipe' => 'Svep fÃ¶r ljusstyrka',
+			'settings.gestureBrightnessSwipeDescription' => 'Svep uppÃ¥t eller nedÃ¥t i vÃ¤nsterkanten fÃ¶r att justera ljusstyrkan',
+			'settings.gestureVolumeSwipe' => 'Svep fÃ¶r volym',
+			'settings.gestureVolumeSwipeDescription' => 'Svep uppÃ¥t eller nedÃ¥t i hÃ¶gerkanten fÃ¶r att justera volymen',
+			'settings.gesturePinchToZoom' => 'Nyp fÃ¶r att zooma',
+			'settings.gesturePinchToZoomDescription' => 'Nyp pÃ¥ videon fÃ¶r att zooma in eller ut',
+			'settings.rememberBrightnessLevel' => 'Kom ihÃ¥g ljusstyrkan',
+			'settings.rememberBrightnessLevelDescription' => 'Starta uppspelningen med ljusstyrkan frÃ¥n det senaste svepet',
 			'settings.controls' => 'Kontroller',
-			'settings.rememberPlayerChanges' => 'Kom ihåg spelarändringar',
-			'settings.rememberPlayerChangesDescription' => 'Var en ändring under uppspelning sparas och tillämpas igen',
+			'settings.rememberPlayerChanges' => 'Kom ihÃ¥g spelarÃ¤ndringar',
+			'settings.rememberPlayerChangesDescription' => 'Var en Ã¤ndring under uppspelning sparas och tillÃ¤mpas igen',
 			'settings.scopePlaybackSpeed' => 'Uppspelningshastighet',
-			'settings.scopeShaderPreset' => 'Förinställning för shader',
-			'settings.scopeAspectRatio' => 'Bildförhållande',
+			'settings.scopeShaderPreset' => 'FÃ¶rinstÃ¤llning fÃ¶r shader',
+			'settings.scopeAspectRatio' => 'BildfÃ¶rhÃ¥llande',
 			'settings.scopeZoom' => 'Zoom',
 			'settings.scopeSyncOffsets' => 'Synkronisering av ljud och undertexter',
 			'settings.playerScopeOff' => 'Spara inte',
-			'settings.playerScopeGlobal' => 'Överallt',
+			'settings.playerScopeGlobal' => 'Ã–verallt',
 			'settings.playerScopeLibrary' => 'Per bibliotek',
 			'settings.playerScopeTitle' => 'Per serie eller film',
-			'settings.exportDialogTitle' => 'Exportera Plezy-inställningar',
+			'settings.exportDialogTitle' => 'Exportera Frenzy-instÃ¤llningar',
 			'themeEditor.builtIn' => 'Inbyggda',
-			'themeEditor.presets' => 'Förinställda',
+			'themeEditor.presets' => 'FÃ¶rinstÃ¤llda',
 			'themeEditor.custom' => 'Anpassat',
-			'themeEditor.customEmpty' => 'Inte skapat ännu',
+			'themeEditor.customEmpty' => 'Inte skapat Ã¤nnu',
 			'themeEditor.editCustom' => 'Redigera anpassat tema',
-			'themeEditor.editCustomDescription' => 'Välj alla färger själv',
-			'themeEditor.locked' => 'Lås upp med Tema- och ikonpaketet',
-			'themeEditor.savedLocked' => 'Sparat — låses upp med Tema- och ikonpaketet',
+			'themeEditor.editCustomDescription' => 'VÃ¤lj alla fÃ¤rger sjÃ¤lv',
+			'themeEditor.locked' => 'LÃ¥s upp med Tema- och ikonpaketet',
+			'themeEditor.savedLocked' => 'Sparat â€” lÃ¥ses upp med Tema- och ikonpaketet',
 			'themeEditor.title' => 'Anpassat tema',
-			'themeEditor.startFrom' => 'Utgå från',
-			'themeEditor.startFromDescription' => 'Kopiera alla färger från ett annat tema',
-			'themeEditor.colors' => 'Färger',
-			'themeEditor.preview' => 'Förhandsgranskning',
+			'themeEditor.startFrom' => 'UtgÃ¥ frÃ¥n',
+			'themeEditor.startFromDescription' => 'Kopiera alla fÃ¤rger frÃ¥n ett annat tema',
+			'themeEditor.colors' => 'FÃ¤rger',
+			'themeEditor.preview' => 'FÃ¶rhandsgranskning',
 			'themeEditor.slots.bg' => 'Bakgrund',
 			'themeEditor.slots.surface' => 'Yta',
 			'themeEditor.slots.outline' => 'Kontur',
 			'themeEditor.slots.text' => 'Text',
-			'themeEditor.slots.textMuted' => 'Sekundär text',
+			'themeEditor.slots.textMuted' => 'SekundÃ¤r text',
 			_ => null,
 		} ?? switch (path) {
-			'themeEditor.slots.accent' => 'Accentfärg',
+			'themeEditor.slots.accent' => 'AccentfÃ¤rg',
 			'themeEditor.opacity' => 'Opacitet',
 			'themeEditor.hexHint' => '#RRGGBB eller #AARRGGBB',
-			'themeEditor.fromOtherThemes' => 'Från andra teman',
+			'themeEditor.fromOtherThemes' => 'FrÃ¥n andra teman',
 			'themeEditor.swatchLabel' => ({required Object color, required Object theme}) => '${color} (${theme})',
-			'themeEditor.contrast.textOnBg' => 'Text på bakgrund',
-			'themeEditor.contrast.textOnSurface' => 'Text på yta',
-			'themeEditor.contrast.textMutedOnBg' => 'Sekundär text på bakgrund',
-			'themeEditor.contrast.textMutedOnSurface' => 'Sekundär text på yta',
-			'themeEditor.contrast.accentOnBg' => 'Accentfärg på bakgrund',
-			'themeEditor.contrast.accentOnSurface' => 'Accentfärg på yta',
-			'themeEditor.contrast.labelOnAccent' => 'Knapptext på accentfärg',
+			'themeEditor.contrast.textOnBg' => 'Text pÃ¥ bakgrund',
+			'themeEditor.contrast.textOnSurface' => 'Text pÃ¥ yta',
+			'themeEditor.contrast.textMutedOnBg' => 'SekundÃ¤r text pÃ¥ bakgrund',
+			'themeEditor.contrast.textMutedOnSurface' => 'SekundÃ¤r text pÃ¥ yta',
+			'themeEditor.contrast.accentOnBg' => 'AccentfÃ¤rg pÃ¥ bakgrund',
+			'themeEditor.contrast.accentOnSurface' => 'AccentfÃ¤rg pÃ¥ yta',
+			'themeEditor.contrast.labelOnAccent' => 'Knapptext pÃ¥ accentfÃ¤rg',
 			'themeEditor.lowContrast' => ({required Object pair, required Object ratio, required Object minimum}) => '${pair}: ${ratio}:1, under det rekommenderade ${minimum}:1',
-			'themeEditor.discardTitle' => 'Släng ändringarna?',
-			'themeEditor.discardMessage' => 'Dina osparade färgändringar går förlorade.',
-			'themeEditor.discard' => 'Släng',
+			'themeEditor.discardTitle' => 'SlÃ¤ng Ã¤ndringarna?',
+			'themeEditor.discardMessage' => 'Dina osparade fÃ¤rgÃ¤ndringar gÃ¥r fÃ¶rlorade.',
+			'themeEditor.discard' => 'SlÃ¤ng',
 			'themeEditor.previewCardTitle' => ({required Object number}) => 'Avsnitt ${number}',
 			'themeEditor.previewCardSubtitle' => ({required Object minutes}) => '${minutes} min kvar',
 			'themeEditor.previewSwitch' => 'Autouppspelning',
-			'themeEditor.previewMutedText' => 'Sekundär text ser ut så här',
-			'search.hint' => 'Sök filmer, serier, musik...',
-			'search.tryDifferentTerm' => 'Prova en annan sökterm',
-			'search.searchYourMedia' => 'Sök i dina media',
-			'search.enterTitleActorOrKeyword' => 'Ange en titel, skådespelare eller nyckelord',
+			'themeEditor.previewMutedText' => 'SekundÃ¤r text ser ut sÃ¥ hÃ¤r',
+			'search.hint' => 'SÃ¶k filmer, serier, musik...',
+			'search.tryDifferentTerm' => 'Prova en annan sÃ¶kterm',
+			'search.searchYourMedia' => 'SÃ¶k i dina media',
+			'search.enterTitleActorOrKeyword' => 'Ange en titel, skÃ¥despelare eller nyckelord',
 			'search.people' => 'Personer',
-			'hotkeys.setShortcutFor' => ({required Object actionName}) => 'Sätt genväg för ${actionName}',
-			'hotkeys.clearShortcut' => 'Rensa genväg',
-			'hotkeys.noShortcutSet' => 'Ingen genväg angiven',
-			'hotkeys.currentShortcut' => 'Aktuell genväg:',
-			'hotkeys.pressToRecord' => 'Välj för att registrera en genväg',
-			'hotkeys.recordingShortcut' => 'Tryck på genvägen nu',
+			'hotkeys.setShortcutFor' => ({required Object actionName}) => 'SÃ¤tt genvÃ¤g fÃ¶r ${actionName}',
+			'hotkeys.clearShortcut' => 'Rensa genvÃ¤g',
+			'hotkeys.noShortcutSet' => 'Ingen genvÃ¤g angiven',
+			'hotkeys.currentShortcut' => 'Aktuell genvÃ¤g:',
+			'hotkeys.pressToRecord' => 'VÃ¤lj fÃ¶r att registrera en genvÃ¤g',
+			'hotkeys.recordingShortcut' => 'Tryck pÃ¥ genvÃ¤gen nu',
 			'hotkeys.actions.playPause' => 'Spela/Pausa',
-			'hotkeys.actions.volumeUp' => 'Höj volym',
-			'hotkeys.actions.volumeDown' => 'Sänk volym',
-			'hotkeys.actions.seekForward' => ({required Object seconds}) => 'Spola framåt (${seconds}s)',
-			'hotkeys.actions.seekBackward' => ({required Object seconds}) => 'Spola bakåt (${seconds}s)',
-			'hotkeys.actions.fullscreenToggle' => 'Växla helskärm',
-			'hotkeys.actions.muteToggle' => 'Växla ljud av',
-			'hotkeys.actions.subtitleToggle' => 'Växla undertexter',
-			'hotkeys.actions.audioTrackNext' => 'Nästa ljudspår',
-			'hotkeys.actions.subtitleTrackNext' => 'Nästa undertextspår',
-			'hotkeys.actions.chapterNext' => 'Nästa kapitel',
-			'hotkeys.actions.chapterPrevious' => 'Föregående kapitel',
-			'hotkeys.actions.episodeNext' => 'Nästa avsnitt',
-			'hotkeys.actions.episodePrevious' => 'Föregående avsnitt',
-			'hotkeys.actions.speedIncrease' => 'Öka hastighet',
+			'hotkeys.actions.volumeUp' => 'HÃ¶j volym',
+			'hotkeys.actions.volumeDown' => 'SÃ¤nk volym',
+			'hotkeys.actions.seekForward' => ({required Object seconds}) => 'Spola framÃ¥t (${seconds}s)',
+			'hotkeys.actions.seekBackward' => ({required Object seconds}) => 'Spola bakÃ¥t (${seconds}s)',
+			'hotkeys.actions.fullscreenToggle' => 'VÃ¤xla helskÃ¤rm',
+			'hotkeys.actions.muteToggle' => 'VÃ¤xla ljud av',
+			'hotkeys.actions.subtitleToggle' => 'VÃ¤xla undertexter',
+			'hotkeys.actions.audioTrackNext' => 'NÃ¤sta ljudspÃ¥r',
+			'hotkeys.actions.subtitleTrackNext' => 'NÃ¤sta undertextspÃ¥r',
+			'hotkeys.actions.chapterNext' => 'NÃ¤sta kapitel',
+			'hotkeys.actions.chapterPrevious' => 'FÃ¶regÃ¥ende kapitel',
+			'hotkeys.actions.episodeNext' => 'NÃ¤sta avsnitt',
+			'hotkeys.actions.episodePrevious' => 'FÃ¶regÃ¥ende avsnitt',
+			'hotkeys.actions.speedIncrease' => 'Ã–ka hastighet',
 			'hotkeys.actions.speedDecrease' => 'Minska hastighet',
-			'hotkeys.actions.speedReset' => 'Återställ hastighet',
+			'hotkeys.actions.speedReset' => 'Ã…terstÃ¤ll hastighet',
 			'hotkeys.actions.zoomIn' => 'Zooma in',
 			'hotkeys.actions.zoomOut' => 'Zooma ut',
-			'hotkeys.actions.zoomReset' => 'Återställ zoom',
-			'hotkeys.actions.subSeekNext' => 'Hoppa till nästa undertext',
-			'hotkeys.actions.subSeekPrev' => 'Hoppa till föregående undertext',
-			'hotkeys.actions.shaderToggle' => 'Växla shaders',
-			'hotkeys.actions.skipMarker' => 'Hoppa över intro/eftertexter',
-			'hotkeys.actions.screenshot' => 'Ta skärmbild',
+			'hotkeys.actions.zoomReset' => 'Ã…terstÃ¤ll zoom',
+			'hotkeys.actions.subSeekNext' => 'Hoppa till nÃ¤sta undertext',
+			'hotkeys.actions.subSeekPrev' => 'Hoppa till fÃ¶regÃ¥ende undertext',
+			'hotkeys.actions.shaderToggle' => 'VÃ¤xla shaders',
+			'hotkeys.actions.skipMarker' => 'Hoppa Ã¶ver intro/eftertexter',
+			'hotkeys.actions.screenshot' => 'Ta skÃ¤rmbild',
 			'fileInfo.title' => 'Filinformation',
-			'fileInfo.overview' => 'Översikt',
+			'fileInfo.overview' => 'Ã–versikt',
 			'fileInfo.video' => 'Video',
 			'fileInfo.audio' => 'Ljud',
 			'fileInfo.subtitles' => 'Undertexter',
-			'fileInfo.images' => 'Inbäddade bilder',
-			'fileInfo.dataStreams' => 'Dataströmmar',
-			'fileInfo.lyrics' => 'Sångtexter',
+			'fileInfo.images' => 'InbÃ¤ddade bilder',
+			'fileInfo.dataStreams' => 'DatastrÃ¶mmar',
+			'fileInfo.lyrics' => 'SÃ¥ngtexter',
 			'fileInfo.file' => 'Fil',
 			'fileInfo.attachments' => 'Bilagor',
 			'fileInfo.delivery' => 'Leverans',
 			'fileInfo.versionCounter' => ({required Object index, required Object count}) => 'Version ${index} av ${count}',
 			'fileInfo.fileCounter' => ({required Object index, required Object count}) => 'Fil ${index} av ${count}',
-			'fileInfo.noStreams' => 'Servern rapporterade inga strömmar för den här filen.',
-			'fileInfo.copyPath' => 'Kopiera sökväg',
-			'fileInfo.pathCopied' => 'Filsökväg kopierad',
+			'fileInfo.noStreams' => 'Servern rapporterade inga strÃ¶mmar fÃ¶r den hÃ¤r filen.',
+			'fileInfo.copyPath' => 'Kopiera sÃ¶kvÃ¤g',
+			'fileInfo.pathCopied' => 'FilsÃ¶kvÃ¤g kopierad',
 			'fileInfo.codec' => 'Kodek',
 			'fileInfo.codecTag' => 'Codec-tagg',
-			'fileInfo.resolution' => 'Upplösning',
-			'fileInfo.codedResolution' => 'Kodad upplösning',
+			'fileInfo.resolution' => 'UpplÃ¶sning',
+			'fileInfo.codedResolution' => 'Kodad upplÃ¶sning',
 			'fileInfo.bitrate' => 'Bithastighet',
 			'fileInfo.frameRate' => 'Bildfrekvens',
 			'fileInfo.rotation' => 'Rotation',
@@ -3995,134 +3995,134 @@ extension on TranslationsSv {
 			'fileInfo.audioDescription' => 'Ljudbeskrivning',
 			'fileInfo.headerCompression' => 'Headerkomprimering',
 			'fileInfo.sidecarFile' => 'Sidecar-fil',
-			'fileInfo.transportTimestamp' => 'Transporttidsstämpel',
+			'fileInfo.transportTimestamp' => 'TransporttidsstÃ¤mpel',
 			'fileInfo.displayOffset' => 'Visningsoffset',
-			'fileInfo.previewFailureCode' => 'Kod för förhandsgranskningsfel',
-			'fileInfo.previewRetries' => 'Omförsök för förhandsgranskning',
-			'fileInfo.aspectRatio' => 'Bildförhållande',
-			'fileInfo.pixelAspectRatio' => 'Pixelförhållande',
+			'fileInfo.previewFailureCode' => 'Kod fÃ¶r fÃ¶rhandsgranskningsfel',
+			'fileInfo.previewRetries' => 'OmfÃ¶rsÃ¶k fÃ¶r fÃ¶rhandsgranskning',
+			'fileInfo.aspectRatio' => 'BildfÃ¶rhÃ¥llande',
+			'fileInfo.pixelAspectRatio' => 'PixelfÃ¶rhÃ¥llande',
 			'fileInfo.profile' => 'Profil',
-			'fileInfo.level' => 'Nivå',
+			'fileInfo.level' => 'NivÃ¥',
 			'fileInfo.bitDepth' => 'Bitdjup',
 			'fileInfo.pixelFormat' => 'Pixelformat',
-			'fileInfo.colorSpace' => 'Färgrymd',
-			'fileInfo.colorRange' => 'Färgområde',
-			'fileInfo.colorPrimaries' => 'Färgprimärer',
-			'fileInfo.colorTransfer' => 'Färgöverföring',
+			'fileInfo.colorSpace' => 'FÃ¤rgrymd',
+			'fileInfo.colorRange' => 'FÃ¤rgomrÃ¥de',
+			'fileInfo.colorPrimaries' => 'FÃ¤rgprimÃ¤rer',
+			'fileInfo.colorTransfer' => 'FÃ¤rgÃ¶verfÃ¶ring',
 			'fileInfo.chromaSubsampling' => 'Krominansnedsampling',
 			'fileInfo.chromaLocation' => 'Kroma-placering',
-			'fileInfo.scanType' => 'Skanningsläge',
+			'fileInfo.scanType' => 'SkanningslÃ¤ge',
 			'fileInfo.interlaced' => 'Interlaced',
 			'fileInfo.anamorphic' => 'Anamorfisk',
 			'fileInfo.referenceFrames' => 'Referensbildrutor',
-			'fileInfo.dynamicRange' => 'Dynamiskt omfång',
+			'fileInfo.dynamicRange' => 'Dynamiskt omfÃ¥ng',
 			'fileInfo.dolbyVision' => 'Dolby Vision',
-			'fileInfo.dolbyVisionLevel' => 'Dolby Vision-nivå',
+			'fileInfo.dolbyVisionLevel' => 'Dolby Vision-nivÃ¥',
 			'fileInfo.dolbyVisionVersion' => 'Dolby Vision-version',
 			'fileInfo.dolbyVisionLayers' => 'Dolby Vision-lager',
-			'fileInfo.baseLayerCompatibility' => 'Kompatibilitet för baslager',
-			'fileInfo.avcBitstream' => 'AVC-bitström',
-			'fileInfo.nalLengthSize' => 'NAL-längdstorlek',
+			'fileInfo.baseLayerCompatibility' => 'Kompatibilitet fÃ¶r baslager',
+			'fileInfo.avcBitstream' => 'AVC-bitstrÃ¶m',
+			'fileInfo.nalLengthSize' => 'NAL-lÃ¤ngdstorlek',
 			'fileInfo.scalingMatrix' => 'Anpassad skalningsmatris',
-			'fileInfo.streamIdentifier' => 'Strömidentifierare',
-			'fileInfo.streamIndex' => 'Strömindex',
-			'fileInfo.streamId' => 'Ström-ID',
-			'fileInfo.language' => 'Språk',
-			'fileInfo.languageCode' => 'Språkkod',
-			'fileInfo.streamTitle' => 'Spårnamn',
+			'fileInfo.streamIdentifier' => 'StrÃ¶midentifierare',
+			'fileInfo.streamIndex' => 'StrÃ¶mindex',
+			'fileInfo.streamId' => 'StrÃ¶m-ID',
+			'fileInfo.language' => 'SprÃ¥k',
+			'fileInfo.languageCode' => 'SprÃ¥kkod',
+			'fileInfo.streamTitle' => 'SpÃ¥rnamn',
 			'fileInfo.channels' => 'Kanaler',
 			'fileInfo.sampleRate' => 'Samplingsfrekvens',
 			'fileInfo.spatialAudio' => 'Rumsligt ljud',
 			'fileInfo.textBased' => 'Textbaserad',
 			'fileInfo.subtitleFormat' => 'Sidecar-format',
-			'fileInfo.provider' => 'Leverantör',
-			'fileInfo.matchScore' => 'Matchningspoäng',
+			'fileInfo.provider' => 'LeverantÃ¶r',
+			'fileInfo.matchScore' => 'MatchningspoÃ¤ng',
 			'fileInfo.externalDelivery' => 'Kan levereras separat',
-			'fileInfo.sidecarPath' => 'Sidecar-sökväg',
-			'fileInfo.sourceStream' => 'Kopierad från',
-			'fileInfo.temporary' => 'Tillfällig',
+			'fileInfo.sidecarPath' => 'Sidecar-sÃ¶kvÃ¤g',
+			'fileInfo.sourceStream' => 'Kopierad frÃ¥n',
+			'fileInfo.temporary' => 'TillfÃ¤llig',
 			'fileInfo.timeBase' => 'Tidsbas',
 			'fileInfo.overallBitrate' => 'Total bithastighet',
-			'fileInfo.path' => 'Sökväg',
+			'fileInfo.path' => 'SÃ¶kvÃ¤g',
 			'fileInfo.fileName' => 'Filnamn',
 			'fileInfo.size' => 'Storlek',
 			'fileInfo.totalSize' => 'Total storlek',
 			'fileInfo.container' => 'Container',
 			'fileInfo.duration' => 'Varaktighet',
-			'fileInfo.previewThumbnails' => 'Förhandsgranskningsminiatyrer',
-			'fileInfo.previewIndex' => 'Förhandsgranskningsindex',
-			'fileInfo.packetLength' => 'Paketlängd',
+			'fileInfo.previewThumbnails' => 'FÃ¶rhandsgranskningsminiatyrer',
+			'fileInfo.previewIndex' => 'FÃ¶rhandsgranskningsindex',
+			'fileInfo.packetLength' => 'PaketlÃ¤ngd',
 			'fileInfo.filePresent' => 'Fil finns',
-			'fileInfo.fileReadable' => 'Läsbar av servern',
-			'fileInfo.streamPath' => 'Strömsökväg',
-			'fileInfo.optimizedForStreaming' => 'Optimerad för streaming',
-			'fileInfo.has64bitOffsets' => '64-bitars offsetvärden',
+			'fileInfo.fileReadable' => 'LÃ¤sbar av servern',
+			'fileInfo.streamPath' => 'StrÃ¶msÃ¶kvÃ¤g',
+			'fileInfo.optimizedForStreaming' => 'Optimerad fÃ¶r streaming',
+			'fileInfo.has64bitOffsets' => '64-bitars offsetvÃ¤rden',
 			'fileInfo.protocol' => 'Protokoll',
 			'fileInfo.mediaType' => 'Mediatyp',
-			'fileInfo.sourceKind' => 'Källtyp',
+			'fileInfo.sourceKind' => 'KÃ¤lltyp',
 			'fileInfo.optimizedVersion' => 'Optimerad version',
-			'fileInfo.optimizationTarget' => 'Optimeringsmål',
+			'fileInfo.optimizationTarget' => 'OptimeringsmÃ¥l',
 			'fileInfo.deletedAt' => 'Raderad',
-			'fileInfo.remoteSource' => 'Fjärrkälla',
-			'fileInfo.infiniteStream' => 'Oändlig ström',
+			'fileInfo.remoteSource' => 'FjÃ¤rrkÃ¤lla',
+			'fileInfo.infiniteStream' => 'OÃ¤ndlig strÃ¶m',
 			'fileInfo.directPlay' => 'Direktuppspelning',
-			'fileInfo.directStream' => 'Direktströmning',
+			'fileInfo.directStream' => 'DirektstrÃ¶mning',
 			'fileInfo.transcoding' => 'Transkodning',
 			'fileInfo.etag' => 'ETag',
 			'fileInfo.versionId' => 'Versions-ID',
 			'fileInfo.fileId' => 'Fil-ID',
-			'fileInfo.defaultAudioTrack' => 'Standardljudspår',
-			'fileInfo.defaultSubtitleTrack' => 'Standardundertextspår',
+			'fileInfo.defaultAudioTrack' => 'StandardljudspÃ¥r',
+			'fileInfo.defaultSubtitleTrack' => 'StandardundertextspÃ¥r',
 			'fileInfo.subtitlesOff' => 'Av',
 			'fileInfo.flagDefault' => 'Standard',
 			'fileInfo.flagForced' => 'Forcerad',
 			'fileInfo.flagSelected' => 'Vald',
 			'fileInfo.flagExternal' => 'Extern',
-			'fileInfo.flagHearingImpaired' => 'Hörselskadade',
+			'fileInfo.flagHearingImpaired' => 'HÃ¶rselskadade',
 			'fileInfo.flagDub' => 'Dubbad',
 			'fileInfo.flagOriginal' => 'Original',
 			'fileInfo.channelsMono' => 'Mono',
 			'fileInfo.dolbyVisionProfile' => ({required Object profile}) => 'Profil ${profile}',
 			'mediaMenu.markAsWatched' => 'Markera som sedd',
 			'mediaMenu.markAsUnwatched' => 'Markera som osedd',
-			'mediaMenu.removeFromContinueWatching' => 'Ta bort från Fortsätt titta',
+			'mediaMenu.removeFromContinueWatching' => 'Ta bort frÃ¥n FortsÃ¤tt titta',
 			'mediaMenu.viewDetails' => 'Visa detaljer',
-			'mediaMenu.goToSeries' => 'Gå till serie',
+			'mediaMenu.goToSeries' => 'GÃ¥ till serie',
 			'mediaMenu.shufflePlay' => 'Blanda uppspelning',
-			'mediaMenu.shuffleNotAvailableOffline' => 'Blandad uppspelning är inte tillgänglig offline',
+			'mediaMenu.shuffleNotAvailableOffline' => 'Blandad uppspelning Ã¤r inte tillgÃ¤nglig offline',
 			'mediaMenu.fileInfo' => 'Filinformation',
-			'mediaMenu.deleteEpisodeFromServer' => 'Ta bort avsnitt från servern',
-			'mediaMenu.deleteSeasonFromServer' => 'Ta bort säsong från servern',
-			'mediaMenu.deleteShowFromServer' => 'Ta bort serie från servern',
-			'mediaMenu.deleteMovieFromServer' => 'Ta bort film från servern',
-			'mediaMenu.deleteEpisodeTitle' => 'Ta bort det här avsnittet?',
-			'mediaMenu.deleteSeasonTitle' => 'Ta bort den här säsongen?',
-			'mediaMenu.deleteShowTitle' => 'Ta bort den här serien?',
-			'mediaMenu.deleteMovieTitle' => 'Ta bort den här filmen?',
+			'mediaMenu.deleteEpisodeFromServer' => 'Ta bort avsnitt frÃ¥n servern',
+			'mediaMenu.deleteSeasonFromServer' => 'Ta bort sÃ¤song frÃ¥n servern',
+			'mediaMenu.deleteShowFromServer' => 'Ta bort serie frÃ¥n servern',
+			'mediaMenu.deleteMovieFromServer' => 'Ta bort film frÃ¥n servern',
+			'mediaMenu.deleteEpisodeTitle' => 'Ta bort det hÃ¤r avsnittet?',
+			'mediaMenu.deleteSeasonTitle' => 'Ta bort den hÃ¤r sÃ¤songen?',
+			'mediaMenu.deleteShowTitle' => 'Ta bort den hÃ¤r serien?',
+			'mediaMenu.deleteMovieTitle' => 'Ta bort den hÃ¤r filmen?',
 			'mediaMenu.deleteEpisodeConfirm' => 'Ta bort avsnitt',
-			'mediaMenu.deleteSeasonConfirm' => 'Ta bort säsong',
+			'mediaMenu.deleteSeasonConfirm' => 'Ta bort sÃ¤song',
 			'mediaMenu.deleteShowConfirm' => 'Ta bort serie',
 			'mediaMenu.deleteMovieConfirm' => 'Ta bort film',
-			'mediaMenu.deleteAnyway' => 'Ta bort ändå',
-			'mediaMenu.confirmDeleteTarget' => ({required Object title}) => 'Ta bort ${title} permanent från servern?',
+			'mediaMenu.deleteAnyway' => 'Ta bort Ã¤ndÃ¥',
+			'mediaMenu.confirmDeleteTarget' => ({required Object title}) => 'Ta bort ${title} permanent frÃ¥n servern?',
 			'mediaMenu.deleteMultipleWarning' => 'Detta omfattar alla avsnitt och deras filer.',
 			'mediaMenu.deleteEpisodeCountWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n, one: 'Detta tar bort ${n} avsnitt i den, och dess fil.', other: 'Detta tar bort alla ${n} avsnitt i den, och deras filer.', ), 
 			'mediaMenu.deleteMultiPartWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n, one: 'Detta objekt lagras som ${n} fil, som kommer att tas bort.', other: 'Detta objekt lagras i ${n} filer, och alla kommer att tas bort.', ), 
-			'mediaMenu.deleteSharedFileHeading' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n, one: '${n} annat avsnitt lagras i samma fil och kommer också att tas bort:', other: '${n} andra avsnitt lagras i samma fil och kommer också att tas bort:', ), 
-			'mediaMenu.deleteScopeUnverifiedProbeFailed' => 'Plezy kunde inte kontrollera vilka filer detta tar bort, så det kan ta bort mer än objektet ovan. Avbryt och försök igen, eller ta bort ändå.',
-			'mediaMenu.deleteScopeUnverifiedNoFileInfo' => 'Din server tillhandahöll inte filinformation för detta objekt, så Plezy kan inte kontrollera vilka filer detta tar bort. Det kan ta bort mer än objektet ovan.',
+			'mediaMenu.deleteSharedFileHeading' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n, one: '${n} annat avsnitt lagras i samma fil och kommer ocksÃ¥ att tas bort:', other: '${n} andra avsnitt lagras i samma fil och kommer ocksÃ¥ att tas bort:', ), 
+			'mediaMenu.deleteScopeUnverifiedProbeFailed' => 'Frenzy kunde inte kontrollera vilka filer detta tar bort, sÃ¥ det kan ta bort mer Ã¤n objektet ovan. Avbryt och fÃ¶rsÃ¶k igen, eller ta bort Ã¤ndÃ¥.',
+			'mediaMenu.deleteScopeUnverifiedNoFileInfo' => 'Din server tillhandahÃ¶ll inte filinformation fÃ¶r detta objekt, sÃ¥ Frenzy kan inte kontrollera vilka filer detta tar bort. Det kan ta bort mer Ã¤n objektet ovan.',
 			'mediaMenu.mediaDeletedSuccessfully' => 'Medieobjektet har tagits bort',
 			'mediaMenu.mediaFailedToDelete' => 'Det gick inte att ta bort medieobjektet',
-			'mediaMenu.rate' => 'Betygsätt',
-			'mediaMenu.playFromBeginning' => 'Spela från början',
+			'mediaMenu.rate' => 'BetygsÃ¤tt',
+			'mediaMenu.playFromBeginning' => 'Spela frÃ¥n bÃ¶rjan',
 			'mediaMenu.playVersion' => 'Spela version...',
-			'rateSheet.title' => 'Betygsätt',
+			'rateSheet.title' => 'BetygsÃ¤tt',
 			'rateSheet.server' => 'Server',
 			'rateSheet.favorite' => 'Favorit',
 			'rateSheet.favorited' => 'Tillagd i favoriter',
 			'rateSheet.saved' => 'Sparat',
 			'rateSheet.notAvailable' => 'Ingen matchning hittades',
-			'rateSheet.noConnectedServices' => 'Anslut en tjänst i Inställningar för att betygsätta där.',
+			'rateSheet.noConnectedServices' => 'Anslut en tjÃ¤nst i InstÃ¤llningar fÃ¶r att betygsÃ¤tta dÃ¤r.',
 			'accessibility.mediaCardMovie' => ({required Object title}) => '${title}, film',
 			'accessibility.mediaCardShow' => ({required Object title}) => '${title}, TV-serie',
 			'accessibility.mediaCardEpisode' => ({required Object title, required Object episodeInfo}) => '${title}, ${episodeInfo}',
@@ -4130,19 +4130,19 @@ extension on TranslationsSv {
 			'accessibility.mediaCardWatched' => 'sedd',
 			'accessibility.mediaCardPartiallyWatched' => ({required Object percent}) => 'sett till ${percent} procent',
 			'accessibility.mediaCardUnwatched' => 'osedd',
-			'accessibility.tapToPlay' => 'Tryck för att spela upp',
+			'accessibility.tapToPlay' => 'Tryck fÃ¶r att spela upp',
 			'accessibility.decrease' => 'Minska',
-			'accessibility.increase' => 'Öka',
+			'accessibility.increase' => 'Ã–ka',
 			'accessibility.decreaseValue' => ({required Object label}) => 'Minska ${label}',
-			'accessibility.increaseValue' => ({required Object label}) => 'Öka ${label}',
+			'accessibility.increaseValue' => ({required Object label}) => 'Ã–ka ${label}',
 			'accessibility.hue' => 'Nyans',
-			'accessibility.saturation' => 'Mättnad',
+			'accessibility.saturation' => 'MÃ¤ttnad',
 			'accessibility.brightness' => 'Ljusstyrka',
-			'accessibility.hexColor' => 'Hexfärg',
+			'accessibility.hexColor' => 'HexfÃ¤rg',
 			'accessibility.expandText' => 'Expandera text',
-			'accessibility.collapseText' => 'Fäll ihop text',
+			'accessibility.collapseText' => 'FÃ¤ll ihop text',
 			'accessibility.alphabetNavigation' => 'Alfabetisk navigering',
-			'accessibility.alphabetScrollHint' => 'Svep uppåt eller nedåt för att gå mellan bokstäver',
+			'accessibility.alphabetScrollHint' => 'Svep uppÃ¥t eller nedÃ¥t fÃ¶r att gÃ¥ mellan bokstÃ¤ver',
 			'accessibility.rowColumnPosition' => ({required Object row, required Object rowCount, required Object column, required Object columnCount}) => 'Rad ${row} av ${rowCount}, kolumn ${column} av ${columnCount}',
 			'accessibility.rowPosition' => ({required Object row, required Object rowCount}) => 'Rad ${row} av ${rowCount}',
 			'accessibility.autoScrollPlay' => 'Starta automatisk rullning',
@@ -4154,15 +4154,15 @@ extension on TranslationsSv {
 			'tooltips.playTrailer' => 'Spela trailer',
 			'tooltips.markAsWatched' => 'Markera som sedd',
 			'tooltips.markAsUnwatched' => 'Markera som osedd',
-			'audioTracks.track' => ({required Object n}) => 'Ljudspår ${n}',
+			'audioTracks.track' => ({required Object n}) => 'LjudspÃ¥r ${n}',
 			'videoControls.audioLabel' => 'Ljud',
 			'videoControls.subtitlesLabel' => 'Undertexter',
 			'videoControls.addTime' => ({required Object amount, required Object unit}) => '+${amount}${unit}',
-			'videoControls.letterbox' => 'Brevlådeformat',
-			'videoControls.fillScreen' => 'Fyll skärmen',
-			'videoControls.stretch' => 'Sträck ut',
-			'videoControls.lockRotation' => 'Lås skärmrotationen',
-			'videoControls.unlockRotation' => 'Lås upp skärmrotationen',
+			'videoControls.letterbox' => 'BrevlÃ¥deformat',
+			'videoControls.fillScreen' => 'Fyll skÃ¤rmen',
+			'videoControls.stretch' => 'StrÃ¤ck ut',
+			'videoControls.lockRotation' => 'LÃ¥s skÃ¤rmrotationen',
+			'videoControls.unlockRotation' => 'LÃ¥s upp skÃ¤rmrotationen',
 			'videoControls.timerActive' => 'Timer aktiv',
 			'videoControls.playbackWillPauseIn' => ({required Object duration}) => 'Uppspelningen pausas om ${duration}',
 			'videoControls.sleepTimerEndOfVideo' => 'Slutet av aktuell video',
@@ -4171,25 +4171,25 @@ extension on TranslationsSv {
 			'videoControls.playbackWillPauseAtEnd' => 'Uppspelningen pausas i slutet av denna video',
 			'videoControls.stillWatching' => 'Tittar du fortfarande?',
 			'videoControls.pausingIn' => ({required Object seconds}) => 'Pausar om ${seconds}s',
-			'videoControls.continueWatching' => 'Fortsätt',
-			'videoControls.autoPlayNext' => 'Spela nästa automatiskt',
-			'videoControls.playNext' => 'Spela nästa',
+			'videoControls.continueWatching' => 'FortsÃ¤tt',
+			'videoControls.autoPlayNext' => 'Spela nÃ¤sta automatiskt',
+			'videoControls.playNext' => 'Spela nÃ¤sta',
 			'videoControls.playButton' => 'Spela',
 			'videoControls.pauseButton' => 'Pausa',
 			'videoControls.playbackPaused' => 'Pausad',
 			'videoControls.playbackResumed' => 'Spelar',
 			'videoControls.loadingVideo' => 'Laddar video',
 			'videoControls.showPlaybackControls' => 'Visa uppspelningskontroller',
-			'videoControls.hidePlaybackControls' => 'Dölj uppspelningskontroller',
-			'videoControls.seekBackwardButton' => ({required Object seconds}) => 'Spola bakåt ${seconds} sekunder',
-			'videoControls.seekForwardButton' => ({required Object seconds}) => 'Spola framåt ${seconds} sekunder',
-			'videoControls.previousButton' => 'Föregående avsnitt',
-			'videoControls.nextButton' => 'Nästa avsnitt',
-			'videoControls.previousChapterButton' => 'Föregående kapitel',
-			'videoControls.nextChapterButton' => 'Nästa kapitel',
-			'videoControls.muteButton' => 'Stäng av ljudet',
-			'videoControls.unmuteButton' => 'Slå på ljudet',
-			'videoControls.settingsButton' => 'Uppspelningsinställningar',
+			'videoControls.hidePlaybackControls' => 'DÃ¶lj uppspelningskontroller',
+			'videoControls.seekBackwardButton' => ({required Object seconds}) => 'Spola bakÃ¥t ${seconds} sekunder',
+			'videoControls.seekForwardButton' => ({required Object seconds}) => 'Spola framÃ¥t ${seconds} sekunder',
+			'videoControls.previousButton' => 'FÃ¶regÃ¥ende avsnitt',
+			'videoControls.nextButton' => 'NÃ¤sta avsnitt',
+			'videoControls.previousChapterButton' => 'FÃ¶regÃ¥ende kapitel',
+			'videoControls.nextChapterButton' => 'NÃ¤sta kapitel',
+			'videoControls.muteButton' => 'StÃ¤ng av ljudet',
+			'videoControls.unmuteButton' => 'SlÃ¥ pÃ¥ ljudet',
+			'videoControls.settingsButton' => 'UppspelningsinstÃ¤llningar',
 			'videoControls.tracksButton' => 'Ljud och undertexter',
 			'videoControls.chaptersButton' => 'Kapitel',
 			'videoControls.versionQualityButton' => 'Version och kvalitet',
@@ -4197,51 +4197,51 @@ extension on TranslationsSv {
 			'videoControls.qualityColumnHeader' => 'Kvalitet',
 			'videoControls.qualityOriginal' => 'Original',
 			'videoControls.qualityPresetLabel' => ({required Object resolution, required Object bitrate}) => '${resolution}p ${bitrate} Mbps',
-			'videoControls.transcodeUnavailableFallback' => 'Transkodning otillgänglig — spelar upp i originalkvalitet',
-			'videoControls.subtitleUnavailableFallback' => 'De valda undertexterna kunde inte läsas in — uppspelningen fortsätter utan undertexter',
-			'videoControls.pipButton' => 'Bild-i-bild-läge',
-			'videoControls.aspectRatioButton' => 'Bildförhållande',
+			'videoControls.transcodeUnavailableFallback' => 'Transkodning otillgÃ¤nglig â€” spelar upp i originalkvalitet',
+			'videoControls.subtitleUnavailableFallback' => 'De valda undertexterna kunde inte lÃ¤sas in â€” uppspelningen fortsÃ¤tter utan undertexter',
+			'videoControls.pipButton' => 'Bild-i-bild-lÃ¤ge',
+			'videoControls.aspectRatioButton' => 'BildfÃ¶rhÃ¥llande',
 			'videoControls.ambientLighting' => 'Ambientbelysning',
-			'videoControls.fullscreenButton' => 'Aktivera helskärm',
-			'videoControls.exitFullscreenButton' => 'Avsluta helskärm',
-			'videoControls.alwaysOnTopButton' => 'Alltid överst',
-			'videoControls.rotationLockButton' => 'Rotationslås',
-			'videoControls.lockScreen' => 'Lås skärm',
-			'videoControls.screenLockButton' => 'Skärmlås',
+			'videoControls.fullscreenButton' => 'Aktivera helskÃ¤rm',
+			'videoControls.exitFullscreenButton' => 'Avsluta helskÃ¤rm',
+			'videoControls.alwaysOnTopButton' => 'Alltid Ã¶verst',
+			'videoControls.rotationLockButton' => 'RotationslÃ¥s',
+			'videoControls.lockScreen' => 'LÃ¥s skÃ¤rm',
+			'videoControls.screenLockButton' => 'SkÃ¤rmlÃ¥s',
 			'videoControls.timelineSlider' => 'Videotidslinje',
-			'videoControls.volumeSlider' => 'Volymnivå',
+			'videoControls.volumeSlider' => 'VolymnivÃ¥',
 			'videoControls.endsAt' => ({required Object time}) => 'Slutar kl. ${time}',
 			'videoControls.pipActive' => 'Spelas upp i bild-i-bild',
 			'videoControls.pipFailed' => 'Bild-i-bild kunde inte starta',
-			'videoControls.screenshotSaved' => 'Skärmbild sparad',
-			'videoControls.screenshotFailed' => 'Kunde inte ta skärmbild',
+			'videoControls.screenshotSaved' => 'SkÃ¤rmbild sparad',
+			'videoControls.screenshotFailed' => 'Kunde inte ta skÃ¤rmbild',
 			'videoControls.zoomPercent' => ({required Object percent}) => 'Zoom ${percent}%',
 			'videoControls.volumePercent' => ({required Object percent}) => 'Volym ${percent}%',
-			'videoControls.pipErrors.androidVersion' => 'Kräver Android 8.0 eller nyare',
-			'videoControls.pipErrors.iosVersion' => 'Kräver iOS 15.0 eller nyare',
-			'videoControls.pipErrors.permissionDisabled' => 'Bild-i-bild är inaktiverat. Aktivera det i systeminställningarna.',
-			'videoControls.pipErrors.notSupported' => 'Denna enhet stöder inte bild-i-bild-läge',
-			'videoControls.pipErrors.voSwitchFailed' => 'Kunde inte byta videoutgång för bild-i-bild',
+			'videoControls.pipErrors.androidVersion' => 'KrÃ¤ver Android 8.0 eller nyare',
+			'videoControls.pipErrors.iosVersion' => 'KrÃ¤ver iOS 15.0 eller nyare',
+			'videoControls.pipErrors.permissionDisabled' => 'Bild-i-bild Ã¤r inaktiverat. Aktivera det i systeminstÃ¤llningarna.',
+			'videoControls.pipErrors.notSupported' => 'Denna enhet stÃ¶der inte bild-i-bild-lÃ¤ge',
+			'videoControls.pipErrors.voSwitchFailed' => 'Kunde inte byta videoutgÃ¥ng fÃ¶r bild-i-bild',
 			'videoControls.pipErrors.failed' => 'Bild-i-bild kunde inte starta',
-			'videoControls.pipErrors.prepareFailed' => 'Bild-i-bild kunde inte förberedas',
+			'videoControls.pipErrors.prepareFailed' => 'Bild-i-bild kunde inte fÃ¶rberedas',
 			'videoControls.pipErrors.unknown' => ({required Object error}) => 'Ett fel uppstod: ${error}',
 			'videoControls.chapters' => 'Kapitel',
-			'videoControls.noChaptersAvailable' => 'Inga kapitel tillgängliga',
-			'videoControls.queue' => 'Kö',
-			'videoControls.noQueueItems' => 'Inga objekt i kön',
-			'videoControls.noAudioDevicesAvailable' => 'Inga ljudenheter tillgängliga',
-			'videoControls.searchSubtitles' => 'Sök undertexter',
-			'videoControls.language' => 'Språk',
+			'videoControls.noChaptersAvailable' => 'Inga kapitel tillgÃ¤ngliga',
+			'videoControls.queue' => 'KÃ¶',
+			'videoControls.noQueueItems' => 'Inga objekt i kÃ¶n',
+			'videoControls.noAudioDevicesAvailable' => 'Inga ljudenheter tillgÃ¤ngliga',
+			'videoControls.searchSubtitles' => 'SÃ¶k undertexter',
+			'videoControls.language' => 'SprÃ¥k',
 			'videoControls.noSubtitlesFound' => 'Inga undertexter hittades',
 			'videoControls.subtitleDownloaded' => 'Undertexten har laddats ned',
-			'videoControls.subtitleDownloadedNotApplied' => 'Undertexten laddades ned men kunde inte väljas',
+			'videoControls.subtitleDownloadedNotApplied' => 'Undertexten laddades ned men kunde inte vÃ¤ljas',
 			'videoControls.subtitleDownloadFailed' => 'Det gick inte att ladda ned undertexten',
-			'videoControls.subtitleDownloadTimedOut' => 'Undertexten dök inte upp i tid. Nedladdningen kan ha misslyckats',
-			'videoControls.searchLanguages' => 'Sök språk...',
-			'videoControls.skipIntro' => 'Hoppa över intro',
-			'videoControls.skipCredits' => 'Hoppa över eftertexter',
-			'videoControls.nextEpisode' => 'Nästa avsnitt',
-			'videoControls.subtitleTrack' => ({required Object n}) => 'Spår ${n}',
+			'videoControls.subtitleDownloadTimedOut' => 'Undertexten dÃ¶k inte upp i tid. Nedladdningen kan ha misslyckats',
+			'videoControls.searchLanguages' => 'SÃ¶k sprÃ¥k...',
+			'videoControls.skipIntro' => 'Hoppa Ã¶ver intro',
+			'videoControls.skipCredits' => 'Hoppa Ã¶ver eftertexter',
+			'videoControls.nextEpisode' => 'NÃ¤sta avsnitt',
+			'videoControls.subtitleTrack' => ({required Object n}) => 'SpÃ¥r ${n}',
 			'videoControls.subtitleFile' => ({required Object name}) => 'Undertext ${name}',
 			'videoControls.forcedTrack' => ({required Object label}) => '${label} (Forcerad)',
 			'videoControls.osdSubtitlesOff' => 'Undertexter: Av',
@@ -4249,299 +4249,299 @@ extension on TranslationsSv {
 			'videoControls.osdAudio' => ({required Object track}) => 'Ljud: ${track}',
 			'messages.markedAsWatched' => 'Markerad som sedd',
 			'messages.markedAsUnwatched' => 'Markerad som osedd',
-			'messages.markedAsWatchedOffline' => 'Markerad som sedd (synkroniseras när online)',
-			'messages.markedAsUnwatchedOffline' => 'Markerad som osedd (synkroniseras när online)',
+			'messages.markedAsWatchedOffline' => 'Markerad som sedd (synkroniseras nÃ¤r online)',
+			'messages.markedAsUnwatchedOffline' => 'Markerad som osedd (synkroniseras nÃ¤r online)',
 			'messages.autoRemovedWatchedDownload' => ({required Object title}) => 'Automatiskt borttagen: ${title}',
 			'messages.autoRemovedWatchedDownloads' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n, one: 'Tog automatiskt bort ${n} sedd nedladdning', other: 'Tog automatiskt bort ${n} sedda nedladdningar', ), 
-			'messages.removedFromContinueWatching' => 'Borttagen från Fortsätt titta',
+			'messages.removedFromContinueWatching' => 'Borttagen frÃ¥n FortsÃ¤tt titta',
 			'messages.errorLoading' => ({required Object error}) => 'Fel: ${error}',
-			'messages.searchPartialResults' => 'Vissa mediaservrar kunde inte sökas. Visar tillgängliga resultat.',
-			'messages.streamInterrupted' => 'Strömmen avbröts. Tryck på uppspelning eller spola för att försöka igen.',
-			'messages.liveStreamInterrupted' => 'Liveströmmen avbröts. Tryck på uppspelning för att försöka igen.',
-			'messages.fileInfoNotAvailable' => 'Filinformation är inte tillgänglig',
-			'messages.playbackAuthenticationRequired' => 'Logga in på medieservern igen för att spela upp objektet.',
-			'messages.playbackServerUnavailable' => 'Medieservern är inte tillgänglig. Försök igen senare.',
+			'messages.searchPartialResults' => 'Vissa mediaservrar kunde inte sÃ¶kas. Visar tillgÃ¤ngliga resultat.',
+			'messages.streamInterrupted' => 'StrÃ¶mmen avbrÃ¶ts. Tryck pÃ¥ uppspelning eller spola fÃ¶r att fÃ¶rsÃ¶ka igen.',
+			'messages.liveStreamInterrupted' => 'LivestrÃ¶mmen avbrÃ¶ts. Tryck pÃ¥ uppspelning fÃ¶r att fÃ¶rsÃ¶ka igen.',
+			'messages.fileInfoNotAvailable' => 'Filinformation Ã¤r inte tillgÃ¤nglig',
+			'messages.playbackAuthenticationRequired' => 'Logga in pÃ¥ medieservern igen fÃ¶r att spela upp objektet.',
+			'messages.playbackServerUnavailable' => 'Medieservern Ã¤r inte tillgÃ¤nglig. FÃ¶rsÃ¶k igen senare.',
 			'messages.playbackDataInvalid' => 'Servern returnerade ogiltig uppspelningsinformation.',
-			'messages.playbackCancelled' => 'Uppspelningen avbröts.',
+			'messages.playbackCancelled' => 'Uppspelningen avbrÃ¶ts.',
 			'messages.playbackFailed' => 'Det gick inte att starta uppspelningen.',
 			'messages.playbackFailedDetail' => ({required Object error}) => 'Det gick inte att starta uppspelningen: ${error}',
-			'messages.audioOutputFailed' => 'Ljudutgången slutade svara. Kontrollera ljudanslutningen till TV:n eller receivern; om andra appar också saknar ljud, starta om enheten.',
-			'messages.mediaUnavailable' => 'Det här innehållet är inte längre tillgängligt.',
+			'messages.audioOutputFailed' => 'LjudutgÃ¥ngen slutade svara. Kontrollera ljudanslutningen till TV:n eller receivern; om andra appar ocksÃ¥ saknar ljud, starta om enheten.',
+			'messages.mediaUnavailable' => 'Det hÃ¤r innehÃ¥llet Ã¤r inte lÃ¤ngre tillgÃ¤ngligt.',
 			'messages.errorLoadingFileInfo' => ({required Object error}) => 'Fel vid laddning av filinformation: ${error}',
 			'messages.errorLoadingSeries' => 'Fel vid laddning av serie',
-			'messages.musicNotSupported' => 'Musikuppspelning stöds inte ännu',
-			'messages.noDescriptionAvailable' => 'Ingen beskrivning tillgänglig',
-			'messages.noProfilesAvailable' => 'Inga profiler tillgängliga',
-			'messages.contactAdminForProfiles' => 'Kontakta din serveradministratör för att lägga till profiler',
-			'messages.unableToDetermineLibrarySection' => 'Kan inte avgöra biblioteksavdelningen för detta objekt',
+			'messages.musicNotSupported' => 'Musikuppspelning stÃ¶ds inte Ã¤nnu',
+			'messages.noDescriptionAvailable' => 'Ingen beskrivning tillgÃ¤nglig',
+			'messages.noProfilesAvailable' => 'Inga profiler tillgÃ¤ngliga',
+			'messages.contactAdminForProfiles' => 'Kontakta din serveradministratÃ¶r fÃ¶r att lÃ¤gga till profiler',
+			'messages.unableToDetermineLibrarySection' => 'Kan inte avgÃ¶ra biblioteksavdelningen fÃ¶r detta objekt',
 			'messages.logsCleared' => 'Loggar rensade',
 			'messages.logsCopied' => 'Loggar kopierade till urklipp',
-			'messages.noLogsAvailable' => 'Inga loggar tillgängliga',
+			'messages.noLogsAvailable' => 'Inga loggar tillgÃ¤ngliga',
 			'messages.libraryScanning' => ({required Object title}) => 'Skannar "${title}"...',
-			'messages.libraryScanStarted' => ({required Object title}) => 'Biblioteksskanningen har startat för "${title}"',
+			'messages.libraryScanStarted' => ({required Object title}) => 'Biblioteksskanningen har startat fÃ¶r "${title}"',
 			'messages.libraryScanFailed' => ({required Object error}) => 'Det gick inte att skanna biblioteket: ${error}',
-			'messages.metadataRefreshing' => ({required Object title}) => 'Uppdaterar metadata för "${title}"...',
-			'messages.metadataRefreshStarted' => ({required Object title}) => 'Metadatauppdateringen har startat för "${title}"',
+			'messages.metadataRefreshing' => ({required Object title}) => 'Uppdaterar metadata fÃ¶r "${title}"...',
+			'messages.metadataRefreshStarted' => ({required Object title}) => 'Metadatauppdateringen har startat fÃ¶r "${title}"',
 			'messages.metadataRefreshFailed' => ({required Object error}) => 'Det gick inte att uppdatera metadata: ${error}',
-			'messages.logoutConfirm' => 'Är du säker på att du vill logga ut?',
-			'messages.noSeasonsFound' => 'Inga säsonger hittades',
-			'messages.seasonsLoadFailed' => 'Det gick inte att läsa in säsonger',
-			'messages.noEpisodesFound' => 'Inga avsnitt hittades i första säsongen',
+			'messages.logoutConfirm' => 'Ã„r du sÃ¤ker pÃ¥ att du vill logga ut?',
+			'messages.noSeasonsFound' => 'Inga sÃ¤songer hittades',
+			'messages.seasonsLoadFailed' => 'Det gick inte att lÃ¤sa in sÃ¤songer',
+			'messages.noEpisodesFound' => 'Inga avsnitt hittades i fÃ¶rsta sÃ¤songen',
 			'messages.noEpisodesFoundGeneral' => 'Inga avsnitt hittades',
-			'messages.episodesLoadFailed' => 'Det gick inte att läsa in avsnitt',
+			'messages.episodesLoadFailed' => 'Det gick inte att lÃ¤sa in avsnitt',
 			'messages.noResultsFound' => 'Inga resultat hittades',
-			'messages.sleepTimerSet' => ({required Object label}) => 'Sovtimer inställd för ${label}',
-			'messages.noItemsAvailable' => 'Inga objekt tillgängliga',
-			'messages.failedToCreatePlayQueueNoItems' => 'Det gick inte att skapa en uppspelningskö – inga objekt',
+			'messages.sleepTimerSet' => ({required Object label}) => 'Sovtimer instÃ¤lld fÃ¶r ${label}',
+			'messages.noItemsAvailable' => 'Inga objekt tillgÃ¤ngliga',
+			'messages.failedToCreatePlayQueueNoItems' => 'Det gick inte att skapa en uppspelningskÃ¶ â€“ inga objekt',
 			'messages.failedPlayback' => ({required Object action, required Object error}) => 'Det gick inte att ${action}: ${error}',
 			'messages.switchingToCompatiblePlayer' => 'Byter till kompatibel spelare...',
 			'messages.serverLimitTitle' => 'Uppspelningen misslyckades',
-			'messages.serverLimitBody' => 'Serverfel (HTTP 500). En bandbredds-/transkodningsgräns avvisade troligen sessionen. Be ägaren justera den.',
-			'messages.mediaUnreadableTitle' => 'Filen är otillgänglig',
-			'messages.mediaUnreadableBody' => 'Servern hittade objektet men kunde inte läsa dess fil (HTTP 404). Filen har troligen flyttats, tagits bort eller så är dess lagring offline. Be serverägaren kontrollera filen och skanna om biblioteket.',
-			'messages.serverBusyTitle' => 'Strömmen är inte tillgänglig',
-			'messages.serverBusyBody' => 'Servern nekade upprepade gånger att strömma den här filen (HTTP 503). Den kan hålla på att startas om eller vara upptagen, eller så kan lagringen där filen finns vara offline. Försök igen om en stund – om det fortsätter, be serverns ägare att kontrollera servern och lagringen där filen finns.',
-			'messages.playbackNotAllowedTitle' => 'Uppspelning tillåts inte',
-			'messages.playbackNotAllowedBody' => 'Servern vägrade att strömma det här objektet (HTTP 403). Ditt konto kanske inte har behörighet att spela upp det, eller så tillåter servern kanske bara uppspelning i sitt lokala nätverk.',
+			'messages.serverLimitBody' => 'Serverfel (HTTP 500). En bandbredds-/transkodningsgrÃ¤ns avvisade troligen sessionen. Be Ã¤garen justera den.',
+			'messages.mediaUnreadableTitle' => 'Filen Ã¤r otillgÃ¤nglig',
+			'messages.mediaUnreadableBody' => 'Servern hittade objektet men kunde inte lÃ¤sa dess fil (HTTP 404). Filen har troligen flyttats, tagits bort eller sÃ¥ Ã¤r dess lagring offline. Be serverÃ¤garen kontrollera filen och skanna om biblioteket.',
+			'messages.serverBusyTitle' => 'StrÃ¶mmen Ã¤r inte tillgÃ¤nglig',
+			'messages.serverBusyBody' => 'Servern nekade upprepade gÃ¥nger att strÃ¶mma den hÃ¤r filen (HTTP 503). Den kan hÃ¥lla pÃ¥ att startas om eller vara upptagen, eller sÃ¥ kan lagringen dÃ¤r filen finns vara offline. FÃ¶rsÃ¶k igen om en stund â€“ om det fortsÃ¤tter, be serverns Ã¤gare att kontrollera servern och lagringen dÃ¤r filen finns.',
+			'messages.playbackNotAllowedTitle' => 'Uppspelning tillÃ¥ts inte',
+			'messages.playbackNotAllowedBody' => 'Servern vÃ¤grade att strÃ¶mma det hÃ¤r objektet (HTTP 403). Ditt konto kanske inte har behÃ¶righet att spela upp det, eller sÃ¥ tillÃ¥ter servern kanske bara uppspelning i sitt lokala nÃ¤tverk.',
 			'messages.logsUploaded' => 'Loggarna har laddats upp',
 			'messages.logsUploadFailed' => 'Det gick inte att ladda upp loggarna',
 			'messages.logId' => 'Logg-ID',
-			'messages.burnedSubtitlesUseMenu' => 'Undertexterna är inbrända i den här strömmen. Ändra dem via undertextmenyn.',
-			'messages.noVideoUrl' => 'Ingen video-URL är tillgänglig',
-			'messages.playbackNoMediaSources' => 'Servern returnerade inga spelbara mediekällor',
+			'messages.burnedSubtitlesUseMenu' => 'Undertexterna Ã¤r inbrÃ¤nda i den hÃ¤r strÃ¶mmen. Ã„ndra dem via undertextmenyn.',
+			'messages.noVideoUrl' => 'Ingen video-URL Ã¤r tillgÃ¤nglig',
+			'messages.playbackNoMediaSources' => 'Servern returnerade inga spelbara mediekÃ¤llor',
 			'messages.playbackDataNotPrepared' => 'Uppspelningen startades innan uppspelningsinformationen var klar',
-			'messages.streamSelectionUnavailable' => 'Val av ström är inte tillgängligt för den här källan',
-			'messages.streamSelectionFailed' => 'Kunde inte tillämpa de valda strömmarna',
-			'messages.trackSelectionNotRemembered' => 'Det här spårvalet gäller bara den aktuella uppspelningen.',
-			'messages.serverUnavailableForProfile' => 'Ingen server är tillgänglig för den aktiva profilen',
+			'messages.streamSelectionUnavailable' => 'Val av strÃ¶m Ã¤r inte tillgÃ¤ngligt fÃ¶r den hÃ¤r kÃ¤llan',
+			'messages.streamSelectionFailed' => 'Kunde inte tillÃ¤mpa de valda strÃ¶mmarna',
+			'messages.trackSelectionNotRemembered' => 'Det hÃ¤r spÃ¥rvalet gÃ¤ller bara den aktuella uppspelningen.',
+			'messages.serverUnavailableForProfile' => 'Ingen server Ã¤r tillgÃ¤nglig fÃ¶r den aktiva profilen',
 			'subtitlingStyling.text' => 'Text',
 			'subtitlingStyling.border' => 'Kantlinje',
 			'subtitlingStyling.background' => 'Bakgrund',
 			'subtitlingStyling.fontSize' => 'Teckenstorlek',
-			'subtitlingStyling.textColor' => 'Textfärg',
+			'subtitlingStyling.textColor' => 'TextfÃ¤rg',
 			'subtitlingStyling.borderSize' => 'Kantstorlek',
-			'subtitlingStyling.borderColor' => 'Kantfärg',
+			'subtitlingStyling.borderColor' => 'KantfÃ¤rg',
 			'subtitlingStyling.backgroundOpacity' => 'Bakgrundens opacitet',
-			'subtitlingStyling.backgroundColor' => 'Bakgrundsfärg',
+			'subtitlingStyling.backgroundColor' => 'BakgrundsfÃ¤rg',
 			'subtitlingStyling.position' => 'Position',
-			'subtitlingStyling.assOverride' => 'ASS-åsidosättning',
+			'subtitlingStyling.assOverride' => 'ASS-Ã¥sidosÃ¤ttning',
 			'subtitlingStyling.overrideScale' => 'Skala',
 			'subtitlingStyling.overrideForce' => 'Tvinga',
 			'subtitlingStyling.overrideStrip' => 'Ta bort formatering',
-			'subtitlingStyling.positionTop' => 'Överst',
+			'subtitlingStyling.positionTop' => 'Ã–verst',
 			'subtitlingStyling.positionBottom' => 'Nederst',
-			'subtitlingStyling.useMargins' => 'Använd marginaler',
-			'subtitlingStyling.useMarginsDescription' => 'Tillåt textundertexter i utrymmet utanför videon. Formaterade undertexter kan behålla sin ursprungliga placering.',
-			'subtitlingStyling.anchorToScreen' => 'Förankra vid skärmen',
-			'subtitlingStyling.anchorToScreenDescription' => 'Visa textbaserade undertexter i de svarta fälten under bredbildsvideon',
+			'subtitlingStyling.useMargins' => 'AnvÃ¤nd marginaler',
+			'subtitlingStyling.useMarginsDescription' => 'TillÃ¥t textundertexter i utrymmet utanfÃ¶r videon. Formaterade undertexter kan behÃ¥lla sin ursprungliga placering.',
+			'subtitlingStyling.anchorToScreen' => 'FÃ¶rankra vid skÃ¤rmen',
+			'subtitlingStyling.anchorToScreenDescription' => 'Visa textbaserade undertexter i de svarta fÃ¤lten under bredbildsvideon',
 			'subtitlingStyling.bold' => 'Fet',
 			'subtitlingStyling.italic' => 'Kursiv',
-			'subtitlingStyling.renderResolution' => 'Renderingsupplösning',
-			'subtitlingStyling.renderResolutionScreen' => 'Skärmupplösning',
-			'subtitlingStyling.renderResolutionVideo' => 'Videoupplösning',
+			'subtitlingStyling.renderResolution' => 'RenderingsupplÃ¶sning',
+			'subtitlingStyling.renderResolutionScreen' => 'SkÃ¤rmupplÃ¶sning',
+			'subtitlingStyling.renderResolutionVideo' => 'VideoupplÃ¶sning',
 			'mpvConfig.title' => 'mpv.conf',
-			'mpvConfig.description' => 'Avancerade inställningar för videospelaren',
-			'mpvConfig.presets' => 'Förval',
-			'mpvConfig.noPresets' => 'Inga sparade förval',
-			'mpvConfig.saveAsPreset' => 'Spara som förval...',
-			'mpvConfig.presetName' => 'Förvalnamn',
-			'mpvConfig.presetNameHint' => 'Ange ett namn för detta förval',
+			'mpvConfig.description' => 'Avancerade instÃ¤llningar fÃ¶r videospelaren',
+			'mpvConfig.presets' => 'FÃ¶rval',
+			'mpvConfig.noPresets' => 'Inga sparade fÃ¶rval',
+			'mpvConfig.saveAsPreset' => 'Spara som fÃ¶rval...',
+			'mpvConfig.presetName' => 'FÃ¶rvalnamn',
+			'mpvConfig.presetNameHint' => 'Ange ett namn fÃ¶r detta fÃ¶rval',
 			'mpvConfig.loadPreset' => 'Ladda',
 			'mpvConfig.deletePreset' => 'Ta bort',
-			'mpvConfig.presetSaved' => 'Förval sparat',
-			'mpvConfig.presetLoaded' => 'Förval laddat',
-			'mpvConfig.presetDeleted' => 'Förval borttaget',
-			'mpvConfig.confirmDeletePreset' => 'Är du säker på att du vill ta bort detta förval?',
+			'mpvConfig.presetSaved' => 'FÃ¶rval sparat',
+			'mpvConfig.presetLoaded' => 'FÃ¶rval laddat',
+			'mpvConfig.presetDeleted' => 'FÃ¶rval borttaget',
+			'mpvConfig.confirmDeletePreset' => 'Ã„r du sÃ¤ker pÃ¥ att du vill ta bort detta fÃ¶rval?',
 			'mpvConfig.configPlaceholder' => 'gpu-api=vulkan\nhwdec=auto\n# comment',
 			'mpvConfig.lineHint' => 'option=value',
-			'mpvConfig.addLine' => 'Lägg till rad',
+			'mpvConfig.addLine' => 'LÃ¤gg till rad',
 			'mpvConfig.removeLine' => 'Ta bort rad',
-			'mpvConfig.embeddedVoHint' => 'vo, gpu-context och gpu-api ignoreras på Linux: inbäddad video renderas alltid via vo=libmpv på videoplanet, och gpu-next (som compute-shaders som ArtCNN behöver) kan inte köras inbäddat.',
-			'dialog.confirmAction' => 'Bekräfta åtgärd',
-			'profiles.addPlezyProfile' => 'Lägg till Plezy-profil',
-			'profiles.switchingProfile' => 'Byter profil…',
+			'mpvConfig.embeddedVoHint' => 'vo, gpu-context och gpu-api ignoreras pÃ¥ Linux: inbÃ¤ddad video renderas alltid via vo=libmpv pÃ¥ videoplanet, och gpu-next (som compute-shaders som ArtCNN behÃ¶ver) kan inte kÃ¶ras inbÃ¤ddat.',
+			'dialog.confirmAction' => 'BekrÃ¤fta Ã¥tgÃ¤rd',
+			'profiles.addPlezyProfile' => 'LÃ¤gg till Frenzy-profil',
+			'profiles.switchingProfile' => 'Byter profilâ€¦',
 			'profiles.deleteThisProfileTitle' => 'Ta bort denna profil?',
-			'profiles.deleteThisProfileMessage' => ({required Object displayName}) => 'Ta bort ${displayName}. Anslutningar påverkas inte.',
+			'profiles.deleteThisProfileMessage' => ({required Object displayName}) => 'Ta bort ${displayName}. Anslutningar pÃ¥verkas inte.',
 			'profiles.active' => 'Aktiv',
 			'profiles.manage' => 'Hantera',
 			'profiles.delete' => 'Ta bort',
 			'profiles.signOut' => 'Logga ut',
-			'profiles.signOutPlexTitle' => 'Logga ut från Plex?',
-			'profiles.signOutPlexMessage' => ({required Object displayName}) => 'Ta bort ${displayName} och alla Plex Home-användare? Du kan logga in igen när som helst.',
-			'profiles.signOutPlexDeleteDownloads' => 'Ta även bort nedladdningar',
-			'profiles.signOutPlexDeleteDownloadsDescription' => 'Annars ligger de kvar på den här enheten och kommer tillbaka när du loggar in på det här kontot igen.',
-			'profiles.signedOutPlex' => 'Utloggad från Plex.',
+			'profiles.signOutPlexTitle' => 'Logga ut frÃ¥n Plex?',
+			'profiles.signOutPlexMessage' => ({required Object displayName}) => 'Ta bort ${displayName} och alla Plex Home-anvÃ¤ndare? Du kan logga in igen nÃ¤r som helst.',
+			'profiles.signOutPlexDeleteDownloads' => 'Ta Ã¤ven bort nedladdningar',
+			'profiles.signOutPlexDeleteDownloadsDescription' => 'Annars ligger de kvar pÃ¥ den hÃ¤r enheten och kommer tillbaka nÃ¤r du loggar in pÃ¥ det hÃ¤r kontot igen.',
+			'profiles.signedOutPlex' => 'Utloggad frÃ¥n Plex.',
 			'profiles.signOutFailed' => 'Utloggningen misslyckades.',
 			'profiles.sectionTitle' => 'Profiler',
-			'profiles.summarySingle' => 'Lägg till profiler för att kombinera hanterade användare och lokala identiteter',
-			'profiles.summaryMultipleWithActive' => ({required Object count, required Object activeName}) => '${count} profiler · aktiv: ${activeName}',
+			'profiles.summarySingle' => 'LÃ¤gg till profiler fÃ¶r att kombinera hanterade anvÃ¤ndare och lokala identiteter',
+			'profiles.summaryMultipleWithActive' => ({required Object count, required Object activeName}) => '${count} profiler Â· aktiv: ${activeName}',
 			'profiles.summaryMultiple' => ({required Object count}) => '${count} profiler',
 			'profiles.removeConnectionTitle' => 'Ta bort anslutningen?',
-			'profiles.removeConnectionMessage' => ({required Object connectionLabel, required Object displayName}) => 'Ta bort åtkomsten till ${connectionLabel} för ${displayName}. Andra profiler behåller den.',
+			'profiles.removeConnectionMessage' => ({required Object connectionLabel, required Object displayName}) => 'Ta bort Ã¥tkomsten till ${connectionLabel} fÃ¶r ${displayName}. Andra profiler behÃ¥ller den.',
 			'profiles.deleteProfileTitle' => 'Ta bort profilen?',
-			'profiles.deleteProfileMessage' => ({required Object displayName}) => 'Ta bort ${displayName} och profilens anslutningar. Servrarna förblir tillgängliga.',
+			'profiles.deleteProfileMessage' => ({required Object displayName}) => 'Ta bort ${displayName} och profilens anslutningar. Servrarna fÃ¶rblir tillgÃ¤ngliga.',
 			'profiles.profileNameLabel' => 'Profilnamn',
 			'profiles.pinProtectionLabel' => 'PIN-skydd',
-			'profiles.pinManagedByPlex' => 'PIN hanteras av Plex. Redigera på plex.tv.',
-			'profiles.noPinSetEditOnPlex' => 'Ingen PIN angiven. För att kräva en, redigera Home-användaren på plex.tv.',
+			'profiles.pinManagedByPlex' => 'PIN hanteras av Plex. Redigera pÃ¥ plex.tv.',
+			'profiles.noPinSetEditOnPlex' => 'Ingen PIN angiven. FÃ¶r att krÃ¤va en, redigera Home-anvÃ¤ndaren pÃ¥ plex.tv.',
 			'profiles.setPin' => 'Ange PIN',
 			'profiles.setPinTitle' => 'Ange PIN',
-			'profiles.confirmPinTitle' => 'Bekräfta PIN',
+			'profiles.confirmPinTitle' => 'BekrÃ¤fta PIN',
 			'profiles.pinSet' => 'PIN angiven',
-			'profiles.changePin' => 'Ändra',
+			'profiles.changePin' => 'Ã„ndra',
 			'profiles.removePin' => 'Ta bort',
 			'profiles.connectionsLabel' => 'Anslutningar',
-			'profiles.add' => 'Lägg till',
+			'profiles.add' => 'LÃ¤gg till',
 			'profiles.deleteProfileButton' => 'Ta bort profil',
-			'profiles.noConnectionsHint' => 'Inga anslutningar — lägg till en för att använda den här profilen.',
+			'profiles.noConnectionsHint' => 'Inga anslutningar â€” lÃ¤gg till en fÃ¶r att anvÃ¤nda den hÃ¤r profilen.',
 			'profiles.noConnections' => 'Inga anslutningar',
 			'profiles.plexHomeAccount' => 'Plex Home-konto',
 			'profiles.plexAccountChip' => ({required Object account}) => 'Plex-konto: ${account}',
 			'profiles.plexAccountUserChip' => ({required Object user, required Object account}) => '${user} via ${account}',
 			'profiles.connectionDefault' => 'Standard',
 			'profiles.connectionAs' => ({required Object displayName}) => 'som ${displayName}',
-			'profiles.makeDefault' => 'Gör till standard',
+			'profiles.makeDefault' => 'GÃ¶r till standard',
 			'profiles.removeConnection' => 'Ta bort',
 			'profiles.profileRenamed' => 'Profilen har bytt namn.',
-			'profiles.borrowAddTo' => ({required Object displayName}) => 'Lägg till i ${displayName}',
-			'profiles.borrowExplain' => 'Låna en annan profils anslutning. PIN-skyddade profiler kräver en PIN.',
-			'profiles.borrowEmpty' => 'Inget att låna ännu.',
-			'profiles.borrowEmptySubtitle' => 'Anslut Plex, Jellyfin eller Emby till en annan profil först.',
-			'profiles.borrowLoadFailed' => 'Det gick inte att läsa in tillgängliga anslutningar. Försök igen.',
-			'profiles.borrowFromProfile' => ({required Object displayName}) => 'Från ${displayName}',
-			'profiles.borrowConnectionBorrowed' => 'Anslutning lånad.',
-			'profiles.borrowFailed' => 'Kunde inte låna anslutningen.',
+			'profiles.borrowAddTo' => ({required Object displayName}) => 'LÃ¤gg till i ${displayName}',
+			'profiles.borrowExplain' => 'LÃ¥na en annan profils anslutning. PIN-skyddade profiler krÃ¤ver en PIN.',
+			'profiles.borrowEmpty' => 'Inget att lÃ¥na Ã¤nnu.',
+			'profiles.borrowEmptySubtitle' => 'Anslut Plex, Jellyfin eller Emby till en annan profil fÃ¶rst.',
+			'profiles.borrowLoadFailed' => 'Det gick inte att lÃ¤sa in tillgÃ¤ngliga anslutningar. FÃ¶rsÃ¶k igen.',
+			'profiles.borrowFromProfile' => ({required Object displayName}) => 'FrÃ¥n ${displayName}',
+			'profiles.borrowConnectionBorrowed' => 'Anslutning lÃ¥nad.',
+			'profiles.borrowFailed' => 'Kunde inte lÃ¥na anslutningen.',
 			'profiles.incorrectPin' => 'Fel PIN.',
-			'profiles.incorrectPinTryAgain' => 'Fel PIN. Försök igen.',
-			'profiles.sourceProfileMissingParentAccount' => 'Källprofilen saknar sitt överordnade konto.',
-			'profiles.failedToLoadHomeUsers' => 'Kunde inte läsa in dina Plex Home-användare. Kontrollera anslutningen och försök igen.',
+			'profiles.incorrectPinTryAgain' => 'Fel PIN. FÃ¶rsÃ¶k igen.',
+			'profiles.sourceProfileMissingParentAccount' => 'KÃ¤llprofilen saknar sitt Ã¶verordnade konto.',
+			'profiles.failedToLoadHomeUsers' => 'Kunde inte lÃ¤sa in dina Plex Home-anvÃ¤ndare. Kontrollera anslutningen och fÃ¶rsÃ¶k igen.',
 			'profiles.failedToVerifyPin' => 'Kunde inte verifiera PIN.',
 			'profiles.newProfile' => 'Ny profil',
-			'profiles.profileNameHint' => 't.ex. Gäster, Barn eller Familjerum',
+			'profiles.profileNameHint' => 't.ex. GÃ¤ster, Barn eller Familjerum',
 			'profiles.pinProtectionOptional' => 'PIN-skydd (valfritt)',
-			'profiles.pinExplain' => 'En fyrsiffrig PIN-kod krävs för att byta profil.',
-			'profiles.continueButton' => 'Fortsätt',
-			'profiles.pinsDontMatch' => 'PIN-koderna stämmer inte överens',
-			'profiles.tokenIdentityMismatch' => 'Plex-profiltoken kopplades till en oväntad server',
+			'profiles.pinExplain' => 'En fyrsiffrig PIN-kod krÃ¤vs fÃ¶r att byta profil.',
+			'profiles.continueButton' => 'FortsÃ¤tt',
+			'profiles.pinsDontMatch' => 'PIN-koderna stÃ¤mmer inte Ã¶verens',
+			'profiles.tokenIdentityMismatch' => 'Plex-profiltoken kopplades till en ovÃ¤ntad server',
 			'connections.sectionTitle' => 'Anslutningar',
 			_ => null,
 		} ?? switch (path) {
-			'connections.addConnection' => 'Lägg till anslutning',
+			'connections.addConnection' => 'LÃ¤gg till anslutning',
 			'connections.addConnectionSubtitleNoProfile' => 'Logga in med Plex eller anslut en Jellyfin- eller Emby-server',
-			'connections.addConnectionSubtitleScoped' => ({required Object displayName}) => 'Lägg till för ${displayName}: Plex, Jellyfin, Emby eller en annan profilanslutning',
-			'connections.sessionExpiredOne' => ({required Object name}) => 'Sessionen har gått ut för ${name}',
-			'connections.sessionExpiredMany' => ({required Object count}) => 'Sessionen har gått ut för ${count} servrar',
-			'connections.accessDeniedOne' => ({required Object name}) => '${name} nekade åtkomst för det här kontot',
-			'connections.accessDeniedMany' => ({required Object count}) => '${count} servrar nekade åtkomst för det här kontot',
+			'connections.addConnectionSubtitleScoped' => ({required Object displayName}) => 'LÃ¤gg till fÃ¶r ${displayName}: Plex, Jellyfin, Emby eller en annan profilanslutning',
+			'connections.sessionExpiredOne' => ({required Object name}) => 'Sessionen har gÃ¥tt ut fÃ¶r ${name}',
+			'connections.sessionExpiredMany' => ({required Object count}) => 'Sessionen har gÃ¥tt ut fÃ¶r ${count} servrar',
+			'connections.accessDeniedOne' => ({required Object name}) => '${name} nekade Ã¥tkomst fÃ¶r det hÃ¤r kontot',
+			'connections.accessDeniedMany' => ({required Object count}) => '${count} servrar nekade Ã¥tkomst fÃ¶r det hÃ¤r kontot',
 			'connections.signInAgain' => 'Logga in igen',
 			'connections.editMediaBrowserTitle' => ({required Object product}) => 'Redigera ${product}-anslutning',
-			'connections.editMediaBrowserIntro' => ({required Object serverName}) => 'Lägg till eller ta bort URL:er för ${serverName}. Plezy använder den nåbara URL:en med lägst latens.',
-			'accountPreferences.sectionTitle' => 'Kontoinställningar',
-			'accountPreferences.hubSubtitleSingle' => ({required Object account}) => 'Ljud-, undertext- och biblioteksalternativ sparade på ${account}',
-			'accountPreferences.hubSubtitleMultiple' => ({required Object count}) => 'Ljud-, undertext- och biblioteksalternativ sparade på ${count} konton',
-			'accountPreferences.pickAccount' => 'Varje konto lagrar sina egna inställningar. Välj det du vill redigera.',
-			'accountPreferences.storedOnAccount' => 'Dessa alternativ sparas på själva kontot, så alla appar som är inloggade på det använder dem — inklusive Plezy på dina andra enheter.',
+			'connections.editMediaBrowserIntro' => ({required Object serverName}) => 'LÃ¤gg till eller ta bort URL:er fÃ¶r ${serverName}. Frenzy anvÃ¤nder den nÃ¥bara URL:en med lÃ¤gst latens.',
+			'accountPreferences.sectionTitle' => 'KontoinstÃ¤llningar',
+			'accountPreferences.hubSubtitleSingle' => ({required Object account}) => 'Ljud-, undertext- och biblioteksalternativ sparade pÃ¥ ${account}',
+			'accountPreferences.hubSubtitleMultiple' => ({required Object count}) => 'Ljud-, undertext- och biblioteksalternativ sparade pÃ¥ ${count} konton',
+			'accountPreferences.pickAccount' => 'Varje konto lagrar sina egna instÃ¤llningar. VÃ¤lj det du vill redigera.',
+			'accountPreferences.storedOnAccount' => 'Dessa alternativ sparas pÃ¥ sjÃ¤lva kontot, sÃ¥ alla appar som Ã¤r inloggade pÃ¥ det anvÃ¤nder dem â€” inklusive Frenzy pÃ¥ dina andra enheter.',
 			'accountPreferences.noAccounts' => 'Inga konton att konfigurera',
-			'accountPreferences.noAccountsHint' => 'Logga in på Plex, eller anslut en Jellyfin- eller Emby-server, så visas de inställningar som lagras på det kontot här.',
-			'accountPreferences.unavailable' => 'Det går inte att nå detta konto',
-			'accountPreferences.loadFailed' => 'Det gick inte att läsa in dessa inställningar',
+			'accountPreferences.noAccountsHint' => 'Logga in pÃ¥ Plex, eller anslut en Jellyfin- eller Emby-server, sÃ¥ visas de instÃ¤llningar som lagras pÃ¥ det kontot hÃ¤r.',
+			'accountPreferences.unavailable' => 'Det gÃ¥r inte att nÃ¥ detta konto',
+			'accountPreferences.loadFailed' => 'Det gick inte att lÃ¤sa in dessa instÃ¤llningar',
 			'accountPreferences.noPreference' => 'Ingen preferens',
 			'accountPreferences.notSet' => 'Inte angiven',
 			'accountPreferences.groups.audioAndSubtitles' => 'Ljud och undertexter',
 			'accountPreferences.groups.libraryDisplay' => 'Bibliotek',
 			'accountPreferences.groups.personalMedia' => 'Personliga media',
-			'accountPreferences.preferredAudioLanguage' => 'Föredraget ljudspråk',
-			'accountPreferences.autoSelectAudio' => 'Välj ljud efter språk',
-			'accountPreferences.autoSelectAudioDescription' => 'Av behåller det ljudspår som filen markerar som standard.',
-			'accountPreferences.preferredSubtitleLanguage' => 'Föredraget undertextspråk',
+			'accountPreferences.preferredAudioLanguage' => 'FÃ¶redraget ljudsprÃ¥k',
+			'accountPreferences.autoSelectAudio' => 'VÃ¤lj ljud efter sprÃ¥k',
+			'accountPreferences.autoSelectAudioDescription' => 'Av behÃ¥ller det ljudspÃ¥r som filen markerar som standard.',
+			'accountPreferences.preferredSubtitleLanguage' => 'FÃ¶redraget undertextsprÃ¥k',
 			'accountPreferences.subtitleMode' => 'Aktivera undertexter',
 			'accountPreferences.subtitleModes.none' => 'Manuellt vald',
-			'accountPreferences.subtitleModes.noneDescription' => 'Slår aldrig på undertexter av sig själv.',
-			'accountPreferences.subtitleModes.defaultMode' => 'Följ spårens flaggor',
-			'accountPreferences.subtitleModes.defaultModeDescription' => 'Använd de standard- och forcerade flaggor som lagras på varje undertextspår.',
+			'accountPreferences.subtitleModes.noneDescription' => 'SlÃ¥r aldrig pÃ¥ undertexter av sig sjÃ¤lv.',
+			'accountPreferences.subtitleModes.defaultMode' => 'FÃ¶lj spÃ¥rens flaggor',
+			'accountPreferences.subtitleModes.defaultModeDescription' => 'AnvÃ¤nd de standard- och forcerade flaggor som lagras pÃ¥ varje undertextspÃ¥r.',
 			'accountPreferences.subtitleModes.always' => 'Alltid aktiverad',
-			'accountPreferences.subtitleModes.alwaysDescription' => 'Slå på ett undertextspår på det föredragna språket när ett sådant finns.',
+			'accountPreferences.subtitleModes.alwaysDescription' => 'SlÃ¥ pÃ¥ ett undertextspÃ¥r pÃ¥ det fÃ¶redragna sprÃ¥ket nÃ¤r ett sÃ¥dant finns.',
 			'accountPreferences.subtitleModes.onlyForced' => 'Endast forcerade undertexter',
-			'accountPreferences.subtitleModes.onlyForcedDescription' => 'Ladda endast spår som är markerade som forcerade.',
-			'accountPreferences.subtitleModes.smart' => 'Visas med ljud på främmande språk',
-			'accountPreferences.subtitleModes.smartDescription' => 'Slå på undertexter endast när ljudet är på ett annat språk.',
+			'accountPreferences.subtitleModes.onlyForcedDescription' => 'Ladda endast spÃ¥r som Ã¤r markerade som forcerade.',
+			'accountPreferences.subtitleModes.smart' => 'Visas med ljud pÃ¥ frÃ¤mmande sprÃ¥k',
+			'accountPreferences.subtitleModes.smartDescription' => 'SlÃ¥ pÃ¥ undertexter endast nÃ¤r ljudet Ã¤r pÃ¥ ett annat sprÃ¥k.',
 			'accountPreferences.subtitleAccessibility' => 'SDH-undertexter',
-			'accountPreferences.subtitleAccessibilityOptions.preferNonSdh' => 'Föredra icke-SDH-undertexter',
-			'accountPreferences.subtitleAccessibilityOptions.preferSdh' => 'Föredra SDH-undertexter',
+			'accountPreferences.subtitleAccessibilityOptions.preferNonSdh' => 'FÃ¶redra icke-SDH-undertexter',
+			'accountPreferences.subtitleAccessibilityOptions.preferSdh' => 'FÃ¶redra SDH-undertexter',
 			'accountPreferences.subtitleAccessibilityOptions.onlySdh' => 'Endast SDH-undertexter',
 			'accountPreferences.subtitleAccessibilityOptions.onlyNonSdh' => 'Endast icke-SDH-undertexter',
 			'accountPreferences.forcedSubtitles' => 'Forcerade undertexter',
-			'accountPreferences.forcedSubtitleOptions.preferNonForced' => 'Föredra icke-forcerade undertexter',
-			'accountPreferences.forcedSubtitleOptions.preferForced' => 'Föredra forcerade undertexter',
+			'accountPreferences.forcedSubtitleOptions.preferNonForced' => 'FÃ¶redra icke-forcerade undertexter',
+			'accountPreferences.forcedSubtitleOptions.preferForced' => 'FÃ¶redra forcerade undertexter',
 			'accountPreferences.forcedSubtitleOptions.onlyForced' => 'Endast forcerade undertexter',
 			'accountPreferences.forcedSubtitleOptions.onlyNonForced' => 'Endast icke-forcerade undertexter',
 			'accountPreferences.displayMissingEpisodes' => 'Visa saknade avsnitt',
-			'accountPreferences.displayMissingEpisodesDescription' => 'Lista avsnitt som servern känner till men som saknar fil.',
-			'accountPreferences.hidePlayedInLatest' => 'Dölj sedda objekt i Senaste',
-			'accountPreferences.hidePlayedInLatestDescription' => 'Lämna objekt du redan har sett utanför serverns Senaste-rader.',
+			'accountPreferences.displayMissingEpisodesDescription' => 'Lista avsnitt som servern kÃ¤nner till men som saknar fil.',
+			'accountPreferences.hidePlayedInLatest' => 'DÃ¶lj sedda objekt i Senaste',
+			'accountPreferences.hidePlayedInLatestDescription' => 'LÃ¤mna objekt du redan har sett utanfÃ¶r serverns Senaste-rader.',
 			'accountPreferences.displayCollectionsView' => 'Visa vyn Samlingar',
 			'accountPreferences.displayCollectionsViewDescription' => 'Visa serverns Samlingar-vy tillsammans med dina bibliotek.',
-			'accountPreferences.rewatchingInNextUp' => 'Behåll omtittade serier i Nästa',
-			'accountPreferences.rewatchingInNextUpDescription' => 'När du har sett klart en serie och börjar om följer Nästa med i omtittningen i stället för att släppa serien.',
+			'accountPreferences.rewatchingInNextUp' => 'BehÃ¥ll omtittade serier i NÃ¤sta',
+			'accountPreferences.rewatchingInNextUpDescription' => 'NÃ¤r du har sett klart en serie och bÃ¶rjar om fÃ¶ljer NÃ¤sta med i omtittningen i stÃ¤llet fÃ¶r att slÃ¤ppa serien.',
 			'accountPreferences.watchedIndicator' => 'Seddmarkeringar',
 			'accountPreferences.watchedIndicatorOptions.none' => 'Aldrig',
 			'accountPreferences.watchedIndicatorOptions.moviesAndShows' => 'Filmer och TV-serier',
 			'accountPreferences.watchedIndicatorOptions.movies' => 'Endast filmer',
 			'accountPreferences.watchedIndicatorOptions.shows' => 'Endast TV-serier',
 			'accountPreferences.mediaReviewsVisibility' => 'Betyg och recensioner',
-			'accountPreferences.mediaReviewsOptions.usersAndCritics' => 'Användare och kritiker',
-			'accountPreferences.mediaReviewsOptions.usersOnly' => 'Endast användare',
+			'accountPreferences.mediaReviewsOptions.usersAndCritics' => 'AnvÃ¤ndare och kritiker',
+			'accountPreferences.mediaReviewsOptions.usersOnly' => 'Endast anvÃ¤ndare',
 			'accountPreferences.mediaReviewsOptions.criticsOnly' => 'Endast kritiker',
 			'accountPreferences.mediaReviewsOptions.nobody' => 'Dolda',
-			'discover.title' => 'Upptäck',
-			'discover.noContentAvailable' => 'Inget innehåll tillgängligt',
-			'discover.addMediaToLibraries' => 'Lägg till medieinnehåll i dina bibliotek',
-			'discover.continueWatching' => 'Fortsätt titta',
-			'discover.continueWatchingIn' => ({required Object library}) => 'Fortsätt titta i ${library}',
-			'discover.nextUp' => 'Nästa',
-			'discover.nextUpIn' => ({required Object library}) => 'Nästa i ${library}',
+			'discover.title' => 'UpptÃ¤ck',
+			'discover.noContentAvailable' => 'Inget innehÃ¥ll tillgÃ¤ngligt',
+			'discover.addMediaToLibraries' => 'LÃ¤gg till medieinnehÃ¥ll i dina bibliotek',
+			'discover.continueWatching' => 'FortsÃ¤tt titta',
+			'discover.continueWatchingIn' => ({required Object library}) => 'FortsÃ¤tt titta i ${library}',
+			'discover.nextUp' => 'NÃ¤sta',
+			'discover.nextUpIn' => ({required Object library}) => 'NÃ¤sta i ${library}',
 			'discover.recentlyAdded' => 'Nyligen tillagda',
 			'discover.recentlyAddedIn' => ({required Object library}) => 'Nyligen tillagda i ${library}',
 			'discover.latestAlbumsIn' => ({required Object library}) => 'Senaste albumen i ${library}',
 			'discover.recentlyPlayedIn' => ({required Object library}) => 'Nyligen spelade i ${library}',
 			'discover.mostPlayedIn' => ({required Object library}) => 'Mest spelade i ${library}',
 			'discover.playEpisode' => ({required Object season, required Object episode}) => 'S${season}E${episode}',
-			'discover.overview' => 'Översikt',
-			'discover.cast' => 'Rollbesättning',
+			'discover.overview' => 'Ã–versikt',
+			'discover.cast' => 'RollbesÃ¤ttning',
 			'discover.extras' => 'Trailrar och extramaterial',
 			'discover.studio' => 'Studio',
 			'discover.rating' => 'Betyg',
-			'discover.director' => 'Regissör',
-			'discover.directors' => 'Regissörer',
+			'discover.director' => 'RegissÃ¶r',
+			'discover.directors' => 'RegissÃ¶rer',
 			'discover.movie' => 'Film',
 			'discover.tvShow' => 'TV-serie',
 			'discover.minutesLeft' => ({required Object minutes}) => '${minutes} min kvar',
-			'discover.moreLikeThis' => 'Mer liknande innehåll',
+			'discover.moreLikeThis' => 'Mer liknande innehÃ¥ll',
 			'discover.titleCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n, one: '${n} titel', other: '${n} titlar', ), 
-			'discover.person.born' => 'Född',
-			'discover.person.died' => 'Död',
-			'discover.person.birthplace' => 'Födelseort',
-			'discover.person.dateWithAge' => ({required Object date, required Object age}) => '${date} (${age} år)',
-			'discover.person.dateWithAgeAtDeath' => ({required Object date, required Object age}) => '${date} (blev ${age} år)',
-			'errors.searchFailed' => ({required Object error}) => 'Sökningen misslyckades: ${error}',
-			'errors.searchUnavailable' => 'Sökningen kunde inte nå någon medieserver.',
-			'errors.connectionTimeout' => ({required Object context}) => 'Anslutningen tog för lång tid när ${context} lästes in',
+			'discover.person.born' => 'FÃ¶dd',
+			'discover.person.died' => 'DÃ¶d',
+			'discover.person.birthplace' => 'FÃ¶delseort',
+			'discover.person.dateWithAge' => ({required Object date, required Object age}) => '${date} (${age} Ã¥r)',
+			'discover.person.dateWithAgeAtDeath' => ({required Object date, required Object age}) => '${date} (blev ${age} Ã¥r)',
+			'errors.searchFailed' => ({required Object error}) => 'SÃ¶kningen misslyckades: ${error}',
+			'errors.searchUnavailable' => 'SÃ¶kningen kunde inte nÃ¥ nÃ¥gon medieserver.',
+			'errors.connectionTimeout' => ({required Object context}) => 'Anslutningen tog fÃ¶r lÃ¥ng tid nÃ¤r ${context} lÃ¤stes in',
 			'errors.connectionFailed' => 'Det gick inte att ansluta till medieservern',
-			'errors.unableToLoad' => ({required Object context}) => 'Det gick inte att läsa in ${context}. Försök igen.',
-			'errors.noClientAvailable' => 'Ingen klient är tillgänglig',
+			'errors.unableToLoad' => ({required Object context}) => 'Det gick inte att lÃ¤sa in ${context}. FÃ¶rsÃ¶k igen.',
+			'errors.noClientAvailable' => 'Ingen klient Ã¤r tillgÃ¤nglig',
 			'errors.pleaseEnterToken' => 'Ange en token',
 			'errors.invalidToken' => 'Ogiltig token',
 			'errors.failedToVerifyToken' => ({required Object error}) => 'Det gick inte att verifiera token: ${error}',
 			'errors.failedToSwitchProfile' => ({required Object displayName}) => 'Det gick inte att byta till ${displayName}',
 			'errors.failedToDeleteProfile' => ({required Object displayName}) => 'Det gick inte att ta bort ${displayName}',
 			'errors.failedToRate' => 'Det gick inte att uppdatera betyget',
-			'errors.reasonTimedOut' => 'anslutningen tog för lång tid',
-			'errors.reasonUnreachable' => 'det gick inte att nå servern',
-			'errors.reasonRefused' => 'servern nekade begäran',
-			'errors.reasonNotFound' => 'objektet finns inte längre på servern',
+			'errors.reasonTimedOut' => 'anslutningen tog fÃ¶r lÃ¥ng tid',
+			'errors.reasonUnreachable' => 'det gick inte att nÃ¥ servern',
+			'errors.reasonRefused' => 'servern nekade begÃ¤ran',
+			'errors.reasonNotFound' => 'objektet finns inte lÃ¤ngre pÃ¥ servern',
 			'errors.reasonServerError' => 'servern rapporterade ett fel',
-			'errors.reasonCancelled' => 'begäran avbröts',
-			'errors.reasonUnexpected' => 'ett oväntat fel uppstod',
+			'errors.reasonCancelled' => 'begÃ¤ran avbrÃ¶ts',
+			'errors.reasonUnexpected' => 'ett ovÃ¤ntat fel uppstod',
 			'libraries.title' => 'Bibliotek',
 			'libraries.fallbackTitle' => 'Bibliotek',
 			'libraries.scanLibraryFiles' => 'Skanna biblioteksfiler',
@@ -4549,82 +4549,82 @@ extension on TranslationsSv {
 			'libraries.analyze' => 'Analysera',
 			'libraries.analyzeLibrary' => 'Analysera bibliotek',
 			'libraries.refreshMetadata' => 'Uppdatera metadata',
-			'libraries.emptyTrash' => 'Töm papperskorg',
-			'libraries.emptyingTrash' => ({required Object title}) => 'Tömmer papperskorgen för "${title}"...',
-			'libraries.trashEmptied' => ({required Object title}) => 'Papperskorgen har tömts för "${title}"',
-			'libraries.failedToEmptyTrash' => ({required Object error}) => 'Det gick inte att tömma papperskorgen: ${error}',
+			'libraries.emptyTrash' => 'TÃ¶m papperskorg',
+			'libraries.emptyingTrash' => ({required Object title}) => 'TÃ¶mmer papperskorgen fÃ¶r "${title}"...',
+			'libraries.trashEmptied' => ({required Object title}) => 'Papperskorgen har tÃ¶mts fÃ¶r "${title}"',
+			'libraries.failedToEmptyTrash' => ({required Object error}) => 'Det gick inte att tÃ¶mma papperskorgen: ${error}',
 			'libraries.analyzing' => ({required Object title}) => 'Analyserar "${title}"...',
-			'libraries.analysisStarted' => ({required Object title}) => 'Analysen har startat för "${title}"',
+			'libraries.analysisStarted' => ({required Object title}) => 'Analysen har startat fÃ¶r "${title}"',
 			'libraries.failedToAnalyze' => ({required Object error}) => 'Det gick inte att analysera biblioteket: ${error}',
 			'libraries.noLibrariesFound' => 'Inga bibliotek hittades',
-			'libraries.allLibrariesHidden' => 'Alla bibliotek är dolda',
+			'libraries.allLibrariesHidden' => 'Alla bibliotek Ã¤r dolda',
 			'libraries.hiddenLibrariesCount' => ({required Object count}) => 'Dolda bibliotek (${count})',
-			'libraries.thisLibraryIsEmpty' => 'Detta bibliotek är tomt',
+			'libraries.thisLibraryIsEmpty' => 'Detta bibliotek Ã¤r tomt',
 			'libraries.noItemsMatchFilters' => 'Inga objekt matchar de aktiva filtren',
-			'libraries.resetFilters' => 'Återställ filter',
+			'libraries.resetFilters' => 'Ã…terstÃ¤ll filter',
 			'libraries.all' => 'Alla',
 			'libraries.clearAll' => 'Rensa alla',
-			'libraries.scanLibraryConfirm' => ({required Object title}) => 'Är du säker på att du vill skanna "${title}"?',
-			'libraries.analyzeLibraryConfirm' => ({required Object title}) => 'Är du säker på att du vill analysera "${title}"?',
-			'libraries.refreshMetadataConfirm' => ({required Object title}) => 'Är du säker på att du vill uppdatera metadata för "${title}"?',
-			'libraries.emptyTrashConfirm' => ({required Object title}) => 'Är du säker på att du vill tömma papperskorgen för "${title}"?',
+			'libraries.scanLibraryConfirm' => ({required Object title}) => 'Ã„r du sÃ¤ker pÃ¥ att du vill skanna "${title}"?',
+			'libraries.analyzeLibraryConfirm' => ({required Object title}) => 'Ã„r du sÃ¤ker pÃ¥ att du vill analysera "${title}"?',
+			'libraries.refreshMetadataConfirm' => ({required Object title}) => 'Ã„r du sÃ¤ker pÃ¥ att du vill uppdatera metadata fÃ¶r "${title}"?',
+			'libraries.emptyTrashConfirm' => ({required Object title}) => 'Ã„r du sÃ¤ker pÃ¥ att du vill tÃ¶mma papperskorgen fÃ¶r "${title}"?',
 			'libraries.manageLibraries' => 'Hantera bibliotek',
 			'libraries.sort' => 'Sortera',
 			'libraries.sortBy' => 'Sortera efter',
 			'libraries.filters' => 'Filter',
-			'libraries.confirmActionMessage' => 'Är du säker på att du vill utföra denna åtgärd?',
+			'libraries.confirmActionMessage' => 'Ã„r du sÃ¤ker pÃ¥ att du vill utfÃ¶ra denna Ã¥tgÃ¤rd?',
 			'libraries.showLibrary' => 'Visa bibliotek',
-			'libraries.hideLibrary' => 'Dölj bibliotek',
+			'libraries.hideLibrary' => 'DÃ¶lj bibliotek',
 			'libraries.libraryOptions' => 'Biblioteksalternativ',
-			'libraries.content' => 'bibliotekets innehåll',
-			'libraries.selectLibrary' => 'Välj bibliotek',
+			'libraries.content' => 'bibliotekets innehÃ¥ll',
+			'libraries.selectLibrary' => 'VÃ¤lj bibliotek',
 			'libraries.filtersWithCount' => ({required Object count}) => 'Filter (${count})',
-			'libraries.noRecommendations' => 'Inga rekommendationer tillgängliga',
-			'libraries.noCollections' => 'Inga samlingar i det här biblioteket',
+			'libraries.noRecommendations' => 'Inga rekommendationer tillgÃ¤ngliga',
+			'libraries.noCollections' => 'Inga samlingar i det hÃ¤r biblioteket',
 			'libraries.noFoldersFound' => 'Inga mappar hittades',
 			'libraries.folders' => 'mappar',
 			'libraries.tabs.recommended' => 'Rekommenderat',
-			'libraries.tabs.browse' => 'Bläddra',
+			'libraries.tabs.browse' => 'BlÃ¤ddra',
 			'libraries.tabs.collections' => 'Samlingar',
 			'libraries.tabs.playlists' => 'Spellistor',
 			'libraries.groupings.title' => 'Gruppering',
 			'libraries.groupings.all' => 'Alla',
 			'libraries.groupings.movies' => 'Filmer',
 			'libraries.groupings.shows' => 'Serier',
-			'libraries.groupings.seasons' => 'Säsonger',
+			'libraries.groupings.seasons' => 'SÃ¤songer',
 			'libraries.groupings.episodes' => 'Avsnitt',
 			'libraries.groupings.artists' => 'Artister',
 			'libraries.groupings.albums' => 'Album',
-			'libraries.groupings.tracks' => 'Låtar',
+			'libraries.groupings.tracks' => 'LÃ¥tar',
 			'libraries.groupings.folders' => 'Mappar',
 			'libraries.filterCategories.genre' => 'Genre',
-			'libraries.filterCategories.year' => 'År',
-			'libraries.filterCategories.contentRating' => 'Åldersgräns',
+			'libraries.filterCategories.year' => 'Ã…r',
+			'libraries.filterCategories.contentRating' => 'Ã…ldersgrÃ¤ns',
 			'libraries.filterCategories.tag' => 'Tagg',
 			'libraries.filterCategories.unwatched' => 'Osedda',
 			'libraries.filterCategories.unplayed' => 'Ospelat',
 			'libraries.filterCategories.favorites' => 'Favoriter',
-			'libraries.filterCategories.filePath' => 'Filsökväg',
+			'libraries.filterCategories.filePath' => 'FilsÃ¶kvÃ¤g',
 			'libraries.sortLabels.title' => 'Titel',
 			'libraries.sortLabels.dateAdded' => 'Tillagd',
 			'libraries.sortLabels.releaseDate' => 'Releasedatum',
 			'libraries.sortLabels.rating' => 'Betyg',
-			'libraries.sortLabels.communityRating' => 'Användarbetyg',
+			'libraries.sortLabels.communityRating' => 'AnvÃ¤ndarbetyg',
 			'libraries.sortLabels.criticRating' => 'Kritikerbetyg',
-			'libraries.sortLabels.userRating' => 'Användarbetyg',
+			'libraries.sortLabels.userRating' => 'AnvÃ¤ndarbetyg',
 			'libraries.sortLabels.datePlayed' => 'Speldatum',
 			'libraries.sortLabels.playCount' => 'Antal spelningar',
-			'libraries.sortLabels.productionYear' => 'Produktionsår',
+			'libraries.sortLabels.productionYear' => 'ProduktionsÃ¥r',
 			'libraries.sortLabels.runtime' => 'Speltid',
 			'libraries.sortLabels.officialRating' => 'Officiell klassificering',
-			'libraries.sortLabels.premiereDate' => 'Premiärdatum',
+			'libraries.sortLabels.premiereDate' => 'PremiÃ¤rdatum',
 			'libraries.sortLabels.startDate' => 'Startdatum',
-			'libraries.sortLabels.airTime' => 'Sändningstid',
+			'libraries.sortLabels.airTime' => 'SÃ¤ndningstid',
 			'libraries.sortLabels.studio' => 'Studio',
-			'libraries.sortLabels.random' => 'Slumpmässigt',
+			'libraries.sortLabels.random' => 'SlumpmÃ¤ssigt',
 			'libraries.sortLabels.dateShared' => 'Delningsdatum',
-			'libraries.sortLabels.latestEpisodeAirDate' => 'Senaste avsnittets sändningsdatum',
-			'libraries.sortLabels.lastEpisodeDateAdded' => 'Datum då senaste avsnittet lades till',
+			'libraries.sortLabels.latestEpisodeAirDate' => 'Senaste avsnittets sÃ¤ndningsdatum',
+			'libraries.sortLabels.lastEpisodeDateAdded' => 'Datum dÃ¥ senaste avsnittet lades till',
 			'libraries.sortLabels.dateDownloaded' => 'Nedladdningsdatum',
 			'libraries.sortLabels.size' => 'Storlek',
 			'libraries.sortLabels.library' => 'Bibliotek',
@@ -4636,70 +4636,70 @@ extension on TranslationsSv {
 			'libraries.advancedFilters.not' => ({required Object value}) => 'Inte ${value}',
 			'libraries.advancedFilters.valueCount' => ({required Object count}) => '${count} valda',
 			'libraries.advancedFilters.valueCountExcluded' => ({required Object count}) => '${count} exkluderade',
-			'libraries.advancedFilters.searchValues' => 'Sök värden',
-			'libraries.advancedFilters.noValues' => 'Inga värden',
-			'libraries.advancedFilters.matchContains' => 'Innehåller',
-			'libraries.advancedFilters.matchNotContains' => 'Innehåller inte',
-			'libraries.advancedFilters.matchIs' => 'Är',
-			'libraries.advancedFilters.matchIsNot' => 'Är inte',
-			'libraries.advancedFilters.matchBeginsWith' => 'Börjar med',
+			'libraries.advancedFilters.searchValues' => 'SÃ¶k vÃ¤rden',
+			'libraries.advancedFilters.noValues' => 'Inga vÃ¤rden',
+			'libraries.advancedFilters.matchContains' => 'InnehÃ¥ller',
+			'libraries.advancedFilters.matchNotContains' => 'InnehÃ¥ller inte',
+			'libraries.advancedFilters.matchIs' => 'Ã„r',
+			'libraries.advancedFilters.matchIsNot' => 'Ã„r inte',
+			'libraries.advancedFilters.matchBeginsWith' => 'BÃ¶rjar med',
 			'libraries.advancedFilters.matchEndsWith' => 'Slutar med',
-			'libraries.advancedFilters.textHint' => 'Skriv för att matcha',
-			'libraries.advancedFilters.from' => 'Från',
+			'libraries.advancedFilters.textHint' => 'Skriv fÃ¶r att matcha',
+			'libraries.advancedFilters.from' => 'FrÃ¥n',
 			'libraries.advancedFilters.to' => 'Till',
 			'libraries.advancedFilters.range' => ({required Object from, required Object to}) => '${from} till ${to}',
-			'libraries.advancedFilters.atLeast' => ({required Object value}) => '${value} och uppåt',
+			'libraries.advancedFilters.atLeast' => ({required Object value}) => '${value} och uppÃ¥t',
 			'libraries.advancedFilters.atMost' => ({required Object value}) => 'Upp till ${value}',
 			'libraries.advancedFilters.dateLastDays' => ({required Object count}) => 'Senaste ${count} dagarna',
-			'libraries.advancedFilters.dateLastYear' => 'Senaste året',
-			'libraries.advancedFilters.dateOlderThanDays' => ({required Object count}) => 'Äldre än ${count} dagar',
-			'libraries.advancedFilters.dateOlderThanYear' => 'Äldre än ett år',
+			'libraries.advancedFilters.dateLastYear' => 'Senaste Ã¥ret',
+			'libraries.advancedFilters.dateOlderThanDays' => ({required Object count}) => 'Ã„ldre Ã¤n ${count} dagar',
+			'libraries.advancedFilters.dateOlderThanYear' => 'Ã„ldre Ã¤n ett Ã¥r',
 			'about.title' => 'Om',
-			'about.openSourceLicenses' => 'Licenser för öppen källkod',
+			'about.openSourceLicenses' => 'Licenser fÃ¶r Ã¶ppen kÃ¤llkod',
 			'about.versionLabel' => ({required Object version}) => 'Version ${version}',
-			'about.appDescription' => 'En vacker Plex-, Jellyfin- och Emby-klient för Flutter',
-			'about.viewLicensesDescription' => 'Visa licenser för tredjepartsbibliotek',
-			'serverSelection.noServersFoundForAccount' => ({required Object username, required Object email}) => 'Inga servrar hittades för ${username} (${email})',
-			'serverSelection.failedToLoadServers' => ({required Object error}) => 'Det gick inte att läsa in servrar: ${error}',
-			'serverSelection.noValidServers' => 'Inga användbara servrar hittades på det här kontot',
+			'about.appDescription' => 'En vacker Plex-, Jellyfin- och Emby-klient fÃ¶r Flutter',
+			'about.viewLicensesDescription' => 'Visa licenser fÃ¶r tredjepartsbibliotek',
+			'serverSelection.noServersFoundForAccount' => ({required Object username, required Object email}) => 'Inga servrar hittades fÃ¶r ${username} (${email})',
+			'serverSelection.failedToLoadServers' => ({required Object error}) => 'Det gick inte att lÃ¤sa in servrar: ${error}',
+			'serverSelection.noValidServers' => 'Inga anvÃ¤ndbara servrar hittades pÃ¥ det hÃ¤r kontot',
 			'hubDetail.title' => 'Titel',
-			'hubDetail.releaseYear' => 'Utgivningsår',
-			'hubDetail.dateAdded' => 'Tilläggsdatum',
+			'hubDetail.releaseYear' => 'UtgivningsÃ¥r',
+			'hubDetail.dateAdded' => 'TillÃ¤ggsdatum',
 			'hubDetail.rating' => 'Betyg',
 			'hubDetail.noItemsFound' => 'Inga objekt hittades',
 			'logs.clearLogs' => 'Rensa loggar',
 			'logs.copyLogs' => 'Kopiera loggar',
 			'logs.uploadLogs' => 'Ladda upp loggar',
-			'startup.failedTitle' => 'Plezy kunde inte starta',
-			'startup.failedBody' => 'Något gick fel under starten. Detaljerna nedan visar vad som misslyckades.',
-			'startup.failedBodyRepairable' => 'Plezys sparade inställningsfil är skadad och måste byggas om innan Plezy kan starta. Att försöka igen hjälper inte — välj Reparera lagring.',
+			'startup.failedTitle' => 'Frenzy kunde inte starta',
+			'startup.failedBody' => 'NÃ¥got gick fel under starten. Detaljerna nedan visar vad som misslyckades.',
+			'startup.failedBodyRepairable' => 'Plezys sparade instÃ¤llningsfil Ã¤r skadad och mÃ¥ste byggas om innan Frenzy kan starta. Att fÃ¶rsÃ¶ka igen hjÃ¤lper inte â€” vÃ¤lj Reparera lagring.',
 			'startup.phaseLabel' => 'Steg',
 			'startup.showDetails' => 'Visa detaljer',
-			'startup.hideDetails' => 'Dölj detaljer',
+			'startup.hideDetails' => 'DÃ¶lj detaljer',
 			'startup.copyDetails' => 'Kopiera detaljer',
 			'startup.detailsCopied' => 'Detaljer kopierade till urklipp',
 			'startup.uploadDetails' => 'Ladda upp detaljer',
 			'startup.repairStorage' => 'Reparera lagring',
 			'startup.repairTitle' => 'Reparera lagrade data?',
-			'startup.repairBodyCommon' => 'Plezys inställningsfil är skadad och kan inte läsas. Reparationen återställer alla inställningar till standard.',
-			'startup.repairBodyOneCredential' => 'En sparad inloggning är skadad och kan inte läsas. Reparationen tar bort endast den; dina andra inställningar lämnas orörda.',
-			'startup.repairBodySignInsKept' => 'Dina servrar och profiler bör förbli inloggade.',
-			'startup.repairBodySignInsLost' => 'Nyckeln som skyddar dina sparade inloggningar kan inte återställas från den här filen, så du måste logga in på varje server och profil igen. Inget på din medieserver påverkas.',
-			'startup.repairBodySessionsUncertain' => 'Trackers (MAL, AniList, Simkl, Trakt) och Seerr lagras separat och kan överleva eller inte. Plezy berättar exakt vad som behållits.',
+			'startup.repairBodyCommon' => 'Plezys instÃ¤llningsfil Ã¤r skadad och kan inte lÃ¤sas. Reparationen Ã¥terstÃ¤ller alla instÃ¤llningar till standard.',
+			'startup.repairBodyOneCredential' => 'En sparad inloggning Ã¤r skadad och kan inte lÃ¤sas. Reparationen tar bort endast den; dina andra instÃ¤llningar lÃ¤mnas orÃ¶rda.',
+			'startup.repairBodySignInsKept' => 'Dina servrar och profiler bÃ¶r fÃ¶rbli inloggade.',
+			'startup.repairBodySignInsLost' => 'Nyckeln som skyddar dina sparade inloggningar kan inte Ã¥terstÃ¤llas frÃ¥n den hÃ¤r filen, sÃ¥ du mÃ¥ste logga in pÃ¥ varje server och profil igen. Inget pÃ¥ din medieserver pÃ¥verkas.',
+			'startup.repairBodySessionsUncertain' => 'Trackers (MAL, AniList, Simkl, Trakt) och Seerr lagras separat och kan Ã¶verleva eller inte. Frenzy berÃ¤ttar exakt vad som behÃ¥llits.',
 			'startup.repairConfirm' => 'Reparera',
 			'startup.repairSucceeded' => 'Lagringen reparerad',
-			'startup.repairNeedsRestart' => 'Lagringen reparerad — omstart krävs',
-			'startup.restartRequiredBody' => 'Dina data reparerades, men Plezy måste starta om innan de kan användas. Stäng Plezy och öppna det igen.',
-			'startup.quitPlezy' => 'Avsluta Plezy',
+			'startup.repairNeedsRestart' => 'Lagringen reparerad â€” omstart krÃ¤vs',
+			'startup.restartRequiredBody' => 'Dina data reparerades, men Frenzy mÃ¥ste starta om innan de kan anvÃ¤ndas. StÃ¤ng Frenzy och Ã¶ppna det igen.',
+			'startup.quitPlezy' => 'Avsluta Frenzy',
 			'startup.repairFailed' => 'Reparationen misslyckades',
-			'startup.repairKeptSignIns' => 'Dina servrar och profiler är fortfarande inloggade.',
-			'startup.repairLostSignIns' => 'Nyckeln som skyddar dina sparade inloggningar kunde inte återställas. Du måste logga in på varje server och profil igen.',
-			'startup.repairLostSessions' => 'Minst en tracker- eller Seerr-anslutning förlorades och måste återanslutas.',
+			'startup.repairKeptSignIns' => 'Dina servrar och profiler Ã¤r fortfarande inloggade.',
+			'startup.repairLostSignIns' => 'Nyckeln som skyddar dina sparade inloggningar kunde inte Ã¥terstÃ¤llas. Du mÃ¥ste logga in pÃ¥ varje server och profil igen.',
+			'startup.repairLostSessions' => 'Minst en tracker- eller Seerr-anslutning fÃ¶rlorades och mÃ¥ste Ã¥teranslutas.',
 			'startup.backupTitle' => 'En kopia av den skadade filen sparades',
-			'startup.backupWarning' => 'Den innehåller dina inloggningsuppgifter. Ladda inte upp eller dela den.',
+			'startup.backupWarning' => 'Den innehÃ¥ller dina inloggningsuppgifter. Ladda inte upp eller dela den.',
 			'startup.deleteBackup' => 'Ta bort kopia',
 			'startup.backupDeleted' => 'Kopian borttagen.',
-			'startup.previousFailureTitle' => 'Plezy kunde inte starta förra gången',
+			'startup.previousFailureTitle' => 'Frenzy kunde inte starta fÃ¶rra gÃ¥ngen',
 			'licenses.relatedPackages' => 'Relaterade paket',
 			'licenses.license' => 'Licens',
 			'licenses.licenseNumber' => ({required Object number}) => 'Licens ${number}',
@@ -4709,84 +4709,84 @@ extension on TranslationsSv {
 			'navigation.liveTv' => 'Live-TV',
 			'navigation.explore' => 'Utforska',
 			'explore.title' => 'Utforska',
-			'explore.selectSource' => 'Välj källa',
+			'explore.selectSource' => 'VÃ¤lj kÃ¤lla',
 			'explore.rows.watchlist' => 'Bevakningslista',
 			'explore.rows.recommendedMovies' => 'Rekommenderade filmer',
 			'explore.rows.recommendedShows' => 'Rekommenderade serier',
-			'explore.rows.trendingMovies' => 'Populära filmer just nu',
-			'explore.rows.trendingShows' => 'Populära serier just nu',
-			'explore.rows.popularMovies' => 'Populära filmer',
-			'explore.rows.popularShows' => 'Populära serier',
-			'explore.rows.trendingAnime' => 'Populär anime just nu',
-			'explore.rows.suggestedAnime' => 'Föreslagen anime',
-			'explore.rows.airingAnime' => 'Bästa anime som sänds nu',
-			'explore.rows.popularAnime' => 'Mest populära anime',
+			'explore.rows.trendingMovies' => 'PopulÃ¤ra filmer just nu',
+			'explore.rows.trendingShows' => 'PopulÃ¤ra serier just nu',
+			'explore.rows.popularMovies' => 'PopulÃ¤ra filmer',
+			'explore.rows.popularShows' => 'PopulÃ¤ra serier',
+			'explore.rows.trendingAnime' => 'PopulÃ¤r anime just nu',
+			'explore.rows.suggestedAnime' => 'FÃ¶reslagen anime',
+			'explore.rows.airingAnime' => 'BÃ¤sta anime som sÃ¤nds nu',
+			'explore.rows.popularAnime' => 'Mest populÃ¤ra anime',
 			'explore.rows.trending' => 'Trendar nu',
 			'explore.rows.upcomingMovies' => 'Kommande filmer',
 			'explore.rows.upcomingShows' => 'Kommande serier',
-			'explore.status.airing' => 'Pågår',
+			'explore.status.airing' => 'PÃ¥gÃ¥r',
 			'explore.status.ended' => 'Avslutad',
 			'explore.status.canceled' => 'Nedlagd',
 			'explore.status.upcoming' => 'Kommande',
 			'explore.episodeCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n, one: '${n} avsnitt', other: '${n} avsnitt', ), 
-			'explore.cast' => 'Rollbesättning',
-			'explore.characters' => 'Karaktärer',
-			'explore.addToWatchlist' => 'Lägg till i bevakningslista',
-			'explore.removeFromWatchlist' => 'Ta bort från bevakningslista',
+			'explore.cast' => 'RollbesÃ¤ttning',
+			'explore.characters' => 'KaraktÃ¤rer',
+			'explore.addToWatchlist' => 'LÃ¤gg till i bevakningslista',
+			'explore.removeFromWatchlist' => 'Ta bort frÃ¥n bevakningslista',
 			'explore.addedToWatchlist' => 'Tillagd i bevakningslistan',
-			'explore.removedFromWatchlist' => 'Borttagen från bevakningslistan',
+			'explore.removedFromWatchlist' => 'Borttagen frÃ¥n bevakningslistan',
 			'explore.watchlistUpdateFailed' => 'Det gick inte att uppdatera bevakningslistan',
-			'explore.watchlistNoMatch' => 'Det gick inte att matcha det här objektet mot en bevakningslista',
+			'explore.watchlistNoMatch' => 'Det gick inte att matcha det hÃ¤r objektet mot en bevakningslista',
 			'explore.notInLibrary' => 'Finns inte i ditt bibliotek',
 			'explore.inTheseLibraries' => 'I dessa bibliotek',
 			'explore.checkingLibrary' => 'Kontrollerar ditt bibliotek...',
 			'explore.libraryCheckFailed' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n, one: 'Kunde inte kontrollera ${n} server', other: 'Kunde inte kontrollera ${n} servrar', ), 
-			'explore.emptyTitle' => 'Inget här ännu',
-			'explore.emptyMessage' => ({required Object source}) => 'Rader från ${source} visas här när de har innehåll.',
-			'explore.searchHint' => ({required Object source}) => 'Sök i ${source}',
-			'explore.searchEmpty' => ({required Object query}) => 'Inga resultat för "${query}"',
-			'explore.searchPrompt' => ({required Object source}) => 'Sök efter filmer och serier på ${source}.',
-			'explore.searchFailed' => 'Sökningen misslyckades. Kontrollera din anslutning och försök igen.',
-			'explore.badge.rankPopular' => ({required Object n}) => '#${n} populär',
-			'explore.badge.rankAiring' => ({required Object n}) => '#${n} sänds nu',
-			'explore.badge.rankRated' => ({required Object n}) => '#${n} bäst betygsatta',
+			'explore.emptyTitle' => 'Inget hÃ¤r Ã¤nnu',
+			'explore.emptyMessage' => ({required Object source}) => 'Rader frÃ¥n ${source} visas hÃ¤r nÃ¤r de har innehÃ¥ll.',
+			'explore.searchHint' => ({required Object source}) => 'SÃ¶k i ${source}',
+			'explore.searchEmpty' => ({required Object query}) => 'Inga resultat fÃ¶r "${query}"',
+			'explore.searchPrompt' => ({required Object source}) => 'SÃ¶k efter filmer och serier pÃ¥ ${source}.',
+			'explore.searchFailed' => 'SÃ¶kningen misslyckades. Kontrollera din anslutning och fÃ¶rsÃ¶k igen.',
+			'explore.badge.rankPopular' => ({required Object n}) => '#${n} populÃ¤r',
+			'explore.badge.rankAiring' => ({required Object n}) => '#${n} sÃ¤nds nu',
+			'explore.badge.rankRated' => ({required Object n}) => '#${n} bÃ¤st betygsatta',
 			'explore.badge.rankTrending' => ({required Object n}) => '#${n} trendar',
 			'explore.badge.rankSeasonal' => ({required Object n, required Object season}) => '#${n} i ${season}',
 			'explore.badge.watchingNow' => ({required Object n}) => '${n} tittar nu',
-			'explore.badge.available' => 'Tillgänglig',
-			'explore.badge.partiallyAvailable' => 'Delvis tillgänglig',
-			'explore.badge.availableIn4k' => '4K tillgängligt',
-			'explore.badge.requested' => 'Begärd',
-			'explore.badge.pendingApproval' => 'Väntar på godkännande',
+			'explore.badge.available' => 'TillgÃ¤nglig',
+			'explore.badge.partiallyAvailable' => 'Delvis tillgÃ¤nglig',
+			'explore.badge.availableIn4k' => '4K tillgÃ¤ngligt',
+			'explore.badge.requested' => 'BegÃ¤rd',
+			'explore.badge.pendingApproval' => 'VÃ¤ntar pÃ¥ godkÃ¤nnande',
 			'explore.badge.processing' => 'Bearbetas',
 			'explore.badge.declined' => 'Avvisad',
-			'explore.badge.requestFailed' => 'Begäran misslyckades',
-			'explore.badge.requested4k' => '4K begärd',
-			'explore.badge.seasonsAvailable' => ({required Object available, required Object total}) => '${available}/${total} säsonger',
+			'explore.badge.requestFailed' => 'BegÃ¤ran misslyckades',
+			'explore.badge.requested4k' => '4K begÃ¤rd',
+			'explore.badge.seasonsAvailable' => ({required Object available, required Object total}) => '${available}/${total} sÃ¤songer',
 			'explore.badge.nextEpisodeIn' => ({required Object episode, required Object duration}) => 'Avsnitt ${episode} om ${duration}',
-			'explore.badge.nextAiringIn' => ({required Object duration}) => 'Nästa om ${duration}',
+			'explore.badge.nextAiringIn' => ({required Object duration}) => 'NÃ¤sta om ${duration}',
 			'explore.badge.episodesShort' => ({required Object n}) => '${n} avsn.',
 			'explore.badge.minutesPerEpisode' => ({required Object n}) => '${n} min/avsn',
 			'explore.badge.adult' => '18+',
 			'explore.stats.listed' => ({required Object n}) => '${n} listade',
 			'explore.stats.viewersDay' => ({required Object n}) => '${n} tittade idag',
 			'explore.stats.viewersWeek' => ({required Object n}) => '${n} tittade denna vecka',
-			'explore.stats.viewersMonth' => ({required Object n}) => '${n} tittade denna månad',
-			'explore.stats.viewersYear' => ({required Object n}) => '${n} tittade i år',
+			'explore.stats.viewersMonth' => ({required Object n}) => '${n} tittade denna mÃ¥nad',
+			'explore.stats.viewersYear' => ({required Object n}) => '${n} tittade i Ã¥r',
 			'explore.stats.viewersAllTime' => ({required Object n}) => '${n} tittare',
 			'explore.stats.planning' => ({required Object n}) => '${n} planerar att titta',
 			'explore.stats.favorited' => ({required Object n}) => '${n} favoriter',
 			'explore.stats.dropRate' => ({required Object percent}) => '${percent} hoppade av',
 			'explore.stats.comments' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n, one: '${n} kommentar', other: '${n} kommentarer', ), 
-			'explore.stats.votes' => ({required Object n}) => '${n} röster',
-			'explore.stats.watching' => ({required Object n}) => '${n} tittar på den',
+			'explore.stats.votes' => ({required Object n}) => '${n} rÃ¶ster',
+			'explore.stats.watching' => ({required Object n}) => '${n} tittar pÃ¥ den',
 			'explore.stats.completed' => ({required Object n}) => '${n} avslutade',
-			'explore.stats.onHold' => ({required Object n}) => '${n} på paus',
+			'explore.stats.onHold' => ({required Object n}) => '${n} pÃ¥ paus',
 			'explore.stats.dropped' => ({required Object n}) => '${n} hoppade av',
 			'explore.season.winter' => 'Vinter',
-			'explore.season.spring' => 'Vår',
+			'explore.season.spring' => 'VÃ¥r',
 			'explore.season.summer' => 'Sommar',
-			'explore.season.fall' => 'Höst',
+			'explore.season.fall' => 'HÃ¶st',
 			'explore.season.withYear' => ({required Object season, required Object year}) => '${season} ${year}',
 			'explore.format.tv' => 'TV',
 			'explore.format.tvShort' => 'TV-short',
@@ -4805,73 +4805,73 @@ extension on TranslationsSv {
 			'explore.sourceMaterial.webComic' => 'Webbserie',
 			'explore.sourceMaterial.musicRelease' => 'Musik',
 			'explore.sourceMaterial.otherMedia' => 'Annat',
-			'explore.creditRole.actor' => 'Skådespelare',
-			'explore.creditRole.director' => 'Regissör',
-			'explore.creditRole.writer' => 'Författare',
+			'explore.creditRole.actor' => 'SkÃ¥despelare',
+			'explore.creditRole.director' => 'RegissÃ¶r',
+			'explore.creditRole.writer' => 'FÃ¶rfattare',
 			'explore.creditRole.producer' => 'Producent',
 			'explore.creditRole.creator' => 'Skapare',
-			'explore.creditRole.composer' => 'Kompositör',
+			'explore.creditRole.composer' => 'KompositÃ¶r',
 			'explore.relation.prequel' => 'Prequel',
-			'explore.relation.sequel' => 'Uppföljare',
+			'explore.relation.sequel' => 'UppfÃ¶ljare',
 			'explore.relation.sideStory' => 'Bihistoria',
 			'explore.relation.spinOff' => 'Spin-off',
 			'explore.relation.alternativeVersion' => 'Alternativ version',
 			'explore.relation.summary' => 'Sammanfattning',
-			'explore.relation.parentStory' => 'Huvudberättelse',
+			'explore.relation.parentStory' => 'HuvudberÃ¤ttelse',
 			'explore.relation.adaptation' => 'Adaption',
 			'explore.relation.other' => 'Relaterat',
-			'explore.broadcast' => ({required Object day, required Object time}) => 'Sänds ${day} kl. ${time}',
-			'explore.broadcastWithZone' => ({required Object day, required Object time, required Object timezone}) => 'Sänds ${day} kl. ${time} ${timezone}',
+			'explore.broadcast' => ({required Object day, required Object time}) => 'SÃ¤nds ${day} kl. ${time}',
+			'explore.broadcastWithZone' => ({required Object day, required Object time, required Object timezone}) => 'SÃ¤nds ${day} kl. ${time} ${timezone}',
 			'explore.detail.originalTitle' => 'Originaltitel',
-			'explore.detail.alsoKnownAs' => 'Även känd som',
+			'explore.detail.alsoKnownAs' => 'Ã„ven kÃ¤nd som',
 			'explore.detail.studios' => 'Studior',
 			'explore.detail.country' => 'Land',
-			'explore.detail.language' => 'Språk',
-			'explore.detail.released' => 'Släppt',
-			'explore.detail.physicalRelease' => 'På skiva',
+			'explore.detail.language' => 'SprÃ¥k',
+			'explore.detail.released' => 'SlÃ¤ppt',
+			'explore.detail.physicalRelease' => 'PÃ¥ skiva',
 			'explore.detail.ended' => 'Avslutad',
 			'explore.detail.addedOn' => ({required Object date}) => 'Tillagd ${date}',
 			'explore.detail.yourRating' => 'Ditt betyg',
 			'explore.detail.budget' => 'Budget',
-			'explore.detail.revenue' => 'Intäkter',
-			'explore.detail.contentAdvisory' => 'Åldersvägledning',
+			'explore.detail.revenue' => 'IntÃ¤kter',
+			'explore.detail.contentAdvisory' => 'Ã…ldersvÃ¤gledning',
 			'explore.detail.tags' => 'Taggar',
 			'explore.detail.revealSpoilerTags' => 'Visa spoiler-taggar',
-			'explore.detail.links' => 'Länkar',
-			'explore.detail.watchOn' => 'Titta på',
-			'explore.detail.watchTrailer' => 'Titta på trailer',
-			'explore.detail.openOn' => ({required Object site}) => 'Öppna på ${site}',
-			'explore.detail.trailerUnavailable' => 'Det gick inte att öppna trailern på den här enheten',
-			'explore.detail.linkUnavailable' => 'Det gick inte att öppna länken på den här enheten',
-			'explore.detail.crew' => 'Besättning',
+			'explore.detail.links' => 'LÃ¤nkar',
+			'explore.detail.watchOn' => 'Titta pÃ¥',
+			'explore.detail.watchTrailer' => 'Titta pÃ¥ trailer',
+			'explore.detail.openOn' => ({required Object site}) => 'Ã–ppna pÃ¥ ${site}',
+			'explore.detail.trailerUnavailable' => 'Det gick inte att Ã¶ppna trailern pÃ¥ den hÃ¤r enheten',
+			'explore.detail.linkUnavailable' => 'Det gick inte att Ã¶ppna lÃ¤nken pÃ¥ den hÃ¤r enheten',
+			'explore.detail.crew' => 'BesÃ¤ttning',
 			'explore.detail.ratings' => 'Betyg',
 			'explore.detail.schedule' => 'Schema',
-			'explore.detail.recommendedByUsers' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n, one: 'Rekommenderad av ${n} användare', other: 'Rekommenderad av ${n} användare', ), 
+			'explore.detail.recommendedByUsers' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n, one: 'Rekommenderad av ${n} anvÃ¤ndare', other: 'Rekommenderad av ${n} anvÃ¤ndare', ), 
 			'explore.detail.recommendedBy' => ({required Object who}) => 'Rekommenderad av ${who}',
 			'explore.detail.favoritedBy' => ({required Object who}) => 'Favoritmarkerad av ${who}',
-			'explore.detail.unairedEpisodes' => ({required Object n}) => '${n} inte sända ännu',
+			'explore.detail.unairedEpisodes' => ({required Object n}) => '${n} inte sÃ¤nda Ã¤nnu',
 			'explore.detail.recommendedByPercent' => ({required Object percent}) => 'Rekommenderad av ${percent} av tittarna',
 			'explore.detail.relatedTitles' => 'Relaterade titlar',
 			'explore.detail.background' => 'Bakgrund',
 			'explore.totalResults' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n, one: '${n} resultat', other: '${n} resultat', ), 
 			'liveTv.title' => 'Live-TV',
 			'liveTv.guide' => 'Programguide',
-			'liveTv.noChannels' => 'Inga kanaler tillgängliga',
-			'liveTv.noDvr' => 'Ingen DVR har konfigurerats på någon server',
-			'liveTv.serverUnavailable' => 'Live-TV-servern är inte tillgänglig.',
-			'liveTv.serverNotConnected' => 'Live-TV-servern är inte ansluten.',
-			'liveTv.noPrograms' => 'Ingen programinformation är tillgänglig',
-			'liveTv.liveStreamFailed' => 'Liveströmmen kunde inte startas',
-			'liveTv.unknownProgram' => 'Okänt program',
-			'liveTv.unknownHub' => 'Okänt',
-			'liveTv.unknownError' => 'Okänt fel',
+			'liveTv.noChannels' => 'Inga kanaler tillgÃ¤ngliga',
+			'liveTv.noDvr' => 'Ingen DVR har konfigurerats pÃ¥ nÃ¥gon server',
+			'liveTv.serverUnavailable' => 'Live-TV-servern Ã¤r inte tillgÃ¤nglig.',
+			'liveTv.serverNotConnected' => 'Live-TV-servern Ã¤r inte ansluten.',
+			'liveTv.noPrograms' => 'Ingen programinformation Ã¤r tillgÃ¤nglig',
+			'liveTv.liveStreamFailed' => 'LivestrÃ¶mmen kunde inte startas',
+			'liveTv.unknownProgram' => 'OkÃ¤nt program',
+			'liveTv.unknownHub' => 'OkÃ¤nt',
+			'liveTv.unknownError' => 'OkÃ¤nt fel',
 			'liveTv.channelNumber' => ({required Object number}) => 'Kanal ${number}',
-			'liveTv.unknownChannel' => 'Okänd kanal',
+			'liveTv.unknownChannel' => 'OkÃ¤nd kanal',
 			'liveTv.live' => 'LIVE',
 			'liveTv.reloadGuide' => 'Ladda om programguide',
-			'liveTv.searchGuide' => 'Sök i programguiden',
-			'liveTv.searchHint' => 'Sök kanaler och program',
-			'liveTv.searchNoResults' => ({required Object query}) => 'Inga träffar för "${query}"',
+			'liveTv.searchGuide' => 'SÃ¶k i programguiden',
+			'liveTv.searchHint' => 'SÃ¶k kanaler och program',
+			'liveTv.searchNoResults' => ({required Object query}) => 'Inga trÃ¤ffar fÃ¶r "${query}"',
 			'liveTv.channelsSection' => 'Kanaler',
 			'liveTv.programsSection' => 'Program',
 			'liveTv.now' => 'Nu',
@@ -4881,21 +4881,21 @@ extension on TranslationsSv {
 			'liveTv.overnight' => 'Natt',
 			'liveTv.morning' => 'Morgon',
 			'liveTv.daytime' => 'Dagtid',
-			'liveTv.evening' => 'Kväll',
-			'liveTv.lateNight' => 'Sen kväll',
-			'liveTv.whatsOn' => 'På TV nu',
-			'liveTv.watchChannel' => 'Titta på kanal',
+			'liveTv.evening' => 'KvÃ¤ll',
+			'liveTv.lateNight' => 'Sen kvÃ¤ll',
+			'liveTv.whatsOn' => 'PÃ¥ TV nu',
+			'liveTv.watchChannel' => 'Titta pÃ¥ kanal',
 			'liveTv.favorites' => 'Favoriter',
 			'liveTv.reorderFavorites' => 'Ordna om favoriter',
 			'liveTv.noFavoriteChannels' => 'Inga favoritkanaler',
-			'liveTv.noFavoriteChannelsHint' => 'Visa alla kanaler och tryck sedan länge på en kanal för att lägga till den som favorit.',
+			'liveTv.noFavoriteChannelsHint' => 'Visa alla kanaler och tryck sedan lÃ¤nge pÃ¥ en kanal fÃ¶r att lÃ¤gga till den som favorit.',
 			'liveTv.showAllChannels' => 'Visa alla kanaler',
-			'liveTv.favoritesLoadFailed' => 'Det gick inte att läsa in favoriter. Kontrollera anslutningen och försök igen.',
-			'liveTv.favoritesUpdateFailed' => 'Det gick inte att uppdatera favoriterna. Kontrollera anslutningen och försök igen.',
-			'liveTv.joinSession' => 'Gå med i pågående session',
-			'liveTv.watchFromStart' => ({required Object minutes}) => 'Titta från början (${minutes} min sedan)',
+			'liveTv.favoritesLoadFailed' => 'Det gick inte att lÃ¤sa in favoriter. Kontrollera anslutningen och fÃ¶rsÃ¶k igen.',
+			'liveTv.favoritesUpdateFailed' => 'Det gick inte att uppdatera favoriterna. Kontrollera anslutningen och fÃ¶rsÃ¶k igen.',
+			'liveTv.joinSession' => 'GÃ¥ med i pÃ¥gÃ¥ende session',
+			'liveTv.watchFromStart' => ({required Object minutes}) => 'Titta frÃ¥n bÃ¶rjan (${minutes} min sedan)',
 			'liveTv.watchLive' => 'Titta live',
-			'liveTv.goToLive' => 'Gå till live',
+			'liveTv.goToLive' => 'GÃ¥ till live',
 			'liveTv.record' => 'Spela in',
 			'liveTv.recordEpisode' => 'Spela in avsnitt',
 			'liveTv.recordSeries' => 'Spela in serie',
@@ -4908,66 +4908,66 @@ extension on TranslationsSv {
 			'liveTv.manageRecording' => 'Hantera inspelning',
 			'liveTv.cancelRecording' => 'Avbryt inspelning',
 			'liveTv.cancelRecordingTitle' => 'Avbryt denna inspelning?',
-			'liveTv.cancelRecordingMessage' => ({required Object title}) => '${title} kommer inte längre att spelas in.',
+			'liveTv.cancelRecordingMessage' => ({required Object title}) => '${title} kommer inte lÃ¤ngre att spelas in.',
 			'liveTv.deleteRule' => 'Ta bort regel',
 			'liveTv.deleteRuleTitle' => 'Ta bort inspelningsregel?',
 			'liveTv.deleteRuleMessage' => ({required Object title}) => 'Kommande avsnitt av ${title} kommer inte att spelas in.',
 			'liveTv.recordingScheduled' => 'Inspelning schemalagd',
-			'liveTv.alreadyScheduled' => 'Detta program är redan schemalagt',
-			'liveTv.dvrAdminRequired' => 'DVR-inställningar kräver ett administratörskonto',
-			'liveTv.recordingFailed' => 'Det gick inte att schemalägga inspelning',
+			'liveTv.alreadyScheduled' => 'Detta program Ã¤r redan schemalagt',
+			'liveTv.dvrAdminRequired' => 'DVR-instÃ¤llningar krÃ¤ver ett administratÃ¶rskonto',
+			'liveTv.recordingFailed' => 'Det gick inte att schemalÃ¤gga inspelning',
 			'liveTv.recordingTargetMissing' => 'Det gick inte att hitta inspelningsbibliotek',
-			'liveTv.recordNotAvailable' => 'Inspelning är inte tillgänglig för detta program',
+			'liveTv.recordNotAvailable' => 'Inspelning Ã¤r inte tillgÃ¤nglig fÃ¶r detta program',
 			'liveTv.recordingCancelled' => 'Inspelningen har avbrutits',
 			'liveTv.recordingRuleDeleted' => 'Inspelningsregeln har tagits bort',
-			'liveTv.processRecordingRules' => 'Utvärdera regler igen',
+			'liveTv.processRecordingRules' => 'UtvÃ¤rdera regler igen',
 			'liveTv.recordingInProgress' => 'Spelar in nu',
 			'liveTv.recordingsCount' => ({required Object count}) => '${count} schemalagda',
 			'liveTv.editRule' => 'Redigera regel',
 			'liveTv.editRuleAction' => 'Redigera',
 			'liveTv.recordingRuleUpdated' => 'Inspelningsregel uppdaterad',
-			'liveTv.guideReloadRequested' => 'Uppdatering av programguiden har begärts',
+			'liveTv.guideReloadRequested' => 'Uppdatering av programguiden har begÃ¤rts',
 			'liveTv.guideReloadFailed' => 'Programguiden kunde inte uppdateras',
-			'liveTv.rulesProcessRequested' => 'Ny regelutvärdering har begärts',
-			'liveTv.rulesProcessFailed' => 'Inspelningsreglerna kunde inte köras om',
+			'liveTv.rulesProcessRequested' => 'Ny regelutvÃ¤rdering har begÃ¤rts',
+			'liveTv.rulesProcessFailed' => 'Inspelningsreglerna kunde inte kÃ¶ras om',
 			'liveTv.recordShow' => 'Spela in program',
-			'liveTv.recordSettings.startEarly' => 'Börja tidigare (sekunder)',
+			'liveTv.recordSettings.startEarly' => 'BÃ¶rja tidigare (sekunder)',
 			'liveTv.recordSettings.endLate' => 'Sluta senare (sekunder)',
 			'liveTv.recordSettings.newOnly' => 'Endast nya avsnitt',
-			'liveTv.recordSettings.anyChannel' => 'Spela in på alla kanaler',
-			'liveTv.recordSettings.anyTime' => 'Spela in när som helst',
-			'liveTv.recordSettings.skipInLibrary' => 'Hoppa över avsnitt som redan finns i biblioteket',
-			'liveTv.recordSettings.keepUpTo' => 'Avsnitt att behålla',
+			'liveTv.recordSettings.anyChannel' => 'Spela in pÃ¥ alla kanaler',
+			'liveTv.recordSettings.anyTime' => 'Spela in nÃ¤r som helst',
+			'liveTv.recordSettings.skipInLibrary' => 'Hoppa Ã¶ver avsnitt som redan finns i biblioteket',
+			'liveTv.recordSettings.keepUpTo' => 'Avsnitt att behÃ¥lla',
 			_ => null,
 		} ?? switch (path) {
-			'liveTv.recordSettings.keepUpToHint' => '0 behåller alla avsnitt',
-			'liveTv.startingInMinutes' => ({required Object minutes}) => 'Börjar om ${minutes} min',
+			'liveTv.recordSettings.keepUpToHint' => '0 behÃ¥ller alla avsnitt',
+			'liveTv.startingInMinutes' => ({required Object minutes}) => 'BÃ¶rjar om ${minutes} min',
 			'liveTv.dayAtTime' => ({required Object day, required Object time}) => '${day} kl. ${time}',
-			'liveTv.invalidPlaybackData' => ({required Object product}) => '${product} returnerade ogiltiga uppspelningsdata för Live-TV',
+			'liveTv.invalidPlaybackData' => ({required Object product}) => '${product} returnerade ogiltiga uppspelningsdata fÃ¶r Live-TV',
 			'liveTv.failedToStartChannel' => 'Kunde inte starta livekanalen',
-			'liveTv.failedToBuildStreamUrl' => 'Kunde inte skapa strömmens URL',
+			'liveTv.failedToBuildStreamUrl' => 'Kunde inte skapa strÃ¶mmens URL',
 			'liveTv.playbackStartFailed' => ({required Object reason}) => 'Det gick inte att starta kanalen: ${reason}',
 			'liveTv.channelSwitchFailed' => ({required Object reason}) => 'Det gick inte att byta kanal: ${reason}',
 			'collections.title' => 'Samlingar',
 			'collections.collection' => 'Samling',
-			'collections.empty' => 'Samlingen är tom',
+			'collections.empty' => 'Samlingen Ã¤r tom',
 			'collections.deleteCollection' => 'Ta bort samling',
-			'collections.deleteConfirm' => ({required Object title}) => 'Ta bort "${title}"? Detta kan inte ångras.',
+			'collections.deleteConfirm' => ({required Object title}) => 'Ta bort "${title}"? Detta kan inte Ã¥ngras.',
 			'collections.deleted' => 'Samling borttagen',
 			'collections.deleteFailed' => 'Det gick inte att ta bort samlingen',
 			'collections.deleteFailedWithError' => ({required Object error}) => 'Det gick inte att ta bort samlingen: ${error}',
-			'collections.selectCollection' => 'Välj samling',
+			'collections.selectCollection' => 'VÃ¤lj samling',
 			'collections.collectionName' => 'Samlingsnamn',
 			'collections.enterCollectionName' => 'Ange samlingsnamn',
 			'collections.addedToCollection' => 'Objektet har lagts till i samlingen',
-			'collections.errorAddingToCollection' => 'Det gick inte att lägga till objektet i samlingen',
+			'collections.errorAddingToCollection' => 'Det gick inte att lÃ¤gga till objektet i samlingen',
 			'collections.created' => 'Samlingen har skapats',
-			'collections.removeFromCollection' => 'Ta bort från samlingen',
-			'collections.removeFromCollectionConfirm' => ({required Object title}) => 'Ta bort "${title}" från den här samlingen?',
-			'collections.removedFromCollection' => 'Objektet har tagits bort från samlingen',
-			'collections.removeFromCollectionFailed' => 'Det gick inte att ta bort objektet från samlingen',
-			'collections.removeFromCollectionError' => ({required Object error}) => 'Fel när objektet skulle tas bort från samlingen: ${error}',
-			'collections.searchCollections' => 'Sök samlingar...',
+			'collections.removeFromCollection' => 'Ta bort frÃ¥n samlingen',
+			'collections.removeFromCollectionConfirm' => ({required Object title}) => 'Ta bort "${title}" frÃ¥n den hÃ¤r samlingen?',
+			'collections.removedFromCollection' => 'Objektet har tagits bort frÃ¥n samlingen',
+			'collections.removeFromCollectionFailed' => 'Det gick inte att ta bort objektet frÃ¥n samlingen',
+			'collections.removeFromCollectionError' => ({required Object error}) => 'Fel nÃ¤r objektet skulle tas bort frÃ¥n samlingen: ${error}',
+			'collections.searchCollections' => 'SÃ¶k samlingar...',
 			'playlists.title' => 'Spellistor',
 			'playlists.playlist' => 'Spellista',
 			'playlists.noPlaylists' => 'Inga spellistor hittades',
@@ -4975,267 +4975,267 @@ extension on TranslationsSv {
 			'playlists.playlistName' => 'Spellistans namn',
 			'playlists.enterPlaylistName' => 'Ange spellistans namn',
 			'playlists.delete' => 'Ta bort spellista',
-			'playlists.removeItem' => 'Ta bort från spellista',
+			'playlists.removeItem' => 'Ta bort frÃ¥n spellista',
 			'playlists.smartPlaylist' => 'Smart spellista',
 			'playlists.itemCount' => ({required Object count}) => '${count} objekt',
 			'playlists.oneItem' => '1 objekt',
-			'playlists.emptyPlaylist' => 'Denna spellista är tom',
+			'playlists.emptyPlaylist' => 'Denna spellista Ã¤r tom',
 			'playlists.deleteConfirm' => 'Ta bort spellista?',
-			'playlists.deleteMessage' => ({required Object name}) => 'Är du säker på att du vill ta bort "${name}"?',
+			'playlists.deleteMessage' => ({required Object name}) => 'Ã„r du sÃ¤ker pÃ¥ att du vill ta bort "${name}"?',
 			'playlists.created' => 'Spellistan har skapats',
 			'playlists.deleted' => 'Spellistan har tagits bort',
 			'playlists.itemAdded' => 'Objektet har lagts till i spellistan',
-			'playlists.itemRemoved' => 'Objektet har tagits bort från spellistan',
-			'playlists.selectPlaylist' => 'Välj spellista',
-			'playlists.searchPlaylists' => 'Sök i spellistor...',
+			'playlists.itemRemoved' => 'Objektet har tagits bort frÃ¥n spellistan',
+			'playlists.selectPlaylist' => 'VÃ¤lj spellista',
+			'playlists.searchPlaylists' => 'SÃ¶k i spellistor...',
 			'playlists.errorCreating' => 'Det gick inte att skapa spellistan',
 			'playlists.errorDeleting' => 'Det gick inte att ta bort spellistan',
-			'playlists.errorLoading' => 'Det gick inte att läsa in spellistor',
-			'playlists.errorAdding' => 'Det gick inte att lägga till objektet i spellistan',
+			'playlists.errorLoading' => 'Det gick inte att lÃ¤sa in spellistor',
+			'playlists.errorAdding' => 'Det gick inte att lÃ¤gga till objektet i spellistan',
 			'playlists.errorReordering' => 'Det gick inte att flytta objektet i spellistan',
-			'playlists.errorRemoving' => 'Det gick inte att ta bort objektet från spellistan',
-			'music.goToAlbum' => 'Gå till album',
-			'music.goToArtist' => 'Gå till artist',
+			'playlists.errorRemoving' => 'Det gick inte att ta bort objektet frÃ¥n spellistan',
+			'music.goToAlbum' => 'GÃ¥ till album',
+			'music.goToArtist' => 'GÃ¥ till artist',
 			'music.instantMix' => 'Snabbmix',
-			'music.playNext' => 'Spela härnäst',
-			'music.addToQueue' => 'Lägg till i kö',
+			'music.playNext' => 'Spela hÃ¤rnÃ¤st',
+			'music.addToQueue' => 'LÃ¤gg till i kÃ¶',
 			'music.discNumber' => ({required Object n}) => 'Skiva ${n}',
-			'music.trackCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n, one: '${n} låt', other: '${n} låtar', ), 
+			'music.trackCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n, one: '${n} lÃ¥t', other: '${n} lÃ¥tar', ), 
 			'music.nowPlaying' => 'Spelas nu',
-			'music.playingFrom' => ({required Object title}) => 'Spelar från ${title}',
-			'music.queue' => 'Kö',
-			'music.clearQueue' => 'Rensa kön',
-			'music.lyrics' => 'Låttext',
-			'music.noLyrics' => 'Ingen låttext tillgänglig',
+			'music.playingFrom' => ({required Object title}) => 'Spelar frÃ¥n ${title}',
+			'music.queue' => 'KÃ¶',
+			'music.clearQueue' => 'Rensa kÃ¶n',
+			'music.lyrics' => 'LÃ¥ttext',
+			'music.noLyrics' => 'Ingen lÃ¥ttext tillgÃ¤nglig',
 			'music.sleepTimer' => 'Insomningstimer',
-			'music.sleepTimerEndOfTrack' => 'Slutet av låten',
+			'music.sleepTimerEndOfTrack' => 'Slutet av lÃ¥ten',
 			'music.sleepTimerMinutes' => ({required Object n}) => '${n} minuter',
 			'music.stopPlayback' => 'Stoppa uppspelning',
-			'music.previousTrack' => 'Föregående låt',
-			'music.nextTrack' => 'Nästa låt',
+			'music.previousTrack' => 'FÃ¶regÃ¥ende lÃ¥t',
+			'music.nextTrack' => 'NÃ¤sta lÃ¥t',
 			'music.repeat' => 'Upprepa',
 			'music.repeatAll' => 'Upprepa alla',
-			'music.repeatOne' => 'Upprepa en låt',
-			'music.instantMixNoServer' => 'Ingen server är tillgänglig för en snabbmix',
-			'music.instantMixFailed' => 'Det gick inte att läsa in snabbmixen',
-			'music.instantMixEmpty' => 'Snabbmixen innehöll inga låtar',
-			'music.noAudioUrl' => ({required Object track}) => 'Ingen ljud-URL är tillgänglig för ${track}',
+			'music.repeatOne' => 'Upprepa en lÃ¥t',
+			'music.instantMixNoServer' => 'Ingen server Ã¤r tillgÃ¤nglig fÃ¶r en snabbmix',
+			'music.instantMixFailed' => 'Det gick inte att lÃ¤sa in snabbmixen',
+			'music.instantMixEmpty' => 'Snabbmixen innehÃ¶ll inga lÃ¥tar',
+			'music.noAudioUrl' => ({required Object track}) => 'Ingen ljud-URL Ã¤r tillgÃ¤nglig fÃ¶r ${track}',
 			'music.discography.singlesAndEps' => 'Singlar och EP',
 			'music.discography.live' => 'Live',
 			'music.discography.compilations' => 'Samlingar',
 			'watchTogether.title' => 'Titta tillsammans',
-			'watchTogether.description' => 'Titta på innehåll synkroniserat med vänner och familj',
+			'watchTogether.description' => 'Titta pÃ¥ innehÃ¥ll synkroniserat med vÃ¤nner och familj',
 			'watchTogether.createRoom' => 'Skapa rum',
 			'watchTogether.creatingRoom' => 'Skapar rum...',
-			'watchTogether.joinRoom' => 'Gå med i rum',
-			'watchTogether.joiningRoom' => 'Går med i rum...',
+			'watchTogether.joinRoom' => 'GÃ¥ med i rum',
+			'watchTogether.joiningRoom' => 'GÃ¥r med i rum...',
 			'watchTogether.connecting' => 'Ansluter...',
-			'watchTogether.relayPublic' => 'Rummen använder de offentliga Open Watch Party-reläservrarna.',
-			'watchTogether.relayCustom' => ({required Object url}) => 'Rummen använder din reläserver på ${url}.',
+			'watchTogether.relayPublic' => 'Rummen anvÃ¤nder de offentliga Open Watch Party-relÃ¤servrarna.',
+			'watchTogether.relayCustom' => ({required Object url}) => 'Rummen anvÃ¤nder din relÃ¤server pÃ¥ ${url}.',
 			'watchTogether.recentRooms' => 'Senaste rummen',
-			'watchTogether.roomActions' => 'Rumsåtgärder',
-			'watchTogether.renameRoom' => 'Byt namn på rummet',
+			'watchTogether.roomActions' => 'RumsÃ¥tgÃ¤rder',
+			'watchTogether.renameRoom' => 'Byt namn pÃ¥ rummet',
 			'watchTogether.removeRoom' => 'Ta bort',
-			'watchTogether.enterRoomCode' => 'Ange den 6 tecken långa koden från värden.',
+			'watchTogether.enterRoomCode' => 'Ange den 6 tecken lÃ¥nga koden frÃ¥n vÃ¤rden.',
 			'watchTogether.roomCode' => 'Rumskod',
 			'watchTogether.paste' => 'Klistra in',
-			'watchTogether.noCodeInClipboard' => 'Urklippet innehåller ingen rumskod',
+			'watchTogether.noCodeInClipboard' => 'Urklippet innehÃ¥ller ingen rumskod',
 			'watchTogether.copyCode' => 'Kopiera kod',
 			'watchTogether.codeCopied' => 'Rumskod kopierad',
 			'watchTogether.shareInvite' => 'Dela inbjudan',
 			'watchTogether.inviteCopied' => 'Inbjudan kopierad. Klistra in den i ett meddelande.',
-			'watchTogether.inviteMessage' => ({required Object code}) => 'Gå med i mitt Titta tillsammans-rum i Plezy: öppna Titta tillsammans, välj Gå med i rum och ange ${code}.',
-			'watchTogether.openSessionControls' => 'Öppna sessionskontroller för Titta tillsammans',
-			'watchTogether.reconnecting' => 'Återansluter...',
-			'watchTogether.reconnectingDescription' => 'Anslutningen bröts. Du går automatiskt med i rummet igen.',
+			'watchTogether.inviteMessage' => ({required Object code}) => 'GÃ¥ med i mitt Titta tillsammans-rum i Frenzy: Ã¶ppna Titta tillsammans, vÃ¤lj GÃ¥ med i rum och ange ${code}.',
+			'watchTogether.openSessionControls' => 'Ã–ppna sessionskontroller fÃ¶r Titta tillsammans',
+			'watchTogether.reconnecting' => 'Ã…teransluter...',
+			'watchTogether.reconnectingDescription' => 'Anslutningen brÃ¶ts. Du gÃ¥r automatiskt med i rummet igen.',
 			'watchTogether.connected' => 'Ansluten',
-			'watchTogether.disconnected' => 'Frånkopplad',
-			'watchTogether.youAreHost' => 'Du är värden',
-			'watchTogether.hostedBy' => ({required Object name}) => 'Värd: ${name}',
-			'watchTogether.hostControlsPlayback' => 'Värden styr uppspelningen',
+			'watchTogether.disconnected' => 'FrÃ¥nkopplad',
+			'watchTogether.youAreHost' => 'Du Ã¤r vÃ¤rden',
+			'watchTogether.hostedBy' => ({required Object name}) => 'VÃ¤rd: ${name}',
+			'watchTogether.hostControlsPlayback' => 'VÃ¤rden styr uppspelningen',
 			'watchTogether.anyoneCanControl' => 'Alla kan styra uppspelningen',
-			'watchTogether.roomLocked' => 'Rummet är låst',
+			'watchTogether.roomLocked' => 'Rummet Ã¤r lÃ¥st',
 			'watchTogether.nowPlaying' => 'Spelas nu',
 			'watchTogether.nothingPlaying' => 'Inget spelas',
-			'watchTogether.nothingPlayingHost' => 'Spela något från valfritt bibliotek för att dela det med rummet.',
-			'watchTogether.nothingPlayingGuest' => 'När värden spelar något öppnas det här.',
-			'watchTogether.notShareable' => 'Den här videon saknar katalogmatchning, så bara personer med åtkomst till samma server kan spela upp den.',
+			'watchTogether.nothingPlayingHost' => 'Spela nÃ¥got frÃ¥n valfritt bibliotek fÃ¶r att dela det med rummet.',
+			'watchTogether.nothingPlayingGuest' => 'NÃ¤r vÃ¤rden spelar nÃ¥got Ã¶ppnas det hÃ¤r.',
+			'watchTogether.notShareable' => 'Den hÃ¤r videon saknar katalogmatchning, sÃ¥ bara personer med Ã¥tkomst till samma server kan spela upp den.',
 			'watchTogether.searching' => 'Letar efter videon i dina bibliotek...',
 			'watchTogether.yourCopy' => 'Din kopia',
 			'watchTogether.sharingYourCopy' => 'Du delar din kopia',
 			'watchTogether.playingOtherLength' => ({required Object difference}) => 'Spelar din kopia, ${difference}',
-			'watchTogether.mismatchTitle' => 'Din kopia har en annan längd',
-			'watchTogether.mismatchDescription' => ({required Object difference}) => 'Din närmaste kopia är ${difference} än rummets video. Det kan vara en annan klippning eller version.',
-			'watchTogether.playAnyway' => 'Spela ändå',
-			'watchTogether.chooseAnotherCopy' => 'Välj en annan kopia',
+			'watchTogether.mismatchTitle' => 'Din kopia har en annan lÃ¤ngd',
+			'watchTogether.mismatchDescription' => ({required Object difference}) => 'Din nÃ¤rmaste kopia Ã¤r ${difference} Ã¤n rummets video. Det kan vara en annan klippning eller version.',
+			'watchTogether.playAnyway' => 'Spela Ã¤ndÃ¥',
+			'watchTogether.chooseAnotherCopy' => 'VÃ¤lj en annan kopia',
 			'watchTogether.dontPlay' => 'Spela inte',
-			'watchTogether.unavailableTitle' => 'Du har inte den här videon',
-			'watchTogether.unavailableDescription' => 'Plezy hittade den inte i dina bibliotek. Välj en kopia själv eller sök igen.',
-			'watchTogether.chooseCopy' => 'Välj en kopia',
-			'watchTogether.searchAgain' => 'Sök igen',
+			'watchTogether.unavailableTitle' => 'Du har inte den hÃ¤r videon',
+			'watchTogether.unavailableDescription' => 'Frenzy hittade den inte i dina bibliotek. VÃ¤lj en kopia sjÃ¤lv eller sÃ¶k igen.',
+			'watchTogether.chooseCopy' => 'VÃ¤lj en kopia',
+			'watchTogether.searchAgain' => 'SÃ¶k igen',
 			'watchTogether.noCandidates' => 'Inga kopior hittades i dina bibliotek.',
-			'watchTogether.choiceFailed' => 'Kunde inte spela den här kopian för rummet',
-			'watchTogether.lengthLonger' => ({required Object duration}) => '${duration} längre',
+			'watchTogether.choiceFailed' => 'Kunde inte spela den hÃ¤r kopian fÃ¶r rummet',
+			'watchTogether.lengthLonger' => ({required Object duration}) => '${duration} lÃ¤ngre',
 			'watchTogether.lengthShorter' => ({required Object duration}) => '${duration} kortare',
-			'watchTogether.lengthSame' => 'Samma längd',
-			'watchTogether.lengthUnknown' => 'Okänd längd',
-			'watchTogether.joinCurrentPlayback' => 'Gå med i aktuell uppspelning',
-			'watchTogether.joinCurrentPlaybackDescription' => 'Hoppa tillbaka till det värden tittar på just nu',
-			'watchTogether.stopMedia' => 'Stoppa videon för alla',
-			'watchTogether.syncOffset' => 'Synkförskjutning',
-			'watchTogether.syncOffsetDescription' => 'Förskjut din video om den ligger före eller efter rummet.',
-			'watchTogether.offsetHint' => ({required Object difference}) => 'Din kopia är ${difference} än rummets video.',
-			'watchTogether.applyDifference' => ({required Object offset}) => 'Använd ${offset}',
+			'watchTogether.lengthSame' => 'Samma lÃ¤ngd',
+			'watchTogether.lengthUnknown' => 'OkÃ¤nd lÃ¤ngd',
+			'watchTogether.joinCurrentPlayback' => 'GÃ¥ med i aktuell uppspelning',
+			'watchTogether.joinCurrentPlaybackDescription' => 'Hoppa tillbaka till det vÃ¤rden tittar pÃ¥ just nu',
+			'watchTogether.stopMedia' => 'Stoppa videon fÃ¶r alla',
+			'watchTogether.syncOffset' => 'SynkfÃ¶rskjutning',
+			'watchTogether.syncOffsetDescription' => 'FÃ¶rskjut din video om den ligger fÃ¶re eller efter rummet.',
+			'watchTogether.offsetHint' => ({required Object difference}) => 'Din kopia Ã¤r ${difference} Ã¤n rummets video.',
+			'watchTogether.applyDifference' => ({required Object offset}) => 'AnvÃ¤nd ${offset}',
 			'watchTogether.offsetMinusSecond' => '-1 s',
 			'watchTogether.offsetMinusTenth' => '-100 ms',
 			'watchTogether.offsetPlusTenth' => '+100 ms',
 			'watchTogether.offsetPlusSecond' => '+1 s',
 			'watchTogether.participants' => 'Deltagare',
 			'watchTogether.participantCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('sv'))(n, one: '${n} deltagare', other: '${n} deltagare', ), 
-			'watchTogether.hostBadge' => 'VÄRD',
+			'watchTogether.hostBadge' => 'VÃ„RD',
 			'watchTogether.nameYou' => ({required Object name}) => '${name} (du)',
 			'watchTogether.playerIdle' => 'Inaktiv',
 			'watchTogether.playerLoading' => 'Laddar',
 			'watchTogether.playerReady' => 'Redo',
 			'watchTogether.playerBuffering' => 'Buffrar',
-			'watchTogether.matchSearching' => 'Söker',
+			'watchTogether.matchSearching' => 'SÃ¶ker',
 			'watchTogether.matchMatched' => 'Har videon',
-			'watchTogether.matchMismatched' => 'Annan längd',
+			'watchTogether.matchMismatched' => 'Annan lÃ¤ngd',
 			'watchTogether.matchUnavailable' => 'Har inte videon',
-			'watchTogether.participantOffset' => ({required Object offset}) => 'Förskjutning ${offset}',
-			'watchTogether.makeHost' => 'Gör till värd',
-			'watchTogether.makeHostQuestion' => 'Överför värdskapet?',
-			'watchTogether.makeHostConfirm' => ({required Object name}) => '${name} kommer att styra uppspelningen och driva sessionen för alla.',
-			'watchTogether.transfer' => 'Överför',
-			'watchTogether.removeParticipant' => 'Ta bort från rummet',
+			'watchTogether.participantOffset' => ({required Object offset}) => 'FÃ¶rskjutning ${offset}',
+			'watchTogether.makeHost' => 'GÃ¶r till vÃ¤rd',
+			'watchTogether.makeHostQuestion' => 'Ã–verfÃ¶r vÃ¤rdskapet?',
+			'watchTogether.makeHostConfirm' => ({required Object name}) => '${name} kommer att styra uppspelningen och driva sessionen fÃ¶r alla.',
+			'watchTogether.transfer' => 'Ã–verfÃ¶r',
+			'watchTogether.removeParticipant' => 'Ta bort frÃ¥n rummet',
 			'watchTogether.removeParticipantQuestion' => ({required Object name}) => 'Ta bort ${name}?',
-			'watchTogether.removeParticipantConfirm' => ({required Object name}) => '${name} lämnar rummet och kan gå med igen med koden om du inte låser rummet.',
+			'watchTogether.removeParticipantConfirm' => ({required Object name}) => '${name} lÃ¤mnar rummet och kan gÃ¥ med igen med koden om du inte lÃ¥ser rummet.',
 			'watchTogether.remove' => 'Ta bort',
-			'watchTogether.roomSettings' => 'Rumsinställningar',
-			'watchTogether.letEveryoneControl' => 'Låt alla styra uppspelningen',
-			'watchTogether.lockRoom' => 'Lås rummet',
-			'watchTogether.lockRoomDescription' => 'Inga nya deltagare kan gå med',
-			'watchTogether.leaveRoom' => 'Lämna rummet',
-			'watchTogether.leaveRoomQuestion' => 'Lämna rummet?',
-			'watchTogether.leaveRoomConfirm' => 'Du kan gå med igen med rumskoden.',
-			'watchTogether.leave' => 'Lämna',
+			'watchTogether.roomSettings' => 'RumsinstÃ¤llningar',
+			'watchTogether.letEveryoneControl' => 'LÃ¥t alla styra uppspelningen',
+			'watchTogether.lockRoom' => 'LÃ¥s rummet',
+			'watchTogether.lockRoomDescription' => 'Inga nya deltagare kan gÃ¥ med',
+			'watchTogether.leaveRoom' => 'LÃ¤mna rummet',
+			'watchTogether.leaveRoomQuestion' => 'LÃ¤mna rummet?',
+			'watchTogether.leaveRoomConfirm' => 'Du kan gÃ¥ med igen med rumskoden.',
+			'watchTogether.leave' => 'LÃ¤mna',
 			'watchTogether.endRoom' => 'Avsluta rummet',
 			'watchTogether.endRoomQuestion' => 'Avsluta rummet?',
-			'watchTogether.endRoomConfirm' => 'Detta avslutar rummet för alla.',
+			'watchTogether.endRoomConfirm' => 'Detta avslutar rummet fÃ¶r alla.',
 			'watchTogether.end' => 'Avsluta',
 			'watchTogether.playBlockedTitle' => 'Uppspelningen startade inte',
-			'watchTogether.playBlockedDescription' => 'Tryck på spela för att börja titta med rummet.',
-			'watchTogether.notices.pressedPlay' => ({required Object name}) => '${name} tryckte på spela',
+			'watchTogether.playBlockedDescription' => 'Tryck pÃ¥ spela fÃ¶r att bÃ¶rja titta med rummet.',
+			'watchTogether.notices.pressedPlay' => ({required Object name}) => '${name} tryckte pÃ¥ spela',
 			'watchTogether.notices.playbackStarted' => 'Uppspelningen startade',
 			'watchTogether.notices.paused' => ({required Object name}) => '${name} pausade',
 			'watchTogether.notices.playbackPaused' => 'Uppspelningen pausades',
 			'watchTogether.notices.jumpedTo' => ({required Object name, required Object position}) => '${name} hoppade till ${position}',
 			'watchTogether.notices.roomJumpedTo' => ({required Object position}) => 'Hoppade till ${position}',
-			'watchTogether.notices.changedSpeed' => ({required Object name, required Object speed}) => '${name} ändrade hastigheten till ${speed}',
-			'watchTogether.notices.speedChanged' => ({required Object speed}) => 'Hastigheten ändrad till ${speed}',
+			'watchTogether.notices.changedSpeed' => ({required Object name, required Object speed}) => '${name} Ã¤ndrade hastigheten till ${speed}',
+			'watchTogether.notices.speedChanged' => ({required Object speed}) => 'Hastigheten Ã¤ndrad till ${speed}',
 			'watchTogether.notices.startedMedia' => ({required Object name, required Object title}) => '${name} startade ${title}',
 			'watchTogether.notices.mediaStarted' => ({required Object title}) => 'Spelar nu ${title}',
 			'watchTogether.notices.stoppedMedia' => ({required Object name}) => '${name} stoppade videon',
 			'watchTogether.notices.mediaStopped' => 'Videon stoppades',
-			'watchTogether.notices.waitingFor' => ({required Object name}) => 'Väntar på ${name}...',
-			'watchTogether.notices.waitingForSomeone' => 'Väntar på att någon ska komma ikapp...',
-			'watchTogether.notices.finished' => 'Uppspelningen är slut',
-			'watchTogether.notices.hostChangedTo' => ({required Object name}) => '${name} är nu värden',
-			'watchTogether.notices.youAreNowHost' => 'Du är nu värden',
+			'watchTogether.notices.waitingFor' => ({required Object name}) => 'VÃ¤ntar pÃ¥ ${name}...',
+			'watchTogether.notices.waitingForSomeone' => 'VÃ¤ntar pÃ¥ att nÃ¥gon ska komma ikapp...',
+			'watchTogether.notices.finished' => 'Uppspelningen Ã¤r slut',
+			'watchTogether.notices.hostChangedTo' => ({required Object name}) => '${name} Ã¤r nu vÃ¤rden',
+			'watchTogether.notices.youAreNowHost' => 'Du Ã¤r nu vÃ¤rden',
 			'watchTogether.notices.joined' => ({required Object name}) => '${name} gick med',
-			'watchTogether.notices.left' => ({required Object name}) => '${name} lämnade',
-			'watchTogether.notices.controlRefused' => 'Bara värden kan styra uppspelningen',
-			'watchTogether.notices.searchFailed' => 'Vissa servrar kunde inte genomsökas efter rummets video',
-			'watchTogether.notices.playBlocked' => 'Tryck på spela för att starta',
-			'watchTogether.notices.shareFailed' => 'Kunde inte dela den här videon med rummet',
-			'watchTogether.notices.downloadNotShared' => 'Nedladdningar delas inte med rummet medan deras server är offline',
-			'watchTogether.notices.openFailed' => 'Kunde inte öppna rummets video',
-			'watchTogether.ended.ended' => 'Värden avslutade rummet',
-			'watchTogether.ended.kicked' => 'Du togs bort från rummet',
-			'watchTogether.ended.expired' => 'Rummet har gått ut',
-			'watchTogether.ended.replaced' => 'Du gick med i det här rummet på en annan enhet',
-			'watchTogether.ended.lost' => 'Anslutningen till rummet bröts',
-			'watchTogether.errors.invalidCode' => 'Det är inte en rumskod. Koder består av 6 bokstäver och siffror, utan 0, 1, I, L eller O.',
+			'watchTogether.notices.left' => ({required Object name}) => '${name} lÃ¤mnade',
+			'watchTogether.notices.controlRefused' => 'Bara vÃ¤rden kan styra uppspelningen',
+			'watchTogether.notices.searchFailed' => 'Vissa servrar kunde inte genomsÃ¶kas efter rummets video',
+			'watchTogether.notices.playBlocked' => 'Tryck pÃ¥ spela fÃ¶r att starta',
+			'watchTogether.notices.shareFailed' => 'Kunde inte dela den hÃ¤r videon med rummet',
+			'watchTogether.notices.downloadNotShared' => 'Nedladdningar delas inte med rummet medan deras server Ã¤r offline',
+			'watchTogether.notices.openFailed' => 'Kunde inte Ã¶ppna rummets video',
+			'watchTogether.ended.ended' => 'VÃ¤rden avslutade rummet',
+			'watchTogether.ended.kicked' => 'Du togs bort frÃ¥n rummet',
+			'watchTogether.ended.expired' => 'Rummet har gÃ¥tt ut',
+			'watchTogether.ended.replaced' => 'Du gick med i det hÃ¤r rummet pÃ¥ en annan enhet',
+			'watchTogether.ended.lost' => 'Anslutningen till rummet brÃ¶ts',
+			'watchTogether.errors.invalidCode' => 'Det Ã¤r inte en rumskod. Koder bestÃ¥r av 6 bokstÃ¤ver och siffror, utan 0, 1, I, L eller O.',
 			'watchTogether.errors.roomNotFound' => 'Inget rum har den koden. Det kan ha avslutats.',
-			'watchTogether.errors.roomFull' => 'Rummet är fullt.',
-			'watchTogether.errors.roomLocked' => 'Värden har låst rummet.',
-			'watchTogether.errors.relayFull' => 'Titta tillsammans är hårt belastat just nu. Försök igen senare.',
-			'watchTogether.errors.unreachable' => 'Kunde inte nå reläservern för Titta tillsammans. Kontrollera anslutningen.',
-			'watchTogether.errors.rateLimited' => 'För många försök. Vänta en stund och försök igen.',
-			'watchTogether.errors.clientBlocked' => 'Den här versionen av Plezy kan inte använda reläservern. Uppdatera appen.',
-			'watchTogether.errors.forbidden' => 'Bara värden kan göra det.',
-			'watchTogether.errors.notInRoom' => 'Du är inte i något rum.',
-			'watchTogether.errors.alreadyInRoom' => 'Du är redan i ett rum.',
-			'watchTogether.errors.resumeFailed' => 'Kunde inte gå med i rummet igen.',
-			'watchTogether.errors.unsupported' => 'Reläservern stöder inte detta.',
-			'watchTogether.errors.generic' => 'Något gick fel. Försök igen.',
+			'watchTogether.errors.roomFull' => 'Rummet Ã¤r fullt.',
+			'watchTogether.errors.roomLocked' => 'VÃ¤rden har lÃ¥st rummet.',
+			'watchTogether.errors.relayFull' => 'Titta tillsammans Ã¤r hÃ¥rt belastat just nu. FÃ¶rsÃ¶k igen senare.',
+			'watchTogether.errors.unreachable' => 'Kunde inte nÃ¥ relÃ¤servern fÃ¶r Titta tillsammans. Kontrollera anslutningen.',
+			'watchTogether.errors.rateLimited' => 'FÃ¶r mÃ¥nga fÃ¶rsÃ¶k. VÃ¤nta en stund och fÃ¶rsÃ¶k igen.',
+			'watchTogether.errors.clientBlocked' => 'Den hÃ¤r versionen av Frenzy kan inte anvÃ¤nda relÃ¤servern. Uppdatera appen.',
+			'watchTogether.errors.forbidden' => 'Bara vÃ¤rden kan gÃ¶ra det.',
+			'watchTogether.errors.notInRoom' => 'Du Ã¤r inte i nÃ¥got rum.',
+			'watchTogether.errors.alreadyInRoom' => 'Du Ã¤r redan i ett rum.',
+			'watchTogether.errors.resumeFailed' => 'Kunde inte gÃ¥ med i rummet igen.',
+			'watchTogether.errors.unsupported' => 'RelÃ¤servern stÃ¶der inte detta.',
+			'watchTogether.errors.generic' => 'NÃ¥got gick fel. FÃ¶rsÃ¶k igen.',
 			'watchTogether.untitledEpisode' => ({required Object number}) => 'Avsnitt ${number}',
 			'downloads.title' => 'Nedladdningar',
 			'downloads.manage' => 'Hantera',
 			'downloads.tvShows' => 'TV-serier',
 			'downloads.movies' => 'Filmer',
 			'downloads.music' => 'Musik',
-			'downloads.tracksQueued' => ({required Object count}) => '${count} låtar i nedladdningskö',
-			'downloads.noDownloads' => 'Inga nedladdningar ännu',
-			'downloads.noDownloadsDescription' => 'Nedladdat innehåll visas här så att du kan titta offline',
+			'downloads.tracksQueued' => ({required Object count}) => '${count} lÃ¥tar i nedladdningskÃ¶',
+			'downloads.noDownloads' => 'Inga nedladdningar Ã¤nnu',
+			'downloads.noDownloadsDescription' => 'Nedladdat innehÃ¥ll visas hÃ¤r sÃ¥ att du kan titta offline',
 			'downloads.downloadNow' => 'Ladda ner',
 			'downloads.deleteDownload' => 'Ta bort nedladdning',
-			'downloads.retryDownload' => 'Försök igen',
-			'downloads.downloadQueued' => 'Nedladdning köad',
-			'downloads.downloadResumed' => 'Nedladdning återupptagen',
-			'downloads.serverErrorBitrate' => 'Serverfel: filen kan överskrida serverns bithastighetsgräns',
-			'downloads.storageFull' => 'Nedladdningarna stoppades för att skydda det lediga lagringsutrymmet. Frigör utrymme eller välj en annan nedladdningsplats och försök igen.',
-			'downloads.storageUnavailable' => 'Nedladdningarna stoppades eftersom det lediga lagringsutrymmet inte kunde kontrolleras. Kontrollera nedladdningsplatsen och försök igen.',
-			'downloads.episodesQueued' => ({required Object count}) => '${count} avsnitt köade för nedladdning',
+			'downloads.retryDownload' => 'FÃ¶rsÃ¶k igen',
+			'downloads.downloadQueued' => 'Nedladdning kÃ¶ad',
+			'downloads.downloadResumed' => 'Nedladdning Ã¥terupptagen',
+			'downloads.serverErrorBitrate' => 'Serverfel: filen kan Ã¶verskrida serverns bithastighetsgrÃ¤ns',
+			'downloads.storageFull' => 'Nedladdningarna stoppades fÃ¶r att skydda det lediga lagringsutrymmet. FrigÃ¶r utrymme eller vÃ¤lj en annan nedladdningsplats och fÃ¶rsÃ¶k igen.',
+			'downloads.storageUnavailable' => 'Nedladdningarna stoppades eftersom det lediga lagringsutrymmet inte kunde kontrolleras. Kontrollera nedladdningsplatsen och fÃ¶rsÃ¶k igen.',
+			'downloads.episodesQueued' => ({required Object count}) => '${count} avsnitt kÃ¶ade fÃ¶r nedladdning',
 			'downloads.downloadDeleted' => 'Nedladdning borttagen',
-			'downloads.deleteConfirm' => ({required Object title}) => 'Ta bort "${title}" från den här enheten?',
+			'downloads.deleteConfirm' => ({required Object title}) => 'Ta bort "${title}" frÃ¥n den hÃ¤r enheten?',
 			'downloads.deleteCollectionDownloads' => 'Ta bort nedladdningar',
-			'downloads.deleteCollectionDownloadsConfirm' => ({required Object title}) => 'Ta bort alla nedladdningar i "${title}" från den här enheten?',
+			'downloads.deleteCollectionDownloadsConfirm' => ({required Object title}) => 'Ta bort alla nedladdningar i "${title}" frÃ¥n den hÃ¤r enheten?',
 			'downloads.collectionDownloadsDeleted' => 'Nedladdningar borttagna',
 			'downloads.cancelledDownloadTitle' => 'Avbruten nedladdning',
-			'downloads.cancelledDownloadMessage' => 'Den här nedladdningen avbröts. Vad vill du göra?',
-			'downloads.allEpisodesAlreadyDownloaded' => 'Alla avsnitt är redan nedladdade',
-			'downloads.resumeDownload' => 'Återuppta nedladdning',
+			'downloads.cancelledDownloadMessage' => 'Den hÃ¤r nedladdningen avbrÃ¶ts. Vad vill du gÃ¶ra?',
+			'downloads.allEpisodesAlreadyDownloaded' => 'Alla avsnitt Ã¤r redan nedladdade',
+			'downloads.resumeDownload' => 'Ã…teruppta nedladdning',
 			'downloads.cancelledDownload' => 'Avbruten nedladdning',
 			'downloads.syncingFile' => ({required Object file, required Object status}) => '${file} (synkroniserar ${status})',
-			'downloads.downloadedFileClickToComplete' => ({required Object file}) => '${file} nedladdad – klicka för att slutföra',
-			'downloads.partialDownloadClickToComplete' => 'Delvis nedladdad – klicka för att slutföra',
+			'downloads.downloadedFileClickToComplete' => ({required Object file}) => '${file} nedladdad â€“ klicka fÃ¶r att slutfÃ¶ra',
+			'downloads.partialDownloadClickToComplete' => 'Delvis nedladdad â€“ klicka fÃ¶r att slutfÃ¶ra',
 			'downloads.deleting' => 'Tar bort...',
 			'downloads.deletingWithProgress' => ({required Object title, required Object current, required Object total}) => 'Tar bort ${title}... (${current} av ${total})',
-			'downloads.queuedTooltip' => 'I kö',
-			'downloads.queuedFilesTooltip' => ({required Object files}) => 'I kö: ${files}',
+			'downloads.queuedTooltip' => 'I kÃ¶',
+			'downloads.queuedFilesTooltip' => ({required Object files}) => 'I kÃ¶: ${files}',
 			'downloads.downloadingTooltip' => 'Laddar ned...',
 			'downloads.downloadingFilesTooltip' => ({required Object files}) => 'Laddar ned ${files}',
 			'downloads.noDownloadsTree' => 'Inga nedladdningar',
 			'downloads.pauseAll' => 'Pausa alla',
-			'downloads.resumeAll' => 'Återuppta alla',
-			'downloads.retryAll' => 'Försök igen med alla',
-			'downloads.retryFailed' => 'Försök igen med misslyckade nedladdningar',
+			'downloads.resumeAll' => 'Ã…teruppta alla',
+			'downloads.retryAll' => 'FÃ¶rsÃ¶k igen med alla',
+			'downloads.retryFailed' => 'FÃ¶rsÃ¶k igen med misslyckade nedladdningar',
 			'downloads.deleteAll' => 'Ta bort alla',
-			'downloads.selectVersion' => 'Välj version',
+			'downloads.selectVersion' => 'VÃ¤lj version',
 			'downloads.allEpisodes' => 'Alla avsnitt',
 			'downloads.unwatchedOnly' => 'Endast osedda',
-			'downloads.nextNUnwatched' => ({required Object count}) => 'Nästa ${count} osedda',
+			'downloads.nextNUnwatched' => ({required Object count}) => 'NÃ¤sta ${count} osedda',
 			'downloads.customAmount' => 'Ange antal...',
 			'downloads.includeSpecials' => 'Inkludera specialavsnitt',
-			'downloads.howManyEpisodes' => 'Hur många avsnitt?',
+			'downloads.howManyEpisodes' => 'Hur mÃ¥nga avsnitt?',
 			'downloads.invalidEpisodeCount' => 'Ange ett giltigt antal avsnitt.',
-			'downloads.keepSynced' => 'Håll synkroniserad',
-			'downloads.downloadOnce' => 'Ladda ner en gång',
-			'downloads.keepNUnwatched' => ({required Object count}) => 'Behåll ${count} osedda',
+			'downloads.keepSynced' => 'HÃ¥ll synkroniserad',
+			'downloads.downloadOnce' => 'Ladda ner en gÃ¥ng',
+			'downloads.keepNUnwatched' => ({required Object count}) => 'BehÃ¥ll ${count} osedda',
 			'downloads.editSyncRule' => 'Redigera synkregel',
 			'downloads.removeSyncRule' => 'Ta bort synkregel',
-			'downloads.removeSyncRuleConfirm' => ({required Object title}) => 'Sluta synkronisera "${title}"? Nedladdade avsnitt behålls.',
+			'downloads.removeSyncRuleConfirm' => ({required Object title}) => 'Sluta synkronisera "${title}"? Nedladdade avsnitt behÃ¥lls.',
 			'downloads.removeListSyncRuleConfirm' => ({required Object title}) => 'Sluta synkronisera "${title}"?',
-			'downloads.deleteSyncRuleDownloads' => 'Ta även bort associerade nedladdningar',
-			'downloads.deleteSyncRuleDownloadsDescription' => 'Nedladdningar som används av en annan synkregel eller profil behålls.',
-			'downloads.syncRuleCreated' => ({required Object count}) => 'Synkregel skapad — behåller ${count} osedda avsnitt',
+			'downloads.deleteSyncRuleDownloads' => 'Ta Ã¤ven bort associerade nedladdningar',
+			'downloads.deleteSyncRuleDownloadsDescription' => 'Nedladdningar som anvÃ¤nds av en annan synkregel eller profil behÃ¥lls.',
+			'downloads.syncRuleCreated' => ({required Object count}) => 'Synkregel skapad â€” behÃ¥ller ${count} osedda avsnitt',
 			'downloads.syncRuleUpdated' => 'Synkregel uppdaterad',
 			'downloads.syncRuleRemoved' => 'Synkregel borttagen',
 			'downloads.syncRuleAndDownloadsRemoved' => 'Synkregel och associerade nedladdningar borttagna',
-			'downloads.syncRuleCleanupBusy' => 'Synkregler uppdateras just nu. Försök igen om en liten stund.',
-			'downloads.syncRuleCleanupUnavailable' => 'Associerade nedladdningar kunde inte identifieras på ett säkert sätt. Återanslut servern och försök igen, eller ta bort regeln utan att ta bort nedladdningar.',
-			'downloads.syncedNewEpisodes' => ({required Object count, required Object title}) => 'Synkroniserade ${count} nya avsnitt för ${title}',
+			'downloads.syncRuleCleanupBusy' => 'Synkregler uppdateras just nu. FÃ¶rsÃ¶k igen om en liten stund.',
+			'downloads.syncRuleCleanupUnavailable' => 'Associerade nedladdningar kunde inte identifieras pÃ¥ ett sÃ¤kert sÃ¤tt. Ã…teranslut servern och fÃ¶rsÃ¶k igen, eller ta bort regeln utan att ta bort nedladdningar.',
+			'downloads.syncedNewEpisodes' => ({required Object count, required Object title}) => 'Synkroniserade ${count} nya avsnitt fÃ¶r ${title}',
 			'downloads.activeSyncRules' => 'Synkregler',
 			'downloads.noSyncRules' => 'Inga synkregler',
 			'downloads.manageSyncRule' => 'Hantera synkronisering',
@@ -5243,141 +5243,141 @@ extension on TranslationsSv {
 			'downloads.editSyncFilter' => 'Synkroniseringsfilter',
 			'downloads.syncAllItems' => 'Synkroniserar alla objekt',
 			'downloads.syncUnwatchedItems' => 'Synkroniserar osedda objekt',
-			'downloads.syncRuleServerContext' => ({required Object server, required Object status}) => 'Server: ${server} • ${status}',
-			'downloads.syncRuleAvailable' => 'Tillgänglig',
+			'downloads.syncRuleServerContext' => ({required Object server, required Object status}) => 'Server: ${server} â€¢ ${status}',
+			'downloads.syncRuleAvailable' => 'TillgÃ¤nglig',
 			'downloads.syncRuleOffline' => 'Offline',
-			'downloads.syncRuleSignInRequired' => 'Inloggning krävs',
-			'downloads.syncRuleAccessDenied' => 'Åtkomst nekad',
-			'downloads.syncRuleNotAvailableForProfile' => 'Inte tillgänglig för aktuell profil',
-			'downloads.syncRuleUnknownServer' => 'Okänd server',
+			'downloads.syncRuleSignInRequired' => 'Inloggning krÃ¤vs',
+			'downloads.syncRuleAccessDenied' => 'Ã…tkomst nekad',
+			'downloads.syncRuleNotAvailableForProfile' => 'Inte tillgÃ¤nglig fÃ¶r aktuell profil',
+			'downloads.syncRuleUnknownServer' => 'OkÃ¤nd server',
 			'downloads.syncRuleListCreated' => 'Synkroniseringsregel skapad',
-			'downloads.backgroundWarning.bannerBlocked' => 'Nedladdningar stoppas när du lämnar appen',
-			'downloads.backgroundWarning.bannerDegraded' => 'Bakgrundsnedladdningar kan begränsas',
+			'downloads.backgroundWarning.bannerBlocked' => 'Nedladdningar stoppas nÃ¤r du lÃ¤mnar appen',
+			'downloads.backgroundWarning.bannerDegraded' => 'Bakgrundsnedladdningar kan begrÃ¤nsas',
 			'downloads.backgroundWarning.bannerAction' => 'Detaljer',
-			'downloads.backgroundWarning.sheetTitle' => 'Bakgrundsnedladdningar är blockerade',
-			'downloads.backgroundWarning.sheetTitleDegraded' => 'Bakgrundsnedladdningar kan begränsas',
-			'downloads.backgroundWarning.sheetIntro' => 'Android hindrar Plezy från att ladda ned tillförlitligt i bakgrunden.',
-			'downloads.backgroundWarning.sheetIntroDegraded' => 'Din enhet begränsar när Plezy kan ladda ned i bakgrunden.',
-			'downloads.backgroundWarning.reasonBackgroundRestricted' => 'Plezys bakgrundsanvändning är begränsad. Ställ in batteri- eller bakgrundsanvändningen på "Obegränsad".',
-			'downloads.backgroundWarning.reasonStandbyRestricted' => 'Android har satt Plezy i ett begränsat vänteläge. Ställ in batterianvändningen på "Obegränsad".',
-			'downloads.backgroundWarning.reasonDownloadChannelBlocked' => 'Aviseringar om nedladdningar är avstängda, så förlopp och kontroller kanske inte är tillgängliga.',
-			'downloads.backgroundWarning.reasonNotificationsDisabled' => 'Aviseringar är avstängda. På Android 13 eller senare krävs de för långa bakgrundsnedladdningar.',
-			'downloads.backgroundWarning.reasonDataSaver' => 'Databesparing är aktiverad, vilket blockerar bakgrundsnedladdningar via mobildata. Nedladdningar bör fortfarande fungera via Wi-Fi.',
-			'downloads.backgroundWarning.reasonOemUnknown' => 'Nedladdningar stoppades upprepade gånger när Plezy kördes i bakgrunden. Kontrollera Plezys inställningar för batteri- eller bakgrundsanvändning.',
-			'downloads.backgroundWarning.openSettings' => 'Öppna inställningar',
-			'downloads.backgroundWarning.stillNotWorking' => 'Enhetsspecifik hjälp',
-			'downloads.backgroundWarning.stillNotWorkingDescription' => 'Se anvisningar för din enhet eller skicka en logg från Inställningar › Visa loggar om problemet kvarstår.',
-			'downloads.backgroundWarning.dialogTitle' => 'Nedladdningar kanske inte slutförs',
-			'downloads.backgroundWarning.dialogDownloadAnyway' => 'Ladda ned ändå',
-			'downloads.backgroundWarning.dialogFixFirst' => 'Åtgärda först',
+			'downloads.backgroundWarning.sheetTitle' => 'Bakgrundsnedladdningar Ã¤r blockerade',
+			'downloads.backgroundWarning.sheetTitleDegraded' => 'Bakgrundsnedladdningar kan begrÃ¤nsas',
+			'downloads.backgroundWarning.sheetIntro' => 'Android hindrar Frenzy frÃ¥n att ladda ned tillfÃ¶rlitligt i bakgrunden.',
+			'downloads.backgroundWarning.sheetIntroDegraded' => 'Din enhet begrÃ¤nsar nÃ¤r Frenzy kan ladda ned i bakgrunden.',
+			'downloads.backgroundWarning.reasonBackgroundRestricted' => 'Plezys bakgrundsanvÃ¤ndning Ã¤r begrÃ¤nsad. StÃ¤ll in batteri- eller bakgrundsanvÃ¤ndningen pÃ¥ "ObegrÃ¤nsad".',
+			'downloads.backgroundWarning.reasonStandbyRestricted' => 'Android har satt Frenzy i ett begrÃ¤nsat vÃ¤ntelÃ¤ge. StÃ¤ll in batterianvÃ¤ndningen pÃ¥ "ObegrÃ¤nsad".',
+			'downloads.backgroundWarning.reasonDownloadChannelBlocked' => 'Aviseringar om nedladdningar Ã¤r avstÃ¤ngda, sÃ¥ fÃ¶rlopp och kontroller kanske inte Ã¤r tillgÃ¤ngliga.',
+			'downloads.backgroundWarning.reasonNotificationsDisabled' => 'Aviseringar Ã¤r avstÃ¤ngda. PÃ¥ Android 13 eller senare krÃ¤vs de fÃ¶r lÃ¥nga bakgrundsnedladdningar.',
+			'downloads.backgroundWarning.reasonDataSaver' => 'Databesparing Ã¤r aktiverad, vilket blockerar bakgrundsnedladdningar via mobildata. Nedladdningar bÃ¶r fortfarande fungera via Wi-Fi.',
+			'downloads.backgroundWarning.reasonOemUnknown' => 'Nedladdningar stoppades upprepade gÃ¥nger nÃ¤r Frenzy kÃ¶rdes i bakgrunden. Kontrollera Plezys instÃ¤llningar fÃ¶r batteri- eller bakgrundsanvÃ¤ndning.',
+			'downloads.backgroundWarning.openSettings' => 'Ã–ppna instÃ¤llningar',
+			'downloads.backgroundWarning.stillNotWorking' => 'Enhetsspecifik hjÃ¤lp',
+			'downloads.backgroundWarning.stillNotWorkingDescription' => 'Se anvisningar fÃ¶r din enhet eller skicka en logg frÃ¥n InstÃ¤llningar â€º Visa loggar om problemet kvarstÃ¥r.',
+			'downloads.backgroundWarning.dialogTitle' => 'Nedladdningar kanske inte slutfÃ¶rs',
+			'downloads.backgroundWarning.dialogDownloadAnyway' => 'Ladda ned Ã¤ndÃ¥',
+			'downloads.backgroundWarning.dialogFixFirst' => 'Ã…tgÃ¤rda fÃ¶rst',
 			'downloads.backgroundWarning.statusTile' => 'Bakgrundsnedladdningar',
-			'downloads.backgroundWarning.statusOk' => 'Får köras i bakgrunden',
-			'downloads.backgroundWarning.statusBlocked' => 'Blockeras av systeminställningar',
-			'downloads.backgroundWarning.statusDegraded' => 'Begränsas av systeminställningar',
-			'downloads.backgroundWarning.statusUnknown' => 'Inte kontrollerat än',
-			'downloads.backgroundWarning.settingsUnavailable' => 'Det gick inte att öppna systeminställningarna på den här enheten',
-			'downloads.backgroundWarning.linkUnavailable' => 'Det gick inte att öppna dontkillmyapp.com på den här enheten',
-			'downloads.options' => 'Alternativ för nedladdningar',
+			'downloads.backgroundWarning.statusOk' => 'FÃ¥r kÃ¶ras i bakgrunden',
+			'downloads.backgroundWarning.statusBlocked' => 'Blockeras av systeminstÃ¤llningar',
+			'downloads.backgroundWarning.statusDegraded' => 'BegrÃ¤nsas av systeminstÃ¤llningar',
+			'downloads.backgroundWarning.statusUnknown' => 'Inte kontrollerat Ã¤n',
+			'downloads.backgroundWarning.settingsUnavailable' => 'Det gick inte att Ã¶ppna systeminstÃ¤llningarna pÃ¥ den hÃ¤r enheten',
+			'downloads.backgroundWarning.linkUnavailable' => 'Det gick inte att Ã¶ppna dontkillmyapp.com pÃ¥ den hÃ¤r enheten',
+			'downloads.options' => 'Alternativ fÃ¶r nedladdningar',
 			'downloads.groupings.library' => 'Bibliotek',
 			'downloads.groupings.collections' => 'Samlingar',
-			'downloads.unknownLibrary' => 'Okänt bibliotek',
-			'downloads.unknownShow' => 'Okänd serie',
-			'downloads.unknownSeason' => 'Okänd säsong',
-			'downloads.unknownAlbum' => 'Okänt album',
-			'downloads.completedOfTotal' => ({required Object completed, required Object total}) => '${completed}/${total} slutförda',
+			'downloads.unknownLibrary' => 'OkÃ¤nt bibliotek',
+			'downloads.unknownShow' => 'OkÃ¤nd serie',
+			'downloads.unknownSeason' => 'OkÃ¤nd sÃ¤song',
+			'downloads.unknownAlbum' => 'OkÃ¤nt album',
+			'downloads.completedOfTotal' => ({required Object completed, required Object total}) => '${completed}/${total} slutfÃ¶rda',
 			'downloads.errorFileNotFound' => 'Filen hittades inte (404)',
-			'downloads.errorDownloadNotAllowed' => 'Servern tillåter inte nedladdning (403)',
+			'downloads.errorDownloadNotAllowed' => 'Servern tillÃ¥ter inte nedladdning (403)',
 			'downloads.errorDownloadFailed' => 'Nedladdningen misslyckades',
 			'downloads.errorDownloadFailedWithReason' => ({required Object reason}) => 'Nedladdningen misslyckades: ${reason}',
 			'downloads.errorHttpStatus' => ({required Object status}) => 'Nedladdningen misslyckades (HTTP ${status})',
 			'downloads.errorPostProcessing' => ({required Object reason}) => 'Efterbehandlingen misslyckades: ${reason}',
-			'downloads.reasonFileNotSaved' => 'filen kunde inte sparas på den här enheten',
-			'downloads.reasonCannotResume' => 'den delvisa nedladdningen kunde inte återupptas',
-			'downloads.reasonDeviceStorageFull' => 'den här enheten har slut på lagringsutrymme',
+			'downloads.reasonFileNotSaved' => 'filen kunde inte sparas pÃ¥ den hÃ¤r enheten',
+			'downloads.reasonCannotResume' => 'den delvisa nedladdningen kunde inte Ã¥terupptas',
+			'downloads.reasonDeviceStorageFull' => 'den hÃ¤r enheten har slut pÃ¥ lagringsutrymme',
 			'downloads.notificationDownloading' => 'Laddar ned...',
-			'downloads.notificationComplete' => 'Nedladdningen är klar',
+			'downloads.notificationComplete' => 'Nedladdningen Ã¤r klar',
 			'downloads.notificationPaused' => 'Nedladdningen har pausats',
 			'shaders.title' => 'Shaders',
-			'shaders.noShaderDescription' => 'Ingen videoförbättring',
-			'shaders.nvscalerDescription' => 'NVIDIA-bildskalning för skarpare video',
+			'shaders.noShaderDescription' => 'Ingen videofÃ¶rbÃ¤ttring',
+			'shaders.nvscalerDescription' => 'NVIDIA-bildskalning fÃ¶r skarpare video',
 			'shaders.artcnnVariantNeutral' => 'Neutral',
 			'shaders.artcnnVariantDenoise' => 'Brusreducering',
-			'shaders.artcnnVariantDenoiseSharpen' => 'Brusreducering + skärpa',
+			'shaders.artcnnVariantDenoiseSharpen' => 'Brusreducering + skÃ¤rpa',
 			'shaders.qualityFast' => 'Snabb',
-			'shaders.qualityHQ' => 'Hög kvalitet',
-			'shaders.mode' => 'Läge',
+			'shaders.qualityHQ' => 'HÃ¶g kvalitet',
+			'shaders.mode' => 'LÃ¤ge',
 			'shaders.importShader' => 'Importera shader',
 			'shaders.customShaderDescription' => 'Anpassad GLSL-shader',
 			'shaders.shaderImported' => 'Shadern har importerats',
 			'shaders.shaderImportFailed' => 'Det gick inte att importera shadern',
 			'shaders.deleteShader' => 'Ta bort shader',
 			'shaders.deleteShaderConfirm' => ({required Object name}) => 'Ta bort "${name}"?',
-			'companionRemote.title' => 'Fjärrkontroll',
+			'companionRemote.title' => 'FjÃ¤rrkontroll',
 			'companionRemote.connectedTo' => ({required Object name}) => 'Ansluten till ${name}',
-			'companionRemote.unknownDevice' => 'Okänd enhet',
-			'companionRemote.session.startingServer' => 'Startar fjärrserver...',
-			'companionRemote.session.hostAddress' => 'Värdadress',
+			'companionRemote.unknownDevice' => 'OkÃ¤nd enhet',
+			'companionRemote.session.startingServer' => 'Startar fjÃ¤rrserver...',
+			'companionRemote.session.hostAddress' => 'VÃ¤rdadress',
 			'companionRemote.session.connected' => 'Ansluten',
-			'companionRemote.session.serverRunning' => 'Fjärrserver aktiv',
-			'companionRemote.session.serverStopped' => 'Fjärrserver stoppad',
-			'companionRemote.session.serverRunningDescription' => 'Mobila enheter i nätverket kan ansluta till appen',
-			'companionRemote.session.serverStoppedDescription' => 'Starta servern så att mobila enheter kan ansluta',
-			'companionRemote.session.usePhoneToControl' => 'Använd din mobila enhet för att styra appen',
+			'companionRemote.session.serverRunning' => 'FjÃ¤rrserver aktiv',
+			'companionRemote.session.serverStopped' => 'FjÃ¤rrserver stoppad',
+			'companionRemote.session.serverRunningDescription' => 'Mobila enheter i nÃ¤tverket kan ansluta till appen',
+			'companionRemote.session.serverStoppedDescription' => 'Starta servern sÃ¥ att mobila enheter kan ansluta',
+			'companionRemote.session.usePhoneToControl' => 'AnvÃ¤nd din mobila enhet fÃ¶r att styra appen',
 			'companionRemote.session.startServer' => 'Starta server',
 			'companionRemote.session.stopServer' => 'Stoppa server',
 			'companionRemote.session.minimize' => 'Minimera',
 			'companionRemote.session.manualAddressHint' => 'Manuell anslutningsadress:',
-			'companionRemote.pairing.discoveryDescription' => 'Plezy-enheter med samma Plex-konto visas här',
+			'companionRemote.pairing.discoveryDescription' => 'Frenzy-enheter med samma Plex-konto visas hÃ¤r',
 			'companionRemote.pairing.hostAddressHint' => '192.168.1.100:48632',
 			'companionRemote.pairing.connecting' => 'Ansluter...',
-			'companionRemote.pairing.searchingForDevices' => 'Söker efter enheter...',
-			'companionRemote.pairing.noDevicesFound' => 'Inga enheter hittades i ditt nätverk',
-			'companionRemote.pairing.noDevicesHint' => 'Öppna Plezy på datorn och använd samma wifi',
-			'companionRemote.pairing.availableDevices' => 'Tillgängliga enheter',
+			'companionRemote.pairing.searchingForDevices' => 'SÃ¶ker efter enheter...',
+			'companionRemote.pairing.noDevicesFound' => 'Inga enheter hittades i ditt nÃ¤tverk',
+			'companionRemote.pairing.noDevicesHint' => 'Ã–ppna Frenzy pÃ¥ datorn och anvÃ¤nd samma wifi',
+			'companionRemote.pairing.availableDevices' => 'TillgÃ¤ngliga enheter',
 			'companionRemote.pairing.manualConnection' => 'Manuell anslutning',
-			'companionRemote.pairing.cryptoInitFailed' => 'Kunde inte starta säker anslutning. Logga in på Plex först.',
-			'companionRemote.pairing.validationHostRequired' => 'Ange värdadress',
-			'companionRemote.pairing.validationHostFormat' => 'Formatet måste vara IP:port (t.ex. 192.168.1.100:48632)',
-			'companionRemote.pairing.connectionTimedOut' => 'Anslutningen tog för lång tid. Använd samma nätverk på båda enheterna.',
-			'companionRemote.pairing.sessionNotFound' => 'Enheten hittades inte. Kontrollera att Plezy körs på värden.',
-			'companionRemote.pairing.authFailed' => 'Autentiseringen misslyckades. Båda enheterna måste använda samma Plex-konto.',
+			'companionRemote.pairing.cryptoInitFailed' => 'Kunde inte starta sÃ¤ker anslutning. Logga in pÃ¥ Plex fÃ¶rst.',
+			'companionRemote.pairing.validationHostRequired' => 'Ange vÃ¤rdadress',
+			'companionRemote.pairing.validationHostFormat' => 'Formatet mÃ¥ste vara IP:port (t.ex. 192.168.1.100:48632)',
+			'companionRemote.pairing.connectionTimedOut' => 'Anslutningen tog fÃ¶r lÃ¥ng tid. AnvÃ¤nd samma nÃ¤tverk pÃ¥ bÃ¥da enheterna.',
+			'companionRemote.pairing.sessionNotFound' => 'Enheten hittades inte. Kontrollera att Frenzy kÃ¶rs pÃ¥ vÃ¤rden.',
+			'companionRemote.pairing.authFailed' => 'Autentiseringen misslyckades. BÃ¥da enheterna mÃ¥ste anvÃ¤nda samma Plex-konto.',
 			'companionRemote.pairing.failedToConnect' => ({required Object error}) => 'Kunde inte ansluta: ${error}',
-			'companionRemote.remote.disconnectConfirm' => 'Vill du koppla från fjärrsessionen?',
-			'companionRemote.remote.reconnecting' => 'Återansluter...',
-			'companionRemote.remote.attemptOf' => ({required Object current}) => 'Försök ${current} av 5',
-			'companionRemote.remote.retryNow' => 'Försök nu',
-			'companionRemote.remote.tabRemote' => 'Fjärrkontroll',
+			'companionRemote.remote.disconnectConfirm' => 'Vill du koppla frÃ¥n fjÃ¤rrsessionen?',
+			'companionRemote.remote.reconnecting' => 'Ã…teransluter...',
+			'companionRemote.remote.attemptOf' => ({required Object current}) => 'FÃ¶rsÃ¶k ${current} av 5',
+			'companionRemote.remote.retryNow' => 'FÃ¶rsÃ¶k nu',
+			'companionRemote.remote.tabRemote' => 'FjÃ¤rrkontroll',
 			'companionRemote.remote.tabPlay' => 'Spela',
 			'companionRemote.remote.tabMore' => 'Mer',
 			'companionRemote.remote.menu' => 'Meny',
 			'companionRemote.remote.tabNavigation' => 'Fliknavigering',
-			'companionRemote.remote.tabDiscover' => 'Upptäck',
+			'companionRemote.remote.tabDiscover' => 'UpptÃ¤ck',
 			'companionRemote.remote.tabLibraries' => 'Bibliotek',
-			'companionRemote.remote.tabSearch' => 'Sök',
+			'companionRemote.remote.tabSearch' => 'SÃ¶k',
 			'companionRemote.remote.tabDownloads' => 'Nedladdningar',
-			'companionRemote.remote.tabSettings' => 'Inställningar',
-			'companionRemote.remote.previous' => 'Föregående',
+			'companionRemote.remote.tabSettings' => 'InstÃ¤llningar',
+			'companionRemote.remote.previous' => 'FÃ¶regÃ¥ende',
 			'companionRemote.remote.playPause' => 'Spela/Pausa',
-			'companionRemote.remote.next' => 'Nästa',
-			'companionRemote.remote.seekBack' => 'Spola bakåt',
+			'companionRemote.remote.next' => 'NÃ¤sta',
+			'companionRemote.remote.seekBack' => 'Spola bakÃ¥t',
 			'companionRemote.remote.stop' => 'Stopp',
-			'companionRemote.remote.seekForward' => 'Spola framåt',
+			'companionRemote.remote.seekForward' => 'Spola framÃ¥t',
 			'companionRemote.remote.volume' => 'Volym',
 			'companionRemote.remote.volumeDown' => 'Ner',
 			'companionRemote.remote.volumeUp' => 'Upp',
-			'companionRemote.remote.fullscreen' => 'Helskärm',
+			'companionRemote.remote.fullscreen' => 'HelskÃ¤rm',
 			'companionRemote.remote.subtitles' => 'Undertexter',
 			'companionRemote.remote.audio' => 'Ljud',
-			'companionRemote.remote.searchHint' => 'Sök på datorn...',
-			'companionRemote.errors.noNetworkInterface' => 'Inget nätverksgränssnitt hittades',
+			'companionRemote.remote.searchHint' => 'SÃ¶k pÃ¥ datorn...',
+			'companionRemote.errors.noNetworkInterface' => 'Inget nÃ¤tverksgrÃ¤nssnitt hittades',
 			'companionRemote.errors.authenticationFailed' => 'Autentiseringen misslyckades',
-			'companionRemote.errors.serverStartFailed' => ({required Object error}) => 'Det gick inte att starta fjärrservern: ${error}',
-			'companionRemote.errors.commandFailed' => ({required Object error}) => 'Det gick inte att skicka fjärrkommandot: ${error}',
-			'companionRemote.errors.joinTimedOut' => 'Det tog för lång tid att ansluta till sessionen',
-			'companionRemote.errors.failedToConnectAnyAddress' => 'Det gick inte att ansluta till någon adress',
-			'companionRemote.errors.connectionLostAfterAttempts' => ({required Object attempts}) => 'Anslutningen bröts efter ${attempts} försök',
-			'companionRemote.errors.connectionLost' => 'Anslutningen bröts',
-			'companionRemote.closedBeforeAuth' => 'Anslutningen stängdes före autentiseringen',
+			'companionRemote.errors.serverStartFailed' => ({required Object error}) => 'Det gick inte att starta fjÃ¤rrservern: ${error}',
+			'companionRemote.errors.commandFailed' => ({required Object error}) => 'Det gick inte att skicka fjÃ¤rrkommandot: ${error}',
+			'companionRemote.errors.joinTimedOut' => 'Det tog fÃ¶r lÃ¥ng tid att ansluta till sessionen',
+			'companionRemote.errors.failedToConnectAnyAddress' => 'Det gick inte att ansluta till nÃ¥gon adress',
+			'companionRemote.errors.connectionLostAfterAttempts' => ({required Object attempts}) => 'Anslutningen brÃ¶ts efter ${attempts} fÃ¶rsÃ¶k',
+			'companionRemote.errors.connectionLost' => 'Anslutningen brÃ¶ts',
+			'companionRemote.closedBeforeAuth' => 'Anslutningen stÃ¤ngdes fÃ¶re autentiseringen',
 			'videoSettings.playbackSpeed' => 'Uppspelningshastighet',
 			'videoSettings.normalSpeed' => 'Normal',
 			'videoSettings.sleepTimerActive' => ({required Object duration}) => 'Aktiv (${duration})',
@@ -5386,36 +5386,36 @@ extension on TranslationsSv {
 			'videoSettings.audioSync' => 'Ljudsynkronisering',
 			'videoSettings.subtitleSync' => 'Undertextsynkronisering',
 			'videoSettings.hdr' => 'HDR',
-			'videoSettings.hdrUnsupported' => 'HDR kan inte användas här – skrivbordets kompositionshanterare eller videoutgången kan inte överföra det.',
+			'videoSettings.hdrUnsupported' => 'HDR kan inte anvÃ¤ndas hÃ¤r â€“ skrivbordets kompositionshanterare eller videoutgÃ¥ngen kan inte Ã¶verfÃ¶ra det.',
 			'videoSettings.hdrToneMapping' => 'HDR-tonmappning',
 			'videoSettings.hdrToneMappingCompositor' => 'Kompositionshanterare',
-			'videoSettings.hdrToneMappingCompositorDescription' => 'Vidarebefordra källans HDR-metadata och låt skrivbordets kompositionshanterare tonmappa dem.',
+			'videoSettings.hdrToneMappingCompositorDescription' => 'Vidarebefordra kÃ¤llans HDR-metadata och lÃ¥t skrivbordets kompositionshanterare tonmappa dem.',
 			'videoSettings.hdrToneMappingPlayer' => 'Spelare',
-			'videoSettings.hdrToneMappingPlayerDescription' => 'Tonmappa till skärmens maximala ljusstyrka i spelaren och informera sedan kompositionshanteraren om resultatet.',
-			'videoSettings.hdrToneMappingFailed' => 'Det gick inte att ändra HDR-tonmappningen – det föregående läget är fortfarande aktivt.',
-			'videoSettings.audioOutput' => 'Ljudutgång',
-			'videoSettings.performanceOverlay' => 'Prestandaöverlägg',
+			'videoSettings.hdrToneMappingPlayerDescription' => 'Tonmappa till skÃ¤rmens maximala ljusstyrka i spelaren och informera sedan kompositionshanteraren om resultatet.',
+			'videoSettings.hdrToneMappingFailed' => 'Det gick inte att Ã¤ndra HDR-tonmappningen â€“ det fÃ¶regÃ¥ende lÃ¤get Ã¤r fortfarande aktivt.',
+			'videoSettings.audioOutput' => 'LjudutgÃ¥ng',
+			'videoSettings.performanceOverlay' => 'PrestandaÃ¶verlÃ¤gg',
 			'videoSettings.audioOutputDolbyAtmos' => 'Dolby Atmos',
 			'videoSettings.audioOutputDolbyAudio' => 'Dolby Audio',
 			'videoSettings.audioOutputSurround' => 'Surround',
 			'videoSettings.audioOutputSpatial' => 'Rumsligt ljud',
 			'videoSettings.audioOutputStereo' => 'Stereo',
 			'videoSettings.audioNormalization' => 'Normalisera ljudstyrka',
-			'videoSettings.audioNormalizationDisablesPassthrough' => 'Avkodar ljudet till PCM; genomströmning är av medan detta är på',
-			'performanceOverlay.color' => 'Färg',
+			'videoSettings.audioNormalizationDisablesPassthrough' => 'Avkodar ljudet till PCM; genomstrÃ¶mning Ã¤r av medan detta Ã¤r pÃ¥',
+			'performanceOverlay.color' => 'FÃ¤rg',
 			'performanceOverlay.performance' => 'Prestanda',
 			'performanceOverlay.buffer' => 'Buffert',
 			'performanceOverlay.app' => 'App',
 			'performanceOverlay.decoder' => 'Dekoder',
-			'performanceOverlay.rawDecoder' => 'Rå dekoder',
+			'performanceOverlay.rawDecoder' => 'RÃ¥ dekoder',
 			'performanceOverlay.tunneling' => 'Tunnling',
-			'performanceOverlay.passthrough' => 'Genomströmning',
+			'performanceOverlay.passthrough' => 'GenomstrÃ¶mning',
 			'performanceOverlay.aspect' => 'Bildformat',
 			'performanceOverlay.rotation' => 'Rotation',
-			'performanceOverlay.dvSource' => 'DV-källa',
-			'performanceOverlay.dvPath' => 'DV-sökväg',
+			'performanceOverlay.dvSource' => 'DV-kÃ¤lla',
+			'performanceOverlay.dvPath' => 'DV-sÃ¶kvÃ¤g',
 			'performanceOverlay.dvRouteDecoder' => 'Dolby Vision-dekoder',
-			'performanceOverlay.dvRouteDecoderP81' => 'Dolby Vision-dekoder (P7→8.1)',
+			'performanceOverlay.dvRouteDecoderP81' => 'Dolby Vision-dekoder (P7â†’8.1)',
 			'performanceOverlay.dvRouteBaseLayer' => 'Baslager',
 			'performanceOverlay.dvRouteBaseLayerHdr10' => 'HDR10-baslager',
 			'performanceOverlay.dvRouteBaseLayerHlg' => 'HLG-baslager',
@@ -5426,10 +5426,10 @@ extension on TranslationsSv {
 			'performanceOverlay.pixelFormat' => 'Pixelformat',
 			'performanceOverlay.hwFormat' => 'HW-format',
 			'performanceOverlay.matrix' => 'Matris',
-			'performanceOverlay.primaries' => 'Primärfärger',
-			'performanceOverlay.transfer' => 'Överföring',
+			'performanceOverlay.primaries' => 'PrimÃ¤rfÃ¤rger',
+			'performanceOverlay.transfer' => 'Ã–verfÃ¶ring',
 			'performanceOverlay.renderFps' => 'Renderings-FPS',
-			'performanceOverlay.displayFps' => 'Skärm-FPS',
+			'performanceOverlay.displayFps' => 'SkÃ¤rm-FPS',
 			'performanceOverlay.avSync' => 'A/V-synk',
 			'performanceOverlay.dropped' => 'Tappade bildrutor',
 			'performanceOverlay.dvRpus' => 'DV-RPU:er',
@@ -5439,8 +5439,8 @@ extension on TranslationsSv {
 			'performanceOverlay.minLuma' => 'Min luma',
 			'performanceOverlay.maxCll' => 'MaxCLL',
 			'performanceOverlay.maxFall' => 'MaxFALL',
-			'performanceOverlay.cacheUsed' => 'Använt cacheminne',
-			'performanceOverlay.cacheLimit' => 'Cachegräns',
+			'performanceOverlay.cacheUsed' => 'AnvÃ¤nt cacheminne',
+			'performanceOverlay.cacheLimit' => 'CachegrÃ¤ns',
 			'performanceOverlay.speed' => 'Hastighet',
 			'performanceOverlay.player' => 'Spelare',
 			'performanceOverlay.memory' => 'Minne',
@@ -5458,31 +5458,31 @@ extension on TranslationsSv {
 			'performanceOverlay.tunnelingActive' => 'Aktiv',
 			'performanceOverlay.dvRpuFailed' => ({required Object converted, required Object failures}) => '${converted} (${failures} misslyckades)',
 			'externalPlayer.title' => 'Extern spelare',
-			'externalPlayer.useExternalPlayer' => 'Använd extern spelare',
-			'externalPlayer.useExternalPlayerDescription' => 'Öppna videor i en annan app',
-			'externalPlayer.selectPlayer' => 'Välj spelare',
+			'externalPlayer.useExternalPlayer' => 'AnvÃ¤nd extern spelare',
+			'externalPlayer.useExternalPlayerDescription' => 'Ã–ppna videor i en annan app',
+			'externalPlayer.selectPlayer' => 'VÃ¤lj spelare',
 			'externalPlayer.customPlayers' => 'Anpassade spelare',
 			'externalPlayer.systemDefault' => 'Systemstandard',
-			'externalPlayer.addCustomPlayer' => 'Lägg till anpassad spelare',
+			'externalPlayer.addCustomPlayer' => 'LÃ¤gg till anpassad spelare',
 			'externalPlayer.playerName' => 'Spelarnamn',
 			'externalPlayer.playerNameHint' => 'Min spelare',
 			'externalPlayer.playerCommand' => 'Kommando',
 			'externalPlayer.playerPackage' => 'Paketnamn',
 			'externalPlayer.playerUrlScheme' => 'URL-schema',
 			'externalPlayer.off' => 'Av',
-			'externalPlayer.launchFailed' => 'Kunde inte öppna extern spelare',
-			'externalPlayer.appNotInstalled' => ({required Object name}) => '${name} är inte installerad',
+			'externalPlayer.launchFailed' => 'Kunde inte Ã¶ppna extern spelare',
+			'externalPlayer.appNotInstalled' => ({required Object name}) => '${name} Ã¤r inte installerad',
 			'externalPlayer.playInExternalPlayer' => 'Spela i extern spelare',
 			'metadataEdit.editMetadata' => 'Redigera...',
 			'metadataEdit.screenTitle' => 'Redigera metadata',
-			'metadataEdit.basicInfo' => 'Grundläggande information',
+			'metadataEdit.basicInfo' => 'GrundlÃ¤ggande information',
 			'metadataEdit.artwork' => 'Bildmaterial',
-			'metadataEdit.advancedSettings' => 'Avancerade inställningar',
+			'metadataEdit.advancedSettings' => 'Avancerade instÃ¤llningar',
 			'metadataEdit.title' => 'Titel',
 			'metadataEdit.sortTitle' => 'Sorteringstitel',
 			'metadataEdit.originalTitle' => 'Originaltitel',
 			'metadataEdit.releaseDate' => 'Utgivningsdatum',
-			'metadataEdit.contentRating' => 'Åldersgräns',
+			'metadataEdit.contentRating' => 'Ã…ldersgrÃ¤ns',
 			'metadataEdit.studio' => 'Studio',
 			'metadataEdit.tagline' => 'Slogan',
 			'metadataEdit.summary' => 'Sammanfattning',
@@ -5490,11 +5490,11 @@ extension on TranslationsSv {
 			'metadataEdit.background' => 'Bakgrund',
 			'metadataEdit.logo' => 'Logotyp',
 			'metadataEdit.squareArt' => 'Kvadratisk bild',
-			'metadataEdit.selectPoster' => 'Välj affisch',
-			'metadataEdit.selectBackground' => 'Välj bakgrund',
-			'metadataEdit.selectLogo' => 'Välj logotyp',
-			'metadataEdit.selectSquareArt' => 'Välj kvadratisk bild',
-			'metadataEdit.fromUrl' => 'Från URL',
+			'metadataEdit.selectPoster' => 'VÃ¤lj affisch',
+			'metadataEdit.selectBackground' => 'VÃ¤lj bakgrund',
+			'metadataEdit.selectLogo' => 'VÃ¤lj logotyp',
+			'metadataEdit.selectSquareArt' => 'VÃ¤lj kvadratisk bild',
+			'metadataEdit.fromUrl' => 'FrÃ¥n URL',
 			'metadataEdit.uploadFile' => 'Ladda upp fil',
 			'metadataEdit.enterImageUrl' => 'Ange bild-URL',
 			'metadataEdit.imageUrl' => 'Bild-URL',
@@ -5502,7 +5502,7 @@ extension on TranslationsSv {
 			'metadataEdit.metadataUpdateFailed' => 'Det gick inte att uppdatera metadata',
 			'metadataEdit.artworkUpdated' => 'Bildmaterialet har uppdaterats',
 			'metadataEdit.artworkUpdateFailed' => 'Det gick inte att uppdatera bildmaterialet',
-			'metadataEdit.noArtworkAvailable' => 'Inget bildmaterial är tillgängligt',
+			'metadataEdit.noArtworkAvailable' => 'Inget bildmaterial Ã¤r tillgÃ¤ngligt',
 			'metadataEdit.artworkOption' => ({required Object index}) => 'Bildalternativ ${index}',
 			'metadataEdit.selectedArtworkOption' => ({required Object index}) => 'Bildalternativ ${index}, valt',
 			'metadataEdit.notSet' => 'Inte angiven',
@@ -5510,9 +5510,9 @@ extension on TranslationsSv {
 			'metadataEdit.accountDefault' => 'Kontostandard',
 			'metadataEdit.seriesDefault' => 'Seriestandard',
 			'metadataEdit.episodeSorting' => 'Avsnittsortering',
-			'metadataEdit.oldestFirst' => 'Äldst först',
-			'metadataEdit.newestFirst' => 'Nyast först',
-			'metadataEdit.keep' => 'Behåll',
+			'metadataEdit.oldestFirst' => 'Ã„ldst fÃ¶rst',
+			'metadataEdit.newestFirst' => 'Nyast fÃ¶rst',
+			'metadataEdit.keep' => 'BehÃ¥ll',
 			'metadataEdit.allEpisodes' => 'Alla avsnitt',
 			'metadataEdit.latestEpisodes' => ({required Object count}) => '${count} senaste avsnitten',
 			'metadataEdit.latestEpisode' => 'Senaste avsnittet',
@@ -5521,194 +5521,194 @@ extension on TranslationsSv {
 			'metadataEdit.never' => 'Aldrig',
 			'metadataEdit.afterADay' => 'Efter en dag',
 			'metadataEdit.afterAWeek' => 'Efter en vecka',
-			'metadataEdit.afterAMonth' => 'Efter en månad',
-			'metadataEdit.onNextRefresh' => 'Vid nästa uppdatering',
-			'metadataEdit.seasons' => 'Säsonger',
+			'metadataEdit.afterAMonth' => 'Efter en mÃ¥nad',
+			'metadataEdit.onNextRefresh' => 'Vid nÃ¤sta uppdatering',
+			'metadataEdit.seasons' => 'SÃ¤songer',
 			'metadataEdit.show' => 'Visa',
-			'metadataEdit.hide' => 'Dölj',
+			'metadataEdit.hide' => 'DÃ¶lj',
 			'metadataEdit.episodeOrdering' => 'Avsnittsordning',
-			'metadataEdit.tmdbAiring' => 'The Movie Database (Sändning)',
-			'metadataEdit.tvdbAiring' => 'TheTVDB (Sändning)',
+			'metadataEdit.tmdbAiring' => 'The Movie Database (SÃ¤ndning)',
+			'metadataEdit.tvdbAiring' => 'TheTVDB (SÃ¤ndning)',
 			'metadataEdit.tvdbAbsolute' => 'TheTVDB (Absolut)',
-			'metadataEdit.metadataLanguage' => 'Metadataspråk',
-			'metadataEdit.useOriginalTitle' => 'Använd originaltitel',
-			'metadataEdit.preferredAudioLanguage' => 'Föredraget ljudspråk',
-			'metadataEdit.preferredSubtitleLanguage' => 'Föredraget undertextspråk',
-			'metadataEdit.subtitleMode' => 'Läge för automatiskt undertextval',
+			'metadataEdit.metadataLanguage' => 'MetadatasprÃ¥k',
+			'metadataEdit.useOriginalTitle' => 'AnvÃ¤nd originaltitel',
+			'metadataEdit.preferredAudioLanguage' => 'FÃ¶redraget ljudsprÃ¥k',
+			'metadataEdit.preferredSubtitleLanguage' => 'FÃ¶redraget undertextsprÃ¥k',
+			'metadataEdit.subtitleMode' => 'LÃ¤ge fÃ¶r automatiskt undertextval',
 			'metadataEdit.manuallySelected' => 'Manuellt vald',
-			'metadataEdit.shownWithForeignAudio' => 'Visas med ljud på främmande språk',
+			'metadataEdit.shownWithForeignAudio' => 'Visas med ljud pÃ¥ frÃ¤mmande sprÃ¥k',
 			'metadataEdit.alwaysEnabled' => 'Alltid aktiverad',
 			'metadataEdit.tags' => 'Taggar',
-			'metadataEdit.addTag' => 'Lägg till tagg',
+			'metadataEdit.addTag' => 'LÃ¤gg till tagg',
 			'metadataEdit.genre' => 'Genre',
-			'metadataEdit.director' => 'Regissör',
-			'metadataEdit.writer' => 'Manusförfattare',
+			'metadataEdit.director' => 'RegissÃ¶r',
+			'metadataEdit.writer' => 'ManusfÃ¶rfattare',
 			'metadataEdit.producer' => 'Producent',
 			'metadataEdit.country' => 'Land',
 			'metadataEdit.collection' => 'Samling',
 			'metadataEdit.label' => 'Etikett',
 			'metadataEdit.quickTag' => 'Snabbtagg...',
 			'matchScreen.match' => 'Matcha...',
-			'matchScreen.fixMatch' => 'Rätta matchning...',
+			'matchScreen.fixMatch' => 'RÃ¤tta matchning...',
 			'matchScreen.unmatch' => 'Ta bort matchning',
 			'matchScreen.unmatchConfirm' => 'Rensa denna matchning? Plex behandlar den som omatchad tills den matchas igen.',
 			'matchScreen.unmatchSuccess' => 'Matchning borttagen',
 			'matchScreen.unmatchFailed' => 'Det gick inte att ta bort matchningen',
-			'matchScreen.matchApplied' => 'Matchning tillämpad',
-			'matchScreen.matchFailed' => 'Det gick inte att tillämpa matchningen',
+			'matchScreen.matchApplied' => 'Matchning tillÃ¤mpad',
+			'matchScreen.matchFailed' => 'Det gick inte att tillÃ¤mpa matchningen',
 			'matchScreen.titleHint' => 'Titel',
-			'matchScreen.yearHint' => 'År',
-			'matchScreen.search' => 'Sök',
+			'matchScreen.yearHint' => 'Ã…r',
+			'matchScreen.search' => 'SÃ¶k',
 			'matchScreen.noMatchesFound' => 'Inga matchningar hittades',
 			'serverTasks.title' => 'Serveruppgifter',
 			'serverTasks.failedToLoad' => 'Kunde inte ladda uppgifter',
-			'serverTasks.noTasks' => 'Inga pågående uppgifter',
+			'serverTasks.noTasks' => 'Inga pÃ¥gÃ¥ende uppgifter',
 			'trakt.title' => 'Trakt',
 			'trakt.connected' => 'Ansluten',
 			'trakt.connectedAs' => ({required Object username}) => 'Ansluten som @${username}',
-			'trakt.disconnectConfirm' => 'Koppla från Trakt-konto?',
-			'trakt.disconnectConfirmBody' => 'Plezy slutar skicka händelser till Trakt. Du kan återansluta när som helst.',
-			'trakt.scrobble' => 'Realtidsspårning',
-			'trakt.scrobbleDescription' => 'Skicka händelser för uppspelning, paus och stopp till Trakt under uppspelningen.',
+			'trakt.disconnectConfirm' => 'Koppla frÃ¥n Trakt-konto?',
+			'trakt.disconnectConfirmBody' => 'Frenzy slutar skicka hÃ¤ndelser till Trakt. Du kan Ã¥teransluta nÃ¤r som helst.',
+			'trakt.scrobble' => 'RealtidsspÃ¥rning',
+			'trakt.scrobbleDescription' => 'Skicka hÃ¤ndelser fÃ¶r uppspelning, paus och stopp till Trakt under uppspelningen.',
 			'trakt.watchedSync' => 'Synkronisera seddstatus',
-			'trakt.watchedSyncDescription' => 'När du markerar objekt som sedda i Plezy markeras de även som sedda på Trakt.',
+			'trakt.watchedSyncDescription' => 'NÃ¤r du markerar objekt som sedda i Frenzy markeras de Ã¤ven som sedda pÃ¥ Trakt.',
 			'seerr.title' => 'Seerr',
 			'seerr.connectTitle' => 'Anslut Seerr',
 			'seerr.serverUrl' => 'Server-URL',
 			'seerr.serverUrlHelper' => 'Adressen till din Seerr-instans',
-			'seerr.checkServer' => 'Fortsätt',
+			'seerr.checkServer' => 'FortsÃ¤tt',
 			'seerr.signInWithJellyfin' => 'Logga in med Jellyfin',
 			'seerr.signInWithEmby' => 'Logga in med Emby',
-			'seerr.signInWithLocal' => 'Använd ett lokalt konto',
+			'seerr.signInWithLocal' => 'AnvÃ¤nd ett lokalt konto',
 			'seerr.email' => 'E-post',
-			'seerr.noSignInMethods' => 'Den här Seerr-instansen erbjuder ingen inloggningsmetod som Plezy stöder.',
+			'seerr.noSignInMethods' => 'Den hÃ¤r Seerr-instansen erbjuder ingen inloggningsmetod som Frenzy stÃ¶der.',
 			'seerr.instance' => 'Instans',
-			'seerr.disconnectConfirm' => 'Koppla från Seerr?',
-			'seerr.disconnectConfirmBody' => 'Plezy glömmer den här Seerr-instansen. Återanslut när som helst.',
-			'seerr.request' => 'Begär',
-			'seerr.request4k' => 'Begär i 4K',
-			'seerr.seasons' => 'Säsonger',
-			'seerr.allSeasons' => 'Alla säsonger',
+			'seerr.disconnectConfirm' => 'Koppla frÃ¥n Seerr?',
+			'seerr.disconnectConfirmBody' => 'Frenzy glÃ¶mmer den hÃ¤r Seerr-instansen. Ã…teranslut nÃ¤r som helst.',
+			'seerr.request' => 'BegÃ¤r',
+			'seerr.request4k' => 'BegÃ¤r i 4K',
+			'seerr.seasons' => 'SÃ¤songer',
+			'seerr.allSeasons' => 'Alla sÃ¤songer',
 			'seerr.advancedOptions' => 'Avancerat',
-			'seerr.destinationServer' => 'Målserver',
+			'seerr.destinationServer' => 'MÃ¥lserver',
 			'seerr.qualityProfile' => 'Kvalitetsprofil',
 			'seerr.rootFolder' => 'Rotmapp',
-			'seerr.languageProfile' => 'Språkprofil',
+			'seerr.languageProfile' => 'SprÃ¥kprofil',
 			'seerr.tags' => 'Taggar',
 			'seerr.noTags' => 'Inga taggar',
 			'seerr.defaultOption' => ({required Object name}) => '${name} (standard)',
-			'seerr.animeNote' => 'Den här serien är en anime.',
-			'seerr.requestSubmitted' => 'Begäran skickad',
-			'seerr.requestFailed' => ({required Object error}) => 'Begäran kunde inte genomföras: ${error}',
-			'seerr.requestsLoadFailed' => 'Det gick inte att läsa in alternativ för begäran',
-			'seerr.nothingToRequest' => 'Allt är redan tillgängligt eller begärt.',
-			'seerr.statusAvailable' => 'Tillgänglig',
-			'seerr.statusPartiallyAvailable' => 'Delvis tillgänglig',
-			'seerr.statusRequested' => 'Begärd',
+			'seerr.animeNote' => 'Den hÃ¤r serien Ã¤r en anime.',
+			'seerr.requestSubmitted' => 'BegÃ¤ran skickad',
+			'seerr.requestFailed' => ({required Object error}) => 'BegÃ¤ran kunde inte genomfÃ¶ras: ${error}',
+			'seerr.requestsLoadFailed' => 'Det gick inte att lÃ¤sa in alternativ fÃ¶r begÃ¤ran',
+			'seerr.nothingToRequest' => 'Allt Ã¤r redan tillgÃ¤ngligt eller begÃ¤rt.',
+			'seerr.statusAvailable' => 'TillgÃ¤nglig',
+			'seerr.statusPartiallyAvailable' => 'Delvis tillgÃ¤nglig',
+			'seerr.statusRequested' => 'BegÃ¤rd',
 			'seerr.statusProcessing' => 'Bearbetas',
-			'seerr.statusBlocklisted' => 'På blockeringslistan',
-			'seerr.couldNotReach' => ({required Object url, required Object error}) => 'Kunde inte nå ${url}: ${error}',
-			'seerr.noInstanceAtUrl' => ({required Object url, required Object status}) => 'Det finns ingen Seerr-instans på ${url} (HTTP ${status})',
-			'seerr.behindAuthProxy' => 'En autentiserande reverse proxy (SSO eller HTTP-autentisering) svarade i stället för Seerr. Plezy kan inte logga in genom den: låt Seerrs sökväg /api/v1 kringgå proxyn för den här appen, eller använd en adress som når Seerr direkt.',
+			'seerr.statusBlocklisted' => 'PÃ¥ blockeringslistan',
+			'seerr.couldNotReach' => ({required Object url, required Object error}) => 'Kunde inte nÃ¥ ${url}: ${error}',
+			'seerr.noInstanceAtUrl' => ({required Object url, required Object status}) => 'Det finns ingen Seerr-instans pÃ¥ ${url} (HTTP ${status})',
+			'seerr.behindAuthProxy' => 'En autentiserande reverse proxy (SSO eller HTTP-autentisering) svarade i stÃ¤llet fÃ¶r Seerr. Frenzy kan inte logga in genom den: lÃ¥t Seerrs sÃ¶kvÃ¤g /api/v1 kringgÃ¥ proxyn fÃ¶r den hÃ¤r appen, eller anvÃ¤nd en adress som nÃ¥r Seerr direkt.',
 			'seerr.invalidUrl' => 'Ange en serveradress, t.ex. https://seerr.example.com',
-			'seerr.quickConnectUnsupported' => 'Den här Seerr-instansen stöder inte Quick Connect. Den kräver Seerr 3.4 eller nyare.',
-			'seerr.notInitialized' => 'Den här Seerr-instansen har inte slutfört den inledande konfigurationen',
-			'seerr.noPlexTokenForReauth' => 'Det finns ingen Plex-token tillgänglig för att logga in igen',
-			'seerr.noStoredCredentials' => 'Det finns inga sparade inloggningsuppgifter för att logga in igen',
+			'seerr.quickConnectUnsupported' => 'Den hÃ¤r Seerr-instansen stÃ¶der inte Quick Connect. Den krÃ¤ver Seerr 3.4 eller nyare.',
+			'seerr.notInitialized' => 'Den hÃ¤r Seerr-instansen har inte slutfÃ¶rt den inledande konfigurationen',
+			'seerr.noPlexTokenForReauth' => 'Det finns ingen Plex-token tillgÃ¤nglig fÃ¶r att logga in igen',
+			'seerr.noStoredCredentials' => 'Det finns inga sparade inloggningsuppgifter fÃ¶r att logga in igen',
 			'seerr.signInRejected' => 'Inloggningen avvisades',
 			'seerr.noSessionCookie' => 'Seerr skapade ingen sessionscookie',
 			'seerr.freshCookieRejected' => 'Seerr avvisade den nya sessionscookien',
-			'seerr.noUserInformation' => 'Seerr returnerade ingen användarinformation',
+			'seerr.noUserInformation' => 'Seerr returnerade ingen anvÃ¤ndarinformation',
 			'seerr.sessionRejectedAfterReauth' => 'Sessionen avvisades efter den nya inloggningen',
-			'seerr.permissionDenied' => 'Seerr nekade åtgärden: ditt konto har inte längre den behörighet som krävs',
-			'seerr.permissionRevoked' => 'Du har inte längre behörighet att begära detta',
-			'services.title' => 'Tjänster',
-			'services.hubSubtitle' => 'Synkronisera visningsstatus och begär nya titlar.',
+			'seerr.permissionDenied' => 'Seerr nekade Ã¥tgÃ¤rden: ditt konto har inte lÃ¤ngre den behÃ¶righet som krÃ¤vs',
+			'seerr.permissionRevoked' => 'Du har inte lÃ¤ngre behÃ¶righet att begÃ¤ra detta',
+			'services.title' => 'TjÃ¤nster',
+			'services.hubSubtitle' => 'Synkronisera visningsstatus och begÃ¤r nya titlar.',
 			'services.integrations' => 'Integrationer',
 			'services.notConnected' => 'Inte ansluten',
 			'services.connectedAs' => ({required Object username}) => 'Ansluten som @${username}',
-			'services.scrobble' => 'Spåra uppspelningen automatiskt',
-			'services.scrobbleDescription' => 'Uppdatera din lista när du har sett klart ett avsnitt eller en film.',
-			'services.disconnectConfirm' => ({required Object service}) => 'Koppla från ${service}?',
-			'services.disconnectConfirmBody' => ({required Object service}) => 'Plezy slutar uppdatera ${service}. Återanslut när som helst.',
-			'services.connectFailed' => ({required Object service}) => 'Kunde inte ansluta till ${service}. Försök igen.',
+			'services.scrobble' => 'SpÃ¥ra uppspelningen automatiskt',
+			'services.scrobbleDescription' => 'Uppdatera din lista nÃ¤r du har sett klart ett avsnitt eller en film.',
+			'services.disconnectConfirm' => ({required Object service}) => 'Koppla frÃ¥n ${service}?',
+			'services.disconnectConfirmBody' => ({required Object service}) => 'Frenzy slutar uppdatera ${service}. Ã…teranslut nÃ¤r som helst.',
+			'services.connectFailed' => ({required Object service}) => 'Kunde inte ansluta till ${service}. FÃ¶rsÃ¶k igen.',
 			'services.names.mal' => 'MyAnimeList',
 			'services.names.anilist' => 'AniList',
 			'services.names.simkl' => 'Simkl',
 			'services.names.seerr' => 'Seerr',
 			'services.names.mdblist' => 'MDBList',
-			'services.simklReconnect.title' => 'Återanslut Simkl',
-			'services.simklReconnect.subtitle' => 'Simkl fasar ut inloggningsmetoden som den här anslutningen använder. Vid återanslutning öppnas simkl.com så att du kan godkänna Plezy — Plezy ser aldrig ditt lösenord. Din visningshistorik finns kvar på Simkl.',
-			'services.deviceCode.title' => ({required Object service}) => 'Aktivera Plezy på ${service}',
-			'services.deviceCode.instructions' => 'Skanna QR-koden eller gå till adressen nedan och ange den här koden:',
-			'services.deviceCode.openToActivate' => ({required Object service}) => 'Öppna ${service} för att aktivera',
+			'services.simklReconnect.title' => 'Ã…teranslut Simkl',
+			'services.simklReconnect.subtitle' => 'Simkl fasar ut inloggningsmetoden som den hÃ¤r anslutningen anvÃ¤nder. Vid Ã¥teranslutning Ã¶ppnas simkl.com sÃ¥ att du kan godkÃ¤nna Frenzy â€” Frenzy ser aldrig ditt lÃ¶senord. Din visningshistorik finns kvar pÃ¥ Simkl.',
+			'services.deviceCode.title' => ({required Object service}) => 'Aktivera Frenzy pÃ¥ ${service}',
+			'services.deviceCode.instructions' => 'Skanna QR-koden eller gÃ¥ till adressen nedan och ange den hÃ¤r koden:',
+			'services.deviceCode.openToActivate' => ({required Object service}) => 'Ã–ppna ${service} fÃ¶r att aktivera',
 			'services.deviceCode.copyCode' => 'Kopiera aktiveringskod',
-			'services.deviceCode.waitingForAuthorization' => 'Väntar på auktorisering…',
+			'services.deviceCode.waitingForAuthorization' => 'VÃ¤ntar pÃ¥ auktoriseringâ€¦',
 			'services.deviceCode.codeCopied' => 'Kod kopierad',
-			'services.oauthProxy.title' => ({required Object service}) => 'Logga in på ${service}',
-			'services.oauthProxy.body' => 'Skanna den här QR-koden eller öppna URL:en på valfri enhet.',
-			'services.oauthProxy.openToSignIn' => ({required Object service}) => 'Öppna ${service} för att logga in',
+			'services.oauthProxy.title' => ({required Object service}) => 'Logga in pÃ¥ ${service}',
+			'services.oauthProxy.body' => 'Skanna den hÃ¤r QR-koden eller Ã¶ppna URL:en pÃ¥ valfri enhet.',
+			'services.oauthProxy.openToSignIn' => ({required Object service}) => 'Ã–ppna ${service} fÃ¶r att logga in',
 			'services.pendingAuth.copyUrl' => 'Kopiera inloggnings-URL',
 			'services.pendingAuth.urlCopied' => 'URL kopierad',
 			'services.libraryFilter.title' => 'Biblioteksfilter',
 			'services.libraryFilter.subtitleAllSyncing' => 'Synkroniserar alla bibliotek',
 			'services.libraryFilter.subtitleNoneSyncing' => 'Ingenting synkroniseras',
 			'services.libraryFilter.subtitleBlocked' => ({required Object count}) => '${count} blockerade',
-			'services.libraryFilter.subtitleAllowed' => ({required Object count}) => '${count} tillåtna',
-			'services.libraryFilter.mode' => 'Filterläge',
+			'services.libraryFilter.subtitleAllowed' => ({required Object count}) => '${count} tillÃ¥tna',
+			'services.libraryFilter.mode' => 'FilterlÃ¤ge',
 			'services.libraryFilter.modeBlacklist' => 'Blockeringslista',
-			'services.libraryFilter.modeWhitelist' => 'Tillåtelselista',
+			'services.libraryFilter.modeWhitelist' => 'TillÃ¥telselista',
 			'services.libraryFilter.modeHintBlacklist' => 'Synkronisera alla bibliotek utom de som markeras nedan.',
 			'services.libraryFilter.modeHintWhitelist' => 'Synkronisera endast de bibliotek som markeras nedan.',
 			'services.libraryFilter.libraries' => 'Bibliotek',
-			'services.libraryFilter.noLibraries' => 'Inga bibliotek tillgängliga',
-			'addServer.addMediaBrowserTitle' => ({required Object product}) => 'Lägg till ${product}-server',
+			'services.libraryFilter.noLibraries' => 'Inga bibliotek tillgÃ¤ngliga',
+			'addServer.addMediaBrowserTitle' => ({required Object product}) => 'LÃ¤gg till ${product}-server',
 			'addServer.serverUrls' => 'Server-URL:er',
-			'addServer.serverUrlsHelper' => 'Du kan ange flera URL:er avgränsade med kommatecken.',
+			'addServer.serverUrlsHelper' => 'Du kan ange flera URL:er avgrÃ¤nsade med kommatecken.',
 			'addServer.findServer' => 'Hitta server',
-			'addServer.searchingLocalMediaBrowserServers' => ({required Object product}) => 'Söker efter lokala ${product}-servrar...',
+			'addServer.searchingLocalMediaBrowserServers' => ({required Object product}) => 'SÃ¶ker efter lokala ${product}-servrar...',
 			'addServer.localMediaBrowserServers' => ({required Object product}) => 'Lokala ${product}-servrar',
-			'addServer.username' => 'Användarnamn',
-			'addServer.password' => 'Lösenord',
+			'addServer.username' => 'AnvÃ¤ndarnamn',
+			'addServer.password' => 'LÃ¶senord',
 			'addServer.signIn' => 'Logga in',
-			'addServer.change' => 'Ändra',
-			'addServer.required' => 'Krävs',
-			'addServer.couldNotReachServer' => ({required Object error}) => 'Kunde inte nå servern: ${error}',
+			'addServer.change' => 'Ã„ndra',
+			'addServer.required' => 'KrÃ¤vs',
+			'addServer.couldNotReachServer' => ({required Object error}) => 'Kunde inte nÃ¥ servern: ${error}',
 			'addServer.signInFailed' => ({required Object error}) => 'Det gick inte att logga in: ${error}',
 			'addServer.quickConnectFailed' => ({required Object error}) => 'Quick Connect misslyckades: ${error}',
 			'addServer.addPlexTitle' => 'Logga in med Plex',
-			'addServer.pinExpired' => 'PIN-koden gick ut innan inloggning. Försök igen.',
+			'addServer.pinExpired' => 'PIN-koden gick ut innan inloggning. FÃ¶rsÃ¶k igen.',
 			'addServer.failedToRegisterAccount' => ({required Object error}) => 'Kunde inte registrera kontot: ${error}',
 			'addServer.enterMediaBrowserUrlError' => ({required Object product}) => 'Ange din ${product}-server-URL',
-			'addServer.addConnectionTitle' => 'Lägg till anslutning',
-			'addServer.addConnectionTitleScoped' => ({required Object name}) => 'Lägg till i ${name}',
+			'addServer.addConnectionTitle' => 'LÃ¤gg till anslutning',
+			'addServer.addConnectionTitleScoped' => ({required Object name}) => 'LÃ¤gg till i ${name}',
 			'addServer.signInWithPlexCard' => 'Logga in med Plex',
-			'addServer.signInWithPlexCardSubtitle' => 'Auktorisera den här enheten. Delade servrar läggs till.',
-			'addServer.signInWithPlexCardSubtitleScoped' => 'Auktorisera ett Plex-konto. Home-användare blir profiler.',
+			'addServer.signInWithPlexCardSubtitle' => 'Auktorisera den hÃ¤r enheten. Delade servrar lÃ¤ggs till.',
+			'addServer.signInWithPlexCardSubtitleScoped' => 'Auktorisera ett Plex-konto. Home-anvÃ¤ndare blir profiler.',
 			'addServer.connectToMediaBrowserCard' => ({required Object product}) => 'Anslut till ${product}',
-			'addServer.connectToMediaBrowserCardSubtitle' => 'Ange din server-URL, användarnamn och lösenord.',
-			'addServer.connectToMediaBrowserCardSubtitleScoped' => ({required Object product, required Object name}) => 'Logga in på din ${product}-server. Knyts till ${name}.',
-			'addServer.borrowFromAnotherProfile' => 'Låna från en annan profil',
-			'addServer.borrowFromAnotherProfileSubtitle' => 'Återanvänd en annan profils anslutning. PIN-skyddade profiler kräver en PIN.',
-			'addServer.invalidCredentials' => 'Ogiltigt användarnamn eller lösenord',
+			'addServer.connectToMediaBrowserCardSubtitle' => 'Ange din server-URL, anvÃ¤ndarnamn och lÃ¶senord.',
+			'addServer.connectToMediaBrowserCardSubtitleScoped' => ({required Object product, required Object name}) => 'Logga in pÃ¥ din ${product}-server. Knyts till ${name}.',
+			'addServer.borrowFromAnotherProfile' => 'LÃ¥na frÃ¥n en annan profil',
+			'addServer.borrowFromAnotherProfileSubtitle' => 'Ã…teranvÃ¤nd en annan profils anslutning. PIN-skyddade profiler krÃ¤ver en PIN.',
+			'addServer.invalidCredentials' => 'Ogiltigt anvÃ¤ndarnamn eller lÃ¶senord',
 			'addServer.authResponseNotJson' => 'Autentiseringssvaret var inte ett giltigt JSON-svar',
-			'addServer.authResponseIncomplete' => 'Inloggningssvaret från servern var ofullständigt',
+			'addServer.authResponseIncomplete' => 'Inloggningssvaret frÃ¥n servern var ofullstÃ¤ndigt',
 			'addServer.quickConnectRejected' => 'Quick Connect avvisades av servern',
 			'addServer.quickConnectNotJson' => 'Quick Connect-svaret var inte ett giltigt JSON-svar',
 			'addServer.quickConnectMissingFields' => 'Quick Connect-svaret saknar en kod eller hemlig nyckel',
-			'addServer.quickConnectPollRejected' => 'Servern avvisade avsökningen för Quick Connect',
+			'addServer.quickConnectPollRejected' => 'Servern avvisade avsÃ¶kningen fÃ¶r Quick Connect',
 			'addServer.serverTimedOut' => 'Servern svarade inte i tid',
 			'addServer.responseNotJson' => 'Serversvaret var inte ett giltigt JSON-svar',
-			'addServer.responseMissingIdentity' => ({required Object product}) => 'Svaret saknar ett ID eller servernamn – är det här en ${product}-server?',
-			'addServer.probeFailed' => ({required Object error}) => 'Kunde inte nå servern: ${error}',
-			'addServer.enterAtLeastOneUrl' => ({required Object product}) => 'Ange minst en server-URL för ${product}',
-			'addServer.noReachableServer' => ({required Object product}) => 'Ingen nåbar ${product}-server hittades',
-			'addServer.urlsPointToDifferentServers' => ({required Object product}) => 'De här URL:erna pekar på olika servrar för ${product}',
-			'addServer.urlDoesNotMatchServer' => ({required Object product}) => 'Den här URL:en stämmer inte överens med ${product}-servern',
-			'addServer.redirectUnsupported' => 'Servern omdirigerade till en URL som inte stöds',
-			'addServer.redirectDifferentHost' => ({required Object product}) => 'Servern omdirigerade till en annan värd. Ange den slutliga URL:en för ${product} direkt.',
-			'addServer.redirectInsecure' => 'Servern omdirigerade från HTTPS till en osäker URL',
-			'addServer.redirectUnsupportedEnterFinal' => ({required Object product}) => 'Servern omdirigerade till en URL som inte stöds. Ange den slutliga URL:en för ${product} direkt.',
+			'addServer.responseMissingIdentity' => ({required Object product}) => 'Svaret saknar ett ID eller servernamn â€“ Ã¤r det hÃ¤r en ${product}-server?',
+			'addServer.probeFailed' => ({required Object error}) => 'Kunde inte nÃ¥ servern: ${error}',
+			'addServer.enterAtLeastOneUrl' => ({required Object product}) => 'Ange minst en server-URL fÃ¶r ${product}',
+			'addServer.noReachableServer' => ({required Object product}) => 'Ingen nÃ¥bar ${product}-server hittades',
+			'addServer.urlsPointToDifferentServers' => ({required Object product}) => 'De hÃ¤r URL:erna pekar pÃ¥ olika servrar fÃ¶r ${product}',
+			'addServer.urlDoesNotMatchServer' => ({required Object product}) => 'Den hÃ¤r URL:en stÃ¤mmer inte Ã¶verens med ${product}-servern',
+			'addServer.redirectUnsupported' => 'Servern omdirigerade till en URL som inte stÃ¶ds',
+			'addServer.redirectDifferentHost' => ({required Object product}) => 'Servern omdirigerade till en annan vÃ¤rd. Ange den slutliga URL:en fÃ¶r ${product} direkt.',
+			'addServer.redirectInsecure' => 'Servern omdirigerade frÃ¥n HTTPS till en osÃ¤ker URL',
+			'addServer.redirectUnsupportedEnterFinal' => ({required Object product}) => 'Servern omdirigerade till en URL som inte stÃ¶ds. Ange den slutliga URL:en fÃ¶r ${product} direkt.',
 			_ => null,
 		};
 	}

@@ -1,6 +1,8 @@
 import 'dart:async';
+import 'dart:io' show Platform;
 
 import '../mpv/mpv.dart';
+import '../mpv/player/player_native.dart';
 
 import '../media/media_backend.dart';
 import '../media/media_item.dart';
@@ -987,7 +989,10 @@ class TrackSelectionService {
         );
 
         if (matchedMpvTrack != null) {
-          return TrackSelectionResult(matchedMpvTrack, TrackSelectionPriority.serverSelected);
+          return TrackSelectionResult(
+            _preferAc3Eac3IfLosslessUnsupported(matchedMpvTrack, availableTracks),
+            TrackSelectionPriority.serverSelected,
+          );
         }
       } else if (metadata.backend.usesMediaBrowserApi) {
         final defaultStreamIndex = info.defaultAudioStreamIndex;
@@ -1005,7 +1010,10 @@ class TrackSelectionService {
           );
 
           if (matchedMpvTrack != null) {
-            return TrackSelectionResult(matchedMpvTrack, TrackSelectionPriority.serverSelected);
+            return TrackSelectionResult(
+              _preferAc3Eac3IfLosslessUnsupported(matchedMpvTrack, availableTracks),
+              TrackSelectionPriority.serverSelected,
+            );
           }
         }
       }
@@ -1015,13 +1023,57 @@ class TrackSelectionService {
     if (profileSettings != null) {
       trackToSelect = findAudioTrackByProfile(availableTracks, profileSettings!);
       if (trackToSelect != null) {
-        return TrackSelectionResult(trackToSelect, TrackSelectionPriority.profile);
+        return TrackSelectionResult(
+          _preferAc3Eac3IfLosslessUnsupported(trackToSelect, availableTracks),
+          TrackSelectionPriority.profile,
+        );
       }
     }
 
     // Priority 4: Use default or first track
     trackToSelect = availableTracks.firstWhere((t) => t.isDefault, orElse: () => availableTracks.first);
-    return TrackSelectionResult(trackToSelect, TrackSelectionPriority.defaultTrack);
+    return TrackSelectionResult(
+      _preferAc3Eac3IfLosslessUnsupported(trackToSelect, availableTracks),
+      TrackSelectionPriority.defaultTrack,
+    );
+  }
+
+  /// Prefer an AC3/EAC3 track in the same language when [selected] is a lossless/DTS-HD/TrueHD
+  /// track that the Android output route cannot passthrough, keeping hardware tunneling active.
+  AudioTrack _preferAc3Eac3IfLosslessUnsupported(AudioTrack selected, List<AudioTrack> availableTracks) {
+    if (!Platform.isAndroid) return selected;
+    final passthrough = PlayerNative.cachedSupportedPassthroughCodecs;
+    if (passthrough == null) return selected;
+
+    final codec = selected.codec?.toLowerCase() ?? '';
+    final isTrueHd = codec.contains('truehd');
+    final isDts = codec.contains('dts') || codec == 'dca';
+    final unsupportedLossless =
+        (isTrueHd && !passthrough.contains('truehd')) ||
+        (isDts && !passthrough.contains('dts-hd') && !passthrough.contains('dts'));
+    if (!unsupportedLossless) return selected;
+
+    AudioTrack? bestEac3;
+    AudioTrack? bestAc3;
+    for (final candidate in availableTracks) {
+      if (candidate.id == AudioTrack.auto.id || candidate.id == AudioTrack.off.id) continue;
+      if (selected.language != null &&
+          candidate.language != null &&
+          !_languagesMatch(candidate.language, selected.language)) {
+        continue;
+      }
+      final cCodec = candidate.codec?.toLowerCase() ?? '';
+      if (cCodec == 'eac3' || cCodec == 'ec-3' || cCodec == 'e-ac-3') {
+        if (bestEac3 == null || (candidate.channels ?? 0) > (bestEac3.channels ?? 0)) {
+          bestEac3 = candidate;
+        }
+      } else if (cCodec == 'ac3' || cCodec == 'ac-3') {
+        if (bestAc3 == null || (candidate.channels ?? 0) > (bestAc3.channels ?? 0)) {
+          bestAc3 = candidate;
+        }
+      }
+    }
+    return bestEac3 ?? bestAc3 ?? selected;
   }
 
   /// Select the best subtitle track based on priority:

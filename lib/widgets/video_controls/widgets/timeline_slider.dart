@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../../media/media_source_info.dart';
 import '../../../mpv/models.dart';
 import '../../../i18n/strings.g.dart';
+import '../../../focus/cyberpunk_focus_halo.dart';
 import '../../../focus/focusable_wrapper.dart';
 import '../../../focus/input_mode_tracker.dart';
 import '../../../services/scrub_preview_source.dart';
@@ -84,14 +85,19 @@ class _TimelineSliderState extends State<TimelineSlider> {
   Object? _hoverFrameKey;
   bool _isFocused = false;
   bool _scrubbing = false;
+  BuildContext? _hoverHaloContext;
 
   // Must match the slider track inset: max(overlayRadius, thumbRadius)
   static const _sliderPadding = 0.0;
+  static const _knobHaloRadius = playerFocusKnobRadius + 2.0;
 
   static const _thumbWidth = 160.0;
 
   @override
   void dispose() {
+    if (_hoverHaloContext != null) {
+      FocusHaloController.instance.clearHovered(_hoverHaloContext!);
+    }
     if (_scrubbing) widget.onScrubEnd?.call();
     super.dispose();
   }
@@ -193,6 +199,7 @@ class _TimelineSliderState extends State<TimelineSlider> {
     final pixelBucket = (pixelX / 4).round();
 
     if (_mousePosition != null &&
+        (_mousePosition! - pixelX).abs() < 0.5 &&
         _hoverLabelSecond == labelSecond &&
         _hoverPixelBucket == pixelBucket &&
         _hoverFrameKey == frameKey) {
@@ -207,6 +214,36 @@ class _TimelineSliderState extends State<TimelineSlider> {
       _hoverFrame = frame;
       _hoverFrameKey = frameKey;
     });
+  }
+
+  Rect? _knobHaloRect(BuildContext targetContext, RenderBox? overlayBox) {
+    final renderObject = targetContext.findRenderObject();
+    if (renderObject is! RenderBox || !renderObject.hasSize || !renderObject.attached) return null;
+    if (overlayBox != null && !overlayBox.attached) return null;
+    final size = renderObject.size;
+    if (size.isEmpty) return null;
+
+    final trackWidth = size.width - 2 * _sliderPadding;
+    if (trackWidth <= 0) return null;
+
+    final double localX;
+    if (_mousePosition != null) {
+      localX = _mousePosition!.clamp(_sliderPadding, size.width - _sliderPadding);
+    } else {
+      final durationMs = widget.duration.inMilliseconds;
+      final max = durationMs > 0 ? durationMs.toDouble() : 0.0;
+      final displayValue = max > 0
+          ? (_dragValue ?? widget.position.inMilliseconds.toDouble()).clamp(0.0, max).toDouble()
+          : 0.0;
+      final fraction = max > 0 ? (displayValue / max).clamp(0.0, 1.0) : 0.0;
+      localX = _sliderPadding + fraction * trackWidth;
+    }
+
+    final localCenter = Offset(localX, size.height / 2);
+    final globalCenter = overlayBox != null
+        ? renderObject.localToGlobal(localCenter, ancestor: overlayBox)
+        : renderObject.localToGlobal(localCenter);
+    return Rect.fromCircle(center: globalCenter, radius: _knobHaloRadius);
   }
 
   Widget? _buildActiveTooltip(double sliderWidth, int durationMs, double displayValue, Duration displayPosition) {
@@ -375,7 +412,7 @@ class _TimelineSliderState extends State<TimelineSlider> {
                       // D-pad focus swaps the 4x20 handle for a shadowed knob
                       // (#2383); in pointer mode the handle always shows, and
                       // an unfocused timeline in D-pad mode shows none.
-                      thumbShape: showFocus ? const _FocusKnobThumbShape() : null,
+                      thumbShape: (showFocus && _mousePosition == null) ? const _FocusKnobThumbShape() : null,
                       thumbSize: WidgetStatePropertyAll(
                         (!isKeyboardMode || _isFocused) ? const Size(4, 20) : Size.zero,
                       ),
@@ -392,6 +429,17 @@ class _TimelineSliderState extends State<TimelineSlider> {
                 ),
               ),
             ),
+            if (_mousePosition != null)
+              Positioned.fill(
+                child: IgnorePointer(
+                  child: CustomPaint(
+                    painter: _TimelineHoverKnobPainter(
+                      x: _mousePosition!,
+                      sliderPadding: _sliderPadding,
+                    ),
+                  ),
+                ),
+              ),
             // Tooltip layer: a permanent child so showing/hiding the tooltip
             // never changes the structure around the slider.
             Positioned.fill(
@@ -420,9 +468,12 @@ class _TimelineSliderState extends State<TimelineSlider> {
           setState(() => _isFocused = hasFocus);
           widget.onFocusChange?.call(hasFocus);
         },
-        borderRadius: 8,
+        borderRadius: _knobHaloRadius,
         autoScroll: false,
         disableScale: true,
+        delegateFocusBorder: true,
+        keepDelegatedFocusScopeWhenHaloActive: true,
+        haloRectBuilder: _knobHaloRect,
         focusColor: Colors.transparent,
         descendantsAreFocusable: false,
         child: slider,
@@ -432,11 +483,29 @@ class _TimelineSliderState extends State<TimelineSlider> {
     return Builder(
       builder: (context) => MouseRegion(
         cursor: widget.enabled ? SystemMouseCursors.click : MouseCursor.defer,
+        onEnter: (_) {
+          _hoverHaloContext = context;
+          FocusHaloController.instance.setHovered(
+            context,
+            borderRadius: _knobHaloRadius,
+            rectBuilder: _knobHaloRect,
+          );
+        },
         onHover: (event) {
+          _hoverHaloContext = context;
           final trackWidth = renderBoxSizeOf(context).width - 2 * _sliderPadding;
           _updateHoverPosition(event.localPosition.dx, trackWidth, durationMs);
+          FocusHaloController.instance.setHovered(
+            context,
+            borderRadius: _knobHaloRadius,
+            rectBuilder: _knobHaloRect,
+          );
         },
-        onExit: (_) => _clearHoverPosition(),
+        onExit: (_) {
+          _clearHoverPosition();
+          FocusHaloController.instance.clearHovered(context);
+          if (_hoverHaloContext == context) _hoverHaloContext = null;
+        },
         child: slider,
       ),
     );
@@ -531,4 +600,22 @@ class _FocusKnobThumbShape extends SliderComponentShape {
     required double textScaleFactor,
     required Size sizeWithOverflow,
   }) => paintPlayerFocusKnob(context.canvas, center);
+}
+
+class _TimelineHoverKnobPainter extends CustomPainter {
+  const _TimelineHoverKnobPainter({required this.x, required this.sliderPadding});
+
+  final double x;
+  final double sliderPadding;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    if (size.isEmpty) return;
+    final clampedX = x.clamp(sliderPadding, size.width - sliderPadding);
+    paintPlayerFocusKnob(canvas, Offset(clampedX, size.height / 2));
+  }
+
+  @override
+  bool shouldRepaint(_TimelineHoverKnobPainter oldDelegate) =>
+      oldDelegate.x != x || oldDelegate.sliderPadding != sliderPadding;
 }

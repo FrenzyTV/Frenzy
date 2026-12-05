@@ -66,7 +66,10 @@ class _FocusGlowOverlayState extends State<FocusGlowOverlay> {
   /// Glow is skipped on the reduced effects tier (blurred shadows + fade
   /// saveLayer are too expensive on weak GPUs) and when the user turned the
   /// Focus Glow setting off (#1278). The crisp focus border remains.
-  static bool get _disabled => DevicePerformance.isReduced || !SettingsService.instance.read(SettingsService.focusGlow);
+  static bool get _disabled =>
+      DevicePerformance.isReduced ||
+      !SettingsService.instance.read(SettingsService.focusGlow) ||
+      SettingsService.instance.read(SettingsService.focusHaloVariant) != FocusHaloVariant.off;
 
   @override
   void initState() {

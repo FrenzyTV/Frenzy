@@ -41,6 +41,16 @@ const _sourceThemes = [
   settings.ThemeMode.forest,
   settings.ThemeMode.plum,
   settings.ThemeMode.paper,
+  settings.ThemeMode.cyberpunkNeonNoir,
+  settings.ThemeMode.cyberpunkDarkCircuit,
+  settings.ThemeMode.synthwaveRetroSunset,
+  settings.ThemeMode.synthwaveMidnightDrive,
+  settings.ThemeMode.emeraldForestGlow,
+  settings.ThemeMode.emeraldDeepTide,
+  settings.ThemeMode.solarEmberNight,
+  settings.ThemeMode.solarWarmEclipse,
+  settings.ThemeMode.iceFrostCore,
+  settings.ThemeMode.iceMidnightAurora,
 ];
 
 /// Appearance → Theme → Edit custom theme.

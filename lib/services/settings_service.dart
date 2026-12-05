@@ -56,12 +56,35 @@ enum ThemeMode {
   forest,
   plum,
   paper,
-  custom;
+  custom,
+  cyberpunkNeonNoir,
+  cyberpunkDarkCircuit,
+  synthwaveRetroSunset,
+  synthwaveMidnightDrive,
+  emeraldForestGlow,
+  emeraldDeepTide,
+  solarEmberNight,
+  solarWarmEclipse,
+  iceFrostCore,
+  iceMidnightAurora;
 
-  /// The presets and Custom are Supporter perks; the built-ins are free in
-  /// every build.
+  /// The classic presets and Custom are Supporter perks; the built-ins and the
+  /// 5×2 aesthetic preset pairs are available in every build.
   bool get isSupporterPerk => switch (this) {
-    system || light || dark || oled => false,
+    system ||
+    light ||
+    dark ||
+    oled ||
+    cyberpunkNeonNoir ||
+    cyberpunkDarkCircuit ||
+    synthwaveRetroSunset ||
+    synthwaveMidnightDrive ||
+    emeraldForestGlow ||
+    emeraldDeepTide ||
+    solarEmberNight ||
+    solarWarmEclipse ||
+    iceFrostCore ||
+    iceMidnightAurora => false,
     ember || glacier || forest || plum || paper || custom => true,
   };
 }
@@ -225,6 +248,21 @@ extension PlaybackBufferTierNativeValue on PlaybackBufferTier {
 /// 23.976 or 24 fps frames. That makes video shot at field rate (sports,
 /// concerts) stutter, so it is opt-in and Live TV keeps [video].
 enum DeinterlaceMode { off, video, film }
+
+enum FocusHaloVariant {
+  theme,
+  cyberpunk,
+  cyberpunkDarkCircuit,
+  synthwave,
+  synthwaveMidnightDrive,
+  emerald,
+  emeraldDeepTide,
+  solar,
+  solarWarmEclipse,
+  ice,
+  iceMidnightAurora,
+  off,
+}
 
 extension DeinterlaceModeMpvValue on DeinterlaceMode {
   /// The mpv `deinterlace` option value.
@@ -656,6 +694,11 @@ class SettingsService extends BaseSharedPreferencesService {
   static const showHeroSection = BoolPref('show_hero_section', defaultValue: true);
   static const tvFullCardLayout = BoolPref('tv_full_card_layout', defaultValue: false);
   static const focusGlow = BoolPref('focus_glow', defaultValue: true);
+  static const focusHaloVariant = EnumPref<FocusHaloVariant>(
+    'focus_halo_variant',
+    values: FocusHaloVariant.values,
+    defaultValue: FocusHaloVariant.theme,
+  );
   static const useGlobalHubs = BoolPref('use_global_hubs', defaultValue: true);
   static const showServerNameOnHubs = BoolPref('show_server_name_on_hubs');
   static const groupLibrariesByServer = BoolPref('group_libraries_by_server', defaultValue: true);
@@ -1596,6 +1639,7 @@ class SettingsService extends BaseSharedPreferencesService {
     rewindOnResume,
     tvFullCardLayout,
     focusGlow,
+    focusHaloVariant,
     useGlobalHubs,
     showServerNameOnHubs,
     groupLibrariesByServer,

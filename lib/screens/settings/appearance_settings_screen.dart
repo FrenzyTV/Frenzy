@@ -8,6 +8,7 @@ import '../../i18n/strings.g.dart';
 import '../../providers/catalog_sources_provider.dart';
 import '../../providers/theme_provider.dart';
 import '../../services/settings_service.dart' hide ThemeMode;
+import '../../focus/cyberpunk_focus_halo.dart';
 import '../../focus/focusable_slider.dart';
 import '../../services/device_performance.dart';
 import '../../utils/platform_detector.dart';
@@ -43,6 +44,7 @@ class AppearanceSettingsScreen extends StatelessWidget {
           title: t.settings.display,
           children: [
             _themeSelector(),
+            _focusHaloSelector(),
             if (AppIconSetting.isShown(context)) const AppIconSetting(),
             if (PlatformDetector.isAutomotive()) _displayScaleSelector(),
             if (Platform.isAndroid) _visualEffectsSelector(context),
@@ -191,6 +193,30 @@ class AppearanceSettingsScreen extends StatelessWidget {
   // Opens the theme picker; the subtitle and icon follow the theme on screen,
   // which is the device's default theme while a stored Supporter theme is
   // locked.
+  Widget _focusHaloSelector() {
+    return SettingSelectionTile<FocusHaloVariant>(
+      pref: SettingsService.focusHaloVariant,
+      icon: Symbols.flare_rounded,
+      title: 'Focus Halo',
+      subtitleBuilder: (variant) => switch (variant) {
+        FocusHaloVariant.off => 'Off (standard focus border)',
+        FocusHaloVariant.theme => 'Match Active Theme (Color Cycle)',
+        _ => FocusHaloPalette.forVariant(variant)!.label,
+      },
+      options: [
+        for (final variant in FocusHaloVariant.values)
+          DialogOption(
+            value: variant,
+            title: switch (variant) {
+              FocusHaloVariant.off => 'Off',
+              FocusHaloVariant.theme => 'Match Active Theme (Color Cycle)',
+              _ => FocusHaloPalette.forVariant(variant)!.label,
+            },
+          ),
+      ],
+    );
+  }
+
   Widget _themeSelector() {
     return Consumer<ThemeProvider>(
       builder: (context, themeProvider, _) {

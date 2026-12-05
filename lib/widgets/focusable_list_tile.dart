@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import '../focus/cyberpunk_focus_halo.dart';
 import '../focus/dpad_navigator.dart';
 import '../focus/dpad_select_long_press_controller.dart';
 import '../focus/focusable_tile_mixin.dart';
@@ -120,7 +121,12 @@ class _FocusableListTileState extends State<FocusableListTile> with FocusableTil
       canRequestFocus: false,
       skipTraversal: true,
       onFocusChange: (hasFocus) {
-        if (!hasFocus) _selectLongPress.reset();
+        if (!hasFocus) {
+          _selectLongPress.reset();
+          FocusHaloController.instance.clearFocused(context);
+        } else {
+          FocusHaloController.instance.setFocused(context, borderRadius: 10.0);
+        }
       },
       onKeyEvent: _handleKeyEvent,
       child: _buildTile(automotive),
@@ -132,6 +138,12 @@ class _FocusableListTileState extends State<FocusableListTile> with FocusableTil
       cursor: widget.enabled && (widget.onTap != null || widget.onLongPress != null)
           ? SystemMouseCursors.click
           : MouseCursor.defer,
+      onEnter: PlatformDetector.isDesktopOS() && widget.enabled
+          ? (_) => FocusHaloController.instance.setHovered(context, borderRadius: 10.0)
+          : null,
+      onExit: PlatformDetector.isDesktopOS() && widget.enabled
+          ? (_) => FocusHaloController.instance.clearHovered(context)
+          : null,
       child: ListTile(
         title: widget.title,
         subtitle: widget.subtitle,

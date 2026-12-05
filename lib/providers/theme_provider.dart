@@ -10,6 +10,7 @@ import '../services/settings_binding_owner.dart';
 import '../services/settings_service.dart' as settings;
 import '../services/supporter/supporter_service.dart';
 import '../theme/mono_theme.dart';
+import '../theme/theme_halo_tokens.dart';
 import '../utils/app_logger.dart';
 
 /// What the app paints: the effective theme [mode] and its [palette], null for
@@ -96,6 +97,9 @@ class ThemeProvider extends ChangeNotifier with DisposableChangeNotifierMixin, W
   /// platform brightness.
   MonoPalette get activePalette => _choice.palette ?? (isDarkMode ? MonoPalette.dark : MonoPalette.light);
 
+  /// The [ThemeHaloTokens] paired with [activePalette].
+  ThemeHaloTokens get activeHaloTokens => AppThemePreset.haloTokensFor(activePalette);
+
   /// The saved Custom palette, whether or not Custom is selected or unlocked.
   MonoPalette? get customPalette => _customPalette;
 
@@ -142,7 +146,24 @@ class ThemeProvider extends ChangeNotifier with DisposableChangeNotifierMixin, W
     settings.ThemeMode.plum => MonoPalette.plum,
     settings.ThemeMode.paper => MonoPalette.paper,
     settings.ThemeMode.custom => customPalette,
+    settings.ThemeMode.cyberpunkNeonNoir => MonoPalette.neonNoir,
+    settings.ThemeMode.cyberpunkDarkCircuit => MonoPalette.darkCircuit,
+    settings.ThemeMode.synthwaveRetroSunset => MonoPalette.retroSunset,
+    settings.ThemeMode.synthwaveMidnightDrive => MonoPalette.midnightDrive,
+    settings.ThemeMode.emeraldForestGlow => MonoPalette.forestGlow,
+    settings.ThemeMode.emeraldDeepTide => MonoPalette.deepTide,
+    settings.ThemeMode.solarEmberNight => MonoPalette.emberNight,
+    settings.ThemeMode.solarWarmEclipse => MonoPalette.warmEclipse,
+    settings.ThemeMode.iceFrostCore => MonoPalette.frostCore,
+    settings.ThemeMode.iceMidnightAurora => MonoPalette.midnightAurora,
   };
+
+  /// The [ThemeHaloTokens] paired with [mode], falling back to deriving from
+  /// [customPalette] or [MonoPalette.dark] for System.
+  static ThemeHaloTokens haloTokensFor(settings.ThemeMode mode, {MonoPalette? customPalette}) {
+    final palette = paletteFor(mode, customPalette: customPalette);
+    return AppThemePreset.haloTokensFor(palette ?? MonoPalette.dark);
+  }
 
   /// Light-slot theme for [palette]: the palette itself when it is light,
   /// otherwise Light (the System theme's light half).
@@ -258,7 +279,17 @@ class ThemeProvider extends ChangeNotifier with DisposableChangeNotifierMixin, W
     settings.ThemeMode.glacier ||
     settings.ThemeMode.forest ||
     settings.ThemeMode.plum ||
-    settings.ThemeMode.paper => Symbols.palette_rounded,
+    settings.ThemeMode.paper ||
+    settings.ThemeMode.cyberpunkNeonNoir ||
+    settings.ThemeMode.cyberpunkDarkCircuit ||
+    settings.ThemeMode.synthwaveRetroSunset ||
+    settings.ThemeMode.synthwaveMidnightDrive ||
+    settings.ThemeMode.emeraldForestGlow ||
+    settings.ThemeMode.emeraldDeepTide ||
+    settings.ThemeMode.solarEmberNight ||
+    settings.ThemeMode.solarWarmEclipse ||
+    settings.ThemeMode.iceFrostCore ||
+    settings.ThemeMode.iceMidnightAurora => Symbols.palette_rounded,
     settings.ThemeMode.custom => Symbols.format_paint_rounded,
   };
 }

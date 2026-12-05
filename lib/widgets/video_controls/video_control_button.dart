@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:plezy/widgets/app_icon.dart';
 
+import '../../focus/cyberpunk_focus_halo.dart';
 import '../../focus/focus_theme.dart';
 import '../../focus/focusable_wrapper.dart';
 import 'widgets/player_focus_disc.dart';
@@ -119,28 +120,45 @@ class VideoControlButton extends StatelessWidget {
           );
 
     if (focusNode != null) {
-      return FocusableWrapper(
-        focusNode: focusNode,
-        onSelect: onPressed,
-        onKeyEvent: onKeyEvent,
-        onFocusChange: onFocusChange,
-        autofocus: autofocus,
-        semanticLabel: effectiveSemanticLabel,
-        semanticValue: semanticValue,
-        checked: checked,
-        autoScroll: false,
-        delegateFocusBorder: true,
-        focusScale: FocusTheme.playerControlFocusScale,
-        child: PlayerFocusDisc(
+      return _PlayerControlHoverScope(
+        borderRadius: 20,
+        builder: (context, isHovered) => FocusableWrapper(
+          focusNode: focusNode,
+          onSelect: onPressed,
+          onKeyEvent: onKeyEvent,
+          onFocusChange: onFocusChange,
+          autofocus: autofocus,
+          semanticLabel: effectiveSemanticLabel,
+          semanticValue: semanticValue,
+          checked: checked,
+          autoScroll: false,
+          borderRadius: 20,
+          delegateFocusBorder: true,
+          keepDelegatedFocusScopeWhenHaloActive: true,
+          focusScale: FocusTheme.playerControlFocusScale,
+          child: PlayerFocusDisc(
+            iconColor: idleColor,
+            isActive: isActive,
+            isHovered: isHovered,
+            borderRadius: label == null ? null : const BorderRadius.all(Radius.circular(20)),
+            builder: (context, iconColor) => button(iconColor),
+          ),
+        ),
+      );
+    }
+
+    if (effectiveSemanticLabel == null) {
+      return _PlayerControlHoverScope(
+        borderRadius: 20,
+        builder: (context, isHovered) => PlayerFocusDisc(
           iconColor: idleColor,
           isActive: isActive,
+          isHovered: isHovered,
           borderRadius: label == null ? null : const BorderRadius.all(Radius.circular(20)),
           builder: (context, iconColor) => button(iconColor),
         ),
       );
     }
-
-    if (effectiveSemanticLabel == null) return button(idleColor);
     return Semantics(
       label: effectiveSemanticLabel,
       value: semanticValue,
@@ -149,7 +167,53 @@ class VideoControlButton extends StatelessWidget {
       checked: checked,
       onTap: onPressed,
       excludeSemantics: true,
-      child: button(idleColor),
+      child: _PlayerControlHoverScope(
+        borderRadius: 20,
+        builder: (context, isHovered) => PlayerFocusDisc(
+          iconColor: idleColor,
+          isActive: isActive,
+          isHovered: isHovered,
+          borderRadius: label == null ? null : const BorderRadius.all(Radius.circular(20)),
+          builder: (context, iconColor) => button(iconColor),
+        ),
+      ),
+    );
+  }
+}
+
+class _PlayerControlHoverScope extends StatefulWidget {
+  const _PlayerControlHoverScope({required this.borderRadius, required this.builder});
+
+  final double borderRadius;
+  final Widget Function(BuildContext context, bool isHovered) builder;
+
+  @override
+  State<_PlayerControlHoverScope> createState() => _PlayerControlHoverScopeState();
+}
+
+class _PlayerControlHoverScopeState extends State<_PlayerControlHoverScope> {
+  bool _hovered = false;
+
+  @override
+  void dispose() {
+    if (_hovered) {
+      FocusHaloController.instance.clearHovered(context);
+    }
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return MouseRegion(
+      onEnter: (_) {
+        if (!_hovered) setState(() => _hovered = true);
+        FocusHaloController.instance.setHovered(context, borderRadius: widget.borderRadius);
+      },
+      onExit: (_) {
+        if (_hovered) setState(() => _hovered = false);
+        FocusHaloController.instance.clearHovered(context);
+      },
+      child: widget.builder(context, _hovered),
     );
   }
 }

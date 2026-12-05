@@ -1,4 +1,4 @@
-///
+﻿///
 /// Generated file. Do not edit.
 ///
 // coverage:ignore-file
@@ -102,7 +102,7 @@ class _Translations$app$tr extends Translations$app$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Plezy';
+	@override String get title => 'Frenzy';
 }
 
 // Path: appIcon
@@ -113,13 +113,13 @@ class _Translations$appIcon$tr extends Translations$appIcon$en {
 
 	// Translations
 	@override String get title => 'Uygulama simgesi';
-	@override String get defaultIcon => 'Varsayılan';
+	@override String get defaultIcon => 'VarsayÄ±lan';
 	@override String get current => 'Mevcut simge';
 	@override String get locked => 'Tema ve Simge Paketi\'ne dahil';
 	@override String get lockedHint => 'Alternatif simgeler Tema ve Simge Paketi\'ne dahildir.';
-	@override String get changeFailed => 'Uygulama simgesi değiştirilemedi';
-	@override String get launcherHint => 'Yeni simge, Plezy\'den çıktığınızda ana ekranınızda görünür.';
-	@override String get tvLauncherHint => 'Yeni banner, Plezy\'den çıktığınızda görünür. Android TV, TV yeniden başlatılana kadar eskisini göstermeye devam edebilir.';
+	@override String get changeFailed => 'Uygulama simgesi deÄŸiÅŸtirilemedi';
+	@override String get launcherHint => 'Yeni simge, Frenzy\'den Ã§Ä±ktÄ±ÄŸÄ±nÄ±zda ana ekranÄ±nÄ±zda gÃ¶rÃ¼nÃ¼r.';
+	@override String get tvLauncherHint => 'Yeni banner, Frenzy\'den Ã§Ä±ktÄ±ÄŸÄ±nÄ±zda gÃ¶rÃ¼nÃ¼r. Android TV, TV yeniden baÅŸlatÄ±lana kadar eskisini gÃ¶stermeye devam edebilir.';
 	@override late final _Translations$appIcon$names$tr names = _Translations$appIcon$names$tr._(_root);
 }
 
@@ -130,22 +130,22 @@ class _Translations$auth$tr extends Translations$auth$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get signInWithPlex => 'Plex ile Giriş Yap';
-	@override String get showQRCode => 'QR Kodunu Göster';
-	@override String get authenticate => 'Doğrula';
-	@override String get authenticationTimeout => 'Doğrulama zaman aşımına uğradı. Lütfen tekrar deneyin.';
-	@override String get scanQRToSignIn => 'Giriş yapmak için bu QR kodunu tarayın';
-	@override String get waitingForAuth => 'Doğrulama bekleniyor...\nTarayıcınızdan giriş yapın.';
-	@override String get useBrowser => 'Tarayıcı kullan';
+	@override String get signInWithPlex => 'Plex ile GiriÅŸ Yap';
+	@override String get showQRCode => 'QR Kodunu GÃ¶ster';
+	@override String get authenticate => 'DoÄŸrula';
+	@override String get authenticationTimeout => 'DoÄŸrulama zaman aÅŸÄ±mÄ±na uÄŸradÄ±. LÃ¼tfen tekrar deneyin.';
+	@override String get scanQRToSignIn => 'GiriÅŸ yapmak iÃ§in bu QR kodunu tarayÄ±n';
+	@override String get waitingForAuth => 'DoÄŸrulama bekleniyor...\nTarayÄ±cÄ±nÄ±zdan giriÅŸ yapÄ±n.';
+	@override String get useBrowser => 'TarayÄ±cÄ± kullan';
 	@override String get or => 'veya';
-	@override String connectToMediaBrowser({required Object product}) => '${product} ile Bağlan';
+	@override String connectToMediaBrowser({required Object product}) => '${product} ile BaÄŸlan';
 	@override String get quickConnect => 'Quick Connect';
-	@override String get useQuickConnect => 'Hızlı Bağlantıyı Kullan';
-	@override String get quickConnectInstructions => 'Jellyfin\'de Hızlı Bağlantı\'yı açın ve bu kodu girin.';
-	@override String get quickConnectWaiting => 'Onay bekleniyor…';
-	@override String get quickConnectCancel => 'İptal';
-	@override String get quickConnectExpired => 'Hızlı Bağlantı süresi doldu. Tekrar deneyin.';
-	@override String get localDataRecoveryRequired => 'Plezy yerel giriş ve bekleyen oynatma verilerini güvenli bir şekilde kurtaramadı. Lütfen tekrar giriş yapın.';
+	@override String get useQuickConnect => 'HÄ±zlÄ± BaÄŸlantÄ±yÄ± Kullan';
+	@override String get quickConnectInstructions => 'Jellyfin\'de HÄ±zlÄ± BaÄŸlantÄ±\'yÄ± aÃ§Ä±n ve bu kodu girin.';
+	@override String get quickConnectWaiting => 'Onay bekleniyorâ€¦';
+	@override String get quickConnectCancel => 'Ä°ptal';
+	@override String get quickConnectExpired => 'HÄ±zlÄ± BaÄŸlantÄ± sÃ¼resi doldu. Tekrar deneyin.';
+	@override String get localDataRecoveryRequired => 'Frenzy yerel giriÅŸ ve bekleyen oynatma verilerini gÃ¼venli bir ÅŸekilde kurtaramadÄ±. LÃ¼tfen tekrar giriÅŸ yapÄ±n.';
 	@override String get pinCheckRejected => 'Plex PIN denetimi reddedildi';
 }
 
@@ -156,27 +156,27 @@ class _Translations$common$tr extends Translations$common$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get cancel => 'İptal';
+	@override String get cancel => 'Ä°ptal';
 	@override String get save => 'Kaydet';
 	@override String get close => 'Kapat';
 	@override String get clear => 'Temizle';
-	@override String get reset => 'Sıfırla';
+	@override String get reset => 'SÄ±fÄ±rla';
 	@override String get later => 'Daha Sonra';
-	@override String get submit => 'Gönder';
+	@override String get submit => 'GÃ¶nder';
 	@override String get confirm => 'Onayla';
 	@override String get retry => 'Tekrar Dene';
-	@override String get logout => 'Çıkış Yap';
+	@override String get logout => 'Ã‡Ä±kÄ±ÅŸ Yap';
 	@override String get unknown => 'Bilinmiyor';
 	@override String get refresh => 'Yenile';
 	@override String get yes => 'Evet';
-	@override String get no => 'Hayır';
+	@override String get no => 'HayÄ±r';
 	@override String get delete => 'Sil';
-	@override String get edit => 'Düzenle';
-	@override String get shuffle => 'Karıştır';
+	@override String get edit => 'DÃ¼zenle';
+	@override String get shuffle => 'KarÄ±ÅŸtÄ±r';
 	@override String get addTo => 'Ekle...';
-	@override String get createNew => 'Yeni Oluştur';
-	@override String get connect => 'Bağlan';
-	@override String get disconnect => 'Bağlantıyı Kes';
+	@override String get createNew => 'Yeni OluÅŸtur';
+	@override String get connect => 'BaÄŸlan';
+	@override String get disconnect => 'BaÄŸlantÄ±yÄ± Kes';
 	@override String get play => 'Oynat';
 	@override String get pause => 'Duraklat';
 	@override String get resume => 'Devam Et';
@@ -187,21 +187,21 @@ class _Translations$common$tr extends Translations$common$en {
 	@override String get settings => 'Ayarlar';
 	@override String get mute => 'Sesi Kapat';
 	@override String get ok => 'Tamam';
-	@override String get off => 'Kapalı';
-	@override String get options => 'Seçenekler';
+	@override String get off => 'KapalÄ±';
+	@override String get options => 'SeÃ§enekler';
 	@override String seasonNumber({required Object number}) => 'Sezon ${number}';
-	@override String episodeNumberTitle({required Object number, required Object title}) => 'Bölüm ${number} - ${title}';
-	@override String chapterNumber({required Object number}) => 'Kısım ${number}';
-	@override String get reconnect => 'Yeniden Bağlan';
-	@override String get viewAll => 'Tümünü Gör';
-	@override String get checkingNetwork => 'Ağ kontrol ediliyor...';
-	@override String get loadingServers => 'Sunucular yükleniyor...';
-	@override String get connectingToServers => 'Sunuculara bağlanılıyor...';
-	@override String get startingOfflineMode => 'Çevrimdışı mod başlatılıyor...';
-	@override String get loading => 'Yükleniyor...';
+	@override String episodeNumberTitle({required Object number, required Object title}) => 'BÃ¶lÃ¼m ${number} - ${title}';
+	@override String chapterNumber({required Object number}) => 'KÄ±sÄ±m ${number}';
+	@override String get reconnect => 'Yeniden BaÄŸlan';
+	@override String get viewAll => 'TÃ¼mÃ¼nÃ¼ GÃ¶r';
+	@override String get checkingNetwork => 'AÄŸ kontrol ediliyor...';
+	@override String get loadingServers => 'Sunucular yÃ¼kleniyor...';
+	@override String get connectingToServers => 'Sunuculara baÄŸlanÄ±lÄ±yor...';
+	@override String get startingOfflineMode => 'Ã‡evrimdÄ±ÅŸÄ± mod baÅŸlatÄ±lÄ±yor...';
+	@override String get loading => 'YÃ¼kleniyor...';
 	@override String get fullscreen => 'Tam Ekran';
-	@override String get exitFullscreen => 'Tam Ekrandan Çık';
-	@override String get pressBackAgainToExit => 'Çıkmak için tekrar geri tuşuna basın';
+	@override String get exitFullscreen => 'Tam Ekrandan Ã‡Ä±k';
+	@override String get pressBackAgainToExit => 'Ã‡Ä±kmak iÃ§in tekrar geri tuÅŸuna basÄ±n';
 	@override late final _Translations$common$ratingSource$tr ratingSource = _Translations$common$ratingSource$tr._(_root);
 	@override String get notAvailable => 'Yok';
 	@override String get url => 'URL';
@@ -217,10 +217,10 @@ class _Translations$screens$tr extends Translations$screens$en {
 
 	// Translations
 	@override String get licenses => 'Lisanslar';
-	@override String get switchProfile => 'Profil Değiştir';
-	@override String get subtitleStyling => 'Altyazı Biçimlendirmesi';
+	@override String get switchProfile => 'Profil DeÄŸiÅŸtir';
+	@override String get subtitleStyling => 'AltyazÄ± BiÃ§imlendirmesi';
 	@override String get mpvConfig => 'mpv.conf';
-	@override String get logs => 'Günlükler';
+	@override String get logs => 'GÃ¼nlÃ¼kler';
 }
 
 // Path: update
@@ -230,13 +230,13 @@ class _Translations$update$tr extends Translations$update$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get available => 'Güncelleme Mevcut';
-	@override String versionAvailable({required Object version}) => 'Sürüm ${version} kullanılabilir';
+	@override String get available => 'GÃ¼ncelleme Mevcut';
+	@override String versionAvailable({required Object version}) => 'SÃ¼rÃ¼m ${version} kullanÄ±labilir';
 	@override String currentVersion({required Object version}) => 'Mevcut: ${version}';
-	@override String get skipVersion => 'Bu Sürümü Atla';
-	@override String get viewRelease => 'Sürümü Görüntüle';
-	@override String get latestVersion => 'En son sürümü kullanıyorsunuz';
-	@override String get checkFailed => 'Güncellemeler kontrol edilemedi';
+	@override String get skipVersion => 'Bu SÃ¼rÃ¼mÃ¼ Atla';
+	@override String get viewRelease => 'SÃ¼rÃ¼mÃ¼ GÃ¶rÃ¼ntÃ¼le';
+	@override String get latestVersion => 'En son sÃ¼rÃ¼mÃ¼ kullanÄ±yorsunuz';
+	@override String get checkFailed => 'GÃ¼ncellemeler kontrol edilemedi';
 }
 
 // Path: supporter
@@ -247,22 +247,22 @@ class _Translations$supporter$tr extends Translations$supporter$en {
 
 	// Translations
 	@override String get title => 'Tema ve Simge Paketi';
-	@override String get intro => 'Kozmetik ekstralar ekleyen isteğe bağlı, tek seferlik bir satın alım:';
-	@override String get presetThemes => 'Hazır temalar';
-	@override String get presetThemesDescription => 'Kor, Buzul, Orman, Erik ve Kâğıt';
-	@override String get customTheme => 'Özel tema';
-	@override String get customThemeDescription => 'Her rengi kendiniz seçin';
+	@override String get intro => 'Kozmetik ekstralar ekleyen isteÄŸe baÄŸlÄ±, tek seferlik bir satÄ±n alÄ±m:';
+	@override String get presetThemes => 'HazÄ±r temalar';
+	@override String get presetThemesDescription => 'Kor, Buzul, Orman, Erik ve KÃ¢ÄŸÄ±t';
+	@override String get customTheme => 'Ã–zel tema';
+	@override String get customThemeDescription => 'Her rengi kendiniz seÃ§in';
 	@override String get appIcons => 'Uygulama simgeleri';
-	@override String get appIconsDescription => 'Alternatif bir Plezy simgesi seçin';
-	@override String buy({required Object price}) => '${price} karşılığında satın al';
-	@override String get loadingPrice => 'Fiyat yükleniyor...';
-	@override String get restore => 'Satın Alımları Geri Yükle';
-	@override String get pending => 'Satın alımınız ödeme veya onay bekliyor. Mağaza işlemi tamamladığı anda ekstraların kilidi açılır.';
-	@override String get thankYouTitle => 'Satın aldığınız için teşekkürler';
-	@override String get thankYouBody => 'Tema ve Simge Paketi\'nin kilidi açıldı.';
-	@override String get tileSubtitle => 'Temaların ve uygulama simgelerinin kilidini tek seferlik bir satın alımla açın';
-	@override String get tileSubtitleThemesOnly => 'Temaların kilidini tek seferlik bir satın alımla açın';
-	@override String get tileUnlocked => 'Kilidi açıldı — satın aldığınız için teşekkürler';
+	@override String get appIconsDescription => 'Alternatif bir Frenzy simgesi seÃ§in';
+	@override String buy({required Object price}) => '${price} karÅŸÄ±lÄ±ÄŸÄ±nda satÄ±n al';
+	@override String get loadingPrice => 'Fiyat yÃ¼kleniyor...';
+	@override String get restore => 'SatÄ±n AlÄ±mlarÄ± Geri YÃ¼kle';
+	@override String get pending => 'SatÄ±n alÄ±mÄ±nÄ±z Ã¶deme veya onay bekliyor. MaÄŸaza iÅŸlemi tamamladÄ±ÄŸÄ± anda ekstralarÄ±n kilidi aÃ§Ä±lÄ±r.';
+	@override String get thankYouTitle => 'SatÄ±n aldÄ±ÄŸÄ±nÄ±z iÃ§in teÅŸekkÃ¼rler';
+	@override String get thankYouBody => 'Tema ve Simge Paketi\'nin kilidi aÃ§Ä±ldÄ±.';
+	@override String get tileSubtitle => 'TemalarÄ±n ve uygulama simgelerinin kilidini tek seferlik bir satÄ±n alÄ±mla aÃ§Ä±n';
+	@override String get tileSubtitleThemesOnly => 'TemalarÄ±n kilidini tek seferlik bir satÄ±n alÄ±mla aÃ§Ä±n';
+	@override String get tileUnlocked => 'Kilidi aÃ§Ä±ldÄ± â€” satÄ±n aldÄ±ÄŸÄ±nÄ±z iÃ§in teÅŸekkÃ¼rler';
 	@override late final _Translations$supporter$errors$tr errors = _Translations$supporter$errors$tr._(_root);
 }
 
@@ -274,341 +274,341 @@ class _Translations$settings$tr extends Translations$settings$en {
 
 	// Translations
 	@override String get title => 'Ayarlar';
-	@override String get supportDeveloper => 'Plezy\'yi Destekleyin';
-	@override String get supportDeveloperDescription => 'Geliştirmeyi fonlamak için Liberapay üzerinden bağış yapın';
+	@override String get supportDeveloper => 'Frenzy\'yi Destekleyin';
+	@override String get supportDeveloperDescription => 'GeliÅŸtirmeyi fonlamak iÃ§in Liberapay Ã¼zerinden baÄŸÄ±ÅŸ yapÄ±n';
 	@override String get language => 'Dil';
 	@override String get theme => 'Tema';
-	@override String get appearance => 'Görünüm';
+	@override String get appearance => 'GÃ¶rÃ¼nÃ¼m';
 	@override String get videoPlayback => 'Video Oynatma';
-	@override String get videoPlaybackDescription => 'Oynatma davranışını yapılandırın';
-	@override String get advanced => 'Gelişmiş';
-	@override String get episodePosterMode => 'Bölüm Afiş Stili';
-	@override String get seriesPoster => 'Dizi Afişi';
-	@override String get seasonPoster => 'Sezon Afişi';
-	@override String get episodeThumbnail => 'Küçük Resim';
-	@override String get showHeroSectionDescription => 'Ana ekranda öne çıkan içerik atlıkarıncasını göster';
+	@override String get videoPlaybackDescription => 'Oynatma davranÄ±ÅŸÄ±nÄ± yapÄ±landÄ±rÄ±n';
+	@override String get advanced => 'GeliÅŸmiÅŸ';
+	@override String get episodePosterMode => 'BÃ¶lÃ¼m AfiÅŸ Stili';
+	@override String get seriesPoster => 'Dizi AfiÅŸi';
+	@override String get seasonPoster => 'Sezon AfiÅŸi';
+	@override String get episodeThumbnail => 'KÃ¼Ã§Ã¼k Resim';
+	@override String get showHeroSectionDescription => 'Ana ekranda Ã¶ne Ã§Ä±kan iÃ§erik atlÄ±karÄ±ncasÄ±nÄ± gÃ¶ster';
 	@override String get secondsLabel => 'Saniye';
 	@override String get minutesLabel => 'Dakika';
 	@override String get secondsShort => 'sn';
 	@override String get minutesShort => 'dk';
-	@override String durationHint({required Object min, required Object max}) => 'Süre girin (${min}-${max})';
+	@override String durationHint({required Object min, required Object max}) => 'SÃ¼re girin (${min}-${max})';
 	@override String get systemTheme => 'Sistem';
-	@override String get lightTheme => 'Açık';
+	@override String get lightTheme => 'AÃ§Ä±k';
 	@override String get darkTheme => 'Koyu';
 	@override String get oledTheme => 'OLED';
 	@override String get emberTheme => 'Kor';
 	@override String get glacierTheme => 'Buzul';
 	@override String get forestTheme => 'Orman';
 	@override String get plumTheme => 'Erik';
-	@override String get paperTheme => 'Kâğıt';
-	@override String get libraryDensity => 'Kitaplık Yoğunluğu';
-	@override String get displayScale => 'Ekran ölçeği';
-	@override String get compact => 'Sıkışık';
+	@override String get paperTheme => 'KÃ¢ÄŸÄ±t';
+	@override String get libraryDensity => 'KitaplÄ±k YoÄŸunluÄŸu';
+	@override String get displayScale => 'Ekran Ã¶lÃ§eÄŸi';
+	@override String get compact => 'SÄ±kÄ±ÅŸÄ±k';
 	@override String get comfortable => 'Rahat';
-	@override String get gridSpacing => 'Izgara Aralığı';
-	@override String get gridSpacingTight => 'Sıkı';
+	@override String get gridSpacing => 'Izgara AralÄ±ÄŸÄ±';
+	@override String get gridSpacingTight => 'SÄ±kÄ±';
 	@override String get gridSpacingNormal => 'Normal';
-	@override String get gridSpacingSpacious => 'Geniş';
-	@override String get tvCornerSpotlightBackdrop => 'Köşe Öne Çıkan Arka Plan';
-	@override String get tvCornerSpotlightBackdropDescription => 'Arka planı ekranı kaplamak yerine sağ üst köşede göster';
-	@override String get viewMode => 'Görünüm Modu';
+	@override String get gridSpacingSpacious => 'GeniÅŸ';
+	@override String get tvCornerSpotlightBackdrop => 'KÃ¶ÅŸe Ã–ne Ã‡Ä±kan Arka Plan';
+	@override String get tvCornerSpotlightBackdropDescription => 'Arka planÄ± ekranÄ± kaplamak yerine saÄŸ Ã¼st kÃ¶ÅŸede gÃ¶ster';
+	@override String get viewMode => 'GÃ¶rÃ¼nÃ¼m Modu';
 	@override String get gridView => 'Izgara';
 	@override String get listView => 'Liste';
-	@override String get showHeroSection => 'Öne Çıkan Bölümünü Göster';
-	@override String get continueWatchingAction => 'İzlemeye Devam Et Eylemi';
+	@override String get showHeroSection => 'Ã–ne Ã‡Ä±kan BÃ¶lÃ¼mÃ¼nÃ¼ GÃ¶ster';
+	@override String get continueWatchingAction => 'Ä°zlemeye Devam Et Eylemi';
 	@override String get continueWatchingPlay => 'Oynat';
-	@override String get continueWatchingDetails => 'Detayları Aç';
-	@override String get episodeAction => 'Bölüm Eylemi';
+	@override String get continueWatchingDetails => 'DetaylarÄ± AÃ§';
+	@override String get episodeAction => 'BÃ¶lÃ¼m Eylemi';
 	@override String get episodePlay => 'Oynat';
-	@override String get episodeDetails => 'Detayları Aç';
-	@override String get useGlobalHubs => 'Ana Sayfa Düzenini Kullan';
-	@override String get useGlobalHubsDescription => 'Birleştirilmiş ana sayfa bölümlerini göster. Aksi takdirde kitaplık önerilerini kullanır.';
-	@override String get showServerNameOnHubs => 'Bölümlerde Sunucu Adını Göster';
-	@override String get showServerNameOnHubsDescription => 'Bölüm başlıklarında her zaman sunucu adlarını göster.';
-	@override String get groupLibrariesByServer => 'Kitaplıkları Sunucuya Göre Grupla';
-	@override String get groupLibrariesByServerDescription => 'Yan menü kitaplıklarını her medya sunucusunun altında grupla.';
-	@override String get alwaysKeepSidebarOpen => 'Yan Menüyü Her Zaman Açık Tut';
-	@override String get alwaysKeepSidebarOpenDescription => 'Yan menü genişletilmiş kalır ve içerik alanı buna göre ayarlanır';
-	@override String get showUnwatchedCount => 'İzlenmemiş Sayısını Göster';
-	@override String get showUnwatchedCountDescription => 'Dizilerde ve sezonlarda izlenmemiş bölüm sayısını göster';
-	@override String get showWatchedIndicators => 'İzlendi İşaretlerini Göster';
-	@override String get showWatchedIndicatorsDescription => 'İzlenen film, dizi ve bölümlerde onay işareti göster';
-	@override String get showEpisodeNumberOnCards => 'Kartlarda Bölüm Numarasını Göster';
-	@override String get showEpisodeNumberOnCardsDescription => 'Bölüm kartlarında sezon ve bölüm numarasını göster';
-	@override String get showSeasonPostersOnTabs => 'Sekmelerde Sezon Afişlerini Göster';
-	@override String get showSeasonPostersOnTabsDescription => 'Her sezonun afişini sekmesinin üzerinde göster';
-	@override String get tvFullCardLayout => 'Tam TV Kartları';
-	@override String get tvFullCardLayoutDescription => 'Oyuncu isimleri üzerinde katmanlanmış yalnızca görsel içeren TV kartları kullan';
-	@override String get focusGlow => 'Odak Parıltısı';
-	@override String get focusGlowDescription => 'Odaklanılan kartın etrafına hafif bir parıltı çiz';
-	@override String get visualEffects => 'Görsel Efektler';
+	@override String get episodeDetails => 'DetaylarÄ± AÃ§';
+	@override String get useGlobalHubs => 'Ana Sayfa DÃ¼zenini Kullan';
+	@override String get useGlobalHubsDescription => 'BirleÅŸtirilmiÅŸ ana sayfa bÃ¶lÃ¼mlerini gÃ¶ster. Aksi takdirde kitaplÄ±k Ã¶nerilerini kullanÄ±r.';
+	@override String get showServerNameOnHubs => 'BÃ¶lÃ¼mlerde Sunucu AdÄ±nÄ± GÃ¶ster';
+	@override String get showServerNameOnHubsDescription => 'BÃ¶lÃ¼m baÅŸlÄ±klarÄ±nda her zaman sunucu adlarÄ±nÄ± gÃ¶ster.';
+	@override String get groupLibrariesByServer => 'KitaplÄ±klarÄ± Sunucuya GÃ¶re Grupla';
+	@override String get groupLibrariesByServerDescription => 'Yan menÃ¼ kitaplÄ±klarÄ±nÄ± her medya sunucusunun altÄ±nda grupla.';
+	@override String get alwaysKeepSidebarOpen => 'Yan MenÃ¼yÃ¼ Her Zaman AÃ§Ä±k Tut';
+	@override String get alwaysKeepSidebarOpenDescription => 'Yan menÃ¼ geniÅŸletilmiÅŸ kalÄ±r ve iÃ§erik alanÄ± buna gÃ¶re ayarlanÄ±r';
+	@override String get showUnwatchedCount => 'Ä°zlenmemiÅŸ SayÄ±sÄ±nÄ± GÃ¶ster';
+	@override String get showUnwatchedCountDescription => 'Dizilerde ve sezonlarda izlenmemiÅŸ bÃ¶lÃ¼m sayÄ±sÄ±nÄ± gÃ¶ster';
+	@override String get showWatchedIndicators => 'Ä°zlendi Ä°ÅŸaretlerini GÃ¶ster';
+	@override String get showWatchedIndicatorsDescription => 'Ä°zlenen film, dizi ve bÃ¶lÃ¼mlerde onay iÅŸareti gÃ¶ster';
+	@override String get showEpisodeNumberOnCards => 'Kartlarda BÃ¶lÃ¼m NumarasÄ±nÄ± GÃ¶ster';
+	@override String get showEpisodeNumberOnCardsDescription => 'BÃ¶lÃ¼m kartlarÄ±nda sezon ve bÃ¶lÃ¼m numarasÄ±nÄ± gÃ¶ster';
+	@override String get showSeasonPostersOnTabs => 'Sekmelerde Sezon AfiÅŸlerini GÃ¶ster';
+	@override String get showSeasonPostersOnTabsDescription => 'Her sezonun afiÅŸini sekmesinin Ã¼zerinde gÃ¶ster';
+	@override String get tvFullCardLayout => 'Tam TV KartlarÄ±';
+	@override String get tvFullCardLayoutDescription => 'Oyuncu isimleri Ã¼zerinde katmanlanmÄ±ÅŸ yalnÄ±zca gÃ¶rsel iÃ§eren TV kartlarÄ± kullan';
+	@override String get focusGlow => 'Odak ParÄ±ltÄ±sÄ±';
+	@override String get focusGlowDescription => 'OdaklanÄ±lan kartÄ±n etrafÄ±na hafif bir parÄ±ltÄ± Ã§iz';
+	@override String get visualEffects => 'GÃ¶rsel Efektler';
 	@override String get visualEffectsAuto => 'Otomatik';
-	@override String get visualEffectsAutoDescription => 'Düşük güçlü cihazlarda efektleri otomatik olarak azalt';
+	@override String get visualEffectsAutoDescription => 'DÃ¼ÅŸÃ¼k gÃ¼Ã§lÃ¼ cihazlarda efektleri otomatik olarak azalt';
 	@override String get visualEffectsFull => 'Tam';
-	@override String get visualEffectsReduced => 'Azaltılmış';
-	@override String get visualEffectsReducedDescription => 'Daha az animasyon ve daha düşük çözünürlüklü görseller';
-	@override String get hideSpoilers => 'İzlenmeyen Bölümler İçin Sürpriz Bozanları Gizle';
-	@override String get hideSpoilersDescription => 'İzlenmeyen bölümler için küçük resimleri ve açıklamaları bulanıklaştır';
-	@override String get playerBackend => 'Oynatıcı Altyapısı';
+	@override String get visualEffectsReduced => 'AzaltÄ±lmÄ±ÅŸ';
+	@override String get visualEffectsReducedDescription => 'Daha az animasyon ve daha dÃ¼ÅŸÃ¼k Ã§Ã¶zÃ¼nÃ¼rlÃ¼klÃ¼ gÃ¶rseller';
+	@override String get hideSpoilers => 'Ä°zlenmeyen BÃ¶lÃ¼mler Ä°Ã§in SÃ¼rpriz BozanlarÄ± Gizle';
+	@override String get hideSpoilersDescription => 'Ä°zlenmeyen bÃ¶lÃ¼mler iÃ§in kÃ¼Ã§Ã¼k resimleri ve aÃ§Ä±klamalarÄ± bulanÄ±klaÅŸtÄ±r';
+	@override String get playerBackend => 'OynatÄ±cÄ± AltyapÄ±sÄ±';
 	@override String get exoPlayer => 'ExoPlayer';
 	@override String get mpv => 'mpv';
-	@override String get hardwareDecoding => 'Donanım Çözme';
-	@override String get hardwareDecodingDescription => 'Mümkün olduğunda donanım hızlandırmasını kullan';
+	@override String get hardwareDecoding => 'DonanÄ±m Ã‡Ã¶zme';
+	@override String get hardwareDecodingDescription => 'MÃ¼mkÃ¼n olduÄŸunda donanÄ±m hÄ±zlandÄ±rmasÄ±nÄ± kullan';
 	@override String get playbackBuffer => 'Oynatma Tamponu';
-	@override String get playbackBufferAuto => 'Otomatik (Önerilen)';
-	@override String get playbackBufferLarge => 'Büyük';
-	@override String get playbackBufferExtraLarge => 'Ekstra Büyük';
-	@override String get playbackBufferDescription => 'Kararsız bağlantılara karşı daha fazla tamponlar. Tampon Boyutu ile de sınırlıdır.';
-	@override String get defaultQualityTitle => 'Varsayılan Kalite';
-	@override String get cellularQualityTitle => 'Hücresel Veride Varsayılan Kalite';
-	@override String get cellularQualitySameAsDefault => 'Varsayılan Kaliteyle Aynı';
-	@override String get directPlayCoveredQuality => 'Küçük Videoları Orijinal Kalitede Oynat';
-	@override String get directPlayCoveredQualityDescription => 'Kalite sınırı içindeki videoları kod dönüştürme yerine doğrudan oynat';
+	@override String get playbackBufferAuto => 'Otomatik (Ã–nerilen)';
+	@override String get playbackBufferLarge => 'BÃ¼yÃ¼k';
+	@override String get playbackBufferExtraLarge => 'Ekstra BÃ¼yÃ¼k';
+	@override String get playbackBufferDescription => 'KararsÄ±z baÄŸlantÄ±lara karÅŸÄ± daha fazla tamponlar. Tampon Boyutu ile de sÄ±nÄ±rlÄ±dÄ±r.';
+	@override String get defaultQualityTitle => 'VarsayÄ±lan Kalite';
+	@override String get cellularQualityTitle => 'HÃ¼cresel Veride VarsayÄ±lan Kalite';
+	@override String get cellularQualitySameAsDefault => 'VarsayÄ±lan Kaliteyle AynÄ±';
+	@override String get directPlayCoveredQuality => 'KÃ¼Ã§Ã¼k VideolarÄ± Orijinal Kalitede Oynat';
+	@override String get directPlayCoveredQualityDescription => 'Kalite sÄ±nÄ±rÄ± iÃ§indeki videolarÄ± kod dÃ¶nÃ¼ÅŸtÃ¼rme yerine doÄŸrudan oynat';
 	@override String get videoCodecs => 'Video codec\'leri';
-	@override String get videoCodecsDescription => 'İşaretlenmemiş codec\'lerin kodunu sunucu dönüştürür';
+	@override String get videoCodecsDescription => 'Ä°ÅŸaretlenmemiÅŸ codec\'lerin kodunu sunucu dÃ¶nÃ¼ÅŸtÃ¼rÃ¼r';
 	@override String get videoCodecsAlwaysAccepted => 'Her zaman kabul edilir';
-	@override String get musicQualityTitle => 'Müzik Kalitesi';
-	@override String get subtitleStyling => 'Altyazı Biçimlendirmesi';
-	@override String get subtitleStylingDescription => 'Altyazı görünümünü özelleştirin';
-	@override String get smallSkipDuration => 'Küçük Atlama Süresi';
-	@override String get largeSkipDuration => 'Büyük Atlama Süresi';
+	@override String get musicQualityTitle => 'MÃ¼zik Kalitesi';
+	@override String get subtitleStyling => 'AltyazÄ± BiÃ§imlendirmesi';
+	@override String get subtitleStylingDescription => 'AltyazÄ± gÃ¶rÃ¼nÃ¼mÃ¼nÃ¼ Ã¶zelleÅŸtirin';
+	@override String get smallSkipDuration => 'KÃ¼Ã§Ã¼k Atlama SÃ¼resi';
+	@override String get largeSkipDuration => 'BÃ¼yÃ¼k Atlama SÃ¼resi';
 	@override String get rewindOnResume => 'Devam Ederken Geri Sar';
 	@override String secondsUnit({required Object seconds}) => '${seconds} saniye';
-	@override String get defaultSleepTimer => 'Varsayılan Uyku Zamanlayıcısı';
+	@override String get defaultSleepTimer => 'VarsayÄ±lan Uyku ZamanlayÄ±cÄ±sÄ±';
 	@override String minutesUnit({required Object minutes}) => '${minutes} dakika';
-	@override String get rememberTrackSelections => 'Dizi/film başına ses/altyazı seçimlerini hatırla';
-	@override String get rememberTrackSelectionsDescription => 'İçerik başına ses ve altyazı tercihlerini hatırla';
-	@override String get rememberTrackSelectionsBackendRule => 'Plex her seçimi dosya başına sunucuda kaydeder; Jellyfin ayrıca hesabın Seçimleri hatırla ayarını açar; Emby desteklenmez';
-	@override String get followServerTrackSelections => 'Sunucunun bölüm başına parça seçimlerini kullan';
-	@override String get followServerTrackSelectionsDescription => 'Bölüm değiştiğinde geçerli seçimi taşımak yerine sunucuda seçilen ses ve altyazıyı uygula';
-	@override String get resumeMusicOnLaunch => 'Müzik oturumunu hatırla';
-	@override String get resumeMusicOnLaunchDescription => 'Uygulama açıldığında son şarkıyı kaldığı yerde duraklatılmış olarak aç';
-	@override String get showChapterMarkersOnTimeline => 'Zaman çubuğunda kısım işaretçilerini göster';
-	@override String get showChapterMarkersOnTimelineDescription => 'Zaman çubuğunu kısım sınırlarına göre böl';
-	@override String get specialsOrdering => 'Özel bölümler bölüm sırasına göre';
-	@override String get specialsOrderingDescription => 'Özel bölümlerin dizinin izleme sırasındaki yeri';
-	@override String get specialsOrderingServer => 'Sunucu sırasını izle';
-	@override String get specialsOrderingAirDate => 'Yayın tarihine göre araya ekle';
+	@override String get rememberTrackSelections => 'Dizi/film baÅŸÄ±na ses/altyazÄ± seÃ§imlerini hatÄ±rla';
+	@override String get rememberTrackSelectionsDescription => 'Ä°Ã§erik baÅŸÄ±na ses ve altyazÄ± tercihlerini hatÄ±rla';
+	@override String get rememberTrackSelectionsBackendRule => 'Plex her seÃ§imi dosya baÅŸÄ±na sunucuda kaydeder; Jellyfin ayrÄ±ca hesabÄ±n SeÃ§imleri hatÄ±rla ayarÄ±nÄ± aÃ§ar; Emby desteklenmez';
+	@override String get followServerTrackSelections => 'Sunucunun bÃ¶lÃ¼m baÅŸÄ±na parÃ§a seÃ§imlerini kullan';
+	@override String get followServerTrackSelectionsDescription => 'BÃ¶lÃ¼m deÄŸiÅŸtiÄŸinde geÃ§erli seÃ§imi taÅŸÄ±mak yerine sunucuda seÃ§ilen ses ve altyazÄ±yÄ± uygula';
+	@override String get resumeMusicOnLaunch => 'MÃ¼zik oturumunu hatÄ±rla';
+	@override String get resumeMusicOnLaunchDescription => 'Uygulama aÃ§Ä±ldÄ±ÄŸÄ±nda son ÅŸarkÄ±yÄ± kaldÄ±ÄŸÄ± yerde duraklatÄ±lmÄ±ÅŸ olarak aÃ§';
+	@override String get showChapterMarkersOnTimeline => 'Zaman Ã§ubuÄŸunda kÄ±sÄ±m iÅŸaretÃ§ilerini gÃ¶ster';
+	@override String get showChapterMarkersOnTimelineDescription => 'Zaman Ã§ubuÄŸunu kÄ±sÄ±m sÄ±nÄ±rlarÄ±na gÃ¶re bÃ¶l';
+	@override String get specialsOrdering => 'Ã–zel bÃ¶lÃ¼mler bÃ¶lÃ¼m sÄ±rasÄ±na gÃ¶re';
+	@override String get specialsOrderingDescription => 'Ã–zel bÃ¶lÃ¼mlerin dizinin izleme sÄ±rasÄ±ndaki yeri';
+	@override String get specialsOrderingServer => 'Sunucu sÄ±rasÄ±nÄ± izle';
+	@override String get specialsOrderingAirDate => 'YayÄ±n tarihine gÃ¶re araya ekle';
 	@override String get specialsOrderingLast => 'Normal sezonlardan sonra';
-	@override String get clickVideoTogglesPlayback => 'Oynat/duraklat için videoya tıkla';
-	@override String get clickVideoTogglesPlaybackDescription => 'Kontrolleri göstermek yerine oynatmak/duraklatmak için videoya tıkla.';
-	@override String get videoPlayerControls => 'Video Oynatıcı Kontrolleri';
-	@override String get keyboardShortcuts => 'Klavye Kısayolları';
-	@override String get keyboardShortcutsDescription => 'Klavye kısayollarını özelleştirin';
-	@override String get videoPlayerNavigation => 'Video Oynatıcı Gezinmesi';
-	@override String get videoPlayerNavigationDescription => 'Video oynatıcı kontrollerinde gezinmek için yön tuşlarını kullanın';
-	@override String get watchTogetherRelay => 'Birlikte İzle Aktarıcısı (Relay)';
-	@override String get watchTogetherRelayDescription => 'Kendi aktarıcınızı ayarlamadığınız sürece herkese açık Open Watch Party aktarıcıları kullanılır';
+	@override String get clickVideoTogglesPlayback => 'Oynat/duraklat iÃ§in videoya tÄ±kla';
+	@override String get clickVideoTogglesPlaybackDescription => 'Kontrolleri gÃ¶stermek yerine oynatmak/duraklatmak iÃ§in videoya tÄ±kla.';
+	@override String get videoPlayerControls => 'Video OynatÄ±cÄ± Kontrolleri';
+	@override String get keyboardShortcuts => 'Klavye KÄ±sayollarÄ±';
+	@override String get keyboardShortcutsDescription => 'Klavye kÄ±sayollarÄ±nÄ± Ã¶zelleÅŸtirin';
+	@override String get videoPlayerNavigation => 'Video OynatÄ±cÄ± Gezinmesi';
+	@override String get videoPlayerNavigationDescription => 'Video oynatÄ±cÄ± kontrollerinde gezinmek iÃ§in yÃ¶n tuÅŸlarÄ±nÄ± kullanÄ±n';
+	@override String get watchTogetherRelay => 'Birlikte Ä°zle AktarÄ±cÄ±sÄ± (Relay)';
+	@override String get watchTogetherRelayDescription => 'Kendi aktarÄ±cÄ±nÄ±zÄ± ayarlamadÄ±ÄŸÄ±nÄ±z sÃ¼rece herkese aÃ§Ä±k Open Watch Party aktarÄ±cÄ±larÄ± kullanÄ±lÄ±r';
 	@override String get watchTogetherRelayHint => 'https://ornek-aktarici.com';
-	@override String get watchTogetherRelayInvalid => 'Geçerli bir HTTP veya HTTPS aktarıcı adresi girin.';
-	@override String get crashReporting => 'Çökme Bildirimi';
-	@override String get crashReportingDescription => 'Uygulamanın geliştirilmesine yardımcı olmak için çökme raporları gönder';
-	@override String get debugLogging => 'Hata Ayıklama Günlüğü';
-	@override String get debugLoggingDescription => 'Sorun giderme için ayrıntılı günlük kaydını etkinleştir';
-	@override String get viewLogs => 'Günlükleri Görüntüle';
-	@override String get viewLogsDescription => 'Uygulama günlüklerini görüntüle';
-	@override String get clearImageCache => 'Görsel Önbelleğini Temizle';
-	@override String get clearImageCacheDescription => 'Önbelleğe alınan görselleri ve küçük resimleri temizler. Tekrar indirilene kadar görseller daha yavaş yüklenebilir.';
-	@override String get clearImageCacheSuccess => 'Görsel önbelleği başarıyla temizlendi';
-	@override String get resetSettings => 'Ayarları Sıfırla';
-	@override String get resetSettingsDescription => 'Varsayılan ayarları geri yükler. Bu işlem geri alınamaz.';
-	@override String get resetSettingsSuccess => 'Ayarlar başarıyla sıfırlandı';
+	@override String get watchTogetherRelayInvalid => 'GeÃ§erli bir HTTP veya HTTPS aktarÄ±cÄ± adresi girin.';
+	@override String get crashReporting => 'Ã‡Ã¶kme Bildirimi';
+	@override String get crashReportingDescription => 'UygulamanÄ±n geliÅŸtirilmesine yardÄ±mcÄ± olmak iÃ§in Ã§Ã¶kme raporlarÄ± gÃ¶nder';
+	@override String get debugLogging => 'Hata AyÄ±klama GÃ¼nlÃ¼ÄŸÃ¼';
+	@override String get debugLoggingDescription => 'Sorun giderme iÃ§in ayrÄ±ntÄ±lÄ± gÃ¼nlÃ¼k kaydÄ±nÄ± etkinleÅŸtir';
+	@override String get viewLogs => 'GÃ¼nlÃ¼kleri GÃ¶rÃ¼ntÃ¼le';
+	@override String get viewLogsDescription => 'Uygulama gÃ¼nlÃ¼klerini gÃ¶rÃ¼ntÃ¼le';
+	@override String get clearImageCache => 'GÃ¶rsel Ã–nbelleÄŸini Temizle';
+	@override String get clearImageCacheDescription => 'Ã–nbelleÄŸe alÄ±nan gÃ¶rselleri ve kÃ¼Ã§Ã¼k resimleri temizler. Tekrar indirilene kadar gÃ¶rseller daha yavaÅŸ yÃ¼klenebilir.';
+	@override String get clearImageCacheSuccess => 'GÃ¶rsel Ã¶nbelleÄŸi baÅŸarÄ±yla temizlendi';
+	@override String get resetSettings => 'AyarlarÄ± SÄ±fÄ±rla';
+	@override String get resetSettingsDescription => 'VarsayÄ±lan ayarlarÄ± geri yÃ¼kler. Bu iÅŸlem geri alÄ±namaz.';
+	@override String get resetSettingsSuccess => 'Ayarlar baÅŸarÄ±yla sÄ±fÄ±rlandÄ±';
 	@override String get backup => 'Yedekle';
-	@override String get exportSettings => 'Ayarları Dışa Aktar';
+	@override String get exportSettings => 'AyarlarÄ± DÄ±ÅŸa Aktar';
 	@override String get exportSettingsDescription => 'Tercihlerinizi bir dosyaya kaydedin';
-	@override String get exportSettingsSuccess => 'Ayarlar dışa aktarıldı';
-	@override String get importSettings => 'Ayarları İçe Aktar';
-	@override String get importSettingsDescription => 'Tercihleri bir dosyadan geri yükleyin';
-	@override String get importSettingsConfirm => 'Bu işlem mevcut ayarlarınızın üzerine yazacak. Devam edilsin mi?';
-	@override String get importSettingsSuccess => 'Ayarlar içe aktarıldı';
-	@override String get importSettingsInvalidFile => 'Bu dosya geçerli bir Plezy ayar dosyası değil';
-	@override String get importSettingsNoUser => 'Ayarları içe aktarmadan önce giriş yapın';
-	@override String get shortcutsReset => 'Kısayollar varsayılana sıfırlandı';
-	@override String get resetShortcutsConfirm => 'Bu işlem özel kısayollarınızı varsayılanlarla değiştirecek. Devam edilsin mi?';
-	@override String get about => 'Hakkında';
+	@override String get exportSettingsSuccess => 'Ayarlar dÄ±ÅŸa aktarÄ±ldÄ±';
+	@override String get importSettings => 'AyarlarÄ± Ä°Ã§e Aktar';
+	@override String get importSettingsDescription => 'Tercihleri bir dosyadan geri yÃ¼kleyin';
+	@override String get importSettingsConfirm => 'Bu iÅŸlem mevcut ayarlarÄ±nÄ±zÄ±n Ã¼zerine yazacak. Devam edilsin mi?';
+	@override String get importSettingsSuccess => 'Ayarlar iÃ§e aktarÄ±ldÄ±';
+	@override String get importSettingsInvalidFile => 'Bu dosya geÃ§erli bir Frenzy ayar dosyasÄ± deÄŸil';
+	@override String get importSettingsNoUser => 'AyarlarÄ± iÃ§e aktarmadan Ã¶nce giriÅŸ yapÄ±n';
+	@override String get shortcutsReset => 'KÄ±sayollar varsayÄ±lana sÄ±fÄ±rlandÄ±';
+	@override String get resetShortcutsConfirm => 'Bu iÅŸlem Ã¶zel kÄ±sayollarÄ±nÄ±zÄ± varsayÄ±lanlarla deÄŸiÅŸtirecek. Devam edilsin mi?';
+	@override String get about => 'HakkÄ±nda';
 	@override String get aboutDescription => 'Uygulama bilgileri ve lisanslar';
-	@override String get updates => 'Güncellemeler';
-	@override String get updateAvailable => 'Güncelleme Mevcut';
-	@override String get checkForUpdates => 'Güncellemeleri Kontrol Et';
-	@override String get autoCheckUpdatesOnStartup => 'Açılışta güncellemeleri otomatik kontrol et';
-	@override String get autoCheckUpdatesOnStartupDescription => 'Açılışta bir güncelleme olduğunda bildir';
-	@override String get validationErrorEnterNumber => 'Lütfen geçerli bir sayı girin';
-	@override String validationErrorDuration({required Object min, required Object max, required Object unit}) => 'Süre ${min} ile ${max} ${unit} arasında olmalıdır';
-	@override String shortcutAlreadyAssigned({required Object action}) => 'Kısayol zaten ${action} eylemine atanmış';
-	@override String shortcutUpdated({required Object action}) => '${action} için kısayol güncellendi';
-	@override String get saveFailed => 'Değişiklikler kaydedilemedi. Tekrar deneyin.';
+	@override String get updates => 'GÃ¼ncellemeler';
+	@override String get updateAvailable => 'GÃ¼ncelleme Mevcut';
+	@override String get checkForUpdates => 'GÃ¼ncellemeleri Kontrol Et';
+	@override String get autoCheckUpdatesOnStartup => 'AÃ§Ä±lÄ±ÅŸta gÃ¼ncellemeleri otomatik kontrol et';
+	@override String get autoCheckUpdatesOnStartupDescription => 'AÃ§Ä±lÄ±ÅŸta bir gÃ¼ncelleme olduÄŸunda bildir';
+	@override String get validationErrorEnterNumber => 'LÃ¼tfen geÃ§erli bir sayÄ± girin';
+	@override String validationErrorDuration({required Object min, required Object max, required Object unit}) => 'SÃ¼re ${min} ile ${max} ${unit} arasÄ±nda olmalÄ±dÄ±r';
+	@override String shortcutAlreadyAssigned({required Object action}) => 'KÄ±sayol zaten ${action} eylemine atanmÄ±ÅŸ';
+	@override String shortcutUpdated({required Object action}) => '${action} iÃ§in kÄ±sayol gÃ¼ncellendi';
+	@override String get saveFailed => 'DeÄŸiÅŸiklikler kaydedilemedi. Tekrar deneyin.';
 	@override String get autoPlayAndSkip => 'Otomatik Oynat ve Atla';
-	@override String get autoPlayNextEpisode => 'Sonraki Bölümü Otomatik Oynat';
-	@override String get autoPlayNextEpisodeDescription => 'Bir bölüm bittiğinde sonraki bölümü otomatik başlat';
-	@override String get shuffleStartsFromBeginning => 'Karışık Oynatma Baştan Başlar';
-	@override String get shuffleStartsFromBeginningDescription => 'Karışık oynatmada her bölümü devam ettirmek yerine baştan başlat';
-	@override String get playNextCountdown => 'Sonraki Bölüm Geri Sayımı';
+	@override String get autoPlayNextEpisode => 'Sonraki BÃ¶lÃ¼mÃ¼ Otomatik Oynat';
+	@override String get autoPlayNextEpisodeDescription => 'Bir bÃ¶lÃ¼m bittiÄŸinde sonraki bÃ¶lÃ¼mÃ¼ otomatik baÅŸlat';
+	@override String get shuffleStartsFromBeginning => 'KarÄ±ÅŸÄ±k Oynatma BaÅŸtan BaÅŸlar';
+	@override String get shuffleStartsFromBeginningDescription => 'KarÄ±ÅŸÄ±k oynatmada her bÃ¶lÃ¼mÃ¼ devam ettirmek yerine baÅŸtan baÅŸlat';
+	@override String get playNextCountdown => 'Sonraki BÃ¶lÃ¼m Geri SayÄ±mÄ±';
 	@override String get playNextCountdownImmediate => 'Hemen oynat';
-	@override String get skipIntroMode => 'Jeneriği Atla';
-	@override String get skipIntroModeOffDescription => 'Jenerikleri atlama düğmesi olmadan normal şekilde oynat';
-	@override String get skipIntroModeButtonDescription => 'Jenerik başladığında atlama düğmesi göster';
-	@override String get skipIntroModeAutoDescription => 'Jenerikleri aşağıdaki gecikmeden sonra otomatik olarak atla';
-	@override String get skipCreditsMode => 'Emeği Geçenleri Atla';
-	@override String get skipCreditsModeOffDescription => 'Emeği geçenleri atlama düğmesi olmadan normal şekilde oynat';
-	@override String get skipCreditsModeButtonDescription => 'Emeği geçenler başladığında atlama düğmesi göster';
-	@override String get skipCreditsModeAutoDescription => 'Emeği geçenleri otomatik olarak atla ve sonraki bölümü oynat';
-	@override String get skipMarkerModeOff => 'Kapalı';
-	@override String get skipMarkerModeButton => 'Düğme Göster';
+	@override String get skipIntroMode => 'JeneriÄŸi Atla';
+	@override String get skipIntroModeOffDescription => 'Jenerikleri atlama dÃ¼ÄŸmesi olmadan normal ÅŸekilde oynat';
+	@override String get skipIntroModeButtonDescription => 'Jenerik baÅŸladÄ±ÄŸÄ±nda atlama dÃ¼ÄŸmesi gÃ¶ster';
+	@override String get skipIntroModeAutoDescription => 'Jenerikleri aÅŸaÄŸÄ±daki gecikmeden sonra otomatik olarak atla';
+	@override String get skipCreditsMode => 'EmeÄŸi GeÃ§enleri Atla';
+	@override String get skipCreditsModeOffDescription => 'EmeÄŸi geÃ§enleri atlama dÃ¼ÄŸmesi olmadan normal ÅŸekilde oynat';
+	@override String get skipCreditsModeButtonDescription => 'EmeÄŸi geÃ§enler baÅŸladÄ±ÄŸÄ±nda atlama dÃ¼ÄŸmesi gÃ¶ster';
+	@override String get skipCreditsModeAutoDescription => 'EmeÄŸi geÃ§enleri otomatik olarak atla ve sonraki bÃ¶lÃ¼mÃ¼ oynat';
+	@override String get skipMarkerModeOff => 'KapalÄ±';
+	@override String get skipMarkerModeButton => 'DÃ¼ÄŸme GÃ¶ster';
 	@override String get skipMarkerModeAuto => 'Otomatik';
-	@override String get forceSkipMarkerFallback => 'Yedek İşaretçileri Zorla';
-	@override String get forceSkipMarkerFallbackDescription => 'Plex işaretçileri olsa bile kısım başlığı kalıplarını kullan';
+	@override String get forceSkipMarkerFallback => 'Yedek Ä°ÅŸaretÃ§ileri Zorla';
+	@override String get forceSkipMarkerFallbackDescription => 'Plex iÅŸaretÃ§ileri olsa bile kÄ±sÄ±m baÅŸlÄ±ÄŸÄ± kalÄ±plarÄ±nÄ± kullan';
 	@override String get autoSkipDelay => 'Otomatik Atlama Gecikmesi';
-	@override String autoSkipDelayDescription({required Object seconds}) => 'Otomatik atlamadan önce ${seconds} saniye bekle';
-	@override String get introPattern => 'Jenerik İşaretçi Kalıbı';
-	@override String get introPatternDescription => 'Kısım başlıklarındaki jenerik işaretçilerini eşleştirmek için Regex kalıbı';
-	@override String get creditsPattern => 'Emeği Geçenler İşaretçi Kalıbı';
-	@override String get creditsPatternDescription => 'Kısım başlıklarındaki emeği geçenler işaretçilerini eşleştirmek için Regex kalıbı';
-	@override String get invalidRegex => 'Geçersiz düzenli ifade (Regex)';
-	@override String get regex => 'Düzenli ifade (Regex)';
-	@override String get downloads => 'İndirmeler';
-	@override String get downloadLocationDescription => 'İndirilen içeriğin nerede saklanacağını seçin';
-	@override String get downloadLocationDefault => 'Varsayılan (Uygulama Depolaması)';
-	@override String get downloadLocationCustom => 'Özel Konum';
-	@override String get selectFolder => 'Klasör Seç';
-	@override String get resetToDefault => 'Varsayılana Sıfırla';
+	@override String autoSkipDelayDescription({required Object seconds}) => 'Otomatik atlamadan Ã¶nce ${seconds} saniye bekle';
+	@override String get introPattern => 'Jenerik Ä°ÅŸaretÃ§i KalÄ±bÄ±';
+	@override String get introPatternDescription => 'KÄ±sÄ±m baÅŸlÄ±klarÄ±ndaki jenerik iÅŸaretÃ§ilerini eÅŸleÅŸtirmek iÃ§in Regex kalÄ±bÄ±';
+	@override String get creditsPattern => 'EmeÄŸi GeÃ§enler Ä°ÅŸaretÃ§i KalÄ±bÄ±';
+	@override String get creditsPatternDescription => 'KÄ±sÄ±m baÅŸlÄ±klarÄ±ndaki emeÄŸi geÃ§enler iÅŸaretÃ§ilerini eÅŸleÅŸtirmek iÃ§in Regex kalÄ±bÄ±';
+	@override String get invalidRegex => 'GeÃ§ersiz dÃ¼zenli ifade (Regex)';
+	@override String get regex => 'DÃ¼zenli ifade (Regex)';
+	@override String get downloads => 'Ä°ndirmeler';
+	@override String get downloadLocationDescription => 'Ä°ndirilen iÃ§eriÄŸin nerede saklanacaÄŸÄ±nÄ± seÃ§in';
+	@override String get downloadLocationDefault => 'VarsayÄ±lan (Uygulama DepolamasÄ±)';
+	@override String get downloadLocationCustom => 'Ã–zel Konum';
+	@override String get selectFolder => 'KlasÃ¶r SeÃ§';
+	@override String get resetToDefault => 'VarsayÄ±lana SÄ±fÄ±rla';
 	@override String currentPath({required Object path}) => 'Mevcut: ${path}';
-	@override String get downloadLocationChanged => 'İndirme konumu değiştirildi';
-	@override String get downloadLocationReset => 'İndirme konumu varsayılana sıfırlandı';
-	@override String get downloadLocationInvalid => 'Seçilen klasöre yazılamıyor';
-	@override String get downloadLocationPickerUnavailable => 'Klasör seçimi bu cihazda kullanılamıyor';
-	@override String get downloadOnWifiOnly => 'Yalnızca Wi-Fi üzerinden indir';
-	@override String get downloadOnWifiOnlyDescription => 'Hücresel verideyken indirmeleri engelle';
-	@override String get autoRemoveWatchedDownloads => 'İzlenen indirmeleri otomatik kaldır';
-	@override String get autoRemoveWatchedDownloadsDescription => 'İzlenen indirmeleri otomatik olarak sil';
-	@override String get cellularDownloadBlocked => 'Hücresel veride indirmeler engellendi. Wi-Fi kullanın veya ayarı değiştirin.';
+	@override String get downloadLocationChanged => 'Ä°ndirme konumu deÄŸiÅŸtirildi';
+	@override String get downloadLocationReset => 'Ä°ndirme konumu varsayÄ±lana sÄ±fÄ±rlandÄ±';
+	@override String get downloadLocationInvalid => 'SeÃ§ilen klasÃ¶re yazÄ±lamÄ±yor';
+	@override String get downloadLocationPickerUnavailable => 'KlasÃ¶r seÃ§imi bu cihazda kullanÄ±lamÄ±yor';
+	@override String get downloadOnWifiOnly => 'YalnÄ±zca Wi-Fi Ã¼zerinden indir';
+	@override String get downloadOnWifiOnlyDescription => 'HÃ¼cresel verideyken indirmeleri engelle';
+	@override String get autoRemoveWatchedDownloads => 'Ä°zlenen indirmeleri otomatik kaldÄ±r';
+	@override String get autoRemoveWatchedDownloadsDescription => 'Ä°zlenen indirmeleri otomatik olarak sil';
+	@override String get cellularDownloadBlocked => 'HÃ¼cresel veride indirmeler engellendi. Wi-Fi kullanÄ±n veya ayarÄ± deÄŸiÅŸtirin.';
 	@override String get maxVolume => 'Maksimum Ses';
-	@override String get maxVolumeDescription => 'Kısık sesli medyalar için %100\'ün üzerinde ses yükseltmeye izin ver';
+	@override String get maxVolumeDescription => 'KÄ±sÄ±k sesli medyalar iÃ§in %100\'Ã¼n Ã¼zerinde ses yÃ¼kseltmeye izin ver';
 	@override String maxVolumePercent({required Object percent}) => '%${percent}';
 	@override String get discordRichPresence => 'Discord Rich Presence';
-	@override String get discordRichPresenceDescription => 'Discord\'da ne izlediğinizi gösterin';
+	@override String get discordRichPresenceDescription => 'Discord\'da ne izlediÄŸinizi gÃ¶sterin';
 	@override String get services => 'Servisler';
-	@override String get servicesDescription => 'Trakt, MyAnimeList, Seerr ve daha fazlasını bağlayın';
-	@override String get manageLibrariesDescription => 'Kitaplıkları yeniden sıralayın ve gizleyin';
-	@override String get companionRemoteServer => 'Yardımcı Uzaktan Kumanda Sunucusu';
-	@override String get companionRemoteServerDescription => 'Ağınızdaki mobil cihazların bu uygulamayı kontrol etmesine izin verin';
-	@override String get companionRemoteServerStartFailed => 'Yardımcı sunucu başlatılamadı';
-	@override String get companionRemoteServerStopFailed => 'Yardımcı sunucu durdurulamadı';
-	@override String get autoPip => 'Otomatik Pencere İçinde Pencere (PiP)';
-	@override String get autoPipDescription => 'Oynatma sırasında uygulamadan çıktığınızda otomatik olarak pencere içinde pencere moduna geç';
-	@override String get matchContentFrameRate => 'İçerik Kare Hızını Eşitle';
-	@override String get matchContentFrameRateDescription => 'Ekran yenileme hızını video içeriğiyle eşitle';
-	@override String get matchContentResolution => 'İçerik çözünürlüğüne uyarla';
-	@override String get matchContentResolutionDescription => 'Ekranı videonun kendi çözünürlüğüne geçirir, böylece ölçeklendirmeyi televizyonunuz yapar. Oynatma sırasında menüler ve altyazılar da ölçeklendirilir';
-	@override String get matchRefreshRate => 'Yenileme Hızını Eşitle';
-	@override String get matchRefreshRateDescription => 'Tam ekranda ekran yenileme hızını eşitle';
-	@override String get matchDynamicRange => 'Dinamik Aralığı Eşitle';
-	@override String get matchDynamicRangeDescription => 'HDR içerik için HDR\'yi aç, ardından SDR\'ye geri dön';
-	@override String get displaySwitchDelay => 'Ekran Değiştirme Gecikmesi';
-	@override String get tunneledPlayback => 'Tünelli Oynatma';
-	@override String get tunneledPlaybackDescription => 'Video tünellemeyi kullan. HDR oynatmada siyah ekran görünüyorsa veya hareket takılıyorsa devre dışı bırakın.';
-	@override String get audioPassthrough => 'Ses Doğrudan Geçişi (Passthrough)';
-	@override String get audioPassthroughDescription => 'Dolby/DTS sesleri yeniden kodlamadan alıcınıza veya TV\'nize göndererek çevreleyen sesi korur. Ses gelmiyorsa kapatın.';
-	@override String get audioPassthroughDescriptionApple => 'Atmos dahil Dolby Digital Plus için Apple\'ın yerel Dolby çözücüsünü kullanın. DTS ve TrueHD yine çok kanallı PCM olarak oynatılır. Ses gelmiyorsa kapatın.';
-	@override String get audioPassthroughDescriptionAppleSpatial => 'Atmos dahil Dolby Digital Plus için Apple\'ın yerel Dolby çözücüsünü kullanın. iOS, iPadOS ve tvOS 26 veya sonrasında TrueHD Atmos ve DTS:X uzamsal ses olarak oynatılır. Diğer DTS ve TrueHD parçaları çok kanallı PCM olarak oynatılır. Ses gelmiyorsa kapatın.';
-	@override String get audioPassthroughOverriddenByNormalization => 'Ses normalleştirme açıkken kapalıdır';
-	@override String get audioChannelLimit => 'Ses Kanalları';
-	@override String get audioChannelLimitDescription => 'Tüm kanalları çalamayan hoparlör, kulaklık veya HDMI kurulumları için çözülen sesi daha az kanala indirger';
+	@override String get servicesDescription => 'Trakt, MyAnimeList, Seerr ve daha fazlasÄ±nÄ± baÄŸlayÄ±n';
+	@override String get manageLibrariesDescription => 'KitaplÄ±klarÄ± yeniden sÄ±ralayÄ±n ve gizleyin';
+	@override String get companionRemoteServer => 'YardÄ±mcÄ± Uzaktan Kumanda Sunucusu';
+	@override String get companionRemoteServerDescription => 'AÄŸÄ±nÄ±zdaki mobil cihazlarÄ±n bu uygulamayÄ± kontrol etmesine izin verin';
+	@override String get companionRemoteServerStartFailed => 'YardÄ±mcÄ± sunucu baÅŸlatÄ±lamadÄ±';
+	@override String get companionRemoteServerStopFailed => 'YardÄ±mcÄ± sunucu durdurulamadÄ±';
+	@override String get autoPip => 'Otomatik Pencere Ä°Ã§inde Pencere (PiP)';
+	@override String get autoPipDescription => 'Oynatma sÄ±rasÄ±nda uygulamadan Ã§Ä±ktÄ±ÄŸÄ±nÄ±zda otomatik olarak pencere iÃ§inde pencere moduna geÃ§';
+	@override String get matchContentFrameRate => 'Ä°Ã§erik Kare HÄ±zÄ±nÄ± EÅŸitle';
+	@override String get matchContentFrameRateDescription => 'Ekran yenileme hÄ±zÄ±nÄ± video iÃ§eriÄŸiyle eÅŸitle';
+	@override String get matchContentResolution => 'Ä°Ã§erik Ã§Ã¶zÃ¼nÃ¼rlÃ¼ÄŸÃ¼ne uyarla';
+	@override String get matchContentResolutionDescription => 'EkranÄ± videonun kendi Ã§Ã¶zÃ¼nÃ¼rlÃ¼ÄŸÃ¼ne geÃ§irir, bÃ¶ylece Ã¶lÃ§eklendirmeyi televizyonunuz yapar. Oynatma sÄ±rasÄ±nda menÃ¼ler ve altyazÄ±lar da Ã¶lÃ§eklendirilir';
+	@override String get matchRefreshRate => 'Yenileme HÄ±zÄ±nÄ± EÅŸitle';
+	@override String get matchRefreshRateDescription => 'Tam ekranda ekran yenileme hÄ±zÄ±nÄ± eÅŸitle';
+	@override String get matchDynamicRange => 'Dinamik AralÄ±ÄŸÄ± EÅŸitle';
+	@override String get matchDynamicRangeDescription => 'HDR iÃ§erik iÃ§in HDR\'yi aÃ§, ardÄ±ndan SDR\'ye geri dÃ¶n';
+	@override String get displaySwitchDelay => 'Ekran DeÄŸiÅŸtirme Gecikmesi';
+	@override String get tunneledPlayback => 'TÃ¼nelli Oynatma';
+	@override String get tunneledPlaybackDescription => 'Video tÃ¼nellemeyi kullan. HDR oynatmada siyah ekran gÃ¶rÃ¼nÃ¼yorsa veya hareket takÄ±lÄ±yorsa devre dÄ±ÅŸÄ± bÄ±rakÄ±n.';
+	@override String get audioPassthrough => 'Ses DoÄŸrudan GeÃ§iÅŸi (Passthrough)';
+	@override String get audioPassthroughDescription => 'Dolby/DTS sesleri yeniden kodlamadan alÄ±cÄ±nÄ±za veya TV\'nize gÃ¶ndererek Ã§evreleyen sesi korur. Ses gelmiyorsa kapatÄ±n.';
+	@override String get audioPassthroughDescriptionApple => 'Atmos dahil Dolby Digital Plus iÃ§in Apple\'Ä±n yerel Dolby Ã§Ã¶zÃ¼cÃ¼sÃ¼nÃ¼ kullanÄ±n. DTS ve TrueHD yine Ã§ok kanallÄ± PCM olarak oynatÄ±lÄ±r. Ses gelmiyorsa kapatÄ±n.';
+	@override String get audioPassthroughDescriptionAppleSpatial => 'Atmos dahil Dolby Digital Plus iÃ§in Apple\'Ä±n yerel Dolby Ã§Ã¶zÃ¼cÃ¼sÃ¼nÃ¼ kullanÄ±n. iOS, iPadOS ve tvOS 26 veya sonrasÄ±nda TrueHD Atmos ve DTS:X uzamsal ses olarak oynatÄ±lÄ±r. DiÄŸer DTS ve TrueHD parÃ§alarÄ± Ã§ok kanallÄ± PCM olarak oynatÄ±lÄ±r. Ses gelmiyorsa kapatÄ±n.';
+	@override String get audioPassthroughOverriddenByNormalization => 'Ses normalleÅŸtirme aÃ§Ä±kken kapalÄ±dÄ±r';
+	@override String get audioChannelLimit => 'Ses KanallarÄ±';
+	@override String get audioChannelLimitDescription => 'TÃ¼m kanallarÄ± Ã§alamayan hoparlÃ¶r, kulaklÄ±k veya HDMI kurulumlarÄ± iÃ§in Ã§Ã¶zÃ¼len sesi daha az kanala indirger';
 	@override String get audioChannelLimitOriginal => 'Orijinal';
-	@override String get audioChannelLimitOriginalDescription => 'Parçadaki tüm kanalları çalar';
+	@override String get audioChannelLimitOriginalDescription => 'ParÃ§adaki tÃ¼m kanallarÄ± Ã§alar';
 	@override String get audioChannelLimitSurround51 => 'En fazla 5.1';
-	@override String get audioChannelLimitSurround51Description => 'Yalnızca 5.1 PCM kabul eden TV ve alıcılar için 7.1\'i 5.1\'e indirger. Doğrudan geçiş etkilenmez.';
+	@override String get audioChannelLimitSurround51Description => 'YalnÄ±zca 5.1 PCM kabul eden TV ve alÄ±cÄ±lar iÃ§in 7.1\'i 5.1\'e indirger. DoÄŸrudan geÃ§iÅŸ etkilenmez.';
 	@override String get audioChannelLimitStereo => 'Stereo';
-	@override String get audioChannelLimitStereoDescription => 'Stereo hoparlörler veya kulaklıklar için iki kanala indirger. Doğrudan geçişi kapatır.';
-	@override String get downmixCenterBoost => 'Merkez Kanal Yükseltme';
+	@override String get audioChannelLimitStereoDescription => 'Stereo hoparlÃ¶rler veya kulaklÄ±klar iÃ§in iki kanala indirger. DoÄŸrudan geÃ§iÅŸi kapatÄ±r.';
+	@override String get downmixCenterBoost => 'Merkez Kanal YÃ¼kseltme';
 	@override String downmixCenterBoostValue({required Object db}) => '${db} dB';
-	@override String get downmixCenterBoostLabel => 'Yükseltme (dB)';
+	@override String get downmixCenterBoostLabel => 'YÃ¼kseltme (dB)';
 	@override String get downmixCenterBoostShort => 'dB';
-	@override String get audioDownmixNormalize => 'Dönüştürmede Sesi Normalleştir';
-	@override String get audioDownmixNormalizeDescription => 'Ses patlamalarını önlemek için karışımı düşürün. Orijinal sesi korumak için kapatın (yüksek sesli sahnelerde bozulma yapabilir).';
-	@override String get dvConversionMode => 'Dolby Vision Dönüştürme';
-	@override String get dvConversionModeDescription => 'Dolby Vision Profile 7 dosyalarının nasıl işleneceğini seçin.';
+	@override String get audioDownmixNormalize => 'DÃ¶nÃ¼ÅŸtÃ¼rmede Sesi NormalleÅŸtir';
+	@override String get audioDownmixNormalizeDescription => 'Ses patlamalarÄ±nÄ± Ã¶nlemek iÃ§in karÄ±ÅŸÄ±mÄ± dÃ¼ÅŸÃ¼rÃ¼n. Orijinal sesi korumak iÃ§in kapatÄ±n (yÃ¼ksek sesli sahnelerde bozulma yapabilir).';
+	@override String get dvConversionMode => 'Dolby Vision DÃ¶nÃ¼ÅŸtÃ¼rme';
+	@override String get dvConversionModeDescription => 'Dolby Vision Profile 7 dosyalarÄ±nÄ±n nasÄ±l iÅŸleneceÄŸini seÃ§in.';
 	@override String get dvConversionAuto => 'Otomatik';
-	@override String get dvConversionNative => 'Yerel / Devre Dışı';
-	@override String get dvConversionDv81 => 'P7 → P8.1';
-	@override String get dvConversionHevcStrip => 'P7 → HEVC';
-	@override String get dvConversionAutoDescription => 'Cihaz yeteneği algılamasını ve normal geri çekilme davranışını kullan';
-	@override String get dvConversionNativeDescription => 'Yerel DV7\'yi zorla ve DV dönüştürme yeniden denemesini engelle';
-	@override String get dvConversionDv81Description => 'Dolby Vision profile 8.1\'e satır içi RPU dönüştürmeyi zorla';
-	@override String get dvConversionHevcStripDescription => 'Dolby Vision RPU/EL katmanlarını soy ve düz HEVC olarak sun';
-	@override String get disableDolbyVision => 'Dolby Vision\'ı Devre Dışı Bırak';
-	@override String get disableDolbyVisionDescription => 'Dosyada varsa Dolby Vision yerine HDR10 veya HLG katmanını oynat';
-	@override String get hdrSdrConversion => 'HDR\'den SDR\'ye Dönüştürme';
-	@override String get hdrSdrConversionDescription => 'Ekran HDR gösteremediğinde HDR videoyu neyin dönüştüreceğini seçin.';
+	@override String get dvConversionNative => 'Yerel / Devre DÄ±ÅŸÄ±';
+	@override String get dvConversionDv81 => 'P7 â†’ P8.1';
+	@override String get dvConversionHevcStrip => 'P7 â†’ HEVC';
+	@override String get dvConversionAutoDescription => 'Cihaz yeteneÄŸi algÄ±lamasÄ±nÄ± ve normal geri Ã§ekilme davranÄ±ÅŸÄ±nÄ± kullan';
+	@override String get dvConversionNativeDescription => 'Yerel DV7\'yi zorla ve DV dÃ¶nÃ¼ÅŸtÃ¼rme yeniden denemesini engelle';
+	@override String get dvConversionDv81Description => 'Dolby Vision profile 8.1\'e satÄ±r iÃ§i RPU dÃ¶nÃ¼ÅŸtÃ¼rmeyi zorla';
+	@override String get dvConversionHevcStripDescription => 'Dolby Vision RPU/EL katmanlarÄ±nÄ± soy ve dÃ¼z HEVC olarak sun';
+	@override String get disableDolbyVision => 'Dolby Vision\'Ä± Devre DÄ±ÅŸÄ± BÄ±rak';
+	@override String get disableDolbyVisionDescription => 'Dosyada varsa Dolby Vision yerine HDR10 veya HLG katmanÄ±nÄ± oynat';
+	@override String get hdrSdrConversion => 'HDR\'den SDR\'ye DÃ¶nÃ¼ÅŸtÃ¼rme';
+	@override String get hdrSdrConversionDescription => 'Ekran HDR gÃ¶steremediÄŸinde HDR videoyu neyin dÃ¶nÃ¼ÅŸtÃ¼receÄŸini seÃ§in.';
 	@override String get hdrSdrConversionAuto => 'Otomatik';
-	@override String get hdrSdrConversionAutoDescription => 'Android 9 ve sonrasında cihaz, eski sürümlerde oynatıcı';
+	@override String get hdrSdrConversionAutoDescription => 'Android 9 ve sonrasÄ±nda cihaz, eski sÃ¼rÃ¼mlerde oynatÄ±cÄ±';
 	@override String get hdrSdrConversionDevice => 'Cihaz';
-	@override String get hdrSdrConversionDeviceDescription => 'Dönüştürmeyi cihazın video donanımı yapar. En hızlısı, ancak renkler cihaza bağlıdır';
-	@override String get hdrSdrConversionPlayer => 'Oynatıcı';
-	@override String get hdrSdrConversionPlayerDescription => 'Dönüştürmeyi oynatıcı yapar. Tutarlı renkler, ancak 4K düşük donanımlı TV kutularında takılabilir';
-	@override String get deinterlace => 'Geçmeli Tarama Giderme';
-	@override String get deinterlaceDescription => 'Geçmeli videolardaki taraklanma bozukluklarını giderir (yalnızca mpv oynatıcı)';
-	@override String get deinterlaceOff => 'Kapalı';
-	@override String get deinterlaceOffDescription => 'Geçmeli videoyu çözüldüğü gibi gösterir';
+	@override String get hdrSdrConversionDeviceDescription => 'DÃ¶nÃ¼ÅŸtÃ¼rmeyi cihazÄ±n video donanÄ±mÄ± yapar. En hÄ±zlÄ±sÄ±, ancak renkler cihaza baÄŸlÄ±dÄ±r';
+	@override String get hdrSdrConversionPlayer => 'OynatÄ±cÄ±';
+	@override String get hdrSdrConversionPlayerDescription => 'DÃ¶nÃ¼ÅŸtÃ¼rmeyi oynatÄ±cÄ± yapar. TutarlÄ± renkler, ancak 4K dÃ¼ÅŸÃ¼k donanÄ±mlÄ± TV kutularÄ±nda takÄ±labilir';
+	@override String get deinterlace => 'GeÃ§meli Tarama Giderme';
+	@override String get deinterlaceDescription => 'GeÃ§meli videolardaki taraklanma bozukluklarÄ±nÄ± giderir (yalnÄ±zca mpv oynatÄ±cÄ±)';
+	@override String get deinterlaceOff => 'KapalÄ±';
+	@override String get deinterlaceOffDescription => 'GeÃ§meli videoyu Ã§Ã¶zÃ¼ldÃ¼ÄŸÃ¼ gibi gÃ¶sterir';
 	@override String get deinterlaceVideo => 'Video';
-	@override String get deinterlaceVideoDescription => 'Her alanı tam bir kareye dönüştürür. Spor, haber ve konser gibi TV için çekilmiş videolar içindir';
+	@override String get deinterlaceVideoDescription => 'Her alanÄ± tam bir kareye dÃ¶nÃ¼ÅŸtÃ¼rÃ¼r. Spor, haber ve konser gibi TV iÃ§in Ã§ekilmiÅŸ videolar iÃ§indir';
 	@override String get deinterlaceFilm => 'Film';
-	@override String get deinterlaceFilmDescription => 'NTSC DVD\'lerde yaygın olan, 29,97 fps\'ye telesine uygulanmış film ve animasyonların orijinal karelerini geri getirir. TV için çekilmiş videolar takılır. Canlı TV, Video modunu kullanır';
-	@override String get requireProfileSelectionOnOpen => 'Uygulama açılışında profil sor';
-	@override String get requireProfileSelectionOnOpenDescription => 'Uygulama her açıldığında profil seçimini göster';
+	@override String get deinterlaceFilmDescription => 'NTSC DVD\'lerde yaygÄ±n olan, 29,97 fps\'ye telesine uygulanmÄ±ÅŸ film ve animasyonlarÄ±n orijinal karelerini geri getirir. TV iÃ§in Ã§ekilmiÅŸ videolar takÄ±lÄ±r. CanlÄ± TV, Video modunu kullanÄ±r';
+	@override String get requireProfileSelectionOnOpen => 'Uygulama aÃ§Ä±lÄ±ÅŸÄ±nda profil sor';
+	@override String get requireProfileSelectionOnOpenDescription => 'Uygulama her aÃ§Ä±ldÄ±ÄŸÄ±nda profil seÃ§imini gÃ¶ster';
 	@override String get forceTvMode => 'TV modunu zorla';
-	@override String get forceTvModeDescription => 'TV düzenini zorla. Otomatik algılamayan cihazlar içindir. Yeniden başlatma gerektirir.';
-	@override String get startInFullscreen => 'Tam ekranda başlat';
-	@override String get startInFullscreenDescription => 'Plezy\'yi açılışta tam ekran modunda aç';
-	@override String get exitFullscreenOnPlayerClose => 'Oynatıcı kapandığında tam ekrandan çık';
-	@override String get exitFullscreenOnPlayerCloseDescription => 'Video oynatıcıyı kapatırken otomatik olarak tam ekrandan çık';
-	@override String get autoHidePerformanceOverlay => 'Performans Katmanını Otomatik Gizle';
-	@override String get autoHidePerformanceOverlayDescription => 'Performans katmanını oynatma kontrolleriyle birlikte soluklaştır';
-	@override String get showNavBarLabels => 'Gezinme Çubuğu Etiketlerini Göster';
-	@override String get showNavBarLabelsDescription => 'Gezinme çubuğu simgelerinin altında metin etiketlerini göster';
-	@override String get startupSection => 'Başlangıç Bölümü';
-	@override String get showExploreTab => 'Keşfet sekmesini göster';
-	@override String get showExploreTabDescription => 'Plex Keşfet ve bağlı takip hizmetlerinden gelen içeriklerle Keşfet sekmesini göster';
-	@override String get liveTvDefaultFavorites => 'Canlı TV\'de Favorileri Varsayılan Yap';
-	@override String get liveTvDefaultFavoritesDescription => 'Canlı TV açıldığında yalnızca favori kanalları göster';
+	@override String get forceTvModeDescription => 'TV dÃ¼zenini zorla. Otomatik algÄ±lamayan cihazlar iÃ§indir. Yeniden baÅŸlatma gerektirir.';
+	@override String get startInFullscreen => 'Tam ekranda baÅŸlat';
+	@override String get startInFullscreenDescription => 'Frenzy\'yi aÃ§Ä±lÄ±ÅŸta tam ekran modunda aÃ§';
+	@override String get exitFullscreenOnPlayerClose => 'OynatÄ±cÄ± kapandÄ±ÄŸÄ±nda tam ekrandan Ã§Ä±k';
+	@override String get exitFullscreenOnPlayerCloseDescription => 'Video oynatÄ±cÄ±yÄ± kapatÄ±rken otomatik olarak tam ekrandan Ã§Ä±k';
+	@override String get autoHidePerformanceOverlay => 'Performans KatmanÄ±nÄ± Otomatik Gizle';
+	@override String get autoHidePerformanceOverlayDescription => 'Performans katmanÄ±nÄ± oynatma kontrolleriyle birlikte soluklaÅŸtÄ±r';
+	@override String get showNavBarLabels => 'Gezinme Ã‡ubuÄŸu Etiketlerini GÃ¶ster';
+	@override String get showNavBarLabelsDescription => 'Gezinme Ã§ubuÄŸu simgelerinin altÄ±nda metin etiketlerini gÃ¶ster';
+	@override String get startupSection => 'BaÅŸlangÄ±Ã§ BÃ¶lÃ¼mÃ¼';
+	@override String get showExploreTab => 'KeÅŸfet sekmesini gÃ¶ster';
+	@override String get showExploreTabDescription => 'Plex KeÅŸfet ve baÄŸlÄ± takip hizmetlerinden gelen iÃ§eriklerle KeÅŸfet sekmesini gÃ¶ster';
+	@override String get liveTvDefaultFavorites => 'CanlÄ± TV\'de Favorileri VarsayÄ±lan Yap';
+	@override String get liveTvDefaultFavoritesDescription => 'CanlÄ± TV aÃ§Ä±ldÄ±ÄŸÄ±nda yalnÄ±zca favori kanallarÄ± gÃ¶ster';
 	@override String get general => 'Genel';
-	@override String get generalDescription => 'Dil, başlangıç ve pencere davranışı';
-	@override String get languageAndRegion => 'Dil ve Bölge';
-	@override String get startup => 'Başlangıç';
+	@override String get generalDescription => 'Dil, baÅŸlangÄ±Ã§ ve pencere davranÄ±ÅŸÄ±';
+	@override String get languageAndRegion => 'Dil ve BÃ¶lge';
+	@override String get startup => 'BaÅŸlangÄ±Ã§';
 	@override String get display => 'Ekran';
-	@override String get libraryAndCards => 'Kitaplık ve Kartlar';
+	@override String get libraryAndCards => 'KitaplÄ±k ve Kartlar';
 	@override String get homeScreen => 'Ana Ekran';
 	@override String get navigation => 'Gezinme';
 	@override String get window => 'Pencere';
-	@override String get liveTv => 'Canlı TV';
-	@override String get player => 'Oynatıcı';
+	@override String get liveTv => 'CanlÄ± TV';
+	@override String get player => 'OynatÄ±cÄ±';
 	@override String get videoAndDisplay => 'Video ve Ekran';
 	@override String get audio => 'Ses';
 	@override String get quality => 'Kalite';
-	@override String get subtitles => 'Altyazılar';
-	@override String get seekAndTiming => 'Sarılma ve Zamanlama';
-	@override String get behavior => 'Davranış';
+	@override String get subtitles => 'AltyazÄ±lar';
+	@override String get seekAndTiming => 'SarÄ±lma ve Zamanlama';
+	@override String get behavior => 'DavranÄ±ÅŸ';
 	@override String get gestures => 'Hareketler';
-	@override String get gestureBrightnessSwipe => 'Parlaklık Kaydırması';
-	@override String get gestureBrightnessSwipeDescription => 'Parlaklığı ayarlamak için sol kenarda yukarı veya aşağı kaydırın';
-	@override String get gestureVolumeSwipe => 'Ses Kaydırması';
-	@override String get gestureVolumeSwipeDescription => 'Sesi ayarlamak için sağ kenarda yukarı veya aşağı kaydırın';
-	@override String get gesturePinchToZoom => 'Kıstırarak Yakınlaştır';
-	@override String get gesturePinchToZoomDescription => 'Yakınlaştırmak veya uzaklaştırmak için videoyu kıstırın';
-	@override String get rememberBrightnessLevel => 'Parlaklık Seviyesini Hatırla';
-	@override String get rememberBrightnessLevelDescription => 'Oynatmayı son kaydırmayla ayarlanan parlaklıkta başlat';
+	@override String get gestureBrightnessSwipe => 'ParlaklÄ±k KaydÄ±rmasÄ±';
+	@override String get gestureBrightnessSwipeDescription => 'ParlaklÄ±ÄŸÄ± ayarlamak iÃ§in sol kenarda yukarÄ± veya aÅŸaÄŸÄ± kaydÄ±rÄ±n';
+	@override String get gestureVolumeSwipe => 'Ses KaydÄ±rmasÄ±';
+	@override String get gestureVolumeSwipeDescription => 'Sesi ayarlamak iÃ§in saÄŸ kenarda yukarÄ± veya aÅŸaÄŸÄ± kaydÄ±rÄ±n';
+	@override String get gesturePinchToZoom => 'KÄ±stÄ±rarak YakÄ±nlaÅŸtÄ±r';
+	@override String get gesturePinchToZoomDescription => 'YakÄ±nlaÅŸtÄ±rmak veya uzaklaÅŸtÄ±rmak iÃ§in videoyu kÄ±stÄ±rÄ±n';
+	@override String get rememberBrightnessLevel => 'ParlaklÄ±k Seviyesini HatÄ±rla';
+	@override String get rememberBrightnessLevelDescription => 'OynatmayÄ± son kaydÄ±rmayla ayarlanan parlaklÄ±kta baÅŸlat';
 	@override String get controls => 'Kontroller';
-	@override String get rememberPlayerChanges => 'Oynatıcı değişikliklerini hatırla';
-	@override String get rememberPlayerChangesDescription => 'Oynatma sırasında yapılan değişikliklerin kaydedilip yeniden uygulanacağı yer';
-	@override String get scopePlaybackSpeed => 'Oynatma hızı';
-	@override String get scopeShaderPreset => 'Gölgelendirici ön ayarı';
-	@override String get scopeAspectRatio => 'En-boy oranı';
-	@override String get scopeZoom => 'Yakınlaştırma';
-	@override String get scopeSyncOffsets => 'Ses ve altyazı senkronizasyonu';
+	@override String get rememberPlayerChanges => 'OynatÄ±cÄ± deÄŸiÅŸikliklerini hatÄ±rla';
+	@override String get rememberPlayerChangesDescription => 'Oynatma sÄ±rasÄ±nda yapÄ±lan deÄŸiÅŸikliklerin kaydedilip yeniden uygulanacaÄŸÄ± yer';
+	@override String get scopePlaybackSpeed => 'Oynatma hÄ±zÄ±';
+	@override String get scopeShaderPreset => 'GÃ¶lgelendirici Ã¶n ayarÄ±';
+	@override String get scopeAspectRatio => 'En-boy oranÄ±';
+	@override String get scopeZoom => 'YakÄ±nlaÅŸtÄ±rma';
+	@override String get scopeSyncOffsets => 'Ses ve altyazÄ± senkronizasyonu';
 	@override String get playerScopeOff => 'Kaydetme';
 	@override String get playerScopeGlobal => 'Her yerde';
-	@override String get playerScopeLibrary => 'Kitaplık başına';
-	@override String get playerScopeTitle => 'Dizi veya film başına';
-	@override String get exportDialogTitle => 'Plezy ayarlarını dışa aktar';
+	@override String get playerScopeLibrary => 'KitaplÄ±k baÅŸÄ±na';
+	@override String get playerScopeTitle => 'Dizi veya film baÅŸÄ±na';
+	@override String get exportDialogTitle => 'Frenzy ayarlarÄ±nÄ± dÄ±ÅŸa aktar';
 }
 
 // Path: themeEditor
@@ -618,33 +618,33 @@ class _Translations$themeEditor$tr extends Translations$themeEditor$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get builtIn => 'Yerleşik';
-	@override String get presets => 'Hazır Temalar';
-	@override String get custom => 'Özel';
-	@override String get customEmpty => 'Henüz oluşturulmadı';
-	@override String get editCustom => 'Özel temayı düzenle';
-	@override String get editCustomDescription => 'Her rengi kendiniz seçin';
-	@override String get locked => 'Tema ve Simge Paketi ile kilidi açın';
-	@override String get savedLocked => 'Kaydedildi — Tema ve Simge Paketi ile kilidi açılır';
-	@override String get title => 'Özel Tema';
-	@override String get startFrom => 'Başlangıç teması';
-	@override String get startFromDescription => 'Tüm renkleri başka bir temadan kopyalayın';
+	@override String get builtIn => 'YerleÅŸik';
+	@override String get presets => 'HazÄ±r Temalar';
+	@override String get custom => 'Ã–zel';
+	@override String get customEmpty => 'HenÃ¼z oluÅŸturulmadÄ±';
+	@override String get editCustom => 'Ã–zel temayÄ± dÃ¼zenle';
+	@override String get editCustomDescription => 'Her rengi kendiniz seÃ§in';
+	@override String get locked => 'Tema ve Simge Paketi ile kilidi aÃ§Ä±n';
+	@override String get savedLocked => 'Kaydedildi â€” Tema ve Simge Paketi ile kilidi aÃ§Ä±lÄ±r';
+	@override String get title => 'Ã–zel Tema';
+	@override String get startFrom => 'BaÅŸlangÄ±Ã§ temasÄ±';
+	@override String get startFromDescription => 'TÃ¼m renkleri baÅŸka bir temadan kopyalayÄ±n';
 	@override String get colors => 'Renkler';
-	@override String get preview => 'Önizleme';
+	@override String get preview => 'Ã–nizleme';
 	@override late final _Translations$themeEditor$slots$tr slots = _Translations$themeEditor$slots$tr._(_root);
-	@override String get opacity => 'Opaklık';
+	@override String get opacity => 'OpaklÄ±k';
 	@override String get hexHint => '#RRGGBB veya #AARRGGBB';
-	@override String get fromOtherThemes => 'Diğer temalardan';
-	@override String swatchLabel({required Object theme, required Object color}) => '${theme} – ${color}';
+	@override String get fromOtherThemes => 'DiÄŸer temalardan';
+	@override String swatchLabel({required Object theme, required Object color}) => '${theme} â€“ ${color}';
 	@override late final _Translations$themeEditor$contrast$tr contrast = _Translations$themeEditor$contrast$tr._(_root);
-	@override String lowContrast({required Object pair, required Object ratio, required Object minimum}) => '${pair}: ${ratio}:1, önerilen ${minimum}:1 değerinin altında';
-	@override String get discardTitle => 'Değişiklikler atılsın mı?';
-	@override String get discardMessage => 'Kaydedilmemiş renk değişiklikleriniz kaybolacak.';
+	@override String lowContrast({required Object pair, required Object ratio, required Object minimum}) => '${pair}: ${ratio}:1, Ã¶nerilen ${minimum}:1 deÄŸerinin altÄ±nda';
+	@override String get discardTitle => 'DeÄŸiÅŸiklikler atÄ±lsÄ±n mÄ±?';
+	@override String get discardMessage => 'KaydedilmemiÅŸ renk deÄŸiÅŸiklikleriniz kaybolacak.';
 	@override String get discard => 'At';
-	@override String previewCardTitle({required Object number}) => 'Bölüm ${number}';
-	@override String previewCardSubtitle({required Object minutes}) => '${minutes} dk kaldı';
+	@override String previewCardTitle({required Object number}) => 'BÃ¶lÃ¼m ${number}';
+	@override String previewCardSubtitle({required Object minutes}) => '${minutes} dk kaldÄ±';
 	@override String get previewSwitch => 'Otomatik oynatma';
-	@override String get previewMutedText => 'İkincil metin böyle görünür';
+	@override String get previewMutedText => 'Ä°kincil metin bÃ¶yle gÃ¶rÃ¼nÃ¼r';
 }
 
 // Path: search
@@ -654,11 +654,11 @@ class _Translations$search$tr extends Translations$search$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get hint => 'Film, dizi, müzik ara...';
-	@override String get tryDifferentTerm => 'Farklı bir arama terimi deneyin';
-	@override String get searchYourMedia => 'Medyanızda arayın';
-	@override String get enterTitleActorOrKeyword => 'Başlık, oyuncu veya anahtar kelime girin';
-	@override String get people => 'Kişiler';
+	@override String get hint => 'Film, dizi, mÃ¼zik ara...';
+	@override String get tryDifferentTerm => 'FarklÄ± bir arama terimi deneyin';
+	@override String get searchYourMedia => 'MedyanÄ±zda arayÄ±n';
+	@override String get enterTitleActorOrKeyword => 'BaÅŸlÄ±k, oyuncu veya anahtar kelime girin';
+	@override String get people => 'KiÅŸiler';
 }
 
 // Path: hotkeys
@@ -668,12 +668,12 @@ class _Translations$hotkeys$tr extends Translations$hotkeys$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String setShortcutFor({required Object actionName}) => '${actionName} için Kısayol Ayarla';
-	@override String get clearShortcut => 'Kısayolu temizle';
-	@override String get noShortcutSet => 'Kısayol ayarlanmadı';
-	@override String get currentShortcut => 'Mevcut kısayol:';
-	@override String get pressToRecord => 'Kısayol kaydetmek için seçin';
-	@override String get recordingShortcut => 'Şimdi kısayol tuşuna basın';
+	@override String setShortcutFor({required Object actionName}) => '${actionName} iÃ§in KÄ±sayol Ayarla';
+	@override String get clearShortcut => 'KÄ±sayolu temizle';
+	@override String get noShortcutSet => 'KÄ±sayol ayarlanmadÄ±';
+	@override String get currentShortcut => 'Mevcut kÄ±sayol:';
+	@override String get pressToRecord => 'KÄ±sayol kaydetmek iÃ§in seÃ§in';
+	@override String get recordingShortcut => 'Åžimdi kÄ±sayol tuÅŸuna basÄ±n';
 	@override late final _Translations$hotkeys$actions$tr actions = _Translations$hotkeys$actions$tr._(_root);
 }
 
@@ -685,116 +685,116 @@ class _Translations$fileInfo$tr extends Translations$fileInfo$en {
 
 	// Translations
 	@override String get title => 'Dosya Bilgisi';
-	@override String get overview => 'Genel Bakış';
+	@override String get overview => 'Genel BakÄ±ÅŸ';
 	@override String get video => 'Video';
 	@override String get audio => 'Ses';
-	@override String get subtitles => 'Altyazılar';
-	@override String get images => 'Gömülü Görseller';
-	@override String get dataStreams => 'Veri Akışları';
-	@override String get lyrics => 'Şarkı Sözleri';
+	@override String get subtitles => 'AltyazÄ±lar';
+	@override String get images => 'GÃ¶mÃ¼lÃ¼ GÃ¶rseller';
+	@override String get dataStreams => 'Veri AkÄ±ÅŸlarÄ±';
+	@override String get lyrics => 'ÅžarkÄ± SÃ¶zleri';
 	@override String get file => 'Dosya';
 	@override String get attachments => 'Ekler';
 	@override String get delivery => 'Teslimat';
-	@override String versionCounter({required Object index, required Object count}) => 'Sürüm ${index} / ${count}';
+	@override String versionCounter({required Object index, required Object count}) => 'SÃ¼rÃ¼m ${index} / ${count}';
 	@override String fileCounter({required Object index, required Object count}) => 'Dosya ${index} / ${count}';
-	@override String get noStreams => 'Sunucu bu dosya için hiçbir akış bildirmedi.';
+	@override String get noStreams => 'Sunucu bu dosya iÃ§in hiÃ§bir akÄ±ÅŸ bildirmedi.';
 	@override String get copyPath => 'Yolu Kopyala';
-	@override String get pathCopied => 'Dosya yolu kopyalandı';
+	@override String get pathCopied => 'Dosya yolu kopyalandÄ±';
 	@override String get codec => 'Kodek';
 	@override String get codecTag => 'Codec Etiketi';
-	@override String get resolution => 'Çözünürlük';
-	@override String get codedResolution => 'Kodlanmış Çözünürlük';
-	@override String get bitrate => 'Bit Hızı (Bitrate)';
-	@override String get frameRate => 'Kare Hızı';
-	@override String get rotation => 'Döndürme';
+	@override String get resolution => 'Ã‡Ã¶zÃ¼nÃ¼rlÃ¼k';
+	@override String get codedResolution => 'KodlanmÄ±ÅŸ Ã‡Ã¶zÃ¼nÃ¼rlÃ¼k';
+	@override String get bitrate => 'Bit HÄ±zÄ± (Bitrate)';
+	@override String get frameRate => 'Kare HÄ±zÄ±';
+	@override String get rotation => 'DÃ¶ndÃ¼rme';
 	@override String get comment => 'Yorum';
 	@override String get audioDescription => 'Sesli Betimleme';
-	@override String get headerCompression => 'Başlık Sıkıştırması';
+	@override String get headerCompression => 'BaÅŸlÄ±k SÄ±kÄ±ÅŸtÄ±rmasÄ±';
 	@override String get sidecarFile => 'Yan Dosya';
-	@override String get transportTimestamp => 'İletim Zaman Damgası';
-	@override String get displayOffset => 'Görüntü Ofseti';
-	@override String get previewFailureCode => 'Önizleme Hata Kodu';
-	@override String get previewRetries => 'Önizleme Denemeleri';
-	@override String get aspectRatio => 'En Boy Oranı';
-	@override String get pixelAspectRatio => 'Piksel En Boy Oranı';
+	@override String get transportTimestamp => 'Ä°letim Zaman DamgasÄ±';
+	@override String get displayOffset => 'GÃ¶rÃ¼ntÃ¼ Ofseti';
+	@override String get previewFailureCode => 'Ã–nizleme Hata Kodu';
+	@override String get previewRetries => 'Ã–nizleme Denemeleri';
+	@override String get aspectRatio => 'En Boy OranÄ±';
+	@override String get pixelAspectRatio => 'Piksel En Boy OranÄ±';
 	@override String get profile => 'Profil';
 	@override String get level => 'Seviye';
-	@override String get bitDepth => 'Bit Derinliği';
-	@override String get pixelFormat => 'Piksel Biçimi';
-	@override String get colorSpace => 'Renk Alanı';
-	@override String get colorRange => 'Renk Aralığı';
+	@override String get bitDepth => 'Bit DerinliÄŸi';
+	@override String get pixelFormat => 'Piksel BiÃ§imi';
+	@override String get colorSpace => 'Renk AlanÄ±';
+	@override String get colorRange => 'Renk AralÄ±ÄŸÄ±';
 	@override String get colorPrimaries => 'Ana Renkler';
-	@override String get colorTransfer => 'Renk Aktarımı';
-	@override String get chromaSubsampling => 'Renk Alt Örneklemesi';
+	@override String get colorTransfer => 'Renk AktarÄ±mÄ±';
+	@override String get chromaSubsampling => 'Renk Alt Ã–rneklemesi';
 	@override String get chromaLocation => 'Chroma Konumu';
-	@override String get scanType => 'Tarama Türü';
-	@override String get interlaced => 'Geçmeli';
+	@override String get scanType => 'Tarama TÃ¼rÃ¼';
+	@override String get interlaced => 'GeÃ§meli';
 	@override String get anamorphic => 'Anamorfik';
 	@override String get referenceFrames => 'Referans Kareler';
-	@override String get dynamicRange => 'Dinamik Aralık';
+	@override String get dynamicRange => 'Dinamik AralÄ±k';
 	@override String get dolbyVision => 'Dolby Vision';
 	@override String get dolbyVisionLevel => 'Dolby Vision Seviyesi';
-	@override String get dolbyVisionVersion => 'Dolby Vision Sürümü';
-	@override String get dolbyVisionLayers => 'Dolby Vision Katmanları';
-	@override String get baseLayerCompatibility => 'Temel Katman Uyumluluğu';
-	@override String get avcBitstream => 'AVC Bit Akışı';
+	@override String get dolbyVisionVersion => 'Dolby Vision SÃ¼rÃ¼mÃ¼';
+	@override String get dolbyVisionLayers => 'Dolby Vision KatmanlarÄ±';
+	@override String get baseLayerCompatibility => 'Temel Katman UyumluluÄŸu';
+	@override String get avcBitstream => 'AVC Bit AkÄ±ÅŸÄ±';
 	@override String get nalLengthSize => 'NAL Uzunluk Boyutu';
-	@override String get scalingMatrix => 'Özel Ölçekleme Matrisi';
-	@override String get streamIdentifier => 'Akış Tanımlayıcısı';
-	@override String get streamIndex => 'Akış Dizini';
-	@override String get streamId => 'Akış Kimliği';
+	@override String get scalingMatrix => 'Ã–zel Ã–lÃ§ekleme Matrisi';
+	@override String get streamIdentifier => 'AkÄ±ÅŸ TanÄ±mlayÄ±cÄ±sÄ±';
+	@override String get streamIndex => 'AkÄ±ÅŸ Dizini';
+	@override String get streamId => 'AkÄ±ÅŸ KimliÄŸi';
 	@override String get language => 'Dil';
 	@override String get languageCode => 'Dil Kodu';
-	@override String get streamTitle => 'Parça Başlığı';
+	@override String get streamTitle => 'ParÃ§a BaÅŸlÄ±ÄŸÄ±';
 	@override String get channels => 'Kanallar';
-	@override String get sampleRate => 'Örnekleme Hızı';
+	@override String get sampleRate => 'Ã–rnekleme HÄ±zÄ±';
 	@override String get spatialAudio => 'Uzamsal Ses';
-	@override String get textBased => 'Metin Tabanlı';
-	@override String get subtitleFormat => 'Yan Dosya Biçimi';
-	@override String get provider => 'Sağlayıcı';
-	@override String get matchScore => 'Eşleşme Puanı';
-	@override String get externalDelivery => 'Ayrı Olarak Sunulabilir';
+	@override String get textBased => 'Metin TabanlÄ±';
+	@override String get subtitleFormat => 'Yan Dosya BiÃ§imi';
+	@override String get provider => 'SaÄŸlayÄ±cÄ±';
+	@override String get matchScore => 'EÅŸleÅŸme PuanÄ±';
+	@override String get externalDelivery => 'AyrÄ± Olarak Sunulabilir';
 	@override String get sidecarPath => 'Yan Dosya Yolu';
-	@override String get sourceStream => 'Kopyalandığı Yer';
-	@override String get temporary => 'Geçici';
-	@override String get timeBase => 'Zaman Tabanı';
-	@override String get overallBitrate => 'Genel Bit Hızı';
+	@override String get sourceStream => 'KopyalandÄ±ÄŸÄ± Yer';
+	@override String get temporary => 'GeÃ§ici';
+	@override String get timeBase => 'Zaman TabanÄ±';
+	@override String get overallBitrate => 'Genel Bit HÄ±zÄ±';
 	@override String get path => 'Yol';
-	@override String get fileName => 'Dosya Adı';
+	@override String get fileName => 'Dosya AdÄ±';
 	@override String get size => 'Boyut';
 	@override String get totalSize => 'Toplam Boyut';
-	@override String get container => 'Kapsayıcı';
-	@override String get duration => 'Süre';
-	@override String get previewThumbnails => 'Önizleme Küçük Resimleri';
-	@override String get previewIndex => 'Önizleme Dizini';
-	@override String get packetLength => 'Paket Uzunluğu';
+	@override String get container => 'KapsayÄ±cÄ±';
+	@override String get duration => 'SÃ¼re';
+	@override String get previewThumbnails => 'Ã–nizleme KÃ¼Ã§Ã¼k Resimleri';
+	@override String get previewIndex => 'Ã–nizleme Dizini';
+	@override String get packetLength => 'Paket UzunluÄŸu';
 	@override String get filePresent => 'Dosya Mevcut';
-	@override String get fileReadable => 'Sunucu Tarafından Okunabilir';
-	@override String get streamPath => 'Akış Yolu';
-	@override String get optimizedForStreaming => 'Akış İçin Optimize Edilmiş';
+	@override String get fileReadable => 'Sunucu TarafÄ±ndan Okunabilir';
+	@override String get streamPath => 'AkÄ±ÅŸ Yolu';
+	@override String get optimizedForStreaming => 'AkÄ±ÅŸ Ä°Ã§in Optimize EdilmiÅŸ';
 	@override String get has64bitOffsets => '64-bit Ofsetler';
 	@override String get protocol => 'Protokol';
-	@override String get mediaType => 'Medya Türü';
-	@override String get sourceKind => 'Kaynak Türü';
-	@override String get optimizedVersion => 'Optimize Edilmiş Sürüm';
+	@override String get mediaType => 'Medya TÃ¼rÃ¼';
+	@override String get sourceKind => 'Kaynak TÃ¼rÃ¼';
+	@override String get optimizedVersion => 'Optimize EdilmiÅŸ SÃ¼rÃ¼m';
 	@override String get optimizationTarget => 'Optimizasyon Hedefi';
 	@override String get deletedAt => 'Silindi';
 	@override String get remoteSource => 'Uzak Kaynak';
-	@override String get infiniteStream => 'Sonsuz Akış';
-	@override String get directPlay => 'Doğrudan Oynatma';
-	@override String get directStream => 'Doğrudan Akış';
-	@override String get transcoding => 'Kod Dönüştürme';
+	@override String get infiniteStream => 'Sonsuz AkÄ±ÅŸ';
+	@override String get directPlay => 'DoÄŸrudan Oynatma';
+	@override String get directStream => 'DoÄŸrudan AkÄ±ÅŸ';
+	@override String get transcoding => 'Kod DÃ¶nÃ¼ÅŸtÃ¼rme';
 	@override String get etag => 'ETag';
-	@override String get versionId => 'Sürüm Kimliği';
-	@override String get fileId => 'Dosya Kimliği';
-	@override String get defaultAudioTrack => 'Varsayılan Ses Parçası';
-	@override String get defaultSubtitleTrack => 'Varsayılan Altyazı Parçası';
-	@override String get subtitlesOff => 'Kapalı';
-	@override String get flagDefault => 'Varsayılan';
+	@override String get versionId => 'SÃ¼rÃ¼m KimliÄŸi';
+	@override String get fileId => 'Dosya KimliÄŸi';
+	@override String get defaultAudioTrack => 'VarsayÄ±lan Ses ParÃ§asÄ±';
+	@override String get defaultSubtitleTrack => 'VarsayÄ±lan AltyazÄ± ParÃ§asÄ±';
+	@override String get subtitlesOff => 'KapalÄ±';
+	@override String get flagDefault => 'VarsayÄ±lan';
 	@override String get flagForced => 'Zorunlu';
-	@override String get flagSelected => 'Seçili';
+	@override String get flagSelected => 'SeÃ§ili';
 	@override String get flagExternal => 'Harici';
-	@override String get flagHearingImpaired => 'İşitme Engelliler İçin';
+	@override String get flagHearingImpaired => 'Ä°ÅŸitme Engelliler Ä°Ã§in';
 	@override String get flagDub => 'Dublaj';
 	@override String get flagOriginal => 'Orijinal';
 	@override String get channelsMono => 'Mono';
@@ -808,48 +808,48 @@ class _Translations$mediaMenu$tr extends Translations$mediaMenu$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get markAsWatched => 'İzlendi Olarak İşaretle';
-	@override String get markAsUnwatched => 'İzlenmedi Olarak İşaretle';
-	@override String get removeFromContinueWatching => 'İzlemeye Devam Et\'ten Kaldır';
-	@override String get viewDetails => 'Detayları görüntüle';
+	@override String get markAsWatched => 'Ä°zlendi Olarak Ä°ÅŸaretle';
+	@override String get markAsUnwatched => 'Ä°zlenmedi Olarak Ä°ÅŸaretle';
+	@override String get removeFromContinueWatching => 'Ä°zlemeye Devam Et\'ten KaldÄ±r';
+	@override String get viewDetails => 'DetaylarÄ± gÃ¶rÃ¼ntÃ¼le';
 	@override String get goToSeries => 'Diziye git';
-	@override String get shufflePlay => 'Karışık Oynat';
-	@override String get shuffleNotAvailableOffline => 'Karışık oynatma çevrimdışıyken kullanılamaz';
+	@override String get shufflePlay => 'KarÄ±ÅŸÄ±k Oynat';
+	@override String get shuffleNotAvailableOffline => 'KarÄ±ÅŸÄ±k oynatma Ã§evrimdÄ±ÅŸÄ±yken kullanÄ±lamaz';
 	@override String get fileInfo => 'Dosya Bilgisi';
-	@override String get deleteEpisodeFromServer => 'Bölümü sunucudan sil';
+	@override String get deleteEpisodeFromServer => 'BÃ¶lÃ¼mÃ¼ sunucudan sil';
 	@override String get deleteSeasonFromServer => 'Sezonu sunucudan sil';
 	@override String get deleteShowFromServer => 'Diziyi sunucudan sil';
 	@override String get deleteMovieFromServer => 'Filmi sunucudan sil';
-	@override String get deleteEpisodeTitle => 'Bu bölüm silinsin mi?';
+	@override String get deleteEpisodeTitle => 'Bu bÃ¶lÃ¼m silinsin mi?';
 	@override String get deleteSeasonTitle => 'Bu sezon silinsin mi?';
 	@override String get deleteShowTitle => 'Bu dizi silinsin mi?';
 	@override String get deleteMovieTitle => 'Bu film silinsin mi?';
-	@override String get deleteEpisodeConfirm => 'Bölümü Sil';
+	@override String get deleteEpisodeConfirm => 'BÃ¶lÃ¼mÃ¼ Sil';
 	@override String get deleteSeasonConfirm => 'Sezonu Sil';
 	@override String get deleteShowConfirm => 'Diziyi Sil';
 	@override String get deleteMovieConfirm => 'Filmi Sil';
 	@override String get deleteAnyway => 'Yine de Sil';
-	@override String confirmDeleteTarget({required Object title}) => '${title} sunucunuzdan kalıcı olarak silinsin mi?';
-	@override String get deleteMultipleWarning => 'Bu işlem tüm bölümleri ve dosyalarını içerir.';
+	@override String confirmDeleteTarget({required Object title}) => '${title} sunucunuzdan kalÄ±cÄ± olarak silinsin mi?';
+	@override String get deleteMultipleWarning => 'Bu iÅŸlem tÃ¼m bÃ¶lÃ¼mleri ve dosyalarÄ±nÄ± iÃ§erir.';
 	@override String deleteEpisodeCountWarning({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n,
-		one: 'Bu, içindeki ${n} bölümü ve dosyasını siler.',
-		other: 'Bu, içindeki ${n} bölümü ve dosyalarını siler.',
+		one: 'Bu, iÃ§indeki ${n} bÃ¶lÃ¼mÃ¼ ve dosyasÄ±nÄ± siler.',
+		other: 'Bu, iÃ§indeki ${n} bÃ¶lÃ¼mÃ¼ ve dosyalarÄ±nÄ± siler.',
 	);
 	@override String deleteMultiPartWarning({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n,
-		one: 'Bu öge ${n} dosya olarak saklanıyor ve silinecek.',
-		other: 'Bu öge ${n} dosyaya bölünmüş olarak saklanıyor ve hepsi silinecek.',
+		one: 'Bu Ã¶ge ${n} dosya olarak saklanÄ±yor ve silinecek.',
+		other: 'Bu Ã¶ge ${n} dosyaya bÃ¶lÃ¼nmÃ¼ÅŸ olarak saklanÄ±yor ve hepsi silinecek.',
 	);
 	@override String deleteSharedFileHeading({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n,
-		one: '${n} başka bölüm aynı dosyada saklanıyor ve o da silinecek:',
-		other: '${n} başka bölüm aynı dosyada saklanıyor ve onlar da silinecek:',
+		one: '${n} baÅŸka bÃ¶lÃ¼m aynÄ± dosyada saklanÄ±yor ve o da silinecek:',
+		other: '${n} baÅŸka bÃ¶lÃ¼m aynÄ± dosyada saklanÄ±yor ve onlar da silinecek:',
 	);
-	@override String get deleteScopeUnverifiedProbeFailed => 'Plezy bunun hangi dosyaları sileceğini kontrol edemedi, bu yüzden yukarıda adı geçen ögeden daha fazlasını silebilir. İptal edip tekrar deneyin veya yine de silin.';
-	@override String get deleteScopeUnverifiedNoFileInfo => 'Sunucunuz bu öge için dosya ayrıntıları sağlamadı, bu yüzden Plezy bunun hangi dosyaları sileceğini kontrol edemiyor. Yukarıda adı geçen ögeden daha fazlasını silebilir.';
-	@override String get mediaDeletedSuccessfully => 'Medya ögesi başarıyla silindi';
-	@override String get mediaFailedToDelete => 'Medya ögesi silinemedi';
+	@override String get deleteScopeUnverifiedProbeFailed => 'Frenzy bunun hangi dosyalarÄ± sileceÄŸini kontrol edemedi, bu yÃ¼zden yukarÄ±da adÄ± geÃ§en Ã¶geden daha fazlasÄ±nÄ± silebilir. Ä°ptal edip tekrar deneyin veya yine de silin.';
+	@override String get deleteScopeUnverifiedNoFileInfo => 'Sunucunuz bu Ã¶ge iÃ§in dosya ayrÄ±ntÄ±larÄ± saÄŸlamadÄ±, bu yÃ¼zden Frenzy bunun hangi dosyalarÄ± sileceÄŸini kontrol edemiyor. YukarÄ±da adÄ± geÃ§en Ã¶geden daha fazlasÄ±nÄ± silebilir.';
+	@override String get mediaDeletedSuccessfully => 'Medya Ã¶gesi baÅŸarÄ±yla silindi';
+	@override String get mediaFailedToDelete => 'Medya Ã¶gesi silinemedi';
 	@override String get rate => 'Oyla';
-	@override String get playFromBeginning => 'Baştan Oynat';
-	@override String get playVersion => 'Sürümü Oynat...';
+	@override String get playFromBeginning => 'BaÅŸtan Oynat';
+	@override String get playVersion => 'SÃ¼rÃ¼mÃ¼ Oynat...';
 }
 
 // Path: rateSheet
@@ -864,8 +864,8 @@ class _Translations$rateSheet$tr extends Translations$rateSheet$en {
 	@override String get favorite => 'Favori';
 	@override String get favorited => 'Favorilere Eklendi';
 	@override String get saved => 'Kaydedildi';
-	@override String get notAvailable => 'Eşleşme bulunamadı';
-	@override String get noConnectedServices => 'Orada oylamak için Ayarlar\'dan bir servis bağlayın.';
+	@override String get notAvailable => 'EÅŸleÅŸme bulunamadÄ±';
+	@override String get noConnectedServices => 'Orada oylamak iÃ§in Ayarlar\'dan bir servis baÄŸlayÄ±n.';
 }
 
 // Path: accessibility
@@ -882,23 +882,23 @@ class _Translations$accessibility$tr extends Translations$accessibility$en {
 	@override String get mediaCardWatched => 'izlendi';
 	@override String mediaCardPartiallyWatched({required Object percent}) => '%${percent} izlendi';
 	@override String get mediaCardUnwatched => 'izlenmedi';
-	@override String get tapToPlay => 'Oynatmak için dokunun';
+	@override String get tapToPlay => 'Oynatmak iÃ§in dokunun';
 	@override String get decrease => 'Azalt';
-	@override String get increase => 'Artır';
-	@override String decreaseValue({required Object label}) => '${label} değerini azalt';
-	@override String increaseValue({required Object label}) => '${label} değerini artır';
+	@override String get increase => 'ArtÄ±r';
+	@override String decreaseValue({required Object label}) => '${label} deÄŸerini azalt';
+	@override String increaseValue({required Object label}) => '${label} deÄŸerini artÄ±r';
 	@override String get hue => 'Renk Tonu';
 	@override String get saturation => 'Doygunluk';
-	@override String get brightness => 'Parlaklık';
+	@override String get brightness => 'ParlaklÄ±k';
 	@override String get hexColor => 'Hex rengi';
-	@override String get expandText => 'Metni genişlet';
+	@override String get expandText => 'Metni geniÅŸlet';
 	@override String get collapseText => 'Metni daralt';
 	@override String get alphabetNavigation => 'Alfabe gezinmesi';
-	@override String get alphabetScrollHint => 'Harfe göre gitmek için yukarı veya aşağı kaydırın';
-	@override String rowColumnPosition({required Object row, required Object rowCount, required Object column, required Object columnCount}) => 'Satır ${row} / ${rowCount}, sütun ${column} / ${columnCount}';
-	@override String rowPosition({required Object row, required Object rowCount}) => 'Satır ${row} / ${rowCount}';
-	@override String get autoScrollPlay => 'Otomatik kaydırmayı başlat';
-	@override String get autoScrollPause => 'Otomatik kaydırmayı duraklat';
+	@override String get alphabetScrollHint => 'Harfe gÃ¶re gitmek iÃ§in yukarÄ± veya aÅŸaÄŸÄ± kaydÄ±rÄ±n';
+	@override String rowColumnPosition({required Object row, required Object rowCount, required Object column, required Object columnCount}) => 'SatÄ±r ${row} / ${rowCount}, sÃ¼tun ${column} / ${columnCount}';
+	@override String rowPosition({required Object row, required Object rowCount}) => 'SatÄ±r ${row} / ${rowCount}';
+	@override String get autoScrollPlay => 'Otomatik kaydÄ±rmayÄ± baÅŸlat';
+	@override String get autoScrollPause => 'Otomatik kaydÄ±rmayÄ± duraklat';
 	@override String get hueShort => 'H';
 	@override String get saturationShort => 'S';
 	@override String get valueShort => 'V';
@@ -911,10 +911,10 @@ class _Translations$tooltips$tr extends Translations$tooltips$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get shufflePlay => 'Karışık oynat';
-	@override String get playTrailer => 'Fragmanı oynat';
-	@override String get markAsWatched => 'İzlendi olarak işaretle';
-	@override String get markAsUnwatched => 'İzlenmedi olarak işaretle';
+	@override String get shufflePlay => 'KarÄ±ÅŸÄ±k oynat';
+	@override String get playTrailer => 'FragmanÄ± oynat';
+	@override String get markAsWatched => 'Ä°zlendi olarak iÅŸaretle';
+	@override String get markAsUnwatched => 'Ä°zlenmedi olarak iÅŸaretle';
 }
 
 // Path: audioTracks
@@ -924,7 +924,7 @@ class _Translations$audioTracks$tr extends Translations$audioTracks$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String track({required Object n}) => 'Ses Parçası ${n}';
+	@override String track({required Object n}) => 'Ses ParÃ§asÄ± ${n}';
 }
 
 // Path: videoControls
@@ -935,89 +935,89 @@ class _Translations$videoControls$tr extends Translations$videoControls$en {
 
 	// Translations
 	@override String get audioLabel => 'Ses';
-	@override String get subtitlesLabel => 'Altyazı';
+	@override String get subtitlesLabel => 'AltyazÄ±';
 	@override String addTime({required Object amount, required Object unit}) => '+${amount}${unit}';
-	@override String get letterbox => 'Geniş Ekran (Letterbox)';
+	@override String get letterbox => 'GeniÅŸ Ekran (Letterbox)';
 	@override String get fillScreen => 'Ekrana Doldur';
 	@override String get stretch => 'Uzat';
-	@override String get lockRotation => 'Döndürmeyi kilitle';
-	@override String get unlockRotation => 'Döndürme kilidini aç';
-	@override String get timerActive => 'Zamanlayıcı Aktif';
-	@override String playbackWillPauseIn({required Object duration}) => 'Oynatma ${duration} sonra duraklatılacak';
+	@override String get lockRotation => 'DÃ¶ndÃ¼rmeyi kilitle';
+	@override String get unlockRotation => 'DÃ¶ndÃ¼rme kilidini aÃ§';
+	@override String get timerActive => 'ZamanlayÄ±cÄ± Aktif';
+	@override String playbackWillPauseIn({required Object duration}) => 'Oynatma ${duration} sonra duraklatÄ±lacak';
 	@override String get sleepTimerEndOfVideo => 'Mevcut videonun sonu';
-	@override String get sleepTimerStopAtHeader => 'Durma zamanı';
-	@override String get sleepTimerDurationHeader => 'Zamanlayıcı';
-	@override String get playbackWillPauseAtEnd => 'Oynatma bu videonun sonunda duraklatılacak';
-	@override String get stillWatching => 'Hâlâ izliyor musunuz?';
-	@override String pausingIn({required Object seconds}) => '${seconds}sn içinde duraklatılıyor';
+	@override String get sleepTimerStopAtHeader => 'Durma zamanÄ±';
+	@override String get sleepTimerDurationHeader => 'ZamanlayÄ±cÄ±';
+	@override String get playbackWillPauseAtEnd => 'Oynatma bu videonun sonunda duraklatÄ±lacak';
+	@override String get stillWatching => 'HÃ¢lÃ¢ izliyor musunuz?';
+	@override String pausingIn({required Object seconds}) => '${seconds}sn iÃ§inde duraklatÄ±lÄ±yor';
 	@override String get continueWatching => 'Devam Et';
 	@override String get autoPlayNext => 'Sonrakini Otomatik Oynat';
 	@override String get playNext => 'Sonrakini Oynat';
 	@override String get playButton => 'Oynat';
 	@override String get pauseButton => 'Duraklat';
-	@override String get playbackPaused => 'Duraklatıldı';
-	@override String get playbackResumed => 'Oynatılıyor';
-	@override String get loadingVideo => 'Video yükleniyor';
-	@override String get showPlaybackControls => 'Oynatma kontrollerini göster';
+	@override String get playbackPaused => 'DuraklatÄ±ldÄ±';
+	@override String get playbackResumed => 'OynatÄ±lÄ±yor';
+	@override String get loadingVideo => 'Video yÃ¼kleniyor';
+	@override String get showPlaybackControls => 'Oynatma kontrollerini gÃ¶ster';
 	@override String get hidePlaybackControls => 'Oynatma kontrollerini gizle';
 	@override String seekBackwardButton({required Object seconds}) => '${seconds} saniye geri sar';
 	@override String seekForwardButton({required Object seconds}) => '${seconds} saniye ileri sar';
-	@override String get previousButton => 'Önceki bölüm';
-	@override String get nextButton => 'Sonraki bölüm';
-	@override String get previousChapterButton => 'Önceki kısım';
-	@override String get nextChapterButton => 'Sonraki kısım';
-	@override String get muteButton => 'Sesi Kıs';
-	@override String get unmuteButton => 'Sesi Aç';
-	@override String get settingsButton => 'Oynatma Ayarları';
-	@override String get tracksButton => 'Ses ve Altyazı';
-	@override String get chaptersButton => 'Kısımlar';
-	@override String get versionQualityButton => 'Sürüm ve Kalite';
-	@override String get versionColumnHeader => 'Sürüm';
+	@override String get previousButton => 'Ã–nceki bÃ¶lÃ¼m';
+	@override String get nextButton => 'Sonraki bÃ¶lÃ¼m';
+	@override String get previousChapterButton => 'Ã–nceki kÄ±sÄ±m';
+	@override String get nextChapterButton => 'Sonraki kÄ±sÄ±m';
+	@override String get muteButton => 'Sesi KÄ±s';
+	@override String get unmuteButton => 'Sesi AÃ§';
+	@override String get settingsButton => 'Oynatma AyarlarÄ±';
+	@override String get tracksButton => 'Ses ve AltyazÄ±';
+	@override String get chaptersButton => 'KÄ±sÄ±mlar';
+	@override String get versionQualityButton => 'SÃ¼rÃ¼m ve Kalite';
+	@override String get versionColumnHeader => 'SÃ¼rÃ¼m';
 	@override String get qualityColumnHeader => 'Kalite';
 	@override String get qualityOriginal => 'Orijinal';
 	@override String qualityPresetLabel({required Object resolution, required Object bitrate}) => '${resolution}p ${bitrate} Mbps';
-	@override String get transcodeUnavailableFallback => 'Kod dönüştürme kullanılamıyor — orijinal kalitede oynatılıyor';
-	@override String get subtitleUnavailableFallback => 'Seçilen altyazı yüklenemedi — altyazısız devam ediliyor';
-	@override String get pipButton => 'Pencere İçinde Pencere modu';
-	@override String get aspectRatioButton => 'En boy oranı';
-	@override String get ambientLighting => 'Ortam aydınlatması';
-	@override String get fullscreenButton => 'Tam ekrana geç';
-	@override String get exitFullscreenButton => 'Tam ekrandan çık';
-	@override String get alwaysOnTopButton => 'Her zaman üstte';
-	@override String get rotationLockButton => 'Döndürme kilidi';
-	@override String get lockScreen => 'Ekranı kilitle';
+	@override String get transcodeUnavailableFallback => 'Kod dÃ¶nÃ¼ÅŸtÃ¼rme kullanÄ±lamÄ±yor â€” orijinal kalitede oynatÄ±lÄ±yor';
+	@override String get subtitleUnavailableFallback => 'SeÃ§ilen altyazÄ± yÃ¼klenemedi â€” altyazÄ±sÄ±z devam ediliyor';
+	@override String get pipButton => 'Pencere Ä°Ã§inde Pencere modu';
+	@override String get aspectRatioButton => 'En boy oranÄ±';
+	@override String get ambientLighting => 'Ortam aydÄ±nlatmasÄ±';
+	@override String get fullscreenButton => 'Tam ekrana geÃ§';
+	@override String get exitFullscreenButton => 'Tam ekrandan Ã§Ä±k';
+	@override String get alwaysOnTopButton => 'Her zaman Ã¼stte';
+	@override String get rotationLockButton => 'DÃ¶ndÃ¼rme kilidi';
+	@override String get lockScreen => 'EkranÄ± kilitle';
 	@override String get screenLockButton => 'Ekran kilidi';
-	@override String get timelineSlider => 'Video zaman çubuğu';
+	@override String get timelineSlider => 'Video zaman Ã§ubuÄŸu';
 	@override String get volumeSlider => 'Ses seviyesi';
-	@override String endsAt({required Object time}) => 'Bitiş saati: ${time}';
-	@override String get pipActive => 'Pencere İçinde Pencere modunda oynatılıyor';
-	@override String get pipFailed => 'Pencere içinde pencere modu başlatılamadı';
-	@override String get screenshotSaved => 'Ekran görüntüsü kaydedildi';
-	@override String get screenshotFailed => 'Ekran görüntüsü alınamadı';
-	@override String zoomPercent({required Object percent}) => 'Yakınlaştırma %${percent}';
+	@override String endsAt({required Object time}) => 'BitiÅŸ saati: ${time}';
+	@override String get pipActive => 'Pencere Ä°Ã§inde Pencere modunda oynatÄ±lÄ±yor';
+	@override String get pipFailed => 'Pencere iÃ§inde pencere modu baÅŸlatÄ±lamadÄ±';
+	@override String get screenshotSaved => 'Ekran gÃ¶rÃ¼ntÃ¼sÃ¼ kaydedildi';
+	@override String get screenshotFailed => 'Ekran gÃ¶rÃ¼ntÃ¼sÃ¼ alÄ±namadÄ±';
+	@override String zoomPercent({required Object percent}) => 'YakÄ±nlaÅŸtÄ±rma %${percent}';
 	@override String volumePercent({required Object percent}) => 'Ses %${percent}';
 	@override late final _Translations$videoControls$pipErrors$tr pipErrors = _Translations$videoControls$pipErrors$tr._(_root);
-	@override String get chapters => 'Kısımlar';
-	@override String get noChaptersAvailable => 'Kısım bulunmuyor';
+	@override String get chapters => 'KÄ±sÄ±mlar';
+	@override String get noChaptersAvailable => 'KÄ±sÄ±m bulunmuyor';
 	@override String get queue => 'Kuyruk';
-	@override String get noQueueItems => 'Kuyrukta öge yok';
-	@override String get noAudioDevicesAvailable => 'Kullanılabilir ses cihazı yok';
-	@override String get searchSubtitles => 'Altyazı Ara';
+	@override String get noQueueItems => 'Kuyrukta Ã¶ge yok';
+	@override String get noAudioDevicesAvailable => 'KullanÄ±labilir ses cihazÄ± yok';
+	@override String get searchSubtitles => 'AltyazÄ± Ara';
 	@override String get language => 'Dil';
-	@override String get noSubtitlesFound => 'Altyazı bulunamadı';
-	@override String get subtitleDownloaded => 'Altyazı indirildi';
-	@override String get subtitleDownloadedNotApplied => 'Altyazı indirildi ancak seçilemedi';
-	@override String get subtitleDownloadFailed => 'Altyazı indirilemedi';
-	@override String get subtitleDownloadTimedOut => 'Altyazı zamanında görünmedi. İndirme başarısız olmuş olabilir';
+	@override String get noSubtitlesFound => 'AltyazÄ± bulunamadÄ±';
+	@override String get subtitleDownloaded => 'AltyazÄ± indirildi';
+	@override String get subtitleDownloadedNotApplied => 'AltyazÄ± indirildi ancak seÃ§ilemedi';
+	@override String get subtitleDownloadFailed => 'AltyazÄ± indirilemedi';
+	@override String get subtitleDownloadTimedOut => 'AltyazÄ± zamanÄ±nda gÃ¶rÃ¼nmedi. Ä°ndirme baÅŸarÄ±sÄ±z olmuÅŸ olabilir';
 	@override String get searchLanguages => 'Dillerde ara...';
-	@override String get skipIntro => 'İntroyu atla';
-	@override String get skipCredits => 'Jeneriği atla';
-	@override String get nextEpisode => 'Sonraki bölüm';
-	@override String subtitleTrack({required Object n}) => 'Parça ${n}';
-	@override String subtitleFile({required Object name}) => 'Altyazı ${name}';
+	@override String get skipIntro => 'Ä°ntroyu atla';
+	@override String get skipCredits => 'JeneriÄŸi atla';
+	@override String get nextEpisode => 'Sonraki bÃ¶lÃ¼m';
+	@override String subtitleTrack({required Object n}) => 'ParÃ§a ${n}';
+	@override String subtitleFile({required Object name}) => 'AltyazÄ± ${name}';
 	@override String forcedTrack({required Object label}) => '${label} (Zorunlu)';
-	@override String get osdSubtitlesOff => 'Altyazı: Kapalı';
-	@override String osdSubtitles({required Object track}) => 'Altyazı: ${track}';
+	@override String get osdSubtitlesOff => 'AltyazÄ±: KapalÄ±';
+	@override String osdSubtitles({required Object track}) => 'AltyazÄ±: ${track}';
 	@override String osdAudio({required Object track}) => 'Ses: ${track}';
 }
 
@@ -1028,76 +1028,76 @@ class _Translations$messages$tr extends Translations$messages$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get markedAsWatched => 'İzlendi olarak işaretlendi';
-	@override String get markedAsUnwatched => 'İzlenmedi olarak işaretlendi';
-	@override String get markedAsWatchedOffline => 'İzlendi olarak işaretlendi (çevrimiçi olunca senkronize edilecek)';
-	@override String get markedAsUnwatchedOffline => 'İzlenmedi olarak işaretlendi (çevrimiçi olunca senkronize edilecek)';
-	@override String autoRemovedWatchedDownload({required Object title}) => 'Otomatik kaldırıldı: ${title}';
+	@override String get markedAsWatched => 'Ä°zlendi olarak iÅŸaretlendi';
+	@override String get markedAsUnwatched => 'Ä°zlenmedi olarak iÅŸaretlendi';
+	@override String get markedAsWatchedOffline => 'Ä°zlendi olarak iÅŸaretlendi (Ã§evrimiÃ§i olunca senkronize edilecek)';
+	@override String get markedAsUnwatchedOffline => 'Ä°zlenmedi olarak iÅŸaretlendi (Ã§evrimiÃ§i olunca senkronize edilecek)';
+	@override String autoRemovedWatchedDownload({required Object title}) => 'Otomatik kaldÄ±rÄ±ldÄ±: ${title}';
 	@override String autoRemovedWatchedDownloads({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n,
-		one: 'İzlenen ${n} indirme otomatik kaldırıldı',
-		other: 'İzlenen ${n} indirme otomatik kaldırıldı',
+		one: 'Ä°zlenen ${n} indirme otomatik kaldÄ±rÄ±ldÄ±',
+		other: 'Ä°zlenen ${n} indirme otomatik kaldÄ±rÄ±ldÄ±',
 	);
-	@override String get removedFromContinueWatching => 'İzlemeye Devam Et\'ten kaldırıldı';
+	@override String get removedFromContinueWatching => 'Ä°zlemeye Devam Et\'ten kaldÄ±rÄ±ldÄ±';
 	@override String errorLoading({required Object error}) => 'Hata: ${error}';
-	@override String get searchPartialResults => 'Bazı medya sunucularında arama yapılamadı. Kullanılabilir sonuçlar gösteriliyor.';
-	@override String get streamInterrupted => 'Akış kesintiye uğradı. Tekrar denemek için oynatın veya sarın.';
-	@override String get liveStreamInterrupted => 'Canlı akış kesintiye uğradı. Tekrar denemek için oynatın.';
-	@override String get fileInfoNotAvailable => 'Dosya bilgisi mevcut değil';
-	@override String get playbackAuthenticationRequired => 'Bu ögeyi oynatmak için medya sunucusuna tekrar giriş yapın.';
-	@override String get playbackServerUnavailable => 'Medya sunucusu kullanılabilir değil. Daha sonra tekrar deneyin.';
-	@override String get playbackDataInvalid => 'Sunucu geçersiz oynatma bilgisi döndürdü.';
+	@override String get searchPartialResults => 'BazÄ± medya sunucularÄ±nda arama yapÄ±lamadÄ±. KullanÄ±labilir sonuÃ§lar gÃ¶steriliyor.';
+	@override String get streamInterrupted => 'AkÄ±ÅŸ kesintiye uÄŸradÄ±. Tekrar denemek iÃ§in oynatÄ±n veya sarÄ±n.';
+	@override String get liveStreamInterrupted => 'CanlÄ± akÄ±ÅŸ kesintiye uÄŸradÄ±. Tekrar denemek iÃ§in oynatÄ±n.';
+	@override String get fileInfoNotAvailable => 'Dosya bilgisi mevcut deÄŸil';
+	@override String get playbackAuthenticationRequired => 'Bu Ã¶geyi oynatmak iÃ§in medya sunucusuna tekrar giriÅŸ yapÄ±n.';
+	@override String get playbackServerUnavailable => 'Medya sunucusu kullanÄ±labilir deÄŸil. Daha sonra tekrar deneyin.';
+	@override String get playbackDataInvalid => 'Sunucu geÃ§ersiz oynatma bilgisi dÃ¶ndÃ¼rdÃ¼.';
 	@override String get playbackCancelled => 'Oynatma iptal edildi.';
-	@override String get playbackFailed => 'Oynatma başlatılamadı.';
-	@override String playbackFailedDetail({required Object error}) => 'Oynatma başlatılamadı: ${error}';
-	@override String get audioOutputFailed => 'Ses çıkışı yanıt vermeyi durdurdu. TV\'nin veya alıcının ses bağlantısını kontrol edin; diğer uygulamalarda da ses yoksa cihazı yeniden başlatın.';
-	@override String get mediaUnavailable => 'Bu içerik artık mevcut değil.';
-	@override String errorLoadingFileInfo({required Object error}) => 'Dosya bilgisi yüklenirken hata: ${error}';
-	@override String get errorLoadingSeries => 'Dizi yüklenirken hata';
-	@override String get musicNotSupported => 'Müzik oynatma henüz desteklenmiyor';
-	@override String get noDescriptionAvailable => 'Açıklama mevcut değil';
+	@override String get playbackFailed => 'Oynatma baÅŸlatÄ±lamadÄ±.';
+	@override String playbackFailedDetail({required Object error}) => 'Oynatma baÅŸlatÄ±lamadÄ±: ${error}';
+	@override String get audioOutputFailed => 'Ses Ã§Ä±kÄ±ÅŸÄ± yanÄ±t vermeyi durdurdu. TV\'nin veya alÄ±cÄ±nÄ±n ses baÄŸlantÄ±sÄ±nÄ± kontrol edin; diÄŸer uygulamalarda da ses yoksa cihazÄ± yeniden baÅŸlatÄ±n.';
+	@override String get mediaUnavailable => 'Bu iÃ§erik artÄ±k mevcut deÄŸil.';
+	@override String errorLoadingFileInfo({required Object error}) => 'Dosya bilgisi yÃ¼klenirken hata: ${error}';
+	@override String get errorLoadingSeries => 'Dizi yÃ¼klenirken hata';
+	@override String get musicNotSupported => 'MÃ¼zik oynatma henÃ¼z desteklenmiyor';
+	@override String get noDescriptionAvailable => 'AÃ§Ä±klama mevcut deÄŸil';
 	@override String get noProfilesAvailable => 'Profil bulunmuyor';
-	@override String get contactAdminForProfiles => 'Profil eklemek için sunucu yöneticinizle iletişime geçin';
-	@override String get unableToDetermineLibrarySection => 'Bu öge için kitaplık bölümü belirlenemedi';
-	@override String get logsCleared => 'Günlükler temizlendi';
-	@override String get logsCopied => 'Günlükler panoya kopyalandı';
-	@override String get noLogsAvailable => 'Günlük yok';
-	@override String libraryScanning({required Object title}) => '"${title}" taranıyor...';
-	@override String libraryScanStarted({required Object title}) => '"${title}" için kitaplık taraması başladı';
-	@override String libraryScanFailed({required Object error}) => 'Kitaplık taranamadı: ${error}';
-	@override String metadataRefreshing({required Object title}) => '"${title}" için meta veriler yenileniyor...';
-	@override String metadataRefreshStarted({required Object title}) => '"${title}" için meta veri yenilemesi başladı';
+	@override String get contactAdminForProfiles => 'Profil eklemek iÃ§in sunucu yÃ¶neticinizle iletiÅŸime geÃ§in';
+	@override String get unableToDetermineLibrarySection => 'Bu Ã¶ge iÃ§in kitaplÄ±k bÃ¶lÃ¼mÃ¼ belirlenemedi';
+	@override String get logsCleared => 'GÃ¼nlÃ¼kler temizlendi';
+	@override String get logsCopied => 'GÃ¼nlÃ¼kler panoya kopyalandÄ±';
+	@override String get noLogsAvailable => 'GÃ¼nlÃ¼k yok';
+	@override String libraryScanning({required Object title}) => '"${title}" taranÄ±yor...';
+	@override String libraryScanStarted({required Object title}) => '"${title}" iÃ§in kitaplÄ±k taramasÄ± baÅŸladÄ±';
+	@override String libraryScanFailed({required Object error}) => 'KitaplÄ±k taranamadÄ±: ${error}';
+	@override String metadataRefreshing({required Object title}) => '"${title}" iÃ§in meta veriler yenileniyor...';
+	@override String metadataRefreshStarted({required Object title}) => '"${title}" iÃ§in meta veri yenilemesi baÅŸladÄ±';
 	@override String metadataRefreshFailed({required Object error}) => 'Meta veriler yenilenemedi: ${error}';
-	@override String get logoutConfirm => 'Çıkış yapmak istediğinizden emin misiniz?';
-	@override String get noSeasonsFound => 'Sezon bulunamadı';
-	@override String get seasonsLoadFailed => 'Sezonlar yüklenemedi';
-	@override String get noEpisodesFound => 'İlk sezonda bölüm bulunamadı';
-	@override String get noEpisodesFoundGeneral => 'Bölüm bulunamadı';
-	@override String get episodesLoadFailed => 'Bölümler yüklenemedi';
-	@override String get noResultsFound => 'Sonuç bulunamadı';
-	@override String sleepTimerSet({required Object label}) => 'Uyku zamanlayıcısı ${label} için ayarlandı';
-	@override String get noItemsAvailable => 'Öge bulunmuyor';
-	@override String get failedToCreatePlayQueueNoItems => 'Oynatma kuyruğu oluşturulamadı — öge yok';
-	@override String failedPlayback({required Object action, required Object error}) => '${action} başarısız oldu: ${error}';
-	@override String get switchingToCompatiblePlayer => 'Uyumlu oynatıcıya geçiliyor...';
-	@override String get serverLimitTitle => 'Oynatma başarısız oldu';
-	@override String get serverLimitBody => 'Sunucu hatası (HTTP 500). Muhtemelen bir bant genişliği/kod dönüştürme sınırı bu oturumu reddetti. Sunucu sahibinden bunu ayarlamasını isteyin.';
-	@override String get mediaUnreadableTitle => 'Dosya kullanılamıyor';
-	@override String get mediaUnreadableBody => 'Sunucu bu ögeyi buldu ancak dosyasını okuyamadı (HTTP 404). Dosya büyük olasılıkla taşındı, silindi veya depolama alanı çevrimdışı. Sunucu sahibinden dosyayı kontrol edip kitaplığı yeniden taramasını isteyin.';
-	@override String get serverBusyTitle => 'Akış kullanılamıyor';
-	@override String get serverBusyBody => 'Sunucu bu dosyayı yayınlamayı sürekli reddetti (HTTP 503). Sunucu yeniden başlatılıyor veya meşgul olabilir ya da dosyanın bulunduğu depolama birimi çevrim dışı olabilir. Kısa süre sonra tekrar deneyin — sorun devam ederse sunucu sahibinden sunucuyu ve dosyanın bulunduğu depolama birimini kontrol etmesini isteyin.';
+	@override String get logoutConfirm => 'Ã‡Ä±kÄ±ÅŸ yapmak istediÄŸinizden emin misiniz?';
+	@override String get noSeasonsFound => 'Sezon bulunamadÄ±';
+	@override String get seasonsLoadFailed => 'Sezonlar yÃ¼klenemedi';
+	@override String get noEpisodesFound => 'Ä°lk sezonda bÃ¶lÃ¼m bulunamadÄ±';
+	@override String get noEpisodesFoundGeneral => 'BÃ¶lÃ¼m bulunamadÄ±';
+	@override String get episodesLoadFailed => 'BÃ¶lÃ¼mler yÃ¼klenemedi';
+	@override String get noResultsFound => 'SonuÃ§ bulunamadÄ±';
+	@override String sleepTimerSet({required Object label}) => 'Uyku zamanlayÄ±cÄ±sÄ± ${label} iÃ§in ayarlandÄ±';
+	@override String get noItemsAvailable => 'Ã–ge bulunmuyor';
+	@override String get failedToCreatePlayQueueNoItems => 'Oynatma kuyruÄŸu oluÅŸturulamadÄ± â€” Ã¶ge yok';
+	@override String failedPlayback({required Object action, required Object error}) => '${action} baÅŸarÄ±sÄ±z oldu: ${error}';
+	@override String get switchingToCompatiblePlayer => 'Uyumlu oynatÄ±cÄ±ya geÃ§iliyor...';
+	@override String get serverLimitTitle => 'Oynatma baÅŸarÄ±sÄ±z oldu';
+	@override String get serverLimitBody => 'Sunucu hatasÄ± (HTTP 500). Muhtemelen bir bant geniÅŸliÄŸi/kod dÃ¶nÃ¼ÅŸtÃ¼rme sÄ±nÄ±rÄ± bu oturumu reddetti. Sunucu sahibinden bunu ayarlamasÄ±nÄ± isteyin.';
+	@override String get mediaUnreadableTitle => 'Dosya kullanÄ±lamÄ±yor';
+	@override String get mediaUnreadableBody => 'Sunucu bu Ã¶geyi buldu ancak dosyasÄ±nÄ± okuyamadÄ± (HTTP 404). Dosya bÃ¼yÃ¼k olasÄ±lÄ±kla taÅŸÄ±ndÄ±, silindi veya depolama alanÄ± Ã§evrimdÄ±ÅŸÄ±. Sunucu sahibinden dosyayÄ± kontrol edip kitaplÄ±ÄŸÄ± yeniden taramasÄ±nÄ± isteyin.';
+	@override String get serverBusyTitle => 'AkÄ±ÅŸ kullanÄ±lamÄ±yor';
+	@override String get serverBusyBody => 'Sunucu bu dosyayÄ± yayÄ±nlamayÄ± sÃ¼rekli reddetti (HTTP 503). Sunucu yeniden baÅŸlatÄ±lÄ±yor veya meÅŸgul olabilir ya da dosyanÄ±n bulunduÄŸu depolama birimi Ã§evrim dÄ±ÅŸÄ± olabilir. KÄ±sa sÃ¼re sonra tekrar deneyin â€” sorun devam ederse sunucu sahibinden sunucuyu ve dosyanÄ±n bulunduÄŸu depolama birimini kontrol etmesini isteyin.';
 	@override String get playbackNotAllowedTitle => 'Oynatmaya izin verilmiyor';
-	@override String get playbackNotAllowedBody => 'Sunucu bu ögeyi yayınlamayı reddetti (HTTP 403). Hesabınızın bunu oynatma izni olmayabilir veya sunucu oynatmaya yalnızca kendi yerel ağında izin veriyor olabilir.';
-	@override String get logsUploaded => 'Günlükler yüklendi';
-	@override String get logsUploadFailed => 'Günlükler yüklenemedi';
-	@override String get logId => 'Günlük Kimliği (ID)';
-	@override String get burnedSubtitlesUseMenu => 'Altyazılar bu akışın görüntüsüne gömülü. Bunları altyazı menüsünden değiştirin.';
-	@override String get noVideoUrl => 'Kullanılabilir video URL\'si yok';
-	@override String get playbackNoMediaSources => 'Sunucu oynatılabilir medya kaynağı döndürmedi';
-	@override String get playbackDataNotPrepared => 'Oynatma, veriler hazır olmadan başlatıldı';
-	@override String get streamSelectionUnavailable => 'Akış seçimi bu kaynak için kullanılamıyor';
-	@override String get streamSelectionFailed => 'Seçilen akışlar uygulanamadı';
-	@override String get trackSelectionNotRemembered => 'Bu parça seçimi yalnızca mevcut oynatma için geçerlidir.';
-	@override String get serverUnavailableForProfile => 'Etkin profil için kullanılabilir sunucu yok';
+	@override String get playbackNotAllowedBody => 'Sunucu bu Ã¶geyi yayÄ±nlamayÄ± reddetti (HTTP 403). HesabÄ±nÄ±zÄ±n bunu oynatma izni olmayabilir veya sunucu oynatmaya yalnÄ±zca kendi yerel aÄŸÄ±nda izin veriyor olabilir.';
+	@override String get logsUploaded => 'GÃ¼nlÃ¼kler yÃ¼klendi';
+	@override String get logsUploadFailed => 'GÃ¼nlÃ¼kler yÃ¼klenemedi';
+	@override String get logId => 'GÃ¼nlÃ¼k KimliÄŸi (ID)';
+	@override String get burnedSubtitlesUseMenu => 'AltyazÄ±lar bu akÄ±ÅŸÄ±n gÃ¶rÃ¼ntÃ¼sÃ¼ne gÃ¶mÃ¼lÃ¼. BunlarÄ± altyazÄ± menÃ¼sÃ¼nden deÄŸiÅŸtirin.';
+	@override String get noVideoUrl => 'KullanÄ±labilir video URL\'si yok';
+	@override String get playbackNoMediaSources => 'Sunucu oynatÄ±labilir medya kaynaÄŸÄ± dÃ¶ndÃ¼rmedi';
+	@override String get playbackDataNotPrepared => 'Oynatma, veriler hazÄ±r olmadan baÅŸlatÄ±ldÄ±';
+	@override String get streamSelectionUnavailable => 'AkÄ±ÅŸ seÃ§imi bu kaynak iÃ§in kullanÄ±lamÄ±yor';
+	@override String get streamSelectionFailed => 'SeÃ§ilen akÄ±ÅŸlar uygulanamadÄ±';
+	@override String get trackSelectionNotRemembered => 'Bu parÃ§a seÃ§imi yalnÄ±zca mevcut oynatma iÃ§in geÃ§erlidir.';
+	@override String get serverUnavailableForProfile => 'Etkin profil iÃ§in kullanÄ±labilir sunucu yok';
 }
 
 // Path: subtitlingStyling
@@ -1108,30 +1108,30 @@ class _Translations$subtitlingStyling$tr extends Translations$subtitlingStyling$
 
 	// Translations
 	@override String get text => 'Metin';
-	@override String get border => 'Kenarlık';
+	@override String get border => 'KenarlÄ±k';
 	@override String get background => 'Arka Plan';
-	@override String get fontSize => 'Yazı Boyutu';
+	@override String get fontSize => 'YazÄ± Boyutu';
 	@override String get textColor => 'Metin Rengi';
-	@override String get borderSize => 'Kenarlık Boyutu';
-	@override String get borderColor => 'Kenarlık Rengi';
-	@override String get backgroundOpacity => 'Arka Plan Saydamlığı';
+	@override String get borderSize => 'KenarlÄ±k Boyutu';
+	@override String get borderColor => 'KenarlÄ±k Rengi';
+	@override String get backgroundOpacity => 'Arka Plan SaydamlÄ±ÄŸÄ±';
 	@override String get backgroundColor => 'Arka Plan Rengi';
 	@override String get position => 'Konum';
-	@override String get assOverride => 'ASS Geçersiz Kılma';
-	@override String get overrideScale => 'Ölçekle';
+	@override String get assOverride => 'ASS GeÃ§ersiz KÄ±lma';
+	@override String get overrideScale => 'Ã–lÃ§ekle';
 	@override String get overrideForce => 'Zorla';
-	@override String get overrideStrip => 'Biçimlendirmeyi kaldır';
-	@override String get positionTop => 'Üst';
+	@override String get overrideStrip => 'BiÃ§imlendirmeyi kaldÄ±r';
+	@override String get positionTop => 'Ãœst';
 	@override String get positionBottom => 'Alt';
-	@override String get useMargins => 'Kenar boşluklarını kullan';
-	@override String get useMarginsDescription => 'Metin altyazılarına videonun dışındaki alanda izin ver. Biçimlendirilmiş altyazılar orijinal konumlarını koruyabilir.';
+	@override String get useMargins => 'Kenar boÅŸluklarÄ±nÄ± kullan';
+	@override String get useMarginsDescription => 'Metin altyazÄ±larÄ±na videonun dÄ±ÅŸÄ±ndaki alanda izin ver. BiÃ§imlendirilmiÅŸ altyazÄ±lar orijinal konumlarÄ±nÄ± koruyabilir.';
 	@override String get anchorToScreen => 'Ekrana sabitle';
-	@override String get anchorToScreenDescription => 'Metin altyazılarını geniş ekran videonun altındaki siyah çubuklarda göster';
-	@override String get bold => 'Kalın';
-	@override String get italic => 'İtalik';
-	@override String get renderResolution => 'İşleme Çözünürlüğü';
-	@override String get renderResolutionScreen => 'Ekran çözünürlüğü';
-	@override String get renderResolutionVideo => 'Video çözünürlüğü';
+	@override String get anchorToScreenDescription => 'Metin altyazÄ±larÄ±nÄ± geniÅŸ ekran videonun altÄ±ndaki siyah Ã§ubuklarda gÃ¶ster';
+	@override String get bold => 'KalÄ±n';
+	@override String get italic => 'Ä°talik';
+	@override String get renderResolution => 'Ä°ÅŸleme Ã‡Ã¶zÃ¼nÃ¼rlÃ¼ÄŸÃ¼';
+	@override String get renderResolutionScreen => 'Ekran Ã§Ã¶zÃ¼nÃ¼rlÃ¼ÄŸÃ¼';
+	@override String get renderResolutionVideo => 'Video Ã§Ã¶zÃ¼nÃ¼rlÃ¼ÄŸÃ¼';
 }
 
 // Path: mpvConfig
@@ -1142,23 +1142,23 @@ class _Translations$mpvConfig$tr extends Translations$mpvConfig$en {
 
 	// Translations
 	@override String get title => 'mpv.conf';
-	@override String get description => 'Gelişmiş video oynatıcı ayarları';
-	@override String get presets => 'Önayarlar';
-	@override String get noPresets => 'Kayıtlı önayar yok';
-	@override String get saveAsPreset => 'Önayar Olarak Kaydet...';
-	@override String get presetName => 'Önayar Adı';
-	@override String get presetNameHint => 'Bu önayar için bir isim girin';
-	@override String get loadPreset => 'Yükle';
+	@override String get description => 'GeliÅŸmiÅŸ video oynatÄ±cÄ± ayarlarÄ±';
+	@override String get presets => 'Ã–nayarlar';
+	@override String get noPresets => 'KayÄ±tlÄ± Ã¶nayar yok';
+	@override String get saveAsPreset => 'Ã–nayar Olarak Kaydet...';
+	@override String get presetName => 'Ã–nayar AdÄ±';
+	@override String get presetNameHint => 'Bu Ã¶nayar iÃ§in bir isim girin';
+	@override String get loadPreset => 'YÃ¼kle';
 	@override String get deletePreset => 'Sil';
-	@override String get presetSaved => 'Önayar kaydedildi';
-	@override String get presetLoaded => 'Önayar yüklendi';
-	@override String get presetDeleted => 'Önayar silindi';
-	@override String get confirmDeletePreset => 'Bu önayarı silmek istediğinizden emin misiniz?';
+	@override String get presetSaved => 'Ã–nayar kaydedildi';
+	@override String get presetLoaded => 'Ã–nayar yÃ¼klendi';
+	@override String get presetDeleted => 'Ã–nayar silindi';
+	@override String get confirmDeletePreset => 'Bu Ã¶nayarÄ± silmek istediÄŸinizden emin misiniz?';
 	@override String get configPlaceholder => 'gpu-api=vulkan\nhwdec=auto\n# yorum';
 	@override String get lineHint => 'option=value';
-	@override String get addLine => 'Satır Ekle';
-	@override String get removeLine => 'Satırı Kaldır';
-	@override String get embeddedVoHint => 'vo, gpu-context ve gpu-api Linux\'ta yok sayılır: gömülü video her zaman video düzleminde vo=libmpv üzerinden işlenir ve gpu-next (ArtCNN gibi compute shader\'ların ihtiyaç duyduğu) gömülü olarak çalışamaz.';
+	@override String get addLine => 'SatÄ±r Ekle';
+	@override String get removeLine => 'SatÄ±rÄ± KaldÄ±r';
+	@override String get embeddedVoHint => 'vo, gpu-context ve gpu-api Linux\'ta yok sayÄ±lÄ±r: gÃ¶mÃ¼lÃ¼ video her zaman video dÃ¼zleminde vo=libmpv Ã¼zerinden iÅŸlenir ve gpu-next (ArtCNN gibi compute shader\'larÄ±n ihtiyaÃ§ duyduÄŸu) gÃ¶mÃ¼lÃ¼ olarak Ã§alÄ±ÅŸamaz.';
 }
 
 // Path: dialog
@@ -1178,71 +1178,71 @@ class _Translations$profiles$tr extends Translations$profiles$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get addPlezyProfile => 'Plezy profili ekle';
-	@override String get switchingProfile => 'Profil değiştiriliyor…';
+	@override String get addPlezyProfile => 'Frenzy profili ekle';
+	@override String get switchingProfile => 'Profil deÄŸiÅŸtiriliyorâ€¦';
 	@override String get deleteThisProfileTitle => 'Bu profil silinsin mi?';
-	@override String deleteThisProfileMessage({required Object displayName}) => '${displayName} kişisi kaldırılacak. Bağlantılar etkilenmez.';
+	@override String deleteThisProfileMessage({required Object displayName}) => '${displayName} kiÅŸisi kaldÄ±rÄ±lacak. BaÄŸlantÄ±lar etkilenmez.';
 	@override String get active => 'Aktif';
-	@override String get manage => 'Yönet';
+	@override String get manage => 'YÃ¶net';
 	@override String get delete => 'Sil';
-	@override String get signOut => 'Çıkış Yap';
-	@override String get signOutPlexTitle => 'Plex\'ten çıkış yapılsın mı?';
-	@override String signOutPlexMessage({required Object displayName}) => '${displayName} ve tüm Plex Ev kullanıcıları kaldırılsın mı? İstediğiniz zaman tekrar giriş yapabilirsiniz.';
-	@override String get signOutPlexDeleteDownloads => 'İndirmeleri de sil';
-	@override String get signOutPlexDeleteDownloadsDescription => 'Aksi takdirde bu cihazda kalırlar ve bu hesaba tekrar giriş yaptığınızda geri gelirler.';
-	@override String get signedOutPlex => 'Plex\'ten çıkış yapıldı.';
-	@override String get signOutFailed => 'Çıkış yapılamadı.';
+	@override String get signOut => 'Ã‡Ä±kÄ±ÅŸ Yap';
+	@override String get signOutPlexTitle => 'Plex\'ten Ã§Ä±kÄ±ÅŸ yapÄ±lsÄ±n mÄ±?';
+	@override String signOutPlexMessage({required Object displayName}) => '${displayName} ve tÃ¼m Plex Ev kullanÄ±cÄ±larÄ± kaldÄ±rÄ±lsÄ±n mÄ±? Ä°stediÄŸiniz zaman tekrar giriÅŸ yapabilirsiniz.';
+	@override String get signOutPlexDeleteDownloads => 'Ä°ndirmeleri de sil';
+	@override String get signOutPlexDeleteDownloadsDescription => 'Aksi takdirde bu cihazda kalÄ±rlar ve bu hesaba tekrar giriÅŸ yaptÄ±ÄŸÄ±nÄ±zda geri gelirler.';
+	@override String get signedOutPlex => 'Plex\'ten Ã§Ä±kÄ±ÅŸ yapÄ±ldÄ±.';
+	@override String get signOutFailed => 'Ã‡Ä±kÄ±ÅŸ yapÄ±lamadÄ±.';
 	@override String get sectionTitle => 'Profiller';
-	@override String get summarySingle => 'Yönetilen kullanıcıları ve yerel kimlikleri karıştırmak için profiller ekleyin';
-	@override String summaryMultipleWithActive({required Object count, required Object activeName}) => '${count} profil · aktif: ${activeName}';
+	@override String get summarySingle => 'YÃ¶netilen kullanÄ±cÄ±larÄ± ve yerel kimlikleri karÄ±ÅŸtÄ±rmak iÃ§in profiller ekleyin';
+	@override String summaryMultipleWithActive({required Object count, required Object activeName}) => '${count} profil Â· aktif: ${activeName}';
 	@override String summaryMultiple({required Object count}) => '${count} profil';
-	@override String get removeConnectionTitle => 'Bağlantı kaldırılsın mı?';
-	@override String removeConnectionMessage({required Object displayName, required Object connectionLabel}) => '${displayName} kullanıcısının ${connectionLabel} erişimi kaldırılacak. Diğer profiller bunu tutar.';
+	@override String get removeConnectionTitle => 'BaÄŸlantÄ± kaldÄ±rÄ±lsÄ±n mÄ±?';
+	@override String removeConnectionMessage({required Object displayName, required Object connectionLabel}) => '${displayName} kullanÄ±cÄ±sÄ±nÄ±n ${connectionLabel} eriÅŸimi kaldÄ±rÄ±lacak. DiÄŸer profiller bunu tutar.';
 	@override String get deleteProfileTitle => 'Profil silinsin mi?';
-	@override String deleteProfileMessage({required Object displayName}) => '${displayName} ve bağlantıları kaldırılacak. Sunucular kullanılabilir kalır.';
-	@override String get profileNameLabel => 'Profil adı';
-	@override String get pinProtectionLabel => 'PIN koruması';
-	@override String get pinManagedByPlex => 'PIN, Plex tarafından yönetiliyor. plex.tv üzerinden düzenleyin.';
-	@override String get noPinSetEditOnPlex => 'PIN ayarlanmadı. Bir tane gerekli kılmak için plex.tv\'de ev kullanıcısını düzenleyin.';
+	@override String deleteProfileMessage({required Object displayName}) => '${displayName} ve baÄŸlantÄ±larÄ± kaldÄ±rÄ±lacak. Sunucular kullanÄ±labilir kalÄ±r.';
+	@override String get profileNameLabel => 'Profil adÄ±';
+	@override String get pinProtectionLabel => 'PIN korumasÄ±';
+	@override String get pinManagedByPlex => 'PIN, Plex tarafÄ±ndan yÃ¶netiliyor. plex.tv Ã¼zerinden dÃ¼zenleyin.';
+	@override String get noPinSetEditOnPlex => 'PIN ayarlanmadÄ±. Bir tane gerekli kÄ±lmak iÃ§in plex.tv\'de ev kullanÄ±cÄ±sÄ±nÄ± dÃ¼zenleyin.';
 	@override String get setPin => 'PIN Ayarla';
 	@override String get setPinTitle => 'PIN Ayarla';
 	@override String get confirmPinTitle => 'PIN\'i Onayla';
-	@override String get pinSet => 'PIN ayarlandı';
-	@override String get changePin => 'Değiştir';
-	@override String get removePin => 'Kaldır';
-	@override String get connectionsLabel => 'Bağlantılar';
+	@override String get pinSet => 'PIN ayarlandÄ±';
+	@override String get changePin => 'DeÄŸiÅŸtir';
+	@override String get removePin => 'KaldÄ±r';
+	@override String get connectionsLabel => 'BaÄŸlantÄ±lar';
 	@override String get add => 'Ekle';
 	@override String get deleteProfileButton => 'Profili sil';
-	@override String get noConnectionsHint => 'Bağlantı yok — bu profili kullanmak için bir tane ekleyin.';
-	@override String get noConnections => 'Bağlantı yok';
-	@override String get plexHomeAccount => 'Plex Ev hesabı';
-	@override String plexAccountChip({required Object account}) => 'Plex hesabı: ${account}';
-	@override String plexAccountUserChip({required Object account, required Object user}) => '${account} hesabı üzerinden ${user}';
-	@override String get connectionDefault => 'Varsayılan';
+	@override String get noConnectionsHint => 'BaÄŸlantÄ± yok â€” bu profili kullanmak iÃ§in bir tane ekleyin.';
+	@override String get noConnections => 'BaÄŸlantÄ± yok';
+	@override String get plexHomeAccount => 'Plex Ev hesabÄ±';
+	@override String plexAccountChip({required Object account}) => 'Plex hesabÄ±: ${account}';
+	@override String plexAccountUserChip({required Object account, required Object user}) => '${account} hesabÄ± Ã¼zerinden ${user}';
+	@override String get connectionDefault => 'VarsayÄ±lan';
 	@override String connectionAs({required Object displayName}) => '${displayName} olarak';
-	@override String get makeDefault => 'Varsayılan yap';
-	@override String get removeConnection => 'Kaldır';
-	@override String get profileRenamed => 'Profil yeniden adlandırıldı.';
+	@override String get makeDefault => 'VarsayÄ±lan yap';
+	@override String get removeConnection => 'KaldÄ±r';
+	@override String get profileRenamed => 'Profil yeniden adlandÄ±rÄ±ldÄ±.';
 	@override String borrowAddTo({required Object displayName}) => '${displayName} profiline ekle';
-	@override String get borrowExplain => 'Başka bir profilin bağlantısını ödünç alın. PIN korumalı profiller bir PIN gerektirir.';
-	@override String get borrowEmpty => 'Henüz ödünç alınacak bir şey yok.';
-	@override String get borrowEmptySubtitle => 'Önce başka bir profile Plex, Jellyfin veya Emby bağlayın.';
-	@override String get borrowLoadFailed => 'Mevcut bağlantılar yüklenemedi. Tekrar deneyin.';
+	@override String get borrowExplain => 'BaÅŸka bir profilin baÄŸlantÄ±sÄ±nÄ± Ã¶dÃ¼nÃ§ alÄ±n. PIN korumalÄ± profiller bir PIN gerektirir.';
+	@override String get borrowEmpty => 'HenÃ¼z Ã¶dÃ¼nÃ§ alÄ±nacak bir ÅŸey yok.';
+	@override String get borrowEmptySubtitle => 'Ã–nce baÅŸka bir profile Plex, Jellyfin veya Emby baÄŸlayÄ±n.';
+	@override String get borrowLoadFailed => 'Mevcut baÄŸlantÄ±lar yÃ¼klenemedi. Tekrar deneyin.';
 	@override String borrowFromProfile({required Object displayName}) => '${displayName} profilinden';
-	@override String get borrowConnectionBorrowed => 'Bağlantı ödünç alındı.';
-	@override String get borrowFailed => 'Bağlantı ödünç alınamadı.';
-	@override String get incorrectPin => 'Yanlış PIN.';
-	@override String get incorrectPinTryAgain => 'Yanlış PIN. Lütfen tekrar deneyin.';
-	@override String get sourceProfileMissingParentAccount => 'Kaynak profilin üst hesabı eksik.';
-	@override String get failedToLoadHomeUsers => 'Plex Ev kullanıcılarınız yüklenemedi. Bağlantınızı kontrol edip tekrar deneyin.';
-	@override String get failedToVerifyPin => 'PIN doğrulanamadı.';
+	@override String get borrowConnectionBorrowed => 'BaÄŸlantÄ± Ã¶dÃ¼nÃ§ alÄ±ndÄ±.';
+	@override String get borrowFailed => 'BaÄŸlantÄ± Ã¶dÃ¼nÃ§ alÄ±namadÄ±.';
+	@override String get incorrectPin => 'YanlÄ±ÅŸ PIN.';
+	@override String get incorrectPinTryAgain => 'YanlÄ±ÅŸ PIN. LÃ¼tfen tekrar deneyin.';
+	@override String get sourceProfileMissingParentAccount => 'Kaynak profilin Ã¼st hesabÄ± eksik.';
+	@override String get failedToLoadHomeUsers => 'Plex Ev kullanÄ±cÄ±larÄ±nÄ±z yÃ¼klenemedi. BaÄŸlantÄ±nÄ±zÄ± kontrol edip tekrar deneyin.';
+	@override String get failedToVerifyPin => 'PIN doÄŸrulanamadÄ±.';
 	@override String get newProfile => 'Yeni profil';
-	@override String get profileNameHint => 'ör. Misafirler, Çocuklar, Oturma Odası';
-	@override String get pinProtectionOptional => 'PIN koruması (isteğe bağlı)';
-	@override String get pinExplain => 'Profiller arasında geçiş yapmak için 4 haneli PIN gereklidir.';
+	@override String get profileNameHint => 'Ã¶r. Misafirler, Ã‡ocuklar, Oturma OdasÄ±';
+	@override String get pinProtectionOptional => 'PIN korumasÄ± (isteÄŸe baÄŸlÄ±)';
+	@override String get pinExplain => 'Profiller arasÄ±nda geÃ§iÅŸ yapmak iÃ§in 4 haneli PIN gereklidir.';
 	@override String get continueButton => 'Devam Et';
-	@override String get pinsDontMatch => 'PIN\'ler eşleşmiyor';
-	@override String get tokenIdentityMismatch => 'Plex profil belirtecinin beklenmeyen bir sunucuya ait olduğu belirlendi';
+	@override String get pinsDontMatch => 'PIN\'ler eÅŸleÅŸmiyor';
+	@override String get tokenIdentityMismatch => 'Plex profil belirtecinin beklenmeyen bir sunucuya ait olduÄŸu belirlendi';
 }
 
 // Path: connections
@@ -1252,17 +1252,17 @@ class _Translations$connections$tr extends Translations$connections$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get sectionTitle => 'Bağlantılar';
-	@override String get addConnection => 'Bağlantı ekle';
-	@override String get addConnectionSubtitleNoProfile => 'Plex ile giriş yapın veya bir Jellyfin ya da Emby sunucusu bağlayın';
-	@override String addConnectionSubtitleScoped({required Object displayName}) => '${displayName} profiline ekle: Plex, Jellyfin, Emby veya başka bir profil bağlantısı';
-	@override String sessionExpiredOne({required Object name}) => '${name} için oturum süresi doldu';
-	@override String sessionExpiredMany({required Object count}) => '${count} sunucu için oturum süresi doldu';
-	@override String accessDeniedOne({required Object name}) => '${name} bu hesabın erişimini reddetti';
-	@override String accessDeniedMany({required Object count}) => '${count} sunucu bu hesabın erişimini reddetti';
-	@override String get signInAgain => 'Tekrar giriş yap';
-	@override String editMediaBrowserTitle({required Object product}) => '${product} bağlantısını düzenle';
-	@override String editMediaBrowserIntro({required Object serverName}) => '${serverName} için URL ekleyin veya kaldırın. Plezy, erişilebilir olan en düşük gecikmeli URL\'yi kullanacak.';
+	@override String get sectionTitle => 'BaÄŸlantÄ±lar';
+	@override String get addConnection => 'BaÄŸlantÄ± ekle';
+	@override String get addConnectionSubtitleNoProfile => 'Plex ile giriÅŸ yapÄ±n veya bir Jellyfin ya da Emby sunucusu baÄŸlayÄ±n';
+	@override String addConnectionSubtitleScoped({required Object displayName}) => '${displayName} profiline ekle: Plex, Jellyfin, Emby veya baÅŸka bir profil baÄŸlantÄ±sÄ±';
+	@override String sessionExpiredOne({required Object name}) => '${name} iÃ§in oturum sÃ¼resi doldu';
+	@override String sessionExpiredMany({required Object count}) => '${count} sunucu iÃ§in oturum sÃ¼resi doldu';
+	@override String accessDeniedOne({required Object name}) => '${name} bu hesabÄ±n eriÅŸimini reddetti';
+	@override String accessDeniedMany({required Object count}) => '${count} sunucu bu hesabÄ±n eriÅŸimini reddetti';
+	@override String get signInAgain => 'Tekrar giriÅŸ yap';
+	@override String editMediaBrowserTitle({required Object product}) => '${product} baÄŸlantÄ±sÄ±nÄ± dÃ¼zenle';
+	@override String editMediaBrowserIntro({required Object serverName}) => '${serverName} iÃ§in URL ekleyin veya kaldÄ±rÄ±n. Frenzy, eriÅŸilebilir olan en dÃ¼ÅŸÃ¼k gecikmeli URL\'yi kullanacak.';
 }
 
 // Path: accountPreferences
@@ -1273,36 +1273,36 @@ class _Translations$accountPreferences$tr extends Translations$accountPreference
 
 	// Translations
 	@override String get sectionTitle => 'Hesap tercihleri';
-	@override String hubSubtitleSingle({required Object account}) => 'Ses, altyazı ve kitaplık seçenekleri ${account} hesabına kaydedildi';
-	@override String hubSubtitleMultiple({required Object count}) => 'Ses, altyazı ve kitaplık seçenekleri ${count} hesaba kaydedildi';
-	@override String get pickAccount => 'Her hesap kendi tercihlerini saklar. Düzenlemek için birini seçin.';
-	@override String get storedOnAccount => 'Bu seçenekler hesabın kendisine kaydedilir; böylece hesaba giriş yapan her uygulama bunları kullanır — diğer cihazlarınızdaki Plezy dahil.';
-	@override String get noAccounts => 'Yapılandırılacak hesap yok';
-	@override String get noAccountsHint => 'Plex\'e giriş yapın veya bir Jellyfin ya da Emby sunucusu bağlayın; o hesapta saklanan tercihler burada görünür.';
-	@override String get unavailable => 'Bu hesaba ulaşılamıyor';
-	@override String get loadFailed => 'Bu tercihler yüklenemedi';
+	@override String hubSubtitleSingle({required Object account}) => 'Ses, altyazÄ± ve kitaplÄ±k seÃ§enekleri ${account} hesabÄ±na kaydedildi';
+	@override String hubSubtitleMultiple({required Object count}) => 'Ses, altyazÄ± ve kitaplÄ±k seÃ§enekleri ${count} hesaba kaydedildi';
+	@override String get pickAccount => 'Her hesap kendi tercihlerini saklar. DÃ¼zenlemek iÃ§in birini seÃ§in.';
+	@override String get storedOnAccount => 'Bu seÃ§enekler hesabÄ±n kendisine kaydedilir; bÃ¶ylece hesaba giriÅŸ yapan her uygulama bunlarÄ± kullanÄ±r â€” diÄŸer cihazlarÄ±nÄ±zdaki Frenzy dahil.';
+	@override String get noAccounts => 'YapÄ±landÄ±rÄ±lacak hesap yok';
+	@override String get noAccountsHint => 'Plex\'e giriÅŸ yapÄ±n veya bir Jellyfin ya da Emby sunucusu baÄŸlayÄ±n; o hesapta saklanan tercihler burada gÃ¶rÃ¼nÃ¼r.';
+	@override String get unavailable => 'Bu hesaba ulaÅŸÄ±lamÄ±yor';
+	@override String get loadFailed => 'Bu tercihler yÃ¼klenemedi';
 	@override String get noPreference => 'Tercih yok';
-	@override String get notSet => 'Ayarlanmadı';
+	@override String get notSet => 'AyarlanmadÄ±';
 	@override late final _Translations$accountPreferences$groups$tr groups = _Translations$accountPreferences$groups$tr._(_root);
 	@override String get preferredAudioLanguage => 'Tercih Edilen Ses Dili';
-	@override String get autoSelectAudio => 'Sesi dile göre seç';
-	@override String get autoSelectAudioDescription => 'Kapalıyken dosyanın varsayılan olarak işaretlediği ses parçası kullanılır.';
-	@override String get preferredSubtitleLanguage => 'Tercih Edilen Altyazı Dili';
-	@override String get subtitleMode => 'Altyazıları aç';
+	@override String get autoSelectAudio => 'Sesi dile gÃ¶re seÃ§';
+	@override String get autoSelectAudioDescription => 'KapalÄ±yken dosyanÄ±n varsayÄ±lan olarak iÅŸaretlediÄŸi ses parÃ§asÄ± kullanÄ±lÄ±r.';
+	@override String get preferredSubtitleLanguage => 'Tercih Edilen AltyazÄ± Dili';
+	@override String get subtitleMode => 'AltyazÄ±larÄ± aÃ§';
 	@override late final _Translations$accountPreferences$subtitleModes$tr subtitleModes = _Translations$accountPreferences$subtitleModes$tr._(_root);
-	@override String get subtitleAccessibility => 'SDH altyazılar';
+	@override String get subtitleAccessibility => 'SDH altyazÄ±lar';
 	@override late final _Translations$accountPreferences$subtitleAccessibilityOptions$tr subtitleAccessibilityOptions = _Translations$accountPreferences$subtitleAccessibilityOptions$tr._(_root);
-	@override String get forcedSubtitles => 'Zorunlu altyazılar';
+	@override String get forcedSubtitles => 'Zorunlu altyazÄ±lar';
 	@override late final _Translations$accountPreferences$forcedSubtitleOptions$tr forcedSubtitleOptions = _Translations$accountPreferences$forcedSubtitleOptions$tr._(_root);
-	@override String get displayMissingEpisodes => 'Eksik bölümleri göster';
-	@override String get displayMissingEpisodesDescription => 'Sunucunun bildiği ancak dosyası olmayan bölümleri listele.';
-	@override String get hidePlayedInLatest => 'Son Eklenenler\'de izlenen ögeleri gizle';
-	@override String get hidePlayedInLatestDescription => 'Sunucunun Son Eklenenler satırlarında daha önce izlediğiniz ögeleri gösterme.';
-	@override String get displayCollectionsView => 'Koleksiyonlar görünümünü göster';
-	@override String get displayCollectionsViewDescription => 'Sunucunun Koleksiyonlar görünümünü kitaplıklarınızın yanında sunun.';
-	@override String get rewatchingInNextUp => 'Tekrar izlenen dizileri Sıradaki\'de tut';
-	@override String get rewatchingInNextUpDescription => 'Bir diziyi bitirip tekrar başlattığınızda, Sıradaki diziyi bırakmak yerine tekrar izlemeyi takip eder.';
-	@override String get watchedIndicator => 'İzlenme göstergeleri';
+	@override String get displayMissingEpisodes => 'Eksik bÃ¶lÃ¼mleri gÃ¶ster';
+	@override String get displayMissingEpisodesDescription => 'Sunucunun bildiÄŸi ancak dosyasÄ± olmayan bÃ¶lÃ¼mleri listele.';
+	@override String get hidePlayedInLatest => 'Son Eklenenler\'de izlenen Ã¶geleri gizle';
+	@override String get hidePlayedInLatestDescription => 'Sunucunun Son Eklenenler satÄ±rlarÄ±nda daha Ã¶nce izlediÄŸiniz Ã¶geleri gÃ¶sterme.';
+	@override String get displayCollectionsView => 'Koleksiyonlar gÃ¶rÃ¼nÃ¼mÃ¼nÃ¼ gÃ¶ster';
+	@override String get displayCollectionsViewDescription => 'Sunucunun Koleksiyonlar gÃ¶rÃ¼nÃ¼mÃ¼nÃ¼ kitaplÄ±klarÄ±nÄ±zÄ±n yanÄ±nda sunun.';
+	@override String get rewatchingInNextUp => 'Tekrar izlenen dizileri SÄ±radaki\'de tut';
+	@override String get rewatchingInNextUpDescription => 'Bir diziyi bitirip tekrar baÅŸlattÄ±ÄŸÄ±nÄ±zda, SÄ±radaki diziyi bÄ±rakmak yerine tekrar izlemeyi takip eder.';
+	@override String get watchedIndicator => 'Ä°zlenme gÃ¶stergeleri';
 	@override late final _Translations$accountPreferences$watchedIndicatorOptions$tr watchedIndicatorOptions = _Translations$accountPreferences$watchedIndicatorOptions$tr._(_root);
 	@override String get mediaReviewsVisibility => 'Puanlar ve yorumlar';
 	@override late final _Translations$accountPreferences$mediaReviewsOptions$tr mediaReviewsOptions = _Translations$accountPreferences$mediaReviewsOptions$tr._(_root);
@@ -1315,33 +1315,33 @@ class _Translations$discover$tr extends Translations$discover$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Keşfet';
-	@override String get noContentAvailable => 'İçerik bulunmuyor';
-	@override String get addMediaToLibraries => 'Kitaplıklarınıza biraz medya ekleyin';
-	@override String get continueWatching => 'İzlemeye Devam Et';
-	@override String continueWatchingIn({required Object library}) => '${library} içinde İzlemeye Devam Et';
-	@override String get nextUp => 'Sıradaki';
-	@override String nextUpIn({required Object library}) => '${library} içinde Sıradaki';
+	@override String get title => 'KeÅŸfet';
+	@override String get noContentAvailable => 'Ä°Ã§erik bulunmuyor';
+	@override String get addMediaToLibraries => 'KitaplÄ±klarÄ±nÄ±za biraz medya ekleyin';
+	@override String get continueWatching => 'Ä°zlemeye Devam Et';
+	@override String continueWatchingIn({required Object library}) => '${library} iÃ§inde Ä°zlemeye Devam Et';
+	@override String get nextUp => 'SÄ±radaki';
+	@override String nextUpIn({required Object library}) => '${library} iÃ§inde SÄ±radaki';
 	@override String get recentlyAdded => 'Son Eklenenler';
-	@override String recentlyAddedIn({required Object library}) => '${library} içinde Son Eklenenler';
-	@override String latestAlbumsIn({required Object library}) => '${library} içinde Son Albümler';
-	@override String recentlyPlayedIn({required Object library}) => '${library} içinde Son Oynatılanlar';
-	@override String mostPlayedIn({required Object library}) => '${library} içinde En Çok Oynatılanlar';
+	@override String recentlyAddedIn({required Object library}) => '${library} iÃ§inde Son Eklenenler';
+	@override String latestAlbumsIn({required Object library}) => '${library} iÃ§inde Son AlbÃ¼mler';
+	@override String recentlyPlayedIn({required Object library}) => '${library} iÃ§inde Son OynatÄ±lanlar';
+	@override String mostPlayedIn({required Object library}) => '${library} iÃ§inde En Ã‡ok OynatÄ±lanlar';
 	@override String playEpisode({required Object season, required Object episode}) => 'S${season}B${episode}';
-	@override String get overview => 'Genel Bakış';
+	@override String get overview => 'Genel BakÄ±ÅŸ';
 	@override String get cast => 'Oyuncular';
 	@override String get extras => 'Fragmanlar ve Ekstralar';
-	@override String get studio => 'Stüdyo';
+	@override String get studio => 'StÃ¼dyo';
 	@override String get rating => 'Derecelendirme';
-	@override String get director => 'Yönetmen';
-	@override String get directors => 'Yönetmenler';
+	@override String get director => 'YÃ¶netmen';
+	@override String get directors => 'YÃ¶netmenler';
 	@override String get movie => 'Film';
 	@override String get tvShow => 'TV Dizisi';
-	@override String minutesLeft({required Object minutes}) => '${minutes} dk kaldı';
+	@override String minutesLeft({required Object minutes}) => '${minutes} dk kaldÄ±';
 	@override String get moreLikeThis => 'Buna Benzerler';
 	@override String titleCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n,
-		one: '${n} başlık',
-		other: '${n} başlık',
+		one: '${n} baÅŸlÄ±k',
+		other: '${n} baÅŸlÄ±k',
 	);
 	@override late final _Translations$discover$person$tr person = _Translations$discover$person$tr._(_root);
 }
@@ -1353,25 +1353,25 @@ class _Translations$errors$tr extends Translations$errors$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String searchFailed({required Object error}) => 'Arama başarısız: ${error}';
-	@override String get searchUnavailable => 'Arama hiçbir medya sunucusuna ulaşamadı.';
-	@override String connectionTimeout({required Object context}) => '${context} yüklenirken bağlantı zaman aşımına uğradı';
-	@override String get connectionFailed => 'Medya sunucusuna bağlanılamıyor';
-	@override String unableToLoad({required Object context}) => '${context} yüklenemedi. Lütfen tekrar deneyin.';
-	@override String get noClientAvailable => 'Kullanılabilir istemci yok';
-	@override String get pleaseEnterToken => 'Lütfen bir belirteç (token) girin';
-	@override String get invalidToken => 'Geçersiz belirteç';
-	@override String failedToVerifyToken({required Object error}) => 'Belirteç doğrulanamadı: ${error}';
-	@override String failedToSwitchProfile({required Object displayName}) => '${displayName} profiline geçilemedi';
+	@override String searchFailed({required Object error}) => 'Arama baÅŸarÄ±sÄ±z: ${error}';
+	@override String get searchUnavailable => 'Arama hiÃ§bir medya sunucusuna ulaÅŸamadÄ±.';
+	@override String connectionTimeout({required Object context}) => '${context} yÃ¼klenirken baÄŸlantÄ± zaman aÅŸÄ±mÄ±na uÄŸradÄ±';
+	@override String get connectionFailed => 'Medya sunucusuna baÄŸlanÄ±lamÄ±yor';
+	@override String unableToLoad({required Object context}) => '${context} yÃ¼klenemedi. LÃ¼tfen tekrar deneyin.';
+	@override String get noClientAvailable => 'KullanÄ±labilir istemci yok';
+	@override String get pleaseEnterToken => 'LÃ¼tfen bir belirteÃ§ (token) girin';
+	@override String get invalidToken => 'GeÃ§ersiz belirteÃ§';
+	@override String failedToVerifyToken({required Object error}) => 'BelirteÃ§ doÄŸrulanamadÄ±: ${error}';
+	@override String failedToSwitchProfile({required Object displayName}) => '${displayName} profiline geÃ§ilemedi';
 	@override String failedToDeleteProfile({required Object displayName}) => '${displayName} profili silinemedi';
-	@override String get failedToRate => 'Puan güncellenemedi';
-	@override String get reasonTimedOut => 'bağlantı zaman aşımına uğradı';
-	@override String get reasonUnreachable => 'sunucuya ulaşılamadı';
-	@override String get reasonRefused => 'sunucu isteği reddetti';
-	@override String get reasonNotFound => 'öğe artık sunucuda değil';
+	@override String get failedToRate => 'Puan gÃ¼ncellenemedi';
+	@override String get reasonTimedOut => 'baÄŸlantÄ± zaman aÅŸÄ±mÄ±na uÄŸradÄ±';
+	@override String get reasonUnreachable => 'sunucuya ulaÅŸÄ±lamadÄ±';
+	@override String get reasonRefused => 'sunucu isteÄŸi reddetti';
+	@override String get reasonNotFound => 'Ã¶ÄŸe artÄ±k sunucuda deÄŸil';
 	@override String get reasonServerError => 'sunucu bir hata bildirdi';
 	@override String get reasonCancelled => 'istek iptal edildi';
-	@override String get reasonUnexpected => 'beklenmeyen bir hata oluştu';
+	@override String get reasonUnexpected => 'beklenmeyen bir hata oluÅŸtu';
 }
 
 // Path: libraries
@@ -1381,47 +1381,47 @@ class _Translations$libraries$tr extends Translations$libraries$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Kitaplıklar';
-	@override String get fallbackTitle => 'Kitaplık';
-	@override String get scanLibraryFiles => 'Kitaplık Dosyalarını Tarayınız';
-	@override String get scanLibrary => 'Kitaplığı Taramak';
+	@override String get title => 'KitaplÄ±klar';
+	@override String get fallbackTitle => 'KitaplÄ±k';
+	@override String get scanLibraryFiles => 'KitaplÄ±k DosyalarÄ±nÄ± TarayÄ±nÄ±z';
+	@override String get scanLibrary => 'KitaplÄ±ÄŸÄ± Taramak';
 	@override String get analyze => 'Analiz Et';
-	@override String get analyzeLibrary => 'Kitaplığı Analiz Et';
+	@override String get analyzeLibrary => 'KitaplÄ±ÄŸÄ± Analiz Et';
 	@override String get refreshMetadata => 'Meta Verileri Yenile';
-	@override String get emptyTrash => 'Çöpü Boşalt';
-	@override String emptyingTrash({required Object title}) => '"${title}" için çöp boşaltılıyor...';
-	@override String trashEmptied({required Object title}) => '"${title}" için çöp boşaltıldı';
-	@override String failedToEmptyTrash({required Object error}) => 'Çöp boşaltılamadı: ${error}';
+	@override String get emptyTrash => 'Ã‡Ã¶pÃ¼ BoÅŸalt';
+	@override String emptyingTrash({required Object title}) => '"${title}" iÃ§in Ã§Ã¶p boÅŸaltÄ±lÄ±yor...';
+	@override String trashEmptied({required Object title}) => '"${title}" iÃ§in Ã§Ã¶p boÅŸaltÄ±ldÄ±';
+	@override String failedToEmptyTrash({required Object error}) => 'Ã‡Ã¶p boÅŸaltÄ±lamadÄ±: ${error}';
 	@override String analyzing({required Object title}) => '"${title}" analiz ediliyor...';
-	@override String analysisStarted({required Object title}) => '"${title}" için analiz başladı';
-	@override String failedToAnalyze({required Object error}) => 'Kitaplık analiz edilemedi: ${error}';
-	@override String get noLibrariesFound => 'Kitaplık bulunamadı';
-	@override String get allLibrariesHidden => 'Tüm kitaplıklar gizli';
-	@override String hiddenLibrariesCount({required Object count}) => 'Gizli kitaplıklar (${count})';
-	@override String get thisLibraryIsEmpty => 'Bu kitaplık boş';
-	@override String get noItemsMatchFilters => 'Etkin filtrelerle eşleşen öge yok';
-	@override String get resetFilters => 'Filtreleri sıfırla';
-	@override String get all => 'Tümü';
-	@override String get clearAll => 'Tümünü Temizle';
-	@override String scanLibraryConfirm({required Object title}) => '"${title}" kitaplığını taramak istediğinizden emin misiniz?';
-	@override String analyzeLibraryConfirm({required Object title}) => '"${title}" kitaplığını analiz etmek istediğinizden emin misiniz?';
-	@override String refreshMetadataConfirm({required Object title}) => '"${title}" kitaplığı için meta verileri yenilemek istediğinizden emin misiniz?';
-	@override String emptyTrashConfirm({required Object title}) => '"${title}" için çöpü boşaltmak istediğinizden emin misiniz?';
-	@override String get manageLibraries => 'Kitaplıkları Yönet';
-	@override String get sort => 'Sırala';
-	@override String get sortBy => 'Sıralama Ölçütü';
+	@override String analysisStarted({required Object title}) => '"${title}" iÃ§in analiz baÅŸladÄ±';
+	@override String failedToAnalyze({required Object error}) => 'KitaplÄ±k analiz edilemedi: ${error}';
+	@override String get noLibrariesFound => 'KitaplÄ±k bulunamadÄ±';
+	@override String get allLibrariesHidden => 'TÃ¼m kitaplÄ±klar gizli';
+	@override String hiddenLibrariesCount({required Object count}) => 'Gizli kitaplÄ±klar (${count})';
+	@override String get thisLibraryIsEmpty => 'Bu kitaplÄ±k boÅŸ';
+	@override String get noItemsMatchFilters => 'Etkin filtrelerle eÅŸleÅŸen Ã¶ge yok';
+	@override String get resetFilters => 'Filtreleri sÄ±fÄ±rla';
+	@override String get all => 'TÃ¼mÃ¼';
+	@override String get clearAll => 'TÃ¼mÃ¼nÃ¼ Temizle';
+	@override String scanLibraryConfirm({required Object title}) => '"${title}" kitaplÄ±ÄŸÄ±nÄ± taramak istediÄŸinizden emin misiniz?';
+	@override String analyzeLibraryConfirm({required Object title}) => '"${title}" kitaplÄ±ÄŸÄ±nÄ± analiz etmek istediÄŸinizden emin misiniz?';
+	@override String refreshMetadataConfirm({required Object title}) => '"${title}" kitaplÄ±ÄŸÄ± iÃ§in meta verileri yenilemek istediÄŸinizden emin misiniz?';
+	@override String emptyTrashConfirm({required Object title}) => '"${title}" iÃ§in Ã§Ã¶pÃ¼ boÅŸaltmak istediÄŸinizden emin misiniz?';
+	@override String get manageLibraries => 'KitaplÄ±klarÄ± YÃ¶net';
+	@override String get sort => 'SÄ±rala';
+	@override String get sortBy => 'SÄ±ralama Ã–lÃ§Ã¼tÃ¼';
 	@override String get filters => 'Filtreler';
-	@override String get confirmActionMessage => 'Bu eylemi gerçekleştirmek istediğinizden emin misiniz?';
-	@override String get showLibrary => 'Kitaplığı göster';
-	@override String get hideLibrary => 'Kitaplığı gizle';
-	@override String get libraryOptions => 'Kitaplık seçenekleri';
-	@override String get content => 'kitaplık içeriği';
-	@override String get selectLibrary => 'Kitaplık seç';
+	@override String get confirmActionMessage => 'Bu eylemi gerÃ§ekleÅŸtirmek istediÄŸinizden emin misiniz?';
+	@override String get showLibrary => 'KitaplÄ±ÄŸÄ± gÃ¶ster';
+	@override String get hideLibrary => 'KitaplÄ±ÄŸÄ± gizle';
+	@override String get libraryOptions => 'KitaplÄ±k seÃ§enekleri';
+	@override String get content => 'kitaplÄ±k iÃ§eriÄŸi';
+	@override String get selectLibrary => 'KitaplÄ±k seÃ§';
 	@override String filtersWithCount({required Object count}) => 'Filtreler (${count})';
-	@override String get noRecommendations => 'Öneri bulunmuyor';
-	@override String get noCollections => 'Bu kitaplıkta koleksiyon yok';
-	@override String get noFoldersFound => 'Klasör bulunamadı';
-	@override String get folders => 'klasörler';
+	@override String get noRecommendations => 'Ã–neri bulunmuyor';
+	@override String get noCollections => 'Bu kitaplÄ±kta koleksiyon yok';
+	@override String get noFoldersFound => 'KlasÃ¶r bulunamadÄ±';
+	@override String get folders => 'klasÃ¶rler';
 	@override late final _Translations$libraries$tabs$tr tabs = _Translations$libraries$tabs$tr._(_root);
 	@override late final _Translations$libraries$groupings$tr groupings = _Translations$libraries$groupings$tr._(_root);
 	@override late final _Translations$libraries$filterCategories$tr filterCategories = _Translations$libraries$filterCategories$tr._(_root);
@@ -1436,11 +1436,11 @@ class _Translations$about$tr extends Translations$about$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Hakkında';
-	@override String get openSourceLicenses => 'Açık Kaynak Lisansları';
-	@override String versionLabel({required Object version}) => 'Sürüm ${version}';
-	@override String get appDescription => 'Flutter için şık bir Plex, Jellyfin ve Emby istemcisi';
-	@override String get viewLicensesDescription => 'Üçüncü taraf kütüphanelerin lisanslarını görüntüleyin';
+	@override String get title => 'HakkÄ±nda';
+	@override String get openSourceLicenses => 'AÃ§Ä±k Kaynak LisanslarÄ±';
+	@override String versionLabel({required Object version}) => 'SÃ¼rÃ¼m ${version}';
+	@override String get appDescription => 'Flutter iÃ§in ÅŸÄ±k bir Plex, Jellyfin ve Emby istemcisi';
+	@override String get viewLicensesDescription => 'ÃœÃ§Ã¼ncÃ¼ taraf kÃ¼tÃ¼phanelerin lisanslarÄ±nÄ± gÃ¶rÃ¼ntÃ¼leyin';
 }
 
 // Path: serverSelection
@@ -1450,9 +1450,9 @@ class _Translations$serverSelection$tr extends Translations$serverSelection$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String noServersFoundForAccount({required Object username, required Object email}) => '${username} (${email}) için sunucu bulunamadı';
-	@override String failedToLoadServers({required Object error}) => 'Sunucular yüklenemedi: ${error}';
-	@override String get noValidServers => 'Bu hesapta kullanılabilir sunucu bulunamadı';
+	@override String noServersFoundForAccount({required Object username, required Object email}) => '${username} (${email}) iÃ§in sunucu bulunamadÄ±';
+	@override String failedToLoadServers({required Object error}) => 'Sunucular yÃ¼klenemedi: ${error}';
+	@override String get noValidServers => 'Bu hesapta kullanÄ±labilir sunucu bulunamadÄ±';
 }
 
 // Path: hubDetail
@@ -1462,11 +1462,11 @@ class _Translations$hubDetail$tr extends Translations$hubDetail$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Başlık';
-	@override String get releaseYear => 'Yayın Yılı';
+	@override String get title => 'BaÅŸlÄ±k';
+	@override String get releaseYear => 'YayÄ±n YÄ±lÄ±';
 	@override String get dateAdded => 'Ekleme Tarihi';
 	@override String get rating => 'Puan';
-	@override String get noItemsFound => 'Öge bulunamadı';
+	@override String get noItemsFound => 'Ã–ge bulunamadÄ±';
 }
 
 // Path: logs
@@ -1476,9 +1476,9 @@ class _Translations$logs$tr extends Translations$logs$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get clearLogs => 'Günlükleri Temizle';
-	@override String get copyLogs => 'Günlükleri Kopyala';
-	@override String get uploadLogs => 'Günlükleri Yükle';
+	@override String get clearLogs => 'GÃ¼nlÃ¼kleri Temizle';
+	@override String get copyLogs => 'GÃ¼nlÃ¼kleri Kopyala';
+	@override String get uploadLogs => 'GÃ¼nlÃ¼kleri YÃ¼kle';
 }
 
 // Path: startup
@@ -1488,36 +1488,36 @@ class _Translations$startup$tr extends Translations$startup$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get failedTitle => 'Plezy başlatılamadı';
-	@override String get failedBody => 'Başlatma sırasında bir şeyler ters gitti. Aşağıdaki ayrıntılar neyin başarısız olduğunu gösteriyor.';
-	@override String get failedBodyRepairable => 'Plezy\'nin kayıtlı ayar dosyası hasarlı ve Plezy başlamadan önce yeniden oluşturulması gerekiyor. Tekrar denemek işe yaramaz — Depolama Alanını Onar\'ı seçin.';
-	@override String get phaseLabel => 'Adım';
-	@override String get showDetails => 'Ayrıntıları göster';
-	@override String get hideDetails => 'Ayrıntıları gizle';
-	@override String get copyDetails => 'Ayrıntıları kopyala';
-	@override String get detailsCopied => 'Ayrıntılar panoya kopyalandı';
-	@override String get uploadDetails => 'Ayrıntıları yükle';
-	@override String get repairStorage => 'Depolama Alanını Onar';
-	@override String get repairTitle => 'Kayıtlı veriler onarılsın mı?';
-	@override String get repairBodyCommon => 'Plezy\'nin ayar dosyası hasarlı ve okunamıyor. Onarım, her ayarı varsayılanına sıfırlar.';
-	@override String get repairBodyOneCredential => 'Kayıtlı bir giriş hasarlı ve okunamıyor. Onarım yalnızca onu kaldırır; diğer ayarlarınıza dokunulmaz.';
-	@override String get repairBodySignInsKept => 'Sunucularınız ve profilleriniz giriş yapılı kalmalı.';
-	@override String get repairBodySignInsLost => 'Kayıtlı girişlerinizi koruyan anahtar bu dosyadan kurtarılamıyor, bu yüzden her sunucuya ve profile yeniden giriş yapmanız gerekecek. Medya sunucunuzdaki hiçbir şey etkilenmez.';
-	@override String get repairBodySessionsUncertain => 'Takip hizmetleri (MAL, AniList, Simkl, Trakt) ve Seerr ayrı olarak saklanır; korunup korunmayacakları belirsizdir. Plezy tam olarak neyi koruduğunu size söyleyecek.';
+	@override String get failedTitle => 'Frenzy baÅŸlatÄ±lamadÄ±';
+	@override String get failedBody => 'BaÅŸlatma sÄ±rasÄ±nda bir ÅŸeyler ters gitti. AÅŸaÄŸÄ±daki ayrÄ±ntÄ±lar neyin baÅŸarÄ±sÄ±z olduÄŸunu gÃ¶steriyor.';
+	@override String get failedBodyRepairable => 'Frenzy\'nin kayÄ±tlÄ± ayar dosyasÄ± hasarlÄ± ve Plezy baÅŸlamadan Ã¶nce yeniden oluÅŸturulmasÄ± gerekiyor. Tekrar denemek iÅŸe yaramaz â€” Depolama AlanÄ±nÄ± Onar\'Ä± seÃ§in.';
+	@override String get phaseLabel => 'AdÄ±m';
+	@override String get showDetails => 'AyrÄ±ntÄ±larÄ± gÃ¶ster';
+	@override String get hideDetails => 'AyrÄ±ntÄ±larÄ± gizle';
+	@override String get copyDetails => 'AyrÄ±ntÄ±larÄ± kopyala';
+	@override String get detailsCopied => 'AyrÄ±ntÄ±lar panoya kopyalandÄ±';
+	@override String get uploadDetails => 'AyrÄ±ntÄ±larÄ± yÃ¼kle';
+	@override String get repairStorage => 'Depolama AlanÄ±nÄ± Onar';
+	@override String get repairTitle => 'KayÄ±tlÄ± veriler onarÄ±lsÄ±n mÄ±?';
+	@override String get repairBodyCommon => 'Frenzy\'nin ayar dosyasÄ± hasarlÄ± ve okunamÄ±yor. OnarÄ±m, her ayarÄ± varsayÄ±lanÄ±na sÄ±fÄ±rlar.';
+	@override String get repairBodyOneCredential => 'KayÄ±tlÄ± bir giriÅŸ hasarlÄ± ve okunamÄ±yor. OnarÄ±m yalnÄ±zca onu kaldÄ±rÄ±r; diÄŸer ayarlarÄ±nÄ±za dokunulmaz.';
+	@override String get repairBodySignInsKept => 'SunucularÄ±nÄ±z ve profilleriniz giriÅŸ yapÄ±lÄ± kalmalÄ±.';
+	@override String get repairBodySignInsLost => 'KayÄ±tlÄ± giriÅŸlerinizi koruyan anahtar bu dosyadan kurtarÄ±lamÄ±yor, bu yÃ¼zden her sunucuya ve profile yeniden giriÅŸ yapmanÄ±z gerekecek. Medya sunucunuzdaki hiÃ§bir ÅŸey etkilenmez.';
+	@override String get repairBodySessionsUncertain => 'Takip hizmetleri (MAL, AniList, Simkl, Trakt) ve Seerr ayrÄ± olarak saklanÄ±r; korunup korunmayacaklarÄ± belirsizdir. Frenzy tam olarak neyi koruduÄŸunu size sÃ¶yleyecek.';
 	@override String get repairConfirm => 'Onar';
-	@override String get repairSucceeded => 'Depolama alanı onarıldı';
-	@override String get repairNeedsRestart => 'Depolama alanı onarıldı — yeniden başlatma gerekli';
-	@override String get restartRequiredBody => 'Verileriniz onarıldı, ancak Plezy\'nin bunları kullanabilmesi için temiz bir başlangıç yapması gerekiyor. Plezy\'yi kapatıp yeniden açın.';
-	@override String get quitPlezy => 'Plezy\'den Çık';
-	@override String get repairFailed => 'Onarım başarısız oldu';
-	@override String get repairKeptSignIns => 'Sunucularınız ve profilleriniz hâlâ giriş yapılı.';
-	@override String get repairLostSignIns => 'Kayıtlı girişlerinizi koruyan anahtar kurtarılamadı. Her sunucuya ve profile yeniden giriş yapmanız gerekecek.';
-	@override String get repairLostSessions => 'En az bir takip hizmeti veya Seerr bağlantısı kayboldu ve yeniden bağlanması gerekiyor.';
-	@override String get backupTitle => 'Hasarlı dosyanın bir kopyası saklandı';
-	@override String get backupWarning => 'Giriş bilgilerinizi içerir. Yüklemeyin veya paylaşmayın.';
-	@override String get deleteBackup => 'Kopyayı Sil';
+	@override String get repairSucceeded => 'Depolama alanÄ± onarÄ±ldÄ±';
+	@override String get repairNeedsRestart => 'Depolama alanÄ± onarÄ±ldÄ± â€” yeniden baÅŸlatma gerekli';
+	@override String get restartRequiredBody => 'Verileriniz onarÄ±ldÄ±, ancak Frenzy\'nin bunlarÄ± kullanabilmesi iÃ§in temiz bir baÅŸlangÄ±Ã§ yapmasÄ± gerekiyor. Plezy\'yi kapatÄ±p yeniden aÃ§Ä±n.';
+	@override String get quitPlezy => 'Frenzy\'den Ã‡Ä±k';
+	@override String get repairFailed => 'OnarÄ±m baÅŸarÄ±sÄ±z oldu';
+	@override String get repairKeptSignIns => 'SunucularÄ±nÄ±z ve profilleriniz hÃ¢lÃ¢ giriÅŸ yapÄ±lÄ±.';
+	@override String get repairLostSignIns => 'KayÄ±tlÄ± giriÅŸlerinizi koruyan anahtar kurtarÄ±lamadÄ±. Her sunucuya ve profile yeniden giriÅŸ yapmanÄ±z gerekecek.';
+	@override String get repairLostSessions => 'En az bir takip hizmeti veya Seerr baÄŸlantÄ±sÄ± kayboldu ve yeniden baÄŸlanmasÄ± gerekiyor.';
+	@override String get backupTitle => 'HasarlÄ± dosyanÄ±n bir kopyasÄ± saklandÄ±';
+	@override String get backupWarning => 'GiriÅŸ bilgilerinizi iÃ§erir. YÃ¼klemeyin veya paylaÅŸmayÄ±n.';
+	@override String get deleteBackup => 'KopyayÄ± Sil';
 	@override String get backupDeleted => 'Kopya silindi.';
-	@override String get previousFailureTitle => 'Plezy geçen sefer başlatılamadı';
+	@override String get previousFailureTitle => 'Frenzy geÃ§en sefer baÅŸlatÄ±lamadÄ±';
 }
 
 // Path: licenses
@@ -1527,7 +1527,7 @@ class _Translations$licenses$tr extends Translations$licenses$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get relatedPackages => 'İlgili Paketler';
+	@override String get relatedPackages => 'Ä°lgili Paketler';
 	@override String get license => 'Lisans';
 	@override String licenseNumber({required Object number}) => 'Lisans ${number}';
 	@override String licensesCount({required Object count}) => '${count} lisans';
@@ -1540,10 +1540,10 @@ class _Translations$navigation$tr extends Translations$navigation$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get libraries => 'Kitaplıklar';
-	@override String get downloads => 'İndirmeler';
-	@override String get liveTv => 'Canlı TV';
-	@override String get explore => 'Keşfet';
+	@override String get libraries => 'KitaplÄ±klar';
+	@override String get downloads => 'Ä°ndirmeler';
+	@override String get liveTv => 'CanlÄ± TV';
+	@override String get explore => 'KeÅŸfet';
 }
 
 // Path: explore
@@ -1553,35 +1553,35 @@ class _Translations$explore$tr extends Translations$explore$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Keşfet';
-	@override String get selectSource => 'Kaynak seçin';
+	@override String get title => 'KeÅŸfet';
+	@override String get selectSource => 'Kaynak seÃ§in';
 	@override late final _Translations$explore$rows$tr rows = _Translations$explore$rows$tr._(_root);
 	@override late final _Translations$explore$status$tr status = _Translations$explore$status$tr._(_root);
 	@override String episodeCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n,
-		one: '${n} bölüm',
-		other: '${n} bölüm',
+		one: '${n} bÃ¶lÃ¼m',
+		other: '${n} bÃ¶lÃ¼m',
 	);
 	@override String get cast => 'Oyuncular';
 	@override String get characters => 'Karakterler';
-	@override String get addToWatchlist => 'İzleme Listesine Ekle';
-	@override String get removeFromWatchlist => 'İzleme Listesinden Kaldır';
-	@override String get addedToWatchlist => 'İzleme listesine eklendi';
-	@override String get removedFromWatchlist => 'İzleme listesinden kaldırıldı';
-	@override String get watchlistUpdateFailed => 'İzleme listesi güncellenemedi';
-	@override String get watchlistNoMatch => 'Bu öğe bir izleme listesiyle eşleştirilemedi';
-	@override String get notInLibrary => 'Kitaplığınızda yok';
-	@override String get inTheseLibraries => 'Bu kitaplıklarda var';
-	@override String get checkingLibrary => 'Kitaplığınız kontrol ediliyor...';
+	@override String get addToWatchlist => 'Ä°zleme Listesine Ekle';
+	@override String get removeFromWatchlist => 'Ä°zleme Listesinden KaldÄ±r';
+	@override String get addedToWatchlist => 'Ä°zleme listesine eklendi';
+	@override String get removedFromWatchlist => 'Ä°zleme listesinden kaldÄ±rÄ±ldÄ±';
+	@override String get watchlistUpdateFailed => 'Ä°zleme listesi gÃ¼ncellenemedi';
+	@override String get watchlistNoMatch => 'Bu Ã¶ÄŸe bir izleme listesiyle eÅŸleÅŸtirilemedi';
+	@override String get notInLibrary => 'KitaplÄ±ÄŸÄ±nÄ±zda yok';
+	@override String get inTheseLibraries => 'Bu kitaplÄ±klarda var';
+	@override String get checkingLibrary => 'KitaplÄ±ÄŸÄ±nÄ±z kontrol ediliyor...';
 	@override String libraryCheckFailed({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n,
 		one: '${n} sunucu kontrol edilemedi',
 		other: '${n} sunucu kontrol edilemedi',
 	);
-	@override String get emptyTitle => 'Henüz burada bir şey yok';
-	@override String emptyMessage({required Object source}) => '${source} kaynağındaki satırlar içerik bulunduğunda burada görünecektir.';
-	@override String searchHint({required Object source}) => '${source} üzerinde ara';
-	@override String searchEmpty({required Object query}) => '"${query}" için sonuç bulunamadı';
-	@override String searchPrompt({required Object source}) => '${source} üzerinde film ve dizileri arayın.';
-	@override String get searchFailed => 'Arama başarısız. Bağlantınızı kontrol edip tekrar deneyin.';
+	@override String get emptyTitle => 'HenÃ¼z burada bir ÅŸey yok';
+	@override String emptyMessage({required Object source}) => '${source} kaynaÄŸÄ±ndaki satÄ±rlar iÃ§erik bulunduÄŸunda burada gÃ¶rÃ¼necektir.';
+	@override String searchHint({required Object source}) => '${source} Ã¼zerinde ara';
+	@override String searchEmpty({required Object query}) => '"${query}" iÃ§in sonuÃ§ bulunamadÄ±';
+	@override String searchPrompt({required Object source}) => '${source} Ã¼zerinde film ve dizileri arayÄ±n.';
+	@override String get searchFailed => 'Arama baÅŸarÄ±sÄ±z. BaÄŸlantÄ±nÄ±zÄ± kontrol edip tekrar deneyin.';
 	@override late final _Translations$explore$badge$tr badge = _Translations$explore$badge$tr._(_root);
 	@override late final _Translations$explore$stats$tr stats = _Translations$explore$stats$tr._(_root);
 	@override late final _Translations$explore$season$tr season = _Translations$explore$season$tr._(_root);
@@ -1589,12 +1589,12 @@ class _Translations$explore$tr extends Translations$explore$en {
 	@override late final _Translations$explore$sourceMaterial$tr sourceMaterial = _Translations$explore$sourceMaterial$tr._(_root);
 	@override late final _Translations$explore$creditRole$tr creditRole = _Translations$explore$creditRole$tr._(_root);
 	@override late final _Translations$explore$relation$tr relation = _Translations$explore$relation$tr._(_root);
-	@override String broadcast({required Object day, required Object time}) => '${day} ${time} yayınlanır';
-	@override String broadcastWithZone({required Object day, required Object time, required Object timezone}) => '${day} ${time} ${timezone} yayınlanır';
+	@override String broadcast({required Object day, required Object time}) => '${day} ${time} yayÄ±nlanÄ±r';
+	@override String broadcastWithZone({required Object day, required Object time, required Object timezone}) => '${day} ${time} ${timezone} yayÄ±nlanÄ±r';
 	@override late final _Translations$explore$detail$tr detail = _Translations$explore$detail$tr._(_root);
 	@override String totalResults({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n,
-		one: '${n} sonuç',
-		other: '${n} sonuç',
+		one: '${n} sonuÃ§',
+		other: '${n} sonuÃ§',
 	);
 }
 
@@ -1605,91 +1605,91 @@ class _Translations$liveTv$tr extends Translations$liveTv$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Canlı TV';
+	@override String get title => 'CanlÄ± TV';
 	@override String get guide => 'Rehber';
-	@override String get noChannels => 'Kullanılabilir kanal yok';
-	@override String get noDvr => 'Hiçbir sunucuda DVR yapılandırılmadı';
-	@override String get serverUnavailable => 'Canlı TV sunucusu kullanılabilir değil.';
-	@override String get serverNotConnected => 'Canlı TV sunucusu bağlı değil.';
+	@override String get noChannels => 'KullanÄ±labilir kanal yok';
+	@override String get noDvr => 'HiÃ§bir sunucuda DVR yapÄ±landÄ±rÄ±lmadÄ±';
+	@override String get serverUnavailable => 'CanlÄ± TV sunucusu kullanÄ±labilir deÄŸil.';
+	@override String get serverNotConnected => 'CanlÄ± TV sunucusu baÄŸlÄ± deÄŸil.';
 	@override String get noPrograms => 'Program verisi bulunmuyor';
-	@override String get liveStreamFailed => 'Canlı akış başarısız oldu';
+	@override String get liveStreamFailed => 'CanlÄ± akÄ±ÅŸ baÅŸarÄ±sÄ±z oldu';
 	@override String get unknownProgram => 'Bilinmeyen Program';
 	@override String get unknownHub => 'Bilinmiyor';
 	@override String get unknownError => 'Bilinmeyen hata';
 	@override String channelNumber({required Object number}) => 'Kanal ${number}';
 	@override String get unknownChannel => 'Bilinmeyen kanal';
 	@override String get live => 'CANLI';
-	@override String get reloadGuide => 'Rehberi Yeniden Yükle';
+	@override String get reloadGuide => 'Rehberi Yeniden YÃ¼kle';
 	@override String get searchGuide => 'Rehberde Ara';
 	@override String get searchHint => 'Kanal ve program ara';
-	@override String searchNoResults({required Object query}) => '"${query}" için eşleşme bulunamadı';
+	@override String searchNoResults({required Object query}) => '"${query}" iÃ§in eÅŸleÅŸme bulunamadÄ±';
 	@override String get channelsSection => 'Kanallar';
 	@override String get programsSection => 'Programlar';
-	@override String get now => 'Şimdi';
-	@override String get today => 'Bugün';
-	@override String get tomorrow => 'Yarın';
-	@override String get midnight => 'Gece Yarısı';
+	@override String get now => 'Åžimdi';
+	@override String get today => 'BugÃ¼n';
+	@override String get tomorrow => 'YarÄ±n';
+	@override String get midnight => 'Gece YarÄ±sÄ±';
 	@override String get overnight => 'Gece Boyunca';
 	@override String get morning => 'Sabah';
-	@override String get daytime => 'Gündüz';
-	@override String get evening => 'Akşam';
-	@override String get lateNight => 'Gece Geç Saatler';
-	@override String get whatsOn => 'Şimdi Ne Var?';
-	@override String get watchChannel => 'Kanalı İzle';
+	@override String get daytime => 'GÃ¼ndÃ¼z';
+	@override String get evening => 'AkÅŸam';
+	@override String get lateNight => 'Gece GeÃ§ Saatler';
+	@override String get whatsOn => 'Åžimdi Ne Var?';
+	@override String get watchChannel => 'KanalÄ± Ä°zle';
 	@override String get favorites => 'Favoriler';
-	@override String get reorderFavorites => 'Favorileri Yeniden Sırala';
+	@override String get reorderFavorites => 'Favorileri Yeniden SÄ±rala';
 	@override String get noFavoriteChannels => 'Favori kanal yok';
-	@override String get noFavoriteChannelsHint => 'Tüm kanalları gösterin, ardından favorilerinize eklemek için bir kanalı basılı tutun.';
-	@override String get showAllChannels => 'Tüm kanalları göster';
-	@override String get favoritesLoadFailed => 'Favoriler yüklenemedi. Bağlantınızı kontrol edip tekrar deneyin.';
-	@override String get favoritesUpdateFailed => 'Favoriler güncellenemedi. Bağlantınızı kontrol edip tekrar deneyin.';
-	@override String get joinSession => 'Devam Eden Oturuma Katıl';
-	@override String watchFromStart({required Object minutes}) => 'Baştan izle (${minutes} dk önce)';
-	@override String get watchLive => 'Canlı İzle';
-	@override String get goToLive => 'Canlıya Git';
+	@override String get noFavoriteChannelsHint => 'TÃ¼m kanallarÄ± gÃ¶sterin, ardÄ±ndan favorilerinize eklemek iÃ§in bir kanalÄ± basÄ±lÄ± tutun.';
+	@override String get showAllChannels => 'TÃ¼m kanallarÄ± gÃ¶ster';
+	@override String get favoritesLoadFailed => 'Favoriler yÃ¼klenemedi. BaÄŸlantÄ±nÄ±zÄ± kontrol edip tekrar deneyin.';
+	@override String get favoritesUpdateFailed => 'Favoriler gÃ¼ncellenemedi. BaÄŸlantÄ±nÄ±zÄ± kontrol edip tekrar deneyin.';
+	@override String get joinSession => 'Devam Eden Oturuma KatÄ±l';
+	@override String watchFromStart({required Object minutes}) => 'BaÅŸtan izle (${minutes} dk Ã¶nce)';
+	@override String get watchLive => 'CanlÄ± Ä°zle';
+	@override String get goToLive => 'CanlÄ±ya Git';
 	@override String get record => 'Kaydet';
-	@override String get recordEpisode => 'Bölümü Kaydet';
+	@override String get recordEpisode => 'BÃ¶lÃ¼mÃ¼ Kaydet';
 	@override String get recordSeries => 'Diziyi Kaydet';
-	@override String get recordOptions => 'Kayıt Seçenekleri';
-	@override String get saveTo => 'Şuraya kaydet';
-	@override String get recordings => 'Kayıtlar';
+	@override String get recordOptions => 'KayÄ±t SeÃ§enekleri';
+	@override String get saveTo => 'Åžuraya kaydet';
+	@override String get recordings => 'KayÄ±tlar';
 	@override String get scheduledRecordings => 'Planlananlar';
-	@override String get recordingRules => 'Kayıt Kuralları';
-	@override String get noScheduledRecordings => 'Kaydedilecek planlanmış bir şey yok';
-	@override String get manageRecording => 'Kaydı yönet';
-	@override String get cancelRecording => 'Kaydı iptal et';
-	@override String get cancelRecordingTitle => 'Bu kayıt iptal edilsin mi?';
-	@override String cancelRecordingMessage({required Object title}) => '${title} artık kaydedilmeyecek.';
-	@override String get deleteRule => 'Kuralı sil';
-	@override String get deleteRuleTitle => 'Kayıt kuralı silinsin mi?';
-	@override String deleteRuleMessage({required Object title}) => '${title} dizisinin gelecek bölümleri kaydedilmeyecek.';
-	@override String get recordingScheduled => 'Kayıt planlandı';
-	@override String get alreadyScheduled => 'Bu program zaten planlanmış';
-	@override String get dvrAdminRequired => 'DVR ayarları bir yönetici hesabı gerektirir';
-	@override String get recordingFailed => 'Kayıt planlanamadı';
-	@override String get recordingTargetMissing => 'Kayıt kitaplığı belirlenemedi';
-	@override String get recordNotAvailable => 'Bu program için kayıt kullanılamıyor';
-	@override String get recordingCancelled => 'Kayıt iptal edildi';
-	@override String get recordingRuleDeleted => 'Kayıt kuralı silindi';
-	@override String get processRecordingRules => 'Kuralları yeniden değerlendir';
-	@override String get recordingInProgress => 'Şimdi kaydediliyor';
-	@override String recordingsCount({required Object count}) => '${count} planlandı';
-	@override String get editRule => 'Kuralı düzenle';
-	@override String get editRuleAction => 'Düzenle';
-	@override String get recordingRuleUpdated => 'Kayıt kuralı güncellendi';
+	@override String get recordingRules => 'KayÄ±t KurallarÄ±';
+	@override String get noScheduledRecordings => 'Kaydedilecek planlanmÄ±ÅŸ bir ÅŸey yok';
+	@override String get manageRecording => 'KaydÄ± yÃ¶net';
+	@override String get cancelRecording => 'KaydÄ± iptal et';
+	@override String get cancelRecordingTitle => 'Bu kayÄ±t iptal edilsin mi?';
+	@override String cancelRecordingMessage({required Object title}) => '${title} artÄ±k kaydedilmeyecek.';
+	@override String get deleteRule => 'KuralÄ± sil';
+	@override String get deleteRuleTitle => 'KayÄ±t kuralÄ± silinsin mi?';
+	@override String deleteRuleMessage({required Object title}) => '${title} dizisinin gelecek bÃ¶lÃ¼mleri kaydedilmeyecek.';
+	@override String get recordingScheduled => 'KayÄ±t planlandÄ±';
+	@override String get alreadyScheduled => 'Bu program zaten planlanmÄ±ÅŸ';
+	@override String get dvrAdminRequired => 'DVR ayarlarÄ± bir yÃ¶netici hesabÄ± gerektirir';
+	@override String get recordingFailed => 'KayÄ±t planlanamadÄ±';
+	@override String get recordingTargetMissing => 'KayÄ±t kitaplÄ±ÄŸÄ± belirlenemedi';
+	@override String get recordNotAvailable => 'Bu program iÃ§in kayÄ±t kullanÄ±lamÄ±yor';
+	@override String get recordingCancelled => 'KayÄ±t iptal edildi';
+	@override String get recordingRuleDeleted => 'KayÄ±t kuralÄ± silindi';
+	@override String get processRecordingRules => 'KurallarÄ± yeniden deÄŸerlendir';
+	@override String get recordingInProgress => 'Åžimdi kaydediliyor';
+	@override String recordingsCount({required Object count}) => '${count} planlandÄ±';
+	@override String get editRule => 'KuralÄ± dÃ¼zenle';
+	@override String get editRuleAction => 'DÃ¼zenle';
+	@override String get recordingRuleUpdated => 'KayÄ±t kuralÄ± gÃ¼ncellendi';
 	@override String get guideReloadRequested => 'Rehber yenilemesi istendi';
 	@override String get guideReloadFailed => 'Rehber yenilenemedi';
-	@override String get rulesProcessRequested => 'Kuralın yeniden değerlendirilmesi istendi';
-	@override String get rulesProcessFailed => 'Kayıt kuralları yeniden değerlendirilemedi';
-	@override String get recordShow => 'Programı kaydet';
+	@override String get rulesProcessRequested => 'KuralÄ±n yeniden deÄŸerlendirilmesi istendi';
+	@override String get rulesProcessFailed => 'KayÄ±t kurallarÄ± yeniden deÄŸerlendirilemedi';
+	@override String get recordShow => 'ProgramÄ± kaydet';
 	@override late final _Translations$liveTv$recordSettings$tr recordSettings = _Translations$liveTv$recordSettings$tr._(_root);
-	@override String startingInMinutes({required Object minutes}) => '${minutes} dk içinde başlıyor';
+	@override String startingInMinutes({required Object minutes}) => '${minutes} dk iÃ§inde baÅŸlÄ±yor';
 	@override String dayAtTime({required Object day, required Object time}) => '${day} saat ${time}';
-	@override String invalidPlaybackData({required Object product}) => '${product} geçersiz Canlı TV oynatma verileri döndürdü';
-	@override String get failedToStartChannel => 'Canlı kanal başlatılamadı';
-	@override String get failedToBuildStreamUrl => 'Akış URL\'si oluşturulamadı';
-	@override String playbackStartFailed({required Object reason}) => 'Kanal başlatılamadı: ${reason}';
-	@override String channelSwitchFailed({required Object reason}) => 'Kanal değiştirilemedi: ${reason}';
+	@override String invalidPlaybackData({required Object product}) => '${product} geÃ§ersiz CanlÄ± TV oynatma verileri dÃ¶ndÃ¼rdÃ¼';
+	@override String get failedToStartChannel => 'CanlÄ± kanal baÅŸlatÄ±lamadÄ±';
+	@override String get failedToBuildStreamUrl => 'AkÄ±ÅŸ URL\'si oluÅŸturulamadÄ±';
+	@override String playbackStartFailed({required Object reason}) => 'Kanal baÅŸlatÄ±lamadÄ±: ${reason}';
+	@override String channelSwitchFailed({required Object reason}) => 'Kanal deÄŸiÅŸtirilemedi: ${reason}';
 }
 
 // Path: collections
@@ -1701,23 +1701,23 @@ class _Translations$collections$tr extends Translations$collections$en {
 	// Translations
 	@override String get title => 'Koleksiyonlar';
 	@override String get collection => 'Koleksiyon';
-	@override String get empty => 'Koleksiyon boş';
+	@override String get empty => 'Koleksiyon boÅŸ';
 	@override String get deleteCollection => 'Koleksiyonu Sil';
-	@override String deleteConfirm({required Object title}) => '"${title}" silinsin mi? Bu işlem geri alınamaz.';
+	@override String deleteConfirm({required Object title}) => '"${title}" silinsin mi? Bu iÅŸlem geri alÄ±namaz.';
 	@override String get deleted => 'Koleksiyon silindi';
 	@override String get deleteFailed => 'Koleksiyon silinemedi';
 	@override String deleteFailedWithError({required Object error}) => 'Koleksiyon silinemedi: ${error}';
-	@override String get selectCollection => 'Koleksiyon Seç';
-	@override String get collectionName => 'Koleksiyon Adı';
-	@override String get enterCollectionName => 'Koleksiyon adını girin';
+	@override String get selectCollection => 'Koleksiyon SeÃ§';
+	@override String get collectionName => 'Koleksiyon AdÄ±';
+	@override String get enterCollectionName => 'Koleksiyon adÄ±nÄ± girin';
 	@override String get addedToCollection => 'Koleksiyona eklendi';
 	@override String get errorAddingToCollection => 'Koleksiyona eklenemedi';
-	@override String get created => 'Koleksiyon oluşturuldu';
-	@override String get removeFromCollection => 'Koleksiyondan kaldır';
-	@override String removeFromCollectionConfirm({required Object title}) => '"${title}" bu koleksiyondan kaldırılsın mı?';
-	@override String get removedFromCollection => 'Koleksiyondan kaldırıldı';
-	@override String get removeFromCollectionFailed => 'Koleksiyondan kaldırılamadı';
-	@override String removeFromCollectionError({required Object error}) => 'Koleksiyondan kaldırılırken hata: ${error}';
+	@override String get created => 'Koleksiyon oluÅŸturuldu';
+	@override String get removeFromCollection => 'Koleksiyondan kaldÄ±r';
+	@override String removeFromCollectionConfirm({required Object title}) => '"${title}" bu koleksiyondan kaldÄ±rÄ±lsÄ±n mÄ±?';
+	@override String get removedFromCollection => 'Koleksiyondan kaldÄ±rÄ±ldÄ±';
+	@override String get removeFromCollectionFailed => 'Koleksiyondan kaldÄ±rÄ±lamadÄ±';
+	@override String removeFromCollectionError({required Object error}) => 'Koleksiyondan kaldÄ±rÄ±lÄ±rken hata: ${error}';
 	@override String get searchCollections => 'Koleksiyonlarda ara...';
 }
 
@@ -1730,30 +1730,30 @@ class _Translations$playlists$tr extends Translations$playlists$en {
 	// Translations
 	@override String get title => 'Oynatma Listeleri';
 	@override String get playlist => 'Oynatma Listesi';
-	@override String get noPlaylists => 'Oynatma listesi bulunamadı';
-	@override String get create => 'Oynatma Listesi Oluştur';
-	@override String get playlistName => 'Oynatma Listesi Adı';
-	@override String get enterPlaylistName => 'Oynatma listesi adını girin';
+	@override String get noPlaylists => 'Oynatma listesi bulunamadÄ±';
+	@override String get create => 'Oynatma Listesi OluÅŸtur';
+	@override String get playlistName => 'Oynatma Listesi AdÄ±';
+	@override String get enterPlaylistName => 'Oynatma listesi adÄ±nÄ± girin';
 	@override String get delete => 'Oynatma Listesini Sil';
-	@override String get removeItem => 'Oynatma Listesinden Kaldır';
-	@override String get smartPlaylist => 'Akıllı Oynatma Listesi';
-	@override String itemCount({required Object count}) => '${count} öge';
-	@override String get oneItem => '1 öge';
-	@override String get emptyPlaylist => 'Bu oynatma listesi boş';
+	@override String get removeItem => 'Oynatma Listesinden KaldÄ±r';
+	@override String get smartPlaylist => 'AkÄ±llÄ± Oynatma Listesi';
+	@override String itemCount({required Object count}) => '${count} Ã¶ge';
+	@override String get oneItem => '1 Ã¶ge';
+	@override String get emptyPlaylist => 'Bu oynatma listesi boÅŸ';
 	@override String get deleteConfirm => 'Oynatma Listesi Silinsin mi?';
-	@override String deleteMessage({required Object name}) => '"${name}" listesini silmek istediğinizden emin misiniz?';
-	@override String get created => 'Oynatma listesi oluşturuldu';
+	@override String deleteMessage({required Object name}) => '"${name}" listesini silmek istediÄŸinizden emin misiniz?';
+	@override String get created => 'Oynatma listesi oluÅŸturuldu';
 	@override String get deleted => 'Oynatma listesi silindi';
 	@override String get itemAdded => 'Oynatma listesine eklendi';
-	@override String get itemRemoved => 'Oynatma listesinden kaldırıldı';
-	@override String get selectPlaylist => 'Oynatma Listesi Seç';
+	@override String get itemRemoved => 'Oynatma listesinden kaldÄ±rÄ±ldÄ±';
+	@override String get selectPlaylist => 'Oynatma Listesi SeÃ§';
 	@override String get searchPlaylists => 'Oynatma listelerinde ara...';
-	@override String get errorCreating => 'Oynatma listesi oluşturulamadı';
+	@override String get errorCreating => 'Oynatma listesi oluÅŸturulamadÄ±';
 	@override String get errorDeleting => 'Oynatma listesi silinemedi';
-	@override String get errorLoading => 'Oynatma listeleri yüklenemedi';
+	@override String get errorLoading => 'Oynatma listeleri yÃ¼klenemedi';
 	@override String get errorAdding => 'Oynatma listesine eklenemedi';
-	@override String get errorReordering => 'Oynatma listesi ögesi yeniden sıralanamadı';
-	@override String get errorRemoving => 'Oynatma listesinden kaldırılamadı';
+	@override String get errorReordering => 'Oynatma listesi Ã¶gesi yeniden sÄ±ralanamadÄ±';
+	@override String get errorRemoving => 'Oynatma listesinden kaldÄ±rÄ±lamadÄ±';
 }
 
 // Path: music
@@ -1763,35 +1763,35 @@ class _Translations$music$tr extends Translations$music$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get goToAlbum => 'Albüme git';
-	@override String get goToArtist => 'Sanatçıya git';
-	@override String get instantMix => 'Anında Karışım';
+	@override String get goToAlbum => 'AlbÃ¼me git';
+	@override String get goToArtist => 'SanatÃ§Ä±ya git';
+	@override String get instantMix => 'AnÄ±nda KarÄ±ÅŸÄ±m';
 	@override String get playNext => 'Sonrakini oynat';
-	@override String get addToQueue => 'Kuyruğa ekle';
+	@override String get addToQueue => 'KuyruÄŸa ekle';
 	@override String discNumber({required Object n}) => 'Disk ${n}';
 	@override String trackCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n,
-		one: '${n} parça',
-		other: '${n} parça',
+		one: '${n} parÃ§a',
+		other: '${n} parÃ§a',
 	);
-	@override String get nowPlaying => 'Şimdi Oynatılıyor';
-	@override String playingFrom({required Object title}) => '${title} kaynağından oynatılıyor';
+	@override String get nowPlaying => 'Åžimdi OynatÄ±lÄ±yor';
+	@override String playingFrom({required Object title}) => '${title} kaynaÄŸÄ±ndan oynatÄ±lÄ±yor';
 	@override String get queue => 'Kuyruk';
-	@override String get clearQueue => 'Kuyruğu temizle';
-	@override String get lyrics => 'Şarkı Sözleri';
-	@override String get noLyrics => 'Şarkı sözü bulunmuyor';
-	@override String get sleepTimer => 'Uyku zamanlayıcısı';
-	@override String get sleepTimerEndOfTrack => 'Parçanın sonu';
+	@override String get clearQueue => 'KuyruÄŸu temizle';
+	@override String get lyrics => 'ÅžarkÄ± SÃ¶zleri';
+	@override String get noLyrics => 'ÅžarkÄ± sÃ¶zÃ¼ bulunmuyor';
+	@override String get sleepTimer => 'Uyku zamanlayÄ±cÄ±sÄ±';
+	@override String get sleepTimerEndOfTrack => 'ParÃ§anÄ±n sonu';
 	@override String sleepTimerMinutes({required Object n}) => '${n} dakika';
-	@override String get stopPlayback => 'Oynatmayı durdur';
-	@override String get previousTrack => 'Önceki parça';
-	@override String get nextTrack => 'Sonraki parça';
+	@override String get stopPlayback => 'OynatmayÄ± durdur';
+	@override String get previousTrack => 'Ã–nceki parÃ§a';
+	@override String get nextTrack => 'Sonraki parÃ§a';
 	@override String get repeat => 'Tekrarla';
-	@override String get repeatAll => 'Tümünü tekrarla';
+	@override String get repeatAll => 'TÃ¼mÃ¼nÃ¼ tekrarla';
 	@override String get repeatOne => 'Tekini tekrarla';
-	@override String get instantMixNoServer => 'Anında miks için kullanılabilir sunucu yok';
-	@override String get instantMixFailed => 'Anında miks yüklenemedi';
-	@override String get instantMixEmpty => 'Anında miks hiç parça getirmedi';
-	@override String noAudioUrl({required Object track}) => '${track} için kullanılabilir ses URL\'si yok';
+	@override String get instantMixNoServer => 'AnÄ±nda miks iÃ§in kullanÄ±labilir sunucu yok';
+	@override String get instantMixFailed => 'AnÄ±nda miks yÃ¼klenemedi';
+	@override String get instantMixEmpty => 'AnÄ±nda miks hiÃ§ parÃ§a getirmedi';
+	@override String noAudioUrl({required Object track}) => '${track} iÃ§in kullanÄ±labilir ses URL\'si yok';
 	@override late final _Translations$music$discography$tr discography = _Translations$music$discography$tr._(_root);
 }
 
@@ -1802,115 +1802,115 @@ class _Translations$watchTogether$tr extends Translations$watchTogether$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Birlikte İzle';
-	@override String get description => 'Arkadaşlarınızla ve ailenizle eş zamanlı içerik izleyin';
-	@override String get createRoom => 'Oda Oluştur';
-	@override String get creatingRoom => 'Oda oluşturuluyor...';
-	@override String get joinRoom => 'Odaya Katıl';
-	@override String get joiningRoom => 'Odaya katılınıyor...';
-	@override String get connecting => 'Bağlanılıyor...';
-	@override String get relayPublic => 'Odalar herkese açık Open Watch Party aktarıcılarını kullanır.';
-	@override String relayCustom({required Object url}) => 'Odalar ${url} adresindeki aktarıcınızı kullanır.';
+	@override String get title => 'Birlikte Ä°zle';
+	@override String get description => 'ArkadaÅŸlarÄ±nÄ±zla ve ailenizle eÅŸ zamanlÄ± iÃ§erik izleyin';
+	@override String get createRoom => 'Oda OluÅŸtur';
+	@override String get creatingRoom => 'Oda oluÅŸturuluyor...';
+	@override String get joinRoom => 'Odaya KatÄ±l';
+	@override String get joiningRoom => 'Odaya katÄ±lÄ±nÄ±yor...';
+	@override String get connecting => 'BaÄŸlanÄ±lÄ±yor...';
+	@override String get relayPublic => 'Odalar herkese aÃ§Ä±k Open Watch Party aktarÄ±cÄ±larÄ±nÄ± kullanÄ±r.';
+	@override String relayCustom({required Object url}) => 'Odalar ${url} adresindeki aktarÄ±cÄ±nÄ±zÄ± kullanÄ±r.';
 	@override String get recentRooms => 'Son Odalar';
 	@override String get roomActions => 'Oda eylemleri';
-	@override String get renameRoom => 'Odayı Yeniden Adlandır';
-	@override String get removeRoom => 'Kaldır';
-	@override String get enterRoomCode => 'Kurucudan aldığınız 6 karakterlik kodu girin.';
+	@override String get renameRoom => 'OdayÄ± Yeniden AdlandÄ±r';
+	@override String get removeRoom => 'KaldÄ±r';
+	@override String get enterRoomCode => 'Kurucudan aldÄ±ÄŸÄ±nÄ±z 6 karakterlik kodu girin.';
 	@override String get roomCode => 'Oda Kodu';
-	@override String get paste => 'Yapıştır';
+	@override String get paste => 'YapÄ±ÅŸtÄ±r';
 	@override String get noCodeInClipboard => 'Panoda oda kodu yok';
 	@override String get copyCode => 'Kodu Kopyala';
-	@override String get codeCopied => 'Oda kodu kopyalandı';
-	@override String get shareInvite => 'Daveti Paylaş';
-	@override String get inviteCopied => 'Davet kopyalandı. Bir mesaja yapıştırın.';
-	@override String inviteMessage({required Object code}) => 'Plezy\'de Birlikte İzle odama katıl: Birlikte İzle\'yi aç, Odaya Katıl seçeneğini seç ve ${code} kodunu gir.';
-	@override String get openSessionControls => 'Birlikte İzle oturum kontrollerini aç';
-	@override String get reconnecting => 'Yeniden bağlanılıyor...';
-	@override String get reconnectingDescription => 'Bağlantı koptu. Odaya otomatik olarak yeniden katılacaksınız.';
-	@override String get connected => 'Bağlı';
-	@override String get disconnected => 'Bağlantı kesildi';
+	@override String get codeCopied => 'Oda kodu kopyalandÄ±';
+	@override String get shareInvite => 'Daveti PaylaÅŸ';
+	@override String get inviteCopied => 'Davet kopyalandÄ±. Bir mesaja yapÄ±ÅŸtÄ±rÄ±n.';
+	@override String inviteMessage({required Object code}) => 'Frenzy\'de Birlikte Ä°zle odama katÄ±l: Birlikte Ä°zle\'yi aÃ§, Odaya KatÄ±l seÃ§eneÄŸini seÃ§ ve ${code} kodunu gir.';
+	@override String get openSessionControls => 'Birlikte Ä°zle oturum kontrollerini aÃ§';
+	@override String get reconnecting => 'Yeniden baÄŸlanÄ±lÄ±yor...';
+	@override String get reconnectingDescription => 'BaÄŸlantÄ± koptu. Odaya otomatik olarak yeniden katÄ±lacaksÄ±nÄ±z.';
+	@override String get connected => 'BaÄŸlÄ±';
+	@override String get disconnected => 'BaÄŸlantÄ± kesildi';
 	@override String get youAreHost => 'Kurucu sizsiniz';
 	@override String hostedBy({required Object name}) => 'Kurucu: ${name}';
-	@override String get hostControlsPlayback => 'Oynatmayı kurucu kontrol eder';
-	@override String get anyoneCanControl => 'Oynatmayı herkes kontrol edebilir';
+	@override String get hostControlsPlayback => 'OynatmayÄ± kurucu kontrol eder';
+	@override String get anyoneCanControl => 'OynatmayÄ± herkes kontrol edebilir';
 	@override String get roomLocked => 'Oda kilitli';
-	@override String get nowPlaying => 'Şimdi Oynatılıyor';
-	@override String get nothingPlaying => 'Oynatılan bir şey yok';
-	@override String get nothingPlayingHost => 'Odayla paylaşmak için herhangi bir kitaplıktan bir şey oynatın.';
-	@override String get nothingPlayingGuest => 'Kurucu bir şey oynattığında burada açılır.';
-	@override String get notShareable => 'Bu videonun katalogda eşleşmesi yok; bu nedenle yalnızca aynı sunucuya erişimi olan kişiler oynatabilir.';
-	@override String get searching => 'Bu video kitaplıklarınızda aranıyor...';
-	@override String get yourCopy => 'Kopyanız';
-	@override String get sharingYourCopy => 'Kendi kopyanızı paylaşıyorsunuz';
-	@override String playingOtherLength({required Object difference}) => 'Kendi kopyanız oynatılıyor, ${difference}';
-	@override String get mismatchTitle => 'Kopyanızın Süresi Farklı';
-	@override String mismatchDescription({required Object difference}) => 'En yakın kopyanız odadaki videodan ${difference}. Başka bir kurgu veya sürüm olabilir.';
+	@override String get nowPlaying => 'Åžimdi OynatÄ±lÄ±yor';
+	@override String get nothingPlaying => 'OynatÄ±lan bir ÅŸey yok';
+	@override String get nothingPlayingHost => 'Odayla paylaÅŸmak iÃ§in herhangi bir kitaplÄ±ktan bir ÅŸey oynatÄ±n.';
+	@override String get nothingPlayingGuest => 'Kurucu bir ÅŸey oynattÄ±ÄŸÄ±nda burada aÃ§Ä±lÄ±r.';
+	@override String get notShareable => 'Bu videonun katalogda eÅŸleÅŸmesi yok; bu nedenle yalnÄ±zca aynÄ± sunucuya eriÅŸimi olan kiÅŸiler oynatabilir.';
+	@override String get searching => 'Bu video kitaplÄ±klarÄ±nÄ±zda aranÄ±yor...';
+	@override String get yourCopy => 'KopyanÄ±z';
+	@override String get sharingYourCopy => 'Kendi kopyanÄ±zÄ± paylaÅŸÄ±yorsunuz';
+	@override String playingOtherLength({required Object difference}) => 'Kendi kopyanÄ±z oynatÄ±lÄ±yor, ${difference}';
+	@override String get mismatchTitle => 'KopyanÄ±zÄ±n SÃ¼resi FarklÄ±';
+	@override String mismatchDescription({required Object difference}) => 'En yakÄ±n kopyanÄ±z odadaki videodan ${difference}. BaÅŸka bir kurgu veya sÃ¼rÃ¼m olabilir.';
 	@override String get playAnyway => 'Yine de Oynat';
-	@override String get chooseAnotherCopy => 'Başka Kopya Seç';
+	@override String get chooseAnotherCopy => 'BaÅŸka Kopya SeÃ§';
 	@override String get dontPlay => 'Oynatma';
 	@override String get unavailableTitle => 'Bu video sizde yok';
-	@override String get unavailableDescription => 'Plezy bunu kitaplıklarınızda bulamadı. Kendiniz bir kopya seçin veya tekrar arayın.';
-	@override String get chooseCopy => 'Kopya Seç';
+	@override String get unavailableDescription => 'Frenzy bunu kitaplÄ±klarÄ±nÄ±zda bulamadÄ±. Kendiniz bir kopya seÃ§in veya tekrar arayÄ±n.';
+	@override String get chooseCopy => 'Kopya SeÃ§';
 	@override String get searchAgain => 'Tekrar Ara';
-	@override String get noCandidates => 'Kitaplıklarınızda kopya bulunamadı.';
-	@override String get choiceFailed => 'Bu kopya oda için oynatılamadı';
+	@override String get noCandidates => 'KitaplÄ±klarÄ±nÄ±zda kopya bulunamadÄ±.';
+	@override String get choiceFailed => 'Bu kopya oda iÃ§in oynatÄ±lamadÄ±';
 	@override String lengthLonger({required Object duration}) => '${duration} daha uzun';
-	@override String lengthShorter({required Object duration}) => '${duration} daha kısa';
-	@override String get lengthSame => 'aynı süre';
-	@override String get lengthUnknown => 'süre bilinmiyor';
-	@override String get joinCurrentPlayback => 'Mevcut Oynatmaya Katıl';
-	@override String get joinCurrentPlaybackDescription => 'Kurucunun şu anda izlediği şeye doğrudan atlayın';
-	@override String get stopMedia => 'Videoyu Herkes İçin Durdur';
+	@override String lengthShorter({required Object duration}) => '${duration} daha kÄ±sa';
+	@override String get lengthSame => 'aynÄ± sÃ¼re';
+	@override String get lengthUnknown => 'sÃ¼re bilinmiyor';
+	@override String get joinCurrentPlayback => 'Mevcut Oynatmaya KatÄ±l';
+	@override String get joinCurrentPlaybackDescription => 'Kurucunun ÅŸu anda izlediÄŸi ÅŸeye doÄŸrudan atlayÄ±n';
+	@override String get stopMedia => 'Videoyu Herkes Ä°Ã§in Durdur';
 	@override String get syncOffset => 'Senkronizasyon Ofseti';
-	@override String get syncOffsetDescription => 'Videonuz odanın önünde veya gerisinde kalıyorsa kaydırın.';
-	@override String offsetHint({required Object difference}) => 'Kopyanız odadaki videodan ${difference}.';
+	@override String get syncOffsetDescription => 'Videonuz odanÄ±n Ã¶nÃ¼nde veya gerisinde kalÄ±yorsa kaydÄ±rÄ±n.';
+	@override String offsetHint({required Object difference}) => 'KopyanÄ±z odadaki videodan ${difference}.';
 	@override String applyDifference({required Object offset}) => '${offset} Uygula';
 	@override String get offsetMinusSecond => '-1 sn';
 	@override String get offsetMinusTenth => '-100 ms';
 	@override String get offsetPlusTenth => '+100 ms';
 	@override String get offsetPlusSecond => '+1 sn';
-	@override String get participants => 'Katılımcılar';
+	@override String get participants => 'KatÄ±lÄ±mcÄ±lar';
 	@override String participantCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n,
-		one: '${n} katılımcı',
-		other: '${n} katılımcı',
+		one: '${n} katÄ±lÄ±mcÄ±',
+		other: '${n} katÄ±lÄ±mcÄ±',
 	);
 	@override String get hostBadge => 'KURUCU';
 	@override String nameYou({required Object name}) => '${name} (Siz)';
-	@override String get playerIdle => 'Boşta';
-	@override String get playerLoading => 'Yükleniyor';
-	@override String get playerReady => 'Hazır';
-	@override String get playerBuffering => 'Arabelleğe alınıyor';
-	@override String get matchSearching => 'Aranıyor';
+	@override String get playerIdle => 'BoÅŸta';
+	@override String get playerLoading => 'YÃ¼kleniyor';
+	@override String get playerReady => 'HazÄ±r';
+	@override String get playerBuffering => 'ArabelleÄŸe alÄ±nÄ±yor';
+	@override String get matchSearching => 'AranÄ±yor';
 	@override String get matchMatched => 'Video mevcut';
-	@override String get matchMismatched => 'Farklı süre';
+	@override String get matchMismatched => 'FarklÄ± sÃ¼re';
 	@override String get matchUnavailable => 'Video yok';
 	@override String participantOffset({required Object offset}) => 'Ofset ${offset}';
 	@override String get makeHost => 'Kurucu Yap';
-	@override String get makeHostQuestion => 'Kuruculuk Aktarılsın mı?';
-	@override String makeHostConfirm({required Object name}) => '${name} oynatmayı kontrol edecek ve oturumu herkes için yönetecek.';
+	@override String get makeHostQuestion => 'Kuruculuk AktarÄ±lsÄ±n mÄ±?';
+	@override String makeHostConfirm({required Object name}) => '${name} oynatmayÄ± kontrol edecek ve oturumu herkes iÃ§in yÃ¶netecek.';
 	@override String get transfer => 'Aktar';
-	@override String get removeParticipant => 'Odadan Çıkar';
-	@override String removeParticipantQuestion({required Object name}) => '${name} çıkarılsın mı?';
-	@override String removeParticipantConfirm({required Object name}) => '${name} odadan çıkarılacak. Odayı kilitlemediğiniz sürece kodla tekrar katılabilir.';
-	@override String get remove => 'Çıkar';
-	@override String get roomSettings => 'Oda Ayarları';
-	@override String get letEveryoneControl => 'Herkesin Oynatmayı Kontrol Etmesine İzin Ver';
-	@override String get lockRoom => 'Odayı Kilitle';
-	@override String get lockRoomDescription => 'Yeni kimse katılamaz';
-	@override String get leaveRoom => 'Odadan Ayrıl';
-	@override String get leaveRoomQuestion => 'Odadan Ayrılıyor musunuz?';
-	@override String get leaveRoomConfirm => 'Oda koduyla tekrar katılabilirsiniz.';
-	@override String get leave => 'Ayrıl';
-	@override String get endRoom => 'Odayı Sonlandır';
-	@override String get endRoomQuestion => 'Oda Sonlandırılsın mı?';
-	@override String get endRoomConfirm => 'Bu işlem odayı herkes için sonlandırır.';
+	@override String get removeParticipant => 'Odadan Ã‡Ä±kar';
+	@override String removeParticipantQuestion({required Object name}) => '${name} Ã§Ä±karÄ±lsÄ±n mÄ±?';
+	@override String removeParticipantConfirm({required Object name}) => '${name} odadan Ã§Ä±karÄ±lacak. OdayÄ± kilitlemediÄŸiniz sÃ¼rece kodla tekrar katÄ±labilir.';
+	@override String get remove => 'Ã‡Ä±kar';
+	@override String get roomSettings => 'Oda AyarlarÄ±';
+	@override String get letEveryoneControl => 'Herkesin OynatmayÄ± Kontrol Etmesine Ä°zin Ver';
+	@override String get lockRoom => 'OdayÄ± Kilitle';
+	@override String get lockRoomDescription => 'Yeni kimse katÄ±lamaz';
+	@override String get leaveRoom => 'Odadan AyrÄ±l';
+	@override String get leaveRoomQuestion => 'Odadan AyrÄ±lÄ±yor musunuz?';
+	@override String get leaveRoomConfirm => 'Oda koduyla tekrar katÄ±labilirsiniz.';
+	@override String get leave => 'AyrÄ±l';
+	@override String get endRoom => 'OdayÄ± SonlandÄ±r';
+	@override String get endRoomQuestion => 'Oda SonlandÄ±rÄ±lsÄ±n mÄ±?';
+	@override String get endRoomConfirm => 'Bu iÅŸlem odayÄ± herkes iÃ§in sonlandÄ±rÄ±r.';
 	@override String get end => 'Bitir';
-	@override String get playBlockedTitle => 'Oynatma başlamadı';
-	@override String get playBlockedDescription => 'Odayla birlikte izlemeye başlamak için oynat düğmesine basın.';
+	@override String get playBlockedTitle => 'Oynatma baÅŸlamadÄ±';
+	@override String get playBlockedDescription => 'Odayla birlikte izlemeye baÅŸlamak iÃ§in oynat dÃ¼ÄŸmesine basÄ±n.';
 	@override late final _Translations$watchTogether$notices$tr notices = _Translations$watchTogether$notices$tr._(_root);
 	@override late final _Translations$watchTogether$ended$tr ended = _Translations$watchTogether$ended$tr._(_root);
 	@override late final _Translations$watchTogether$errors$tr errors = _Translations$watchTogether$errors$tr._(_root);
-	@override String untitledEpisode({required Object number}) => 'Bölüm ${number}';
+	@override String untitledEpisode({required Object number}) => 'BÃ¶lÃ¼m ${number}';
 }
 
 // Path: downloads
@@ -1920,107 +1920,107 @@ class _Translations$downloads$tr extends Translations$downloads$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'İndirmeler';
-	@override String get manage => 'Yönet';
+	@override String get title => 'Ä°ndirmeler';
+	@override String get manage => 'YÃ¶net';
 	@override String get tvShows => 'TV Dizileri';
 	@override String get movies => 'Filmler';
-	@override String get music => 'Müzik';
-	@override String tracksQueued({required Object count}) => 'İndirmek için ${count} parça kuyruğa alındı';
-	@override String get noDownloads => 'Henüz indirme yok';
-	@override String get noDownloadsDescription => 'İndirilen içerik çevrimdışı izlemek için burada görünecektir';
-	@override String get downloadNow => 'İndir';
-	@override String get deleteDownload => 'İndirmeyi sil';
-	@override String get retryDownload => 'İndirmeyi tekrar dene';
-	@override String get downloadQueued => 'İndirme kuyruğa alındı';
-	@override String get downloadResumed => 'İndirme devam ettirildi';
-	@override String get serverErrorBitrate => 'Sunucu hatası: dosya uzak bit hızı sınırını aşıyor olabilir';
-	@override String get storageFull => 'Kullanılabilir depolama alanını korumak için indirmeler durduruldu. Alan boşaltın veya başka bir indirme konumu seçin, ardından tekrar deneyin.';
-	@override String get storageUnavailable => 'Kullanılabilir depolama alanı kontrol edilemediği için indirmeler durduruldu. İndirme konumunu kontrol edip tekrar deneyin.';
-	@override String episodesQueued({required Object count}) => 'İndirmek için ${count} bölüm kuyruğa alındı';
-	@override String get downloadDeleted => 'İndirme silindi';
+	@override String get music => 'MÃ¼zik';
+	@override String tracksQueued({required Object count}) => 'Ä°ndirmek iÃ§in ${count} parÃ§a kuyruÄŸa alÄ±ndÄ±';
+	@override String get noDownloads => 'HenÃ¼z indirme yok';
+	@override String get noDownloadsDescription => 'Ä°ndirilen iÃ§erik Ã§evrimdÄ±ÅŸÄ± izlemek iÃ§in burada gÃ¶rÃ¼necektir';
+	@override String get downloadNow => 'Ä°ndir';
+	@override String get deleteDownload => 'Ä°ndirmeyi sil';
+	@override String get retryDownload => 'Ä°ndirmeyi tekrar dene';
+	@override String get downloadQueued => 'Ä°ndirme kuyruÄŸa alÄ±ndÄ±';
+	@override String get downloadResumed => 'Ä°ndirme devam ettirildi';
+	@override String get serverErrorBitrate => 'Sunucu hatasÄ±: dosya uzak bit hÄ±zÄ± sÄ±nÄ±rÄ±nÄ± aÅŸÄ±yor olabilir';
+	@override String get storageFull => 'KullanÄ±labilir depolama alanÄ±nÄ± korumak iÃ§in indirmeler durduruldu. Alan boÅŸaltÄ±n veya baÅŸka bir indirme konumu seÃ§in, ardÄ±ndan tekrar deneyin.';
+	@override String get storageUnavailable => 'KullanÄ±labilir depolama alanÄ± kontrol edilemediÄŸi iÃ§in indirmeler durduruldu. Ä°ndirme konumunu kontrol edip tekrar deneyin.';
+	@override String episodesQueued({required Object count}) => 'Ä°ndirmek iÃ§in ${count} bÃ¶lÃ¼m kuyruÄŸa alÄ±ndÄ±';
+	@override String get downloadDeleted => 'Ä°ndirme silindi';
 	@override String deleteConfirm({required Object title}) => '"${title}" bu cihazdan silinsin mi?';
-	@override String get deleteCollectionDownloads => 'İndirmeleri sil';
-	@override String deleteCollectionDownloadsConfirm({required Object title}) => '"${title}" içindeki tüm indirmeler bu cihazdan silinsin mi?';
-	@override String get collectionDownloadsDeleted => 'İndirmeler silindi';
-	@override String get cancelledDownloadTitle => 'İptal Edilen İndirme';
+	@override String get deleteCollectionDownloads => 'Ä°ndirmeleri sil';
+	@override String deleteCollectionDownloadsConfirm({required Object title}) => '"${title}" iÃ§indeki tÃ¼m indirmeler bu cihazdan silinsin mi?';
+	@override String get collectionDownloadsDeleted => 'Ä°ndirmeler silindi';
+	@override String get cancelledDownloadTitle => 'Ä°ptal Edilen Ä°ndirme';
 	@override String get cancelledDownloadMessage => 'Bu indirme iptal edildi. Ne yapmak istersiniz?';
-	@override String get allEpisodesAlreadyDownloaded => 'Tüm bölümler zaten indirildi';
-	@override String get resumeDownload => 'İndirmeyi devam ettir';
-	@override String get cancelledDownload => 'İptal edilen indirme';
-	@override String syncingFile({required Object file, required Object status}) => '${file} (${status} eşitleniyor)';
-	@override String downloadedFileClickToComplete({required Object file}) => 'İndirildi ${file} - Tamamlamak için tıklayın';
-	@override String get partialDownloadClickToComplete => 'Kısmen indirildi - Tamamlamak için tıklayın';
+	@override String get allEpisodesAlreadyDownloaded => 'TÃ¼m bÃ¶lÃ¼mler zaten indirildi';
+	@override String get resumeDownload => 'Ä°ndirmeyi devam ettir';
+	@override String get cancelledDownload => 'Ä°ptal edilen indirme';
+	@override String syncingFile({required Object file, required Object status}) => '${file} (${status} eÅŸitleniyor)';
+	@override String downloadedFileClickToComplete({required Object file}) => 'Ä°ndirildi ${file} - Tamamlamak iÃ§in tÄ±klayÄ±n';
+	@override String get partialDownloadClickToComplete => 'KÄ±smen indirildi - Tamamlamak iÃ§in tÄ±klayÄ±n';
 	@override String get deleting => 'Siliniyor...';
 	@override String deletingWithProgress({required Object title, required Object current, required Object total}) => '${title} siliniyor... (${current} / ${total})';
 	@override String get queuedTooltip => 'Kuyrukta';
-	@override String queuedFilesTooltip({required Object files}) => 'Kuyruğa alınan dosyalar: ${files}';
-	@override String get downloadingTooltip => 'İndiriliyor...';
-	@override String downloadingFilesTooltip({required Object files}) => 'İndirilen dosyalar: ${files}';
-	@override String get noDownloadsTree => 'İndirme yok';
-	@override String get pauseAll => 'Tümünü duraklat';
-	@override String get resumeAll => 'Tümünü devam ettir';
-	@override String get retryAll => 'Tümünü tekrar dene';
-	@override String get retryFailed => 'Başarısız indirmeleri tekrar dene';
-	@override String get deleteAll => 'Tümünü sil';
-	@override String get selectVersion => 'Sürüm Seç';
-	@override String get allEpisodes => 'Tüm bölümler';
-	@override String get unwatchedOnly => 'Yalnızca izlenmeyenler';
+	@override String queuedFilesTooltip({required Object files}) => 'KuyruÄŸa alÄ±nan dosyalar: ${files}';
+	@override String get downloadingTooltip => 'Ä°ndiriliyor...';
+	@override String downloadingFilesTooltip({required Object files}) => 'Ä°ndirilen dosyalar: ${files}';
+	@override String get noDownloadsTree => 'Ä°ndirme yok';
+	@override String get pauseAll => 'TÃ¼mÃ¼nÃ¼ duraklat';
+	@override String get resumeAll => 'TÃ¼mÃ¼nÃ¼ devam ettir';
+	@override String get retryAll => 'TÃ¼mÃ¼nÃ¼ tekrar dene';
+	@override String get retryFailed => 'BaÅŸarÄ±sÄ±z indirmeleri tekrar dene';
+	@override String get deleteAll => 'TÃ¼mÃ¼nÃ¼ sil';
+	@override String get selectVersion => 'SÃ¼rÃ¼m SeÃ§';
+	@override String get allEpisodes => 'TÃ¼m bÃ¶lÃ¼mler';
+	@override String get unwatchedOnly => 'YalnÄ±zca izlenmeyenler';
 	@override String nextNUnwatched({required Object count}) => 'Sonraki ${count} izlenmeyen';
-	@override String get customAmount => 'Özel miktar...';
-	@override String get includeSpecials => 'Özel Bölümleri Dahil Et';
-	@override String get howManyEpisodes => 'Kaç bölüm?';
-	@override String get invalidEpisodeCount => 'Geçerli bir bölüm sayısı girin.';
-	@override String get keepSynced => 'Eşitlenmiş tut';
+	@override String get customAmount => 'Ã–zel miktar...';
+	@override String get includeSpecials => 'Ã–zel BÃ¶lÃ¼mleri Dahil Et';
+	@override String get howManyEpisodes => 'KaÃ§ bÃ¶lÃ¼m?';
+	@override String get invalidEpisodeCount => 'GeÃ§erli bir bÃ¶lÃ¼m sayÄ±sÄ± girin.';
+	@override String get keepSynced => 'EÅŸitlenmiÅŸ tut';
 	@override String get downloadOnce => 'Bir kez indir';
-	@override String keepNUnwatched({required Object count}) => '${count} izlenmeyen bölümü tut';
-	@override String get editSyncRule => 'Eşitleme kuralını düzenle';
-	@override String get removeSyncRule => 'Eşitleme kuralını kaldır';
-	@override String removeSyncRuleConfirm({required Object title}) => '"${title}" eşitlemesi durdurulsun mu? İndirilen bölümler saklanacaktır.';
-	@override String removeListSyncRuleConfirm({required Object title}) => '"${title}" eşitlemesi durdurulsun mu?';
-	@override String get deleteSyncRuleDownloads => 'İlişkili indirmeleri de sil';
-	@override String get deleteSyncRuleDownloadsDescription => 'Başka bir eşitleme kuralı veya profil tarafından kullanılan indirmeler saklanır.';
-	@override String syncRuleCreated({required Object count}) => 'Eşitleme kuralı oluşturuldu — ${count} izlenmeyen bölüm saklanıyor';
-	@override String get syncRuleUpdated => 'Eşitleme kuralı güncellendi';
-	@override String get syncRuleRemoved => 'Eşitleme kuralı kaldırıldı';
-	@override String get syncRuleAndDownloadsRemoved => 'Eşitleme kuralı ve ilişkili indirmeler kaldırıldı';
-	@override String get syncRuleCleanupBusy => 'Eşitleme kuralları şu anda güncelleniyor. Birazdan tekrar deneyin.';
-	@override String get syncRuleCleanupUnavailable => 'İlişkili indirmeler güvenli biçimde belirlenemedi. Sunucuya yeniden bağlanıp tekrar deneyin veya kuralı indirmeleri silmeden kaldırın.';
-	@override String syncedNewEpisodes({required Object title, required Object count}) => '${title} için ${count} yeni bölüm eşitlendi';
-	@override String get activeSyncRules => 'Eşitleme kuralları';
-	@override String get noSyncRules => 'Eşitleme kuralı yok';
-	@override String get manageSyncRule => 'Eşitlemeyi yönet';
-	@override String get editEpisodeCount => 'Bölüm sayısı';
-	@override String get editSyncFilter => 'Eşitleme filtresi';
-	@override String get syncAllItems => 'Tüm ögeler eşitleniyor';
-	@override String get syncUnwatchedItems => 'İzlenmeyen ögeler eşitleniyor';
-	@override String syncRuleServerContext({required Object server, required Object status}) => 'Sunucu: ${server} • ${status}';
-	@override String get syncRuleAvailable => 'Kullanılabilir';
-	@override String get syncRuleOffline => 'Çevrimdışı';
-	@override String get syncRuleSignInRequired => 'Giriş gerekli';
-	@override String get syncRuleAccessDenied => 'Erişim reddedildi';
-	@override String get syncRuleNotAvailableForProfile => 'Mevcut profil için kullanılamaz';
+	@override String keepNUnwatched({required Object count}) => '${count} izlenmeyen bÃ¶lÃ¼mÃ¼ tut';
+	@override String get editSyncRule => 'EÅŸitleme kuralÄ±nÄ± dÃ¼zenle';
+	@override String get removeSyncRule => 'EÅŸitleme kuralÄ±nÄ± kaldÄ±r';
+	@override String removeSyncRuleConfirm({required Object title}) => '"${title}" eÅŸitlemesi durdurulsun mu? Ä°ndirilen bÃ¶lÃ¼mler saklanacaktÄ±r.';
+	@override String removeListSyncRuleConfirm({required Object title}) => '"${title}" eÅŸitlemesi durdurulsun mu?';
+	@override String get deleteSyncRuleDownloads => 'Ä°liÅŸkili indirmeleri de sil';
+	@override String get deleteSyncRuleDownloadsDescription => 'BaÅŸka bir eÅŸitleme kuralÄ± veya profil tarafÄ±ndan kullanÄ±lan indirmeler saklanÄ±r.';
+	@override String syncRuleCreated({required Object count}) => 'EÅŸitleme kuralÄ± oluÅŸturuldu â€” ${count} izlenmeyen bÃ¶lÃ¼m saklanÄ±yor';
+	@override String get syncRuleUpdated => 'EÅŸitleme kuralÄ± gÃ¼ncellendi';
+	@override String get syncRuleRemoved => 'EÅŸitleme kuralÄ± kaldÄ±rÄ±ldÄ±';
+	@override String get syncRuleAndDownloadsRemoved => 'EÅŸitleme kuralÄ± ve iliÅŸkili indirmeler kaldÄ±rÄ±ldÄ±';
+	@override String get syncRuleCleanupBusy => 'EÅŸitleme kurallarÄ± ÅŸu anda gÃ¼ncelleniyor. Birazdan tekrar deneyin.';
+	@override String get syncRuleCleanupUnavailable => 'Ä°liÅŸkili indirmeler gÃ¼venli biÃ§imde belirlenemedi. Sunucuya yeniden baÄŸlanÄ±p tekrar deneyin veya kuralÄ± indirmeleri silmeden kaldÄ±rÄ±n.';
+	@override String syncedNewEpisodes({required Object title, required Object count}) => '${title} iÃ§in ${count} yeni bÃ¶lÃ¼m eÅŸitlendi';
+	@override String get activeSyncRules => 'EÅŸitleme kurallarÄ±';
+	@override String get noSyncRules => 'EÅŸitleme kuralÄ± yok';
+	@override String get manageSyncRule => 'EÅŸitlemeyi yÃ¶net';
+	@override String get editEpisodeCount => 'BÃ¶lÃ¼m sayÄ±sÄ±';
+	@override String get editSyncFilter => 'EÅŸitleme filtresi';
+	@override String get syncAllItems => 'TÃ¼m Ã¶geler eÅŸitleniyor';
+	@override String get syncUnwatchedItems => 'Ä°zlenmeyen Ã¶geler eÅŸitleniyor';
+	@override String syncRuleServerContext({required Object server, required Object status}) => 'Sunucu: ${server} â€¢ ${status}';
+	@override String get syncRuleAvailable => 'KullanÄ±labilir';
+	@override String get syncRuleOffline => 'Ã‡evrimdÄ±ÅŸÄ±';
+	@override String get syncRuleSignInRequired => 'GiriÅŸ gerekli';
+	@override String get syncRuleAccessDenied => 'EriÅŸim reddedildi';
+	@override String get syncRuleNotAvailableForProfile => 'Mevcut profil iÃ§in kullanÄ±lamaz';
 	@override String get syncRuleUnknownServer => 'Bilinmeyen sunucu';
-	@override String get syncRuleListCreated => 'Eşitleme kuralı oluşturuldu';
+	@override String get syncRuleListCreated => 'EÅŸitleme kuralÄ± oluÅŸturuldu';
 	@override late final _Translations$downloads$backgroundWarning$tr backgroundWarning = _Translations$downloads$backgroundWarning$tr._(_root);
-	@override String get options => 'İndirme seçenekleri';
+	@override String get options => 'Ä°ndirme seÃ§enekleri';
 	@override late final _Translations$downloads$groupings$tr groupings = _Translations$downloads$groupings$tr._(_root);
-	@override String get unknownLibrary => 'Bilinmeyen kitaplık';
+	@override String get unknownLibrary => 'Bilinmeyen kitaplÄ±k';
 	@override String get unknownShow => 'Bilinmeyen Dizi';
 	@override String get unknownSeason => 'Bilinmeyen Sezon';
-	@override String get unknownAlbum => 'Bilinmeyen Albüm';
-	@override String completedOfTotal({required Object completed, required Object total}) => '${completed}/${total} tamamlandı';
-	@override String get errorFileNotFound => 'Dosya bulunamadı (404)';
+	@override String get unknownAlbum => 'Bilinmeyen AlbÃ¼m';
+	@override String completedOfTotal({required Object completed, required Object total}) => '${completed}/${total} tamamlandÄ±';
+	@override String get errorFileNotFound => 'Dosya bulunamadÄ± (404)';
 	@override String get errorDownloadNotAllowed => 'Sunucu indirmeye izin vermiyor (403)';
-	@override String get errorDownloadFailed => 'İndirme başarısız oldu';
-	@override String errorDownloadFailedWithReason({required Object reason}) => 'İndirme başarısız oldu: ${reason}';
-	@override String errorHttpStatus({required Object status}) => 'İndirme başarısız oldu (HTTP ${status})';
-	@override String errorPostProcessing({required Object reason}) => 'Son işleme başarısız oldu: ${reason}';
+	@override String get errorDownloadFailed => 'Ä°ndirme baÅŸarÄ±sÄ±z oldu';
+	@override String errorDownloadFailedWithReason({required Object reason}) => 'Ä°ndirme baÅŸarÄ±sÄ±z oldu: ${reason}';
+	@override String errorHttpStatus({required Object status}) => 'Ä°ndirme baÅŸarÄ±sÄ±z oldu (HTTP ${status})';
+	@override String errorPostProcessing({required Object reason}) => 'Son iÅŸleme baÅŸarÄ±sÄ±z oldu: ${reason}';
 	@override String get reasonFileNotSaved => 'dosya bu cihaza kaydedilemedi';
-	@override String get reasonCannotResume => 'yarım kalan indirme sürdürülemedi';
-	@override String get reasonDeviceStorageFull => 'bu cihazda depolama alanı kalmadı';
-	@override String get notificationDownloading => 'İndiriliyor...';
-	@override String get notificationComplete => 'İndirme tamamlandı';
-	@override String get notificationPaused => 'İndirme duraklatıldı';
+	@override String get reasonCannotResume => 'yarÄ±m kalan indirme sÃ¼rdÃ¼rÃ¼lemedi';
+	@override String get reasonDeviceStorageFull => 'bu cihazda depolama alanÄ± kalmadÄ±';
+	@override String get notificationDownloading => 'Ä°ndiriliyor...';
+	@override String get notificationComplete => 'Ä°ndirme tamamlandÄ±';
+	@override String get notificationPaused => 'Ä°ndirme duraklatÄ±ldÄ±';
 }
 
 // Path: shaders
@@ -2030,20 +2030,20 @@ class _Translations$shaders$tr extends Translations$shaders$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Gölgelendiriciler';
-	@override String get noShaderDescription => 'Video iyileştirmesi yok';
-	@override String get nvscalerDescription => 'Daha keskin video için NVIDIA görsel ölçekleme';
-	@override String get artcnnVariantNeutral => 'Nötr';
+	@override String get title => 'GÃ¶lgelendiriciler';
+	@override String get noShaderDescription => 'Video iyileÅŸtirmesi yok';
+	@override String get nvscalerDescription => 'Daha keskin video iÃ§in NVIDIA gÃ¶rsel Ã¶lÃ§ekleme';
+	@override String get artcnnVariantNeutral => 'NÃ¶tr';
 	@override String get artcnnVariantDenoise => 'Parazit Giderme';
-	@override String get artcnnVariantDenoiseSharpen => 'Parazit Giderme + Keskinleştirme';
-	@override String get qualityFast => 'Hızlı';
-	@override String get qualityHQ => 'Yüksek Kalite';
+	@override String get artcnnVariantDenoiseSharpen => 'Parazit Giderme + KeskinleÅŸtirme';
+	@override String get qualityFast => 'HÄ±zlÄ±';
+	@override String get qualityHQ => 'YÃ¼ksek Kalite';
 	@override String get mode => 'Mod';
-	@override String get importShader => 'Gölgelendirici İçe Aktar';
-	@override String get customShaderDescription => 'Özel GLSL gölgelendirici';
-	@override String get shaderImported => 'Gölgelendirici içe aktarıldı';
-	@override String get shaderImportFailed => 'Gölgelendirici içe aktarılamadı';
-	@override String get deleteShader => 'Gölgelendiriciyi Sil';
+	@override String get importShader => 'GÃ¶lgelendirici Ä°Ã§e Aktar';
+	@override String get customShaderDescription => 'Ã–zel GLSL gÃ¶lgelendirici';
+	@override String get shaderImported => 'GÃ¶lgelendirici iÃ§e aktarÄ±ldÄ±';
+	@override String get shaderImportFailed => 'GÃ¶lgelendirici iÃ§e aktarÄ±lamadÄ±';
+	@override String get deleteShader => 'GÃ¶lgelendiriciyi Sil';
 	@override String deleteShaderConfirm({required Object name}) => '"${name}" silinsin mi?';
 }
 
@@ -2054,14 +2054,14 @@ class _Translations$companionRemote$tr extends Translations$companionRemote$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Yardımcı Kumanda';
-	@override String connectedTo({required Object name}) => '${name} cihazına bağlandı';
+	@override String get title => 'YardÄ±mcÄ± Kumanda';
+	@override String connectedTo({required Object name}) => '${name} cihazÄ±na baÄŸlandÄ±';
 	@override String get unknownDevice => 'Bilinmeyen Cihaz';
 	@override late final _Translations$companionRemote$session$tr session = _Translations$companionRemote$session$tr._(_root);
 	@override late final _Translations$companionRemote$pairing$tr pairing = _Translations$companionRemote$pairing$tr._(_root);
 	@override late final _Translations$companionRemote$remote$tr remote = _Translations$companionRemote$remote$tr._(_root);
 	@override late final _Translations$companionRemote$errors$tr errors = _Translations$companionRemote$errors$tr._(_root);
-	@override String get closedBeforeAuth => 'Bağlantı, kimlik doğrulamadan önce kapandı';
+	@override String get closedBeforeAuth => 'BaÄŸlantÄ±, kimlik doÄŸrulamadan Ã¶nce kapandÄ±';
 }
 
 // Path: videoSettings
@@ -2071,30 +2071,30 @@ class _Translations$videoSettings$tr extends Translations$videoSettings$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get playbackSpeed => 'Oynatma Hızı';
+	@override String get playbackSpeed => 'Oynatma HÄ±zÄ±';
 	@override String get normalSpeed => 'Normal';
 	@override String sleepTimerActive({required Object duration}) => 'Aktif (${duration})';
-	@override String get zoom => 'Yakınlaştırma';
-	@override String get sleepTimer => 'Uyku Zamanlayıcısı';
+	@override String get zoom => 'YakÄ±nlaÅŸtÄ±rma';
+	@override String get sleepTimer => 'Uyku ZamanlayÄ±cÄ±sÄ±';
 	@override String get audioSync => 'Ses Senkronizasyonu';
-	@override String get subtitleSync => 'Altyazı Senkronizasyonu';
+	@override String get subtitleSync => 'AltyazÄ± Senkronizasyonu';
 	@override String get hdr => 'HDR';
-	@override String get hdrUnsupported => 'HDR burada kullanılamıyor — bu masaüstü birleştiricisi veya video çıkışı HDR\'yi taşıyamıyor.';
-	@override String get hdrToneMapping => 'HDR ton eşleme';
-	@override String get hdrToneMappingCompositor => 'Birleştirici';
-	@override String get hdrToneMappingCompositorDescription => 'Kaynağın HDR meta verilerini olduğu gibi iletip eşlemeyi masaüstü birleştiricisine bırakın.';
-	@override String get hdrToneMappingPlayer => 'Oynatıcı';
-	@override String get hdrToneMappingPlayerDescription => 'Oynatıcıda ekranın en yüksek parlaklığına göre eşleyin, ardından sonucu birleştiriciye bildirin.';
-	@override String get hdrToneMappingFailed => 'HDR ton eşleme değiştirilemedi — önceki mod hâlâ etkin.';
-	@override String get audioOutput => 'Ses Çıkışı';
-	@override String get performanceOverlay => 'Performans Katmanı';
+	@override String get hdrUnsupported => 'HDR burada kullanÄ±lamÄ±yor â€” bu masaÃ¼stÃ¼ birleÅŸtiricisi veya video Ã§Ä±kÄ±ÅŸÄ± HDR\'yi taÅŸÄ±yamÄ±yor.';
+	@override String get hdrToneMapping => 'HDR ton eÅŸleme';
+	@override String get hdrToneMappingCompositor => 'BirleÅŸtirici';
+	@override String get hdrToneMappingCompositorDescription => 'KaynaÄŸÄ±n HDR meta verilerini olduÄŸu gibi iletip eÅŸlemeyi masaÃ¼stÃ¼ birleÅŸtiricisine bÄ±rakÄ±n.';
+	@override String get hdrToneMappingPlayer => 'OynatÄ±cÄ±';
+	@override String get hdrToneMappingPlayerDescription => 'OynatÄ±cÄ±da ekranÄ±n en yÃ¼ksek parlaklÄ±ÄŸÄ±na gÃ¶re eÅŸleyin, ardÄ±ndan sonucu birleÅŸtiriciye bildirin.';
+	@override String get hdrToneMappingFailed => 'HDR ton eÅŸleme deÄŸiÅŸtirilemedi â€” Ã¶nceki mod hÃ¢lÃ¢ etkin.';
+	@override String get audioOutput => 'Ses Ã‡Ä±kÄ±ÅŸÄ±';
+	@override String get performanceOverlay => 'Performans KatmanÄ±';
 	@override String get audioOutputDolbyAtmos => 'Dolby Atmos';
 	@override String get audioOutputDolbyAudio => 'Dolby Audio';
-	@override String get audioOutputSurround => 'Çevreleyen Ses';
+	@override String get audioOutputSurround => 'Ã‡evreleyen Ses';
 	@override String get audioOutputSpatial => 'Uzamsal Ses';
 	@override String get audioOutputStereo => 'Stereo';
-	@override String get audioNormalization => 'Ses Yüksekliğini Normalleştir';
-	@override String get audioNormalizationDisablesPassthrough => 'Sesi PCM\'e çözer; bu açıkken doğrudan geçiş kapalıdır';
+	@override String get audioNormalization => 'Ses YÃ¼ksekliÄŸini NormalleÅŸtir';
+	@override String get audioNormalizationDisablesPassthrough => 'Sesi PCM\'e Ã§Ã¶zer; bu aÃ§Ä±kken doÄŸrudan geÃ§iÅŸ kapalÄ±dÄ±r';
 }
 
 // Path: performanceOverlay
@@ -2108,55 +2108,55 @@ class _Translations$performanceOverlay$tr extends Translations$performanceOverla
 	@override String get performance => 'Performans';
 	@override String get buffer => 'Arabellek';
 	@override String get app => 'Uygulama';
-	@override String get decoder => 'Çözücü';
-	@override String get rawDecoder => 'Ham Çözücü';
-	@override String get tunneling => 'Tünelleme';
-	@override String get passthrough => 'Doğrudan geçiş';
+	@override String get decoder => 'Ã‡Ã¶zÃ¼cÃ¼';
+	@override String get rawDecoder => 'Ham Ã‡Ã¶zÃ¼cÃ¼';
+	@override String get tunneling => 'TÃ¼nelleme';
+	@override String get passthrough => 'DoÄŸrudan geÃ§iÅŸ';
 	@override String get aspect => 'Oran';
-	@override String get rotation => 'Döndürme';
-	@override String get dvSource => 'DV Kaynağı';
+	@override String get rotation => 'DÃ¶ndÃ¼rme';
+	@override String get dvSource => 'DV KaynaÄŸÄ±';
 	@override String get dvPath => 'DV Yolu';
-	@override String get dvRouteDecoder => 'Dolby Vision çözücüsü';
-	@override String get dvRouteDecoderP81 => 'Dolby Vision çözücüsü (P7→8.1)';
+	@override String get dvRouteDecoder => 'Dolby Vision Ã§Ã¶zÃ¼cÃ¼sÃ¼';
+	@override String get dvRouteDecoderP81 => 'Dolby Vision Ã§Ã¶zÃ¼cÃ¼sÃ¼ (P7â†’8.1)';
 	@override String get dvRouteBaseLayer => 'Temel katman';
-	@override String get dvRouteBaseLayerHdr10 => 'HDR10 temel katmanı';
-	@override String get dvRouteBaseLayerHlg => 'HLG temel katmanı';
-	@override String get dvRouteBaseLayerSdr => 'SDR temel katmanı';
-	@override String get dvRouteReshaped => 'RPU ile yeniden şekillendirilmiş (gpu-next)';
-	@override String get p7Conversion => 'P7 Dönüştürme';
-	@override String get sampleRate => 'Örnekleme Hızı';
-	@override String get pixelFormat => 'Piksel Biçimi';
-	@override String get hwFormat => 'HW Biçimi';
+	@override String get dvRouteBaseLayerHdr10 => 'HDR10 temel katmanÄ±';
+	@override String get dvRouteBaseLayerHlg => 'HLG temel katmanÄ±';
+	@override String get dvRouteBaseLayerSdr => 'SDR temel katmanÄ±';
+	@override String get dvRouteReshaped => 'RPU ile yeniden ÅŸekillendirilmiÅŸ (gpu-next)';
+	@override String get p7Conversion => 'P7 DÃ¶nÃ¼ÅŸtÃ¼rme';
+	@override String get sampleRate => 'Ã–rnekleme HÄ±zÄ±';
+	@override String get pixelFormat => 'Piksel BiÃ§imi';
+	@override String get hwFormat => 'HW BiÃ§imi';
 	@override String get matrix => 'Matris';
 	@override String get primaries => 'Ana Renkler';
-	@override String get transfer => 'Aktarım';
-	@override String get renderFps => 'İşleme FPS';
+	@override String get transfer => 'AktarÄ±m';
+	@override String get renderFps => 'Ä°ÅŸleme FPS';
 	@override String get displayFps => 'Ekran FPS';
-	@override String get avSync => 'A/V Eşitleme';
-	@override String get dropped => 'Kare Kaybı';
-	@override String get dvRpus => 'DV RPU\'ları';
+	@override String get avSync => 'A/V EÅŸitleme';
+	@override String get dropped => 'Kare KaybÄ±';
+	@override String get dvRpus => 'DV RPU\'larÄ±';
 	@override String get dvRpuAverage => 'DV RPU Ort.';
-	@override String get dvSampleAverage => 'DV Örnek Ort.';
+	@override String get dvSampleAverage => 'DV Ã–rnek Ort.';
 	@override String get maxLuma => 'Maks Luma';
 	@override String get minLuma => 'Min Luma';
 	@override String get maxCll => 'MaxCLL';
 	@override String get maxFall => 'MaxFALL';
-	@override String get cacheUsed => 'Kullanılan Önbellek';
-	@override String get cacheLimit => 'Önbellek Sınırı';
-	@override String get speed => 'Hız';
-	@override String get player => 'Oynatıcı';
+	@override String get cacheUsed => 'KullanÄ±lan Ã–nbellek';
+	@override String get cacheLimit => 'Ã–nbellek SÄ±nÄ±rÄ±';
+	@override String get speed => 'HÄ±z';
+	@override String get player => 'OynatÄ±cÄ±';
 	@override String get memory => 'Bellek';
-	@override String get uiFps => 'Arayüz (UI) FPS';
+	@override String get uiFps => 'ArayÃ¼z (UI) FPS';
 	@override String get fps => 'FPS';
-	@override String get decoderAndroidHw => 'Android Donanım';
-	@override String get decoderNvidiaHw => 'NVIDIA Donanım';
-	@override String get decoderQualcommHw => 'Qualcomm Donanım';
-	@override String get decoderMediatekHw => 'MediaTek Donanım';
-	@override String get decoderExynosHw => 'Exynos Donanım';
-	@override String get decoderSoftware => 'Yazılım';
-	@override String get decoderHardware => 'Donanım';
+	@override String get decoderAndroidHw => 'Android DonanÄ±m';
+	@override String get decoderNvidiaHw => 'NVIDIA DonanÄ±m';
+	@override String get decoderQualcommHw => 'Qualcomm DonanÄ±m';
+	@override String get decoderMediatekHw => 'MediaTek DonanÄ±m';
+	@override String get decoderExynosHw => 'Exynos DonanÄ±m';
+	@override String get decoderSoftware => 'YazÄ±lÄ±m';
+	@override String get decoderHardware => 'DonanÄ±m';
 	@override String get tunnelingActive => 'Etkin';
-	@override String dvRpuFailed({required Object converted, required Object failures}) => '${converted} (${failures} başarısız)';
+	@override String dvRpuFailed({required Object converted, required Object failures}) => '${converted} (${failures} baÅŸarÄ±sÄ±z)';
 }
 
 // Path: externalPlayer
@@ -2166,22 +2166,22 @@ class _Translations$externalPlayer$tr extends Translations$externalPlayer$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Harici Oynatıcı';
-	@override String get useExternalPlayer => 'Harici Oynatıcı Kullan';
-	@override String get useExternalPlayerDescription => 'Videoları başka bir uygulamada açın';
-	@override String get selectPlayer => 'Oynatıcı Seç';
-	@override String get customPlayers => 'Özel Oynatıcılar';
-	@override String get systemDefault => 'Sistem Varsayılanı';
-	@override String get addCustomPlayer => 'Özel Oynatıcı Ekle';
-	@override String get playerName => 'Oynatıcı Adı';
-	@override String get playerNameHint => 'Oynatıcım';
+	@override String get title => 'Harici OynatÄ±cÄ±';
+	@override String get useExternalPlayer => 'Harici OynatÄ±cÄ± Kullan';
+	@override String get useExternalPlayerDescription => 'VideolarÄ± baÅŸka bir uygulamada aÃ§Ä±n';
+	@override String get selectPlayer => 'OynatÄ±cÄ± SeÃ§';
+	@override String get customPlayers => 'Ã–zel OynatÄ±cÄ±lar';
+	@override String get systemDefault => 'Sistem VarsayÄ±lanÄ±';
+	@override String get addCustomPlayer => 'Ã–zel OynatÄ±cÄ± Ekle';
+	@override String get playerName => 'OynatÄ±cÄ± AdÄ±';
+	@override String get playerNameHint => 'OynatÄ±cÄ±m';
 	@override String get playerCommand => 'Komut';
-	@override String get playerPackage => 'Paket Adı';
-	@override String get playerUrlScheme => 'URL Şeması';
-	@override String get off => 'Kapalı';
-	@override String get launchFailed => 'Harici oynatıcı açılamadı';
-	@override String appNotInstalled({required Object name}) => '${name} yüklü değil';
-	@override String get playInExternalPlayer => 'Harici Oynatıcıda Oynat';
+	@override String get playerPackage => 'Paket AdÄ±';
+	@override String get playerUrlScheme => 'URL ÅžemasÄ±';
+	@override String get off => 'KapalÄ±';
+	@override String get launchFailed => 'Harici oynatÄ±cÄ± aÃ§Ä±lamadÄ±';
+	@override String appNotInstalled({required Object name}) => '${name} yÃ¼klÃ¼ deÄŸil';
+	@override String get playInExternalPlayer => 'Harici OynatÄ±cÄ±da Oynat';
 }
 
 // Path: metadataEdit
@@ -2191,81 +2191,81 @@ class _Translations$metadataEdit$tr extends Translations$metadataEdit$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get editMetadata => 'Düzenle...';
-	@override String get screenTitle => 'Meta Verileri Düzenle';
+	@override String get editMetadata => 'DÃ¼zenle...';
+	@override String get screenTitle => 'Meta Verileri DÃ¼zenle';
 	@override String get basicInfo => 'Temel Bilgiler';
-	@override String get artwork => 'Görseller';
-	@override String get advancedSettings => 'Gelişmiş Ayarlar';
-	@override String get title => 'Başlık';
-	@override String get sortTitle => 'Sıralama Başlığı';
-	@override String get originalTitle => 'Orijinal Başlık';
-	@override String get releaseDate => 'Yayınlanma Tarihi';
-	@override String get contentRating => 'İçerik Derecelendirmesi';
-	@override String get studio => 'Stüdyo';
+	@override String get artwork => 'GÃ¶rseller';
+	@override String get advancedSettings => 'GeliÅŸmiÅŸ Ayarlar';
+	@override String get title => 'BaÅŸlÄ±k';
+	@override String get sortTitle => 'SÄ±ralama BaÅŸlÄ±ÄŸÄ±';
+	@override String get originalTitle => 'Orijinal BaÅŸlÄ±k';
+	@override String get releaseDate => 'YayÄ±nlanma Tarihi';
+	@override String get contentRating => 'Ä°Ã§erik Derecelendirmesi';
+	@override String get studio => 'StÃ¼dyo';
 	@override String get tagline => 'Slogan';
-	@override String get summary => 'Özet';
-	@override String get poster => 'Afiş';
+	@override String get summary => 'Ã–zet';
+	@override String get poster => 'AfiÅŸ';
 	@override String get background => 'Arka Plan';
 	@override String get logo => 'Logo';
-	@override String get squareArt => 'Kare Görsel';
-	@override String get selectPoster => 'Afiş Seç';
-	@override String get selectBackground => 'Arka Plan Seç';
-	@override String get selectLogo => 'Logo Seç';
-	@override String get selectSquareArt => 'Kare Görsel Seç';
+	@override String get squareArt => 'Kare GÃ¶rsel';
+	@override String get selectPoster => 'AfiÅŸ SeÃ§';
+	@override String get selectBackground => 'Arka Plan SeÃ§';
+	@override String get selectLogo => 'Logo SeÃ§';
+	@override String get selectSquareArt => 'Kare GÃ¶rsel SeÃ§';
 	@override String get fromUrl => 'URL\'den';
-	@override String get uploadFile => 'Dosya Yükle';
-	@override String get enterImageUrl => 'Görsel URL\'si girin';
-	@override String get imageUrl => 'Görsel URL\'si';
-	@override String get metadataUpdated => 'Meta veriler güncellendi';
-	@override String get metadataUpdateFailed => 'Meta veriler güncellenemedi';
-	@override String get artworkUpdated => 'Görseller güncellendi';
-	@override String get artworkUpdateFailed => 'Görseller güncellenemedi';
-	@override String get noArtworkAvailable => 'Görsel bulunmuyor';
-	@override String artworkOption({required Object index}) => 'Görsel seçeneği ${index}';
-	@override String selectedArtworkOption({required Object index}) => 'Görsel seçeneği ${index}, seçildi';
-	@override String get notSet => 'Ayarlanmadı';
-	@override String get libraryDefault => 'Kitaplık varsayılanı';
-	@override String get accountDefault => 'Hesap varsayılanı';
-	@override String get seriesDefault => 'Dizi varsayılanı';
-	@override String get episodeSorting => 'Bölüm Sıralaması';
-	@override String get oldestFirst => 'Önce en eski';
-	@override String get newestFirst => 'Önce en yeni';
+	@override String get uploadFile => 'Dosya YÃ¼kle';
+	@override String get enterImageUrl => 'GÃ¶rsel URL\'si girin';
+	@override String get imageUrl => 'GÃ¶rsel URL\'si';
+	@override String get metadataUpdated => 'Meta veriler gÃ¼ncellendi';
+	@override String get metadataUpdateFailed => 'Meta veriler gÃ¼ncellenemedi';
+	@override String get artworkUpdated => 'GÃ¶rseller gÃ¼ncellendi';
+	@override String get artworkUpdateFailed => 'GÃ¶rseller gÃ¼ncellenemedi';
+	@override String get noArtworkAvailable => 'GÃ¶rsel bulunmuyor';
+	@override String artworkOption({required Object index}) => 'GÃ¶rsel seÃ§eneÄŸi ${index}';
+	@override String selectedArtworkOption({required Object index}) => 'GÃ¶rsel seÃ§eneÄŸi ${index}, seÃ§ildi';
+	@override String get notSet => 'AyarlanmadÄ±';
+	@override String get libraryDefault => 'KitaplÄ±k varsayÄ±lanÄ±';
+	@override String get accountDefault => 'Hesap varsayÄ±lanÄ±';
+	@override String get seriesDefault => 'Dizi varsayÄ±lanÄ±';
+	@override String get episodeSorting => 'BÃ¶lÃ¼m SÄ±ralamasÄ±';
+	@override String get oldestFirst => 'Ã–nce en eski';
+	@override String get newestFirst => 'Ã–nce en yeni';
 	@override String get keep => 'Sakla';
-	@override String get allEpisodes => 'Tüm bölümler';
-	@override String latestEpisodes({required Object count}) => 'En son ${count} bölüm';
-	@override String get latestEpisode => 'En son bölüm';
-	@override String episodesAddedPastDays({required Object count}) => 'Son ${count} günde eklenen bölümler';
-	@override String get deleteAfterPlaying => 'Oynatıldıktan Sonra Bölümleri Sil';
+	@override String get allEpisodes => 'TÃ¼m bÃ¶lÃ¼mler';
+	@override String latestEpisodes({required Object count}) => 'En son ${count} bÃ¶lÃ¼m';
+	@override String get latestEpisode => 'En son bÃ¶lÃ¼m';
+	@override String episodesAddedPastDays({required Object count}) => 'Son ${count} gÃ¼nde eklenen bÃ¶lÃ¼mler';
+	@override String get deleteAfterPlaying => 'OynatÄ±ldÄ±ktan Sonra BÃ¶lÃ¼mleri Sil';
 	@override String get never => 'Asla';
-	@override String get afterADay => 'Bir gün sonra';
+	@override String get afterADay => 'Bir gÃ¼n sonra';
 	@override String get afterAWeek => 'Bir hafta sonra';
 	@override String get afterAMonth => 'Bir ay sonra';
 	@override String get onNextRefresh => 'Sonraki yenilemede';
 	@override String get seasons => 'Sezonlar';
-	@override String get show => 'Göster';
+	@override String get show => 'GÃ¶ster';
 	@override String get hide => 'Gizle';
-	@override String get episodeOrdering => 'Bölüm Düzeni';
-	@override String get tmdbAiring => 'The Movie Database (Yayınlanma)';
-	@override String get tvdbAiring => 'TheTVDB (Yayınlanma)';
+	@override String get episodeOrdering => 'BÃ¶lÃ¼m DÃ¼zeni';
+	@override String get tmdbAiring => 'The Movie Database (YayÄ±nlanma)';
+	@override String get tvdbAiring => 'TheTVDB (YayÄ±nlanma)';
 	@override String get tvdbAbsolute => 'TheTVDB (Mutlak)';
 	@override String get metadataLanguage => 'Meta Veri Dili';
-	@override String get useOriginalTitle => 'Orijinal Başlığı Kullan';
+	@override String get useOriginalTitle => 'Orijinal BaÅŸlÄ±ÄŸÄ± Kullan';
 	@override String get preferredAudioLanguage => 'Tercih Edilen Ses Dili';
-	@override String get preferredSubtitleLanguage => 'Tercih Edilen Altyazı Dili';
-	@override String get subtitleMode => 'Otomatik Altyazı Seçim Modu';
-	@override String get manuallySelected => 'Manuel seçilen';
-	@override String get shownWithForeignAudio => 'Yabancı sesle gösterilen';
+	@override String get preferredSubtitleLanguage => 'Tercih Edilen AltyazÄ± Dili';
+	@override String get subtitleMode => 'Otomatik AltyazÄ± SeÃ§im Modu';
+	@override String get manuallySelected => 'Manuel seÃ§ilen';
+	@override String get shownWithForeignAudio => 'YabancÄ± sesle gÃ¶sterilen';
 	@override String get alwaysEnabled => 'Her zaman etkin';
 	@override String get tags => 'Etiketler';
 	@override String get addTag => 'Etiket ekle';
-	@override String get genre => 'Tür';
-	@override String get director => 'Yönetmen';
+	@override String get genre => 'TÃ¼r';
+	@override String get director => 'YÃ¶netmen';
 	@override String get writer => 'Yazar';
-	@override String get producer => 'Yapımcı';
-	@override String get country => 'Ülke';
+	@override String get producer => 'YapÄ±mcÄ±';
+	@override String get country => 'Ãœlke';
 	@override String get collection => 'Koleksiyon';
 	@override String get label => 'Etiket';
-	@override String get quickTag => 'Hızlı etiket...';
+	@override String get quickTag => 'HÄ±zlÄ± etiket...';
 }
 
 // Path: matchScreen
@@ -2275,18 +2275,18 @@ class _Translations$matchScreen$tr extends Translations$matchScreen$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get match => 'Eşleştir...';
-	@override String get fixMatch => 'Eşleşmeyi Düzelt...';
-	@override String get unmatch => 'Eşleşmeyi Kaldır';
-	@override String get unmatchConfirm => 'Bu eşleşme temizlensin mi? Plex, tekrar eşleştirilene kadar bunu eşleşmemiş sayacaktır.';
-	@override String get unmatchSuccess => 'Öge eşleşmesi kaldırıldı';
-	@override String get unmatchFailed => 'Eşleşme kaldırılamadı';
-	@override String get matchApplied => 'Eşleşme uygulandı';
-	@override String get matchFailed => 'Eşleşme uygulanamadı';
-	@override String get titleHint => 'Başlık';
-	@override String get yearHint => 'Yıl';
+	@override String get match => 'EÅŸleÅŸtir...';
+	@override String get fixMatch => 'EÅŸleÅŸmeyi DÃ¼zelt...';
+	@override String get unmatch => 'EÅŸleÅŸmeyi KaldÄ±r';
+	@override String get unmatchConfirm => 'Bu eÅŸleÅŸme temizlensin mi? Plex, tekrar eÅŸleÅŸtirilene kadar bunu eÅŸleÅŸmemiÅŸ sayacaktÄ±r.';
+	@override String get unmatchSuccess => 'Ã–ge eÅŸleÅŸmesi kaldÄ±rÄ±ldÄ±';
+	@override String get unmatchFailed => 'EÅŸleÅŸme kaldÄ±rÄ±lamadÄ±';
+	@override String get matchApplied => 'EÅŸleÅŸme uygulandÄ±';
+	@override String get matchFailed => 'EÅŸleÅŸme uygulanamadÄ±';
+	@override String get titleHint => 'BaÅŸlÄ±k';
+	@override String get yearHint => 'YÄ±l';
 	@override String get search => 'Ara';
-	@override String get noMatchesFound => 'Eşleşme bulunamadı';
+	@override String get noMatchesFound => 'EÅŸleÅŸme bulunamadÄ±';
 }
 
 // Path: serverTasks
@@ -2296,9 +2296,9 @@ class _Translations$serverTasks$tr extends Translations$serverTasks$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Sunucu Görevleri';
-	@override String get failedToLoad => 'Görevler yüklenemedi';
-	@override String get noTasks => 'Çalışan görev yok';
+	@override String get title => 'Sunucu GÃ¶revleri';
+	@override String get failedToLoad => 'GÃ¶revler yÃ¼klenemedi';
+	@override String get noTasks => 'Ã‡alÄ±ÅŸan gÃ¶rev yok';
 }
 
 // Path: trakt
@@ -2309,14 +2309,14 @@ class _Translations$trakt$tr extends Translations$trakt$en {
 
 	// Translations
 	@override String get title => 'Trakt';
-	@override String get connected => 'Bağlandı';
-	@override String connectedAs({required Object username}) => '@${username} olarak bağlandı';
-	@override String get disconnectConfirm => 'Trakt hesabının bağlantısı kesilsin mi?';
-	@override String get disconnectConfirmBody => 'Plezy, Trakt\'a olay göndermeyi durduracak. İstediğiniz zaman yeniden bağlanabilirsiniz.';
-	@override String get scrobble => 'Gerçek zamanlı scrobble';
-	@override String get scrobbleDescription => 'Oynatma sırasında Trakt\'a oynatma, duraklatma ve durdurma olayları gönderin.';
-	@override String get watchedSync => 'İzleme durumunu eşitle';
-	@override String get watchedSyncDescription => 'Plezy\'de ögeleri izlendi olarak işaretlediğinizde, Trakt üzerinde de izlendi olarak işaretlenir.';
+	@override String get connected => 'BaÄŸlandÄ±';
+	@override String connectedAs({required Object username}) => '@${username} olarak baÄŸlandÄ±';
+	@override String get disconnectConfirm => 'Trakt hesabÄ±nÄ±n baÄŸlantÄ±sÄ± kesilsin mi?';
+	@override String get disconnectConfirmBody => 'Frenzy, Trakt\'a olay gÃ¶ndermeyi durduracak. Ä°stediÄŸiniz zaman yeniden baÄŸlanabilirsiniz.';
+	@override String get scrobble => 'GerÃ§ek zamanlÄ± scrobble';
+	@override String get scrobbleDescription => 'Oynatma sÄ±rasÄ±nda Trakt\'a oynatma, duraklatma ve durdurma olaylarÄ± gÃ¶nderin.';
+	@override String get watchedSync => 'Ä°zleme durumunu eÅŸitle';
+	@override String get watchedSyncDescription => 'Frenzy\'de Ã¶geleri izlendi olarak iÅŸaretlediÄŸinizde, Trakt Ã¼zerinde de izlendi olarak iÅŸaretlenir.';
 }
 
 // Path: seerr
@@ -2327,55 +2327,55 @@ class _Translations$seerr$tr extends Translations$seerr$en {
 
 	// Translations
 	@override String get title => 'Seerr';
-	@override String get connectTitle => 'Seerr Bağla';
+	@override String get connectTitle => 'Seerr BaÄŸla';
 	@override String get serverUrl => 'Sunucu URL\'si';
-	@override String get serverUrlHelper => 'Seerr örneğinizin adresi';
+	@override String get serverUrlHelper => 'Seerr Ã¶rneÄŸinizin adresi';
 	@override String get checkServer => 'Devam Et';
-	@override String get signInWithJellyfin => 'Jellyfin ile Giriş Yap';
-	@override String get signInWithEmby => 'Emby ile Giriş Yap';
+	@override String get signInWithJellyfin => 'Jellyfin ile GiriÅŸ Yap';
+	@override String get signInWithEmby => 'Emby ile GiriÅŸ Yap';
 	@override String get signInWithLocal => 'Yerel hesap kullan';
 	@override String get email => 'E-posta';
-	@override String get noSignInMethods => 'Bu Seerr örneği Plezy\'nin desteklediği bir giriş yöntemi sunmuyor.';
-	@override String get instance => 'Örnek (Instance)';
-	@override String get disconnectConfirm => 'Seerr bağlantısı kesilsin mi?';
-	@override String get disconnectConfirmBody => 'Plezy bu Seerr örneğini unutacak. İstediğiniz zaman yeniden bağlanabilirsiniz.';
-	@override String get request => 'İstek Gönder';
-	@override String get request4k => '4K İstek Gönder';
+	@override String get noSignInMethods => 'Bu Seerr Ã¶rneÄŸi Frenzy\'nin desteklediÄŸi bir giriÅŸ yÃ¶ntemi sunmuyor.';
+	@override String get instance => 'Ã–rnek (Instance)';
+	@override String get disconnectConfirm => 'Seerr baÄŸlantÄ±sÄ± kesilsin mi?';
+	@override String get disconnectConfirmBody => 'Frenzy bu Seerr Ã¶rneÄŸini unutacak. Ä°stediÄŸiniz zaman yeniden baÄŸlanabilirsiniz.';
+	@override String get request => 'Ä°stek GÃ¶nder';
+	@override String get request4k => '4K Ä°stek GÃ¶nder';
 	@override String get seasons => 'Sezonlar';
-	@override String get allSeasons => 'Tüm sezonlar';
-	@override String get advancedOptions => 'Gelişmiş';
+	@override String get allSeasons => 'TÃ¼m sezonlar';
+	@override String get advancedOptions => 'GeliÅŸmiÅŸ';
 	@override String get destinationServer => 'Hedef sunucu';
 	@override String get qualityProfile => 'Kalite profili';
-	@override String get rootFolder => 'Kök klasör';
+	@override String get rootFolder => 'KÃ¶k klasÃ¶r';
 	@override String get languageProfile => 'Dil profili';
 	@override String get tags => 'Etiketler';
 	@override String get noTags => 'Etiket yok';
-	@override String defaultOption({required Object name}) => '${name} (Varsayılan)';
+	@override String defaultOption({required Object name}) => '${name} (VarsayÄ±lan)';
 	@override String get animeNote => 'Bu dizi bir anime.';
-	@override String get requestSubmitted => 'İstek gönderildi';
-	@override String requestFailed({required Object error}) => 'İstek başarısız oldu: ${error}';
-	@override String get requestsLoadFailed => 'İstek seçenekleri yüklenemedi';
-	@override String get nothingToRequest => 'Her şey zaten mevcut veya istendi.';
+	@override String get requestSubmitted => 'Ä°stek gÃ¶nderildi';
+	@override String requestFailed({required Object error}) => 'Ä°stek baÅŸarÄ±sÄ±z oldu: ${error}';
+	@override String get requestsLoadFailed => 'Ä°stek seÃ§enekleri yÃ¼klenemedi';
+	@override String get nothingToRequest => 'Her ÅŸey zaten mevcut veya istendi.';
 	@override String get statusAvailable => 'Mevcut';
-	@override String get statusPartiallyAvailable => 'Kısmen mevcut';
-	@override String get statusRequested => 'İstendi';
-	@override String get statusProcessing => 'İşleniyor';
+	@override String get statusPartiallyAvailable => 'KÄ±smen mevcut';
+	@override String get statusRequested => 'Ä°stendi';
+	@override String get statusProcessing => 'Ä°ÅŸleniyor';
 	@override String get statusBlocklisted => 'Engelleme listesinde';
-	@override String couldNotReach({required Object url, required Object error}) => '${url} adresine ulaşılamadı: ${error}';
-	@override String noInstanceAtUrl({required Object url, required Object status}) => '${url} adresinde Seerr örneği bulunamadı (HTTP ${status})';
-	@override String get behindAuthProxy => 'Seerr yerine kimlik doğrulayan bir ters proxy (SSO veya HTTP kimlik doğrulaması) yanıt verdi. Plezy bunun üzerinden giriş yapamaz: bu uygulama için Seerr\'in /api/v1 yolunun proxy\'yi atlamasına izin verin veya Seerr\'e doğrudan ulaşan bir adres kullanın.';
+	@override String couldNotReach({required Object url, required Object error}) => '${url} adresine ulaÅŸÄ±lamadÄ±: ${error}';
+	@override String noInstanceAtUrl({required Object url, required Object status}) => '${url} adresinde Seerr Ã¶rneÄŸi bulunamadÄ± (HTTP ${status})';
+	@override String get behindAuthProxy => 'Seerr yerine kimlik doÄŸrulayan bir ters proxy (SSO veya HTTP kimlik doÄŸrulamasÄ±) yanÄ±t verdi. Frenzy bunun Ã¼zerinden giriÅŸ yapamaz: bu uygulama iÃ§in Seerr\'in /api/v1 yolunun proxy\'yi atlamasÄ±na izin verin veya Seerr\'e doÄŸrudan ulaÅŸan bir adres kullanÄ±n.';
 	@override String get invalidUrl => 'https://seerr.example.com gibi bir sunucu adresi girin';
-	@override String get quickConnectUnsupported => 'Bu Seerr örneği Quick Connect\'i desteklemiyor. Seerr 3.4 veya daha yenisini gerektiriyor.';
-	@override String get notInitialized => 'Bu Seerr örneği ilk çalıştırma kurulumunu tamamlamadı';
-	@override String get noPlexTokenForReauth => 'Yeniden giriş yapmak için kullanılabilir Plex belirteci yok';
-	@override String get noStoredCredentials => 'Yeniden giriş yapmak için kullanılabilir kayıtlı kimlik bilgisi yok';
-	@override String get signInRejected => 'Giriş reddedildi';
-	@override String get noSessionCookie => 'Seerr bir oturum çerezi oluşturmadı';
-	@override String get freshCookieRejected => 'Seerr yeni oturum çerezini reddetti';
-	@override String get noUserInformation => 'Seerr kullanıcı bilgilerini döndürmedi';
-	@override String get sessionRejectedAfterReauth => 'Yeniden giriş yapıldıktan sonra oturum reddedildi';
-	@override String get permissionDenied => 'Seerr bu eylemi reddetti: hesabınız artık gerekli izne sahip değil';
-	@override String get permissionRevoked => 'Bunu isteme izniniz artık yok';
+	@override String get quickConnectUnsupported => 'Bu Seerr Ã¶rneÄŸi Quick Connect\'i desteklemiyor. Seerr 3.4 veya daha yenisini gerektiriyor.';
+	@override String get notInitialized => 'Bu Seerr Ã¶rneÄŸi ilk Ã§alÄ±ÅŸtÄ±rma kurulumunu tamamlamadÄ±';
+	@override String get noPlexTokenForReauth => 'Yeniden giriÅŸ yapmak iÃ§in kullanÄ±labilir Plex belirteci yok';
+	@override String get noStoredCredentials => 'Yeniden giriÅŸ yapmak iÃ§in kullanÄ±labilir kayÄ±tlÄ± kimlik bilgisi yok';
+	@override String get signInRejected => 'GiriÅŸ reddedildi';
+	@override String get noSessionCookie => 'Seerr bir oturum Ã§erezi oluÅŸturmadÄ±';
+	@override String get freshCookieRejected => 'Seerr yeni oturum Ã§erezini reddetti';
+	@override String get noUserInformation => 'Seerr kullanÄ±cÄ± bilgilerini dÃ¶ndÃ¼rmedi';
+	@override String get sessionRejectedAfterReauth => 'Yeniden giriÅŸ yapÄ±ldÄ±ktan sonra oturum reddedildi';
+	@override String get permissionDenied => 'Seerr bu eylemi reddetti: hesabÄ±nÄ±z artÄ±k gerekli izne sahip deÄŸil';
+	@override String get permissionRevoked => 'Bunu isteme izniniz artÄ±k yok';
 }
 
 // Path: services
@@ -2386,15 +2386,15 @@ class _Translations$services$tr extends Translations$services$en {
 
 	// Translations
 	@override String get title => 'Servisler';
-	@override String get hubSubtitle => 'İzleme ilerlemesini eşitleyin ve yeni başlıklar isteyin.';
+	@override String get hubSubtitle => 'Ä°zleme ilerlemesini eÅŸitleyin ve yeni baÅŸlÄ±klar isteyin.';
 	@override String get integrations => 'Entegrasyonlar';
-	@override String get notConnected => 'Bağlı değil';
-	@override String connectedAs({required Object username}) => '@${username} olarak bağlandı';
-	@override String get scrobble => 'İlerlemeyi otomatik takip et';
-	@override String get scrobbleDescription => 'Bir bölümü veya filmi bitirdiğinizde listenizi güncelleyin.';
-	@override String disconnectConfirm({required Object service}) => '${service} bağlantısı kesilsin mi?';
-	@override String disconnectConfirmBody({required Object service}) => 'Plezy, ${service} güncellemeyi durduracak. İstediğiniz zaman yeniden bağlanabilirsiniz.';
-	@override String connectFailed({required Object service}) => '${service} ile bağlantı kurulamadı. Tekrar deneyin.';
+	@override String get notConnected => 'BaÄŸlÄ± deÄŸil';
+	@override String connectedAs({required Object username}) => '@${username} olarak baÄŸlandÄ±';
+	@override String get scrobble => 'Ä°lerlemeyi otomatik takip et';
+	@override String get scrobbleDescription => 'Bir bÃ¶lÃ¼mÃ¼ veya filmi bitirdiÄŸinizde listenizi gÃ¼ncelleyin.';
+	@override String disconnectConfirm({required Object service}) => '${service} baÄŸlantÄ±sÄ± kesilsin mi?';
+	@override String disconnectConfirmBody({required Object service}) => 'Frenzy, ${service} gÃ¼ncellemeyi durduracak. Ä°stediÄŸiniz zaman yeniden baÄŸlanabilirsiniz.';
+	@override String connectFailed({required Object service}) => '${service} ile baÄŸlantÄ± kurulamadÄ±. Tekrar deneyin.';
 	@override late final _Translations$services$names$tr names = _Translations$services$names$tr._(_root);
 	@override late final _Translations$services$simklReconnect$tr simklReconnect = _Translations$services$simklReconnect$tr._(_root);
 	@override late final _Translations$services$deviceCode$tr deviceCode = _Translations$services$deviceCode$tr._(_root);
@@ -2412,51 +2412,51 @@ class _Translations$addServer$tr extends Translations$addServer$en {
 	// Translations
 	@override String addMediaBrowserTitle({required Object product}) => '${product} sunucusu ekle';
 	@override String get serverUrls => 'Sunucu URL\'leri';
-	@override String get serverUrlsHelper => 'Virgülle ayrılmış birden fazla URL\'ye izin verilir.';
+	@override String get serverUrlsHelper => 'VirgÃ¼lle ayrÄ±lmÄ±ÅŸ birden fazla URL\'ye izin verilir.';
 	@override String get findServer => 'Sunucu bul';
-	@override String searchingLocalMediaBrowserServers({required Object product}) => 'Yerel ${product} sunucuları aranıyor...';
-	@override String localMediaBrowserServers({required Object product}) => 'Yerel ${product} sunucuları';
-	@override String get username => 'Kullanıcı adı';
-	@override String get password => 'Şifre';
-	@override String get signIn => 'Giriş Yap';
-	@override String get change => 'Değiştir';
+	@override String searchingLocalMediaBrowserServers({required Object product}) => 'Yerel ${product} sunucularÄ± aranÄ±yor...';
+	@override String localMediaBrowserServers({required Object product}) => 'Yerel ${product} sunucularÄ±';
+	@override String get username => 'KullanÄ±cÄ± adÄ±';
+	@override String get password => 'Åžifre';
+	@override String get signIn => 'GiriÅŸ Yap';
+	@override String get change => 'DeÄŸiÅŸtir';
 	@override String get required => 'Gerekli';
-	@override String couldNotReachServer({required Object error}) => 'Sunucuya ulaşılamadı: ${error}';
-	@override String signInFailed({required Object error}) => 'Giriş başarısız: ${error}';
-	@override String quickConnectFailed({required Object error}) => 'Hızlı Bağlantı başarısız: ${error}';
-	@override String get addPlexTitle => 'Plex ile Giriş Yap';
-	@override String get pinExpired => 'Giriş yapmadan önce PIN süresi doldu. Lütfen tekrar deneyin.';
-	@override String failedToRegisterAccount({required Object error}) => 'Hesap kaydı başarısız oldu: ${error}';
+	@override String couldNotReachServer({required Object error}) => 'Sunucuya ulaÅŸÄ±lamadÄ±: ${error}';
+	@override String signInFailed({required Object error}) => 'GiriÅŸ baÅŸarÄ±sÄ±z: ${error}';
+	@override String quickConnectFailed({required Object error}) => 'HÄ±zlÄ± BaÄŸlantÄ± baÅŸarÄ±sÄ±z: ${error}';
+	@override String get addPlexTitle => 'Plex ile GiriÅŸ Yap';
+	@override String get pinExpired => 'GiriÅŸ yapmadan Ã¶nce PIN sÃ¼resi doldu. LÃ¼tfen tekrar deneyin.';
+	@override String failedToRegisterAccount({required Object error}) => 'Hesap kaydÄ± baÅŸarÄ±sÄ±z oldu: ${error}';
 	@override String enterMediaBrowserUrlError({required Object product}) => '${product} sunucu URL\'nizi girin';
-	@override String get addConnectionTitle => 'Bağlantı ekle';
+	@override String get addConnectionTitle => 'BaÄŸlantÄ± ekle';
 	@override String addConnectionTitleScoped({required Object name}) => '${name} profiline ekle';
-	@override String get signInWithPlexCard => 'Plex ile Giriş Yap';
-	@override String get signInWithPlexCardSubtitle => 'Bu cihazı yetkilendirin. Paylaşılan sunucular eklenir.';
-	@override String get signInWithPlexCardSubtitleScoped => 'Bir Plex hesabını yetkilendirin. Ev kullanıcıları profile dönüşür.';
-	@override String connectToMediaBrowserCard({required Object product}) => '${product} ile Bağlan';
-	@override String get connectToMediaBrowserCardSubtitle => 'Sunucu URL\'nizi, kullanıcı adınızı ve şifrenizi girin.';
-	@override String connectToMediaBrowserCardSubtitleScoped({required Object product, required Object name}) => '${product} sunucunuza giriş yapın. ${name} profiline bağlanır.';
-	@override String get borrowFromAnotherProfile => 'Başka bir profilden ödünç al';
-	@override String get borrowFromAnotherProfileSubtitle => 'Başka bir profilin bağlantısını yeniden kullanın. PIN korumalı profiller bir PIN gerektirir.';
-	@override String get invalidCredentials => 'Geçersiz kullanıcı adı veya şifre';
-	@override String get authResponseNotJson => 'Kimlik doğrulama yanıtı geçerli bir JSON değildi';
-	@override String get authResponseIncomplete => 'Sunucudan gelen oturum açma yanıtı eksikti';
-	@override String get quickConnectRejected => 'Quick Connect sunucu tarafından reddedildi';
-	@override String get quickConnectNotJson => 'Quick Connect yanıtı geçerli bir JSON değildi';
-	@override String get quickConnectMissingFields => 'Quick Connect yanıtında kod veya gizli anahtar eksik';
-	@override String get quickConnectPollRejected => 'Quick Connect yoklaması sunucu tarafından reddedildi';
-	@override String get serverTimedOut => 'Sunucu zamanında yanıt vermedi';
-	@override String get responseNotJson => 'Sunucu yanıtı geçerli bir JSON değildi';
-	@override String responseMissingIdentity({required Object product}) => 'Yanıtta kimlik veya sunucu adı eksik — bu bir ${product} sunucusu mu?';
-	@override String probeFailed({required Object error}) => 'Sunucuya ulaşılamadı: ${error}';
+	@override String get signInWithPlexCard => 'Plex ile GiriÅŸ Yap';
+	@override String get signInWithPlexCardSubtitle => 'Bu cihazÄ± yetkilendirin. PaylaÅŸÄ±lan sunucular eklenir.';
+	@override String get signInWithPlexCardSubtitleScoped => 'Bir Plex hesabÄ±nÄ± yetkilendirin. Ev kullanÄ±cÄ±larÄ± profile dÃ¶nÃ¼ÅŸÃ¼r.';
+	@override String connectToMediaBrowserCard({required Object product}) => '${product} ile BaÄŸlan';
+	@override String get connectToMediaBrowserCardSubtitle => 'Sunucu URL\'nizi, kullanÄ±cÄ± adÄ±nÄ±zÄ± ve ÅŸifrenizi girin.';
+	@override String connectToMediaBrowserCardSubtitleScoped({required Object product, required Object name}) => '${product} sunucunuza giriÅŸ yapÄ±n. ${name} profiline baÄŸlanÄ±r.';
+	@override String get borrowFromAnotherProfile => 'BaÅŸka bir profilden Ã¶dÃ¼nÃ§ al';
+	@override String get borrowFromAnotherProfileSubtitle => 'BaÅŸka bir profilin baÄŸlantÄ±sÄ±nÄ± yeniden kullanÄ±n. PIN korumalÄ± profiller bir PIN gerektirir.';
+	@override String get invalidCredentials => 'GeÃ§ersiz kullanÄ±cÄ± adÄ± veya ÅŸifre';
+	@override String get authResponseNotJson => 'Kimlik doÄŸrulama yanÄ±tÄ± geÃ§erli bir JSON deÄŸildi';
+	@override String get authResponseIncomplete => 'Sunucudan gelen oturum aÃ§ma yanÄ±tÄ± eksikti';
+	@override String get quickConnectRejected => 'Quick Connect sunucu tarafÄ±ndan reddedildi';
+	@override String get quickConnectNotJson => 'Quick Connect yanÄ±tÄ± geÃ§erli bir JSON deÄŸildi';
+	@override String get quickConnectMissingFields => 'Quick Connect yanÄ±tÄ±nda kod veya gizli anahtar eksik';
+	@override String get quickConnectPollRejected => 'Quick Connect yoklamasÄ± sunucu tarafÄ±ndan reddedildi';
+	@override String get serverTimedOut => 'Sunucu zamanÄ±nda yanÄ±t vermedi';
+	@override String get responseNotJson => 'Sunucu yanÄ±tÄ± geÃ§erli bir JSON deÄŸildi';
+	@override String responseMissingIdentity({required Object product}) => 'YanÄ±tta kimlik veya sunucu adÄ± eksik â€” bu bir ${product} sunucusu mu?';
+	@override String probeFailed({required Object error}) => 'Sunucuya ulaÅŸÄ±lamadÄ±: ${error}';
 	@override String enterAtLeastOneUrl({required Object product}) => 'En az bir ${product} sunucu URL\'si girin';
-	@override String noReachableServer({required Object product}) => 'Ulaşılabilir ${product} sunucusu bulunamadı';
-	@override String urlsPointToDifferentServers({required Object product}) => 'Bu URL\'ler farklı ${product} sunucularını gösteriyor';
-	@override String urlDoesNotMatchServer({required Object product}) => 'Bu URL, ${product} sunucusuyla eşleşmiyor';
-	@override String get redirectUnsupported => 'Sunucu desteklenmeyen bir URL\'ye yönlendirdi';
-	@override String redirectDifferentHost({required Object product}) => 'Sunucu farklı bir ana makineye yönlendirdi. Nihai ${product} URL\'sini doğrudan girin.';
-	@override String get redirectInsecure => 'Sunucu HTTPS\'den güvenli olmayan bir URL\'ye yönlendirdi';
-	@override String redirectUnsupportedEnterFinal({required Object product}) => 'Sunucu desteklenmeyen bir URL\'ye yönlendirdi. Nihai ${product} URL\'sini doğrudan girin.';
+	@override String noReachableServer({required Object product}) => 'UlaÅŸÄ±labilir ${product} sunucusu bulunamadÄ±';
+	@override String urlsPointToDifferentServers({required Object product}) => 'Bu URL\'ler farklÄ± ${product} sunucularÄ±nÄ± gÃ¶steriyor';
+	@override String urlDoesNotMatchServer({required Object product}) => 'Bu URL, ${product} sunucusuyla eÅŸleÅŸmiyor';
+	@override String get redirectUnsupported => 'Sunucu desteklenmeyen bir URL\'ye yÃ¶nlendirdi';
+	@override String redirectDifferentHost({required Object product}) => 'Sunucu farklÄ± bir ana makineye yÃ¶nlendirdi. Nihai ${product} URL\'sini doÄŸrudan girin.';
+	@override String get redirectInsecure => 'Sunucu HTTPS\'den gÃ¼venli olmayan bir URL\'ye yÃ¶nlendirdi';
+	@override String redirectUnsupportedEnterFinal({required Object product}) => 'Sunucu desteklenmeyen bir URL\'ye yÃ¶nlendirdi. Nihai ${product} URL\'sini doÄŸrudan girin.';
 }
 
 // Path: appIcon.names
@@ -2466,16 +2466,16 @@ class _Translations$appIcon$names$tr extends Translations$appIcon$names$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get midnight => 'Gece Yarısı';
+	@override String get midnight => 'Gece YarÄ±sÄ±';
 	@override String get ember => 'Kor';
-	@override String get paper => 'Kâğıt';
+	@override String get paper => 'KÃ¢ÄŸÄ±t';
 	@override String get oled => 'OLED';
-	@override String get line => 'Çizgi';
+	@override String get line => 'Ã‡izgi';
 	@override String get ocean => 'Okyanus';
 	@override String get ultraviolet => 'Ultraviyole';
 	@override String get matcha => 'Matcha';
-	@override String get sunset => 'Gün Batımı';
-	@override String get gold => 'Altın';
+	@override String get sunset => 'GÃ¼n BatÄ±mÄ±';
+	@override String get gold => 'AltÄ±n';
 	@override String get titanium => 'Titanyum';
 	@override String get glass => 'Cam';
 	@override String get crt => 'CRT';
@@ -2483,7 +2483,7 @@ class _Translations$appIcon$names$tr extends Translations$appIcon$names$en {
 	@override String get synthwave => 'Synthwave';
 	@override String get pixel => 'Piksel';
 	@override String get neon => 'Neon';
-	@override String get sticker => 'Çıkartma';
+	@override String get sticker => 'Ã‡Ä±kartma';
 	@override String get ticket => 'Bilet';
 	@override String get pop => 'Pop';
 	@override String get strata => 'Katmanlar';
@@ -2498,8 +2498,8 @@ class _Translations$common$ratingSource$tr extends Translations$common$ratingSou
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get critic => 'Eleştirmenler';
-	@override String get audience => 'İzleyiciler';
+	@override String get critic => 'EleÅŸtirmenler';
+	@override String get audience => 'Ä°zleyiciler';
 	@override String get imdb => 'IMDb';
 	@override String get tmdb => 'TMDB';
 	@override String get rottenTomatoes => 'Rotten Tomatoes';
@@ -2507,7 +2507,7 @@ class _Translations$common$ratingSource$tr extends Translations$common$ratingSou
 	@override String get mal => 'MyAnimeList';
 	@override String get anilist => 'AniList';
 	@override String get trakt => 'Trakt';
-	@override String get rottenTomatoesCritic => 'Rotten Tomatoes eleştirmenleri';
+	@override String get rottenTomatoesCritic => 'Rotten Tomatoes eleÅŸtirmenleri';
 	@override String get rottenTomatoesAudience => 'Rotten Tomatoes izleyicileri';
 	@override String get metacritic => 'Metacritic';
 	@override String get letterboxd => 'Letterboxd';
@@ -2523,15 +2523,15 @@ class _Translations$common$mediaKind$tr extends Translations$common$mediaKind$en
 	@override String get movie => 'Film';
 	@override String get show => 'Dizi';
 	@override String get season => 'Sezon';
-	@override String get episode => 'Bölüm';
-	@override String get artist => 'Sanatçı';
-	@override String get album => 'Albüm';
-	@override String get track => 'Parça';
+	@override String get episode => 'BÃ¶lÃ¼m';
+	@override String get artist => 'SanatÃ§Ä±';
+	@override String get album => 'AlbÃ¼m';
+	@override String get track => 'ParÃ§a';
 	@override String get collection => 'Koleksiyon';
 	@override String get playlist => 'Oynatma listesi';
 	@override String get clip => 'Klip';
-	@override String get photo => 'Fotoğraf';
-	@override String get folder => 'Klasör';
+	@override String get photo => 'FotoÄŸraf';
+	@override String get folder => 'KlasÃ¶r';
 }
 
 // Path: supporter.errors
@@ -2541,12 +2541,12 @@ class _Translations$supporter$errors$tr extends Translations$supporter$errors$en
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get storeUnavailable => 'Satın alımlar kullanılamıyor. Mağazada oturum açtığınızdan ve bu cihazda satın alımlara izin verildiğinden emin olun.';
-	@override String get productNotFound => 'Tema ve Simge Paketi şu anda mağazanızda kullanılamıyor.';
-	@override String get productQueryFailed => 'Fiyat yüklenemedi. Bağlantınızı kontrol edip tekrar deneyin.';
-	@override String get purchaseFailed => 'Satın alım gerçekleşmedi. Tekrar deneyin.';
-	@override String get restoreFailed => 'Satın alımınızı geri yüklemek için mağazaya ulaşılamadı. Tekrar deneyin.';
-	@override String get nothingToRestore => 'Bu mağaza hesabı için Tema ve Simge Paketi satın alımı bulunamadı.';
+	@override String get storeUnavailable => 'SatÄ±n alÄ±mlar kullanÄ±lamÄ±yor. MaÄŸazada oturum aÃ§tÄ±ÄŸÄ±nÄ±zdan ve bu cihazda satÄ±n alÄ±mlara izin verildiÄŸinden emin olun.';
+	@override String get productNotFound => 'Tema ve Simge Paketi ÅŸu anda maÄŸazanÄ±zda kullanÄ±lamÄ±yor.';
+	@override String get productQueryFailed => 'Fiyat yÃ¼klenemedi. BaÄŸlantÄ±nÄ±zÄ± kontrol edip tekrar deneyin.';
+	@override String get purchaseFailed => 'SatÄ±n alÄ±m gerÃ§ekleÅŸmedi. Tekrar deneyin.';
+	@override String get restoreFailed => 'SatÄ±n alÄ±mÄ±nÄ±zÄ± geri yÃ¼klemek iÃ§in maÄŸazaya ulaÅŸÄ±lamadÄ±. Tekrar deneyin.';
+	@override String get nothingToRestore => 'Bu maÄŸaza hesabÄ± iÃ§in Tema ve Simge Paketi satÄ±n alÄ±mÄ± bulunamadÄ±.';
 }
 
 // Path: themeEditor.slots
@@ -2557,10 +2557,10 @@ class _Translations$themeEditor$slots$tr extends Translations$themeEditor$slots$
 
 	// Translations
 	@override String get bg => 'Arka plan';
-	@override String get surface => 'Yüzey';
-	@override String get outline => 'Kenarlık';
+	@override String get surface => 'YÃ¼zey';
+	@override String get outline => 'KenarlÄ±k';
 	@override String get text => 'Metin';
-	@override String get textMuted => 'İkincil metin';
+	@override String get textMuted => 'Ä°kincil metin';
 	@override String get accent => 'Vurgu';
 }
 
@@ -2571,13 +2571,13 @@ class _Translations$themeEditor$contrast$tr extends Translations$themeEditor$con
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get textOnBg => 'Arka plan üzerinde metin';
-	@override String get textOnSurface => 'Yüzey üzerinde metin';
-	@override String get textMutedOnBg => 'Arka plan üzerinde ikincil metin';
-	@override String get textMutedOnSurface => 'Yüzey üzerinde ikincil metin';
-	@override String get accentOnBg => 'Arka plan üzerinde vurgu';
-	@override String get accentOnSurface => 'Yüzey üzerinde vurgu';
-	@override String get labelOnAccent => 'Vurgu üzerinde düğme etiketi';
+	@override String get textOnBg => 'Arka plan Ã¼zerinde metin';
+	@override String get textOnSurface => 'YÃ¼zey Ã¼zerinde metin';
+	@override String get textMutedOnBg => 'Arka plan Ã¼zerinde ikincil metin';
+	@override String get textMutedOnSurface => 'YÃ¼zey Ã¼zerinde ikincil metin';
+	@override String get accentOnBg => 'Arka plan Ã¼zerinde vurgu';
+	@override String get accentOnSurface => 'YÃ¼zey Ã¼zerinde vurgu';
+	@override String get labelOnAccent => 'Vurgu Ã¼zerinde dÃ¼ÄŸme etiketi';
 }
 
 // Path: hotkeys.actions
@@ -2588,30 +2588,30 @@ class _Translations$hotkeys$actions$tr extends Translations$hotkeys$actions$en {
 
 	// Translations
 	@override String get playPause => 'Oynat/Duraklat';
-	@override String get volumeUp => 'Sesi Yükselt';
-	@override String get volumeDown => 'Sesi Kıs';
-	@override String seekForward({required Object seconds}) => 'İleri Sar (${seconds}s)';
+	@override String get volumeUp => 'Sesi YÃ¼kselt';
+	@override String get volumeDown => 'Sesi KÄ±s';
+	@override String seekForward({required Object seconds}) => 'Ä°leri Sar (${seconds}s)';
 	@override String seekBackward({required Object seconds}) => 'Geri Sar (${seconds}s)';
-	@override String get fullscreenToggle => 'Tam Ekranı Aç/Kapat';
-	@override String get muteToggle => 'Sesi Aç/Kapat';
-	@override String get subtitleToggle => 'Altyazıyı Aç/Kapat';
-	@override String get audioTrackNext => 'Sonraki Ses Parçası';
-	@override String get subtitleTrackNext => 'Sonraki Altyazı Parçası';
-	@override String get chapterNext => 'Sonraki Kısım';
-	@override String get chapterPrevious => 'Önceki Kısım';
-	@override String get episodeNext => 'Sonraki Bölüm';
-	@override String get episodePrevious => 'Önceki Bölüm';
-	@override String get speedIncrease => 'Hızı Artır';
-	@override String get speedDecrease => 'Hızı Azalt';
-	@override String get speedReset => 'Hızı Sıfırla';
-	@override String get zoomIn => 'Yakınlaştır';
-	@override String get zoomOut => 'Uzaklaştır';
-	@override String get zoomReset => 'Yakınlaştırmayı Sıfırla';
-	@override String get subSeekNext => 'Sonraki Altyazıya Sar';
-	@override String get subSeekPrev => 'Önceki Altyazıya Sar';
-	@override String get shaderToggle => 'Gölgelendiricileri Aç/Kapat';
-	@override String get skipMarker => 'Jenerik/Emeği Geçenleri Atla';
-	@override String get screenshot => 'Ekran Görüntüsü Al';
+	@override String get fullscreenToggle => 'Tam EkranÄ± AÃ§/Kapat';
+	@override String get muteToggle => 'Sesi AÃ§/Kapat';
+	@override String get subtitleToggle => 'AltyazÄ±yÄ± AÃ§/Kapat';
+	@override String get audioTrackNext => 'Sonraki Ses ParÃ§asÄ±';
+	@override String get subtitleTrackNext => 'Sonraki AltyazÄ± ParÃ§asÄ±';
+	@override String get chapterNext => 'Sonraki KÄ±sÄ±m';
+	@override String get chapterPrevious => 'Ã–nceki KÄ±sÄ±m';
+	@override String get episodeNext => 'Sonraki BÃ¶lÃ¼m';
+	@override String get episodePrevious => 'Ã–nceki BÃ¶lÃ¼m';
+	@override String get speedIncrease => 'HÄ±zÄ± ArtÄ±r';
+	@override String get speedDecrease => 'HÄ±zÄ± Azalt';
+	@override String get speedReset => 'HÄ±zÄ± SÄ±fÄ±rla';
+	@override String get zoomIn => 'YakÄ±nlaÅŸtÄ±r';
+	@override String get zoomOut => 'UzaklaÅŸtÄ±r';
+	@override String get zoomReset => 'YakÄ±nlaÅŸtÄ±rmayÄ± SÄ±fÄ±rla';
+	@override String get subSeekNext => 'Sonraki AltyazÄ±ya Sar';
+	@override String get subSeekPrev => 'Ã–nceki AltyazÄ±ya Sar';
+	@override String get shaderToggle => 'GÃ¶lgelendiricileri AÃ§/Kapat';
+	@override String get skipMarker => 'Jenerik/EmeÄŸi GeÃ§enleri Atla';
+	@override String get screenshot => 'Ekran GÃ¶rÃ¼ntÃ¼sÃ¼ Al';
 }
 
 // Path: videoControls.pipErrors
@@ -2623,12 +2623,12 @@ class _Translations$videoControls$pipErrors$tr extends Translations$videoControl
 	// Translations
 	@override String get androidVersion => 'Android 8.0 veya daha yenisini gerektirir';
 	@override String get iosVersion => 'iOS 15.0 veya daha yenisini gerektirir';
-	@override String get permissionDisabled => 'Pencere içinde pencere devre dışı. Sistem ayarlarından etkinleştirin.';
-	@override String get notSupported => 'Cihaz pencere içinde pencere modunu desteklemiyor';
-	@override String get voSwitchFailed => 'Pencere içinde pencere için video çıkışı değiştirilemedi';
-	@override String get failed => 'Pencere içinde pencere başlatılamadı';
-	@override String get prepareFailed => 'Pencere içinde pencere hazırlanamadı';
-	@override String unknown({required Object error}) => 'Bir hata oluştu: ${error}';
+	@override String get permissionDisabled => 'Pencere iÃ§inde pencere devre dÄ±ÅŸÄ±. Sistem ayarlarÄ±ndan etkinleÅŸtirin.';
+	@override String get notSupported => 'Cihaz pencere iÃ§inde pencere modunu desteklemiyor';
+	@override String get voSwitchFailed => 'Pencere iÃ§inde pencere iÃ§in video Ã§Ä±kÄ±ÅŸÄ± deÄŸiÅŸtirilemedi';
+	@override String get failed => 'Pencere iÃ§inde pencere baÅŸlatÄ±lamadÄ±';
+	@override String get prepareFailed => 'Pencere iÃ§inde pencere hazÄ±rlanamadÄ±';
+	@override String unknown({required Object error}) => 'Bir hata oluÅŸtu: ${error}';
 }
 
 // Path: accountPreferences.groups
@@ -2638,9 +2638,9 @@ class _Translations$accountPreferences$groups$tr extends Translations$accountPre
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get audioAndSubtitles => 'Ses ve altyazılar';
-	@override String get libraryDisplay => 'Kitaplık';
-	@override String get personalMedia => 'Kişisel medya';
+	@override String get audioAndSubtitles => 'Ses ve altyazÄ±lar';
+	@override String get libraryDisplay => 'KitaplÄ±k';
+	@override String get personalMedia => 'KiÅŸisel medya';
 }
 
 // Path: accountPreferences.subtitleModes
@@ -2650,16 +2650,16 @@ class _Translations$accountPreferences$subtitleModes$tr extends Translations$acc
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get none => 'Elle seçilir';
-	@override String get noneDescription => 'Altyazıları kendiliğinden asla açma.';
-	@override String get defaultMode => 'Parça bayraklarını izle';
-	@override String get defaultModeDescription => 'Her altyazı parçasında saklanan varsayılan ve zorunlu bayrakları kullan.';
-	@override String get always => 'Her zaman açık';
-	@override String get alwaysDescription => 'Bir altyazı parçası varsa, tercih edilen dilde her zaman aç.';
-	@override String get onlyForced => 'Yalnızca zorunlu altyazılar';
-	@override String get onlyForcedDescription => 'Yalnızca zorunlu olarak işaretlenen parçaları yükle.';
-	@override String get smart => 'Yabancı sesle gösterilen';
-	@override String get smartDescription => 'Altyazıları yalnızca ses başka bir dildeyken aç.';
+	@override String get none => 'Elle seÃ§ilir';
+	@override String get noneDescription => 'AltyazÄ±larÄ± kendiliÄŸinden asla aÃ§ma.';
+	@override String get defaultMode => 'ParÃ§a bayraklarÄ±nÄ± izle';
+	@override String get defaultModeDescription => 'Her altyazÄ± parÃ§asÄ±nda saklanan varsayÄ±lan ve zorunlu bayraklarÄ± kullan.';
+	@override String get always => 'Her zaman aÃ§Ä±k';
+	@override String get alwaysDescription => 'Bir altyazÄ± parÃ§asÄ± varsa, tercih edilen dilde her zaman aÃ§.';
+	@override String get onlyForced => 'YalnÄ±zca zorunlu altyazÄ±lar';
+	@override String get onlyForcedDescription => 'YalnÄ±zca zorunlu olarak iÅŸaretlenen parÃ§alarÄ± yÃ¼kle.';
+	@override String get smart => 'YabancÄ± sesle gÃ¶sterilen';
+	@override String get smartDescription => 'AltyazÄ±larÄ± yalnÄ±zca ses baÅŸka bir dildeyken aÃ§.';
 }
 
 // Path: accountPreferences.subtitleAccessibilityOptions
@@ -2669,10 +2669,10 @@ class _Translations$accountPreferences$subtitleAccessibilityOptions$tr extends T
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get preferNonSdh => 'SDH olmayan altyazıları tercih et';
-	@override String get preferSdh => 'SDH altyazıları tercih et';
-	@override String get onlySdh => 'Yalnızca SDH altyazılar';
-	@override String get onlyNonSdh => 'Yalnızca SDH olmayan altyazılar';
+	@override String get preferNonSdh => 'SDH olmayan altyazÄ±larÄ± tercih et';
+	@override String get preferSdh => 'SDH altyazÄ±larÄ± tercih et';
+	@override String get onlySdh => 'YalnÄ±zca SDH altyazÄ±lar';
+	@override String get onlyNonSdh => 'YalnÄ±zca SDH olmayan altyazÄ±lar';
 }
 
 // Path: accountPreferences.forcedSubtitleOptions
@@ -2682,10 +2682,10 @@ class _Translations$accountPreferences$forcedSubtitleOptions$tr extends Translat
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get preferNonForced => 'Zorunlu olmayan altyazıları tercih et';
-	@override String get preferForced => 'Zorunlu altyazıları tercih et';
-	@override String get onlyForced => 'Yalnızca zorunlu altyazılar';
-	@override String get onlyNonForced => 'Yalnızca zorunlu olmayan altyazılar';
+	@override String get preferNonForced => 'Zorunlu olmayan altyazÄ±larÄ± tercih et';
+	@override String get preferForced => 'Zorunlu altyazÄ±larÄ± tercih et';
+	@override String get onlyForced => 'YalnÄ±zca zorunlu altyazÄ±lar';
+	@override String get onlyNonForced => 'YalnÄ±zca zorunlu olmayan altyazÄ±lar';
 }
 
 // Path: accountPreferences.watchedIndicatorOptions
@@ -2697,8 +2697,8 @@ class _Translations$accountPreferences$watchedIndicatorOptions$tr extends Transl
 	// Translations
 	@override String get none => 'Asla';
 	@override String get moviesAndShows => 'Filmler ve TV dizileri';
-	@override String get movies => 'Yalnızca filmler';
-	@override String get shows => 'Yalnızca TV dizileri';
+	@override String get movies => 'YalnÄ±zca filmler';
+	@override String get shows => 'YalnÄ±zca TV dizileri';
 }
 
 // Path: accountPreferences.mediaReviewsOptions
@@ -2708,9 +2708,9 @@ class _Translations$accountPreferences$mediaReviewsOptions$tr extends Translatio
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get usersAndCritics => 'Kullanıcılar ve eleştirmenler';
-	@override String get usersOnly => 'Yalnızca kullanıcılar';
-	@override String get criticsOnly => 'Yalnızca eleştirmenler';
+	@override String get usersAndCritics => 'KullanÄ±cÄ±lar ve eleÅŸtirmenler';
+	@override String get usersOnly => 'YalnÄ±zca kullanÄ±cÄ±lar';
+	@override String get criticsOnly => 'YalnÄ±zca eleÅŸtirmenler';
 	@override String get nobody => 'Gizli';
 }
 
@@ -2721,11 +2721,11 @@ class _Translations$discover$person$tr extends Translations$discover$person$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get born => 'Doğum';
-	@override String get died => 'Ölüm';
-	@override String get birthplace => 'Doğum yeri';
-	@override String dateWithAge({required Object date, required Object age}) => '${date} (${age} yaşında)';
-	@override String dateWithAgeAtDeath({required Object date, required Object age}) => '${date} (${age} yaşında)';
+	@override String get born => 'DoÄŸum';
+	@override String get died => 'Ã–lÃ¼m';
+	@override String get birthplace => 'DoÄŸum yeri';
+	@override String dateWithAge({required Object date, required Object age}) => '${date} (${age} yaÅŸÄ±nda)';
+	@override String dateWithAgeAtDeath({required Object date, required Object age}) => '${date} (${age} yaÅŸÄ±nda)';
 }
 
 // Path: libraries.tabs
@@ -2735,8 +2735,8 @@ class _Translations$libraries$tabs$tr extends Translations$libraries$tabs$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get recommended => 'Önerilenler';
-	@override String get browse => 'Göz At';
+	@override String get recommended => 'Ã–nerilenler';
+	@override String get browse => 'GÃ¶z At';
 	@override String get collections => 'Koleksiyonlar';
 	@override String get playlists => 'Oynatma Listeleri';
 }
@@ -2749,15 +2749,15 @@ class _Translations$libraries$groupings$tr extends Translations$libraries$groupi
 
 	// Translations
 	@override String get title => 'Gruplama';
-	@override String get all => 'Tümü';
+	@override String get all => 'TÃ¼mÃ¼';
 	@override String get movies => 'Filmler';
 	@override String get shows => 'TV Dizileri';
 	@override String get seasons => 'Sezonlar';
-	@override String get episodes => 'Bölümler';
-	@override String get artists => 'Sanatçılar';
-	@override String get albums => 'Albümler';
-	@override String get tracks => 'Parçalar';
-	@override String get folders => 'Klasörler';
+	@override String get episodes => 'BÃ¶lÃ¼mler';
+	@override String get artists => 'SanatÃ§Ä±lar';
+	@override String get albums => 'AlbÃ¼mler';
+	@override String get tracks => 'ParÃ§alar';
+	@override String get folders => 'KlasÃ¶rler';
 }
 
 // Path: libraries.filterCategories
@@ -2767,12 +2767,12 @@ class _Translations$libraries$filterCategories$tr extends Translations$libraries
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get genre => 'Tür';
-	@override String get year => 'Yıl';
-	@override String get contentRating => 'İçerik Derecelendirmesi';
+	@override String get genre => 'TÃ¼r';
+	@override String get year => 'YÄ±l';
+	@override String get contentRating => 'Ä°Ã§erik Derecelendirmesi';
 	@override String get tag => 'Etiket';
-	@override String get unwatched => 'İzlenmemiş';
-	@override String get unplayed => 'Oynatılmamış';
+	@override String get unwatched => 'Ä°zlenmemiÅŸ';
+	@override String get unplayed => 'OynatÄ±lmamÄ±ÅŸ';
 	@override String get favorites => 'Favoriler';
 	@override String get filePath => 'Dosya Yolu';
 }
@@ -2784,29 +2784,29 @@ class _Translations$libraries$sortLabels$tr extends Translations$libraries$sortL
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Başlık';
+	@override String get title => 'BaÅŸlÄ±k';
 	@override String get dateAdded => 'Ekleme Tarihi';
-	@override String get releaseDate => 'Yayınlanma Tarihi';
+	@override String get releaseDate => 'YayÄ±nlanma Tarihi';
 	@override String get rating => 'Puan';
-	@override String get communityRating => 'Topluluk Puanı';
-	@override String get criticRating => 'Eleştirmen Puanı';
-	@override String get userRating => 'Kullanıcı Puanı';
-	@override String get datePlayed => 'Oynatılma Tarihi';
-	@override String get playCount => 'Oynatma Sayısı';
-	@override String get productionYear => 'Yapım Yılı';
-	@override String get runtime => 'Çalışma Süresi';
+	@override String get communityRating => 'Topluluk PuanÄ±';
+	@override String get criticRating => 'EleÅŸtirmen PuanÄ±';
+	@override String get userRating => 'KullanÄ±cÄ± PuanÄ±';
+	@override String get datePlayed => 'OynatÄ±lma Tarihi';
+	@override String get playCount => 'Oynatma SayÄ±sÄ±';
+	@override String get productionYear => 'YapÄ±m YÄ±lÄ±';
+	@override String get runtime => 'Ã‡alÄ±ÅŸma SÃ¼resi';
 	@override String get officialRating => 'Resmi Puan';
-	@override String get premiereDate => 'Prömiyer Tarihi';
-	@override String get startDate => 'Başlangıç Tarihi';
-	@override String get airTime => 'Yayın Zamanı';
-	@override String get studio => 'Stüdyo';
+	@override String get premiereDate => 'PrÃ¶miyer Tarihi';
+	@override String get startDate => 'BaÅŸlangÄ±Ã§ Tarihi';
+	@override String get airTime => 'YayÄ±n ZamanÄ±';
+	@override String get studio => 'StÃ¼dyo';
 	@override String get random => 'Rastgele';
-	@override String get dateShared => 'Paylaşılma Tarihi';
-	@override String get latestEpisodeAirDate => 'Son Bölüm Yayın Tarihi';
-	@override String get lastEpisodeDateAdded => 'Eklenen Son Bölüm Tarihi';
-	@override String get dateDownloaded => 'İndirme Tarihi';
+	@override String get dateShared => 'PaylaÅŸÄ±lma Tarihi';
+	@override String get latestEpisodeAirDate => 'Son BÃ¶lÃ¼m YayÄ±n Tarihi';
+	@override String get lastEpisodeDateAdded => 'Eklenen Son BÃ¶lÃ¼m Tarihi';
+	@override String get dateDownloaded => 'Ä°ndirme Tarihi';
 	@override String get size => 'Boyut';
-	@override String get library => 'Kitaplık';
+	@override String get library => 'KitaplÄ±k';
 }
 
 // Path: libraries.advancedFilters
@@ -2817,31 +2817,31 @@ class _Translations$libraries$advancedFilters$tr extends Translations$libraries$
 
 	// Translations
 	@override String get include => 'Dahil et';
-	@override String get exclude => 'Hariç tut';
-	@override String get any => 'Tümü';
+	@override String get exclude => 'HariÃ§ tut';
+	@override String get any => 'TÃ¼mÃ¼';
 	@override String get yes => 'Evet';
-	@override String get no => 'Hayır';
-	@override String not({required Object value}) => '${value} değil';
-	@override String valueCount({required Object count}) => '${count} seçili';
-	@override String valueCountExcluded({required Object count}) => '${count} hariç';
-	@override String get searchValues => 'Değerlerde ara';
-	@override String get noValues => 'Değer yok';
-	@override String get matchContains => 'İçerir';
-	@override String get matchNotContains => 'İçermez';
-	@override String get matchIs => 'Eşittir';
-	@override String get matchIsNot => 'Eşit değildir';
-	@override String get matchBeginsWith => 'Şununla başlar';
-	@override String get matchEndsWith => 'Şununla biter';
-	@override String get textHint => 'Eşleşecek metni yazın';
-	@override String get from => 'Başlangıç';
-	@override String get to => 'Bitiş';
-	@override String range({required Object from, required Object to}) => '${from} – ${to}';
-	@override String atLeast({required Object value}) => '${value} ve üzeri';
+	@override String get no => 'HayÄ±r';
+	@override String not({required Object value}) => '${value} deÄŸil';
+	@override String valueCount({required Object count}) => '${count} seÃ§ili';
+	@override String valueCountExcluded({required Object count}) => '${count} hariÃ§';
+	@override String get searchValues => 'DeÄŸerlerde ara';
+	@override String get noValues => 'DeÄŸer yok';
+	@override String get matchContains => 'Ä°Ã§erir';
+	@override String get matchNotContains => 'Ä°Ã§ermez';
+	@override String get matchIs => 'EÅŸittir';
+	@override String get matchIsNot => 'EÅŸit deÄŸildir';
+	@override String get matchBeginsWith => 'Åžununla baÅŸlar';
+	@override String get matchEndsWith => 'Åžununla biter';
+	@override String get textHint => 'EÅŸleÅŸecek metni yazÄ±n';
+	@override String get from => 'BaÅŸlangÄ±Ã§';
+	@override String get to => 'BitiÅŸ';
+	@override String range({required Object from, required Object to}) => '${from} â€“ ${to}';
+	@override String atLeast({required Object value}) => '${value} ve Ã¼zeri';
 	@override String atMost({required Object value}) => 'En fazla ${value}';
-	@override String dateLastDays({required Object count}) => 'Son ${count} gün';
-	@override String get dateLastYear => 'Son bir yıl';
-	@override String dateOlderThanDays({required Object count}) => '${count} günden eski';
-	@override String get dateOlderThanYear => 'Bir yıldan eski';
+	@override String dateLastDays({required Object count}) => 'Son ${count} gÃ¼n';
+	@override String get dateLastYear => 'Son bir yÄ±l';
+	@override String dateOlderThanDays({required Object count}) => '${count} gÃ¼nden eski';
+	@override String get dateOlderThanYear => 'Bir yÄ±ldan eski';
 }
 
 // Path: explore.rows
@@ -2851,17 +2851,17 @@ class _Translations$explore$rows$tr extends Translations$explore$rows$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get watchlist => 'İzleme Listesi';
-	@override String get recommendedMovies => 'Önerilen Filmler';
-	@override String get recommendedShows => 'Önerilen Diziler';
+	@override String get watchlist => 'Ä°zleme Listesi';
+	@override String get recommendedMovies => 'Ã–nerilen Filmler';
+	@override String get recommendedShows => 'Ã–nerilen Diziler';
 	@override String get trendingMovies => 'Trend Filmler';
 	@override String get trendingShows => 'Trend Diziler';
-	@override String get popularMovies => 'Popüler Filmler';
-	@override String get popularShows => 'Popüler Diziler';
+	@override String get popularMovies => 'PopÃ¼ler Filmler';
+	@override String get popularShows => 'PopÃ¼ler Diziler';
 	@override String get trendingAnime => 'Trend Animeler';
-	@override String get suggestedAnime => 'Önerilen Animeler';
-	@override String get airingAnime => 'En İyi Yayınlanan Animeler';
-	@override String get popularAnime => 'En Popüler Animeler';
+	@override String get suggestedAnime => 'Ã–nerilen Animeler';
+	@override String get airingAnime => 'En Ä°yi YayÄ±nlanan Animeler';
+	@override String get popularAnime => 'En PopÃ¼ler Animeler';
 	@override String get trending => 'Trendler';
 	@override String get upcomingMovies => 'Gelecek Filmler';
 	@override String get upcomingShows => 'Gelecek Diziler';
@@ -2874,9 +2874,9 @@ class _Translations$explore$status$tr extends Translations$explore$status$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get airing => 'Yayınlanıyor';
+	@override String get airing => 'YayÄ±nlanÄ±yor';
 	@override String get ended => 'Bitti';
-	@override String get canceled => 'İptal Edildi';
+	@override String get canceled => 'Ä°ptal Edildi';
 	@override String get upcoming => 'Gelecek';
 }
 
@@ -2887,24 +2887,24 @@ class _Translations$explore$badge$tr extends Translations$explore$badge$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String rankPopular({required Object n}) => 'Popülerde #${n}';
-	@override String rankAiring({required Object n}) => 'Yayında #${n}';
+	@override String rankPopular({required Object n}) => 'PopÃ¼lerde #${n}';
+	@override String rankAiring({required Object n}) => 'YayÄ±nda #${n}';
 	@override String rankRated({required Object n}) => 'Puanlarda #${n}';
 	@override String rankTrending({required Object n}) => 'Trendde #${n}';
 	@override String rankSeasonal({required Object n, required Object season}) => '#${n} ${season} sezonunda';
 	@override String watchingNow({required Object n}) => '${n} izliyor';
 	@override String get available => 'Mevcut';
-	@override String get partiallyAvailable => 'Kısmen mevcut';
+	@override String get partiallyAvailable => 'KÄ±smen mevcut';
 	@override String get availableIn4k => '4K mevcut';
-	@override String get requested => 'İstendi';
+	@override String get requested => 'Ä°stendi';
 	@override String get pendingApproval => 'Onay bekliyor';
-	@override String get processing => 'İşleniyor';
+	@override String get processing => 'Ä°ÅŸleniyor';
 	@override String get declined => 'Reddedildi';
-	@override String get requestFailed => 'İstek başarısız oldu';
+	@override String get requestFailed => 'Ä°stek baÅŸarÄ±sÄ±z oldu';
 	@override String get requested4k => '4K istendi';
 	@override String seasonsAvailable({required Object available, required Object total}) => '${available}/${total} sezon';
-	@override String nextEpisodeIn({required Object episode, required Object duration}) => 'Bölüm ${episode}, ${duration} içinde';
-	@override String nextAiringIn({required Object duration}) => 'Sıradaki ${duration} içinde';
+	@override String nextEpisodeIn({required Object episode, required Object duration}) => 'BÃ¶lÃ¼m ${episode}, ${duration} iÃ§inde';
+	@override String nextAiringIn({required Object duration}) => 'SÄ±radaki ${duration} iÃ§inde';
 	@override String episodesShort({required Object n}) => '${n} blm';
 	@override String minutesPerEpisode({required Object n}) => '${n} dk/blm';
 	@override String get adult => '18+';
@@ -2918,23 +2918,23 @@ class _Translations$explore$stats$tr extends Translations$explore$stats$en {
 
 	// Translations
 	@override String listed({required Object n}) => '${n} listede';
-	@override String viewersDay({required Object n}) => '${n} bugün izledi';
+	@override String viewersDay({required Object n}) => '${n} bugÃ¼n izledi';
 	@override String viewersWeek({required Object n}) => '${n} bu hafta izledi';
 	@override String viewersMonth({required Object n}) => '${n} bu ay izledi';
-	@override String viewersYear({required Object n}) => '${n} bu yıl izledi';
+	@override String viewersYear({required Object n}) => '${n} bu yÄ±l izledi';
 	@override String viewersAllTime({required Object n}) => '${n} izleyici';
-	@override String planning({required Object n}) => '${n} izlemeyi planlıyor';
+	@override String planning({required Object n}) => '${n} izlemeyi planlÄ±yor';
 	@override String favorited({required Object n}) => '${n} favori';
-	@override String dropRate({required Object percent}) => '${percent} bıraktı';
+	@override String dropRate({required Object percent}) => '${percent} bÄ±raktÄ±';
 	@override String comments({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n,
 		one: '${n} yorum',
 		other: '${n} yorum',
 	);
 	@override String votes({required Object n}) => '${n} oy';
 	@override String watching({required Object n}) => '${n} izliyor';
-	@override String completed({required Object n}) => '${n} tamamladı';
+	@override String completed({required Object n}) => '${n} tamamladÄ±';
 	@override String onHold({required Object n}) => '${n} bekletiyor';
-	@override String dropped({required Object n}) => '${n} bıraktı';
+	@override String dropped({required Object n}) => '${n} bÄ±raktÄ±';
 }
 
 // Path: explore.season
@@ -2944,8 +2944,8 @@ class _Translations$explore$season$tr extends Translations$explore$season$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get winter => 'Kış';
-	@override String get spring => 'İlkbahar';
+	@override String get winter => 'KÄ±ÅŸ';
+	@override String get spring => 'Ä°lkbahar';
 	@override String get summer => 'Yaz';
 	@override String get fall => 'Sonbahar';
 	@override String withYear({required Object season, required Object year}) => '${season} ${year}';
@@ -2959,13 +2959,13 @@ class _Translations$explore$format$tr extends Translations$explore$format$en {
 
 	// Translations
 	@override String get tv => 'TV';
-	@override String get tvShort => 'TV Kısa';
+	@override String get tvShort => 'TV KÄ±sa';
 	@override String get movie => 'Film';
-	@override String get special => 'Özel';
+	@override String get special => 'Ã–zel';
 	@override String get ova => 'OVA';
 	@override String get ona => 'ONA';
-	@override String get music => 'Müzik';
-	@override String get other => 'Diğer';
+	@override String get music => 'MÃ¼zik';
+	@override String get other => 'DiÄŸer';
 }
 
 // Path: explore.sourceMaterial
@@ -2979,11 +2979,11 @@ class _Translations$explore$sourceMaterial$tr extends Translations$explore$sourc
 	@override String get manga => 'Manga';
 	@override String get lightNovel => 'Light novel';
 	@override String get novel => 'Roman';
-	@override String get visualNovel => 'Görsel roman';
+	@override String get visualNovel => 'GÃ¶rsel roman';
 	@override String get game => 'Oyun';
-	@override String get webComic => 'Web çizgi romanı';
-	@override String get musicRelease => 'Müzik';
-	@override String get otherMedia => 'Diğer';
+	@override String get webComic => 'Web Ã§izgi romanÄ±';
+	@override String get musicRelease => 'MÃ¼zik';
+	@override String get otherMedia => 'DiÄŸer';
 }
 
 // Path: explore.creditRole
@@ -2994,10 +2994,10 @@ class _Translations$explore$creditRole$tr extends Translations$explore$creditRol
 
 	// Translations
 	@override String get actor => 'Oyuncu';
-	@override String get director => 'Yönetmen';
+	@override String get director => 'YÃ¶netmen';
 	@override String get writer => 'Senarist';
-	@override String get producer => 'Yapımcı';
-	@override String get creator => 'Yaratıcı';
+	@override String get producer => 'YapÄ±mcÄ±';
+	@override String get creator => 'YaratÄ±cÄ±';
 	@override String get composer => 'Besteci';
 }
 
@@ -3008,15 +3008,15 @@ class _Translations$explore$relation$tr extends Translations$explore$relation$en
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get prequel => 'Öncül hikâye';
-	@override String get sequel => 'Devam hikâyesi';
-	@override String get sideStory => 'Yan hikâye';
+	@override String get prequel => 'Ã–ncÃ¼l hikÃ¢ye';
+	@override String get sequel => 'Devam hikÃ¢yesi';
+	@override String get sideStory => 'Yan hikÃ¢ye';
 	@override String get spinOff => 'Spin-off';
 	@override String get alternativeVersion => 'Alternatif versiyon';
-	@override String get summary => 'Özet';
-	@override String get parentStory => 'Ana hikâye';
+	@override String get summary => 'Ã–zet';
+	@override String get parentStory => 'Ana hikÃ¢ye';
 	@override String get adaptation => 'Uyarlama';
-	@override String get other => 'İlgili';
+	@override String get other => 'Ä°lgili';
 }
 
 // Path: explore.detail
@@ -3026,39 +3026,39 @@ class _Translations$explore$detail$tr extends Translations$explore$detail$en {
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get originalTitle => 'Orijinal başlık';
-	@override String get alsoKnownAs => 'Ayrıca bilinen adlar';
-	@override String get studios => 'Stüdyolar';
-	@override String get country => 'Ülke';
+	@override String get originalTitle => 'Orijinal baÅŸlÄ±k';
+	@override String get alsoKnownAs => 'AyrÄ±ca bilinen adlar';
+	@override String get studios => 'StÃ¼dyolar';
+	@override String get country => 'Ãœlke';
 	@override String get language => 'Dil';
-	@override String get released => 'Yayınlanma';
+	@override String get released => 'YayÄ±nlanma';
 	@override String get physicalRelease => 'Diskte';
 	@override String get ended => 'Sona erdi';
 	@override String addedOn({required Object date}) => '${date} eklendi';
-	@override String get yourRating => 'Puanınız';
-	@override String get budget => 'Bütçe';
-	@override String get revenue => 'Gişe';
-	@override String get contentAdvisory => 'Yaş sınırı';
+	@override String get yourRating => 'PuanÄ±nÄ±z';
+	@override String get budget => 'BÃ¼tÃ§e';
+	@override String get revenue => 'GiÅŸe';
+	@override String get contentAdvisory => 'YaÅŸ sÄ±nÄ±rÄ±';
 	@override String get tags => 'Etiketler';
-	@override String get revealSpoilerTags => 'Spoiler etiketlerini göster';
-	@override String get links => 'Bağlantılar';
-	@override String get watchOn => 'İzle';
-	@override String get watchTrailer => 'Fragmanı izle';
-	@override String openOn({required Object site}) => '${site}\'de aç';
-	@override String get trailerUnavailable => 'Bu cihazda fragman açılamadı';
-	@override String get linkUnavailable => 'Bu cihazda bağlantı açılamadı';
+	@override String get revealSpoilerTags => 'Spoiler etiketlerini gÃ¶ster';
+	@override String get links => 'BaÄŸlantÄ±lar';
+	@override String get watchOn => 'Ä°zle';
+	@override String get watchTrailer => 'FragmanÄ± izle';
+	@override String openOn({required Object site}) => '${site}\'de aÃ§';
+	@override String get trailerUnavailable => 'Bu cihazda fragman aÃ§Ä±lamadÄ±';
+	@override String get linkUnavailable => 'Bu cihazda baÄŸlantÄ± aÃ§Ä±lamadÄ±';
 	@override String get crew => 'Ekip';
 	@override String get ratings => 'Puanlar';
-	@override String get schedule => 'Yayın takvimi';
+	@override String get schedule => 'YayÄ±n takvimi';
 	@override String recommendedByUsers({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n,
-		one: '${n} kullanıcı önerdi',
-		other: '${n} kullanıcı önerdi',
+		one: '${n} kullanÄ±cÄ± Ã¶nerdi',
+		other: '${n} kullanÄ±cÄ± Ã¶nerdi',
 	);
-	@override String recommendedBy({required Object who}) => '${who} tarafından önerildi';
-	@override String favoritedBy({required Object who}) => '${who} tarafından favorilendi';
-	@override String unairedEpisodes({required Object n}) => '${n} henüz yayınlanmadı';
-	@override String recommendedByPercent({required Object percent}) => 'İzleyicilerin ${percent} tarafından önerildi';
-	@override String get relatedTitles => 'İlgili yapımlar';
+	@override String recommendedBy({required Object who}) => '${who} tarafÄ±ndan Ã¶nerildi';
+	@override String favoritedBy({required Object who}) => '${who} tarafÄ±ndan favorilendi';
+	@override String unairedEpisodes({required Object n}) => '${n} henÃ¼z yayÄ±nlanmadÄ±';
+	@override String recommendedByPercent({required Object percent}) => 'Ä°zleyicilerin ${percent} tarafÄ±ndan Ã¶nerildi';
+	@override String get relatedTitles => 'Ä°lgili yapÄ±mlar';
 	@override String get background => 'Arka plan';
 }
 
@@ -3069,14 +3069,14 @@ class _Translations$liveTv$recordSettings$tr extends Translations$liveTv$recordS
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get startEarly => 'Erken başlat (saniye)';
-	@override String get endLate => 'Geç bitir (saniye)';
-	@override String get newOnly => 'Yalnızca yeni bölümler';
+	@override String get startEarly => 'Erken baÅŸlat (saniye)';
+	@override String get endLate => 'GeÃ§ bitir (saniye)';
+	@override String get newOnly => 'YalnÄ±zca yeni bÃ¶lÃ¼mler';
 	@override String get anyChannel => 'Herhangi bir kanalda kaydet';
 	@override String get anyTime => 'Herhangi bir saatte kaydet';
-	@override String get skipInLibrary => 'Kitaplıkta zaten bulunan bölümleri atla';
-	@override String get keepUpTo => 'Saklanacak bölüm sayısı';
-	@override String get keepUpToHint => '0 tüm bölümleri saklar';
+	@override String get skipInLibrary => 'KitaplÄ±kta zaten bulunan bÃ¶lÃ¼mleri atla';
+	@override String get keepUpTo => 'Saklanacak bÃ¶lÃ¼m sayÄ±sÄ±';
+	@override String get keepUpToHint => '0 tÃ¼m bÃ¶lÃ¼mleri saklar';
 }
 
 // Path: music.discography
@@ -3087,7 +3087,7 @@ class _Translations$music$discography$tr extends Translations$music$discography$
 
 	// Translations
 	@override String get singlesAndEps => 'Single ve EP\'ler';
-	@override String get live => 'Canlı';
+	@override String get live => 'CanlÄ±';
 	@override String get compilations => 'Derlemeler';
 }
 
@@ -3098,31 +3098,31 @@ class _Translations$watchTogether$notices$tr extends Translations$watchTogether$
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String pressedPlay({required Object name}) => '${name} oynatmayı başlattı';
-	@override String get playbackStarted => 'Oynatma başladı';
-	@override String paused({required Object name}) => '${name} duraklattı';
-	@override String get playbackPaused => 'Oynatma duraklatıldı';
-	@override String jumpedTo({required Object name, required Object position}) => '${name}, ${position} konumuna atladı';
-	@override String roomJumpedTo({required Object position}) => '${position} konumuna atlandı';
-	@override String changedSpeed({required Object name, required Object speed}) => '${name} hızı ${speed} olarak ayarladı';
-	@override String speedChanged({required Object speed}) => 'Hız ${speed} olarak ayarlandı';
-	@override String startedMedia({required Object name, required Object title}) => '${name} başlattı: ${title}';
-	@override String mediaStarted({required Object title}) => 'Şimdi oynatılıyor: ${title}';
+	@override String pressedPlay({required Object name}) => '${name} oynatmayÄ± baÅŸlattÄ±';
+	@override String get playbackStarted => 'Oynatma baÅŸladÄ±';
+	@override String paused({required Object name}) => '${name} duraklattÄ±';
+	@override String get playbackPaused => 'Oynatma duraklatÄ±ldÄ±';
+	@override String jumpedTo({required Object name, required Object position}) => '${name}, ${position} konumuna atladÄ±';
+	@override String roomJumpedTo({required Object position}) => '${position} konumuna atlandÄ±';
+	@override String changedSpeed({required Object name, required Object speed}) => '${name} hÄ±zÄ± ${speed} olarak ayarladÄ±';
+	@override String speedChanged({required Object speed}) => 'HÄ±z ${speed} olarak ayarlandÄ±';
+	@override String startedMedia({required Object name, required Object title}) => '${name} baÅŸlattÄ±: ${title}';
+	@override String mediaStarted({required Object title}) => 'Åžimdi oynatÄ±lÄ±yor: ${title}';
 	@override String stoppedMedia({required Object name}) => '${name} videoyu durdurdu';
 	@override String get mediaStopped => 'Video durdu';
 	@override String waitingFor({required Object name}) => '${name} bekleniyor...';
-	@override String get waitingForSomeone => 'Birinin yetişmesi bekleniyor...';
+	@override String get waitingForSomeone => 'Birinin yetiÅŸmesi bekleniyor...';
 	@override String get finished => 'Bitti';
-	@override String hostChangedTo({required Object name}) => '${name} artık kurucu';
-	@override String get youAreNowHost => 'Artık kurucu sizsiniz';
-	@override String joined({required Object name}) => '${name} katıldı';
-	@override String left({required Object name}) => '${name} ayrıldı';
-	@override String get controlRefused => 'Oynatmayı yalnızca kurucu kontrol edebilir';
-	@override String get searchFailed => 'Odanın videosu bazı sunucularda aranamadı';
-	@override String get playBlocked => 'Başlatmak için oynat düğmesine basın';
-	@override String get shareFailed => 'Bu video odayla paylaşılamadı';
-	@override String get downloadNotShared => 'İndirmeler, sunucuları çevrimdışıyken odayla paylaşılmaz';
-	@override String get openFailed => 'Odanın videosu açılamadı';
+	@override String hostChangedTo({required Object name}) => '${name} artÄ±k kurucu';
+	@override String get youAreNowHost => 'ArtÄ±k kurucu sizsiniz';
+	@override String joined({required Object name}) => '${name} katÄ±ldÄ±';
+	@override String left({required Object name}) => '${name} ayrÄ±ldÄ±';
+	@override String get controlRefused => 'OynatmayÄ± yalnÄ±zca kurucu kontrol edebilir';
+	@override String get searchFailed => 'OdanÄ±n videosu bazÄ± sunucularda aranamadÄ±';
+	@override String get playBlocked => 'BaÅŸlatmak iÃ§in oynat dÃ¼ÄŸmesine basÄ±n';
+	@override String get shareFailed => 'Bu video odayla paylaÅŸÄ±lamadÄ±';
+	@override String get downloadNotShared => 'Ä°ndirmeler, sunucularÄ± Ã§evrimdÄ±ÅŸÄ±yken odayla paylaÅŸÄ±lmaz';
+	@override String get openFailed => 'OdanÄ±n videosu aÃ§Ä±lamadÄ±';
 }
 
 // Path: watchTogether.ended
@@ -3132,11 +3132,11 @@ class _Translations$watchTogether$ended$tr extends Translations$watchTogether$en
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get ended => 'Kurucu odayı sonlandırdı';
-	@override String get kicked => 'Odadan çıkarıldınız';
-	@override String get expired => 'Odanın süresi doldu';
-	@override String get replaced => 'Bu odaya başka bir cihazda katıldınız';
-	@override String get lost => 'Odayla bağlantı koptu';
+	@override String get ended => 'Kurucu odayÄ± sonlandÄ±rdÄ±';
+	@override String get kicked => 'Odadan Ã§Ä±karÄ±ldÄ±nÄ±z';
+	@override String get expired => 'OdanÄ±n sÃ¼resi doldu';
+	@override String get replaced => 'Bu odaya baÅŸka bir cihazda katÄ±ldÄ±nÄ±z';
+	@override String get lost => 'Odayla baÄŸlantÄ± koptu';
 }
 
 // Path: watchTogether.errors
@@ -3146,20 +3146,20 @@ class _Translations$watchTogether$errors$tr extends Translations$watchTogether$e
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get invalidCode => 'Bu bir oda kodu değil. Kodlar 0, 1, I, L veya O içermeyen 6 harf ve rakamdan oluşur.';
-	@override String get roomNotFound => 'Bu koda sahip bir oda yok. Sonlandırılmış olabilir.';
+	@override String get invalidCode => 'Bu bir oda kodu deÄŸil. Kodlar 0, 1, I, L veya O iÃ§ermeyen 6 harf ve rakamdan oluÅŸur.';
+	@override String get roomNotFound => 'Bu koda sahip bir oda yok. SonlandÄ±rÄ±lmÄ±ÅŸ olabilir.';
 	@override String get roomFull => 'Bu oda dolu.';
-	@override String get roomLocked => 'Kurucu bu odayı kilitledi.';
-	@override String get relayFull => 'Birlikte İzle şu anda yoğun. Daha sonra tekrar deneyin.';
-	@override String get unreachable => 'Birlikte İzle aktarıcısına ulaşılamadı. Bağlantınızı kontrol edin.';
-	@override String get rateLimited => 'Çok fazla deneme yapıldı. Biraz bekleyip tekrar deneyin.';
-	@override String get clientBlocked => 'Plezy\'nin bu sürümü aktarıcıyı kullanamıyor. Uygulamayı güncelleyin.';
-	@override String get forbidden => 'Bunu yalnızca kurucu yapabilir.';
-	@override String get notInRoom => 'Bir odada değilsiniz.';
-	@override String get alreadyInRoom => 'Zaten bir odadasınız.';
-	@override String get resumeFailed => 'Odaya yeniden katılınamadı.';
-	@override String get unsupported => 'Aktarıcı bunu desteklemiyor.';
-	@override String get generic => 'Bir şeyler ters gitti. Tekrar deneyin.';
+	@override String get roomLocked => 'Kurucu bu odayÄ± kilitledi.';
+	@override String get relayFull => 'Birlikte Ä°zle ÅŸu anda yoÄŸun. Daha sonra tekrar deneyin.';
+	@override String get unreachable => 'Birlikte Ä°zle aktarÄ±cÄ±sÄ±na ulaÅŸÄ±lamadÄ±. BaÄŸlantÄ±nÄ±zÄ± kontrol edin.';
+	@override String get rateLimited => 'Ã‡ok fazla deneme yapÄ±ldÄ±. Biraz bekleyip tekrar deneyin.';
+	@override String get clientBlocked => 'Frenzy\'nin bu sÃ¼rÃ¼mÃ¼ aktarÄ±cÄ±yÄ± kullanamÄ±yor. UygulamayÄ± gÃ¼ncelleyin.';
+	@override String get forbidden => 'Bunu yalnÄ±zca kurucu yapabilir.';
+	@override String get notInRoom => 'Bir odada deÄŸilsiniz.';
+	@override String get alreadyInRoom => 'Zaten bir odadasÄ±nÄ±z.';
+	@override String get resumeFailed => 'Odaya yeniden katÄ±lÄ±namadÄ±.';
+	@override String get unsupported => 'AktarÄ±cÄ± bunu desteklemiyor.';
+	@override String get generic => 'Bir ÅŸeyler ters gitti. Tekrar deneyin.';
 }
 
 // Path: downloads.backgroundWarning
@@ -3169,32 +3169,32 @@ class _Translations$downloads$backgroundWarning$tr extends Translations$download
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get bannerBlocked => 'Uygulamadan çıktığınızda indirmeler duracak';
-	@override String get bannerDegraded => 'Arka plan indirmeleri sınırlı olabilir';
+	@override String get bannerBlocked => 'Uygulamadan Ã§Ä±ktÄ±ÄŸÄ±nÄ±zda indirmeler duracak';
+	@override String get bannerDegraded => 'Arka plan indirmeleri sÄ±nÄ±rlÄ± olabilir';
 	@override String get bannerAction => 'Detaylar';
 	@override String get sheetTitle => 'Arka plan indirmeleri engellendi';
-	@override String get sheetTitleDegraded => 'Arka plan indirmeleri sınırlı olabilir';
-	@override String get sheetIntro => 'Android, Plezy\'nin arka planda güvenilir şekilde indirme yapmasını engelliyor.';
-	@override String get sheetIntroDegraded => 'Cihazınız, Plezy\'nin arka planda ne zaman indirme yapabileceğini sınırlıyor.';
-	@override String get reasonBackgroundRestricted => 'Plezy\'nin arka plan kullanımı kısıtlanmış. Pil veya arka plan kullanımını "Kısıtlanmamış" olarak ayarlayın.';
-	@override String get reasonStandbyRestricted => 'Android, Plezy\'yi kısıtlı bekleme durumuna aldı. Pil kullanımını "Kısıtlanmamış" olarak ayarlayın.';
-	@override String get reasonDownloadChannelBlocked => 'İndirme bildirimleri kapalı; bu nedenle ilerleme ve kontroller kullanılamayabilir.';
-	@override String get reasonNotificationsDisabled => 'Bildirimler kapalı. Android 13 ve sonraki sürümlerde uzun arka plan indirmeleri için gereklidir.';
-	@override String get reasonDataSaver => 'Veri Tasarrufu açık; bu, mobil veride arka plan indirmelerini engeller. Wi-Fi üzerinde indirmeler yine de çalışır.';
-	@override String get reasonOemUnknown => 'Plezy arka plandayken indirmeler tekrar tekrar durdu. Plezy\'nin pil veya arka plan kullanım ayarlarını kontrol edin.';
-	@override String get openSettings => 'Ayarları aç';
-	@override String get stillNotWorking => 'Cihaza özel yardım';
-	@override String get stillNotWorkingDescription => 'Cihazınıza yönelik adımlara bakın veya sorun sürerse Ayarlar › Günlükleri Görüntüle bölümünden bir günlük gönderin.';
-	@override String get dialogTitle => 'İndirmeler tamamlanmayabilir';
+	@override String get sheetTitleDegraded => 'Arka plan indirmeleri sÄ±nÄ±rlÄ± olabilir';
+	@override String get sheetIntro => 'Android, Frenzy\'nin arka planda gÃ¼venilir ÅŸekilde indirme yapmasÄ±nÄ± engelliyor.';
+	@override String get sheetIntroDegraded => 'CihazÄ±nÄ±z, Frenzy\'nin arka planda ne zaman indirme yapabileceÄŸini sÄ±nÄ±rlÄ±yor.';
+	@override String get reasonBackgroundRestricted => 'Frenzy\'nin arka plan kullanÄ±mÄ± kÄ±sÄ±tlanmÄ±ÅŸ. Pil veya arka plan kullanÄ±mÄ±nÄ± "KÄ±sÄ±tlanmamÄ±ÅŸ" olarak ayarlayÄ±n.';
+	@override String get reasonStandbyRestricted => 'Android, Frenzy\'yi kÄ±sÄ±tlÄ± bekleme durumuna aldÄ±. Pil kullanÄ±mÄ±nÄ± "KÄ±sÄ±tlanmamÄ±ÅŸ" olarak ayarlayÄ±n.';
+	@override String get reasonDownloadChannelBlocked => 'Ä°ndirme bildirimleri kapalÄ±; bu nedenle ilerleme ve kontroller kullanÄ±lamayabilir.';
+	@override String get reasonNotificationsDisabled => 'Bildirimler kapalÄ±. Android 13 ve sonraki sÃ¼rÃ¼mlerde uzun arka plan indirmeleri iÃ§in gereklidir.';
+	@override String get reasonDataSaver => 'Veri Tasarrufu aÃ§Ä±k; bu, mobil veride arka plan indirmelerini engeller. Wi-Fi Ã¼zerinde indirmeler yine de Ã§alÄ±ÅŸÄ±r.';
+	@override String get reasonOemUnknown => 'Frenzy arka plandayken indirmeler tekrar tekrar durdu. Frenzy\'nin pil veya arka plan kullanÄ±m ayarlarÄ±nÄ± kontrol edin.';
+	@override String get openSettings => 'AyarlarÄ± aÃ§';
+	@override String get stillNotWorking => 'Cihaza Ã¶zel yardÄ±m';
+	@override String get stillNotWorkingDescription => 'CihazÄ±nÄ±za yÃ¶nelik adÄ±mlara bakÄ±n veya sorun sÃ¼rerse Ayarlar â€º GÃ¼nlÃ¼kleri GÃ¶rÃ¼ntÃ¼le bÃ¶lÃ¼mÃ¼nden bir gÃ¼nlÃ¼k gÃ¶nderin.';
+	@override String get dialogTitle => 'Ä°ndirmeler tamamlanmayabilir';
 	@override String get dialogDownloadAnyway => 'Yine de indir';
-	@override String get dialogFixFirst => 'Önce bunu düzelt';
+	@override String get dialogFixFirst => 'Ã–nce bunu dÃ¼zelt';
 	@override String get statusTile => 'Arka plan indirmeleri';
-	@override String get statusOk => 'Arka planda çalışmasına izin veriliyor';
-	@override String get statusBlocked => 'Sistem ayarları tarafından engellendi';
-	@override String get statusDegraded => 'Sistem ayarları tarafından sınırlandırıldı';
-	@override String get statusUnknown => 'Henüz kontrol edilmedi';
-	@override String get settingsUnavailable => 'Bu cihazda sistem ayarları açılamadı';
-	@override String get linkUnavailable => 'Bu cihazda dontkillmyapp.com açılamadı';
+	@override String get statusOk => 'Arka planda Ã§alÄ±ÅŸmasÄ±na izin veriliyor';
+	@override String get statusBlocked => 'Sistem ayarlarÄ± tarafÄ±ndan engellendi';
+	@override String get statusDegraded => 'Sistem ayarlarÄ± tarafÄ±ndan sÄ±nÄ±rlandÄ±rÄ±ldÄ±';
+	@override String get statusUnknown => 'HenÃ¼z kontrol edilmedi';
+	@override String get settingsUnavailable => 'Bu cihazda sistem ayarlarÄ± aÃ§Ä±lamadÄ±';
+	@override String get linkUnavailable => 'Bu cihazda dontkillmyapp.com aÃ§Ä±lamadÄ±';
 }
 
 // Path: downloads.groupings
@@ -3204,7 +3204,7 @@ class _Translations$downloads$groupings$tr extends Translations$downloads$groupi
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get library => 'Kitaplık';
+	@override String get library => 'KitaplÄ±k';
 	@override String get collections => 'Koleksiyonlar';
 }
 
@@ -3215,18 +3215,18 @@ class _Translations$companionRemote$session$tr extends Translations$companionRem
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get startingServer => 'Uzaktan kumanda sunucusu başlatılıyor...';
+	@override String get startingServer => 'Uzaktan kumanda sunucusu baÅŸlatÄ±lÄ±yor...';
 	@override String get hostAddress => 'Ana Bilgisayar Adresi';
-	@override String get connected => 'Bağlandı';
+	@override String get connected => 'BaÄŸlandÄ±';
 	@override String get serverRunning => 'Uzaktan kumanda sunucusu aktif';
 	@override String get serverStopped => 'Uzaktan kumanda sunucusu durduruldu';
-	@override String get serverRunningDescription => 'Ağınızdaki mobil cihazlar bu uygulamaya bağlanabilir';
-	@override String get serverStoppedDescription => 'Mobil cihazların bağlanmasına izin vermek için sunucuyu başlatın';
-	@override String get usePhoneToControl => 'Bu uygulamayı kontrol etmek için mobil cihazınızı kullanın';
-	@override String get startServer => 'Sunucuyu Başlat';
+	@override String get serverRunningDescription => 'AÄŸÄ±nÄ±zdaki mobil cihazlar bu uygulamaya baÄŸlanabilir';
+	@override String get serverStoppedDescription => 'Mobil cihazlarÄ±n baÄŸlanmasÄ±na izin vermek iÃ§in sunucuyu baÅŸlatÄ±n';
+	@override String get usePhoneToControl => 'Bu uygulamayÄ± kontrol etmek iÃ§in mobil cihazÄ±nÄ±zÄ± kullanÄ±n';
+	@override String get startServer => 'Sunucuyu BaÅŸlat';
 	@override String get stopServer => 'Sunucuyu Durdur';
-	@override String get minimize => 'Küçült';
-	@override String get manualAddressHint => 'Manuel bağlantı adresi:';
+	@override String get minimize => 'KÃ¼Ã§Ã¼lt';
+	@override String get manualAddressHint => 'Manuel baÄŸlantÄ± adresi:';
 }
 
 // Path: companionRemote.pairing
@@ -3236,21 +3236,21 @@ class _Translations$companionRemote$pairing$tr extends Translations$companionRem
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get discoveryDescription => 'Aynı Plex hesabına sahip Plezy cihazları burada görünür';
+	@override String get discoveryDescription => 'AynÄ± Plex hesabÄ±na sahip Frenzy cihazlarÄ± burada gÃ¶rÃ¼nÃ¼r';
 	@override String get hostAddressHint => '192.168.1.100:48632';
-	@override String get connecting => 'Bağlanılıyor...';
-	@override String get searchingForDevices => 'Cihazlar aranıyor...';
-	@override String get noDevicesFound => 'Ağınızda cihaz bulunamadı';
-	@override String get noDevicesHint => 'Masaüstünde Plezy\'yi açın ve aynı Wi-Fi ağını kullanın';
-	@override String get availableDevices => 'Kullanılabilir Cihazlar';
-	@override String get manualConnection => 'Manuel Bağlantı';
-	@override String get cryptoInitFailed => 'Güvenli bağlantı başlatılamadı. Önce Plex\'e giriş yapın.';
-	@override String get validationHostRequired => 'Lütfen ana bilgisayar adresini girin';
-	@override String get validationHostFormat => 'Biçim IP:port şeklinde olmalıdır (ör. 192.168.1.100:48632)';
-	@override String get connectionTimedOut => 'Bağlantı zaman aşımına uğradı. Her iki cihazda da aynı ağı kullanın.';
-	@override String get sessionNotFound => 'Cihaz bulunamadı. Plezy\'nin ana bilgisayarda çalıştığından emin olun.';
-	@override String get authFailed => 'Kimlik doğrulama başarısız oldu. Her iki cihazın da aynı Plex hesabına ihtiyacı var.';
-	@override String failedToConnect({required Object error}) => 'Bağlantı başarısız: ${error}';
+	@override String get connecting => 'BaÄŸlanÄ±lÄ±yor...';
+	@override String get searchingForDevices => 'Cihazlar aranÄ±yor...';
+	@override String get noDevicesFound => 'AÄŸÄ±nÄ±zda cihaz bulunamadÄ±';
+	@override String get noDevicesHint => 'MasaÃ¼stÃ¼nde Frenzy\'yi aÃ§Ä±n ve aynÄ± Wi-Fi aÄŸÄ±nÄ± kullanÄ±n';
+	@override String get availableDevices => 'KullanÄ±labilir Cihazlar';
+	@override String get manualConnection => 'Manuel BaÄŸlantÄ±';
+	@override String get cryptoInitFailed => 'GÃ¼venli baÄŸlantÄ± baÅŸlatÄ±lamadÄ±. Ã–nce Plex\'e giriÅŸ yapÄ±n.';
+	@override String get validationHostRequired => 'LÃ¼tfen ana bilgisayar adresini girin';
+	@override String get validationHostFormat => 'BiÃ§im IP:port ÅŸeklinde olmalÄ±dÄ±r (Ã¶r. 192.168.1.100:48632)';
+	@override String get connectionTimedOut => 'BaÄŸlantÄ± zaman aÅŸÄ±mÄ±na uÄŸradÄ±. Her iki cihazda da aynÄ± aÄŸÄ± kullanÄ±n.';
+	@override String get sessionNotFound => 'Cihaz bulunamadÄ±. Frenzy\'nin ana bilgisayarda Ã§alÄ±ÅŸtÄ±ÄŸÄ±ndan emin olun.';
+	@override String get authFailed => 'Kimlik doÄŸrulama baÅŸarÄ±sÄ±z oldu. Her iki cihazÄ±n da aynÄ± Plex hesabÄ±na ihtiyacÄ± var.';
+	@override String failedToConnect({required Object error}) => 'BaÄŸlantÄ± baÅŸarÄ±sÄ±z: ${error}';
 }
 
 // Path: companionRemote.remote
@@ -3260,33 +3260,33 @@ class _Translations$companionRemote$remote$tr extends Translations$companionRemo
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get disconnectConfirm => 'Uzaktan kumanda oturumundan ayrılmak istiyor musunuz?';
-	@override String get reconnecting => 'Yeniden bağlanılıyor...';
+	@override String get disconnectConfirm => 'Uzaktan kumanda oturumundan ayrÄ±lmak istiyor musunuz?';
+	@override String get reconnecting => 'Yeniden baÄŸlanÄ±lÄ±yor...';
 	@override String attemptOf({required Object current}) => 'Deneme ${current} / 5';
-	@override String get retryNow => 'Şimdi Tekrar Dene';
+	@override String get retryNow => 'Åžimdi Tekrar Dene';
 	@override String get tabRemote => 'Kumanda';
 	@override String get tabPlay => 'Oynat';
 	@override String get tabMore => 'Daha Fazla';
-	@override String get menu => 'Menü';
+	@override String get menu => 'MenÃ¼';
 	@override String get tabNavigation => 'Sekme Gezinmesi';
-	@override String get tabDiscover => 'Keşfet';
-	@override String get tabLibraries => 'Kitaplıklar';
+	@override String get tabDiscover => 'KeÅŸfet';
+	@override String get tabLibraries => 'KitaplÄ±klar';
 	@override String get tabSearch => 'Ara';
-	@override String get tabDownloads => 'İndirmeler';
+	@override String get tabDownloads => 'Ä°ndirmeler';
 	@override String get tabSettings => 'Ayarlar';
-	@override String get previous => 'Önceki';
+	@override String get previous => 'Ã–nceki';
 	@override String get playPause => 'Oynat/Duraklat';
 	@override String get next => 'Sonraki';
 	@override String get seekBack => 'Geri Sar';
 	@override String get stop => 'Durdur';
-	@override String get seekForward => 'İleri Sar';
+	@override String get seekForward => 'Ä°leri Sar';
 	@override String get volume => 'Ses';
-	@override String get volumeDown => 'Kıs';
-	@override String get volumeUp => 'Aç';
+	@override String get volumeDown => 'KÄ±s';
+	@override String get volumeUp => 'AÃ§';
 	@override String get fullscreen => 'Tam Ekran';
-	@override String get subtitles => 'Altyazılar';
+	@override String get subtitles => 'AltyazÄ±lar';
 	@override String get audio => 'Ses';
-	@override String get searchHint => 'Masaüstünde ara...';
+	@override String get searchHint => 'MasaÃ¼stÃ¼nde ara...';
 }
 
 // Path: companionRemote.errors
@@ -3296,14 +3296,14 @@ class _Translations$companionRemote$errors$tr extends Translations$companionRemo
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get noNetworkInterface => 'Ağ arabirimi bulunamadı';
-	@override String get authenticationFailed => 'Kimlik doğrulama başarısız oldu';
-	@override String serverStartFailed({required Object error}) => 'Uzaktan kumanda sunucusu başlatılamadı: ${error}';
-	@override String commandFailed({required Object error}) => 'Uzaktan komut gönderilemedi: ${error}';
-	@override String get joinTimedOut => 'Oturuma katılma zaman aşımına uğradı';
-	@override String get failedToConnectAnyAddress => 'Hiçbir adrese bağlanılamadı';
-	@override String connectionLostAfterAttempts({required Object attempts}) => '${attempts} denemeden sonra bağlantı kesildi';
-	@override String get connectionLost => 'Bağlantı kesildi';
+	@override String get noNetworkInterface => 'AÄŸ arabirimi bulunamadÄ±';
+	@override String get authenticationFailed => 'Kimlik doÄŸrulama baÅŸarÄ±sÄ±z oldu';
+	@override String serverStartFailed({required Object error}) => 'Uzaktan kumanda sunucusu baÅŸlatÄ±lamadÄ±: ${error}';
+	@override String commandFailed({required Object error}) => 'Uzaktan komut gÃ¶nderilemedi: ${error}';
+	@override String get joinTimedOut => 'Oturuma katÄ±lma zaman aÅŸÄ±mÄ±na uÄŸradÄ±';
+	@override String get failedToConnectAnyAddress => 'HiÃ§bir adrese baÄŸlanÄ±lamadÄ±';
+	@override String connectionLostAfterAttempts({required Object attempts}) => '${attempts} denemeden sonra baÄŸlantÄ± kesildi';
+	@override String get connectionLost => 'BaÄŸlantÄ± kesildi';
 }
 
 // Path: services.names
@@ -3327,8 +3327,8 @@ class _Translations$services$simklReconnect$tr extends Translations$services$sim
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Simkl\'i Yeniden Bağla';
-	@override String get subtitle => 'Simkl, bu bağlantının kullandığı giriş yöntemini kullanımdan kaldırıyor. Yeniden bağlandığınızda Plezy\'yi onaylamanız için simkl.com açılır — Plezy şifrenizi asla görmez. İzleme geçmişiniz Simkl\'de kalır.';
+	@override String get title => 'Simkl\'i Yeniden BaÄŸla';
+	@override String get subtitle => 'Simkl, bu baÄŸlantÄ±nÄ±n kullandÄ±ÄŸÄ± giriÅŸ yÃ¶ntemini kullanÄ±mdan kaldÄ±rÄ±yor. Yeniden baÄŸlandÄ±ÄŸÄ±nÄ±zda Frenzy\'yi onaylamanÄ±z iÃ§in simkl.com aÃ§Ä±lÄ±r â€” Plezy ÅŸifrenizi asla gÃ¶rmez. Ä°zleme geÃ§miÅŸiniz Simkl\'de kalÄ±r.';
 }
 
 // Path: services.deviceCode
@@ -3338,12 +3338,12 @@ class _Translations$services$deviceCode$tr extends Translations$services$deviceC
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String title({required Object service}) => 'Plezy\'yi ${service} üzerinde etkinleştirin';
-	@override String get instructions => 'QR kodunu tarayın veya aşağıdaki adresi ziyaret edip bu kodu girin:';
-	@override String openToActivate({required Object service}) => 'Etkinleştirmek için ${service} servisini açın';
-	@override String get copyCode => 'Etkinleştirme kodunu kopyala';
-	@override String get waitingForAuthorization => 'Yetkilendirme bekleniyor…';
-	@override String get codeCopied => 'Kod kopyalandı';
+	@override String title({required Object service}) => 'Frenzy\'yi ${service} Ã¼zerinde etkinleÅŸtirin';
+	@override String get instructions => 'QR kodunu tarayÄ±n veya aÅŸaÄŸÄ±daki adresi ziyaret edip bu kodu girin:';
+	@override String openToActivate({required Object service}) => 'EtkinleÅŸtirmek iÃ§in ${service} servisini aÃ§Ä±n';
+	@override String get copyCode => 'EtkinleÅŸtirme kodunu kopyala';
+	@override String get waitingForAuthorization => 'Yetkilendirme bekleniyorâ€¦';
+	@override String get codeCopied => 'Kod kopyalandÄ±';
 }
 
 // Path: services.oauthProxy
@@ -3353,9 +3353,9 @@ class _Translations$services$oauthProxy$tr extends Translations$services$oauthPr
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String title({required Object service}) => '${service} servisine giriş yapın';
-	@override String get body => 'Bu QR kodunu tarayın veya URL\'yi herhangi bir cihazda açın.';
-	@override String openToSignIn({required Object service}) => 'Giriş yapmak için ${service} servisini açın';
+	@override String title({required Object service}) => '${service} servisine giriÅŸ yapÄ±n';
+	@override String get body => 'Bu QR kodunu tarayÄ±n veya URL\'yi herhangi bir cihazda aÃ§Ä±n.';
+	@override String openToSignIn({required Object service}) => 'GiriÅŸ yapmak iÃ§in ${service} servisini aÃ§Ä±n';
 }
 
 // Path: services.pendingAuth
@@ -3365,8 +3365,8 @@ class _Translations$services$pendingAuth$tr extends Translations$services$pendin
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get copyUrl => 'Giriş URL\'sini kopyala';
-	@override String get urlCopied => 'URL kopyalandı';
+	@override String get copyUrl => 'GiriÅŸ URL\'sini kopyala';
+	@override String get urlCopied => 'URL kopyalandÄ±';
 }
 
 // Path: services.libraryFilter
@@ -3376,18 +3376,18 @@ class _Translations$services$libraryFilter$tr extends Translations$services$libr
 	final TranslationsTr _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Kitaplık filtresi';
-	@override String get subtitleAllSyncing => 'Tüm kitaplıklar eşitleniyor';
-	@override String get subtitleNoneSyncing => 'Hiçbir şey eşitlenmiyor';
+	@override String get title => 'KitaplÄ±k filtresi';
+	@override String get subtitleAllSyncing => 'TÃ¼m kitaplÄ±klar eÅŸitleniyor';
+	@override String get subtitleNoneSyncing => 'HiÃ§bir ÅŸey eÅŸitlenmiyor';
 	@override String subtitleBlocked({required Object count}) => '${count} engellendi';
 	@override String subtitleAllowed({required Object count}) => '${count} izin verildi';
 	@override String get mode => 'Filtre modu';
 	@override String get modeBlacklist => 'Kara Liste';
 	@override String get modeWhitelist => 'Beyaz Liste';
-	@override String get modeHintBlacklist => 'Aşağıda işaretlenenler dışındaki tüm kitaplıkları eşitle.';
-	@override String get modeHintWhitelist => 'Yalnızca aşağıda işaretlenen kitaplıkları eşitle.';
-	@override String get libraries => 'Kitaplıklar';
-	@override String get noLibraries => 'Kitaplık bulunmuyor';
+	@override String get modeHintBlacklist => 'AÅŸaÄŸÄ±da iÅŸaretlenenler dÄ±ÅŸÄ±ndaki tÃ¼m kitaplÄ±klarÄ± eÅŸitle.';
+	@override String get modeHintWhitelist => 'YalnÄ±zca aÅŸaÄŸÄ±da iÅŸaretlenen kitaplÄ±klarÄ± eÅŸitle.';
+	@override String get libraries => 'KitaplÄ±klar';
+	@override String get noLibraries => 'KitaplÄ±k bulunmuyor';
 }
 
 /// The flat map containing all translations for locale <tr>.
@@ -3398,25 +3398,25 @@ class _Translations$services$libraryFilter$tr extends Translations$services$libr
 extension on TranslationsTr {
 	dynamic _flatMapFunction(String path) {
 		return switch (path) {
-			'app.title' => 'Plezy',
+			'app.title' => 'Frenzy',
 			'appIcon.title' => 'Uygulama simgesi',
-			'appIcon.defaultIcon' => 'Varsayılan',
+			'appIcon.defaultIcon' => 'VarsayÄ±lan',
 			'appIcon.current' => 'Mevcut simge',
 			'appIcon.locked' => 'Tema ve Simge Paketi\'ne dahil',
 			'appIcon.lockedHint' => 'Alternatif simgeler Tema ve Simge Paketi\'ne dahildir.',
-			'appIcon.changeFailed' => 'Uygulama simgesi değiştirilemedi',
-			'appIcon.launcherHint' => 'Yeni simge, Plezy\'den çıktığınızda ana ekranınızda görünür.',
-			'appIcon.tvLauncherHint' => 'Yeni banner, Plezy\'den çıktığınızda görünür. Android TV, TV yeniden başlatılana kadar eskisini göstermeye devam edebilir.',
-			'appIcon.names.midnight' => 'Gece Yarısı',
+			'appIcon.changeFailed' => 'Uygulama simgesi deÄŸiÅŸtirilemedi',
+			'appIcon.launcherHint' => 'Yeni simge, Frenzy\'den Ã§Ä±ktÄ±ÄŸÄ±nÄ±zda ana ekranÄ±nÄ±zda gÃ¶rÃ¼nÃ¼r.',
+			'appIcon.tvLauncherHint' => 'Yeni banner, Frenzy\'den Ã§Ä±ktÄ±ÄŸÄ±nÄ±zda gÃ¶rÃ¼nÃ¼r. Android TV, TV yeniden baÅŸlatÄ±lana kadar eskisini gÃ¶stermeye devam edebilir.',
+			'appIcon.names.midnight' => 'Gece YarÄ±sÄ±',
 			'appIcon.names.ember' => 'Kor',
-			'appIcon.names.paper' => 'Kâğıt',
+			'appIcon.names.paper' => 'KÃ¢ÄŸÄ±t',
 			'appIcon.names.oled' => 'OLED',
-			'appIcon.names.line' => 'Çizgi',
+			'appIcon.names.line' => 'Ã‡izgi',
 			'appIcon.names.ocean' => 'Okyanus',
 			'appIcon.names.ultraviolet' => 'Ultraviyole',
 			'appIcon.names.matcha' => 'Matcha',
-			'appIcon.names.sunset' => 'Gün Batımı',
-			'appIcon.names.gold' => 'Altın',
+			'appIcon.names.sunset' => 'GÃ¼n BatÄ±mÄ±',
+			'appIcon.names.gold' => 'AltÄ±n',
 			'appIcon.names.titanium' => 'Titanyum',
 			'appIcon.names.glass' => 'Cam',
 			'appIcon.names.crt' => 'CRT',
@@ -3424,50 +3424,50 @@ extension on TranslationsTr {
 			'appIcon.names.synthwave' => 'Synthwave',
 			'appIcon.names.pixel' => 'Piksel',
 			'appIcon.names.neon' => 'Neon',
-			'appIcon.names.sticker' => 'Çıkartma',
+			'appIcon.names.sticker' => 'Ã‡Ä±kartma',
 			'appIcon.names.ticket' => 'Bilet',
 			'appIcon.names.pop' => 'Pop',
 			'appIcon.names.strata' => 'Katmanlar',
 			'appIcon.names.facet' => 'Faset',
 			'appIcon.names.tilde' => 'Tilde',
-			'auth.signInWithPlex' => 'Plex ile Giriş Yap',
-			'auth.showQRCode' => 'QR Kodunu Göster',
-			'auth.authenticate' => 'Doğrula',
-			'auth.authenticationTimeout' => 'Doğrulama zaman aşımına uğradı. Lütfen tekrar deneyin.',
-			'auth.scanQRToSignIn' => 'Giriş yapmak için bu QR kodunu tarayın',
-			'auth.waitingForAuth' => 'Doğrulama bekleniyor...\nTarayıcınızdan giriş yapın.',
-			'auth.useBrowser' => 'Tarayıcı kullan',
+			'auth.signInWithPlex' => 'Plex ile GiriÅŸ Yap',
+			'auth.showQRCode' => 'QR Kodunu GÃ¶ster',
+			'auth.authenticate' => 'DoÄŸrula',
+			'auth.authenticationTimeout' => 'DoÄŸrulama zaman aÅŸÄ±mÄ±na uÄŸradÄ±. LÃ¼tfen tekrar deneyin.',
+			'auth.scanQRToSignIn' => 'GiriÅŸ yapmak iÃ§in bu QR kodunu tarayÄ±n',
+			'auth.waitingForAuth' => 'DoÄŸrulama bekleniyor...\nTarayÄ±cÄ±nÄ±zdan giriÅŸ yapÄ±n.',
+			'auth.useBrowser' => 'TarayÄ±cÄ± kullan',
 			'auth.or' => 'veya',
-			'auth.connectToMediaBrowser' => ({required Object product}) => '${product} ile Bağlan',
+			'auth.connectToMediaBrowser' => ({required Object product}) => '${product} ile BaÄŸlan',
 			'auth.quickConnect' => 'Quick Connect',
-			'auth.useQuickConnect' => 'Hızlı Bağlantıyı Kullan',
-			'auth.quickConnectInstructions' => 'Jellyfin\'de Hızlı Bağlantı\'yı açın ve bu kodu girin.',
-			'auth.quickConnectWaiting' => 'Onay bekleniyor…',
-			'auth.quickConnectCancel' => 'İptal',
-			'auth.quickConnectExpired' => 'Hızlı Bağlantı süresi doldu. Tekrar deneyin.',
-			'auth.localDataRecoveryRequired' => 'Plezy yerel giriş ve bekleyen oynatma verilerini güvenli bir şekilde kurtaramadı. Lütfen tekrar giriş yapın.',
+			'auth.useQuickConnect' => 'HÄ±zlÄ± BaÄŸlantÄ±yÄ± Kullan',
+			'auth.quickConnectInstructions' => 'Jellyfin\'de HÄ±zlÄ± BaÄŸlantÄ±\'yÄ± aÃ§Ä±n ve bu kodu girin.',
+			'auth.quickConnectWaiting' => 'Onay bekleniyorâ€¦',
+			'auth.quickConnectCancel' => 'Ä°ptal',
+			'auth.quickConnectExpired' => 'HÄ±zlÄ± BaÄŸlantÄ± sÃ¼resi doldu. Tekrar deneyin.',
+			'auth.localDataRecoveryRequired' => 'Frenzy yerel giriÅŸ ve bekleyen oynatma verilerini gÃ¼venli bir ÅŸekilde kurtaramadÄ±. LÃ¼tfen tekrar giriÅŸ yapÄ±n.',
 			'auth.pinCheckRejected' => 'Plex PIN denetimi reddedildi',
-			'common.cancel' => 'İptal',
+			'common.cancel' => 'Ä°ptal',
 			'common.save' => 'Kaydet',
 			'common.close' => 'Kapat',
 			'common.clear' => 'Temizle',
-			'common.reset' => 'Sıfırla',
+			'common.reset' => 'SÄ±fÄ±rla',
 			'common.later' => 'Daha Sonra',
-			'common.submit' => 'Gönder',
+			'common.submit' => 'GÃ¶nder',
 			'common.confirm' => 'Onayla',
 			'common.retry' => 'Tekrar Dene',
-			'common.logout' => 'Çıkış Yap',
+			'common.logout' => 'Ã‡Ä±kÄ±ÅŸ Yap',
 			'common.unknown' => 'Bilinmiyor',
 			'common.refresh' => 'Yenile',
 			'common.yes' => 'Evet',
-			'common.no' => 'Hayır',
+			'common.no' => 'HayÄ±r',
 			'common.delete' => 'Sil',
-			'common.edit' => 'Düzenle',
-			'common.shuffle' => 'Karıştır',
+			'common.edit' => 'DÃ¼zenle',
+			'common.shuffle' => 'KarÄ±ÅŸtÄ±r',
 			'common.addTo' => 'Ekle...',
-			'common.createNew' => 'Yeni Oluştur',
-			'common.connect' => 'Bağlan',
-			'common.disconnect' => 'Bağlantıyı Kes',
+			'common.createNew' => 'Yeni OluÅŸtur',
+			'common.connect' => 'BaÄŸlan',
+			'common.disconnect' => 'BaÄŸlantÄ±yÄ± Kes',
 			'common.play' => 'Oynat',
 			'common.pause' => 'Duraklat',
 			'common.resume' => 'Devam Et',
@@ -3478,23 +3478,23 @@ extension on TranslationsTr {
 			'common.settings' => 'Ayarlar',
 			'common.mute' => 'Sesi Kapat',
 			'common.ok' => 'Tamam',
-			'common.off' => 'Kapalı',
-			'common.options' => 'Seçenekler',
+			'common.off' => 'KapalÄ±',
+			'common.options' => 'SeÃ§enekler',
 			'common.seasonNumber' => ({required Object number}) => 'Sezon ${number}',
-			'common.episodeNumberTitle' => ({required Object number, required Object title}) => 'Bölüm ${number} - ${title}',
-			'common.chapterNumber' => ({required Object number}) => 'Kısım ${number}',
-			'common.reconnect' => 'Yeniden Bağlan',
-			'common.viewAll' => 'Tümünü Gör',
-			'common.checkingNetwork' => 'Ağ kontrol ediliyor...',
-			'common.loadingServers' => 'Sunucular yükleniyor...',
-			'common.connectingToServers' => 'Sunuculara bağlanılıyor...',
-			'common.startingOfflineMode' => 'Çevrimdışı mod başlatılıyor...',
-			'common.loading' => 'Yükleniyor...',
+			'common.episodeNumberTitle' => ({required Object number, required Object title}) => 'BÃ¶lÃ¼m ${number} - ${title}',
+			'common.chapterNumber' => ({required Object number}) => 'KÄ±sÄ±m ${number}',
+			'common.reconnect' => 'Yeniden BaÄŸlan',
+			'common.viewAll' => 'TÃ¼mÃ¼nÃ¼ GÃ¶r',
+			'common.checkingNetwork' => 'AÄŸ kontrol ediliyor...',
+			'common.loadingServers' => 'Sunucular yÃ¼kleniyor...',
+			'common.connectingToServers' => 'Sunuculara baÄŸlanÄ±lÄ±yor...',
+			'common.startingOfflineMode' => 'Ã‡evrimdÄ±ÅŸÄ± mod baÅŸlatÄ±lÄ±yor...',
+			'common.loading' => 'YÃ¼kleniyor...',
 			'common.fullscreen' => 'Tam Ekran',
-			'common.exitFullscreen' => 'Tam Ekrandan Çık',
-			'common.pressBackAgainToExit' => 'Çıkmak için tekrar geri tuşuna basın',
-			'common.ratingSource.critic' => 'Eleştirmenler',
-			'common.ratingSource.audience' => 'İzleyiciler',
+			'common.exitFullscreen' => 'Tam Ekrandan Ã‡Ä±k',
+			'common.pressBackAgainToExit' => 'Ã‡Ä±kmak iÃ§in tekrar geri tuÅŸuna basÄ±n',
+			'common.ratingSource.critic' => 'EleÅŸtirmenler',
+			'common.ratingSource.audience' => 'Ä°zleyiciler',
 			'common.ratingSource.imdb' => 'IMDb',
 			'common.ratingSource.tmdb' => 'TMDB',
 			'common.ratingSource.rottenTomatoes' => 'Rotten Tomatoes',
@@ -3502,7 +3502,7 @@ extension on TranslationsTr {
 			'common.ratingSource.mal' => 'MyAnimeList',
 			'common.ratingSource.anilist' => 'AniList',
 			'common.ratingSource.trakt' => 'Trakt',
-			'common.ratingSource.rottenTomatoesCritic' => 'Rotten Tomatoes eleştirmenleri',
+			'common.ratingSource.rottenTomatoesCritic' => 'Rotten Tomatoes eleÅŸtirmenleri',
 			'common.ratingSource.rottenTomatoesAudience' => 'Rotten Tomatoes izleyicileri',
 			'common.ratingSource.metacritic' => 'Metacritic',
 			'common.ratingSource.letterboxd' => 'Letterboxd',
@@ -3512,617 +3512,617 @@ extension on TranslationsTr {
 			'common.mediaKind.movie' => 'Film',
 			'common.mediaKind.show' => 'Dizi',
 			'common.mediaKind.season' => 'Sezon',
-			'common.mediaKind.episode' => 'Bölüm',
-			'common.mediaKind.artist' => 'Sanatçı',
-			'common.mediaKind.album' => 'Albüm',
-			'common.mediaKind.track' => 'Parça',
+			'common.mediaKind.episode' => 'BÃ¶lÃ¼m',
+			'common.mediaKind.artist' => 'SanatÃ§Ä±',
+			'common.mediaKind.album' => 'AlbÃ¼m',
+			'common.mediaKind.track' => 'ParÃ§a',
 			'common.mediaKind.collection' => 'Koleksiyon',
 			'common.mediaKind.playlist' => 'Oynatma listesi',
 			'common.mediaKind.clip' => 'Klip',
-			'common.mediaKind.photo' => 'Fotoğraf',
-			'common.mediaKind.folder' => 'Klasör',
+			'common.mediaKind.photo' => 'FotoÄŸraf',
+			'common.mediaKind.folder' => 'KlasÃ¶r',
 			'screens.licenses' => 'Lisanslar',
-			'screens.switchProfile' => 'Profil Değiştir',
-			'screens.subtitleStyling' => 'Altyazı Biçimlendirmesi',
+			'screens.switchProfile' => 'Profil DeÄŸiÅŸtir',
+			'screens.subtitleStyling' => 'AltyazÄ± BiÃ§imlendirmesi',
 			'screens.mpvConfig' => 'mpv.conf',
-			'screens.logs' => 'Günlükler',
-			'update.available' => 'Güncelleme Mevcut',
-			'update.versionAvailable' => ({required Object version}) => 'Sürüm ${version} kullanılabilir',
+			'screens.logs' => 'GÃ¼nlÃ¼kler',
+			'update.available' => 'GÃ¼ncelleme Mevcut',
+			'update.versionAvailable' => ({required Object version}) => 'SÃ¼rÃ¼m ${version} kullanÄ±labilir',
 			'update.currentVersion' => ({required Object version}) => 'Mevcut: ${version}',
-			'update.skipVersion' => 'Bu Sürümü Atla',
-			'update.viewRelease' => 'Sürümü Görüntüle',
-			'update.latestVersion' => 'En son sürümü kullanıyorsunuz',
-			'update.checkFailed' => 'Güncellemeler kontrol edilemedi',
+			'update.skipVersion' => 'Bu SÃ¼rÃ¼mÃ¼ Atla',
+			'update.viewRelease' => 'SÃ¼rÃ¼mÃ¼ GÃ¶rÃ¼ntÃ¼le',
+			'update.latestVersion' => 'En son sÃ¼rÃ¼mÃ¼ kullanÄ±yorsunuz',
+			'update.checkFailed' => 'GÃ¼ncellemeler kontrol edilemedi',
 			'supporter.title' => 'Tema ve Simge Paketi',
-			'supporter.intro' => 'Kozmetik ekstralar ekleyen isteğe bağlı, tek seferlik bir satın alım:',
-			'supporter.presetThemes' => 'Hazır temalar',
-			'supporter.presetThemesDescription' => 'Kor, Buzul, Orman, Erik ve Kâğıt',
-			'supporter.customTheme' => 'Özel tema',
-			'supporter.customThemeDescription' => 'Her rengi kendiniz seçin',
+			'supporter.intro' => 'Kozmetik ekstralar ekleyen isteÄŸe baÄŸlÄ±, tek seferlik bir satÄ±n alÄ±m:',
+			'supporter.presetThemes' => 'HazÄ±r temalar',
+			'supporter.presetThemesDescription' => 'Kor, Buzul, Orman, Erik ve KÃ¢ÄŸÄ±t',
+			'supporter.customTheme' => 'Ã–zel tema',
+			'supporter.customThemeDescription' => 'Her rengi kendiniz seÃ§in',
 			'supporter.appIcons' => 'Uygulama simgeleri',
-			'supporter.appIconsDescription' => 'Alternatif bir Plezy simgesi seçin',
-			'supporter.buy' => ({required Object price}) => '${price} karşılığında satın al',
-			'supporter.loadingPrice' => 'Fiyat yükleniyor...',
-			'supporter.restore' => 'Satın Alımları Geri Yükle',
-			'supporter.pending' => 'Satın alımınız ödeme veya onay bekliyor. Mağaza işlemi tamamladığı anda ekstraların kilidi açılır.',
-			'supporter.thankYouTitle' => 'Satın aldığınız için teşekkürler',
-			'supporter.thankYouBody' => 'Tema ve Simge Paketi\'nin kilidi açıldı.',
-			'supporter.tileSubtitle' => 'Temaların ve uygulama simgelerinin kilidini tek seferlik bir satın alımla açın',
-			'supporter.tileSubtitleThemesOnly' => 'Temaların kilidini tek seferlik bir satın alımla açın',
-			'supporter.tileUnlocked' => 'Kilidi açıldı — satın aldığınız için teşekkürler',
-			'supporter.errors.storeUnavailable' => 'Satın alımlar kullanılamıyor. Mağazada oturum açtığınızdan ve bu cihazda satın alımlara izin verildiğinden emin olun.',
-			'supporter.errors.productNotFound' => 'Tema ve Simge Paketi şu anda mağazanızda kullanılamıyor.',
-			'supporter.errors.productQueryFailed' => 'Fiyat yüklenemedi. Bağlantınızı kontrol edip tekrar deneyin.',
-			'supporter.errors.purchaseFailed' => 'Satın alım gerçekleşmedi. Tekrar deneyin.',
-			'supporter.errors.restoreFailed' => 'Satın alımınızı geri yüklemek için mağazaya ulaşılamadı. Tekrar deneyin.',
-			'supporter.errors.nothingToRestore' => 'Bu mağaza hesabı için Tema ve Simge Paketi satın alımı bulunamadı.',
+			'supporter.appIconsDescription' => 'Alternatif bir Frenzy simgesi seÃ§in',
+			'supporter.buy' => ({required Object price}) => '${price} karÅŸÄ±lÄ±ÄŸÄ±nda satÄ±n al',
+			'supporter.loadingPrice' => 'Fiyat yÃ¼kleniyor...',
+			'supporter.restore' => 'SatÄ±n AlÄ±mlarÄ± Geri YÃ¼kle',
+			'supporter.pending' => 'SatÄ±n alÄ±mÄ±nÄ±z Ã¶deme veya onay bekliyor. MaÄŸaza iÅŸlemi tamamladÄ±ÄŸÄ± anda ekstralarÄ±n kilidi aÃ§Ä±lÄ±r.',
+			'supporter.thankYouTitle' => 'SatÄ±n aldÄ±ÄŸÄ±nÄ±z iÃ§in teÅŸekkÃ¼rler',
+			'supporter.thankYouBody' => 'Tema ve Simge Paketi\'nin kilidi aÃ§Ä±ldÄ±.',
+			'supporter.tileSubtitle' => 'TemalarÄ±n ve uygulama simgelerinin kilidini tek seferlik bir satÄ±n alÄ±mla aÃ§Ä±n',
+			'supporter.tileSubtitleThemesOnly' => 'TemalarÄ±n kilidini tek seferlik bir satÄ±n alÄ±mla aÃ§Ä±n',
+			'supporter.tileUnlocked' => 'Kilidi aÃ§Ä±ldÄ± â€” satÄ±n aldÄ±ÄŸÄ±nÄ±z iÃ§in teÅŸekkÃ¼rler',
+			'supporter.errors.storeUnavailable' => 'SatÄ±n alÄ±mlar kullanÄ±lamÄ±yor. MaÄŸazada oturum aÃ§tÄ±ÄŸÄ±nÄ±zdan ve bu cihazda satÄ±n alÄ±mlara izin verildiÄŸinden emin olun.',
+			'supporter.errors.productNotFound' => 'Tema ve Simge Paketi ÅŸu anda maÄŸazanÄ±zda kullanÄ±lamÄ±yor.',
+			'supporter.errors.productQueryFailed' => 'Fiyat yÃ¼klenemedi. BaÄŸlantÄ±nÄ±zÄ± kontrol edip tekrar deneyin.',
+			'supporter.errors.purchaseFailed' => 'SatÄ±n alÄ±m gerÃ§ekleÅŸmedi. Tekrar deneyin.',
+			'supporter.errors.restoreFailed' => 'SatÄ±n alÄ±mÄ±nÄ±zÄ± geri yÃ¼klemek iÃ§in maÄŸazaya ulaÅŸÄ±lamadÄ±. Tekrar deneyin.',
+			'supporter.errors.nothingToRestore' => 'Bu maÄŸaza hesabÄ± iÃ§in Tema ve Simge Paketi satÄ±n alÄ±mÄ± bulunamadÄ±.',
 			'settings.title' => 'Ayarlar',
-			'settings.supportDeveloper' => 'Plezy\'yi Destekleyin',
-			'settings.supportDeveloperDescription' => 'Geliştirmeyi fonlamak için Liberapay üzerinden bağış yapın',
+			'settings.supportDeveloper' => 'Frenzy\'yi Destekleyin',
+			'settings.supportDeveloperDescription' => 'GeliÅŸtirmeyi fonlamak iÃ§in Liberapay Ã¼zerinden baÄŸÄ±ÅŸ yapÄ±n',
 			'settings.language' => 'Dil',
 			'settings.theme' => 'Tema',
-			'settings.appearance' => 'Görünüm',
+			'settings.appearance' => 'GÃ¶rÃ¼nÃ¼m',
 			'settings.videoPlayback' => 'Video Oynatma',
-			'settings.videoPlaybackDescription' => 'Oynatma davranışını yapılandırın',
-			'settings.advanced' => 'Gelişmiş',
-			'settings.episodePosterMode' => 'Bölüm Afiş Stili',
-			'settings.seriesPoster' => 'Dizi Afişi',
-			'settings.seasonPoster' => 'Sezon Afişi',
-			'settings.episodeThumbnail' => 'Küçük Resim',
-			'settings.showHeroSectionDescription' => 'Ana ekranda öne çıkan içerik atlıkarıncasını göster',
+			'settings.videoPlaybackDescription' => 'Oynatma davranÄ±ÅŸÄ±nÄ± yapÄ±landÄ±rÄ±n',
+			'settings.advanced' => 'GeliÅŸmiÅŸ',
+			'settings.episodePosterMode' => 'BÃ¶lÃ¼m AfiÅŸ Stili',
+			'settings.seriesPoster' => 'Dizi AfiÅŸi',
+			'settings.seasonPoster' => 'Sezon AfiÅŸi',
+			'settings.episodeThumbnail' => 'KÃ¼Ã§Ã¼k Resim',
+			'settings.showHeroSectionDescription' => 'Ana ekranda Ã¶ne Ã§Ä±kan iÃ§erik atlÄ±karÄ±ncasÄ±nÄ± gÃ¶ster',
 			'settings.secondsLabel' => 'Saniye',
 			'settings.minutesLabel' => 'Dakika',
 			'settings.secondsShort' => 'sn',
 			'settings.minutesShort' => 'dk',
-			'settings.durationHint' => ({required Object min, required Object max}) => 'Süre girin (${min}-${max})',
+			'settings.durationHint' => ({required Object min, required Object max}) => 'SÃ¼re girin (${min}-${max})',
 			'settings.systemTheme' => 'Sistem',
-			'settings.lightTheme' => 'Açık',
+			'settings.lightTheme' => 'AÃ§Ä±k',
 			'settings.darkTheme' => 'Koyu',
 			'settings.oledTheme' => 'OLED',
 			'settings.emberTheme' => 'Kor',
 			'settings.glacierTheme' => 'Buzul',
 			'settings.forestTheme' => 'Orman',
 			'settings.plumTheme' => 'Erik',
-			'settings.paperTheme' => 'Kâğıt',
-			'settings.libraryDensity' => 'Kitaplık Yoğunluğu',
-			'settings.displayScale' => 'Ekran ölçeği',
-			'settings.compact' => 'Sıkışık',
+			'settings.paperTheme' => 'KÃ¢ÄŸÄ±t',
+			'settings.libraryDensity' => 'KitaplÄ±k YoÄŸunluÄŸu',
+			'settings.displayScale' => 'Ekran Ã¶lÃ§eÄŸi',
+			'settings.compact' => 'SÄ±kÄ±ÅŸÄ±k',
 			'settings.comfortable' => 'Rahat',
-			'settings.gridSpacing' => 'Izgara Aralığı',
-			'settings.gridSpacingTight' => 'Sıkı',
+			'settings.gridSpacing' => 'Izgara AralÄ±ÄŸÄ±',
+			'settings.gridSpacingTight' => 'SÄ±kÄ±',
 			'settings.gridSpacingNormal' => 'Normal',
-			'settings.gridSpacingSpacious' => 'Geniş',
-			'settings.tvCornerSpotlightBackdrop' => 'Köşe Öne Çıkan Arka Plan',
-			'settings.tvCornerSpotlightBackdropDescription' => 'Arka planı ekranı kaplamak yerine sağ üst köşede göster',
-			'settings.viewMode' => 'Görünüm Modu',
+			'settings.gridSpacingSpacious' => 'GeniÅŸ',
+			'settings.tvCornerSpotlightBackdrop' => 'KÃ¶ÅŸe Ã–ne Ã‡Ä±kan Arka Plan',
+			'settings.tvCornerSpotlightBackdropDescription' => 'Arka planÄ± ekranÄ± kaplamak yerine saÄŸ Ã¼st kÃ¶ÅŸede gÃ¶ster',
+			'settings.viewMode' => 'GÃ¶rÃ¼nÃ¼m Modu',
 			'settings.gridView' => 'Izgara',
 			'settings.listView' => 'Liste',
-			'settings.showHeroSection' => 'Öne Çıkan Bölümünü Göster',
-			'settings.continueWatchingAction' => 'İzlemeye Devam Et Eylemi',
+			'settings.showHeroSection' => 'Ã–ne Ã‡Ä±kan BÃ¶lÃ¼mÃ¼nÃ¼ GÃ¶ster',
+			'settings.continueWatchingAction' => 'Ä°zlemeye Devam Et Eylemi',
 			'settings.continueWatchingPlay' => 'Oynat',
-			'settings.continueWatchingDetails' => 'Detayları Aç',
-			'settings.episodeAction' => 'Bölüm Eylemi',
+			'settings.continueWatchingDetails' => 'DetaylarÄ± AÃ§',
+			'settings.episodeAction' => 'BÃ¶lÃ¼m Eylemi',
 			'settings.episodePlay' => 'Oynat',
-			'settings.episodeDetails' => 'Detayları Aç',
-			'settings.useGlobalHubs' => 'Ana Sayfa Düzenini Kullan',
-			'settings.useGlobalHubsDescription' => 'Birleştirilmiş ana sayfa bölümlerini göster. Aksi takdirde kitaplık önerilerini kullanır.',
-			'settings.showServerNameOnHubs' => 'Bölümlerde Sunucu Adını Göster',
-			'settings.showServerNameOnHubsDescription' => 'Bölüm başlıklarında her zaman sunucu adlarını göster.',
-			'settings.groupLibrariesByServer' => 'Kitaplıkları Sunucuya Göre Grupla',
-			'settings.groupLibrariesByServerDescription' => 'Yan menü kitaplıklarını her medya sunucusunun altında grupla.',
-			'settings.alwaysKeepSidebarOpen' => 'Yan Menüyü Her Zaman Açık Tut',
-			'settings.alwaysKeepSidebarOpenDescription' => 'Yan menü genişletilmiş kalır ve içerik alanı buna göre ayarlanır',
-			'settings.showUnwatchedCount' => 'İzlenmemiş Sayısını Göster',
-			'settings.showUnwatchedCountDescription' => 'Dizilerde ve sezonlarda izlenmemiş bölüm sayısını göster',
-			'settings.showWatchedIndicators' => 'İzlendi İşaretlerini Göster',
-			'settings.showWatchedIndicatorsDescription' => 'İzlenen film, dizi ve bölümlerde onay işareti göster',
-			'settings.showEpisodeNumberOnCards' => 'Kartlarda Bölüm Numarasını Göster',
-			'settings.showEpisodeNumberOnCardsDescription' => 'Bölüm kartlarında sezon ve bölüm numarasını göster',
-			'settings.showSeasonPostersOnTabs' => 'Sekmelerde Sezon Afişlerini Göster',
-			'settings.showSeasonPostersOnTabsDescription' => 'Her sezonun afişini sekmesinin üzerinde göster',
-			'settings.tvFullCardLayout' => 'Tam TV Kartları',
-			'settings.tvFullCardLayoutDescription' => 'Oyuncu isimleri üzerinde katmanlanmış yalnızca görsel içeren TV kartları kullan',
-			'settings.focusGlow' => 'Odak Parıltısı',
-			'settings.focusGlowDescription' => 'Odaklanılan kartın etrafına hafif bir parıltı çiz',
-			'settings.visualEffects' => 'Görsel Efektler',
+			'settings.episodeDetails' => 'DetaylarÄ± AÃ§',
+			'settings.useGlobalHubs' => 'Ana Sayfa DÃ¼zenini Kullan',
+			'settings.useGlobalHubsDescription' => 'BirleÅŸtirilmiÅŸ ana sayfa bÃ¶lÃ¼mlerini gÃ¶ster. Aksi takdirde kitaplÄ±k Ã¶nerilerini kullanÄ±r.',
+			'settings.showServerNameOnHubs' => 'BÃ¶lÃ¼mlerde Sunucu AdÄ±nÄ± GÃ¶ster',
+			'settings.showServerNameOnHubsDescription' => 'BÃ¶lÃ¼m baÅŸlÄ±klarÄ±nda her zaman sunucu adlarÄ±nÄ± gÃ¶ster.',
+			'settings.groupLibrariesByServer' => 'KitaplÄ±klarÄ± Sunucuya GÃ¶re Grupla',
+			'settings.groupLibrariesByServerDescription' => 'Yan menÃ¼ kitaplÄ±klarÄ±nÄ± her medya sunucusunun altÄ±nda grupla.',
+			'settings.alwaysKeepSidebarOpen' => 'Yan MenÃ¼yÃ¼ Her Zaman AÃ§Ä±k Tut',
+			'settings.alwaysKeepSidebarOpenDescription' => 'Yan menÃ¼ geniÅŸletilmiÅŸ kalÄ±r ve iÃ§erik alanÄ± buna gÃ¶re ayarlanÄ±r',
+			'settings.showUnwatchedCount' => 'Ä°zlenmemiÅŸ SayÄ±sÄ±nÄ± GÃ¶ster',
+			'settings.showUnwatchedCountDescription' => 'Dizilerde ve sezonlarda izlenmemiÅŸ bÃ¶lÃ¼m sayÄ±sÄ±nÄ± gÃ¶ster',
+			'settings.showWatchedIndicators' => 'Ä°zlendi Ä°ÅŸaretlerini GÃ¶ster',
+			'settings.showWatchedIndicatorsDescription' => 'Ä°zlenen film, dizi ve bÃ¶lÃ¼mlerde onay iÅŸareti gÃ¶ster',
+			'settings.showEpisodeNumberOnCards' => 'Kartlarda BÃ¶lÃ¼m NumarasÄ±nÄ± GÃ¶ster',
+			'settings.showEpisodeNumberOnCardsDescription' => 'BÃ¶lÃ¼m kartlarÄ±nda sezon ve bÃ¶lÃ¼m numarasÄ±nÄ± gÃ¶ster',
+			'settings.showSeasonPostersOnTabs' => 'Sekmelerde Sezon AfiÅŸlerini GÃ¶ster',
+			'settings.showSeasonPostersOnTabsDescription' => 'Her sezonun afiÅŸini sekmesinin Ã¼zerinde gÃ¶ster',
+			'settings.tvFullCardLayout' => 'Tam TV KartlarÄ±',
+			'settings.tvFullCardLayoutDescription' => 'Oyuncu isimleri Ã¼zerinde katmanlanmÄ±ÅŸ yalnÄ±zca gÃ¶rsel iÃ§eren TV kartlarÄ± kullan',
+			'settings.focusGlow' => 'Odak ParÄ±ltÄ±sÄ±',
+			'settings.focusGlowDescription' => 'OdaklanÄ±lan kartÄ±n etrafÄ±na hafif bir parÄ±ltÄ± Ã§iz',
+			'settings.visualEffects' => 'GÃ¶rsel Efektler',
 			'settings.visualEffectsAuto' => 'Otomatik',
-			'settings.visualEffectsAutoDescription' => 'Düşük güçlü cihazlarda efektleri otomatik olarak azalt',
+			'settings.visualEffectsAutoDescription' => 'DÃ¼ÅŸÃ¼k gÃ¼Ã§lÃ¼ cihazlarda efektleri otomatik olarak azalt',
 			'settings.visualEffectsFull' => 'Tam',
-			'settings.visualEffectsReduced' => 'Azaltılmış',
-			'settings.visualEffectsReducedDescription' => 'Daha az animasyon ve daha düşük çözünürlüklü görseller',
-			'settings.hideSpoilers' => 'İzlenmeyen Bölümler İçin Sürpriz Bozanları Gizle',
-			'settings.hideSpoilersDescription' => 'İzlenmeyen bölümler için küçük resimleri ve açıklamaları bulanıklaştır',
-			'settings.playerBackend' => 'Oynatıcı Altyapısı',
+			'settings.visualEffectsReduced' => 'AzaltÄ±lmÄ±ÅŸ',
+			'settings.visualEffectsReducedDescription' => 'Daha az animasyon ve daha dÃ¼ÅŸÃ¼k Ã§Ã¶zÃ¼nÃ¼rlÃ¼klÃ¼ gÃ¶rseller',
+			'settings.hideSpoilers' => 'Ä°zlenmeyen BÃ¶lÃ¼mler Ä°Ã§in SÃ¼rpriz BozanlarÄ± Gizle',
+			'settings.hideSpoilersDescription' => 'Ä°zlenmeyen bÃ¶lÃ¼mler iÃ§in kÃ¼Ã§Ã¼k resimleri ve aÃ§Ä±klamalarÄ± bulanÄ±klaÅŸtÄ±r',
+			'settings.playerBackend' => 'OynatÄ±cÄ± AltyapÄ±sÄ±',
 			'settings.exoPlayer' => 'ExoPlayer',
 			'settings.mpv' => 'mpv',
-			'settings.hardwareDecoding' => 'Donanım Çözme',
-			'settings.hardwareDecodingDescription' => 'Mümkün olduğunda donanım hızlandırmasını kullan',
+			'settings.hardwareDecoding' => 'DonanÄ±m Ã‡Ã¶zme',
+			'settings.hardwareDecodingDescription' => 'MÃ¼mkÃ¼n olduÄŸunda donanÄ±m hÄ±zlandÄ±rmasÄ±nÄ± kullan',
 			'settings.playbackBuffer' => 'Oynatma Tamponu',
-			'settings.playbackBufferAuto' => 'Otomatik (Önerilen)',
-			'settings.playbackBufferLarge' => 'Büyük',
-			'settings.playbackBufferExtraLarge' => 'Ekstra Büyük',
-			'settings.playbackBufferDescription' => 'Kararsız bağlantılara karşı daha fazla tamponlar. Tampon Boyutu ile de sınırlıdır.',
-			'settings.defaultQualityTitle' => 'Varsayılan Kalite',
-			'settings.cellularQualityTitle' => 'Hücresel Veride Varsayılan Kalite',
-			'settings.cellularQualitySameAsDefault' => 'Varsayılan Kaliteyle Aynı',
-			'settings.directPlayCoveredQuality' => 'Küçük Videoları Orijinal Kalitede Oynat',
-			'settings.directPlayCoveredQualityDescription' => 'Kalite sınırı içindeki videoları kod dönüştürme yerine doğrudan oynat',
+			'settings.playbackBufferAuto' => 'Otomatik (Ã–nerilen)',
+			'settings.playbackBufferLarge' => 'BÃ¼yÃ¼k',
+			'settings.playbackBufferExtraLarge' => 'Ekstra BÃ¼yÃ¼k',
+			'settings.playbackBufferDescription' => 'KararsÄ±z baÄŸlantÄ±lara karÅŸÄ± daha fazla tamponlar. Tampon Boyutu ile de sÄ±nÄ±rlÄ±dÄ±r.',
+			'settings.defaultQualityTitle' => 'VarsayÄ±lan Kalite',
+			'settings.cellularQualityTitle' => 'HÃ¼cresel Veride VarsayÄ±lan Kalite',
+			'settings.cellularQualitySameAsDefault' => 'VarsayÄ±lan Kaliteyle AynÄ±',
+			'settings.directPlayCoveredQuality' => 'KÃ¼Ã§Ã¼k VideolarÄ± Orijinal Kalitede Oynat',
+			'settings.directPlayCoveredQualityDescription' => 'Kalite sÄ±nÄ±rÄ± iÃ§indeki videolarÄ± kod dÃ¶nÃ¼ÅŸtÃ¼rme yerine doÄŸrudan oynat',
 			'settings.videoCodecs' => 'Video codec\'leri',
-			'settings.videoCodecsDescription' => 'İşaretlenmemiş codec\'lerin kodunu sunucu dönüştürür',
+			'settings.videoCodecsDescription' => 'Ä°ÅŸaretlenmemiÅŸ codec\'lerin kodunu sunucu dÃ¶nÃ¼ÅŸtÃ¼rÃ¼r',
 			'settings.videoCodecsAlwaysAccepted' => 'Her zaman kabul edilir',
-			'settings.musicQualityTitle' => 'Müzik Kalitesi',
-			'settings.subtitleStyling' => 'Altyazı Biçimlendirmesi',
-			'settings.subtitleStylingDescription' => 'Altyazı görünümünü özelleştirin',
-			'settings.smallSkipDuration' => 'Küçük Atlama Süresi',
-			'settings.largeSkipDuration' => 'Büyük Atlama Süresi',
+			'settings.musicQualityTitle' => 'MÃ¼zik Kalitesi',
+			'settings.subtitleStyling' => 'AltyazÄ± BiÃ§imlendirmesi',
+			'settings.subtitleStylingDescription' => 'AltyazÄ± gÃ¶rÃ¼nÃ¼mÃ¼nÃ¼ Ã¶zelleÅŸtirin',
+			'settings.smallSkipDuration' => 'KÃ¼Ã§Ã¼k Atlama SÃ¼resi',
+			'settings.largeSkipDuration' => 'BÃ¼yÃ¼k Atlama SÃ¼resi',
 			'settings.rewindOnResume' => 'Devam Ederken Geri Sar',
 			'settings.secondsUnit' => ({required Object seconds}) => '${seconds} saniye',
-			'settings.defaultSleepTimer' => 'Varsayılan Uyku Zamanlayıcısı',
+			'settings.defaultSleepTimer' => 'VarsayÄ±lan Uyku ZamanlayÄ±cÄ±sÄ±',
 			'settings.minutesUnit' => ({required Object minutes}) => '${minutes} dakika',
-			'settings.rememberTrackSelections' => 'Dizi/film başına ses/altyazı seçimlerini hatırla',
-			'settings.rememberTrackSelectionsDescription' => 'İçerik başına ses ve altyazı tercihlerini hatırla',
-			'settings.rememberTrackSelectionsBackendRule' => 'Plex her seçimi dosya başına sunucuda kaydeder; Jellyfin ayrıca hesabın Seçimleri hatırla ayarını açar; Emby desteklenmez',
-			'settings.followServerTrackSelections' => 'Sunucunun bölüm başına parça seçimlerini kullan',
-			'settings.followServerTrackSelectionsDescription' => 'Bölüm değiştiğinde geçerli seçimi taşımak yerine sunucuda seçilen ses ve altyazıyı uygula',
-			'settings.resumeMusicOnLaunch' => 'Müzik oturumunu hatırla',
-			'settings.resumeMusicOnLaunchDescription' => 'Uygulama açıldığında son şarkıyı kaldığı yerde duraklatılmış olarak aç',
-			'settings.showChapterMarkersOnTimeline' => 'Zaman çubuğunda kısım işaretçilerini göster',
-			'settings.showChapterMarkersOnTimelineDescription' => 'Zaman çubuğunu kısım sınırlarına göre böl',
-			'settings.specialsOrdering' => 'Özel bölümler bölüm sırasına göre',
-			'settings.specialsOrderingDescription' => 'Özel bölümlerin dizinin izleme sırasındaki yeri',
-			'settings.specialsOrderingServer' => 'Sunucu sırasını izle',
-			'settings.specialsOrderingAirDate' => 'Yayın tarihine göre araya ekle',
+			'settings.rememberTrackSelections' => 'Dizi/film baÅŸÄ±na ses/altyazÄ± seÃ§imlerini hatÄ±rla',
+			'settings.rememberTrackSelectionsDescription' => 'Ä°Ã§erik baÅŸÄ±na ses ve altyazÄ± tercihlerini hatÄ±rla',
+			'settings.rememberTrackSelectionsBackendRule' => 'Plex her seÃ§imi dosya baÅŸÄ±na sunucuda kaydeder; Jellyfin ayrÄ±ca hesabÄ±n SeÃ§imleri hatÄ±rla ayarÄ±nÄ± aÃ§ar; Emby desteklenmez',
+			'settings.followServerTrackSelections' => 'Sunucunun bÃ¶lÃ¼m baÅŸÄ±na parÃ§a seÃ§imlerini kullan',
+			'settings.followServerTrackSelectionsDescription' => 'BÃ¶lÃ¼m deÄŸiÅŸtiÄŸinde geÃ§erli seÃ§imi taÅŸÄ±mak yerine sunucuda seÃ§ilen ses ve altyazÄ±yÄ± uygula',
+			'settings.resumeMusicOnLaunch' => 'MÃ¼zik oturumunu hatÄ±rla',
+			'settings.resumeMusicOnLaunchDescription' => 'Uygulama aÃ§Ä±ldÄ±ÄŸÄ±nda son ÅŸarkÄ±yÄ± kaldÄ±ÄŸÄ± yerde duraklatÄ±lmÄ±ÅŸ olarak aÃ§',
+			'settings.showChapterMarkersOnTimeline' => 'Zaman Ã§ubuÄŸunda kÄ±sÄ±m iÅŸaretÃ§ilerini gÃ¶ster',
+			'settings.showChapterMarkersOnTimelineDescription' => 'Zaman Ã§ubuÄŸunu kÄ±sÄ±m sÄ±nÄ±rlarÄ±na gÃ¶re bÃ¶l',
+			'settings.specialsOrdering' => 'Ã–zel bÃ¶lÃ¼mler bÃ¶lÃ¼m sÄ±rasÄ±na gÃ¶re',
+			'settings.specialsOrderingDescription' => 'Ã–zel bÃ¶lÃ¼mlerin dizinin izleme sÄ±rasÄ±ndaki yeri',
+			'settings.specialsOrderingServer' => 'Sunucu sÄ±rasÄ±nÄ± izle',
+			'settings.specialsOrderingAirDate' => 'YayÄ±n tarihine gÃ¶re araya ekle',
 			'settings.specialsOrderingLast' => 'Normal sezonlardan sonra',
-			'settings.clickVideoTogglesPlayback' => 'Oynat/duraklat için videoya tıkla',
-			'settings.clickVideoTogglesPlaybackDescription' => 'Kontrolleri göstermek yerine oynatmak/duraklatmak için videoya tıkla.',
-			'settings.videoPlayerControls' => 'Video Oynatıcı Kontrolleri',
-			'settings.keyboardShortcuts' => 'Klavye Kısayolları',
-			'settings.keyboardShortcutsDescription' => 'Klavye kısayollarını özelleştirin',
-			'settings.videoPlayerNavigation' => 'Video Oynatıcı Gezinmesi',
-			'settings.videoPlayerNavigationDescription' => 'Video oynatıcı kontrollerinde gezinmek için yön tuşlarını kullanın',
-			'settings.watchTogetherRelay' => 'Birlikte İzle Aktarıcısı (Relay)',
-			'settings.watchTogetherRelayDescription' => 'Kendi aktarıcınızı ayarlamadığınız sürece herkese açık Open Watch Party aktarıcıları kullanılır',
+			'settings.clickVideoTogglesPlayback' => 'Oynat/duraklat iÃ§in videoya tÄ±kla',
+			'settings.clickVideoTogglesPlaybackDescription' => 'Kontrolleri gÃ¶stermek yerine oynatmak/duraklatmak iÃ§in videoya tÄ±kla.',
+			'settings.videoPlayerControls' => 'Video OynatÄ±cÄ± Kontrolleri',
+			'settings.keyboardShortcuts' => 'Klavye KÄ±sayollarÄ±',
+			'settings.keyboardShortcutsDescription' => 'Klavye kÄ±sayollarÄ±nÄ± Ã¶zelleÅŸtirin',
+			'settings.videoPlayerNavigation' => 'Video OynatÄ±cÄ± Gezinmesi',
+			'settings.videoPlayerNavigationDescription' => 'Video oynatÄ±cÄ± kontrollerinde gezinmek iÃ§in yÃ¶n tuÅŸlarÄ±nÄ± kullanÄ±n',
+			'settings.watchTogetherRelay' => 'Birlikte Ä°zle AktarÄ±cÄ±sÄ± (Relay)',
+			'settings.watchTogetherRelayDescription' => 'Kendi aktarÄ±cÄ±nÄ±zÄ± ayarlamadÄ±ÄŸÄ±nÄ±z sÃ¼rece herkese aÃ§Ä±k Open Watch Party aktarÄ±cÄ±larÄ± kullanÄ±lÄ±r',
 			'settings.watchTogetherRelayHint' => 'https://ornek-aktarici.com',
-			'settings.watchTogetherRelayInvalid' => 'Geçerli bir HTTP veya HTTPS aktarıcı adresi girin.',
-			'settings.crashReporting' => 'Çökme Bildirimi',
-			'settings.crashReportingDescription' => 'Uygulamanın geliştirilmesine yardımcı olmak için çökme raporları gönder',
-			'settings.debugLogging' => 'Hata Ayıklama Günlüğü',
-			'settings.debugLoggingDescription' => 'Sorun giderme için ayrıntılı günlük kaydını etkinleştir',
-			'settings.viewLogs' => 'Günlükleri Görüntüle',
-			'settings.viewLogsDescription' => 'Uygulama günlüklerini görüntüle',
-			'settings.clearImageCache' => 'Görsel Önbelleğini Temizle',
-			'settings.clearImageCacheDescription' => 'Önbelleğe alınan görselleri ve küçük resimleri temizler. Tekrar indirilene kadar görseller daha yavaş yüklenebilir.',
-			'settings.clearImageCacheSuccess' => 'Görsel önbelleği başarıyla temizlendi',
-			'settings.resetSettings' => 'Ayarları Sıfırla',
-			'settings.resetSettingsDescription' => 'Varsayılan ayarları geri yükler. Bu işlem geri alınamaz.',
-			'settings.resetSettingsSuccess' => 'Ayarlar başarıyla sıfırlandı',
+			'settings.watchTogetherRelayInvalid' => 'GeÃ§erli bir HTTP veya HTTPS aktarÄ±cÄ± adresi girin.',
+			'settings.crashReporting' => 'Ã‡Ã¶kme Bildirimi',
+			'settings.crashReportingDescription' => 'UygulamanÄ±n geliÅŸtirilmesine yardÄ±mcÄ± olmak iÃ§in Ã§Ã¶kme raporlarÄ± gÃ¶nder',
+			'settings.debugLogging' => 'Hata AyÄ±klama GÃ¼nlÃ¼ÄŸÃ¼',
+			'settings.debugLoggingDescription' => 'Sorun giderme iÃ§in ayrÄ±ntÄ±lÄ± gÃ¼nlÃ¼k kaydÄ±nÄ± etkinleÅŸtir',
+			'settings.viewLogs' => 'GÃ¼nlÃ¼kleri GÃ¶rÃ¼ntÃ¼le',
+			'settings.viewLogsDescription' => 'Uygulama gÃ¼nlÃ¼klerini gÃ¶rÃ¼ntÃ¼le',
+			'settings.clearImageCache' => 'GÃ¶rsel Ã–nbelleÄŸini Temizle',
+			'settings.clearImageCacheDescription' => 'Ã–nbelleÄŸe alÄ±nan gÃ¶rselleri ve kÃ¼Ã§Ã¼k resimleri temizler. Tekrar indirilene kadar gÃ¶rseller daha yavaÅŸ yÃ¼klenebilir.',
+			'settings.clearImageCacheSuccess' => 'GÃ¶rsel Ã¶nbelleÄŸi baÅŸarÄ±yla temizlendi',
+			'settings.resetSettings' => 'AyarlarÄ± SÄ±fÄ±rla',
+			'settings.resetSettingsDescription' => 'VarsayÄ±lan ayarlarÄ± geri yÃ¼kler. Bu iÅŸlem geri alÄ±namaz.',
+			'settings.resetSettingsSuccess' => 'Ayarlar baÅŸarÄ±yla sÄ±fÄ±rlandÄ±',
 			'settings.backup' => 'Yedekle',
-			'settings.exportSettings' => 'Ayarları Dışa Aktar',
+			'settings.exportSettings' => 'AyarlarÄ± DÄ±ÅŸa Aktar',
 			'settings.exportSettingsDescription' => 'Tercihlerinizi bir dosyaya kaydedin',
-			'settings.exportSettingsSuccess' => 'Ayarlar dışa aktarıldı',
-			'settings.importSettings' => 'Ayarları İçe Aktar',
-			'settings.importSettingsDescription' => 'Tercihleri bir dosyadan geri yükleyin',
-			'settings.importSettingsConfirm' => 'Bu işlem mevcut ayarlarınızın üzerine yazacak. Devam edilsin mi?',
-			'settings.importSettingsSuccess' => 'Ayarlar içe aktarıldı',
-			'settings.importSettingsInvalidFile' => 'Bu dosya geçerli bir Plezy ayar dosyası değil',
-			'settings.importSettingsNoUser' => 'Ayarları içe aktarmadan önce giriş yapın',
-			'settings.shortcutsReset' => 'Kısayollar varsayılana sıfırlandı',
-			'settings.resetShortcutsConfirm' => 'Bu işlem özel kısayollarınızı varsayılanlarla değiştirecek. Devam edilsin mi?',
-			'settings.about' => 'Hakkında',
+			'settings.exportSettingsSuccess' => 'Ayarlar dÄ±ÅŸa aktarÄ±ldÄ±',
+			'settings.importSettings' => 'AyarlarÄ± Ä°Ã§e Aktar',
+			'settings.importSettingsDescription' => 'Tercihleri bir dosyadan geri yÃ¼kleyin',
+			'settings.importSettingsConfirm' => 'Bu iÅŸlem mevcut ayarlarÄ±nÄ±zÄ±n Ã¼zerine yazacak. Devam edilsin mi?',
+			'settings.importSettingsSuccess' => 'Ayarlar iÃ§e aktarÄ±ldÄ±',
+			'settings.importSettingsInvalidFile' => 'Bu dosya geÃ§erli bir Frenzy ayar dosyasÄ± deÄŸil',
+			'settings.importSettingsNoUser' => 'AyarlarÄ± iÃ§e aktarmadan Ã¶nce giriÅŸ yapÄ±n',
+			'settings.shortcutsReset' => 'KÄ±sayollar varsayÄ±lana sÄ±fÄ±rlandÄ±',
+			'settings.resetShortcutsConfirm' => 'Bu iÅŸlem Ã¶zel kÄ±sayollarÄ±nÄ±zÄ± varsayÄ±lanlarla deÄŸiÅŸtirecek. Devam edilsin mi?',
+			'settings.about' => 'HakkÄ±nda',
 			'settings.aboutDescription' => 'Uygulama bilgileri ve lisanslar',
-			'settings.updates' => 'Güncellemeler',
-			'settings.updateAvailable' => 'Güncelleme Mevcut',
-			'settings.checkForUpdates' => 'Güncellemeleri Kontrol Et',
-			'settings.autoCheckUpdatesOnStartup' => 'Açılışta güncellemeleri otomatik kontrol et',
-			'settings.autoCheckUpdatesOnStartupDescription' => 'Açılışta bir güncelleme olduğunda bildir',
-			'settings.validationErrorEnterNumber' => 'Lütfen geçerli bir sayı girin',
-			'settings.validationErrorDuration' => ({required Object min, required Object max, required Object unit}) => 'Süre ${min} ile ${max} ${unit} arasında olmalıdır',
-			'settings.shortcutAlreadyAssigned' => ({required Object action}) => 'Kısayol zaten ${action} eylemine atanmış',
-			'settings.shortcutUpdated' => ({required Object action}) => '${action} için kısayol güncellendi',
-			'settings.saveFailed' => 'Değişiklikler kaydedilemedi. Tekrar deneyin.',
+			'settings.updates' => 'GÃ¼ncellemeler',
+			'settings.updateAvailable' => 'GÃ¼ncelleme Mevcut',
+			'settings.checkForUpdates' => 'GÃ¼ncellemeleri Kontrol Et',
+			'settings.autoCheckUpdatesOnStartup' => 'AÃ§Ä±lÄ±ÅŸta gÃ¼ncellemeleri otomatik kontrol et',
+			'settings.autoCheckUpdatesOnStartupDescription' => 'AÃ§Ä±lÄ±ÅŸta bir gÃ¼ncelleme olduÄŸunda bildir',
+			'settings.validationErrorEnterNumber' => 'LÃ¼tfen geÃ§erli bir sayÄ± girin',
+			'settings.validationErrorDuration' => ({required Object min, required Object max, required Object unit}) => 'SÃ¼re ${min} ile ${max} ${unit} arasÄ±nda olmalÄ±dÄ±r',
+			'settings.shortcutAlreadyAssigned' => ({required Object action}) => 'KÄ±sayol zaten ${action} eylemine atanmÄ±ÅŸ',
+			'settings.shortcutUpdated' => ({required Object action}) => '${action} iÃ§in kÄ±sayol gÃ¼ncellendi',
+			'settings.saveFailed' => 'DeÄŸiÅŸiklikler kaydedilemedi. Tekrar deneyin.',
 			'settings.autoPlayAndSkip' => 'Otomatik Oynat ve Atla',
-			'settings.autoPlayNextEpisode' => 'Sonraki Bölümü Otomatik Oynat',
-			'settings.autoPlayNextEpisodeDescription' => 'Bir bölüm bittiğinde sonraki bölümü otomatik başlat',
-			'settings.shuffleStartsFromBeginning' => 'Karışık Oynatma Baştan Başlar',
-			'settings.shuffleStartsFromBeginningDescription' => 'Karışık oynatmada her bölümü devam ettirmek yerine baştan başlat',
-			'settings.playNextCountdown' => 'Sonraki Bölüm Geri Sayımı',
+			'settings.autoPlayNextEpisode' => 'Sonraki BÃ¶lÃ¼mÃ¼ Otomatik Oynat',
+			'settings.autoPlayNextEpisodeDescription' => 'Bir bÃ¶lÃ¼m bittiÄŸinde sonraki bÃ¶lÃ¼mÃ¼ otomatik baÅŸlat',
+			'settings.shuffleStartsFromBeginning' => 'KarÄ±ÅŸÄ±k Oynatma BaÅŸtan BaÅŸlar',
+			'settings.shuffleStartsFromBeginningDescription' => 'KarÄ±ÅŸÄ±k oynatmada her bÃ¶lÃ¼mÃ¼ devam ettirmek yerine baÅŸtan baÅŸlat',
+			'settings.playNextCountdown' => 'Sonraki BÃ¶lÃ¼m Geri SayÄ±mÄ±',
 			'settings.playNextCountdownImmediate' => 'Hemen oynat',
-			'settings.skipIntroMode' => 'Jeneriği Atla',
-			'settings.skipIntroModeOffDescription' => 'Jenerikleri atlama düğmesi olmadan normal şekilde oynat',
-			'settings.skipIntroModeButtonDescription' => 'Jenerik başladığında atlama düğmesi göster',
-			'settings.skipIntroModeAutoDescription' => 'Jenerikleri aşağıdaki gecikmeden sonra otomatik olarak atla',
-			'settings.skipCreditsMode' => 'Emeği Geçenleri Atla',
-			'settings.skipCreditsModeOffDescription' => 'Emeği geçenleri atlama düğmesi olmadan normal şekilde oynat',
-			'settings.skipCreditsModeButtonDescription' => 'Emeği geçenler başladığında atlama düğmesi göster',
-			'settings.skipCreditsModeAutoDescription' => 'Emeği geçenleri otomatik olarak atla ve sonraki bölümü oynat',
-			'settings.skipMarkerModeOff' => 'Kapalı',
-			'settings.skipMarkerModeButton' => 'Düğme Göster',
+			'settings.skipIntroMode' => 'JeneriÄŸi Atla',
+			'settings.skipIntroModeOffDescription' => 'Jenerikleri atlama dÃ¼ÄŸmesi olmadan normal ÅŸekilde oynat',
+			'settings.skipIntroModeButtonDescription' => 'Jenerik baÅŸladÄ±ÄŸÄ±nda atlama dÃ¼ÄŸmesi gÃ¶ster',
+			'settings.skipIntroModeAutoDescription' => 'Jenerikleri aÅŸaÄŸÄ±daki gecikmeden sonra otomatik olarak atla',
+			'settings.skipCreditsMode' => 'EmeÄŸi GeÃ§enleri Atla',
+			'settings.skipCreditsModeOffDescription' => 'EmeÄŸi geÃ§enleri atlama dÃ¼ÄŸmesi olmadan normal ÅŸekilde oynat',
+			'settings.skipCreditsModeButtonDescription' => 'EmeÄŸi geÃ§enler baÅŸladÄ±ÄŸÄ±nda atlama dÃ¼ÄŸmesi gÃ¶ster',
+			'settings.skipCreditsModeAutoDescription' => 'EmeÄŸi geÃ§enleri otomatik olarak atla ve sonraki bÃ¶lÃ¼mÃ¼ oynat',
+			'settings.skipMarkerModeOff' => 'KapalÄ±',
+			'settings.skipMarkerModeButton' => 'DÃ¼ÄŸme GÃ¶ster',
 			'settings.skipMarkerModeAuto' => 'Otomatik',
-			'settings.forceSkipMarkerFallback' => 'Yedek İşaretçileri Zorla',
-			'settings.forceSkipMarkerFallbackDescription' => 'Plex işaretçileri olsa bile kısım başlığı kalıplarını kullan',
+			'settings.forceSkipMarkerFallback' => 'Yedek Ä°ÅŸaretÃ§ileri Zorla',
+			'settings.forceSkipMarkerFallbackDescription' => 'Plex iÅŸaretÃ§ileri olsa bile kÄ±sÄ±m baÅŸlÄ±ÄŸÄ± kalÄ±plarÄ±nÄ± kullan',
 			'settings.autoSkipDelay' => 'Otomatik Atlama Gecikmesi',
-			'settings.autoSkipDelayDescription' => ({required Object seconds}) => 'Otomatik atlamadan önce ${seconds} saniye bekle',
-			'settings.introPattern' => 'Jenerik İşaretçi Kalıbı',
-			'settings.introPatternDescription' => 'Kısım başlıklarındaki jenerik işaretçilerini eşleştirmek için Regex kalıbı',
-			'settings.creditsPattern' => 'Emeği Geçenler İşaretçi Kalıbı',
-			'settings.creditsPatternDescription' => 'Kısım başlıklarındaki emeği geçenler işaretçilerini eşleştirmek için Regex kalıbı',
-			'settings.invalidRegex' => 'Geçersiz düzenli ifade (Regex)',
-			'settings.regex' => 'Düzenli ifade (Regex)',
-			'settings.downloads' => 'İndirmeler',
-			'settings.downloadLocationDescription' => 'İndirilen içeriğin nerede saklanacağını seçin',
-			'settings.downloadLocationDefault' => 'Varsayılan (Uygulama Depolaması)',
-			'settings.downloadLocationCustom' => 'Özel Konum',
-			'settings.selectFolder' => 'Klasör Seç',
-			'settings.resetToDefault' => 'Varsayılana Sıfırla',
+			'settings.autoSkipDelayDescription' => ({required Object seconds}) => 'Otomatik atlamadan Ã¶nce ${seconds} saniye bekle',
+			'settings.introPattern' => 'Jenerik Ä°ÅŸaretÃ§i KalÄ±bÄ±',
+			'settings.introPatternDescription' => 'KÄ±sÄ±m baÅŸlÄ±klarÄ±ndaki jenerik iÅŸaretÃ§ilerini eÅŸleÅŸtirmek iÃ§in Regex kalÄ±bÄ±',
+			'settings.creditsPattern' => 'EmeÄŸi GeÃ§enler Ä°ÅŸaretÃ§i KalÄ±bÄ±',
+			'settings.creditsPatternDescription' => 'KÄ±sÄ±m baÅŸlÄ±klarÄ±ndaki emeÄŸi geÃ§enler iÅŸaretÃ§ilerini eÅŸleÅŸtirmek iÃ§in Regex kalÄ±bÄ±',
+			'settings.invalidRegex' => 'GeÃ§ersiz dÃ¼zenli ifade (Regex)',
+			'settings.regex' => 'DÃ¼zenli ifade (Regex)',
+			'settings.downloads' => 'Ä°ndirmeler',
+			'settings.downloadLocationDescription' => 'Ä°ndirilen iÃ§eriÄŸin nerede saklanacaÄŸÄ±nÄ± seÃ§in',
+			'settings.downloadLocationDefault' => 'VarsayÄ±lan (Uygulama DepolamasÄ±)',
+			'settings.downloadLocationCustom' => 'Ã–zel Konum',
+			'settings.selectFolder' => 'KlasÃ¶r SeÃ§',
+			'settings.resetToDefault' => 'VarsayÄ±lana SÄ±fÄ±rla',
 			'settings.currentPath' => ({required Object path}) => 'Mevcut: ${path}',
-			'settings.downloadLocationChanged' => 'İndirme konumu değiştirildi',
-			'settings.downloadLocationReset' => 'İndirme konumu varsayılana sıfırlandı',
-			'settings.downloadLocationInvalid' => 'Seçilen klasöre yazılamıyor',
-			'settings.downloadLocationPickerUnavailable' => 'Klasör seçimi bu cihazda kullanılamıyor',
-			'settings.downloadOnWifiOnly' => 'Yalnızca Wi-Fi üzerinden indir',
-			'settings.downloadOnWifiOnlyDescription' => 'Hücresel verideyken indirmeleri engelle',
-			'settings.autoRemoveWatchedDownloads' => 'İzlenen indirmeleri otomatik kaldır',
-			'settings.autoRemoveWatchedDownloadsDescription' => 'İzlenen indirmeleri otomatik olarak sil',
-			'settings.cellularDownloadBlocked' => 'Hücresel veride indirmeler engellendi. Wi-Fi kullanın veya ayarı değiştirin.',
+			'settings.downloadLocationChanged' => 'Ä°ndirme konumu deÄŸiÅŸtirildi',
+			'settings.downloadLocationReset' => 'Ä°ndirme konumu varsayÄ±lana sÄ±fÄ±rlandÄ±',
+			'settings.downloadLocationInvalid' => 'SeÃ§ilen klasÃ¶re yazÄ±lamÄ±yor',
+			'settings.downloadLocationPickerUnavailable' => 'KlasÃ¶r seÃ§imi bu cihazda kullanÄ±lamÄ±yor',
+			'settings.downloadOnWifiOnly' => 'YalnÄ±zca Wi-Fi Ã¼zerinden indir',
+			'settings.downloadOnWifiOnlyDescription' => 'HÃ¼cresel verideyken indirmeleri engelle',
+			'settings.autoRemoveWatchedDownloads' => 'Ä°zlenen indirmeleri otomatik kaldÄ±r',
+			'settings.autoRemoveWatchedDownloadsDescription' => 'Ä°zlenen indirmeleri otomatik olarak sil',
+			'settings.cellularDownloadBlocked' => 'HÃ¼cresel veride indirmeler engellendi. Wi-Fi kullanÄ±n veya ayarÄ± deÄŸiÅŸtirin.',
 			'settings.maxVolume' => 'Maksimum Ses',
-			'settings.maxVolumeDescription' => 'Kısık sesli medyalar için %100\'ün üzerinde ses yükseltmeye izin ver',
+			'settings.maxVolumeDescription' => 'KÄ±sÄ±k sesli medyalar iÃ§in %100\'Ã¼n Ã¼zerinde ses yÃ¼kseltmeye izin ver',
 			'settings.maxVolumePercent' => ({required Object percent}) => '%${percent}',
 			'settings.discordRichPresence' => 'Discord Rich Presence',
-			'settings.discordRichPresenceDescription' => 'Discord\'da ne izlediğinizi gösterin',
+			'settings.discordRichPresenceDescription' => 'Discord\'da ne izlediÄŸinizi gÃ¶sterin',
 			'settings.services' => 'Servisler',
-			'settings.servicesDescription' => 'Trakt, MyAnimeList, Seerr ve daha fazlasını bağlayın',
-			'settings.manageLibrariesDescription' => 'Kitaplıkları yeniden sıralayın ve gizleyin',
-			'settings.companionRemoteServer' => 'Yardımcı Uzaktan Kumanda Sunucusu',
-			'settings.companionRemoteServerDescription' => 'Ağınızdaki mobil cihazların bu uygulamayı kontrol etmesine izin verin',
-			'settings.companionRemoteServerStartFailed' => 'Yardımcı sunucu başlatılamadı',
-			'settings.companionRemoteServerStopFailed' => 'Yardımcı sunucu durdurulamadı',
-			'settings.autoPip' => 'Otomatik Pencere İçinde Pencere (PiP)',
-			'settings.autoPipDescription' => 'Oynatma sırasında uygulamadan çıktığınızda otomatik olarak pencere içinde pencere moduna geç',
-			'settings.matchContentFrameRate' => 'İçerik Kare Hızını Eşitle',
-			'settings.matchContentFrameRateDescription' => 'Ekran yenileme hızını video içeriğiyle eşitle',
-			'settings.matchContentResolution' => 'İçerik çözünürlüğüne uyarla',
-			'settings.matchContentResolutionDescription' => 'Ekranı videonun kendi çözünürlüğüne geçirir, böylece ölçeklendirmeyi televizyonunuz yapar. Oynatma sırasında menüler ve altyazılar da ölçeklendirilir',
-			'settings.matchRefreshRate' => 'Yenileme Hızını Eşitle',
-			'settings.matchRefreshRateDescription' => 'Tam ekranda ekran yenileme hızını eşitle',
-			'settings.matchDynamicRange' => 'Dinamik Aralığı Eşitle',
-			'settings.matchDynamicRangeDescription' => 'HDR içerik için HDR\'yi aç, ardından SDR\'ye geri dön',
-			'settings.displaySwitchDelay' => 'Ekran Değiştirme Gecikmesi',
-			'settings.tunneledPlayback' => 'Tünelli Oynatma',
-			'settings.tunneledPlaybackDescription' => 'Video tünellemeyi kullan. HDR oynatmada siyah ekran görünüyorsa veya hareket takılıyorsa devre dışı bırakın.',
-			'settings.audioPassthrough' => 'Ses Doğrudan Geçişi (Passthrough)',
-			'settings.audioPassthroughDescription' => 'Dolby/DTS sesleri yeniden kodlamadan alıcınıza veya TV\'nize göndererek çevreleyen sesi korur. Ses gelmiyorsa kapatın.',
-			'settings.audioPassthroughDescriptionApple' => 'Atmos dahil Dolby Digital Plus için Apple\'ın yerel Dolby çözücüsünü kullanın. DTS ve TrueHD yine çok kanallı PCM olarak oynatılır. Ses gelmiyorsa kapatın.',
-			'settings.audioPassthroughDescriptionAppleSpatial' => 'Atmos dahil Dolby Digital Plus için Apple\'ın yerel Dolby çözücüsünü kullanın. iOS, iPadOS ve tvOS 26 veya sonrasında TrueHD Atmos ve DTS:X uzamsal ses olarak oynatılır. Diğer DTS ve TrueHD parçaları çok kanallı PCM olarak oynatılır. Ses gelmiyorsa kapatın.',
-			'settings.audioPassthroughOverriddenByNormalization' => 'Ses normalleştirme açıkken kapalıdır',
-			'settings.audioChannelLimit' => 'Ses Kanalları',
-			'settings.audioChannelLimitDescription' => 'Tüm kanalları çalamayan hoparlör, kulaklık veya HDMI kurulumları için çözülen sesi daha az kanala indirger',
+			'settings.servicesDescription' => 'Trakt, MyAnimeList, Seerr ve daha fazlasÄ±nÄ± baÄŸlayÄ±n',
+			'settings.manageLibrariesDescription' => 'KitaplÄ±klarÄ± yeniden sÄ±ralayÄ±n ve gizleyin',
+			'settings.companionRemoteServer' => 'YardÄ±mcÄ± Uzaktan Kumanda Sunucusu',
+			'settings.companionRemoteServerDescription' => 'AÄŸÄ±nÄ±zdaki mobil cihazlarÄ±n bu uygulamayÄ± kontrol etmesine izin verin',
+			'settings.companionRemoteServerStartFailed' => 'YardÄ±mcÄ± sunucu baÅŸlatÄ±lamadÄ±',
+			'settings.companionRemoteServerStopFailed' => 'YardÄ±mcÄ± sunucu durdurulamadÄ±',
+			'settings.autoPip' => 'Otomatik Pencere Ä°Ã§inde Pencere (PiP)',
+			'settings.autoPipDescription' => 'Oynatma sÄ±rasÄ±nda uygulamadan Ã§Ä±ktÄ±ÄŸÄ±nÄ±zda otomatik olarak pencere iÃ§inde pencere moduna geÃ§',
+			'settings.matchContentFrameRate' => 'Ä°Ã§erik Kare HÄ±zÄ±nÄ± EÅŸitle',
+			'settings.matchContentFrameRateDescription' => 'Ekran yenileme hÄ±zÄ±nÄ± video iÃ§eriÄŸiyle eÅŸitle',
+			'settings.matchContentResolution' => 'Ä°Ã§erik Ã§Ã¶zÃ¼nÃ¼rlÃ¼ÄŸÃ¼ne uyarla',
+			'settings.matchContentResolutionDescription' => 'EkranÄ± videonun kendi Ã§Ã¶zÃ¼nÃ¼rlÃ¼ÄŸÃ¼ne geÃ§irir, bÃ¶ylece Ã¶lÃ§eklendirmeyi televizyonunuz yapar. Oynatma sÄ±rasÄ±nda menÃ¼ler ve altyazÄ±lar da Ã¶lÃ§eklendirilir',
+			'settings.matchRefreshRate' => 'Yenileme HÄ±zÄ±nÄ± EÅŸitle',
+			'settings.matchRefreshRateDescription' => 'Tam ekranda ekran yenileme hÄ±zÄ±nÄ± eÅŸitle',
+			'settings.matchDynamicRange' => 'Dinamik AralÄ±ÄŸÄ± EÅŸitle',
+			'settings.matchDynamicRangeDescription' => 'HDR iÃ§erik iÃ§in HDR\'yi aÃ§, ardÄ±ndan SDR\'ye geri dÃ¶n',
+			'settings.displaySwitchDelay' => 'Ekran DeÄŸiÅŸtirme Gecikmesi',
+			'settings.tunneledPlayback' => 'TÃ¼nelli Oynatma',
+			'settings.tunneledPlaybackDescription' => 'Video tÃ¼nellemeyi kullan. HDR oynatmada siyah ekran gÃ¶rÃ¼nÃ¼yorsa veya hareket takÄ±lÄ±yorsa devre dÄ±ÅŸÄ± bÄ±rakÄ±n.',
+			'settings.audioPassthrough' => 'Ses DoÄŸrudan GeÃ§iÅŸi (Passthrough)',
+			'settings.audioPassthroughDescription' => 'Dolby/DTS sesleri yeniden kodlamadan alÄ±cÄ±nÄ±za veya TV\'nize gÃ¶ndererek Ã§evreleyen sesi korur. Ses gelmiyorsa kapatÄ±n.',
+			'settings.audioPassthroughDescriptionApple' => 'Atmos dahil Dolby Digital Plus iÃ§in Apple\'Ä±n yerel Dolby Ã§Ã¶zÃ¼cÃ¼sÃ¼nÃ¼ kullanÄ±n. DTS ve TrueHD yine Ã§ok kanallÄ± PCM olarak oynatÄ±lÄ±r. Ses gelmiyorsa kapatÄ±n.',
+			'settings.audioPassthroughDescriptionAppleSpatial' => 'Atmos dahil Dolby Digital Plus iÃ§in Apple\'Ä±n yerel Dolby Ã§Ã¶zÃ¼cÃ¼sÃ¼nÃ¼ kullanÄ±n. iOS, iPadOS ve tvOS 26 veya sonrasÄ±nda TrueHD Atmos ve DTS:X uzamsal ses olarak oynatÄ±lÄ±r. DiÄŸer DTS ve TrueHD parÃ§alarÄ± Ã§ok kanallÄ± PCM olarak oynatÄ±lÄ±r. Ses gelmiyorsa kapatÄ±n.',
+			'settings.audioPassthroughOverriddenByNormalization' => 'Ses normalleÅŸtirme aÃ§Ä±kken kapalÄ±dÄ±r',
+			'settings.audioChannelLimit' => 'Ses KanallarÄ±',
+			'settings.audioChannelLimitDescription' => 'TÃ¼m kanallarÄ± Ã§alamayan hoparlÃ¶r, kulaklÄ±k veya HDMI kurulumlarÄ± iÃ§in Ã§Ã¶zÃ¼len sesi daha az kanala indirger',
 			'settings.audioChannelLimitOriginal' => 'Orijinal',
-			'settings.audioChannelLimitOriginalDescription' => 'Parçadaki tüm kanalları çalar',
+			'settings.audioChannelLimitOriginalDescription' => 'ParÃ§adaki tÃ¼m kanallarÄ± Ã§alar',
 			'settings.audioChannelLimitSurround51' => 'En fazla 5.1',
-			'settings.audioChannelLimitSurround51Description' => 'Yalnızca 5.1 PCM kabul eden TV ve alıcılar için 7.1\'i 5.1\'e indirger. Doğrudan geçiş etkilenmez.',
+			'settings.audioChannelLimitSurround51Description' => 'YalnÄ±zca 5.1 PCM kabul eden TV ve alÄ±cÄ±lar iÃ§in 7.1\'i 5.1\'e indirger. DoÄŸrudan geÃ§iÅŸ etkilenmez.',
 			'settings.audioChannelLimitStereo' => 'Stereo',
-			'settings.audioChannelLimitStereoDescription' => 'Stereo hoparlörler veya kulaklıklar için iki kanala indirger. Doğrudan geçişi kapatır.',
-			'settings.downmixCenterBoost' => 'Merkez Kanal Yükseltme',
+			'settings.audioChannelLimitStereoDescription' => 'Stereo hoparlÃ¶rler veya kulaklÄ±klar iÃ§in iki kanala indirger. DoÄŸrudan geÃ§iÅŸi kapatÄ±r.',
+			'settings.downmixCenterBoost' => 'Merkez Kanal YÃ¼kseltme',
 			'settings.downmixCenterBoostValue' => ({required Object db}) => '${db} dB',
-			'settings.downmixCenterBoostLabel' => 'Yükseltme (dB)',
+			'settings.downmixCenterBoostLabel' => 'YÃ¼kseltme (dB)',
 			'settings.downmixCenterBoostShort' => 'dB',
-			'settings.audioDownmixNormalize' => 'Dönüştürmede Sesi Normalleştir',
-			'settings.audioDownmixNormalizeDescription' => 'Ses patlamalarını önlemek için karışımı düşürün. Orijinal sesi korumak için kapatın (yüksek sesli sahnelerde bozulma yapabilir).',
-			'settings.dvConversionMode' => 'Dolby Vision Dönüştürme',
-			'settings.dvConversionModeDescription' => 'Dolby Vision Profile 7 dosyalarının nasıl işleneceğini seçin.',
+			'settings.audioDownmixNormalize' => 'DÃ¶nÃ¼ÅŸtÃ¼rmede Sesi NormalleÅŸtir',
+			'settings.audioDownmixNormalizeDescription' => 'Ses patlamalarÄ±nÄ± Ã¶nlemek iÃ§in karÄ±ÅŸÄ±mÄ± dÃ¼ÅŸÃ¼rÃ¼n. Orijinal sesi korumak iÃ§in kapatÄ±n (yÃ¼ksek sesli sahnelerde bozulma yapabilir).',
+			'settings.dvConversionMode' => 'Dolby Vision DÃ¶nÃ¼ÅŸtÃ¼rme',
+			'settings.dvConversionModeDescription' => 'Dolby Vision Profile 7 dosyalarÄ±nÄ±n nasÄ±l iÅŸleneceÄŸini seÃ§in.',
 			'settings.dvConversionAuto' => 'Otomatik',
-			'settings.dvConversionNative' => 'Yerel / Devre Dışı',
-			'settings.dvConversionDv81' => 'P7 → P8.1',
-			'settings.dvConversionHevcStrip' => 'P7 → HEVC',
-			'settings.dvConversionAutoDescription' => 'Cihaz yeteneği algılamasını ve normal geri çekilme davranışını kullan',
-			'settings.dvConversionNativeDescription' => 'Yerel DV7\'yi zorla ve DV dönüştürme yeniden denemesini engelle',
-			'settings.dvConversionDv81Description' => 'Dolby Vision profile 8.1\'e satır içi RPU dönüştürmeyi zorla',
-			'settings.dvConversionHevcStripDescription' => 'Dolby Vision RPU/EL katmanlarını soy ve düz HEVC olarak sun',
-			'settings.disableDolbyVision' => 'Dolby Vision\'ı Devre Dışı Bırak',
-			'settings.disableDolbyVisionDescription' => 'Dosyada varsa Dolby Vision yerine HDR10 veya HLG katmanını oynat',
-			'settings.hdrSdrConversion' => 'HDR\'den SDR\'ye Dönüştürme',
-			'settings.hdrSdrConversionDescription' => 'Ekran HDR gösteremediğinde HDR videoyu neyin dönüştüreceğini seçin.',
+			'settings.dvConversionNative' => 'Yerel / Devre DÄ±ÅŸÄ±',
+			'settings.dvConversionDv81' => 'P7 â†’ P8.1',
+			'settings.dvConversionHevcStrip' => 'P7 â†’ HEVC',
+			'settings.dvConversionAutoDescription' => 'Cihaz yeteneÄŸi algÄ±lamasÄ±nÄ± ve normal geri Ã§ekilme davranÄ±ÅŸÄ±nÄ± kullan',
+			'settings.dvConversionNativeDescription' => 'Yerel DV7\'yi zorla ve DV dÃ¶nÃ¼ÅŸtÃ¼rme yeniden denemesini engelle',
+			'settings.dvConversionDv81Description' => 'Dolby Vision profile 8.1\'e satÄ±r iÃ§i RPU dÃ¶nÃ¼ÅŸtÃ¼rmeyi zorla',
+			'settings.dvConversionHevcStripDescription' => 'Dolby Vision RPU/EL katmanlarÄ±nÄ± soy ve dÃ¼z HEVC olarak sun',
+			'settings.disableDolbyVision' => 'Dolby Vision\'Ä± Devre DÄ±ÅŸÄ± BÄ±rak',
+			'settings.disableDolbyVisionDescription' => 'Dosyada varsa Dolby Vision yerine HDR10 veya HLG katmanÄ±nÄ± oynat',
+			'settings.hdrSdrConversion' => 'HDR\'den SDR\'ye DÃ¶nÃ¼ÅŸtÃ¼rme',
+			'settings.hdrSdrConversionDescription' => 'Ekran HDR gÃ¶steremediÄŸinde HDR videoyu neyin dÃ¶nÃ¼ÅŸtÃ¼receÄŸini seÃ§in.',
 			'settings.hdrSdrConversionAuto' => 'Otomatik',
-			'settings.hdrSdrConversionAutoDescription' => 'Android 9 ve sonrasında cihaz, eski sürümlerde oynatıcı',
+			'settings.hdrSdrConversionAutoDescription' => 'Android 9 ve sonrasÄ±nda cihaz, eski sÃ¼rÃ¼mlerde oynatÄ±cÄ±',
 			'settings.hdrSdrConversionDevice' => 'Cihaz',
-			'settings.hdrSdrConversionDeviceDescription' => 'Dönüştürmeyi cihazın video donanımı yapar. En hızlısı, ancak renkler cihaza bağlıdır',
-			'settings.hdrSdrConversionPlayer' => 'Oynatıcı',
-			'settings.hdrSdrConversionPlayerDescription' => 'Dönüştürmeyi oynatıcı yapar. Tutarlı renkler, ancak 4K düşük donanımlı TV kutularında takılabilir',
-			'settings.deinterlace' => 'Geçmeli Tarama Giderme',
-			'settings.deinterlaceDescription' => 'Geçmeli videolardaki taraklanma bozukluklarını giderir (yalnızca mpv oynatıcı)',
-			'settings.deinterlaceOff' => 'Kapalı',
-			'settings.deinterlaceOffDescription' => 'Geçmeli videoyu çözüldüğü gibi gösterir',
+			'settings.hdrSdrConversionDeviceDescription' => 'DÃ¶nÃ¼ÅŸtÃ¼rmeyi cihazÄ±n video donanÄ±mÄ± yapar. En hÄ±zlÄ±sÄ±, ancak renkler cihaza baÄŸlÄ±dÄ±r',
+			'settings.hdrSdrConversionPlayer' => 'OynatÄ±cÄ±',
+			'settings.hdrSdrConversionPlayerDescription' => 'DÃ¶nÃ¼ÅŸtÃ¼rmeyi oynatÄ±cÄ± yapar. TutarlÄ± renkler, ancak 4K dÃ¼ÅŸÃ¼k donanÄ±mlÄ± TV kutularÄ±nda takÄ±labilir',
+			'settings.deinterlace' => 'GeÃ§meli Tarama Giderme',
+			'settings.deinterlaceDescription' => 'GeÃ§meli videolardaki taraklanma bozukluklarÄ±nÄ± giderir (yalnÄ±zca mpv oynatÄ±cÄ±)',
+			'settings.deinterlaceOff' => 'KapalÄ±',
+			'settings.deinterlaceOffDescription' => 'GeÃ§meli videoyu Ã§Ã¶zÃ¼ldÃ¼ÄŸÃ¼ gibi gÃ¶sterir',
 			'settings.deinterlaceVideo' => 'Video',
-			'settings.deinterlaceVideoDescription' => 'Her alanı tam bir kareye dönüştürür. Spor, haber ve konser gibi TV için çekilmiş videolar içindir',
+			'settings.deinterlaceVideoDescription' => 'Her alanÄ± tam bir kareye dÃ¶nÃ¼ÅŸtÃ¼rÃ¼r. Spor, haber ve konser gibi TV iÃ§in Ã§ekilmiÅŸ videolar iÃ§indir',
 			'settings.deinterlaceFilm' => 'Film',
-			'settings.deinterlaceFilmDescription' => 'NTSC DVD\'lerde yaygın olan, 29,97 fps\'ye telesine uygulanmış film ve animasyonların orijinal karelerini geri getirir. TV için çekilmiş videolar takılır. Canlı TV, Video modunu kullanır',
-			'settings.requireProfileSelectionOnOpen' => 'Uygulama açılışında profil sor',
-			'settings.requireProfileSelectionOnOpenDescription' => 'Uygulama her açıldığında profil seçimini göster',
+			'settings.deinterlaceFilmDescription' => 'NTSC DVD\'lerde yaygÄ±n olan, 29,97 fps\'ye telesine uygulanmÄ±ÅŸ film ve animasyonlarÄ±n orijinal karelerini geri getirir. TV iÃ§in Ã§ekilmiÅŸ videolar takÄ±lÄ±r. CanlÄ± TV, Video modunu kullanÄ±r',
+			'settings.requireProfileSelectionOnOpen' => 'Uygulama aÃ§Ä±lÄ±ÅŸÄ±nda profil sor',
+			'settings.requireProfileSelectionOnOpenDescription' => 'Uygulama her aÃ§Ä±ldÄ±ÄŸÄ±nda profil seÃ§imini gÃ¶ster',
 			'settings.forceTvMode' => 'TV modunu zorla',
-			'settings.forceTvModeDescription' => 'TV düzenini zorla. Otomatik algılamayan cihazlar içindir. Yeniden başlatma gerektirir.',
-			'settings.startInFullscreen' => 'Tam ekranda başlat',
-			'settings.startInFullscreenDescription' => 'Plezy\'yi açılışta tam ekran modunda aç',
-			'settings.exitFullscreenOnPlayerClose' => 'Oynatıcı kapandığında tam ekrandan çık',
-			'settings.exitFullscreenOnPlayerCloseDescription' => 'Video oynatıcıyı kapatırken otomatik olarak tam ekrandan çık',
-			'settings.autoHidePerformanceOverlay' => 'Performans Katmanını Otomatik Gizle',
-			'settings.autoHidePerformanceOverlayDescription' => 'Performans katmanını oynatma kontrolleriyle birlikte soluklaştır',
-			'settings.showNavBarLabels' => 'Gezinme Çubuğu Etiketlerini Göster',
-			'settings.showNavBarLabelsDescription' => 'Gezinme çubuğu simgelerinin altında metin etiketlerini göster',
-			'settings.startupSection' => 'Başlangıç Bölümü',
-			'settings.showExploreTab' => 'Keşfet sekmesini göster',
-			'settings.showExploreTabDescription' => 'Plex Keşfet ve bağlı takip hizmetlerinden gelen içeriklerle Keşfet sekmesini göster',
-			'settings.liveTvDefaultFavorites' => 'Canlı TV\'de Favorileri Varsayılan Yap',
-			'settings.liveTvDefaultFavoritesDescription' => 'Canlı TV açıldığında yalnızca favori kanalları göster',
+			'settings.forceTvModeDescription' => 'TV dÃ¼zenini zorla. Otomatik algÄ±lamayan cihazlar iÃ§indir. Yeniden baÅŸlatma gerektirir.',
+			'settings.startInFullscreen' => 'Tam ekranda baÅŸlat',
+			'settings.startInFullscreenDescription' => 'Frenzy\'yi aÃ§Ä±lÄ±ÅŸta tam ekran modunda aÃ§',
+			'settings.exitFullscreenOnPlayerClose' => 'OynatÄ±cÄ± kapandÄ±ÄŸÄ±nda tam ekrandan Ã§Ä±k',
+			'settings.exitFullscreenOnPlayerCloseDescription' => 'Video oynatÄ±cÄ±yÄ± kapatÄ±rken otomatik olarak tam ekrandan Ã§Ä±k',
+			'settings.autoHidePerformanceOverlay' => 'Performans KatmanÄ±nÄ± Otomatik Gizle',
+			'settings.autoHidePerformanceOverlayDescription' => 'Performans katmanÄ±nÄ± oynatma kontrolleriyle birlikte soluklaÅŸtÄ±r',
+			'settings.showNavBarLabels' => 'Gezinme Ã‡ubuÄŸu Etiketlerini GÃ¶ster',
+			'settings.showNavBarLabelsDescription' => 'Gezinme Ã§ubuÄŸu simgelerinin altÄ±nda metin etiketlerini gÃ¶ster',
+			'settings.startupSection' => 'BaÅŸlangÄ±Ã§ BÃ¶lÃ¼mÃ¼',
+			'settings.showExploreTab' => 'KeÅŸfet sekmesini gÃ¶ster',
+			'settings.showExploreTabDescription' => 'Plex KeÅŸfet ve baÄŸlÄ± takip hizmetlerinden gelen iÃ§eriklerle KeÅŸfet sekmesini gÃ¶ster',
+			'settings.liveTvDefaultFavorites' => 'CanlÄ± TV\'de Favorileri VarsayÄ±lan Yap',
+			'settings.liveTvDefaultFavoritesDescription' => 'CanlÄ± TV aÃ§Ä±ldÄ±ÄŸÄ±nda yalnÄ±zca favori kanallarÄ± gÃ¶ster',
 			'settings.general' => 'Genel',
-			'settings.generalDescription' => 'Dil, başlangıç ve pencere davranışı',
-			'settings.languageAndRegion' => 'Dil ve Bölge',
-			'settings.startup' => 'Başlangıç',
+			'settings.generalDescription' => 'Dil, baÅŸlangÄ±Ã§ ve pencere davranÄ±ÅŸÄ±',
+			'settings.languageAndRegion' => 'Dil ve BÃ¶lge',
+			'settings.startup' => 'BaÅŸlangÄ±Ã§',
 			'settings.display' => 'Ekran',
-			'settings.libraryAndCards' => 'Kitaplık ve Kartlar',
+			'settings.libraryAndCards' => 'KitaplÄ±k ve Kartlar',
 			'settings.homeScreen' => 'Ana Ekran',
 			'settings.navigation' => 'Gezinme',
 			'settings.window' => 'Pencere',
-			'settings.liveTv' => 'Canlı TV',
-			'settings.player' => 'Oynatıcı',
+			'settings.liveTv' => 'CanlÄ± TV',
+			'settings.player' => 'OynatÄ±cÄ±',
 			'settings.videoAndDisplay' => 'Video ve Ekran',
 			'settings.audio' => 'Ses',
 			'settings.quality' => 'Kalite',
-			'settings.subtitles' => 'Altyazılar',
-			'settings.seekAndTiming' => 'Sarılma ve Zamanlama',
-			'settings.behavior' => 'Davranış',
+			'settings.subtitles' => 'AltyazÄ±lar',
+			'settings.seekAndTiming' => 'SarÄ±lma ve Zamanlama',
+			'settings.behavior' => 'DavranÄ±ÅŸ',
 			'settings.gestures' => 'Hareketler',
-			'settings.gestureBrightnessSwipe' => 'Parlaklık Kaydırması',
-			'settings.gestureBrightnessSwipeDescription' => 'Parlaklığı ayarlamak için sol kenarda yukarı veya aşağı kaydırın',
-			'settings.gestureVolumeSwipe' => 'Ses Kaydırması',
-			'settings.gestureVolumeSwipeDescription' => 'Sesi ayarlamak için sağ kenarda yukarı veya aşağı kaydırın',
-			'settings.gesturePinchToZoom' => 'Kıstırarak Yakınlaştır',
-			'settings.gesturePinchToZoomDescription' => 'Yakınlaştırmak veya uzaklaştırmak için videoyu kıstırın',
-			'settings.rememberBrightnessLevel' => 'Parlaklık Seviyesini Hatırla',
-			'settings.rememberBrightnessLevelDescription' => 'Oynatmayı son kaydırmayla ayarlanan parlaklıkta başlat',
+			'settings.gestureBrightnessSwipe' => 'ParlaklÄ±k KaydÄ±rmasÄ±',
+			'settings.gestureBrightnessSwipeDescription' => 'ParlaklÄ±ÄŸÄ± ayarlamak iÃ§in sol kenarda yukarÄ± veya aÅŸaÄŸÄ± kaydÄ±rÄ±n',
+			'settings.gestureVolumeSwipe' => 'Ses KaydÄ±rmasÄ±',
+			'settings.gestureVolumeSwipeDescription' => 'Sesi ayarlamak iÃ§in saÄŸ kenarda yukarÄ± veya aÅŸaÄŸÄ± kaydÄ±rÄ±n',
+			'settings.gesturePinchToZoom' => 'KÄ±stÄ±rarak YakÄ±nlaÅŸtÄ±r',
+			'settings.gesturePinchToZoomDescription' => 'YakÄ±nlaÅŸtÄ±rmak veya uzaklaÅŸtÄ±rmak iÃ§in videoyu kÄ±stÄ±rÄ±n',
+			'settings.rememberBrightnessLevel' => 'ParlaklÄ±k Seviyesini HatÄ±rla',
+			'settings.rememberBrightnessLevelDescription' => 'OynatmayÄ± son kaydÄ±rmayla ayarlanan parlaklÄ±kta baÅŸlat',
 			'settings.controls' => 'Kontroller',
-			'settings.rememberPlayerChanges' => 'Oynatıcı değişikliklerini hatırla',
-			'settings.rememberPlayerChangesDescription' => 'Oynatma sırasında yapılan değişikliklerin kaydedilip yeniden uygulanacağı yer',
-			'settings.scopePlaybackSpeed' => 'Oynatma hızı',
-			'settings.scopeShaderPreset' => 'Gölgelendirici ön ayarı',
-			'settings.scopeAspectRatio' => 'En-boy oranı',
-			'settings.scopeZoom' => 'Yakınlaştırma',
-			'settings.scopeSyncOffsets' => 'Ses ve altyazı senkronizasyonu',
+			'settings.rememberPlayerChanges' => 'OynatÄ±cÄ± deÄŸiÅŸikliklerini hatÄ±rla',
+			'settings.rememberPlayerChangesDescription' => 'Oynatma sÄ±rasÄ±nda yapÄ±lan deÄŸiÅŸikliklerin kaydedilip yeniden uygulanacaÄŸÄ± yer',
+			'settings.scopePlaybackSpeed' => 'Oynatma hÄ±zÄ±',
+			'settings.scopeShaderPreset' => 'GÃ¶lgelendirici Ã¶n ayarÄ±',
+			'settings.scopeAspectRatio' => 'En-boy oranÄ±',
+			'settings.scopeZoom' => 'YakÄ±nlaÅŸtÄ±rma',
+			'settings.scopeSyncOffsets' => 'Ses ve altyazÄ± senkronizasyonu',
 			'settings.playerScopeOff' => 'Kaydetme',
 			'settings.playerScopeGlobal' => 'Her yerde',
-			'settings.playerScopeLibrary' => 'Kitaplık başına',
-			'settings.playerScopeTitle' => 'Dizi veya film başına',
-			'settings.exportDialogTitle' => 'Plezy ayarlarını dışa aktar',
-			'themeEditor.builtIn' => 'Yerleşik',
-			'themeEditor.presets' => 'Hazır Temalar',
-			'themeEditor.custom' => 'Özel',
-			'themeEditor.customEmpty' => 'Henüz oluşturulmadı',
-			'themeEditor.editCustom' => 'Özel temayı düzenle',
-			'themeEditor.editCustomDescription' => 'Her rengi kendiniz seçin',
-			'themeEditor.locked' => 'Tema ve Simge Paketi ile kilidi açın',
-			'themeEditor.savedLocked' => 'Kaydedildi — Tema ve Simge Paketi ile kilidi açılır',
-			'themeEditor.title' => 'Özel Tema',
-			'themeEditor.startFrom' => 'Başlangıç teması',
-			'themeEditor.startFromDescription' => 'Tüm renkleri başka bir temadan kopyalayın',
+			'settings.playerScopeLibrary' => 'KitaplÄ±k baÅŸÄ±na',
+			'settings.playerScopeTitle' => 'Dizi veya film baÅŸÄ±na',
+			'settings.exportDialogTitle' => 'Frenzy ayarlarÄ±nÄ± dÄ±ÅŸa aktar',
+			'themeEditor.builtIn' => 'YerleÅŸik',
+			'themeEditor.presets' => 'HazÄ±r Temalar',
+			'themeEditor.custom' => 'Ã–zel',
+			'themeEditor.customEmpty' => 'HenÃ¼z oluÅŸturulmadÄ±',
+			'themeEditor.editCustom' => 'Ã–zel temayÄ± dÃ¼zenle',
+			'themeEditor.editCustomDescription' => 'Her rengi kendiniz seÃ§in',
+			'themeEditor.locked' => 'Tema ve Simge Paketi ile kilidi aÃ§Ä±n',
+			'themeEditor.savedLocked' => 'Kaydedildi â€” Tema ve Simge Paketi ile kilidi aÃ§Ä±lÄ±r',
+			'themeEditor.title' => 'Ã–zel Tema',
+			'themeEditor.startFrom' => 'BaÅŸlangÄ±Ã§ temasÄ±',
+			'themeEditor.startFromDescription' => 'TÃ¼m renkleri baÅŸka bir temadan kopyalayÄ±n',
 			'themeEditor.colors' => 'Renkler',
-			'themeEditor.preview' => 'Önizleme',
+			'themeEditor.preview' => 'Ã–nizleme',
 			'themeEditor.slots.bg' => 'Arka plan',
-			'themeEditor.slots.surface' => 'Yüzey',
-			'themeEditor.slots.outline' => 'Kenarlık',
+			'themeEditor.slots.surface' => 'YÃ¼zey',
+			'themeEditor.slots.outline' => 'KenarlÄ±k',
 			'themeEditor.slots.text' => 'Metin',
-			'themeEditor.slots.textMuted' => 'İkincil metin',
+			'themeEditor.slots.textMuted' => 'Ä°kincil metin',
 			_ => null,
 		} ?? switch (path) {
 			'themeEditor.slots.accent' => 'Vurgu',
-			'themeEditor.opacity' => 'Opaklık',
+			'themeEditor.opacity' => 'OpaklÄ±k',
 			'themeEditor.hexHint' => '#RRGGBB veya #AARRGGBB',
-			'themeEditor.fromOtherThemes' => 'Diğer temalardan',
-			'themeEditor.swatchLabel' => ({required Object theme, required Object color}) => '${theme} – ${color}',
-			'themeEditor.contrast.textOnBg' => 'Arka plan üzerinde metin',
-			'themeEditor.contrast.textOnSurface' => 'Yüzey üzerinde metin',
-			'themeEditor.contrast.textMutedOnBg' => 'Arka plan üzerinde ikincil metin',
-			'themeEditor.contrast.textMutedOnSurface' => 'Yüzey üzerinde ikincil metin',
-			'themeEditor.contrast.accentOnBg' => 'Arka plan üzerinde vurgu',
-			'themeEditor.contrast.accentOnSurface' => 'Yüzey üzerinde vurgu',
-			'themeEditor.contrast.labelOnAccent' => 'Vurgu üzerinde düğme etiketi',
-			'themeEditor.lowContrast' => ({required Object pair, required Object ratio, required Object minimum}) => '${pair}: ${ratio}:1, önerilen ${minimum}:1 değerinin altında',
-			'themeEditor.discardTitle' => 'Değişiklikler atılsın mı?',
-			'themeEditor.discardMessage' => 'Kaydedilmemiş renk değişiklikleriniz kaybolacak.',
+			'themeEditor.fromOtherThemes' => 'DiÄŸer temalardan',
+			'themeEditor.swatchLabel' => ({required Object theme, required Object color}) => '${theme} â€“ ${color}',
+			'themeEditor.contrast.textOnBg' => 'Arka plan Ã¼zerinde metin',
+			'themeEditor.contrast.textOnSurface' => 'YÃ¼zey Ã¼zerinde metin',
+			'themeEditor.contrast.textMutedOnBg' => 'Arka plan Ã¼zerinde ikincil metin',
+			'themeEditor.contrast.textMutedOnSurface' => 'YÃ¼zey Ã¼zerinde ikincil metin',
+			'themeEditor.contrast.accentOnBg' => 'Arka plan Ã¼zerinde vurgu',
+			'themeEditor.contrast.accentOnSurface' => 'YÃ¼zey Ã¼zerinde vurgu',
+			'themeEditor.contrast.labelOnAccent' => 'Vurgu Ã¼zerinde dÃ¼ÄŸme etiketi',
+			'themeEditor.lowContrast' => ({required Object pair, required Object ratio, required Object minimum}) => '${pair}: ${ratio}:1, Ã¶nerilen ${minimum}:1 deÄŸerinin altÄ±nda',
+			'themeEditor.discardTitle' => 'DeÄŸiÅŸiklikler atÄ±lsÄ±n mÄ±?',
+			'themeEditor.discardMessage' => 'KaydedilmemiÅŸ renk deÄŸiÅŸiklikleriniz kaybolacak.',
 			'themeEditor.discard' => 'At',
-			'themeEditor.previewCardTitle' => ({required Object number}) => 'Bölüm ${number}',
-			'themeEditor.previewCardSubtitle' => ({required Object minutes}) => '${minutes} dk kaldı',
+			'themeEditor.previewCardTitle' => ({required Object number}) => 'BÃ¶lÃ¼m ${number}',
+			'themeEditor.previewCardSubtitle' => ({required Object minutes}) => '${minutes} dk kaldÄ±',
 			'themeEditor.previewSwitch' => 'Otomatik oynatma',
-			'themeEditor.previewMutedText' => 'İkincil metin böyle görünür',
-			'search.hint' => 'Film, dizi, müzik ara...',
-			'search.tryDifferentTerm' => 'Farklı bir arama terimi deneyin',
-			'search.searchYourMedia' => 'Medyanızda arayın',
-			'search.enterTitleActorOrKeyword' => 'Başlık, oyuncu veya anahtar kelime girin',
-			'search.people' => 'Kişiler',
-			'hotkeys.setShortcutFor' => ({required Object actionName}) => '${actionName} için Kısayol Ayarla',
-			'hotkeys.clearShortcut' => 'Kısayolu temizle',
-			'hotkeys.noShortcutSet' => 'Kısayol ayarlanmadı',
-			'hotkeys.currentShortcut' => 'Mevcut kısayol:',
-			'hotkeys.pressToRecord' => 'Kısayol kaydetmek için seçin',
-			'hotkeys.recordingShortcut' => 'Şimdi kısayol tuşuna basın',
+			'themeEditor.previewMutedText' => 'Ä°kincil metin bÃ¶yle gÃ¶rÃ¼nÃ¼r',
+			'search.hint' => 'Film, dizi, mÃ¼zik ara...',
+			'search.tryDifferentTerm' => 'FarklÄ± bir arama terimi deneyin',
+			'search.searchYourMedia' => 'MedyanÄ±zda arayÄ±n',
+			'search.enterTitleActorOrKeyword' => 'BaÅŸlÄ±k, oyuncu veya anahtar kelime girin',
+			'search.people' => 'KiÅŸiler',
+			'hotkeys.setShortcutFor' => ({required Object actionName}) => '${actionName} iÃ§in KÄ±sayol Ayarla',
+			'hotkeys.clearShortcut' => 'KÄ±sayolu temizle',
+			'hotkeys.noShortcutSet' => 'KÄ±sayol ayarlanmadÄ±',
+			'hotkeys.currentShortcut' => 'Mevcut kÄ±sayol:',
+			'hotkeys.pressToRecord' => 'KÄ±sayol kaydetmek iÃ§in seÃ§in',
+			'hotkeys.recordingShortcut' => 'Åžimdi kÄ±sayol tuÅŸuna basÄ±n',
 			'hotkeys.actions.playPause' => 'Oynat/Duraklat',
-			'hotkeys.actions.volumeUp' => 'Sesi Yükselt',
-			'hotkeys.actions.volumeDown' => 'Sesi Kıs',
-			'hotkeys.actions.seekForward' => ({required Object seconds}) => 'İleri Sar (${seconds}s)',
+			'hotkeys.actions.volumeUp' => 'Sesi YÃ¼kselt',
+			'hotkeys.actions.volumeDown' => 'Sesi KÄ±s',
+			'hotkeys.actions.seekForward' => ({required Object seconds}) => 'Ä°leri Sar (${seconds}s)',
 			'hotkeys.actions.seekBackward' => ({required Object seconds}) => 'Geri Sar (${seconds}s)',
-			'hotkeys.actions.fullscreenToggle' => 'Tam Ekranı Aç/Kapat',
-			'hotkeys.actions.muteToggle' => 'Sesi Aç/Kapat',
-			'hotkeys.actions.subtitleToggle' => 'Altyazıyı Aç/Kapat',
-			'hotkeys.actions.audioTrackNext' => 'Sonraki Ses Parçası',
-			'hotkeys.actions.subtitleTrackNext' => 'Sonraki Altyazı Parçası',
-			'hotkeys.actions.chapterNext' => 'Sonraki Kısım',
-			'hotkeys.actions.chapterPrevious' => 'Önceki Kısım',
-			'hotkeys.actions.episodeNext' => 'Sonraki Bölüm',
-			'hotkeys.actions.episodePrevious' => 'Önceki Bölüm',
-			'hotkeys.actions.speedIncrease' => 'Hızı Artır',
-			'hotkeys.actions.speedDecrease' => 'Hızı Azalt',
-			'hotkeys.actions.speedReset' => 'Hızı Sıfırla',
-			'hotkeys.actions.zoomIn' => 'Yakınlaştır',
-			'hotkeys.actions.zoomOut' => 'Uzaklaştır',
-			'hotkeys.actions.zoomReset' => 'Yakınlaştırmayı Sıfırla',
-			'hotkeys.actions.subSeekNext' => 'Sonraki Altyazıya Sar',
-			'hotkeys.actions.subSeekPrev' => 'Önceki Altyazıya Sar',
-			'hotkeys.actions.shaderToggle' => 'Gölgelendiricileri Aç/Kapat',
-			'hotkeys.actions.skipMarker' => 'Jenerik/Emeği Geçenleri Atla',
-			'hotkeys.actions.screenshot' => 'Ekran Görüntüsü Al',
+			'hotkeys.actions.fullscreenToggle' => 'Tam EkranÄ± AÃ§/Kapat',
+			'hotkeys.actions.muteToggle' => 'Sesi AÃ§/Kapat',
+			'hotkeys.actions.subtitleToggle' => 'AltyazÄ±yÄ± AÃ§/Kapat',
+			'hotkeys.actions.audioTrackNext' => 'Sonraki Ses ParÃ§asÄ±',
+			'hotkeys.actions.subtitleTrackNext' => 'Sonraki AltyazÄ± ParÃ§asÄ±',
+			'hotkeys.actions.chapterNext' => 'Sonraki KÄ±sÄ±m',
+			'hotkeys.actions.chapterPrevious' => 'Ã–nceki KÄ±sÄ±m',
+			'hotkeys.actions.episodeNext' => 'Sonraki BÃ¶lÃ¼m',
+			'hotkeys.actions.episodePrevious' => 'Ã–nceki BÃ¶lÃ¼m',
+			'hotkeys.actions.speedIncrease' => 'HÄ±zÄ± ArtÄ±r',
+			'hotkeys.actions.speedDecrease' => 'HÄ±zÄ± Azalt',
+			'hotkeys.actions.speedReset' => 'HÄ±zÄ± SÄ±fÄ±rla',
+			'hotkeys.actions.zoomIn' => 'YakÄ±nlaÅŸtÄ±r',
+			'hotkeys.actions.zoomOut' => 'UzaklaÅŸtÄ±r',
+			'hotkeys.actions.zoomReset' => 'YakÄ±nlaÅŸtÄ±rmayÄ± SÄ±fÄ±rla',
+			'hotkeys.actions.subSeekNext' => 'Sonraki AltyazÄ±ya Sar',
+			'hotkeys.actions.subSeekPrev' => 'Ã–nceki AltyazÄ±ya Sar',
+			'hotkeys.actions.shaderToggle' => 'GÃ¶lgelendiricileri AÃ§/Kapat',
+			'hotkeys.actions.skipMarker' => 'Jenerik/EmeÄŸi GeÃ§enleri Atla',
+			'hotkeys.actions.screenshot' => 'Ekran GÃ¶rÃ¼ntÃ¼sÃ¼ Al',
 			'fileInfo.title' => 'Dosya Bilgisi',
-			'fileInfo.overview' => 'Genel Bakış',
+			'fileInfo.overview' => 'Genel BakÄ±ÅŸ',
 			'fileInfo.video' => 'Video',
 			'fileInfo.audio' => 'Ses',
-			'fileInfo.subtitles' => 'Altyazılar',
-			'fileInfo.images' => 'Gömülü Görseller',
-			'fileInfo.dataStreams' => 'Veri Akışları',
-			'fileInfo.lyrics' => 'Şarkı Sözleri',
+			'fileInfo.subtitles' => 'AltyazÄ±lar',
+			'fileInfo.images' => 'GÃ¶mÃ¼lÃ¼ GÃ¶rseller',
+			'fileInfo.dataStreams' => 'Veri AkÄ±ÅŸlarÄ±',
+			'fileInfo.lyrics' => 'ÅžarkÄ± SÃ¶zleri',
 			'fileInfo.file' => 'Dosya',
 			'fileInfo.attachments' => 'Ekler',
 			'fileInfo.delivery' => 'Teslimat',
-			'fileInfo.versionCounter' => ({required Object index, required Object count}) => 'Sürüm ${index} / ${count}',
+			'fileInfo.versionCounter' => ({required Object index, required Object count}) => 'SÃ¼rÃ¼m ${index} / ${count}',
 			'fileInfo.fileCounter' => ({required Object index, required Object count}) => 'Dosya ${index} / ${count}',
-			'fileInfo.noStreams' => 'Sunucu bu dosya için hiçbir akış bildirmedi.',
+			'fileInfo.noStreams' => 'Sunucu bu dosya iÃ§in hiÃ§bir akÄ±ÅŸ bildirmedi.',
 			'fileInfo.copyPath' => 'Yolu Kopyala',
-			'fileInfo.pathCopied' => 'Dosya yolu kopyalandı',
+			'fileInfo.pathCopied' => 'Dosya yolu kopyalandÄ±',
 			'fileInfo.codec' => 'Kodek',
 			'fileInfo.codecTag' => 'Codec Etiketi',
-			'fileInfo.resolution' => 'Çözünürlük',
-			'fileInfo.codedResolution' => 'Kodlanmış Çözünürlük',
-			'fileInfo.bitrate' => 'Bit Hızı (Bitrate)',
-			'fileInfo.frameRate' => 'Kare Hızı',
-			'fileInfo.rotation' => 'Döndürme',
+			'fileInfo.resolution' => 'Ã‡Ã¶zÃ¼nÃ¼rlÃ¼k',
+			'fileInfo.codedResolution' => 'KodlanmÄ±ÅŸ Ã‡Ã¶zÃ¼nÃ¼rlÃ¼k',
+			'fileInfo.bitrate' => 'Bit HÄ±zÄ± (Bitrate)',
+			'fileInfo.frameRate' => 'Kare HÄ±zÄ±',
+			'fileInfo.rotation' => 'DÃ¶ndÃ¼rme',
 			'fileInfo.comment' => 'Yorum',
 			'fileInfo.audioDescription' => 'Sesli Betimleme',
-			'fileInfo.headerCompression' => 'Başlık Sıkıştırması',
+			'fileInfo.headerCompression' => 'BaÅŸlÄ±k SÄ±kÄ±ÅŸtÄ±rmasÄ±',
 			'fileInfo.sidecarFile' => 'Yan Dosya',
-			'fileInfo.transportTimestamp' => 'İletim Zaman Damgası',
-			'fileInfo.displayOffset' => 'Görüntü Ofseti',
-			'fileInfo.previewFailureCode' => 'Önizleme Hata Kodu',
-			'fileInfo.previewRetries' => 'Önizleme Denemeleri',
-			'fileInfo.aspectRatio' => 'En Boy Oranı',
-			'fileInfo.pixelAspectRatio' => 'Piksel En Boy Oranı',
+			'fileInfo.transportTimestamp' => 'Ä°letim Zaman DamgasÄ±',
+			'fileInfo.displayOffset' => 'GÃ¶rÃ¼ntÃ¼ Ofseti',
+			'fileInfo.previewFailureCode' => 'Ã–nizleme Hata Kodu',
+			'fileInfo.previewRetries' => 'Ã–nizleme Denemeleri',
+			'fileInfo.aspectRatio' => 'En Boy OranÄ±',
+			'fileInfo.pixelAspectRatio' => 'Piksel En Boy OranÄ±',
 			'fileInfo.profile' => 'Profil',
 			'fileInfo.level' => 'Seviye',
-			'fileInfo.bitDepth' => 'Bit Derinliği',
-			'fileInfo.pixelFormat' => 'Piksel Biçimi',
-			'fileInfo.colorSpace' => 'Renk Alanı',
-			'fileInfo.colorRange' => 'Renk Aralığı',
+			'fileInfo.bitDepth' => 'Bit DerinliÄŸi',
+			'fileInfo.pixelFormat' => 'Piksel BiÃ§imi',
+			'fileInfo.colorSpace' => 'Renk AlanÄ±',
+			'fileInfo.colorRange' => 'Renk AralÄ±ÄŸÄ±',
 			'fileInfo.colorPrimaries' => 'Ana Renkler',
-			'fileInfo.colorTransfer' => 'Renk Aktarımı',
-			'fileInfo.chromaSubsampling' => 'Renk Alt Örneklemesi',
+			'fileInfo.colorTransfer' => 'Renk AktarÄ±mÄ±',
+			'fileInfo.chromaSubsampling' => 'Renk Alt Ã–rneklemesi',
 			'fileInfo.chromaLocation' => 'Chroma Konumu',
-			'fileInfo.scanType' => 'Tarama Türü',
-			'fileInfo.interlaced' => 'Geçmeli',
+			'fileInfo.scanType' => 'Tarama TÃ¼rÃ¼',
+			'fileInfo.interlaced' => 'GeÃ§meli',
 			'fileInfo.anamorphic' => 'Anamorfik',
 			'fileInfo.referenceFrames' => 'Referans Kareler',
-			'fileInfo.dynamicRange' => 'Dinamik Aralık',
+			'fileInfo.dynamicRange' => 'Dinamik AralÄ±k',
 			'fileInfo.dolbyVision' => 'Dolby Vision',
 			'fileInfo.dolbyVisionLevel' => 'Dolby Vision Seviyesi',
-			'fileInfo.dolbyVisionVersion' => 'Dolby Vision Sürümü',
-			'fileInfo.dolbyVisionLayers' => 'Dolby Vision Katmanları',
-			'fileInfo.baseLayerCompatibility' => 'Temel Katman Uyumluluğu',
-			'fileInfo.avcBitstream' => 'AVC Bit Akışı',
+			'fileInfo.dolbyVisionVersion' => 'Dolby Vision SÃ¼rÃ¼mÃ¼',
+			'fileInfo.dolbyVisionLayers' => 'Dolby Vision KatmanlarÄ±',
+			'fileInfo.baseLayerCompatibility' => 'Temel Katman UyumluluÄŸu',
+			'fileInfo.avcBitstream' => 'AVC Bit AkÄ±ÅŸÄ±',
 			'fileInfo.nalLengthSize' => 'NAL Uzunluk Boyutu',
-			'fileInfo.scalingMatrix' => 'Özel Ölçekleme Matrisi',
-			'fileInfo.streamIdentifier' => 'Akış Tanımlayıcısı',
-			'fileInfo.streamIndex' => 'Akış Dizini',
-			'fileInfo.streamId' => 'Akış Kimliği',
+			'fileInfo.scalingMatrix' => 'Ã–zel Ã–lÃ§ekleme Matrisi',
+			'fileInfo.streamIdentifier' => 'AkÄ±ÅŸ TanÄ±mlayÄ±cÄ±sÄ±',
+			'fileInfo.streamIndex' => 'AkÄ±ÅŸ Dizini',
+			'fileInfo.streamId' => 'AkÄ±ÅŸ KimliÄŸi',
 			'fileInfo.language' => 'Dil',
 			'fileInfo.languageCode' => 'Dil Kodu',
-			'fileInfo.streamTitle' => 'Parça Başlığı',
+			'fileInfo.streamTitle' => 'ParÃ§a BaÅŸlÄ±ÄŸÄ±',
 			'fileInfo.channels' => 'Kanallar',
-			'fileInfo.sampleRate' => 'Örnekleme Hızı',
+			'fileInfo.sampleRate' => 'Ã–rnekleme HÄ±zÄ±',
 			'fileInfo.spatialAudio' => 'Uzamsal Ses',
-			'fileInfo.textBased' => 'Metin Tabanlı',
-			'fileInfo.subtitleFormat' => 'Yan Dosya Biçimi',
-			'fileInfo.provider' => 'Sağlayıcı',
-			'fileInfo.matchScore' => 'Eşleşme Puanı',
-			'fileInfo.externalDelivery' => 'Ayrı Olarak Sunulabilir',
+			'fileInfo.textBased' => 'Metin TabanlÄ±',
+			'fileInfo.subtitleFormat' => 'Yan Dosya BiÃ§imi',
+			'fileInfo.provider' => 'SaÄŸlayÄ±cÄ±',
+			'fileInfo.matchScore' => 'EÅŸleÅŸme PuanÄ±',
+			'fileInfo.externalDelivery' => 'AyrÄ± Olarak Sunulabilir',
 			'fileInfo.sidecarPath' => 'Yan Dosya Yolu',
-			'fileInfo.sourceStream' => 'Kopyalandığı Yer',
-			'fileInfo.temporary' => 'Geçici',
-			'fileInfo.timeBase' => 'Zaman Tabanı',
-			'fileInfo.overallBitrate' => 'Genel Bit Hızı',
+			'fileInfo.sourceStream' => 'KopyalandÄ±ÄŸÄ± Yer',
+			'fileInfo.temporary' => 'GeÃ§ici',
+			'fileInfo.timeBase' => 'Zaman TabanÄ±',
+			'fileInfo.overallBitrate' => 'Genel Bit HÄ±zÄ±',
 			'fileInfo.path' => 'Yol',
-			'fileInfo.fileName' => 'Dosya Adı',
+			'fileInfo.fileName' => 'Dosya AdÄ±',
 			'fileInfo.size' => 'Boyut',
 			'fileInfo.totalSize' => 'Toplam Boyut',
-			'fileInfo.container' => 'Kapsayıcı',
-			'fileInfo.duration' => 'Süre',
-			'fileInfo.previewThumbnails' => 'Önizleme Küçük Resimleri',
-			'fileInfo.previewIndex' => 'Önizleme Dizini',
-			'fileInfo.packetLength' => 'Paket Uzunluğu',
+			'fileInfo.container' => 'KapsayÄ±cÄ±',
+			'fileInfo.duration' => 'SÃ¼re',
+			'fileInfo.previewThumbnails' => 'Ã–nizleme KÃ¼Ã§Ã¼k Resimleri',
+			'fileInfo.previewIndex' => 'Ã–nizleme Dizini',
+			'fileInfo.packetLength' => 'Paket UzunluÄŸu',
 			'fileInfo.filePresent' => 'Dosya Mevcut',
-			'fileInfo.fileReadable' => 'Sunucu Tarafından Okunabilir',
-			'fileInfo.streamPath' => 'Akış Yolu',
-			'fileInfo.optimizedForStreaming' => 'Akış İçin Optimize Edilmiş',
+			'fileInfo.fileReadable' => 'Sunucu TarafÄ±ndan Okunabilir',
+			'fileInfo.streamPath' => 'AkÄ±ÅŸ Yolu',
+			'fileInfo.optimizedForStreaming' => 'AkÄ±ÅŸ Ä°Ã§in Optimize EdilmiÅŸ',
 			'fileInfo.has64bitOffsets' => '64-bit Ofsetler',
 			'fileInfo.protocol' => 'Protokol',
-			'fileInfo.mediaType' => 'Medya Türü',
-			'fileInfo.sourceKind' => 'Kaynak Türü',
-			'fileInfo.optimizedVersion' => 'Optimize Edilmiş Sürüm',
+			'fileInfo.mediaType' => 'Medya TÃ¼rÃ¼',
+			'fileInfo.sourceKind' => 'Kaynak TÃ¼rÃ¼',
+			'fileInfo.optimizedVersion' => 'Optimize EdilmiÅŸ SÃ¼rÃ¼m',
 			'fileInfo.optimizationTarget' => 'Optimizasyon Hedefi',
 			'fileInfo.deletedAt' => 'Silindi',
 			'fileInfo.remoteSource' => 'Uzak Kaynak',
-			'fileInfo.infiniteStream' => 'Sonsuz Akış',
-			'fileInfo.directPlay' => 'Doğrudan Oynatma',
-			'fileInfo.directStream' => 'Doğrudan Akış',
-			'fileInfo.transcoding' => 'Kod Dönüştürme',
+			'fileInfo.infiniteStream' => 'Sonsuz AkÄ±ÅŸ',
+			'fileInfo.directPlay' => 'DoÄŸrudan Oynatma',
+			'fileInfo.directStream' => 'DoÄŸrudan AkÄ±ÅŸ',
+			'fileInfo.transcoding' => 'Kod DÃ¶nÃ¼ÅŸtÃ¼rme',
 			'fileInfo.etag' => 'ETag',
-			'fileInfo.versionId' => 'Sürüm Kimliği',
-			'fileInfo.fileId' => 'Dosya Kimliği',
-			'fileInfo.defaultAudioTrack' => 'Varsayılan Ses Parçası',
-			'fileInfo.defaultSubtitleTrack' => 'Varsayılan Altyazı Parçası',
-			'fileInfo.subtitlesOff' => 'Kapalı',
-			'fileInfo.flagDefault' => 'Varsayılan',
+			'fileInfo.versionId' => 'SÃ¼rÃ¼m KimliÄŸi',
+			'fileInfo.fileId' => 'Dosya KimliÄŸi',
+			'fileInfo.defaultAudioTrack' => 'VarsayÄ±lan Ses ParÃ§asÄ±',
+			'fileInfo.defaultSubtitleTrack' => 'VarsayÄ±lan AltyazÄ± ParÃ§asÄ±',
+			'fileInfo.subtitlesOff' => 'KapalÄ±',
+			'fileInfo.flagDefault' => 'VarsayÄ±lan',
 			'fileInfo.flagForced' => 'Zorunlu',
-			'fileInfo.flagSelected' => 'Seçili',
+			'fileInfo.flagSelected' => 'SeÃ§ili',
 			'fileInfo.flagExternal' => 'Harici',
-			'fileInfo.flagHearingImpaired' => 'İşitme Engelliler İçin',
+			'fileInfo.flagHearingImpaired' => 'Ä°ÅŸitme Engelliler Ä°Ã§in',
 			'fileInfo.flagDub' => 'Dublaj',
 			'fileInfo.flagOriginal' => 'Orijinal',
 			'fileInfo.channelsMono' => 'Mono',
 			'fileInfo.dolbyVisionProfile' => ({required Object profile}) => 'Profil ${profile}',
-			'mediaMenu.markAsWatched' => 'İzlendi Olarak İşaretle',
-			'mediaMenu.markAsUnwatched' => 'İzlenmedi Olarak İşaretle',
-			'mediaMenu.removeFromContinueWatching' => 'İzlemeye Devam Et\'ten Kaldır',
-			'mediaMenu.viewDetails' => 'Detayları görüntüle',
+			'mediaMenu.markAsWatched' => 'Ä°zlendi Olarak Ä°ÅŸaretle',
+			'mediaMenu.markAsUnwatched' => 'Ä°zlenmedi Olarak Ä°ÅŸaretle',
+			'mediaMenu.removeFromContinueWatching' => 'Ä°zlemeye Devam Et\'ten KaldÄ±r',
+			'mediaMenu.viewDetails' => 'DetaylarÄ± gÃ¶rÃ¼ntÃ¼le',
 			'mediaMenu.goToSeries' => 'Diziye git',
-			'mediaMenu.shufflePlay' => 'Karışık Oynat',
-			'mediaMenu.shuffleNotAvailableOffline' => 'Karışık oynatma çevrimdışıyken kullanılamaz',
+			'mediaMenu.shufflePlay' => 'KarÄ±ÅŸÄ±k Oynat',
+			'mediaMenu.shuffleNotAvailableOffline' => 'KarÄ±ÅŸÄ±k oynatma Ã§evrimdÄ±ÅŸÄ±yken kullanÄ±lamaz',
 			'mediaMenu.fileInfo' => 'Dosya Bilgisi',
-			'mediaMenu.deleteEpisodeFromServer' => 'Bölümü sunucudan sil',
+			'mediaMenu.deleteEpisodeFromServer' => 'BÃ¶lÃ¼mÃ¼ sunucudan sil',
 			'mediaMenu.deleteSeasonFromServer' => 'Sezonu sunucudan sil',
 			'mediaMenu.deleteShowFromServer' => 'Diziyi sunucudan sil',
 			'mediaMenu.deleteMovieFromServer' => 'Filmi sunucudan sil',
-			'mediaMenu.deleteEpisodeTitle' => 'Bu bölüm silinsin mi?',
+			'mediaMenu.deleteEpisodeTitle' => 'Bu bÃ¶lÃ¼m silinsin mi?',
 			'mediaMenu.deleteSeasonTitle' => 'Bu sezon silinsin mi?',
 			'mediaMenu.deleteShowTitle' => 'Bu dizi silinsin mi?',
 			'mediaMenu.deleteMovieTitle' => 'Bu film silinsin mi?',
-			'mediaMenu.deleteEpisodeConfirm' => 'Bölümü Sil',
+			'mediaMenu.deleteEpisodeConfirm' => 'BÃ¶lÃ¼mÃ¼ Sil',
 			'mediaMenu.deleteSeasonConfirm' => 'Sezonu Sil',
 			'mediaMenu.deleteShowConfirm' => 'Diziyi Sil',
 			'mediaMenu.deleteMovieConfirm' => 'Filmi Sil',
 			'mediaMenu.deleteAnyway' => 'Yine de Sil',
-			'mediaMenu.confirmDeleteTarget' => ({required Object title}) => '${title} sunucunuzdan kalıcı olarak silinsin mi?',
-			'mediaMenu.deleteMultipleWarning' => 'Bu işlem tüm bölümleri ve dosyalarını içerir.',
-			'mediaMenu.deleteEpisodeCountWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: 'Bu, içindeki ${n} bölümü ve dosyasını siler.', other: 'Bu, içindeki ${n} bölümü ve dosyalarını siler.', ), 
-			'mediaMenu.deleteMultiPartWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: 'Bu öge ${n} dosya olarak saklanıyor ve silinecek.', other: 'Bu öge ${n} dosyaya bölünmüş olarak saklanıyor ve hepsi silinecek.', ), 
-			'mediaMenu.deleteSharedFileHeading' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: '${n} başka bölüm aynı dosyada saklanıyor ve o da silinecek:', other: '${n} başka bölüm aynı dosyada saklanıyor ve onlar da silinecek:', ), 
-			'mediaMenu.deleteScopeUnverifiedProbeFailed' => 'Plezy bunun hangi dosyaları sileceğini kontrol edemedi, bu yüzden yukarıda adı geçen ögeden daha fazlasını silebilir. İptal edip tekrar deneyin veya yine de silin.',
-			'mediaMenu.deleteScopeUnverifiedNoFileInfo' => 'Sunucunuz bu öge için dosya ayrıntıları sağlamadı, bu yüzden Plezy bunun hangi dosyaları sileceğini kontrol edemiyor. Yukarıda adı geçen ögeden daha fazlasını silebilir.',
-			'mediaMenu.mediaDeletedSuccessfully' => 'Medya ögesi başarıyla silindi',
-			'mediaMenu.mediaFailedToDelete' => 'Medya ögesi silinemedi',
+			'mediaMenu.confirmDeleteTarget' => ({required Object title}) => '${title} sunucunuzdan kalÄ±cÄ± olarak silinsin mi?',
+			'mediaMenu.deleteMultipleWarning' => 'Bu iÅŸlem tÃ¼m bÃ¶lÃ¼mleri ve dosyalarÄ±nÄ± iÃ§erir.',
+			'mediaMenu.deleteEpisodeCountWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: 'Bu, iÃ§indeki ${n} bÃ¶lÃ¼mÃ¼ ve dosyasÄ±nÄ± siler.', other: 'Bu, iÃ§indeki ${n} bÃ¶lÃ¼mÃ¼ ve dosyalarÄ±nÄ± siler.', ), 
+			'mediaMenu.deleteMultiPartWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: 'Bu Ã¶ge ${n} dosya olarak saklanÄ±yor ve silinecek.', other: 'Bu Ã¶ge ${n} dosyaya bÃ¶lÃ¼nmÃ¼ÅŸ olarak saklanÄ±yor ve hepsi silinecek.', ), 
+			'mediaMenu.deleteSharedFileHeading' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: '${n} baÅŸka bÃ¶lÃ¼m aynÄ± dosyada saklanÄ±yor ve o da silinecek:', other: '${n} baÅŸka bÃ¶lÃ¼m aynÄ± dosyada saklanÄ±yor ve onlar da silinecek:', ), 
+			'mediaMenu.deleteScopeUnverifiedProbeFailed' => 'Frenzy bunun hangi dosyalarÄ± sileceÄŸini kontrol edemedi, bu yÃ¼zden yukarÄ±da adÄ± geÃ§en Ã¶geden daha fazlasÄ±nÄ± silebilir. Ä°ptal edip tekrar deneyin veya yine de silin.',
+			'mediaMenu.deleteScopeUnverifiedNoFileInfo' => 'Sunucunuz bu Ã¶ge iÃ§in dosya ayrÄ±ntÄ±larÄ± saÄŸlamadÄ±, bu yÃ¼zden Frenzy bunun hangi dosyalarÄ± sileceÄŸini kontrol edemiyor. YukarÄ±da adÄ± geÃ§en Ã¶geden daha fazlasÄ±nÄ± silebilir.',
+			'mediaMenu.mediaDeletedSuccessfully' => 'Medya Ã¶gesi baÅŸarÄ±yla silindi',
+			'mediaMenu.mediaFailedToDelete' => 'Medya Ã¶gesi silinemedi',
 			'mediaMenu.rate' => 'Oyla',
-			'mediaMenu.playFromBeginning' => 'Baştan Oynat',
-			'mediaMenu.playVersion' => 'Sürümü Oynat...',
+			'mediaMenu.playFromBeginning' => 'BaÅŸtan Oynat',
+			'mediaMenu.playVersion' => 'SÃ¼rÃ¼mÃ¼ Oynat...',
 			'rateSheet.title' => 'Oyla',
 			'rateSheet.server' => 'Sunucu',
 			'rateSheet.favorite' => 'Favori',
 			'rateSheet.favorited' => 'Favorilere Eklendi',
 			'rateSheet.saved' => 'Kaydedildi',
-			'rateSheet.notAvailable' => 'Eşleşme bulunamadı',
-			'rateSheet.noConnectedServices' => 'Orada oylamak için Ayarlar\'dan bir servis bağlayın.',
+			'rateSheet.notAvailable' => 'EÅŸleÅŸme bulunamadÄ±',
+			'rateSheet.noConnectedServices' => 'Orada oylamak iÃ§in Ayarlar\'dan bir servis baÄŸlayÄ±n.',
 			'accessibility.mediaCardMovie' => ({required Object title}) => '${title}, film',
 			'accessibility.mediaCardShow' => ({required Object title}) => '${title}, TV dizisi',
 			'accessibility.mediaCardEpisode' => ({required Object title, required Object episodeInfo}) => '${title}, ${episodeInfo}',
@@ -4130,1585 +4130,1585 @@ extension on TranslationsTr {
 			'accessibility.mediaCardWatched' => 'izlendi',
 			'accessibility.mediaCardPartiallyWatched' => ({required Object percent}) => '%${percent} izlendi',
 			'accessibility.mediaCardUnwatched' => 'izlenmedi',
-			'accessibility.tapToPlay' => 'Oynatmak için dokunun',
+			'accessibility.tapToPlay' => 'Oynatmak iÃ§in dokunun',
 			'accessibility.decrease' => 'Azalt',
-			'accessibility.increase' => 'Artır',
-			'accessibility.decreaseValue' => ({required Object label}) => '${label} değerini azalt',
-			'accessibility.increaseValue' => ({required Object label}) => '${label} değerini artır',
+			'accessibility.increase' => 'ArtÄ±r',
+			'accessibility.decreaseValue' => ({required Object label}) => '${label} deÄŸerini azalt',
+			'accessibility.increaseValue' => ({required Object label}) => '${label} deÄŸerini artÄ±r',
 			'accessibility.hue' => 'Renk Tonu',
 			'accessibility.saturation' => 'Doygunluk',
-			'accessibility.brightness' => 'Parlaklık',
+			'accessibility.brightness' => 'ParlaklÄ±k',
 			'accessibility.hexColor' => 'Hex rengi',
-			'accessibility.expandText' => 'Metni genişlet',
+			'accessibility.expandText' => 'Metni geniÅŸlet',
 			'accessibility.collapseText' => 'Metni daralt',
 			'accessibility.alphabetNavigation' => 'Alfabe gezinmesi',
-			'accessibility.alphabetScrollHint' => 'Harfe göre gitmek için yukarı veya aşağı kaydırın',
-			'accessibility.rowColumnPosition' => ({required Object row, required Object rowCount, required Object column, required Object columnCount}) => 'Satır ${row} / ${rowCount}, sütun ${column} / ${columnCount}',
-			'accessibility.rowPosition' => ({required Object row, required Object rowCount}) => 'Satır ${row} / ${rowCount}',
-			'accessibility.autoScrollPlay' => 'Otomatik kaydırmayı başlat',
-			'accessibility.autoScrollPause' => 'Otomatik kaydırmayı duraklat',
+			'accessibility.alphabetScrollHint' => 'Harfe gÃ¶re gitmek iÃ§in yukarÄ± veya aÅŸaÄŸÄ± kaydÄ±rÄ±n',
+			'accessibility.rowColumnPosition' => ({required Object row, required Object rowCount, required Object column, required Object columnCount}) => 'SatÄ±r ${row} / ${rowCount}, sÃ¼tun ${column} / ${columnCount}',
+			'accessibility.rowPosition' => ({required Object row, required Object rowCount}) => 'SatÄ±r ${row} / ${rowCount}',
+			'accessibility.autoScrollPlay' => 'Otomatik kaydÄ±rmayÄ± baÅŸlat',
+			'accessibility.autoScrollPause' => 'Otomatik kaydÄ±rmayÄ± duraklat',
 			'accessibility.hueShort' => 'H',
 			'accessibility.saturationShort' => 'S',
 			'accessibility.valueShort' => 'V',
-			'tooltips.shufflePlay' => 'Karışık oynat',
-			'tooltips.playTrailer' => 'Fragmanı oynat',
-			'tooltips.markAsWatched' => 'İzlendi olarak işaretle',
-			'tooltips.markAsUnwatched' => 'İzlenmedi olarak işaretle',
-			'audioTracks.track' => ({required Object n}) => 'Ses Parçası ${n}',
+			'tooltips.shufflePlay' => 'KarÄ±ÅŸÄ±k oynat',
+			'tooltips.playTrailer' => 'FragmanÄ± oynat',
+			'tooltips.markAsWatched' => 'Ä°zlendi olarak iÅŸaretle',
+			'tooltips.markAsUnwatched' => 'Ä°zlenmedi olarak iÅŸaretle',
+			'audioTracks.track' => ({required Object n}) => 'Ses ParÃ§asÄ± ${n}',
 			'videoControls.audioLabel' => 'Ses',
-			'videoControls.subtitlesLabel' => 'Altyazı',
+			'videoControls.subtitlesLabel' => 'AltyazÄ±',
 			'videoControls.addTime' => ({required Object amount, required Object unit}) => '+${amount}${unit}',
-			'videoControls.letterbox' => 'Geniş Ekran (Letterbox)',
+			'videoControls.letterbox' => 'GeniÅŸ Ekran (Letterbox)',
 			'videoControls.fillScreen' => 'Ekrana Doldur',
 			'videoControls.stretch' => 'Uzat',
-			'videoControls.lockRotation' => 'Döndürmeyi kilitle',
-			'videoControls.unlockRotation' => 'Döndürme kilidini aç',
-			'videoControls.timerActive' => 'Zamanlayıcı Aktif',
-			'videoControls.playbackWillPauseIn' => ({required Object duration}) => 'Oynatma ${duration} sonra duraklatılacak',
+			'videoControls.lockRotation' => 'DÃ¶ndÃ¼rmeyi kilitle',
+			'videoControls.unlockRotation' => 'DÃ¶ndÃ¼rme kilidini aÃ§',
+			'videoControls.timerActive' => 'ZamanlayÄ±cÄ± Aktif',
+			'videoControls.playbackWillPauseIn' => ({required Object duration}) => 'Oynatma ${duration} sonra duraklatÄ±lacak',
 			'videoControls.sleepTimerEndOfVideo' => 'Mevcut videonun sonu',
-			'videoControls.sleepTimerStopAtHeader' => 'Durma zamanı',
-			'videoControls.sleepTimerDurationHeader' => 'Zamanlayıcı',
-			'videoControls.playbackWillPauseAtEnd' => 'Oynatma bu videonun sonunda duraklatılacak',
-			'videoControls.stillWatching' => 'Hâlâ izliyor musunuz?',
-			'videoControls.pausingIn' => ({required Object seconds}) => '${seconds}sn içinde duraklatılıyor',
+			'videoControls.sleepTimerStopAtHeader' => 'Durma zamanÄ±',
+			'videoControls.sleepTimerDurationHeader' => 'ZamanlayÄ±cÄ±',
+			'videoControls.playbackWillPauseAtEnd' => 'Oynatma bu videonun sonunda duraklatÄ±lacak',
+			'videoControls.stillWatching' => 'HÃ¢lÃ¢ izliyor musunuz?',
+			'videoControls.pausingIn' => ({required Object seconds}) => '${seconds}sn iÃ§inde duraklatÄ±lÄ±yor',
 			'videoControls.continueWatching' => 'Devam Et',
 			'videoControls.autoPlayNext' => 'Sonrakini Otomatik Oynat',
 			'videoControls.playNext' => 'Sonrakini Oynat',
 			'videoControls.playButton' => 'Oynat',
 			'videoControls.pauseButton' => 'Duraklat',
-			'videoControls.playbackPaused' => 'Duraklatıldı',
-			'videoControls.playbackResumed' => 'Oynatılıyor',
-			'videoControls.loadingVideo' => 'Video yükleniyor',
-			'videoControls.showPlaybackControls' => 'Oynatma kontrollerini göster',
+			'videoControls.playbackPaused' => 'DuraklatÄ±ldÄ±',
+			'videoControls.playbackResumed' => 'OynatÄ±lÄ±yor',
+			'videoControls.loadingVideo' => 'Video yÃ¼kleniyor',
+			'videoControls.showPlaybackControls' => 'Oynatma kontrollerini gÃ¶ster',
 			'videoControls.hidePlaybackControls' => 'Oynatma kontrollerini gizle',
 			'videoControls.seekBackwardButton' => ({required Object seconds}) => '${seconds} saniye geri sar',
 			'videoControls.seekForwardButton' => ({required Object seconds}) => '${seconds} saniye ileri sar',
-			'videoControls.previousButton' => 'Önceki bölüm',
-			'videoControls.nextButton' => 'Sonraki bölüm',
-			'videoControls.previousChapterButton' => 'Önceki kısım',
-			'videoControls.nextChapterButton' => 'Sonraki kısım',
-			'videoControls.muteButton' => 'Sesi Kıs',
-			'videoControls.unmuteButton' => 'Sesi Aç',
-			'videoControls.settingsButton' => 'Oynatma Ayarları',
-			'videoControls.tracksButton' => 'Ses ve Altyazı',
-			'videoControls.chaptersButton' => 'Kısımlar',
-			'videoControls.versionQualityButton' => 'Sürüm ve Kalite',
-			'videoControls.versionColumnHeader' => 'Sürüm',
+			'videoControls.previousButton' => 'Ã–nceki bÃ¶lÃ¼m',
+			'videoControls.nextButton' => 'Sonraki bÃ¶lÃ¼m',
+			'videoControls.previousChapterButton' => 'Ã–nceki kÄ±sÄ±m',
+			'videoControls.nextChapterButton' => 'Sonraki kÄ±sÄ±m',
+			'videoControls.muteButton' => 'Sesi KÄ±s',
+			'videoControls.unmuteButton' => 'Sesi AÃ§',
+			'videoControls.settingsButton' => 'Oynatma AyarlarÄ±',
+			'videoControls.tracksButton' => 'Ses ve AltyazÄ±',
+			'videoControls.chaptersButton' => 'KÄ±sÄ±mlar',
+			'videoControls.versionQualityButton' => 'SÃ¼rÃ¼m ve Kalite',
+			'videoControls.versionColumnHeader' => 'SÃ¼rÃ¼m',
 			'videoControls.qualityColumnHeader' => 'Kalite',
 			'videoControls.qualityOriginal' => 'Orijinal',
 			'videoControls.qualityPresetLabel' => ({required Object resolution, required Object bitrate}) => '${resolution}p ${bitrate} Mbps',
-			'videoControls.transcodeUnavailableFallback' => 'Kod dönüştürme kullanılamıyor — orijinal kalitede oynatılıyor',
-			'videoControls.subtitleUnavailableFallback' => 'Seçilen altyazı yüklenemedi — altyazısız devam ediliyor',
-			'videoControls.pipButton' => 'Pencere İçinde Pencere modu',
-			'videoControls.aspectRatioButton' => 'En boy oranı',
-			'videoControls.ambientLighting' => 'Ortam aydınlatması',
-			'videoControls.fullscreenButton' => 'Tam ekrana geç',
-			'videoControls.exitFullscreenButton' => 'Tam ekrandan çık',
-			'videoControls.alwaysOnTopButton' => 'Her zaman üstte',
-			'videoControls.rotationLockButton' => 'Döndürme kilidi',
-			'videoControls.lockScreen' => 'Ekranı kilitle',
+			'videoControls.transcodeUnavailableFallback' => 'Kod dÃ¶nÃ¼ÅŸtÃ¼rme kullanÄ±lamÄ±yor â€” orijinal kalitede oynatÄ±lÄ±yor',
+			'videoControls.subtitleUnavailableFallback' => 'SeÃ§ilen altyazÄ± yÃ¼klenemedi â€” altyazÄ±sÄ±z devam ediliyor',
+			'videoControls.pipButton' => 'Pencere Ä°Ã§inde Pencere modu',
+			'videoControls.aspectRatioButton' => 'En boy oranÄ±',
+			'videoControls.ambientLighting' => 'Ortam aydÄ±nlatmasÄ±',
+			'videoControls.fullscreenButton' => 'Tam ekrana geÃ§',
+			'videoControls.exitFullscreenButton' => 'Tam ekrandan Ã§Ä±k',
+			'videoControls.alwaysOnTopButton' => 'Her zaman Ã¼stte',
+			'videoControls.rotationLockButton' => 'DÃ¶ndÃ¼rme kilidi',
+			'videoControls.lockScreen' => 'EkranÄ± kilitle',
 			'videoControls.screenLockButton' => 'Ekran kilidi',
-			'videoControls.timelineSlider' => 'Video zaman çubuğu',
+			'videoControls.timelineSlider' => 'Video zaman Ã§ubuÄŸu',
 			'videoControls.volumeSlider' => 'Ses seviyesi',
-			'videoControls.endsAt' => ({required Object time}) => 'Bitiş saati: ${time}',
-			'videoControls.pipActive' => 'Pencere İçinde Pencere modunda oynatılıyor',
-			'videoControls.pipFailed' => 'Pencere içinde pencere modu başlatılamadı',
-			'videoControls.screenshotSaved' => 'Ekran görüntüsü kaydedildi',
-			'videoControls.screenshotFailed' => 'Ekran görüntüsü alınamadı',
-			'videoControls.zoomPercent' => ({required Object percent}) => 'Yakınlaştırma %${percent}',
+			'videoControls.endsAt' => ({required Object time}) => 'BitiÅŸ saati: ${time}',
+			'videoControls.pipActive' => 'Pencere Ä°Ã§inde Pencere modunda oynatÄ±lÄ±yor',
+			'videoControls.pipFailed' => 'Pencere iÃ§inde pencere modu baÅŸlatÄ±lamadÄ±',
+			'videoControls.screenshotSaved' => 'Ekran gÃ¶rÃ¼ntÃ¼sÃ¼ kaydedildi',
+			'videoControls.screenshotFailed' => 'Ekran gÃ¶rÃ¼ntÃ¼sÃ¼ alÄ±namadÄ±',
+			'videoControls.zoomPercent' => ({required Object percent}) => 'YakÄ±nlaÅŸtÄ±rma %${percent}',
 			'videoControls.volumePercent' => ({required Object percent}) => 'Ses %${percent}',
 			'videoControls.pipErrors.androidVersion' => 'Android 8.0 veya daha yenisini gerektirir',
 			'videoControls.pipErrors.iosVersion' => 'iOS 15.0 veya daha yenisini gerektirir',
-			'videoControls.pipErrors.permissionDisabled' => 'Pencere içinde pencere devre dışı. Sistem ayarlarından etkinleştirin.',
-			'videoControls.pipErrors.notSupported' => 'Cihaz pencere içinde pencere modunu desteklemiyor',
-			'videoControls.pipErrors.voSwitchFailed' => 'Pencere içinde pencere için video çıkışı değiştirilemedi',
-			'videoControls.pipErrors.failed' => 'Pencere içinde pencere başlatılamadı',
-			'videoControls.pipErrors.prepareFailed' => 'Pencere içinde pencere hazırlanamadı',
-			'videoControls.pipErrors.unknown' => ({required Object error}) => 'Bir hata oluştu: ${error}',
-			'videoControls.chapters' => 'Kısımlar',
-			'videoControls.noChaptersAvailable' => 'Kısım bulunmuyor',
+			'videoControls.pipErrors.permissionDisabled' => 'Pencere iÃ§inde pencere devre dÄ±ÅŸÄ±. Sistem ayarlarÄ±ndan etkinleÅŸtirin.',
+			'videoControls.pipErrors.notSupported' => 'Cihaz pencere iÃ§inde pencere modunu desteklemiyor',
+			'videoControls.pipErrors.voSwitchFailed' => 'Pencere iÃ§inde pencere iÃ§in video Ã§Ä±kÄ±ÅŸÄ± deÄŸiÅŸtirilemedi',
+			'videoControls.pipErrors.failed' => 'Pencere iÃ§inde pencere baÅŸlatÄ±lamadÄ±',
+			'videoControls.pipErrors.prepareFailed' => 'Pencere iÃ§inde pencere hazÄ±rlanamadÄ±',
+			'videoControls.pipErrors.unknown' => ({required Object error}) => 'Bir hata oluÅŸtu: ${error}',
+			'videoControls.chapters' => 'KÄ±sÄ±mlar',
+			'videoControls.noChaptersAvailable' => 'KÄ±sÄ±m bulunmuyor',
 			'videoControls.queue' => 'Kuyruk',
-			'videoControls.noQueueItems' => 'Kuyrukta öge yok',
-			'videoControls.noAudioDevicesAvailable' => 'Kullanılabilir ses cihazı yok',
-			'videoControls.searchSubtitles' => 'Altyazı Ara',
+			'videoControls.noQueueItems' => 'Kuyrukta Ã¶ge yok',
+			'videoControls.noAudioDevicesAvailable' => 'KullanÄ±labilir ses cihazÄ± yok',
+			'videoControls.searchSubtitles' => 'AltyazÄ± Ara',
 			'videoControls.language' => 'Dil',
-			'videoControls.noSubtitlesFound' => 'Altyazı bulunamadı',
-			'videoControls.subtitleDownloaded' => 'Altyazı indirildi',
-			'videoControls.subtitleDownloadedNotApplied' => 'Altyazı indirildi ancak seçilemedi',
-			'videoControls.subtitleDownloadFailed' => 'Altyazı indirilemedi',
-			'videoControls.subtitleDownloadTimedOut' => 'Altyazı zamanında görünmedi. İndirme başarısız olmuş olabilir',
+			'videoControls.noSubtitlesFound' => 'AltyazÄ± bulunamadÄ±',
+			'videoControls.subtitleDownloaded' => 'AltyazÄ± indirildi',
+			'videoControls.subtitleDownloadedNotApplied' => 'AltyazÄ± indirildi ancak seÃ§ilemedi',
+			'videoControls.subtitleDownloadFailed' => 'AltyazÄ± indirilemedi',
+			'videoControls.subtitleDownloadTimedOut' => 'AltyazÄ± zamanÄ±nda gÃ¶rÃ¼nmedi. Ä°ndirme baÅŸarÄ±sÄ±z olmuÅŸ olabilir',
 			'videoControls.searchLanguages' => 'Dillerde ara...',
-			'videoControls.skipIntro' => 'İntroyu atla',
-			'videoControls.skipCredits' => 'Jeneriği atla',
-			'videoControls.nextEpisode' => 'Sonraki bölüm',
-			'videoControls.subtitleTrack' => ({required Object n}) => 'Parça ${n}',
-			'videoControls.subtitleFile' => ({required Object name}) => 'Altyazı ${name}',
+			'videoControls.skipIntro' => 'Ä°ntroyu atla',
+			'videoControls.skipCredits' => 'JeneriÄŸi atla',
+			'videoControls.nextEpisode' => 'Sonraki bÃ¶lÃ¼m',
+			'videoControls.subtitleTrack' => ({required Object n}) => 'ParÃ§a ${n}',
+			'videoControls.subtitleFile' => ({required Object name}) => 'AltyazÄ± ${name}',
 			'videoControls.forcedTrack' => ({required Object label}) => '${label} (Zorunlu)',
-			'videoControls.osdSubtitlesOff' => 'Altyazı: Kapalı',
-			'videoControls.osdSubtitles' => ({required Object track}) => 'Altyazı: ${track}',
+			'videoControls.osdSubtitlesOff' => 'AltyazÄ±: KapalÄ±',
+			'videoControls.osdSubtitles' => ({required Object track}) => 'AltyazÄ±: ${track}',
 			'videoControls.osdAudio' => ({required Object track}) => 'Ses: ${track}',
-			'messages.markedAsWatched' => 'İzlendi olarak işaretlendi',
-			'messages.markedAsUnwatched' => 'İzlenmedi olarak işaretlendi',
-			'messages.markedAsWatchedOffline' => 'İzlendi olarak işaretlendi (çevrimiçi olunca senkronize edilecek)',
-			'messages.markedAsUnwatchedOffline' => 'İzlenmedi olarak işaretlendi (çevrimiçi olunca senkronize edilecek)',
-			'messages.autoRemovedWatchedDownload' => ({required Object title}) => 'Otomatik kaldırıldı: ${title}',
-			'messages.autoRemovedWatchedDownloads' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: 'İzlenen ${n} indirme otomatik kaldırıldı', other: 'İzlenen ${n} indirme otomatik kaldırıldı', ), 
-			'messages.removedFromContinueWatching' => 'İzlemeye Devam Et\'ten kaldırıldı',
+			'messages.markedAsWatched' => 'Ä°zlendi olarak iÅŸaretlendi',
+			'messages.markedAsUnwatched' => 'Ä°zlenmedi olarak iÅŸaretlendi',
+			'messages.markedAsWatchedOffline' => 'Ä°zlendi olarak iÅŸaretlendi (Ã§evrimiÃ§i olunca senkronize edilecek)',
+			'messages.markedAsUnwatchedOffline' => 'Ä°zlenmedi olarak iÅŸaretlendi (Ã§evrimiÃ§i olunca senkronize edilecek)',
+			'messages.autoRemovedWatchedDownload' => ({required Object title}) => 'Otomatik kaldÄ±rÄ±ldÄ±: ${title}',
+			'messages.autoRemovedWatchedDownloads' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: 'Ä°zlenen ${n} indirme otomatik kaldÄ±rÄ±ldÄ±', other: 'Ä°zlenen ${n} indirme otomatik kaldÄ±rÄ±ldÄ±', ), 
+			'messages.removedFromContinueWatching' => 'Ä°zlemeye Devam Et\'ten kaldÄ±rÄ±ldÄ±',
 			'messages.errorLoading' => ({required Object error}) => 'Hata: ${error}',
-			'messages.searchPartialResults' => 'Bazı medya sunucularında arama yapılamadı. Kullanılabilir sonuçlar gösteriliyor.',
-			'messages.streamInterrupted' => 'Akış kesintiye uğradı. Tekrar denemek için oynatın veya sarın.',
-			'messages.liveStreamInterrupted' => 'Canlı akış kesintiye uğradı. Tekrar denemek için oynatın.',
-			'messages.fileInfoNotAvailable' => 'Dosya bilgisi mevcut değil',
-			'messages.playbackAuthenticationRequired' => 'Bu ögeyi oynatmak için medya sunucusuna tekrar giriş yapın.',
-			'messages.playbackServerUnavailable' => 'Medya sunucusu kullanılabilir değil. Daha sonra tekrar deneyin.',
-			'messages.playbackDataInvalid' => 'Sunucu geçersiz oynatma bilgisi döndürdü.',
+			'messages.searchPartialResults' => 'BazÄ± medya sunucularÄ±nda arama yapÄ±lamadÄ±. KullanÄ±labilir sonuÃ§lar gÃ¶steriliyor.',
+			'messages.streamInterrupted' => 'AkÄ±ÅŸ kesintiye uÄŸradÄ±. Tekrar denemek iÃ§in oynatÄ±n veya sarÄ±n.',
+			'messages.liveStreamInterrupted' => 'CanlÄ± akÄ±ÅŸ kesintiye uÄŸradÄ±. Tekrar denemek iÃ§in oynatÄ±n.',
+			'messages.fileInfoNotAvailable' => 'Dosya bilgisi mevcut deÄŸil',
+			'messages.playbackAuthenticationRequired' => 'Bu Ã¶geyi oynatmak iÃ§in medya sunucusuna tekrar giriÅŸ yapÄ±n.',
+			'messages.playbackServerUnavailable' => 'Medya sunucusu kullanÄ±labilir deÄŸil. Daha sonra tekrar deneyin.',
+			'messages.playbackDataInvalid' => 'Sunucu geÃ§ersiz oynatma bilgisi dÃ¶ndÃ¼rdÃ¼.',
 			'messages.playbackCancelled' => 'Oynatma iptal edildi.',
-			'messages.playbackFailed' => 'Oynatma başlatılamadı.',
-			'messages.playbackFailedDetail' => ({required Object error}) => 'Oynatma başlatılamadı: ${error}',
-			'messages.audioOutputFailed' => 'Ses çıkışı yanıt vermeyi durdurdu. TV\'nin veya alıcının ses bağlantısını kontrol edin; diğer uygulamalarda da ses yoksa cihazı yeniden başlatın.',
-			'messages.mediaUnavailable' => 'Bu içerik artık mevcut değil.',
-			'messages.errorLoadingFileInfo' => ({required Object error}) => 'Dosya bilgisi yüklenirken hata: ${error}',
-			'messages.errorLoadingSeries' => 'Dizi yüklenirken hata',
-			'messages.musicNotSupported' => 'Müzik oynatma henüz desteklenmiyor',
-			'messages.noDescriptionAvailable' => 'Açıklama mevcut değil',
+			'messages.playbackFailed' => 'Oynatma baÅŸlatÄ±lamadÄ±.',
+			'messages.playbackFailedDetail' => ({required Object error}) => 'Oynatma baÅŸlatÄ±lamadÄ±: ${error}',
+			'messages.audioOutputFailed' => 'Ses Ã§Ä±kÄ±ÅŸÄ± yanÄ±t vermeyi durdurdu. TV\'nin veya alÄ±cÄ±nÄ±n ses baÄŸlantÄ±sÄ±nÄ± kontrol edin; diÄŸer uygulamalarda da ses yoksa cihazÄ± yeniden baÅŸlatÄ±n.',
+			'messages.mediaUnavailable' => 'Bu iÃ§erik artÄ±k mevcut deÄŸil.',
+			'messages.errorLoadingFileInfo' => ({required Object error}) => 'Dosya bilgisi yÃ¼klenirken hata: ${error}',
+			'messages.errorLoadingSeries' => 'Dizi yÃ¼klenirken hata',
+			'messages.musicNotSupported' => 'MÃ¼zik oynatma henÃ¼z desteklenmiyor',
+			'messages.noDescriptionAvailable' => 'AÃ§Ä±klama mevcut deÄŸil',
 			'messages.noProfilesAvailable' => 'Profil bulunmuyor',
-			'messages.contactAdminForProfiles' => 'Profil eklemek için sunucu yöneticinizle iletişime geçin',
-			'messages.unableToDetermineLibrarySection' => 'Bu öge için kitaplık bölümü belirlenemedi',
-			'messages.logsCleared' => 'Günlükler temizlendi',
-			'messages.logsCopied' => 'Günlükler panoya kopyalandı',
-			'messages.noLogsAvailable' => 'Günlük yok',
-			'messages.libraryScanning' => ({required Object title}) => '"${title}" taranıyor...',
-			'messages.libraryScanStarted' => ({required Object title}) => '"${title}" için kitaplık taraması başladı',
-			'messages.libraryScanFailed' => ({required Object error}) => 'Kitaplık taranamadı: ${error}',
-			'messages.metadataRefreshing' => ({required Object title}) => '"${title}" için meta veriler yenileniyor...',
-			'messages.metadataRefreshStarted' => ({required Object title}) => '"${title}" için meta veri yenilemesi başladı',
+			'messages.contactAdminForProfiles' => 'Profil eklemek iÃ§in sunucu yÃ¶neticinizle iletiÅŸime geÃ§in',
+			'messages.unableToDetermineLibrarySection' => 'Bu Ã¶ge iÃ§in kitaplÄ±k bÃ¶lÃ¼mÃ¼ belirlenemedi',
+			'messages.logsCleared' => 'GÃ¼nlÃ¼kler temizlendi',
+			'messages.logsCopied' => 'GÃ¼nlÃ¼kler panoya kopyalandÄ±',
+			'messages.noLogsAvailable' => 'GÃ¼nlÃ¼k yok',
+			'messages.libraryScanning' => ({required Object title}) => '"${title}" taranÄ±yor...',
+			'messages.libraryScanStarted' => ({required Object title}) => '"${title}" iÃ§in kitaplÄ±k taramasÄ± baÅŸladÄ±',
+			'messages.libraryScanFailed' => ({required Object error}) => 'KitaplÄ±k taranamadÄ±: ${error}',
+			'messages.metadataRefreshing' => ({required Object title}) => '"${title}" iÃ§in meta veriler yenileniyor...',
+			'messages.metadataRefreshStarted' => ({required Object title}) => '"${title}" iÃ§in meta veri yenilemesi baÅŸladÄ±',
 			'messages.metadataRefreshFailed' => ({required Object error}) => 'Meta veriler yenilenemedi: ${error}',
-			'messages.logoutConfirm' => 'Çıkış yapmak istediğinizden emin misiniz?',
-			'messages.noSeasonsFound' => 'Sezon bulunamadı',
-			'messages.seasonsLoadFailed' => 'Sezonlar yüklenemedi',
-			'messages.noEpisodesFound' => 'İlk sezonda bölüm bulunamadı',
-			'messages.noEpisodesFoundGeneral' => 'Bölüm bulunamadı',
-			'messages.episodesLoadFailed' => 'Bölümler yüklenemedi',
-			'messages.noResultsFound' => 'Sonuç bulunamadı',
-			'messages.sleepTimerSet' => ({required Object label}) => 'Uyku zamanlayıcısı ${label} için ayarlandı',
-			'messages.noItemsAvailable' => 'Öge bulunmuyor',
-			'messages.failedToCreatePlayQueueNoItems' => 'Oynatma kuyruğu oluşturulamadı — öge yok',
-			'messages.failedPlayback' => ({required Object action, required Object error}) => '${action} başarısız oldu: ${error}',
-			'messages.switchingToCompatiblePlayer' => 'Uyumlu oynatıcıya geçiliyor...',
-			'messages.serverLimitTitle' => 'Oynatma başarısız oldu',
-			'messages.serverLimitBody' => 'Sunucu hatası (HTTP 500). Muhtemelen bir bant genişliği/kod dönüştürme sınırı bu oturumu reddetti. Sunucu sahibinden bunu ayarlamasını isteyin.',
-			'messages.mediaUnreadableTitle' => 'Dosya kullanılamıyor',
-			'messages.mediaUnreadableBody' => 'Sunucu bu ögeyi buldu ancak dosyasını okuyamadı (HTTP 404). Dosya büyük olasılıkla taşındı, silindi veya depolama alanı çevrimdışı. Sunucu sahibinden dosyayı kontrol edip kitaplığı yeniden taramasını isteyin.',
-			'messages.serverBusyTitle' => 'Akış kullanılamıyor',
-			'messages.serverBusyBody' => 'Sunucu bu dosyayı yayınlamayı sürekli reddetti (HTTP 503). Sunucu yeniden başlatılıyor veya meşgul olabilir ya da dosyanın bulunduğu depolama birimi çevrim dışı olabilir. Kısa süre sonra tekrar deneyin — sorun devam ederse sunucu sahibinden sunucuyu ve dosyanın bulunduğu depolama birimini kontrol etmesini isteyin.',
+			'messages.logoutConfirm' => 'Ã‡Ä±kÄ±ÅŸ yapmak istediÄŸinizden emin misiniz?',
+			'messages.noSeasonsFound' => 'Sezon bulunamadÄ±',
+			'messages.seasonsLoadFailed' => 'Sezonlar yÃ¼klenemedi',
+			'messages.noEpisodesFound' => 'Ä°lk sezonda bÃ¶lÃ¼m bulunamadÄ±',
+			'messages.noEpisodesFoundGeneral' => 'BÃ¶lÃ¼m bulunamadÄ±',
+			'messages.episodesLoadFailed' => 'BÃ¶lÃ¼mler yÃ¼klenemedi',
+			'messages.noResultsFound' => 'SonuÃ§ bulunamadÄ±',
+			'messages.sleepTimerSet' => ({required Object label}) => 'Uyku zamanlayÄ±cÄ±sÄ± ${label} iÃ§in ayarlandÄ±',
+			'messages.noItemsAvailable' => 'Ã–ge bulunmuyor',
+			'messages.failedToCreatePlayQueueNoItems' => 'Oynatma kuyruÄŸu oluÅŸturulamadÄ± â€” Ã¶ge yok',
+			'messages.failedPlayback' => ({required Object action, required Object error}) => '${action} baÅŸarÄ±sÄ±z oldu: ${error}',
+			'messages.switchingToCompatiblePlayer' => 'Uyumlu oynatÄ±cÄ±ya geÃ§iliyor...',
+			'messages.serverLimitTitle' => 'Oynatma baÅŸarÄ±sÄ±z oldu',
+			'messages.serverLimitBody' => 'Sunucu hatasÄ± (HTTP 500). Muhtemelen bir bant geniÅŸliÄŸi/kod dÃ¶nÃ¼ÅŸtÃ¼rme sÄ±nÄ±rÄ± bu oturumu reddetti. Sunucu sahibinden bunu ayarlamasÄ±nÄ± isteyin.',
+			'messages.mediaUnreadableTitle' => 'Dosya kullanÄ±lamÄ±yor',
+			'messages.mediaUnreadableBody' => 'Sunucu bu Ã¶geyi buldu ancak dosyasÄ±nÄ± okuyamadÄ± (HTTP 404). Dosya bÃ¼yÃ¼k olasÄ±lÄ±kla taÅŸÄ±ndÄ±, silindi veya depolama alanÄ± Ã§evrimdÄ±ÅŸÄ±. Sunucu sahibinden dosyayÄ± kontrol edip kitaplÄ±ÄŸÄ± yeniden taramasÄ±nÄ± isteyin.',
+			'messages.serverBusyTitle' => 'AkÄ±ÅŸ kullanÄ±lamÄ±yor',
+			'messages.serverBusyBody' => 'Sunucu bu dosyayÄ± yayÄ±nlamayÄ± sÃ¼rekli reddetti (HTTP 503). Sunucu yeniden baÅŸlatÄ±lÄ±yor veya meÅŸgul olabilir ya da dosyanÄ±n bulunduÄŸu depolama birimi Ã§evrim dÄ±ÅŸÄ± olabilir. KÄ±sa sÃ¼re sonra tekrar deneyin â€” sorun devam ederse sunucu sahibinden sunucuyu ve dosyanÄ±n bulunduÄŸu depolama birimini kontrol etmesini isteyin.',
 			'messages.playbackNotAllowedTitle' => 'Oynatmaya izin verilmiyor',
-			'messages.playbackNotAllowedBody' => 'Sunucu bu ögeyi yayınlamayı reddetti (HTTP 403). Hesabınızın bunu oynatma izni olmayabilir veya sunucu oynatmaya yalnızca kendi yerel ağında izin veriyor olabilir.',
-			'messages.logsUploaded' => 'Günlükler yüklendi',
-			'messages.logsUploadFailed' => 'Günlükler yüklenemedi',
-			'messages.logId' => 'Günlük Kimliği (ID)',
-			'messages.burnedSubtitlesUseMenu' => 'Altyazılar bu akışın görüntüsüne gömülü. Bunları altyazı menüsünden değiştirin.',
-			'messages.noVideoUrl' => 'Kullanılabilir video URL\'si yok',
-			'messages.playbackNoMediaSources' => 'Sunucu oynatılabilir medya kaynağı döndürmedi',
-			'messages.playbackDataNotPrepared' => 'Oynatma, veriler hazır olmadan başlatıldı',
-			'messages.streamSelectionUnavailable' => 'Akış seçimi bu kaynak için kullanılamıyor',
-			'messages.streamSelectionFailed' => 'Seçilen akışlar uygulanamadı',
-			'messages.trackSelectionNotRemembered' => 'Bu parça seçimi yalnızca mevcut oynatma için geçerlidir.',
-			'messages.serverUnavailableForProfile' => 'Etkin profil için kullanılabilir sunucu yok',
+			'messages.playbackNotAllowedBody' => 'Sunucu bu Ã¶geyi yayÄ±nlamayÄ± reddetti (HTTP 403). HesabÄ±nÄ±zÄ±n bunu oynatma izni olmayabilir veya sunucu oynatmaya yalnÄ±zca kendi yerel aÄŸÄ±nda izin veriyor olabilir.',
+			'messages.logsUploaded' => 'GÃ¼nlÃ¼kler yÃ¼klendi',
+			'messages.logsUploadFailed' => 'GÃ¼nlÃ¼kler yÃ¼klenemedi',
+			'messages.logId' => 'GÃ¼nlÃ¼k KimliÄŸi (ID)',
+			'messages.burnedSubtitlesUseMenu' => 'AltyazÄ±lar bu akÄ±ÅŸÄ±n gÃ¶rÃ¼ntÃ¼sÃ¼ne gÃ¶mÃ¼lÃ¼. BunlarÄ± altyazÄ± menÃ¼sÃ¼nden deÄŸiÅŸtirin.',
+			'messages.noVideoUrl' => 'KullanÄ±labilir video URL\'si yok',
+			'messages.playbackNoMediaSources' => 'Sunucu oynatÄ±labilir medya kaynaÄŸÄ± dÃ¶ndÃ¼rmedi',
+			'messages.playbackDataNotPrepared' => 'Oynatma, veriler hazÄ±r olmadan baÅŸlatÄ±ldÄ±',
+			'messages.streamSelectionUnavailable' => 'AkÄ±ÅŸ seÃ§imi bu kaynak iÃ§in kullanÄ±lamÄ±yor',
+			'messages.streamSelectionFailed' => 'SeÃ§ilen akÄ±ÅŸlar uygulanamadÄ±',
+			'messages.trackSelectionNotRemembered' => 'Bu parÃ§a seÃ§imi yalnÄ±zca mevcut oynatma iÃ§in geÃ§erlidir.',
+			'messages.serverUnavailableForProfile' => 'Etkin profil iÃ§in kullanÄ±labilir sunucu yok',
 			'subtitlingStyling.text' => 'Metin',
-			'subtitlingStyling.border' => 'Kenarlık',
+			'subtitlingStyling.border' => 'KenarlÄ±k',
 			'subtitlingStyling.background' => 'Arka Plan',
-			'subtitlingStyling.fontSize' => 'Yazı Boyutu',
+			'subtitlingStyling.fontSize' => 'YazÄ± Boyutu',
 			'subtitlingStyling.textColor' => 'Metin Rengi',
-			'subtitlingStyling.borderSize' => 'Kenarlık Boyutu',
-			'subtitlingStyling.borderColor' => 'Kenarlık Rengi',
-			'subtitlingStyling.backgroundOpacity' => 'Arka Plan Saydamlığı',
+			'subtitlingStyling.borderSize' => 'KenarlÄ±k Boyutu',
+			'subtitlingStyling.borderColor' => 'KenarlÄ±k Rengi',
+			'subtitlingStyling.backgroundOpacity' => 'Arka Plan SaydamlÄ±ÄŸÄ±',
 			'subtitlingStyling.backgroundColor' => 'Arka Plan Rengi',
 			'subtitlingStyling.position' => 'Konum',
-			'subtitlingStyling.assOverride' => 'ASS Geçersiz Kılma',
-			'subtitlingStyling.overrideScale' => 'Ölçekle',
+			'subtitlingStyling.assOverride' => 'ASS GeÃ§ersiz KÄ±lma',
+			'subtitlingStyling.overrideScale' => 'Ã–lÃ§ekle',
 			'subtitlingStyling.overrideForce' => 'Zorla',
-			'subtitlingStyling.overrideStrip' => 'Biçimlendirmeyi kaldır',
-			'subtitlingStyling.positionTop' => 'Üst',
+			'subtitlingStyling.overrideStrip' => 'BiÃ§imlendirmeyi kaldÄ±r',
+			'subtitlingStyling.positionTop' => 'Ãœst',
 			'subtitlingStyling.positionBottom' => 'Alt',
-			'subtitlingStyling.useMargins' => 'Kenar boşluklarını kullan',
-			'subtitlingStyling.useMarginsDescription' => 'Metin altyazılarına videonun dışındaki alanda izin ver. Biçimlendirilmiş altyazılar orijinal konumlarını koruyabilir.',
+			'subtitlingStyling.useMargins' => 'Kenar boÅŸluklarÄ±nÄ± kullan',
+			'subtitlingStyling.useMarginsDescription' => 'Metin altyazÄ±larÄ±na videonun dÄ±ÅŸÄ±ndaki alanda izin ver. BiÃ§imlendirilmiÅŸ altyazÄ±lar orijinal konumlarÄ±nÄ± koruyabilir.',
 			'subtitlingStyling.anchorToScreen' => 'Ekrana sabitle',
-			'subtitlingStyling.anchorToScreenDescription' => 'Metin altyazılarını geniş ekran videonun altındaki siyah çubuklarda göster',
-			'subtitlingStyling.bold' => 'Kalın',
-			'subtitlingStyling.italic' => 'İtalik',
-			'subtitlingStyling.renderResolution' => 'İşleme Çözünürlüğü',
-			'subtitlingStyling.renderResolutionScreen' => 'Ekran çözünürlüğü',
-			'subtitlingStyling.renderResolutionVideo' => 'Video çözünürlüğü',
+			'subtitlingStyling.anchorToScreenDescription' => 'Metin altyazÄ±larÄ±nÄ± geniÅŸ ekran videonun altÄ±ndaki siyah Ã§ubuklarda gÃ¶ster',
+			'subtitlingStyling.bold' => 'KalÄ±n',
+			'subtitlingStyling.italic' => 'Ä°talik',
+			'subtitlingStyling.renderResolution' => 'Ä°ÅŸleme Ã‡Ã¶zÃ¼nÃ¼rlÃ¼ÄŸÃ¼',
+			'subtitlingStyling.renderResolutionScreen' => 'Ekran Ã§Ã¶zÃ¼nÃ¼rlÃ¼ÄŸÃ¼',
+			'subtitlingStyling.renderResolutionVideo' => 'Video Ã§Ã¶zÃ¼nÃ¼rlÃ¼ÄŸÃ¼',
 			'mpvConfig.title' => 'mpv.conf',
-			'mpvConfig.description' => 'Gelişmiş video oynatıcı ayarları',
-			'mpvConfig.presets' => 'Önayarlar',
-			'mpvConfig.noPresets' => 'Kayıtlı önayar yok',
-			'mpvConfig.saveAsPreset' => 'Önayar Olarak Kaydet...',
-			'mpvConfig.presetName' => 'Önayar Adı',
-			'mpvConfig.presetNameHint' => 'Bu önayar için bir isim girin',
-			'mpvConfig.loadPreset' => 'Yükle',
+			'mpvConfig.description' => 'GeliÅŸmiÅŸ video oynatÄ±cÄ± ayarlarÄ±',
+			'mpvConfig.presets' => 'Ã–nayarlar',
+			'mpvConfig.noPresets' => 'KayÄ±tlÄ± Ã¶nayar yok',
+			'mpvConfig.saveAsPreset' => 'Ã–nayar Olarak Kaydet...',
+			'mpvConfig.presetName' => 'Ã–nayar AdÄ±',
+			'mpvConfig.presetNameHint' => 'Bu Ã¶nayar iÃ§in bir isim girin',
+			'mpvConfig.loadPreset' => 'YÃ¼kle',
 			'mpvConfig.deletePreset' => 'Sil',
-			'mpvConfig.presetSaved' => 'Önayar kaydedildi',
-			'mpvConfig.presetLoaded' => 'Önayar yüklendi',
-			'mpvConfig.presetDeleted' => 'Önayar silindi',
-			'mpvConfig.confirmDeletePreset' => 'Bu önayarı silmek istediğinizden emin misiniz?',
+			'mpvConfig.presetSaved' => 'Ã–nayar kaydedildi',
+			'mpvConfig.presetLoaded' => 'Ã–nayar yÃ¼klendi',
+			'mpvConfig.presetDeleted' => 'Ã–nayar silindi',
+			'mpvConfig.confirmDeletePreset' => 'Bu Ã¶nayarÄ± silmek istediÄŸinizden emin misiniz?',
 			'mpvConfig.configPlaceholder' => 'gpu-api=vulkan\nhwdec=auto\n# yorum',
 			'mpvConfig.lineHint' => 'option=value',
-			'mpvConfig.addLine' => 'Satır Ekle',
-			'mpvConfig.removeLine' => 'Satırı Kaldır',
-			'mpvConfig.embeddedVoHint' => 'vo, gpu-context ve gpu-api Linux\'ta yok sayılır: gömülü video her zaman video düzleminde vo=libmpv üzerinden işlenir ve gpu-next (ArtCNN gibi compute shader\'ların ihtiyaç duyduğu) gömülü olarak çalışamaz.',
+			'mpvConfig.addLine' => 'SatÄ±r Ekle',
+			'mpvConfig.removeLine' => 'SatÄ±rÄ± KaldÄ±r',
+			'mpvConfig.embeddedVoHint' => 'vo, gpu-context ve gpu-api Linux\'ta yok sayÄ±lÄ±r: gÃ¶mÃ¼lÃ¼ video her zaman video dÃ¼zleminde vo=libmpv Ã¼zerinden iÅŸlenir ve gpu-next (ArtCNN gibi compute shader\'larÄ±n ihtiyaÃ§ duyduÄŸu) gÃ¶mÃ¼lÃ¼ olarak Ã§alÄ±ÅŸamaz.',
 			'dialog.confirmAction' => 'Eylemi Onayla',
-			'profiles.addPlezyProfile' => 'Plezy profili ekle',
-			'profiles.switchingProfile' => 'Profil değiştiriliyor…',
+			'profiles.addPlezyProfile' => 'Frenzy profili ekle',
+			'profiles.switchingProfile' => 'Profil deÄŸiÅŸtiriliyorâ€¦',
 			'profiles.deleteThisProfileTitle' => 'Bu profil silinsin mi?',
-			'profiles.deleteThisProfileMessage' => ({required Object displayName}) => '${displayName} kişisi kaldırılacak. Bağlantılar etkilenmez.',
+			'profiles.deleteThisProfileMessage' => ({required Object displayName}) => '${displayName} kiÅŸisi kaldÄ±rÄ±lacak. BaÄŸlantÄ±lar etkilenmez.',
 			'profiles.active' => 'Aktif',
-			'profiles.manage' => 'Yönet',
+			'profiles.manage' => 'YÃ¶net',
 			'profiles.delete' => 'Sil',
-			'profiles.signOut' => 'Çıkış Yap',
-			'profiles.signOutPlexTitle' => 'Plex\'ten çıkış yapılsın mı?',
-			'profiles.signOutPlexMessage' => ({required Object displayName}) => '${displayName} ve tüm Plex Ev kullanıcıları kaldırılsın mı? İstediğiniz zaman tekrar giriş yapabilirsiniz.',
-			'profiles.signOutPlexDeleteDownloads' => 'İndirmeleri de sil',
-			'profiles.signOutPlexDeleteDownloadsDescription' => 'Aksi takdirde bu cihazda kalırlar ve bu hesaba tekrar giriş yaptığınızda geri gelirler.',
-			'profiles.signedOutPlex' => 'Plex\'ten çıkış yapıldı.',
-			'profiles.signOutFailed' => 'Çıkış yapılamadı.',
+			'profiles.signOut' => 'Ã‡Ä±kÄ±ÅŸ Yap',
+			'profiles.signOutPlexTitle' => 'Plex\'ten Ã§Ä±kÄ±ÅŸ yapÄ±lsÄ±n mÄ±?',
+			'profiles.signOutPlexMessage' => ({required Object displayName}) => '${displayName} ve tÃ¼m Plex Ev kullanÄ±cÄ±larÄ± kaldÄ±rÄ±lsÄ±n mÄ±? Ä°stediÄŸiniz zaman tekrar giriÅŸ yapabilirsiniz.',
+			'profiles.signOutPlexDeleteDownloads' => 'Ä°ndirmeleri de sil',
+			'profiles.signOutPlexDeleteDownloadsDescription' => 'Aksi takdirde bu cihazda kalÄ±rlar ve bu hesaba tekrar giriÅŸ yaptÄ±ÄŸÄ±nÄ±zda geri gelirler.',
+			'profiles.signedOutPlex' => 'Plex\'ten Ã§Ä±kÄ±ÅŸ yapÄ±ldÄ±.',
+			'profiles.signOutFailed' => 'Ã‡Ä±kÄ±ÅŸ yapÄ±lamadÄ±.',
 			'profiles.sectionTitle' => 'Profiller',
-			'profiles.summarySingle' => 'Yönetilen kullanıcıları ve yerel kimlikleri karıştırmak için profiller ekleyin',
-			'profiles.summaryMultipleWithActive' => ({required Object count, required Object activeName}) => '${count} profil · aktif: ${activeName}',
+			'profiles.summarySingle' => 'YÃ¶netilen kullanÄ±cÄ±larÄ± ve yerel kimlikleri karÄ±ÅŸtÄ±rmak iÃ§in profiller ekleyin',
+			'profiles.summaryMultipleWithActive' => ({required Object count, required Object activeName}) => '${count} profil Â· aktif: ${activeName}',
 			'profiles.summaryMultiple' => ({required Object count}) => '${count} profil',
-			'profiles.removeConnectionTitle' => 'Bağlantı kaldırılsın mı?',
-			'profiles.removeConnectionMessage' => ({required Object displayName, required Object connectionLabel}) => '${displayName} kullanıcısının ${connectionLabel} erişimi kaldırılacak. Diğer profiller bunu tutar.',
+			'profiles.removeConnectionTitle' => 'BaÄŸlantÄ± kaldÄ±rÄ±lsÄ±n mÄ±?',
+			'profiles.removeConnectionMessage' => ({required Object displayName, required Object connectionLabel}) => '${displayName} kullanÄ±cÄ±sÄ±nÄ±n ${connectionLabel} eriÅŸimi kaldÄ±rÄ±lacak. DiÄŸer profiller bunu tutar.',
 			'profiles.deleteProfileTitle' => 'Profil silinsin mi?',
-			'profiles.deleteProfileMessage' => ({required Object displayName}) => '${displayName} ve bağlantıları kaldırılacak. Sunucular kullanılabilir kalır.',
-			'profiles.profileNameLabel' => 'Profil adı',
-			'profiles.pinProtectionLabel' => 'PIN koruması',
-			'profiles.pinManagedByPlex' => 'PIN, Plex tarafından yönetiliyor. plex.tv üzerinden düzenleyin.',
-			'profiles.noPinSetEditOnPlex' => 'PIN ayarlanmadı. Bir tane gerekli kılmak için plex.tv\'de ev kullanıcısını düzenleyin.',
+			'profiles.deleteProfileMessage' => ({required Object displayName}) => '${displayName} ve baÄŸlantÄ±larÄ± kaldÄ±rÄ±lacak. Sunucular kullanÄ±labilir kalÄ±r.',
+			'profiles.profileNameLabel' => 'Profil adÄ±',
+			'profiles.pinProtectionLabel' => 'PIN korumasÄ±',
+			'profiles.pinManagedByPlex' => 'PIN, Plex tarafÄ±ndan yÃ¶netiliyor. plex.tv Ã¼zerinden dÃ¼zenleyin.',
+			'profiles.noPinSetEditOnPlex' => 'PIN ayarlanmadÄ±. Bir tane gerekli kÄ±lmak iÃ§in plex.tv\'de ev kullanÄ±cÄ±sÄ±nÄ± dÃ¼zenleyin.',
 			'profiles.setPin' => 'PIN Ayarla',
 			'profiles.setPinTitle' => 'PIN Ayarla',
 			'profiles.confirmPinTitle' => 'PIN\'i Onayla',
-			'profiles.pinSet' => 'PIN ayarlandı',
-			'profiles.changePin' => 'Değiştir',
-			'profiles.removePin' => 'Kaldır',
-			'profiles.connectionsLabel' => 'Bağlantılar',
+			'profiles.pinSet' => 'PIN ayarlandÄ±',
+			'profiles.changePin' => 'DeÄŸiÅŸtir',
+			'profiles.removePin' => 'KaldÄ±r',
+			'profiles.connectionsLabel' => 'BaÄŸlantÄ±lar',
 			'profiles.add' => 'Ekle',
 			'profiles.deleteProfileButton' => 'Profili sil',
-			'profiles.noConnectionsHint' => 'Bağlantı yok — bu profili kullanmak için bir tane ekleyin.',
-			'profiles.noConnections' => 'Bağlantı yok',
-			'profiles.plexHomeAccount' => 'Plex Ev hesabı',
-			'profiles.plexAccountChip' => ({required Object account}) => 'Plex hesabı: ${account}',
-			'profiles.plexAccountUserChip' => ({required Object account, required Object user}) => '${account} hesabı üzerinden ${user}',
-			'profiles.connectionDefault' => 'Varsayılan',
+			'profiles.noConnectionsHint' => 'BaÄŸlantÄ± yok â€” bu profili kullanmak iÃ§in bir tane ekleyin.',
+			'profiles.noConnections' => 'BaÄŸlantÄ± yok',
+			'profiles.plexHomeAccount' => 'Plex Ev hesabÄ±',
+			'profiles.plexAccountChip' => ({required Object account}) => 'Plex hesabÄ±: ${account}',
+			'profiles.plexAccountUserChip' => ({required Object account, required Object user}) => '${account} hesabÄ± Ã¼zerinden ${user}',
+			'profiles.connectionDefault' => 'VarsayÄ±lan',
 			'profiles.connectionAs' => ({required Object displayName}) => '${displayName} olarak',
-			'profiles.makeDefault' => 'Varsayılan yap',
-			'profiles.removeConnection' => 'Kaldır',
-			'profiles.profileRenamed' => 'Profil yeniden adlandırıldı.',
+			'profiles.makeDefault' => 'VarsayÄ±lan yap',
+			'profiles.removeConnection' => 'KaldÄ±r',
+			'profiles.profileRenamed' => 'Profil yeniden adlandÄ±rÄ±ldÄ±.',
 			'profiles.borrowAddTo' => ({required Object displayName}) => '${displayName} profiline ekle',
-			'profiles.borrowExplain' => 'Başka bir profilin bağlantısını ödünç alın. PIN korumalı profiller bir PIN gerektirir.',
-			'profiles.borrowEmpty' => 'Henüz ödünç alınacak bir şey yok.',
-			'profiles.borrowEmptySubtitle' => 'Önce başka bir profile Plex, Jellyfin veya Emby bağlayın.',
-			'profiles.borrowLoadFailed' => 'Mevcut bağlantılar yüklenemedi. Tekrar deneyin.',
+			'profiles.borrowExplain' => 'BaÅŸka bir profilin baÄŸlantÄ±sÄ±nÄ± Ã¶dÃ¼nÃ§ alÄ±n. PIN korumalÄ± profiller bir PIN gerektirir.',
+			'profiles.borrowEmpty' => 'HenÃ¼z Ã¶dÃ¼nÃ§ alÄ±nacak bir ÅŸey yok.',
+			'profiles.borrowEmptySubtitle' => 'Ã–nce baÅŸka bir profile Plex, Jellyfin veya Emby baÄŸlayÄ±n.',
+			'profiles.borrowLoadFailed' => 'Mevcut baÄŸlantÄ±lar yÃ¼klenemedi. Tekrar deneyin.',
 			'profiles.borrowFromProfile' => ({required Object displayName}) => '${displayName} profilinden',
-			'profiles.borrowConnectionBorrowed' => 'Bağlantı ödünç alındı.',
-			'profiles.borrowFailed' => 'Bağlantı ödünç alınamadı.',
-			'profiles.incorrectPin' => 'Yanlış PIN.',
-			'profiles.incorrectPinTryAgain' => 'Yanlış PIN. Lütfen tekrar deneyin.',
-			'profiles.sourceProfileMissingParentAccount' => 'Kaynak profilin üst hesabı eksik.',
-			'profiles.failedToLoadHomeUsers' => 'Plex Ev kullanıcılarınız yüklenemedi. Bağlantınızı kontrol edip tekrar deneyin.',
-			'profiles.failedToVerifyPin' => 'PIN doğrulanamadı.',
+			'profiles.borrowConnectionBorrowed' => 'BaÄŸlantÄ± Ã¶dÃ¼nÃ§ alÄ±ndÄ±.',
+			'profiles.borrowFailed' => 'BaÄŸlantÄ± Ã¶dÃ¼nÃ§ alÄ±namadÄ±.',
+			'profiles.incorrectPin' => 'YanlÄ±ÅŸ PIN.',
+			'profiles.incorrectPinTryAgain' => 'YanlÄ±ÅŸ PIN. LÃ¼tfen tekrar deneyin.',
+			'profiles.sourceProfileMissingParentAccount' => 'Kaynak profilin Ã¼st hesabÄ± eksik.',
+			'profiles.failedToLoadHomeUsers' => 'Plex Ev kullanÄ±cÄ±larÄ±nÄ±z yÃ¼klenemedi. BaÄŸlantÄ±nÄ±zÄ± kontrol edip tekrar deneyin.',
+			'profiles.failedToVerifyPin' => 'PIN doÄŸrulanamadÄ±.',
 			'profiles.newProfile' => 'Yeni profil',
-			'profiles.profileNameHint' => 'ör. Misafirler, Çocuklar, Oturma Odası',
-			'profiles.pinProtectionOptional' => 'PIN koruması (isteğe bağlı)',
-			'profiles.pinExplain' => 'Profiller arasında geçiş yapmak için 4 haneli PIN gereklidir.',
+			'profiles.profileNameHint' => 'Ã¶r. Misafirler, Ã‡ocuklar, Oturma OdasÄ±',
+			'profiles.pinProtectionOptional' => 'PIN korumasÄ± (isteÄŸe baÄŸlÄ±)',
+			'profiles.pinExplain' => 'Profiller arasÄ±nda geÃ§iÅŸ yapmak iÃ§in 4 haneli PIN gereklidir.',
 			'profiles.continueButton' => 'Devam Et',
-			'profiles.pinsDontMatch' => 'PIN\'ler eşleşmiyor',
-			'profiles.tokenIdentityMismatch' => 'Plex profil belirtecinin beklenmeyen bir sunucuya ait olduğu belirlendi',
-			'connections.sectionTitle' => 'Bağlantılar',
+			'profiles.pinsDontMatch' => 'PIN\'ler eÅŸleÅŸmiyor',
+			'profiles.tokenIdentityMismatch' => 'Plex profil belirtecinin beklenmeyen bir sunucuya ait olduÄŸu belirlendi',
+			'connections.sectionTitle' => 'BaÄŸlantÄ±lar',
 			_ => null,
 		} ?? switch (path) {
-			'connections.addConnection' => 'Bağlantı ekle',
-			'connections.addConnectionSubtitleNoProfile' => 'Plex ile giriş yapın veya bir Jellyfin ya da Emby sunucusu bağlayın',
-			'connections.addConnectionSubtitleScoped' => ({required Object displayName}) => '${displayName} profiline ekle: Plex, Jellyfin, Emby veya başka bir profil bağlantısı',
-			'connections.sessionExpiredOne' => ({required Object name}) => '${name} için oturum süresi doldu',
-			'connections.sessionExpiredMany' => ({required Object count}) => '${count} sunucu için oturum süresi doldu',
-			'connections.accessDeniedOne' => ({required Object name}) => '${name} bu hesabın erişimini reddetti',
-			'connections.accessDeniedMany' => ({required Object count}) => '${count} sunucu bu hesabın erişimini reddetti',
-			'connections.signInAgain' => 'Tekrar giriş yap',
-			'connections.editMediaBrowserTitle' => ({required Object product}) => '${product} bağlantısını düzenle',
-			'connections.editMediaBrowserIntro' => ({required Object serverName}) => '${serverName} için URL ekleyin veya kaldırın. Plezy, erişilebilir olan en düşük gecikmeli URL\'yi kullanacak.',
+			'connections.addConnection' => 'BaÄŸlantÄ± ekle',
+			'connections.addConnectionSubtitleNoProfile' => 'Plex ile giriÅŸ yapÄ±n veya bir Jellyfin ya da Emby sunucusu baÄŸlayÄ±n',
+			'connections.addConnectionSubtitleScoped' => ({required Object displayName}) => '${displayName} profiline ekle: Plex, Jellyfin, Emby veya baÅŸka bir profil baÄŸlantÄ±sÄ±',
+			'connections.sessionExpiredOne' => ({required Object name}) => '${name} iÃ§in oturum sÃ¼resi doldu',
+			'connections.sessionExpiredMany' => ({required Object count}) => '${count} sunucu iÃ§in oturum sÃ¼resi doldu',
+			'connections.accessDeniedOne' => ({required Object name}) => '${name} bu hesabÄ±n eriÅŸimini reddetti',
+			'connections.accessDeniedMany' => ({required Object count}) => '${count} sunucu bu hesabÄ±n eriÅŸimini reddetti',
+			'connections.signInAgain' => 'Tekrar giriÅŸ yap',
+			'connections.editMediaBrowserTitle' => ({required Object product}) => '${product} baÄŸlantÄ±sÄ±nÄ± dÃ¼zenle',
+			'connections.editMediaBrowserIntro' => ({required Object serverName}) => '${serverName} iÃ§in URL ekleyin veya kaldÄ±rÄ±n. Frenzy, eriÅŸilebilir olan en dÃ¼ÅŸÃ¼k gecikmeli URL\'yi kullanacak.',
 			'accountPreferences.sectionTitle' => 'Hesap tercihleri',
-			'accountPreferences.hubSubtitleSingle' => ({required Object account}) => 'Ses, altyazı ve kitaplık seçenekleri ${account} hesabına kaydedildi',
-			'accountPreferences.hubSubtitleMultiple' => ({required Object count}) => 'Ses, altyazı ve kitaplık seçenekleri ${count} hesaba kaydedildi',
-			'accountPreferences.pickAccount' => 'Her hesap kendi tercihlerini saklar. Düzenlemek için birini seçin.',
-			'accountPreferences.storedOnAccount' => 'Bu seçenekler hesabın kendisine kaydedilir; böylece hesaba giriş yapan her uygulama bunları kullanır — diğer cihazlarınızdaki Plezy dahil.',
-			'accountPreferences.noAccounts' => 'Yapılandırılacak hesap yok',
-			'accountPreferences.noAccountsHint' => 'Plex\'e giriş yapın veya bir Jellyfin ya da Emby sunucusu bağlayın; o hesapta saklanan tercihler burada görünür.',
-			'accountPreferences.unavailable' => 'Bu hesaba ulaşılamıyor',
-			'accountPreferences.loadFailed' => 'Bu tercihler yüklenemedi',
+			'accountPreferences.hubSubtitleSingle' => ({required Object account}) => 'Ses, altyazÄ± ve kitaplÄ±k seÃ§enekleri ${account} hesabÄ±na kaydedildi',
+			'accountPreferences.hubSubtitleMultiple' => ({required Object count}) => 'Ses, altyazÄ± ve kitaplÄ±k seÃ§enekleri ${count} hesaba kaydedildi',
+			'accountPreferences.pickAccount' => 'Her hesap kendi tercihlerini saklar. DÃ¼zenlemek iÃ§in birini seÃ§in.',
+			'accountPreferences.storedOnAccount' => 'Bu seÃ§enekler hesabÄ±n kendisine kaydedilir; bÃ¶ylece hesaba giriÅŸ yapan her uygulama bunlarÄ± kullanÄ±r â€” diÄŸer cihazlarÄ±nÄ±zdaki Frenzy dahil.',
+			'accountPreferences.noAccounts' => 'YapÄ±landÄ±rÄ±lacak hesap yok',
+			'accountPreferences.noAccountsHint' => 'Plex\'e giriÅŸ yapÄ±n veya bir Jellyfin ya da Emby sunucusu baÄŸlayÄ±n; o hesapta saklanan tercihler burada gÃ¶rÃ¼nÃ¼r.',
+			'accountPreferences.unavailable' => 'Bu hesaba ulaÅŸÄ±lamÄ±yor',
+			'accountPreferences.loadFailed' => 'Bu tercihler yÃ¼klenemedi',
 			'accountPreferences.noPreference' => 'Tercih yok',
-			'accountPreferences.notSet' => 'Ayarlanmadı',
-			'accountPreferences.groups.audioAndSubtitles' => 'Ses ve altyazılar',
-			'accountPreferences.groups.libraryDisplay' => 'Kitaplık',
-			'accountPreferences.groups.personalMedia' => 'Kişisel medya',
+			'accountPreferences.notSet' => 'AyarlanmadÄ±',
+			'accountPreferences.groups.audioAndSubtitles' => 'Ses ve altyazÄ±lar',
+			'accountPreferences.groups.libraryDisplay' => 'KitaplÄ±k',
+			'accountPreferences.groups.personalMedia' => 'KiÅŸisel medya',
 			'accountPreferences.preferredAudioLanguage' => 'Tercih Edilen Ses Dili',
-			'accountPreferences.autoSelectAudio' => 'Sesi dile göre seç',
-			'accountPreferences.autoSelectAudioDescription' => 'Kapalıyken dosyanın varsayılan olarak işaretlediği ses parçası kullanılır.',
-			'accountPreferences.preferredSubtitleLanguage' => 'Tercih Edilen Altyazı Dili',
-			'accountPreferences.subtitleMode' => 'Altyazıları aç',
-			'accountPreferences.subtitleModes.none' => 'Elle seçilir',
-			'accountPreferences.subtitleModes.noneDescription' => 'Altyazıları kendiliğinden asla açma.',
-			'accountPreferences.subtitleModes.defaultMode' => 'Parça bayraklarını izle',
-			'accountPreferences.subtitleModes.defaultModeDescription' => 'Her altyazı parçasında saklanan varsayılan ve zorunlu bayrakları kullan.',
-			'accountPreferences.subtitleModes.always' => 'Her zaman açık',
-			'accountPreferences.subtitleModes.alwaysDescription' => 'Bir altyazı parçası varsa, tercih edilen dilde her zaman aç.',
-			'accountPreferences.subtitleModes.onlyForced' => 'Yalnızca zorunlu altyazılar',
-			'accountPreferences.subtitleModes.onlyForcedDescription' => 'Yalnızca zorunlu olarak işaretlenen parçaları yükle.',
-			'accountPreferences.subtitleModes.smart' => 'Yabancı sesle gösterilen',
-			'accountPreferences.subtitleModes.smartDescription' => 'Altyazıları yalnızca ses başka bir dildeyken aç.',
-			'accountPreferences.subtitleAccessibility' => 'SDH altyazılar',
-			'accountPreferences.subtitleAccessibilityOptions.preferNonSdh' => 'SDH olmayan altyazıları tercih et',
-			'accountPreferences.subtitleAccessibilityOptions.preferSdh' => 'SDH altyazıları tercih et',
-			'accountPreferences.subtitleAccessibilityOptions.onlySdh' => 'Yalnızca SDH altyazılar',
-			'accountPreferences.subtitleAccessibilityOptions.onlyNonSdh' => 'Yalnızca SDH olmayan altyazılar',
-			'accountPreferences.forcedSubtitles' => 'Zorunlu altyazılar',
-			'accountPreferences.forcedSubtitleOptions.preferNonForced' => 'Zorunlu olmayan altyazıları tercih et',
-			'accountPreferences.forcedSubtitleOptions.preferForced' => 'Zorunlu altyazıları tercih et',
-			'accountPreferences.forcedSubtitleOptions.onlyForced' => 'Yalnızca zorunlu altyazılar',
-			'accountPreferences.forcedSubtitleOptions.onlyNonForced' => 'Yalnızca zorunlu olmayan altyazılar',
-			'accountPreferences.displayMissingEpisodes' => 'Eksik bölümleri göster',
-			'accountPreferences.displayMissingEpisodesDescription' => 'Sunucunun bildiği ancak dosyası olmayan bölümleri listele.',
-			'accountPreferences.hidePlayedInLatest' => 'Son Eklenenler\'de izlenen ögeleri gizle',
-			'accountPreferences.hidePlayedInLatestDescription' => 'Sunucunun Son Eklenenler satırlarında daha önce izlediğiniz ögeleri gösterme.',
-			'accountPreferences.displayCollectionsView' => 'Koleksiyonlar görünümünü göster',
-			'accountPreferences.displayCollectionsViewDescription' => 'Sunucunun Koleksiyonlar görünümünü kitaplıklarınızın yanında sunun.',
-			'accountPreferences.rewatchingInNextUp' => 'Tekrar izlenen dizileri Sıradaki\'de tut',
-			'accountPreferences.rewatchingInNextUpDescription' => 'Bir diziyi bitirip tekrar başlattığınızda, Sıradaki diziyi bırakmak yerine tekrar izlemeyi takip eder.',
-			'accountPreferences.watchedIndicator' => 'İzlenme göstergeleri',
+			'accountPreferences.autoSelectAudio' => 'Sesi dile gÃ¶re seÃ§',
+			'accountPreferences.autoSelectAudioDescription' => 'KapalÄ±yken dosyanÄ±n varsayÄ±lan olarak iÅŸaretlediÄŸi ses parÃ§asÄ± kullanÄ±lÄ±r.',
+			'accountPreferences.preferredSubtitleLanguage' => 'Tercih Edilen AltyazÄ± Dili',
+			'accountPreferences.subtitleMode' => 'AltyazÄ±larÄ± aÃ§',
+			'accountPreferences.subtitleModes.none' => 'Elle seÃ§ilir',
+			'accountPreferences.subtitleModes.noneDescription' => 'AltyazÄ±larÄ± kendiliÄŸinden asla aÃ§ma.',
+			'accountPreferences.subtitleModes.defaultMode' => 'ParÃ§a bayraklarÄ±nÄ± izle',
+			'accountPreferences.subtitleModes.defaultModeDescription' => 'Her altyazÄ± parÃ§asÄ±nda saklanan varsayÄ±lan ve zorunlu bayraklarÄ± kullan.',
+			'accountPreferences.subtitleModes.always' => 'Her zaman aÃ§Ä±k',
+			'accountPreferences.subtitleModes.alwaysDescription' => 'Bir altyazÄ± parÃ§asÄ± varsa, tercih edilen dilde her zaman aÃ§.',
+			'accountPreferences.subtitleModes.onlyForced' => 'YalnÄ±zca zorunlu altyazÄ±lar',
+			'accountPreferences.subtitleModes.onlyForcedDescription' => 'YalnÄ±zca zorunlu olarak iÅŸaretlenen parÃ§alarÄ± yÃ¼kle.',
+			'accountPreferences.subtitleModes.smart' => 'YabancÄ± sesle gÃ¶sterilen',
+			'accountPreferences.subtitleModes.smartDescription' => 'AltyazÄ±larÄ± yalnÄ±zca ses baÅŸka bir dildeyken aÃ§.',
+			'accountPreferences.subtitleAccessibility' => 'SDH altyazÄ±lar',
+			'accountPreferences.subtitleAccessibilityOptions.preferNonSdh' => 'SDH olmayan altyazÄ±larÄ± tercih et',
+			'accountPreferences.subtitleAccessibilityOptions.preferSdh' => 'SDH altyazÄ±larÄ± tercih et',
+			'accountPreferences.subtitleAccessibilityOptions.onlySdh' => 'YalnÄ±zca SDH altyazÄ±lar',
+			'accountPreferences.subtitleAccessibilityOptions.onlyNonSdh' => 'YalnÄ±zca SDH olmayan altyazÄ±lar',
+			'accountPreferences.forcedSubtitles' => 'Zorunlu altyazÄ±lar',
+			'accountPreferences.forcedSubtitleOptions.preferNonForced' => 'Zorunlu olmayan altyazÄ±larÄ± tercih et',
+			'accountPreferences.forcedSubtitleOptions.preferForced' => 'Zorunlu altyazÄ±larÄ± tercih et',
+			'accountPreferences.forcedSubtitleOptions.onlyForced' => 'YalnÄ±zca zorunlu altyazÄ±lar',
+			'accountPreferences.forcedSubtitleOptions.onlyNonForced' => 'YalnÄ±zca zorunlu olmayan altyazÄ±lar',
+			'accountPreferences.displayMissingEpisodes' => 'Eksik bÃ¶lÃ¼mleri gÃ¶ster',
+			'accountPreferences.displayMissingEpisodesDescription' => 'Sunucunun bildiÄŸi ancak dosyasÄ± olmayan bÃ¶lÃ¼mleri listele.',
+			'accountPreferences.hidePlayedInLatest' => 'Son Eklenenler\'de izlenen Ã¶geleri gizle',
+			'accountPreferences.hidePlayedInLatestDescription' => 'Sunucunun Son Eklenenler satÄ±rlarÄ±nda daha Ã¶nce izlediÄŸiniz Ã¶geleri gÃ¶sterme.',
+			'accountPreferences.displayCollectionsView' => 'Koleksiyonlar gÃ¶rÃ¼nÃ¼mÃ¼nÃ¼ gÃ¶ster',
+			'accountPreferences.displayCollectionsViewDescription' => 'Sunucunun Koleksiyonlar gÃ¶rÃ¼nÃ¼mÃ¼nÃ¼ kitaplÄ±klarÄ±nÄ±zÄ±n yanÄ±nda sunun.',
+			'accountPreferences.rewatchingInNextUp' => 'Tekrar izlenen dizileri SÄ±radaki\'de tut',
+			'accountPreferences.rewatchingInNextUpDescription' => 'Bir diziyi bitirip tekrar baÅŸlattÄ±ÄŸÄ±nÄ±zda, SÄ±radaki diziyi bÄ±rakmak yerine tekrar izlemeyi takip eder.',
+			'accountPreferences.watchedIndicator' => 'Ä°zlenme gÃ¶stergeleri',
 			'accountPreferences.watchedIndicatorOptions.none' => 'Asla',
 			'accountPreferences.watchedIndicatorOptions.moviesAndShows' => 'Filmler ve TV dizileri',
-			'accountPreferences.watchedIndicatorOptions.movies' => 'Yalnızca filmler',
-			'accountPreferences.watchedIndicatorOptions.shows' => 'Yalnızca TV dizileri',
+			'accountPreferences.watchedIndicatorOptions.movies' => 'YalnÄ±zca filmler',
+			'accountPreferences.watchedIndicatorOptions.shows' => 'YalnÄ±zca TV dizileri',
 			'accountPreferences.mediaReviewsVisibility' => 'Puanlar ve yorumlar',
-			'accountPreferences.mediaReviewsOptions.usersAndCritics' => 'Kullanıcılar ve eleştirmenler',
-			'accountPreferences.mediaReviewsOptions.usersOnly' => 'Yalnızca kullanıcılar',
-			'accountPreferences.mediaReviewsOptions.criticsOnly' => 'Yalnızca eleştirmenler',
+			'accountPreferences.mediaReviewsOptions.usersAndCritics' => 'KullanÄ±cÄ±lar ve eleÅŸtirmenler',
+			'accountPreferences.mediaReviewsOptions.usersOnly' => 'YalnÄ±zca kullanÄ±cÄ±lar',
+			'accountPreferences.mediaReviewsOptions.criticsOnly' => 'YalnÄ±zca eleÅŸtirmenler',
 			'accountPreferences.mediaReviewsOptions.nobody' => 'Gizli',
-			'discover.title' => 'Keşfet',
-			'discover.noContentAvailable' => 'İçerik bulunmuyor',
-			'discover.addMediaToLibraries' => 'Kitaplıklarınıza biraz medya ekleyin',
-			'discover.continueWatching' => 'İzlemeye Devam Et',
-			'discover.continueWatchingIn' => ({required Object library}) => '${library} içinde İzlemeye Devam Et',
-			'discover.nextUp' => 'Sıradaki',
-			'discover.nextUpIn' => ({required Object library}) => '${library} içinde Sıradaki',
+			'discover.title' => 'KeÅŸfet',
+			'discover.noContentAvailable' => 'Ä°Ã§erik bulunmuyor',
+			'discover.addMediaToLibraries' => 'KitaplÄ±klarÄ±nÄ±za biraz medya ekleyin',
+			'discover.continueWatching' => 'Ä°zlemeye Devam Et',
+			'discover.continueWatchingIn' => ({required Object library}) => '${library} iÃ§inde Ä°zlemeye Devam Et',
+			'discover.nextUp' => 'SÄ±radaki',
+			'discover.nextUpIn' => ({required Object library}) => '${library} iÃ§inde SÄ±radaki',
 			'discover.recentlyAdded' => 'Son Eklenenler',
-			'discover.recentlyAddedIn' => ({required Object library}) => '${library} içinde Son Eklenenler',
-			'discover.latestAlbumsIn' => ({required Object library}) => '${library} içinde Son Albümler',
-			'discover.recentlyPlayedIn' => ({required Object library}) => '${library} içinde Son Oynatılanlar',
-			'discover.mostPlayedIn' => ({required Object library}) => '${library} içinde En Çok Oynatılanlar',
+			'discover.recentlyAddedIn' => ({required Object library}) => '${library} iÃ§inde Son Eklenenler',
+			'discover.latestAlbumsIn' => ({required Object library}) => '${library} iÃ§inde Son AlbÃ¼mler',
+			'discover.recentlyPlayedIn' => ({required Object library}) => '${library} iÃ§inde Son OynatÄ±lanlar',
+			'discover.mostPlayedIn' => ({required Object library}) => '${library} iÃ§inde En Ã‡ok OynatÄ±lanlar',
 			'discover.playEpisode' => ({required Object season, required Object episode}) => 'S${season}B${episode}',
-			'discover.overview' => 'Genel Bakış',
+			'discover.overview' => 'Genel BakÄ±ÅŸ',
 			'discover.cast' => 'Oyuncular',
 			'discover.extras' => 'Fragmanlar ve Ekstralar',
-			'discover.studio' => 'Stüdyo',
+			'discover.studio' => 'StÃ¼dyo',
 			'discover.rating' => 'Derecelendirme',
-			'discover.director' => 'Yönetmen',
-			'discover.directors' => 'Yönetmenler',
+			'discover.director' => 'YÃ¶netmen',
+			'discover.directors' => 'YÃ¶netmenler',
 			'discover.movie' => 'Film',
 			'discover.tvShow' => 'TV Dizisi',
-			'discover.minutesLeft' => ({required Object minutes}) => '${minutes} dk kaldı',
+			'discover.minutesLeft' => ({required Object minutes}) => '${minutes} dk kaldÄ±',
 			'discover.moreLikeThis' => 'Buna Benzerler',
-			'discover.titleCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: '${n} başlık', other: '${n} başlık', ), 
-			'discover.person.born' => 'Doğum',
-			'discover.person.died' => 'Ölüm',
-			'discover.person.birthplace' => 'Doğum yeri',
-			'discover.person.dateWithAge' => ({required Object date, required Object age}) => '${date} (${age} yaşında)',
-			'discover.person.dateWithAgeAtDeath' => ({required Object date, required Object age}) => '${date} (${age} yaşında)',
-			'errors.searchFailed' => ({required Object error}) => 'Arama başarısız: ${error}',
-			'errors.searchUnavailable' => 'Arama hiçbir medya sunucusuna ulaşamadı.',
-			'errors.connectionTimeout' => ({required Object context}) => '${context} yüklenirken bağlantı zaman aşımına uğradı',
-			'errors.connectionFailed' => 'Medya sunucusuna bağlanılamıyor',
-			'errors.unableToLoad' => ({required Object context}) => '${context} yüklenemedi. Lütfen tekrar deneyin.',
-			'errors.noClientAvailable' => 'Kullanılabilir istemci yok',
-			'errors.pleaseEnterToken' => 'Lütfen bir belirteç (token) girin',
-			'errors.invalidToken' => 'Geçersiz belirteç',
-			'errors.failedToVerifyToken' => ({required Object error}) => 'Belirteç doğrulanamadı: ${error}',
-			'errors.failedToSwitchProfile' => ({required Object displayName}) => '${displayName} profiline geçilemedi',
+			'discover.titleCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: '${n} baÅŸlÄ±k', other: '${n} baÅŸlÄ±k', ), 
+			'discover.person.born' => 'DoÄŸum',
+			'discover.person.died' => 'Ã–lÃ¼m',
+			'discover.person.birthplace' => 'DoÄŸum yeri',
+			'discover.person.dateWithAge' => ({required Object date, required Object age}) => '${date} (${age} yaÅŸÄ±nda)',
+			'discover.person.dateWithAgeAtDeath' => ({required Object date, required Object age}) => '${date} (${age} yaÅŸÄ±nda)',
+			'errors.searchFailed' => ({required Object error}) => 'Arama baÅŸarÄ±sÄ±z: ${error}',
+			'errors.searchUnavailable' => 'Arama hiÃ§bir medya sunucusuna ulaÅŸamadÄ±.',
+			'errors.connectionTimeout' => ({required Object context}) => '${context} yÃ¼klenirken baÄŸlantÄ± zaman aÅŸÄ±mÄ±na uÄŸradÄ±',
+			'errors.connectionFailed' => 'Medya sunucusuna baÄŸlanÄ±lamÄ±yor',
+			'errors.unableToLoad' => ({required Object context}) => '${context} yÃ¼klenemedi. LÃ¼tfen tekrar deneyin.',
+			'errors.noClientAvailable' => 'KullanÄ±labilir istemci yok',
+			'errors.pleaseEnterToken' => 'LÃ¼tfen bir belirteÃ§ (token) girin',
+			'errors.invalidToken' => 'GeÃ§ersiz belirteÃ§',
+			'errors.failedToVerifyToken' => ({required Object error}) => 'BelirteÃ§ doÄŸrulanamadÄ±: ${error}',
+			'errors.failedToSwitchProfile' => ({required Object displayName}) => '${displayName} profiline geÃ§ilemedi',
 			'errors.failedToDeleteProfile' => ({required Object displayName}) => '${displayName} profili silinemedi',
-			'errors.failedToRate' => 'Puan güncellenemedi',
-			'errors.reasonTimedOut' => 'bağlantı zaman aşımına uğradı',
-			'errors.reasonUnreachable' => 'sunucuya ulaşılamadı',
-			'errors.reasonRefused' => 'sunucu isteği reddetti',
-			'errors.reasonNotFound' => 'öğe artık sunucuda değil',
+			'errors.failedToRate' => 'Puan gÃ¼ncellenemedi',
+			'errors.reasonTimedOut' => 'baÄŸlantÄ± zaman aÅŸÄ±mÄ±na uÄŸradÄ±',
+			'errors.reasonUnreachable' => 'sunucuya ulaÅŸÄ±lamadÄ±',
+			'errors.reasonRefused' => 'sunucu isteÄŸi reddetti',
+			'errors.reasonNotFound' => 'Ã¶ÄŸe artÄ±k sunucuda deÄŸil',
 			'errors.reasonServerError' => 'sunucu bir hata bildirdi',
 			'errors.reasonCancelled' => 'istek iptal edildi',
-			'errors.reasonUnexpected' => 'beklenmeyen bir hata oluştu',
-			'libraries.title' => 'Kitaplıklar',
-			'libraries.fallbackTitle' => 'Kitaplık',
-			'libraries.scanLibraryFiles' => 'Kitaplık Dosyalarını Tarayınız',
-			'libraries.scanLibrary' => 'Kitaplığı Taramak',
+			'errors.reasonUnexpected' => 'beklenmeyen bir hata oluÅŸtu',
+			'libraries.title' => 'KitaplÄ±klar',
+			'libraries.fallbackTitle' => 'KitaplÄ±k',
+			'libraries.scanLibraryFiles' => 'KitaplÄ±k DosyalarÄ±nÄ± TarayÄ±nÄ±z',
+			'libraries.scanLibrary' => 'KitaplÄ±ÄŸÄ± Taramak',
 			'libraries.analyze' => 'Analiz Et',
-			'libraries.analyzeLibrary' => 'Kitaplığı Analiz Et',
+			'libraries.analyzeLibrary' => 'KitaplÄ±ÄŸÄ± Analiz Et',
 			'libraries.refreshMetadata' => 'Meta Verileri Yenile',
-			'libraries.emptyTrash' => 'Çöpü Boşalt',
-			'libraries.emptyingTrash' => ({required Object title}) => '"${title}" için çöp boşaltılıyor...',
-			'libraries.trashEmptied' => ({required Object title}) => '"${title}" için çöp boşaltıldı',
-			'libraries.failedToEmptyTrash' => ({required Object error}) => 'Çöp boşaltılamadı: ${error}',
+			'libraries.emptyTrash' => 'Ã‡Ã¶pÃ¼ BoÅŸalt',
+			'libraries.emptyingTrash' => ({required Object title}) => '"${title}" iÃ§in Ã§Ã¶p boÅŸaltÄ±lÄ±yor...',
+			'libraries.trashEmptied' => ({required Object title}) => '"${title}" iÃ§in Ã§Ã¶p boÅŸaltÄ±ldÄ±',
+			'libraries.failedToEmptyTrash' => ({required Object error}) => 'Ã‡Ã¶p boÅŸaltÄ±lamadÄ±: ${error}',
 			'libraries.analyzing' => ({required Object title}) => '"${title}" analiz ediliyor...',
-			'libraries.analysisStarted' => ({required Object title}) => '"${title}" için analiz başladı',
-			'libraries.failedToAnalyze' => ({required Object error}) => 'Kitaplık analiz edilemedi: ${error}',
-			'libraries.noLibrariesFound' => 'Kitaplık bulunamadı',
-			'libraries.allLibrariesHidden' => 'Tüm kitaplıklar gizli',
-			'libraries.hiddenLibrariesCount' => ({required Object count}) => 'Gizli kitaplıklar (${count})',
-			'libraries.thisLibraryIsEmpty' => 'Bu kitaplık boş',
-			'libraries.noItemsMatchFilters' => 'Etkin filtrelerle eşleşen öge yok',
-			'libraries.resetFilters' => 'Filtreleri sıfırla',
-			'libraries.all' => 'Tümü',
-			'libraries.clearAll' => 'Tümünü Temizle',
-			'libraries.scanLibraryConfirm' => ({required Object title}) => '"${title}" kitaplığını taramak istediğinizden emin misiniz?',
-			'libraries.analyzeLibraryConfirm' => ({required Object title}) => '"${title}" kitaplığını analiz etmek istediğinizden emin misiniz?',
-			'libraries.refreshMetadataConfirm' => ({required Object title}) => '"${title}" kitaplığı için meta verileri yenilemek istediğinizden emin misiniz?',
-			'libraries.emptyTrashConfirm' => ({required Object title}) => '"${title}" için çöpü boşaltmak istediğinizden emin misiniz?',
-			'libraries.manageLibraries' => 'Kitaplıkları Yönet',
-			'libraries.sort' => 'Sırala',
-			'libraries.sortBy' => 'Sıralama Ölçütü',
+			'libraries.analysisStarted' => ({required Object title}) => '"${title}" iÃ§in analiz baÅŸladÄ±',
+			'libraries.failedToAnalyze' => ({required Object error}) => 'KitaplÄ±k analiz edilemedi: ${error}',
+			'libraries.noLibrariesFound' => 'KitaplÄ±k bulunamadÄ±',
+			'libraries.allLibrariesHidden' => 'TÃ¼m kitaplÄ±klar gizli',
+			'libraries.hiddenLibrariesCount' => ({required Object count}) => 'Gizli kitaplÄ±klar (${count})',
+			'libraries.thisLibraryIsEmpty' => 'Bu kitaplÄ±k boÅŸ',
+			'libraries.noItemsMatchFilters' => 'Etkin filtrelerle eÅŸleÅŸen Ã¶ge yok',
+			'libraries.resetFilters' => 'Filtreleri sÄ±fÄ±rla',
+			'libraries.all' => 'TÃ¼mÃ¼',
+			'libraries.clearAll' => 'TÃ¼mÃ¼nÃ¼ Temizle',
+			'libraries.scanLibraryConfirm' => ({required Object title}) => '"${title}" kitaplÄ±ÄŸÄ±nÄ± taramak istediÄŸinizden emin misiniz?',
+			'libraries.analyzeLibraryConfirm' => ({required Object title}) => '"${title}" kitaplÄ±ÄŸÄ±nÄ± analiz etmek istediÄŸinizden emin misiniz?',
+			'libraries.refreshMetadataConfirm' => ({required Object title}) => '"${title}" kitaplÄ±ÄŸÄ± iÃ§in meta verileri yenilemek istediÄŸinizden emin misiniz?',
+			'libraries.emptyTrashConfirm' => ({required Object title}) => '"${title}" iÃ§in Ã§Ã¶pÃ¼ boÅŸaltmak istediÄŸinizden emin misiniz?',
+			'libraries.manageLibraries' => 'KitaplÄ±klarÄ± YÃ¶net',
+			'libraries.sort' => 'SÄ±rala',
+			'libraries.sortBy' => 'SÄ±ralama Ã–lÃ§Ã¼tÃ¼',
 			'libraries.filters' => 'Filtreler',
-			'libraries.confirmActionMessage' => 'Bu eylemi gerçekleştirmek istediğinizden emin misiniz?',
-			'libraries.showLibrary' => 'Kitaplığı göster',
-			'libraries.hideLibrary' => 'Kitaplığı gizle',
-			'libraries.libraryOptions' => 'Kitaplık seçenekleri',
-			'libraries.content' => 'kitaplık içeriği',
-			'libraries.selectLibrary' => 'Kitaplık seç',
+			'libraries.confirmActionMessage' => 'Bu eylemi gerÃ§ekleÅŸtirmek istediÄŸinizden emin misiniz?',
+			'libraries.showLibrary' => 'KitaplÄ±ÄŸÄ± gÃ¶ster',
+			'libraries.hideLibrary' => 'KitaplÄ±ÄŸÄ± gizle',
+			'libraries.libraryOptions' => 'KitaplÄ±k seÃ§enekleri',
+			'libraries.content' => 'kitaplÄ±k iÃ§eriÄŸi',
+			'libraries.selectLibrary' => 'KitaplÄ±k seÃ§',
 			'libraries.filtersWithCount' => ({required Object count}) => 'Filtreler (${count})',
-			'libraries.noRecommendations' => 'Öneri bulunmuyor',
-			'libraries.noCollections' => 'Bu kitaplıkta koleksiyon yok',
-			'libraries.noFoldersFound' => 'Klasör bulunamadı',
-			'libraries.folders' => 'klasörler',
-			'libraries.tabs.recommended' => 'Önerilenler',
-			'libraries.tabs.browse' => 'Göz At',
+			'libraries.noRecommendations' => 'Ã–neri bulunmuyor',
+			'libraries.noCollections' => 'Bu kitaplÄ±kta koleksiyon yok',
+			'libraries.noFoldersFound' => 'KlasÃ¶r bulunamadÄ±',
+			'libraries.folders' => 'klasÃ¶rler',
+			'libraries.tabs.recommended' => 'Ã–nerilenler',
+			'libraries.tabs.browse' => 'GÃ¶z At',
 			'libraries.tabs.collections' => 'Koleksiyonlar',
 			'libraries.tabs.playlists' => 'Oynatma Listeleri',
 			'libraries.groupings.title' => 'Gruplama',
-			'libraries.groupings.all' => 'Tümü',
+			'libraries.groupings.all' => 'TÃ¼mÃ¼',
 			'libraries.groupings.movies' => 'Filmler',
 			'libraries.groupings.shows' => 'TV Dizileri',
 			'libraries.groupings.seasons' => 'Sezonlar',
-			'libraries.groupings.episodes' => 'Bölümler',
-			'libraries.groupings.artists' => 'Sanatçılar',
-			'libraries.groupings.albums' => 'Albümler',
-			'libraries.groupings.tracks' => 'Parçalar',
-			'libraries.groupings.folders' => 'Klasörler',
-			'libraries.filterCategories.genre' => 'Tür',
-			'libraries.filterCategories.year' => 'Yıl',
-			'libraries.filterCategories.contentRating' => 'İçerik Derecelendirmesi',
+			'libraries.groupings.episodes' => 'BÃ¶lÃ¼mler',
+			'libraries.groupings.artists' => 'SanatÃ§Ä±lar',
+			'libraries.groupings.albums' => 'AlbÃ¼mler',
+			'libraries.groupings.tracks' => 'ParÃ§alar',
+			'libraries.groupings.folders' => 'KlasÃ¶rler',
+			'libraries.filterCategories.genre' => 'TÃ¼r',
+			'libraries.filterCategories.year' => 'YÄ±l',
+			'libraries.filterCategories.contentRating' => 'Ä°Ã§erik Derecelendirmesi',
 			'libraries.filterCategories.tag' => 'Etiket',
-			'libraries.filterCategories.unwatched' => 'İzlenmemiş',
-			'libraries.filterCategories.unplayed' => 'Oynatılmamış',
+			'libraries.filterCategories.unwatched' => 'Ä°zlenmemiÅŸ',
+			'libraries.filterCategories.unplayed' => 'OynatÄ±lmamÄ±ÅŸ',
 			'libraries.filterCategories.favorites' => 'Favoriler',
 			'libraries.filterCategories.filePath' => 'Dosya Yolu',
-			'libraries.sortLabels.title' => 'Başlık',
+			'libraries.sortLabels.title' => 'BaÅŸlÄ±k',
 			'libraries.sortLabels.dateAdded' => 'Ekleme Tarihi',
-			'libraries.sortLabels.releaseDate' => 'Yayınlanma Tarihi',
+			'libraries.sortLabels.releaseDate' => 'YayÄ±nlanma Tarihi',
 			'libraries.sortLabels.rating' => 'Puan',
-			'libraries.sortLabels.communityRating' => 'Topluluk Puanı',
-			'libraries.sortLabels.criticRating' => 'Eleştirmen Puanı',
-			'libraries.sortLabels.userRating' => 'Kullanıcı Puanı',
-			'libraries.sortLabels.datePlayed' => 'Oynatılma Tarihi',
-			'libraries.sortLabels.playCount' => 'Oynatma Sayısı',
-			'libraries.sortLabels.productionYear' => 'Yapım Yılı',
-			'libraries.sortLabels.runtime' => 'Çalışma Süresi',
+			'libraries.sortLabels.communityRating' => 'Topluluk PuanÄ±',
+			'libraries.sortLabels.criticRating' => 'EleÅŸtirmen PuanÄ±',
+			'libraries.sortLabels.userRating' => 'KullanÄ±cÄ± PuanÄ±',
+			'libraries.sortLabels.datePlayed' => 'OynatÄ±lma Tarihi',
+			'libraries.sortLabels.playCount' => 'Oynatma SayÄ±sÄ±',
+			'libraries.sortLabels.productionYear' => 'YapÄ±m YÄ±lÄ±',
+			'libraries.sortLabels.runtime' => 'Ã‡alÄ±ÅŸma SÃ¼resi',
 			'libraries.sortLabels.officialRating' => 'Resmi Puan',
-			'libraries.sortLabels.premiereDate' => 'Prömiyer Tarihi',
-			'libraries.sortLabels.startDate' => 'Başlangıç Tarihi',
-			'libraries.sortLabels.airTime' => 'Yayın Zamanı',
-			'libraries.sortLabels.studio' => 'Stüdyo',
+			'libraries.sortLabels.premiereDate' => 'PrÃ¶miyer Tarihi',
+			'libraries.sortLabels.startDate' => 'BaÅŸlangÄ±Ã§ Tarihi',
+			'libraries.sortLabels.airTime' => 'YayÄ±n ZamanÄ±',
+			'libraries.sortLabels.studio' => 'StÃ¼dyo',
 			'libraries.sortLabels.random' => 'Rastgele',
-			'libraries.sortLabels.dateShared' => 'Paylaşılma Tarihi',
-			'libraries.sortLabels.latestEpisodeAirDate' => 'Son Bölüm Yayın Tarihi',
-			'libraries.sortLabels.lastEpisodeDateAdded' => 'Eklenen Son Bölüm Tarihi',
-			'libraries.sortLabels.dateDownloaded' => 'İndirme Tarihi',
+			'libraries.sortLabels.dateShared' => 'PaylaÅŸÄ±lma Tarihi',
+			'libraries.sortLabels.latestEpisodeAirDate' => 'Son BÃ¶lÃ¼m YayÄ±n Tarihi',
+			'libraries.sortLabels.lastEpisodeDateAdded' => 'Eklenen Son BÃ¶lÃ¼m Tarihi',
+			'libraries.sortLabels.dateDownloaded' => 'Ä°ndirme Tarihi',
 			'libraries.sortLabels.size' => 'Boyut',
-			'libraries.sortLabels.library' => 'Kitaplık',
+			'libraries.sortLabels.library' => 'KitaplÄ±k',
 			'libraries.advancedFilters.include' => 'Dahil et',
-			'libraries.advancedFilters.exclude' => 'Hariç tut',
-			'libraries.advancedFilters.any' => 'Tümü',
+			'libraries.advancedFilters.exclude' => 'HariÃ§ tut',
+			'libraries.advancedFilters.any' => 'TÃ¼mÃ¼',
 			'libraries.advancedFilters.yes' => 'Evet',
-			'libraries.advancedFilters.no' => 'Hayır',
-			'libraries.advancedFilters.not' => ({required Object value}) => '${value} değil',
-			'libraries.advancedFilters.valueCount' => ({required Object count}) => '${count} seçili',
-			'libraries.advancedFilters.valueCountExcluded' => ({required Object count}) => '${count} hariç',
-			'libraries.advancedFilters.searchValues' => 'Değerlerde ara',
-			'libraries.advancedFilters.noValues' => 'Değer yok',
-			'libraries.advancedFilters.matchContains' => 'İçerir',
-			'libraries.advancedFilters.matchNotContains' => 'İçermez',
-			'libraries.advancedFilters.matchIs' => 'Eşittir',
-			'libraries.advancedFilters.matchIsNot' => 'Eşit değildir',
-			'libraries.advancedFilters.matchBeginsWith' => 'Şununla başlar',
-			'libraries.advancedFilters.matchEndsWith' => 'Şununla biter',
-			'libraries.advancedFilters.textHint' => 'Eşleşecek metni yazın',
-			'libraries.advancedFilters.from' => 'Başlangıç',
-			'libraries.advancedFilters.to' => 'Bitiş',
-			'libraries.advancedFilters.range' => ({required Object from, required Object to}) => '${from} – ${to}',
-			'libraries.advancedFilters.atLeast' => ({required Object value}) => '${value} ve üzeri',
+			'libraries.advancedFilters.no' => 'HayÄ±r',
+			'libraries.advancedFilters.not' => ({required Object value}) => '${value} deÄŸil',
+			'libraries.advancedFilters.valueCount' => ({required Object count}) => '${count} seÃ§ili',
+			'libraries.advancedFilters.valueCountExcluded' => ({required Object count}) => '${count} hariÃ§',
+			'libraries.advancedFilters.searchValues' => 'DeÄŸerlerde ara',
+			'libraries.advancedFilters.noValues' => 'DeÄŸer yok',
+			'libraries.advancedFilters.matchContains' => 'Ä°Ã§erir',
+			'libraries.advancedFilters.matchNotContains' => 'Ä°Ã§ermez',
+			'libraries.advancedFilters.matchIs' => 'EÅŸittir',
+			'libraries.advancedFilters.matchIsNot' => 'EÅŸit deÄŸildir',
+			'libraries.advancedFilters.matchBeginsWith' => 'Åžununla baÅŸlar',
+			'libraries.advancedFilters.matchEndsWith' => 'Åžununla biter',
+			'libraries.advancedFilters.textHint' => 'EÅŸleÅŸecek metni yazÄ±n',
+			'libraries.advancedFilters.from' => 'BaÅŸlangÄ±Ã§',
+			'libraries.advancedFilters.to' => 'BitiÅŸ',
+			'libraries.advancedFilters.range' => ({required Object from, required Object to}) => '${from} â€“ ${to}',
+			'libraries.advancedFilters.atLeast' => ({required Object value}) => '${value} ve Ã¼zeri',
 			'libraries.advancedFilters.atMost' => ({required Object value}) => 'En fazla ${value}',
-			'libraries.advancedFilters.dateLastDays' => ({required Object count}) => 'Son ${count} gün',
-			'libraries.advancedFilters.dateLastYear' => 'Son bir yıl',
-			'libraries.advancedFilters.dateOlderThanDays' => ({required Object count}) => '${count} günden eski',
-			'libraries.advancedFilters.dateOlderThanYear' => 'Bir yıldan eski',
-			'about.title' => 'Hakkında',
-			'about.openSourceLicenses' => 'Açık Kaynak Lisansları',
-			'about.versionLabel' => ({required Object version}) => 'Sürüm ${version}',
-			'about.appDescription' => 'Flutter için şık bir Plex, Jellyfin ve Emby istemcisi',
-			'about.viewLicensesDescription' => 'Üçüncü taraf kütüphanelerin lisanslarını görüntüleyin',
-			'serverSelection.noServersFoundForAccount' => ({required Object username, required Object email}) => '${username} (${email}) için sunucu bulunamadı',
-			'serverSelection.failedToLoadServers' => ({required Object error}) => 'Sunucular yüklenemedi: ${error}',
-			'serverSelection.noValidServers' => 'Bu hesapta kullanılabilir sunucu bulunamadı',
-			'hubDetail.title' => 'Başlık',
-			'hubDetail.releaseYear' => 'Yayın Yılı',
+			'libraries.advancedFilters.dateLastDays' => ({required Object count}) => 'Son ${count} gÃ¼n',
+			'libraries.advancedFilters.dateLastYear' => 'Son bir yÄ±l',
+			'libraries.advancedFilters.dateOlderThanDays' => ({required Object count}) => '${count} gÃ¼nden eski',
+			'libraries.advancedFilters.dateOlderThanYear' => 'Bir yÄ±ldan eski',
+			'about.title' => 'HakkÄ±nda',
+			'about.openSourceLicenses' => 'AÃ§Ä±k Kaynak LisanslarÄ±',
+			'about.versionLabel' => ({required Object version}) => 'SÃ¼rÃ¼m ${version}',
+			'about.appDescription' => 'Flutter iÃ§in ÅŸÄ±k bir Plex, Jellyfin ve Emby istemcisi',
+			'about.viewLicensesDescription' => 'ÃœÃ§Ã¼ncÃ¼ taraf kÃ¼tÃ¼phanelerin lisanslarÄ±nÄ± gÃ¶rÃ¼ntÃ¼leyin',
+			'serverSelection.noServersFoundForAccount' => ({required Object username, required Object email}) => '${username} (${email}) iÃ§in sunucu bulunamadÄ±',
+			'serverSelection.failedToLoadServers' => ({required Object error}) => 'Sunucular yÃ¼klenemedi: ${error}',
+			'serverSelection.noValidServers' => 'Bu hesapta kullanÄ±labilir sunucu bulunamadÄ±',
+			'hubDetail.title' => 'BaÅŸlÄ±k',
+			'hubDetail.releaseYear' => 'YayÄ±n YÄ±lÄ±',
 			'hubDetail.dateAdded' => 'Ekleme Tarihi',
 			'hubDetail.rating' => 'Puan',
-			'hubDetail.noItemsFound' => 'Öge bulunamadı',
-			'logs.clearLogs' => 'Günlükleri Temizle',
-			'logs.copyLogs' => 'Günlükleri Kopyala',
-			'logs.uploadLogs' => 'Günlükleri Yükle',
-			'startup.failedTitle' => 'Plezy başlatılamadı',
-			'startup.failedBody' => 'Başlatma sırasında bir şeyler ters gitti. Aşağıdaki ayrıntılar neyin başarısız olduğunu gösteriyor.',
-			'startup.failedBodyRepairable' => 'Plezy\'nin kayıtlı ayar dosyası hasarlı ve Plezy başlamadan önce yeniden oluşturulması gerekiyor. Tekrar denemek işe yaramaz — Depolama Alanını Onar\'ı seçin.',
-			'startup.phaseLabel' => 'Adım',
-			'startup.showDetails' => 'Ayrıntıları göster',
-			'startup.hideDetails' => 'Ayrıntıları gizle',
-			'startup.copyDetails' => 'Ayrıntıları kopyala',
-			'startup.detailsCopied' => 'Ayrıntılar panoya kopyalandı',
-			'startup.uploadDetails' => 'Ayrıntıları yükle',
-			'startup.repairStorage' => 'Depolama Alanını Onar',
-			'startup.repairTitle' => 'Kayıtlı veriler onarılsın mı?',
-			'startup.repairBodyCommon' => 'Plezy\'nin ayar dosyası hasarlı ve okunamıyor. Onarım, her ayarı varsayılanına sıfırlar.',
-			'startup.repairBodyOneCredential' => 'Kayıtlı bir giriş hasarlı ve okunamıyor. Onarım yalnızca onu kaldırır; diğer ayarlarınıza dokunulmaz.',
-			'startup.repairBodySignInsKept' => 'Sunucularınız ve profilleriniz giriş yapılı kalmalı.',
-			'startup.repairBodySignInsLost' => 'Kayıtlı girişlerinizi koruyan anahtar bu dosyadan kurtarılamıyor, bu yüzden her sunucuya ve profile yeniden giriş yapmanız gerekecek. Medya sunucunuzdaki hiçbir şey etkilenmez.',
-			'startup.repairBodySessionsUncertain' => 'Takip hizmetleri (MAL, AniList, Simkl, Trakt) ve Seerr ayrı olarak saklanır; korunup korunmayacakları belirsizdir. Plezy tam olarak neyi koruduğunu size söyleyecek.',
+			'hubDetail.noItemsFound' => 'Ã–ge bulunamadÄ±',
+			'logs.clearLogs' => 'GÃ¼nlÃ¼kleri Temizle',
+			'logs.copyLogs' => 'GÃ¼nlÃ¼kleri Kopyala',
+			'logs.uploadLogs' => 'GÃ¼nlÃ¼kleri YÃ¼kle',
+			'startup.failedTitle' => 'Frenzy baÅŸlatÄ±lamadÄ±',
+			'startup.failedBody' => 'BaÅŸlatma sÄ±rasÄ±nda bir ÅŸeyler ters gitti. AÅŸaÄŸÄ±daki ayrÄ±ntÄ±lar neyin baÅŸarÄ±sÄ±z olduÄŸunu gÃ¶steriyor.',
+			'startup.failedBodyRepairable' => 'Frenzy\'nin kayÄ±tlÄ± ayar dosyasÄ± hasarlÄ± ve Plezy baÅŸlamadan Ã¶nce yeniden oluÅŸturulmasÄ± gerekiyor. Tekrar denemek iÅŸe yaramaz â€” Depolama AlanÄ±nÄ± Onar\'Ä± seÃ§in.',
+			'startup.phaseLabel' => 'AdÄ±m',
+			'startup.showDetails' => 'AyrÄ±ntÄ±larÄ± gÃ¶ster',
+			'startup.hideDetails' => 'AyrÄ±ntÄ±larÄ± gizle',
+			'startup.copyDetails' => 'AyrÄ±ntÄ±larÄ± kopyala',
+			'startup.detailsCopied' => 'AyrÄ±ntÄ±lar panoya kopyalandÄ±',
+			'startup.uploadDetails' => 'AyrÄ±ntÄ±larÄ± yÃ¼kle',
+			'startup.repairStorage' => 'Depolama AlanÄ±nÄ± Onar',
+			'startup.repairTitle' => 'KayÄ±tlÄ± veriler onarÄ±lsÄ±n mÄ±?',
+			'startup.repairBodyCommon' => 'Frenzy\'nin ayar dosyasÄ± hasarlÄ± ve okunamÄ±yor. OnarÄ±m, her ayarÄ± varsayÄ±lanÄ±na sÄ±fÄ±rlar.',
+			'startup.repairBodyOneCredential' => 'KayÄ±tlÄ± bir giriÅŸ hasarlÄ± ve okunamÄ±yor. OnarÄ±m yalnÄ±zca onu kaldÄ±rÄ±r; diÄŸer ayarlarÄ±nÄ±za dokunulmaz.',
+			'startup.repairBodySignInsKept' => 'SunucularÄ±nÄ±z ve profilleriniz giriÅŸ yapÄ±lÄ± kalmalÄ±.',
+			'startup.repairBodySignInsLost' => 'KayÄ±tlÄ± giriÅŸlerinizi koruyan anahtar bu dosyadan kurtarÄ±lamÄ±yor, bu yÃ¼zden her sunucuya ve profile yeniden giriÅŸ yapmanÄ±z gerekecek. Medya sunucunuzdaki hiÃ§bir ÅŸey etkilenmez.',
+			'startup.repairBodySessionsUncertain' => 'Takip hizmetleri (MAL, AniList, Simkl, Trakt) ve Seerr ayrÄ± olarak saklanÄ±r; korunup korunmayacaklarÄ± belirsizdir. Frenzy tam olarak neyi koruduÄŸunu size sÃ¶yleyecek.',
 			'startup.repairConfirm' => 'Onar',
-			'startup.repairSucceeded' => 'Depolama alanı onarıldı',
-			'startup.repairNeedsRestart' => 'Depolama alanı onarıldı — yeniden başlatma gerekli',
-			'startup.restartRequiredBody' => 'Verileriniz onarıldı, ancak Plezy\'nin bunları kullanabilmesi için temiz bir başlangıç yapması gerekiyor. Plezy\'yi kapatıp yeniden açın.',
-			'startup.quitPlezy' => 'Plezy\'den Çık',
-			'startup.repairFailed' => 'Onarım başarısız oldu',
-			'startup.repairKeptSignIns' => 'Sunucularınız ve profilleriniz hâlâ giriş yapılı.',
-			'startup.repairLostSignIns' => 'Kayıtlı girişlerinizi koruyan anahtar kurtarılamadı. Her sunucuya ve profile yeniden giriş yapmanız gerekecek.',
-			'startup.repairLostSessions' => 'En az bir takip hizmeti veya Seerr bağlantısı kayboldu ve yeniden bağlanması gerekiyor.',
-			'startup.backupTitle' => 'Hasarlı dosyanın bir kopyası saklandı',
-			'startup.backupWarning' => 'Giriş bilgilerinizi içerir. Yüklemeyin veya paylaşmayın.',
-			'startup.deleteBackup' => 'Kopyayı Sil',
+			'startup.repairSucceeded' => 'Depolama alanÄ± onarÄ±ldÄ±',
+			'startup.repairNeedsRestart' => 'Depolama alanÄ± onarÄ±ldÄ± â€” yeniden baÅŸlatma gerekli',
+			'startup.restartRequiredBody' => 'Verileriniz onarÄ±ldÄ±, ancak Frenzy\'nin bunlarÄ± kullanabilmesi iÃ§in temiz bir baÅŸlangÄ±Ã§ yapmasÄ± gerekiyor. Plezy\'yi kapatÄ±p yeniden aÃ§Ä±n.',
+			'startup.quitPlezy' => 'Frenzy\'den Ã‡Ä±k',
+			'startup.repairFailed' => 'OnarÄ±m baÅŸarÄ±sÄ±z oldu',
+			'startup.repairKeptSignIns' => 'SunucularÄ±nÄ±z ve profilleriniz hÃ¢lÃ¢ giriÅŸ yapÄ±lÄ±.',
+			'startup.repairLostSignIns' => 'KayÄ±tlÄ± giriÅŸlerinizi koruyan anahtar kurtarÄ±lamadÄ±. Her sunucuya ve profile yeniden giriÅŸ yapmanÄ±z gerekecek.',
+			'startup.repairLostSessions' => 'En az bir takip hizmeti veya Seerr baÄŸlantÄ±sÄ± kayboldu ve yeniden baÄŸlanmasÄ± gerekiyor.',
+			'startup.backupTitle' => 'HasarlÄ± dosyanÄ±n bir kopyasÄ± saklandÄ±',
+			'startup.backupWarning' => 'GiriÅŸ bilgilerinizi iÃ§erir. YÃ¼klemeyin veya paylaÅŸmayÄ±n.',
+			'startup.deleteBackup' => 'KopyayÄ± Sil',
 			'startup.backupDeleted' => 'Kopya silindi.',
-			'startup.previousFailureTitle' => 'Plezy geçen sefer başlatılamadı',
-			'licenses.relatedPackages' => 'İlgili Paketler',
+			'startup.previousFailureTitle' => 'Frenzy geÃ§en sefer baÅŸlatÄ±lamadÄ±',
+			'licenses.relatedPackages' => 'Ä°lgili Paketler',
 			'licenses.license' => 'Lisans',
 			'licenses.licenseNumber' => ({required Object number}) => 'Lisans ${number}',
 			'licenses.licensesCount' => ({required Object count}) => '${count} lisans',
-			'navigation.libraries' => 'Kitaplıklar',
-			'navigation.downloads' => 'İndirmeler',
-			'navigation.liveTv' => 'Canlı TV',
-			'navigation.explore' => 'Keşfet',
-			'explore.title' => 'Keşfet',
-			'explore.selectSource' => 'Kaynak seçin',
-			'explore.rows.watchlist' => 'İzleme Listesi',
-			'explore.rows.recommendedMovies' => 'Önerilen Filmler',
-			'explore.rows.recommendedShows' => 'Önerilen Diziler',
+			'navigation.libraries' => 'KitaplÄ±klar',
+			'navigation.downloads' => 'Ä°ndirmeler',
+			'navigation.liveTv' => 'CanlÄ± TV',
+			'navigation.explore' => 'KeÅŸfet',
+			'explore.title' => 'KeÅŸfet',
+			'explore.selectSource' => 'Kaynak seÃ§in',
+			'explore.rows.watchlist' => 'Ä°zleme Listesi',
+			'explore.rows.recommendedMovies' => 'Ã–nerilen Filmler',
+			'explore.rows.recommendedShows' => 'Ã–nerilen Diziler',
 			'explore.rows.trendingMovies' => 'Trend Filmler',
 			'explore.rows.trendingShows' => 'Trend Diziler',
-			'explore.rows.popularMovies' => 'Popüler Filmler',
-			'explore.rows.popularShows' => 'Popüler Diziler',
+			'explore.rows.popularMovies' => 'PopÃ¼ler Filmler',
+			'explore.rows.popularShows' => 'PopÃ¼ler Diziler',
 			'explore.rows.trendingAnime' => 'Trend Animeler',
-			'explore.rows.suggestedAnime' => 'Önerilen Animeler',
-			'explore.rows.airingAnime' => 'En İyi Yayınlanan Animeler',
-			'explore.rows.popularAnime' => 'En Popüler Animeler',
+			'explore.rows.suggestedAnime' => 'Ã–nerilen Animeler',
+			'explore.rows.airingAnime' => 'En Ä°yi YayÄ±nlanan Animeler',
+			'explore.rows.popularAnime' => 'En PopÃ¼ler Animeler',
 			'explore.rows.trending' => 'Trendler',
 			'explore.rows.upcomingMovies' => 'Gelecek Filmler',
 			'explore.rows.upcomingShows' => 'Gelecek Diziler',
-			'explore.status.airing' => 'Yayınlanıyor',
+			'explore.status.airing' => 'YayÄ±nlanÄ±yor',
 			'explore.status.ended' => 'Bitti',
-			'explore.status.canceled' => 'İptal Edildi',
+			'explore.status.canceled' => 'Ä°ptal Edildi',
 			'explore.status.upcoming' => 'Gelecek',
-			'explore.episodeCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: '${n} bölüm', other: '${n} bölüm', ), 
+			'explore.episodeCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: '${n} bÃ¶lÃ¼m', other: '${n} bÃ¶lÃ¼m', ), 
 			'explore.cast' => 'Oyuncular',
 			'explore.characters' => 'Karakterler',
-			'explore.addToWatchlist' => 'İzleme Listesine Ekle',
-			'explore.removeFromWatchlist' => 'İzleme Listesinden Kaldır',
-			'explore.addedToWatchlist' => 'İzleme listesine eklendi',
-			'explore.removedFromWatchlist' => 'İzleme listesinden kaldırıldı',
-			'explore.watchlistUpdateFailed' => 'İzleme listesi güncellenemedi',
-			'explore.watchlistNoMatch' => 'Bu öğe bir izleme listesiyle eşleştirilemedi',
-			'explore.notInLibrary' => 'Kitaplığınızda yok',
-			'explore.inTheseLibraries' => 'Bu kitaplıklarda var',
-			'explore.checkingLibrary' => 'Kitaplığınız kontrol ediliyor...',
+			'explore.addToWatchlist' => 'Ä°zleme Listesine Ekle',
+			'explore.removeFromWatchlist' => 'Ä°zleme Listesinden KaldÄ±r',
+			'explore.addedToWatchlist' => 'Ä°zleme listesine eklendi',
+			'explore.removedFromWatchlist' => 'Ä°zleme listesinden kaldÄ±rÄ±ldÄ±',
+			'explore.watchlistUpdateFailed' => 'Ä°zleme listesi gÃ¼ncellenemedi',
+			'explore.watchlistNoMatch' => 'Bu Ã¶ÄŸe bir izleme listesiyle eÅŸleÅŸtirilemedi',
+			'explore.notInLibrary' => 'KitaplÄ±ÄŸÄ±nÄ±zda yok',
+			'explore.inTheseLibraries' => 'Bu kitaplÄ±klarda var',
+			'explore.checkingLibrary' => 'KitaplÄ±ÄŸÄ±nÄ±z kontrol ediliyor...',
 			'explore.libraryCheckFailed' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: '${n} sunucu kontrol edilemedi', other: '${n} sunucu kontrol edilemedi', ), 
-			'explore.emptyTitle' => 'Henüz burada bir şey yok',
-			'explore.emptyMessage' => ({required Object source}) => '${source} kaynağındaki satırlar içerik bulunduğunda burada görünecektir.',
-			'explore.searchHint' => ({required Object source}) => '${source} üzerinde ara',
-			'explore.searchEmpty' => ({required Object query}) => '"${query}" için sonuç bulunamadı',
-			'explore.searchPrompt' => ({required Object source}) => '${source} üzerinde film ve dizileri arayın.',
-			'explore.searchFailed' => 'Arama başarısız. Bağlantınızı kontrol edip tekrar deneyin.',
-			'explore.badge.rankPopular' => ({required Object n}) => 'Popülerde #${n}',
-			'explore.badge.rankAiring' => ({required Object n}) => 'Yayında #${n}',
+			'explore.emptyTitle' => 'HenÃ¼z burada bir ÅŸey yok',
+			'explore.emptyMessage' => ({required Object source}) => '${source} kaynaÄŸÄ±ndaki satÄ±rlar iÃ§erik bulunduÄŸunda burada gÃ¶rÃ¼necektir.',
+			'explore.searchHint' => ({required Object source}) => '${source} Ã¼zerinde ara',
+			'explore.searchEmpty' => ({required Object query}) => '"${query}" iÃ§in sonuÃ§ bulunamadÄ±',
+			'explore.searchPrompt' => ({required Object source}) => '${source} Ã¼zerinde film ve dizileri arayÄ±n.',
+			'explore.searchFailed' => 'Arama baÅŸarÄ±sÄ±z. BaÄŸlantÄ±nÄ±zÄ± kontrol edip tekrar deneyin.',
+			'explore.badge.rankPopular' => ({required Object n}) => 'PopÃ¼lerde #${n}',
+			'explore.badge.rankAiring' => ({required Object n}) => 'YayÄ±nda #${n}',
 			'explore.badge.rankRated' => ({required Object n}) => 'Puanlarda #${n}',
 			'explore.badge.rankTrending' => ({required Object n}) => 'Trendde #${n}',
 			'explore.badge.rankSeasonal' => ({required Object n, required Object season}) => '#${n} ${season} sezonunda',
 			'explore.badge.watchingNow' => ({required Object n}) => '${n} izliyor',
 			'explore.badge.available' => 'Mevcut',
-			'explore.badge.partiallyAvailable' => 'Kısmen mevcut',
+			'explore.badge.partiallyAvailable' => 'KÄ±smen mevcut',
 			'explore.badge.availableIn4k' => '4K mevcut',
-			'explore.badge.requested' => 'İstendi',
+			'explore.badge.requested' => 'Ä°stendi',
 			'explore.badge.pendingApproval' => 'Onay bekliyor',
-			'explore.badge.processing' => 'İşleniyor',
+			'explore.badge.processing' => 'Ä°ÅŸleniyor',
 			'explore.badge.declined' => 'Reddedildi',
-			'explore.badge.requestFailed' => 'İstek başarısız oldu',
+			'explore.badge.requestFailed' => 'Ä°stek baÅŸarÄ±sÄ±z oldu',
 			'explore.badge.requested4k' => '4K istendi',
 			'explore.badge.seasonsAvailable' => ({required Object available, required Object total}) => '${available}/${total} sezon',
-			'explore.badge.nextEpisodeIn' => ({required Object episode, required Object duration}) => 'Bölüm ${episode}, ${duration} içinde',
-			'explore.badge.nextAiringIn' => ({required Object duration}) => 'Sıradaki ${duration} içinde',
+			'explore.badge.nextEpisodeIn' => ({required Object episode, required Object duration}) => 'BÃ¶lÃ¼m ${episode}, ${duration} iÃ§inde',
+			'explore.badge.nextAiringIn' => ({required Object duration}) => 'SÄ±radaki ${duration} iÃ§inde',
 			'explore.badge.episodesShort' => ({required Object n}) => '${n} blm',
 			'explore.badge.minutesPerEpisode' => ({required Object n}) => '${n} dk/blm',
 			'explore.badge.adult' => '18+',
 			'explore.stats.listed' => ({required Object n}) => '${n} listede',
-			'explore.stats.viewersDay' => ({required Object n}) => '${n} bugün izledi',
+			'explore.stats.viewersDay' => ({required Object n}) => '${n} bugÃ¼n izledi',
 			'explore.stats.viewersWeek' => ({required Object n}) => '${n} bu hafta izledi',
 			'explore.stats.viewersMonth' => ({required Object n}) => '${n} bu ay izledi',
-			'explore.stats.viewersYear' => ({required Object n}) => '${n} bu yıl izledi',
+			'explore.stats.viewersYear' => ({required Object n}) => '${n} bu yÄ±l izledi',
 			'explore.stats.viewersAllTime' => ({required Object n}) => '${n} izleyici',
-			'explore.stats.planning' => ({required Object n}) => '${n} izlemeyi planlıyor',
+			'explore.stats.planning' => ({required Object n}) => '${n} izlemeyi planlÄ±yor',
 			'explore.stats.favorited' => ({required Object n}) => '${n} favori',
-			'explore.stats.dropRate' => ({required Object percent}) => '${percent} bıraktı',
+			'explore.stats.dropRate' => ({required Object percent}) => '${percent} bÄ±raktÄ±',
 			'explore.stats.comments' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: '${n} yorum', other: '${n} yorum', ), 
 			'explore.stats.votes' => ({required Object n}) => '${n} oy',
 			'explore.stats.watching' => ({required Object n}) => '${n} izliyor',
-			'explore.stats.completed' => ({required Object n}) => '${n} tamamladı',
+			'explore.stats.completed' => ({required Object n}) => '${n} tamamladÄ±',
 			'explore.stats.onHold' => ({required Object n}) => '${n} bekletiyor',
-			'explore.stats.dropped' => ({required Object n}) => '${n} bıraktı',
-			'explore.season.winter' => 'Kış',
-			'explore.season.spring' => 'İlkbahar',
+			'explore.stats.dropped' => ({required Object n}) => '${n} bÄ±raktÄ±',
+			'explore.season.winter' => 'KÄ±ÅŸ',
+			'explore.season.spring' => 'Ä°lkbahar',
 			'explore.season.summer' => 'Yaz',
 			'explore.season.fall' => 'Sonbahar',
 			'explore.season.withYear' => ({required Object season, required Object year}) => '${season} ${year}',
 			'explore.format.tv' => 'TV',
-			'explore.format.tvShort' => 'TV Kısa',
+			'explore.format.tvShort' => 'TV KÄ±sa',
 			'explore.format.movie' => 'Film',
-			'explore.format.special' => 'Özel',
+			'explore.format.special' => 'Ã–zel',
 			'explore.format.ova' => 'OVA',
 			'explore.format.ona' => 'ONA',
-			'explore.format.music' => 'Müzik',
-			'explore.format.other' => 'Diğer',
+			'explore.format.music' => 'MÃ¼zik',
+			'explore.format.other' => 'DiÄŸer',
 			'explore.sourceMaterial.original' => 'Orijinal',
 			'explore.sourceMaterial.manga' => 'Manga',
 			'explore.sourceMaterial.lightNovel' => 'Light novel',
 			'explore.sourceMaterial.novel' => 'Roman',
-			'explore.sourceMaterial.visualNovel' => 'Görsel roman',
+			'explore.sourceMaterial.visualNovel' => 'GÃ¶rsel roman',
 			'explore.sourceMaterial.game' => 'Oyun',
-			'explore.sourceMaterial.webComic' => 'Web çizgi romanı',
-			'explore.sourceMaterial.musicRelease' => 'Müzik',
-			'explore.sourceMaterial.otherMedia' => 'Diğer',
+			'explore.sourceMaterial.webComic' => 'Web Ã§izgi romanÄ±',
+			'explore.sourceMaterial.musicRelease' => 'MÃ¼zik',
+			'explore.sourceMaterial.otherMedia' => 'DiÄŸer',
 			'explore.creditRole.actor' => 'Oyuncu',
-			'explore.creditRole.director' => 'Yönetmen',
+			'explore.creditRole.director' => 'YÃ¶netmen',
 			'explore.creditRole.writer' => 'Senarist',
-			'explore.creditRole.producer' => 'Yapımcı',
-			'explore.creditRole.creator' => 'Yaratıcı',
+			'explore.creditRole.producer' => 'YapÄ±mcÄ±',
+			'explore.creditRole.creator' => 'YaratÄ±cÄ±',
 			'explore.creditRole.composer' => 'Besteci',
-			'explore.relation.prequel' => 'Öncül hikâye',
-			'explore.relation.sequel' => 'Devam hikâyesi',
-			'explore.relation.sideStory' => 'Yan hikâye',
+			'explore.relation.prequel' => 'Ã–ncÃ¼l hikÃ¢ye',
+			'explore.relation.sequel' => 'Devam hikÃ¢yesi',
+			'explore.relation.sideStory' => 'Yan hikÃ¢ye',
 			'explore.relation.spinOff' => 'Spin-off',
 			'explore.relation.alternativeVersion' => 'Alternatif versiyon',
-			'explore.relation.summary' => 'Özet',
-			'explore.relation.parentStory' => 'Ana hikâye',
+			'explore.relation.summary' => 'Ã–zet',
+			'explore.relation.parentStory' => 'Ana hikÃ¢ye',
 			'explore.relation.adaptation' => 'Uyarlama',
-			'explore.relation.other' => 'İlgili',
-			'explore.broadcast' => ({required Object day, required Object time}) => '${day} ${time} yayınlanır',
-			'explore.broadcastWithZone' => ({required Object day, required Object time, required Object timezone}) => '${day} ${time} ${timezone} yayınlanır',
-			'explore.detail.originalTitle' => 'Orijinal başlık',
-			'explore.detail.alsoKnownAs' => 'Ayrıca bilinen adlar',
-			'explore.detail.studios' => 'Stüdyolar',
-			'explore.detail.country' => 'Ülke',
+			'explore.relation.other' => 'Ä°lgili',
+			'explore.broadcast' => ({required Object day, required Object time}) => '${day} ${time} yayÄ±nlanÄ±r',
+			'explore.broadcastWithZone' => ({required Object day, required Object time, required Object timezone}) => '${day} ${time} ${timezone} yayÄ±nlanÄ±r',
+			'explore.detail.originalTitle' => 'Orijinal baÅŸlÄ±k',
+			'explore.detail.alsoKnownAs' => 'AyrÄ±ca bilinen adlar',
+			'explore.detail.studios' => 'StÃ¼dyolar',
+			'explore.detail.country' => 'Ãœlke',
 			'explore.detail.language' => 'Dil',
-			'explore.detail.released' => 'Yayınlanma',
+			'explore.detail.released' => 'YayÄ±nlanma',
 			'explore.detail.physicalRelease' => 'Diskte',
 			'explore.detail.ended' => 'Sona erdi',
 			'explore.detail.addedOn' => ({required Object date}) => '${date} eklendi',
-			'explore.detail.yourRating' => 'Puanınız',
-			'explore.detail.budget' => 'Bütçe',
-			'explore.detail.revenue' => 'Gişe',
-			'explore.detail.contentAdvisory' => 'Yaş sınırı',
+			'explore.detail.yourRating' => 'PuanÄ±nÄ±z',
+			'explore.detail.budget' => 'BÃ¼tÃ§e',
+			'explore.detail.revenue' => 'GiÅŸe',
+			'explore.detail.contentAdvisory' => 'YaÅŸ sÄ±nÄ±rÄ±',
 			'explore.detail.tags' => 'Etiketler',
-			'explore.detail.revealSpoilerTags' => 'Spoiler etiketlerini göster',
-			'explore.detail.links' => 'Bağlantılar',
-			'explore.detail.watchOn' => 'İzle',
-			'explore.detail.watchTrailer' => 'Fragmanı izle',
-			'explore.detail.openOn' => ({required Object site}) => '${site}\'de aç',
-			'explore.detail.trailerUnavailable' => 'Bu cihazda fragman açılamadı',
-			'explore.detail.linkUnavailable' => 'Bu cihazda bağlantı açılamadı',
+			'explore.detail.revealSpoilerTags' => 'Spoiler etiketlerini gÃ¶ster',
+			'explore.detail.links' => 'BaÄŸlantÄ±lar',
+			'explore.detail.watchOn' => 'Ä°zle',
+			'explore.detail.watchTrailer' => 'FragmanÄ± izle',
+			'explore.detail.openOn' => ({required Object site}) => '${site}\'de aÃ§',
+			'explore.detail.trailerUnavailable' => 'Bu cihazda fragman aÃ§Ä±lamadÄ±',
+			'explore.detail.linkUnavailable' => 'Bu cihazda baÄŸlantÄ± aÃ§Ä±lamadÄ±',
 			'explore.detail.crew' => 'Ekip',
 			'explore.detail.ratings' => 'Puanlar',
-			'explore.detail.schedule' => 'Yayın takvimi',
-			'explore.detail.recommendedByUsers' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: '${n} kullanıcı önerdi', other: '${n} kullanıcı önerdi', ), 
-			'explore.detail.recommendedBy' => ({required Object who}) => '${who} tarafından önerildi',
-			'explore.detail.favoritedBy' => ({required Object who}) => '${who} tarafından favorilendi',
-			'explore.detail.unairedEpisodes' => ({required Object n}) => '${n} henüz yayınlanmadı',
-			'explore.detail.recommendedByPercent' => ({required Object percent}) => 'İzleyicilerin ${percent} tarafından önerildi',
-			'explore.detail.relatedTitles' => 'İlgili yapımlar',
+			'explore.detail.schedule' => 'YayÄ±n takvimi',
+			'explore.detail.recommendedByUsers' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: '${n} kullanÄ±cÄ± Ã¶nerdi', other: '${n} kullanÄ±cÄ± Ã¶nerdi', ), 
+			'explore.detail.recommendedBy' => ({required Object who}) => '${who} tarafÄ±ndan Ã¶nerildi',
+			'explore.detail.favoritedBy' => ({required Object who}) => '${who} tarafÄ±ndan favorilendi',
+			'explore.detail.unairedEpisodes' => ({required Object n}) => '${n} henÃ¼z yayÄ±nlanmadÄ±',
+			'explore.detail.recommendedByPercent' => ({required Object percent}) => 'Ä°zleyicilerin ${percent} tarafÄ±ndan Ã¶nerildi',
+			'explore.detail.relatedTitles' => 'Ä°lgili yapÄ±mlar',
 			'explore.detail.background' => 'Arka plan',
-			'explore.totalResults' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: '${n} sonuç', other: '${n} sonuç', ), 
-			'liveTv.title' => 'Canlı TV',
+			'explore.totalResults' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: '${n} sonuÃ§', other: '${n} sonuÃ§', ), 
+			'liveTv.title' => 'CanlÄ± TV',
 			'liveTv.guide' => 'Rehber',
-			'liveTv.noChannels' => 'Kullanılabilir kanal yok',
-			'liveTv.noDvr' => 'Hiçbir sunucuda DVR yapılandırılmadı',
-			'liveTv.serverUnavailable' => 'Canlı TV sunucusu kullanılabilir değil.',
-			'liveTv.serverNotConnected' => 'Canlı TV sunucusu bağlı değil.',
+			'liveTv.noChannels' => 'KullanÄ±labilir kanal yok',
+			'liveTv.noDvr' => 'HiÃ§bir sunucuda DVR yapÄ±landÄ±rÄ±lmadÄ±',
+			'liveTv.serverUnavailable' => 'CanlÄ± TV sunucusu kullanÄ±labilir deÄŸil.',
+			'liveTv.serverNotConnected' => 'CanlÄ± TV sunucusu baÄŸlÄ± deÄŸil.',
 			'liveTv.noPrograms' => 'Program verisi bulunmuyor',
-			'liveTv.liveStreamFailed' => 'Canlı akış başarısız oldu',
+			'liveTv.liveStreamFailed' => 'CanlÄ± akÄ±ÅŸ baÅŸarÄ±sÄ±z oldu',
 			'liveTv.unknownProgram' => 'Bilinmeyen Program',
 			'liveTv.unknownHub' => 'Bilinmiyor',
 			'liveTv.unknownError' => 'Bilinmeyen hata',
 			'liveTv.channelNumber' => ({required Object number}) => 'Kanal ${number}',
 			'liveTv.unknownChannel' => 'Bilinmeyen kanal',
 			'liveTv.live' => 'CANLI',
-			'liveTv.reloadGuide' => 'Rehberi Yeniden Yükle',
+			'liveTv.reloadGuide' => 'Rehberi Yeniden YÃ¼kle',
 			'liveTv.searchGuide' => 'Rehberde Ara',
 			'liveTv.searchHint' => 'Kanal ve program ara',
-			'liveTv.searchNoResults' => ({required Object query}) => '"${query}" için eşleşme bulunamadı',
+			'liveTv.searchNoResults' => ({required Object query}) => '"${query}" iÃ§in eÅŸleÅŸme bulunamadÄ±',
 			'liveTv.channelsSection' => 'Kanallar',
 			'liveTv.programsSection' => 'Programlar',
-			'liveTv.now' => 'Şimdi',
-			'liveTv.today' => 'Bugün',
-			'liveTv.tomorrow' => 'Yarın',
-			'liveTv.midnight' => 'Gece Yarısı',
+			'liveTv.now' => 'Åžimdi',
+			'liveTv.today' => 'BugÃ¼n',
+			'liveTv.tomorrow' => 'YarÄ±n',
+			'liveTv.midnight' => 'Gece YarÄ±sÄ±',
 			'liveTv.overnight' => 'Gece Boyunca',
 			'liveTv.morning' => 'Sabah',
-			'liveTv.daytime' => 'Gündüz',
-			'liveTv.evening' => 'Akşam',
-			'liveTv.lateNight' => 'Gece Geç Saatler',
-			'liveTv.whatsOn' => 'Şimdi Ne Var?',
-			'liveTv.watchChannel' => 'Kanalı İzle',
+			'liveTv.daytime' => 'GÃ¼ndÃ¼z',
+			'liveTv.evening' => 'AkÅŸam',
+			'liveTv.lateNight' => 'Gece GeÃ§ Saatler',
+			'liveTv.whatsOn' => 'Åžimdi Ne Var?',
+			'liveTv.watchChannel' => 'KanalÄ± Ä°zle',
 			'liveTv.favorites' => 'Favoriler',
-			'liveTv.reorderFavorites' => 'Favorileri Yeniden Sırala',
+			'liveTv.reorderFavorites' => 'Favorileri Yeniden SÄ±rala',
 			'liveTv.noFavoriteChannels' => 'Favori kanal yok',
-			'liveTv.noFavoriteChannelsHint' => 'Tüm kanalları gösterin, ardından favorilerinize eklemek için bir kanalı basılı tutun.',
-			'liveTv.showAllChannels' => 'Tüm kanalları göster',
-			'liveTv.favoritesLoadFailed' => 'Favoriler yüklenemedi. Bağlantınızı kontrol edip tekrar deneyin.',
-			'liveTv.favoritesUpdateFailed' => 'Favoriler güncellenemedi. Bağlantınızı kontrol edip tekrar deneyin.',
-			'liveTv.joinSession' => 'Devam Eden Oturuma Katıl',
-			'liveTv.watchFromStart' => ({required Object minutes}) => 'Baştan izle (${minutes} dk önce)',
-			'liveTv.watchLive' => 'Canlı İzle',
-			'liveTv.goToLive' => 'Canlıya Git',
+			'liveTv.noFavoriteChannelsHint' => 'TÃ¼m kanallarÄ± gÃ¶sterin, ardÄ±ndan favorilerinize eklemek iÃ§in bir kanalÄ± basÄ±lÄ± tutun.',
+			'liveTv.showAllChannels' => 'TÃ¼m kanallarÄ± gÃ¶ster',
+			'liveTv.favoritesLoadFailed' => 'Favoriler yÃ¼klenemedi. BaÄŸlantÄ±nÄ±zÄ± kontrol edip tekrar deneyin.',
+			'liveTv.favoritesUpdateFailed' => 'Favoriler gÃ¼ncellenemedi. BaÄŸlantÄ±nÄ±zÄ± kontrol edip tekrar deneyin.',
+			'liveTv.joinSession' => 'Devam Eden Oturuma KatÄ±l',
+			'liveTv.watchFromStart' => ({required Object minutes}) => 'BaÅŸtan izle (${minutes} dk Ã¶nce)',
+			'liveTv.watchLive' => 'CanlÄ± Ä°zle',
+			'liveTv.goToLive' => 'CanlÄ±ya Git',
 			'liveTv.record' => 'Kaydet',
-			'liveTv.recordEpisode' => 'Bölümü Kaydet',
+			'liveTv.recordEpisode' => 'BÃ¶lÃ¼mÃ¼ Kaydet',
 			'liveTv.recordSeries' => 'Diziyi Kaydet',
-			'liveTv.recordOptions' => 'Kayıt Seçenekleri',
-			'liveTv.saveTo' => 'Şuraya kaydet',
-			'liveTv.recordings' => 'Kayıtlar',
+			'liveTv.recordOptions' => 'KayÄ±t SeÃ§enekleri',
+			'liveTv.saveTo' => 'Åžuraya kaydet',
+			'liveTv.recordings' => 'KayÄ±tlar',
 			'liveTv.scheduledRecordings' => 'Planlananlar',
-			'liveTv.recordingRules' => 'Kayıt Kuralları',
-			'liveTv.noScheduledRecordings' => 'Kaydedilecek planlanmış bir şey yok',
-			'liveTv.manageRecording' => 'Kaydı yönet',
-			'liveTv.cancelRecording' => 'Kaydı iptal et',
-			'liveTv.cancelRecordingTitle' => 'Bu kayıt iptal edilsin mi?',
-			'liveTv.cancelRecordingMessage' => ({required Object title}) => '${title} artık kaydedilmeyecek.',
-			'liveTv.deleteRule' => 'Kuralı sil',
-			'liveTv.deleteRuleTitle' => 'Kayıt kuralı silinsin mi?',
-			'liveTv.deleteRuleMessage' => ({required Object title}) => '${title} dizisinin gelecek bölümleri kaydedilmeyecek.',
-			'liveTv.recordingScheduled' => 'Kayıt planlandı',
-			'liveTv.alreadyScheduled' => 'Bu program zaten planlanmış',
-			'liveTv.dvrAdminRequired' => 'DVR ayarları bir yönetici hesabı gerektirir',
-			'liveTv.recordingFailed' => 'Kayıt planlanamadı',
-			'liveTv.recordingTargetMissing' => 'Kayıt kitaplığı belirlenemedi',
-			'liveTv.recordNotAvailable' => 'Bu program için kayıt kullanılamıyor',
-			'liveTv.recordingCancelled' => 'Kayıt iptal edildi',
-			'liveTv.recordingRuleDeleted' => 'Kayıt kuralı silindi',
-			'liveTv.processRecordingRules' => 'Kuralları yeniden değerlendir',
-			'liveTv.recordingInProgress' => 'Şimdi kaydediliyor',
-			'liveTv.recordingsCount' => ({required Object count}) => '${count} planlandı',
-			'liveTv.editRule' => 'Kuralı düzenle',
-			'liveTv.editRuleAction' => 'Düzenle',
-			'liveTv.recordingRuleUpdated' => 'Kayıt kuralı güncellendi',
+			'liveTv.recordingRules' => 'KayÄ±t KurallarÄ±',
+			'liveTv.noScheduledRecordings' => 'Kaydedilecek planlanmÄ±ÅŸ bir ÅŸey yok',
+			'liveTv.manageRecording' => 'KaydÄ± yÃ¶net',
+			'liveTv.cancelRecording' => 'KaydÄ± iptal et',
+			'liveTv.cancelRecordingTitle' => 'Bu kayÄ±t iptal edilsin mi?',
+			'liveTv.cancelRecordingMessage' => ({required Object title}) => '${title} artÄ±k kaydedilmeyecek.',
+			'liveTv.deleteRule' => 'KuralÄ± sil',
+			'liveTv.deleteRuleTitle' => 'KayÄ±t kuralÄ± silinsin mi?',
+			'liveTv.deleteRuleMessage' => ({required Object title}) => '${title} dizisinin gelecek bÃ¶lÃ¼mleri kaydedilmeyecek.',
+			'liveTv.recordingScheduled' => 'KayÄ±t planlandÄ±',
+			'liveTv.alreadyScheduled' => 'Bu program zaten planlanmÄ±ÅŸ',
+			'liveTv.dvrAdminRequired' => 'DVR ayarlarÄ± bir yÃ¶netici hesabÄ± gerektirir',
+			'liveTv.recordingFailed' => 'KayÄ±t planlanamadÄ±',
+			'liveTv.recordingTargetMissing' => 'KayÄ±t kitaplÄ±ÄŸÄ± belirlenemedi',
+			'liveTv.recordNotAvailable' => 'Bu program iÃ§in kayÄ±t kullanÄ±lamÄ±yor',
+			'liveTv.recordingCancelled' => 'KayÄ±t iptal edildi',
+			'liveTv.recordingRuleDeleted' => 'KayÄ±t kuralÄ± silindi',
+			'liveTv.processRecordingRules' => 'KurallarÄ± yeniden deÄŸerlendir',
+			'liveTv.recordingInProgress' => 'Åžimdi kaydediliyor',
+			'liveTv.recordingsCount' => ({required Object count}) => '${count} planlandÄ±',
+			'liveTv.editRule' => 'KuralÄ± dÃ¼zenle',
+			'liveTv.editRuleAction' => 'DÃ¼zenle',
+			'liveTv.recordingRuleUpdated' => 'KayÄ±t kuralÄ± gÃ¼ncellendi',
 			'liveTv.guideReloadRequested' => 'Rehber yenilemesi istendi',
 			'liveTv.guideReloadFailed' => 'Rehber yenilenemedi',
-			'liveTv.rulesProcessRequested' => 'Kuralın yeniden değerlendirilmesi istendi',
-			'liveTv.rulesProcessFailed' => 'Kayıt kuralları yeniden değerlendirilemedi',
-			'liveTv.recordShow' => 'Programı kaydet',
-			'liveTv.recordSettings.startEarly' => 'Erken başlat (saniye)',
-			'liveTv.recordSettings.endLate' => 'Geç bitir (saniye)',
-			'liveTv.recordSettings.newOnly' => 'Yalnızca yeni bölümler',
+			'liveTv.rulesProcessRequested' => 'KuralÄ±n yeniden deÄŸerlendirilmesi istendi',
+			'liveTv.rulesProcessFailed' => 'KayÄ±t kurallarÄ± yeniden deÄŸerlendirilemedi',
+			'liveTv.recordShow' => 'ProgramÄ± kaydet',
+			'liveTv.recordSettings.startEarly' => 'Erken baÅŸlat (saniye)',
+			'liveTv.recordSettings.endLate' => 'GeÃ§ bitir (saniye)',
+			'liveTv.recordSettings.newOnly' => 'YalnÄ±zca yeni bÃ¶lÃ¼mler',
 			'liveTv.recordSettings.anyChannel' => 'Herhangi bir kanalda kaydet',
 			'liveTv.recordSettings.anyTime' => 'Herhangi bir saatte kaydet',
-			'liveTv.recordSettings.skipInLibrary' => 'Kitaplıkta zaten bulunan bölümleri atla',
-			'liveTv.recordSettings.keepUpTo' => 'Saklanacak bölüm sayısı',
+			'liveTv.recordSettings.skipInLibrary' => 'KitaplÄ±kta zaten bulunan bÃ¶lÃ¼mleri atla',
+			'liveTv.recordSettings.keepUpTo' => 'Saklanacak bÃ¶lÃ¼m sayÄ±sÄ±',
 			_ => null,
 		} ?? switch (path) {
-			'liveTv.recordSettings.keepUpToHint' => '0 tüm bölümleri saklar',
-			'liveTv.startingInMinutes' => ({required Object minutes}) => '${minutes} dk içinde başlıyor',
+			'liveTv.recordSettings.keepUpToHint' => '0 tÃ¼m bÃ¶lÃ¼mleri saklar',
+			'liveTv.startingInMinutes' => ({required Object minutes}) => '${minutes} dk iÃ§inde baÅŸlÄ±yor',
 			'liveTv.dayAtTime' => ({required Object day, required Object time}) => '${day} saat ${time}',
-			'liveTv.invalidPlaybackData' => ({required Object product}) => '${product} geçersiz Canlı TV oynatma verileri döndürdü',
-			'liveTv.failedToStartChannel' => 'Canlı kanal başlatılamadı',
-			'liveTv.failedToBuildStreamUrl' => 'Akış URL\'si oluşturulamadı',
-			'liveTv.playbackStartFailed' => ({required Object reason}) => 'Kanal başlatılamadı: ${reason}',
-			'liveTv.channelSwitchFailed' => ({required Object reason}) => 'Kanal değiştirilemedi: ${reason}',
+			'liveTv.invalidPlaybackData' => ({required Object product}) => '${product} geÃ§ersiz CanlÄ± TV oynatma verileri dÃ¶ndÃ¼rdÃ¼',
+			'liveTv.failedToStartChannel' => 'CanlÄ± kanal baÅŸlatÄ±lamadÄ±',
+			'liveTv.failedToBuildStreamUrl' => 'AkÄ±ÅŸ URL\'si oluÅŸturulamadÄ±',
+			'liveTv.playbackStartFailed' => ({required Object reason}) => 'Kanal baÅŸlatÄ±lamadÄ±: ${reason}',
+			'liveTv.channelSwitchFailed' => ({required Object reason}) => 'Kanal deÄŸiÅŸtirilemedi: ${reason}',
 			'collections.title' => 'Koleksiyonlar',
 			'collections.collection' => 'Koleksiyon',
-			'collections.empty' => 'Koleksiyon boş',
+			'collections.empty' => 'Koleksiyon boÅŸ',
 			'collections.deleteCollection' => 'Koleksiyonu Sil',
-			'collections.deleteConfirm' => ({required Object title}) => '"${title}" silinsin mi? Bu işlem geri alınamaz.',
+			'collections.deleteConfirm' => ({required Object title}) => '"${title}" silinsin mi? Bu iÅŸlem geri alÄ±namaz.',
 			'collections.deleted' => 'Koleksiyon silindi',
 			'collections.deleteFailed' => 'Koleksiyon silinemedi',
 			'collections.deleteFailedWithError' => ({required Object error}) => 'Koleksiyon silinemedi: ${error}',
-			'collections.selectCollection' => 'Koleksiyon Seç',
-			'collections.collectionName' => 'Koleksiyon Adı',
-			'collections.enterCollectionName' => 'Koleksiyon adını girin',
+			'collections.selectCollection' => 'Koleksiyon SeÃ§',
+			'collections.collectionName' => 'Koleksiyon AdÄ±',
+			'collections.enterCollectionName' => 'Koleksiyon adÄ±nÄ± girin',
 			'collections.addedToCollection' => 'Koleksiyona eklendi',
 			'collections.errorAddingToCollection' => 'Koleksiyona eklenemedi',
-			'collections.created' => 'Koleksiyon oluşturuldu',
-			'collections.removeFromCollection' => 'Koleksiyondan kaldır',
-			'collections.removeFromCollectionConfirm' => ({required Object title}) => '"${title}" bu koleksiyondan kaldırılsın mı?',
-			'collections.removedFromCollection' => 'Koleksiyondan kaldırıldı',
-			'collections.removeFromCollectionFailed' => 'Koleksiyondan kaldırılamadı',
-			'collections.removeFromCollectionError' => ({required Object error}) => 'Koleksiyondan kaldırılırken hata: ${error}',
+			'collections.created' => 'Koleksiyon oluÅŸturuldu',
+			'collections.removeFromCollection' => 'Koleksiyondan kaldÄ±r',
+			'collections.removeFromCollectionConfirm' => ({required Object title}) => '"${title}" bu koleksiyondan kaldÄ±rÄ±lsÄ±n mÄ±?',
+			'collections.removedFromCollection' => 'Koleksiyondan kaldÄ±rÄ±ldÄ±',
+			'collections.removeFromCollectionFailed' => 'Koleksiyondan kaldÄ±rÄ±lamadÄ±',
+			'collections.removeFromCollectionError' => ({required Object error}) => 'Koleksiyondan kaldÄ±rÄ±lÄ±rken hata: ${error}',
 			'collections.searchCollections' => 'Koleksiyonlarda ara...',
 			'playlists.title' => 'Oynatma Listeleri',
 			'playlists.playlist' => 'Oynatma Listesi',
-			'playlists.noPlaylists' => 'Oynatma listesi bulunamadı',
-			'playlists.create' => 'Oynatma Listesi Oluştur',
-			'playlists.playlistName' => 'Oynatma Listesi Adı',
-			'playlists.enterPlaylistName' => 'Oynatma listesi adını girin',
+			'playlists.noPlaylists' => 'Oynatma listesi bulunamadÄ±',
+			'playlists.create' => 'Oynatma Listesi OluÅŸtur',
+			'playlists.playlistName' => 'Oynatma Listesi AdÄ±',
+			'playlists.enterPlaylistName' => 'Oynatma listesi adÄ±nÄ± girin',
 			'playlists.delete' => 'Oynatma Listesini Sil',
-			'playlists.removeItem' => 'Oynatma Listesinden Kaldır',
-			'playlists.smartPlaylist' => 'Akıllı Oynatma Listesi',
-			'playlists.itemCount' => ({required Object count}) => '${count} öge',
-			'playlists.oneItem' => '1 öge',
-			'playlists.emptyPlaylist' => 'Bu oynatma listesi boş',
+			'playlists.removeItem' => 'Oynatma Listesinden KaldÄ±r',
+			'playlists.smartPlaylist' => 'AkÄ±llÄ± Oynatma Listesi',
+			'playlists.itemCount' => ({required Object count}) => '${count} Ã¶ge',
+			'playlists.oneItem' => '1 Ã¶ge',
+			'playlists.emptyPlaylist' => 'Bu oynatma listesi boÅŸ',
 			'playlists.deleteConfirm' => 'Oynatma Listesi Silinsin mi?',
-			'playlists.deleteMessage' => ({required Object name}) => '"${name}" listesini silmek istediğinizden emin misiniz?',
-			'playlists.created' => 'Oynatma listesi oluşturuldu',
+			'playlists.deleteMessage' => ({required Object name}) => '"${name}" listesini silmek istediÄŸinizden emin misiniz?',
+			'playlists.created' => 'Oynatma listesi oluÅŸturuldu',
 			'playlists.deleted' => 'Oynatma listesi silindi',
 			'playlists.itemAdded' => 'Oynatma listesine eklendi',
-			'playlists.itemRemoved' => 'Oynatma listesinden kaldırıldı',
-			'playlists.selectPlaylist' => 'Oynatma Listesi Seç',
+			'playlists.itemRemoved' => 'Oynatma listesinden kaldÄ±rÄ±ldÄ±',
+			'playlists.selectPlaylist' => 'Oynatma Listesi SeÃ§',
 			'playlists.searchPlaylists' => 'Oynatma listelerinde ara...',
-			'playlists.errorCreating' => 'Oynatma listesi oluşturulamadı',
+			'playlists.errorCreating' => 'Oynatma listesi oluÅŸturulamadÄ±',
 			'playlists.errorDeleting' => 'Oynatma listesi silinemedi',
-			'playlists.errorLoading' => 'Oynatma listeleri yüklenemedi',
+			'playlists.errorLoading' => 'Oynatma listeleri yÃ¼klenemedi',
 			'playlists.errorAdding' => 'Oynatma listesine eklenemedi',
-			'playlists.errorReordering' => 'Oynatma listesi ögesi yeniden sıralanamadı',
-			'playlists.errorRemoving' => 'Oynatma listesinden kaldırılamadı',
-			'music.goToAlbum' => 'Albüme git',
-			'music.goToArtist' => 'Sanatçıya git',
-			'music.instantMix' => 'Anında Karışım',
+			'playlists.errorReordering' => 'Oynatma listesi Ã¶gesi yeniden sÄ±ralanamadÄ±',
+			'playlists.errorRemoving' => 'Oynatma listesinden kaldÄ±rÄ±lamadÄ±',
+			'music.goToAlbum' => 'AlbÃ¼me git',
+			'music.goToArtist' => 'SanatÃ§Ä±ya git',
+			'music.instantMix' => 'AnÄ±nda KarÄ±ÅŸÄ±m',
 			'music.playNext' => 'Sonrakini oynat',
-			'music.addToQueue' => 'Kuyruğa ekle',
+			'music.addToQueue' => 'KuyruÄŸa ekle',
 			'music.discNumber' => ({required Object n}) => 'Disk ${n}',
-			'music.trackCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: '${n} parça', other: '${n} parça', ), 
-			'music.nowPlaying' => 'Şimdi Oynatılıyor',
-			'music.playingFrom' => ({required Object title}) => '${title} kaynağından oynatılıyor',
+			'music.trackCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: '${n} parÃ§a', other: '${n} parÃ§a', ), 
+			'music.nowPlaying' => 'Åžimdi OynatÄ±lÄ±yor',
+			'music.playingFrom' => ({required Object title}) => '${title} kaynaÄŸÄ±ndan oynatÄ±lÄ±yor',
 			'music.queue' => 'Kuyruk',
-			'music.clearQueue' => 'Kuyruğu temizle',
-			'music.lyrics' => 'Şarkı Sözleri',
-			'music.noLyrics' => 'Şarkı sözü bulunmuyor',
-			'music.sleepTimer' => 'Uyku zamanlayıcısı',
-			'music.sleepTimerEndOfTrack' => 'Parçanın sonu',
+			'music.clearQueue' => 'KuyruÄŸu temizle',
+			'music.lyrics' => 'ÅžarkÄ± SÃ¶zleri',
+			'music.noLyrics' => 'ÅžarkÄ± sÃ¶zÃ¼ bulunmuyor',
+			'music.sleepTimer' => 'Uyku zamanlayÄ±cÄ±sÄ±',
+			'music.sleepTimerEndOfTrack' => 'ParÃ§anÄ±n sonu',
 			'music.sleepTimerMinutes' => ({required Object n}) => '${n} dakika',
-			'music.stopPlayback' => 'Oynatmayı durdur',
-			'music.previousTrack' => 'Önceki parça',
-			'music.nextTrack' => 'Sonraki parça',
+			'music.stopPlayback' => 'OynatmayÄ± durdur',
+			'music.previousTrack' => 'Ã–nceki parÃ§a',
+			'music.nextTrack' => 'Sonraki parÃ§a',
 			'music.repeat' => 'Tekrarla',
-			'music.repeatAll' => 'Tümünü tekrarla',
+			'music.repeatAll' => 'TÃ¼mÃ¼nÃ¼ tekrarla',
 			'music.repeatOne' => 'Tekini tekrarla',
-			'music.instantMixNoServer' => 'Anında miks için kullanılabilir sunucu yok',
-			'music.instantMixFailed' => 'Anında miks yüklenemedi',
-			'music.instantMixEmpty' => 'Anında miks hiç parça getirmedi',
-			'music.noAudioUrl' => ({required Object track}) => '${track} için kullanılabilir ses URL\'si yok',
+			'music.instantMixNoServer' => 'AnÄ±nda miks iÃ§in kullanÄ±labilir sunucu yok',
+			'music.instantMixFailed' => 'AnÄ±nda miks yÃ¼klenemedi',
+			'music.instantMixEmpty' => 'AnÄ±nda miks hiÃ§ parÃ§a getirmedi',
+			'music.noAudioUrl' => ({required Object track}) => '${track} iÃ§in kullanÄ±labilir ses URL\'si yok',
 			'music.discography.singlesAndEps' => 'Single ve EP\'ler',
-			'music.discography.live' => 'Canlı',
+			'music.discography.live' => 'CanlÄ±',
 			'music.discography.compilations' => 'Derlemeler',
-			'watchTogether.title' => 'Birlikte İzle',
-			'watchTogether.description' => 'Arkadaşlarınızla ve ailenizle eş zamanlı içerik izleyin',
-			'watchTogether.createRoom' => 'Oda Oluştur',
-			'watchTogether.creatingRoom' => 'Oda oluşturuluyor...',
-			'watchTogether.joinRoom' => 'Odaya Katıl',
-			'watchTogether.joiningRoom' => 'Odaya katılınıyor...',
-			'watchTogether.connecting' => 'Bağlanılıyor...',
-			'watchTogether.relayPublic' => 'Odalar herkese açık Open Watch Party aktarıcılarını kullanır.',
-			'watchTogether.relayCustom' => ({required Object url}) => 'Odalar ${url} adresindeki aktarıcınızı kullanır.',
+			'watchTogether.title' => 'Birlikte Ä°zle',
+			'watchTogether.description' => 'ArkadaÅŸlarÄ±nÄ±zla ve ailenizle eÅŸ zamanlÄ± iÃ§erik izleyin',
+			'watchTogether.createRoom' => 'Oda OluÅŸtur',
+			'watchTogether.creatingRoom' => 'Oda oluÅŸturuluyor...',
+			'watchTogether.joinRoom' => 'Odaya KatÄ±l',
+			'watchTogether.joiningRoom' => 'Odaya katÄ±lÄ±nÄ±yor...',
+			'watchTogether.connecting' => 'BaÄŸlanÄ±lÄ±yor...',
+			'watchTogether.relayPublic' => 'Odalar herkese aÃ§Ä±k Open Watch Party aktarÄ±cÄ±larÄ±nÄ± kullanÄ±r.',
+			'watchTogether.relayCustom' => ({required Object url}) => 'Odalar ${url} adresindeki aktarÄ±cÄ±nÄ±zÄ± kullanÄ±r.',
 			'watchTogether.recentRooms' => 'Son Odalar',
 			'watchTogether.roomActions' => 'Oda eylemleri',
-			'watchTogether.renameRoom' => 'Odayı Yeniden Adlandır',
-			'watchTogether.removeRoom' => 'Kaldır',
-			'watchTogether.enterRoomCode' => 'Kurucudan aldığınız 6 karakterlik kodu girin.',
+			'watchTogether.renameRoom' => 'OdayÄ± Yeniden AdlandÄ±r',
+			'watchTogether.removeRoom' => 'KaldÄ±r',
+			'watchTogether.enterRoomCode' => 'Kurucudan aldÄ±ÄŸÄ±nÄ±z 6 karakterlik kodu girin.',
 			'watchTogether.roomCode' => 'Oda Kodu',
-			'watchTogether.paste' => 'Yapıştır',
+			'watchTogether.paste' => 'YapÄ±ÅŸtÄ±r',
 			'watchTogether.noCodeInClipboard' => 'Panoda oda kodu yok',
 			'watchTogether.copyCode' => 'Kodu Kopyala',
-			'watchTogether.codeCopied' => 'Oda kodu kopyalandı',
-			'watchTogether.shareInvite' => 'Daveti Paylaş',
-			'watchTogether.inviteCopied' => 'Davet kopyalandı. Bir mesaja yapıştırın.',
-			'watchTogether.inviteMessage' => ({required Object code}) => 'Plezy\'de Birlikte İzle odama katıl: Birlikte İzle\'yi aç, Odaya Katıl seçeneğini seç ve ${code} kodunu gir.',
-			'watchTogether.openSessionControls' => 'Birlikte İzle oturum kontrollerini aç',
-			'watchTogether.reconnecting' => 'Yeniden bağlanılıyor...',
-			'watchTogether.reconnectingDescription' => 'Bağlantı koptu. Odaya otomatik olarak yeniden katılacaksınız.',
-			'watchTogether.connected' => 'Bağlı',
-			'watchTogether.disconnected' => 'Bağlantı kesildi',
+			'watchTogether.codeCopied' => 'Oda kodu kopyalandÄ±',
+			'watchTogether.shareInvite' => 'Daveti PaylaÅŸ',
+			'watchTogether.inviteCopied' => 'Davet kopyalandÄ±. Bir mesaja yapÄ±ÅŸtÄ±rÄ±n.',
+			'watchTogether.inviteMessage' => ({required Object code}) => 'Frenzy\'de Birlikte Ä°zle odama katÄ±l: Birlikte Ä°zle\'yi aÃ§, Odaya KatÄ±l seÃ§eneÄŸini seÃ§ ve ${code} kodunu gir.',
+			'watchTogether.openSessionControls' => 'Birlikte Ä°zle oturum kontrollerini aÃ§',
+			'watchTogether.reconnecting' => 'Yeniden baÄŸlanÄ±lÄ±yor...',
+			'watchTogether.reconnectingDescription' => 'BaÄŸlantÄ± koptu. Odaya otomatik olarak yeniden katÄ±lacaksÄ±nÄ±z.',
+			'watchTogether.connected' => 'BaÄŸlÄ±',
+			'watchTogether.disconnected' => 'BaÄŸlantÄ± kesildi',
 			'watchTogether.youAreHost' => 'Kurucu sizsiniz',
 			'watchTogether.hostedBy' => ({required Object name}) => 'Kurucu: ${name}',
-			'watchTogether.hostControlsPlayback' => 'Oynatmayı kurucu kontrol eder',
-			'watchTogether.anyoneCanControl' => 'Oynatmayı herkes kontrol edebilir',
+			'watchTogether.hostControlsPlayback' => 'OynatmayÄ± kurucu kontrol eder',
+			'watchTogether.anyoneCanControl' => 'OynatmayÄ± herkes kontrol edebilir',
 			'watchTogether.roomLocked' => 'Oda kilitli',
-			'watchTogether.nowPlaying' => 'Şimdi Oynatılıyor',
-			'watchTogether.nothingPlaying' => 'Oynatılan bir şey yok',
-			'watchTogether.nothingPlayingHost' => 'Odayla paylaşmak için herhangi bir kitaplıktan bir şey oynatın.',
-			'watchTogether.nothingPlayingGuest' => 'Kurucu bir şey oynattığında burada açılır.',
-			'watchTogether.notShareable' => 'Bu videonun katalogda eşleşmesi yok; bu nedenle yalnızca aynı sunucuya erişimi olan kişiler oynatabilir.',
-			'watchTogether.searching' => 'Bu video kitaplıklarınızda aranıyor...',
-			'watchTogether.yourCopy' => 'Kopyanız',
-			'watchTogether.sharingYourCopy' => 'Kendi kopyanızı paylaşıyorsunuz',
-			'watchTogether.playingOtherLength' => ({required Object difference}) => 'Kendi kopyanız oynatılıyor, ${difference}',
-			'watchTogether.mismatchTitle' => 'Kopyanızın Süresi Farklı',
-			'watchTogether.mismatchDescription' => ({required Object difference}) => 'En yakın kopyanız odadaki videodan ${difference}. Başka bir kurgu veya sürüm olabilir.',
+			'watchTogether.nowPlaying' => 'Åžimdi OynatÄ±lÄ±yor',
+			'watchTogether.nothingPlaying' => 'OynatÄ±lan bir ÅŸey yok',
+			'watchTogether.nothingPlayingHost' => 'Odayla paylaÅŸmak iÃ§in herhangi bir kitaplÄ±ktan bir ÅŸey oynatÄ±n.',
+			'watchTogether.nothingPlayingGuest' => 'Kurucu bir ÅŸey oynattÄ±ÄŸÄ±nda burada aÃ§Ä±lÄ±r.',
+			'watchTogether.notShareable' => 'Bu videonun katalogda eÅŸleÅŸmesi yok; bu nedenle yalnÄ±zca aynÄ± sunucuya eriÅŸimi olan kiÅŸiler oynatabilir.',
+			'watchTogether.searching' => 'Bu video kitaplÄ±klarÄ±nÄ±zda aranÄ±yor...',
+			'watchTogether.yourCopy' => 'KopyanÄ±z',
+			'watchTogether.sharingYourCopy' => 'Kendi kopyanÄ±zÄ± paylaÅŸÄ±yorsunuz',
+			'watchTogether.playingOtherLength' => ({required Object difference}) => 'Kendi kopyanÄ±z oynatÄ±lÄ±yor, ${difference}',
+			'watchTogether.mismatchTitle' => 'KopyanÄ±zÄ±n SÃ¼resi FarklÄ±',
+			'watchTogether.mismatchDescription' => ({required Object difference}) => 'En yakÄ±n kopyanÄ±z odadaki videodan ${difference}. BaÅŸka bir kurgu veya sÃ¼rÃ¼m olabilir.',
 			'watchTogether.playAnyway' => 'Yine de Oynat',
-			'watchTogether.chooseAnotherCopy' => 'Başka Kopya Seç',
+			'watchTogether.chooseAnotherCopy' => 'BaÅŸka Kopya SeÃ§',
 			'watchTogether.dontPlay' => 'Oynatma',
 			'watchTogether.unavailableTitle' => 'Bu video sizde yok',
-			'watchTogether.unavailableDescription' => 'Plezy bunu kitaplıklarınızda bulamadı. Kendiniz bir kopya seçin veya tekrar arayın.',
-			'watchTogether.chooseCopy' => 'Kopya Seç',
+			'watchTogether.unavailableDescription' => 'Frenzy bunu kitaplÄ±klarÄ±nÄ±zda bulamadÄ±. Kendiniz bir kopya seÃ§in veya tekrar arayÄ±n.',
+			'watchTogether.chooseCopy' => 'Kopya SeÃ§',
 			'watchTogether.searchAgain' => 'Tekrar Ara',
-			'watchTogether.noCandidates' => 'Kitaplıklarınızda kopya bulunamadı.',
-			'watchTogether.choiceFailed' => 'Bu kopya oda için oynatılamadı',
+			'watchTogether.noCandidates' => 'KitaplÄ±klarÄ±nÄ±zda kopya bulunamadÄ±.',
+			'watchTogether.choiceFailed' => 'Bu kopya oda iÃ§in oynatÄ±lamadÄ±',
 			'watchTogether.lengthLonger' => ({required Object duration}) => '${duration} daha uzun',
-			'watchTogether.lengthShorter' => ({required Object duration}) => '${duration} daha kısa',
-			'watchTogether.lengthSame' => 'aynı süre',
-			'watchTogether.lengthUnknown' => 'süre bilinmiyor',
-			'watchTogether.joinCurrentPlayback' => 'Mevcut Oynatmaya Katıl',
-			'watchTogether.joinCurrentPlaybackDescription' => 'Kurucunun şu anda izlediği şeye doğrudan atlayın',
-			'watchTogether.stopMedia' => 'Videoyu Herkes İçin Durdur',
+			'watchTogether.lengthShorter' => ({required Object duration}) => '${duration} daha kÄ±sa',
+			'watchTogether.lengthSame' => 'aynÄ± sÃ¼re',
+			'watchTogether.lengthUnknown' => 'sÃ¼re bilinmiyor',
+			'watchTogether.joinCurrentPlayback' => 'Mevcut Oynatmaya KatÄ±l',
+			'watchTogether.joinCurrentPlaybackDescription' => 'Kurucunun ÅŸu anda izlediÄŸi ÅŸeye doÄŸrudan atlayÄ±n',
+			'watchTogether.stopMedia' => 'Videoyu Herkes Ä°Ã§in Durdur',
 			'watchTogether.syncOffset' => 'Senkronizasyon Ofseti',
-			'watchTogether.syncOffsetDescription' => 'Videonuz odanın önünde veya gerisinde kalıyorsa kaydırın.',
-			'watchTogether.offsetHint' => ({required Object difference}) => 'Kopyanız odadaki videodan ${difference}.',
+			'watchTogether.syncOffsetDescription' => 'Videonuz odanÄ±n Ã¶nÃ¼nde veya gerisinde kalÄ±yorsa kaydÄ±rÄ±n.',
+			'watchTogether.offsetHint' => ({required Object difference}) => 'KopyanÄ±z odadaki videodan ${difference}.',
 			'watchTogether.applyDifference' => ({required Object offset}) => '${offset} Uygula',
 			'watchTogether.offsetMinusSecond' => '-1 sn',
 			'watchTogether.offsetMinusTenth' => '-100 ms',
 			'watchTogether.offsetPlusTenth' => '+100 ms',
 			'watchTogether.offsetPlusSecond' => '+1 sn',
-			'watchTogether.participants' => 'Katılımcılar',
-			'watchTogether.participantCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: '${n} katılımcı', other: '${n} katılımcı', ), 
+			'watchTogether.participants' => 'KatÄ±lÄ±mcÄ±lar',
+			'watchTogether.participantCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('tr'))(n, one: '${n} katÄ±lÄ±mcÄ±', other: '${n} katÄ±lÄ±mcÄ±', ), 
 			'watchTogether.hostBadge' => 'KURUCU',
 			'watchTogether.nameYou' => ({required Object name}) => '${name} (Siz)',
-			'watchTogether.playerIdle' => 'Boşta',
-			'watchTogether.playerLoading' => 'Yükleniyor',
-			'watchTogether.playerReady' => 'Hazır',
-			'watchTogether.playerBuffering' => 'Arabelleğe alınıyor',
-			'watchTogether.matchSearching' => 'Aranıyor',
+			'watchTogether.playerIdle' => 'BoÅŸta',
+			'watchTogether.playerLoading' => 'YÃ¼kleniyor',
+			'watchTogether.playerReady' => 'HazÄ±r',
+			'watchTogether.playerBuffering' => 'ArabelleÄŸe alÄ±nÄ±yor',
+			'watchTogether.matchSearching' => 'AranÄ±yor',
 			'watchTogether.matchMatched' => 'Video mevcut',
-			'watchTogether.matchMismatched' => 'Farklı süre',
+			'watchTogether.matchMismatched' => 'FarklÄ± sÃ¼re',
 			'watchTogether.matchUnavailable' => 'Video yok',
 			'watchTogether.participantOffset' => ({required Object offset}) => 'Ofset ${offset}',
 			'watchTogether.makeHost' => 'Kurucu Yap',
-			'watchTogether.makeHostQuestion' => 'Kuruculuk Aktarılsın mı?',
-			'watchTogether.makeHostConfirm' => ({required Object name}) => '${name} oynatmayı kontrol edecek ve oturumu herkes için yönetecek.',
+			'watchTogether.makeHostQuestion' => 'Kuruculuk AktarÄ±lsÄ±n mÄ±?',
+			'watchTogether.makeHostConfirm' => ({required Object name}) => '${name} oynatmayÄ± kontrol edecek ve oturumu herkes iÃ§in yÃ¶netecek.',
 			'watchTogether.transfer' => 'Aktar',
-			'watchTogether.removeParticipant' => 'Odadan Çıkar',
-			'watchTogether.removeParticipantQuestion' => ({required Object name}) => '${name} çıkarılsın mı?',
-			'watchTogether.removeParticipantConfirm' => ({required Object name}) => '${name} odadan çıkarılacak. Odayı kilitlemediğiniz sürece kodla tekrar katılabilir.',
-			'watchTogether.remove' => 'Çıkar',
-			'watchTogether.roomSettings' => 'Oda Ayarları',
-			'watchTogether.letEveryoneControl' => 'Herkesin Oynatmayı Kontrol Etmesine İzin Ver',
-			'watchTogether.lockRoom' => 'Odayı Kilitle',
-			'watchTogether.lockRoomDescription' => 'Yeni kimse katılamaz',
-			'watchTogether.leaveRoom' => 'Odadan Ayrıl',
-			'watchTogether.leaveRoomQuestion' => 'Odadan Ayrılıyor musunuz?',
-			'watchTogether.leaveRoomConfirm' => 'Oda koduyla tekrar katılabilirsiniz.',
-			'watchTogether.leave' => 'Ayrıl',
-			'watchTogether.endRoom' => 'Odayı Sonlandır',
-			'watchTogether.endRoomQuestion' => 'Oda Sonlandırılsın mı?',
-			'watchTogether.endRoomConfirm' => 'Bu işlem odayı herkes için sonlandırır.',
+			'watchTogether.removeParticipant' => 'Odadan Ã‡Ä±kar',
+			'watchTogether.removeParticipantQuestion' => ({required Object name}) => '${name} Ã§Ä±karÄ±lsÄ±n mÄ±?',
+			'watchTogether.removeParticipantConfirm' => ({required Object name}) => '${name} odadan Ã§Ä±karÄ±lacak. OdayÄ± kilitlemediÄŸiniz sÃ¼rece kodla tekrar katÄ±labilir.',
+			'watchTogether.remove' => 'Ã‡Ä±kar',
+			'watchTogether.roomSettings' => 'Oda AyarlarÄ±',
+			'watchTogether.letEveryoneControl' => 'Herkesin OynatmayÄ± Kontrol Etmesine Ä°zin Ver',
+			'watchTogether.lockRoom' => 'OdayÄ± Kilitle',
+			'watchTogether.lockRoomDescription' => 'Yeni kimse katÄ±lamaz',
+			'watchTogether.leaveRoom' => 'Odadan AyrÄ±l',
+			'watchTogether.leaveRoomQuestion' => 'Odadan AyrÄ±lÄ±yor musunuz?',
+			'watchTogether.leaveRoomConfirm' => 'Oda koduyla tekrar katÄ±labilirsiniz.',
+			'watchTogether.leave' => 'AyrÄ±l',
+			'watchTogether.endRoom' => 'OdayÄ± SonlandÄ±r',
+			'watchTogether.endRoomQuestion' => 'Oda SonlandÄ±rÄ±lsÄ±n mÄ±?',
+			'watchTogether.endRoomConfirm' => 'Bu iÅŸlem odayÄ± herkes iÃ§in sonlandÄ±rÄ±r.',
 			'watchTogether.end' => 'Bitir',
-			'watchTogether.playBlockedTitle' => 'Oynatma başlamadı',
-			'watchTogether.playBlockedDescription' => 'Odayla birlikte izlemeye başlamak için oynat düğmesine basın.',
-			'watchTogether.notices.pressedPlay' => ({required Object name}) => '${name} oynatmayı başlattı',
-			'watchTogether.notices.playbackStarted' => 'Oynatma başladı',
-			'watchTogether.notices.paused' => ({required Object name}) => '${name} duraklattı',
-			'watchTogether.notices.playbackPaused' => 'Oynatma duraklatıldı',
-			'watchTogether.notices.jumpedTo' => ({required Object name, required Object position}) => '${name}, ${position} konumuna atladı',
-			'watchTogether.notices.roomJumpedTo' => ({required Object position}) => '${position} konumuna atlandı',
-			'watchTogether.notices.changedSpeed' => ({required Object name, required Object speed}) => '${name} hızı ${speed} olarak ayarladı',
-			'watchTogether.notices.speedChanged' => ({required Object speed}) => 'Hız ${speed} olarak ayarlandı',
-			'watchTogether.notices.startedMedia' => ({required Object name, required Object title}) => '${name} başlattı: ${title}',
-			'watchTogether.notices.mediaStarted' => ({required Object title}) => 'Şimdi oynatılıyor: ${title}',
+			'watchTogether.playBlockedTitle' => 'Oynatma baÅŸlamadÄ±',
+			'watchTogether.playBlockedDescription' => 'Odayla birlikte izlemeye baÅŸlamak iÃ§in oynat dÃ¼ÄŸmesine basÄ±n.',
+			'watchTogether.notices.pressedPlay' => ({required Object name}) => '${name} oynatmayÄ± baÅŸlattÄ±',
+			'watchTogether.notices.playbackStarted' => 'Oynatma baÅŸladÄ±',
+			'watchTogether.notices.paused' => ({required Object name}) => '${name} duraklattÄ±',
+			'watchTogether.notices.playbackPaused' => 'Oynatma duraklatÄ±ldÄ±',
+			'watchTogether.notices.jumpedTo' => ({required Object name, required Object position}) => '${name}, ${position} konumuna atladÄ±',
+			'watchTogether.notices.roomJumpedTo' => ({required Object position}) => '${position} konumuna atlandÄ±',
+			'watchTogether.notices.changedSpeed' => ({required Object name, required Object speed}) => '${name} hÄ±zÄ± ${speed} olarak ayarladÄ±',
+			'watchTogether.notices.speedChanged' => ({required Object speed}) => 'HÄ±z ${speed} olarak ayarlandÄ±',
+			'watchTogether.notices.startedMedia' => ({required Object name, required Object title}) => '${name} baÅŸlattÄ±: ${title}',
+			'watchTogether.notices.mediaStarted' => ({required Object title}) => 'Åžimdi oynatÄ±lÄ±yor: ${title}',
 			'watchTogether.notices.stoppedMedia' => ({required Object name}) => '${name} videoyu durdurdu',
 			'watchTogether.notices.mediaStopped' => 'Video durdu',
 			'watchTogether.notices.waitingFor' => ({required Object name}) => '${name} bekleniyor...',
-			'watchTogether.notices.waitingForSomeone' => 'Birinin yetişmesi bekleniyor...',
+			'watchTogether.notices.waitingForSomeone' => 'Birinin yetiÅŸmesi bekleniyor...',
 			'watchTogether.notices.finished' => 'Bitti',
-			'watchTogether.notices.hostChangedTo' => ({required Object name}) => '${name} artık kurucu',
-			'watchTogether.notices.youAreNowHost' => 'Artık kurucu sizsiniz',
-			'watchTogether.notices.joined' => ({required Object name}) => '${name} katıldı',
-			'watchTogether.notices.left' => ({required Object name}) => '${name} ayrıldı',
-			'watchTogether.notices.controlRefused' => 'Oynatmayı yalnızca kurucu kontrol edebilir',
-			'watchTogether.notices.searchFailed' => 'Odanın videosu bazı sunucularda aranamadı',
-			'watchTogether.notices.playBlocked' => 'Başlatmak için oynat düğmesine basın',
-			'watchTogether.notices.shareFailed' => 'Bu video odayla paylaşılamadı',
-			'watchTogether.notices.downloadNotShared' => 'İndirmeler, sunucuları çevrimdışıyken odayla paylaşılmaz',
-			'watchTogether.notices.openFailed' => 'Odanın videosu açılamadı',
-			'watchTogether.ended.ended' => 'Kurucu odayı sonlandırdı',
-			'watchTogether.ended.kicked' => 'Odadan çıkarıldınız',
-			'watchTogether.ended.expired' => 'Odanın süresi doldu',
-			'watchTogether.ended.replaced' => 'Bu odaya başka bir cihazda katıldınız',
-			'watchTogether.ended.lost' => 'Odayla bağlantı koptu',
-			'watchTogether.errors.invalidCode' => 'Bu bir oda kodu değil. Kodlar 0, 1, I, L veya O içermeyen 6 harf ve rakamdan oluşur.',
-			'watchTogether.errors.roomNotFound' => 'Bu koda sahip bir oda yok. Sonlandırılmış olabilir.',
+			'watchTogether.notices.hostChangedTo' => ({required Object name}) => '${name} artÄ±k kurucu',
+			'watchTogether.notices.youAreNowHost' => 'ArtÄ±k kurucu sizsiniz',
+			'watchTogether.notices.joined' => ({required Object name}) => '${name} katÄ±ldÄ±',
+			'watchTogether.notices.left' => ({required Object name}) => '${name} ayrÄ±ldÄ±',
+			'watchTogether.notices.controlRefused' => 'OynatmayÄ± yalnÄ±zca kurucu kontrol edebilir',
+			'watchTogether.notices.searchFailed' => 'OdanÄ±n videosu bazÄ± sunucularda aranamadÄ±',
+			'watchTogether.notices.playBlocked' => 'BaÅŸlatmak iÃ§in oynat dÃ¼ÄŸmesine basÄ±n',
+			'watchTogether.notices.shareFailed' => 'Bu video odayla paylaÅŸÄ±lamadÄ±',
+			'watchTogether.notices.downloadNotShared' => 'Ä°ndirmeler, sunucularÄ± Ã§evrimdÄ±ÅŸÄ±yken odayla paylaÅŸÄ±lmaz',
+			'watchTogether.notices.openFailed' => 'OdanÄ±n videosu aÃ§Ä±lamadÄ±',
+			'watchTogether.ended.ended' => 'Kurucu odayÄ± sonlandÄ±rdÄ±',
+			'watchTogether.ended.kicked' => 'Odadan Ã§Ä±karÄ±ldÄ±nÄ±z',
+			'watchTogether.ended.expired' => 'OdanÄ±n sÃ¼resi doldu',
+			'watchTogether.ended.replaced' => 'Bu odaya baÅŸka bir cihazda katÄ±ldÄ±nÄ±z',
+			'watchTogether.ended.lost' => 'Odayla baÄŸlantÄ± koptu',
+			'watchTogether.errors.invalidCode' => 'Bu bir oda kodu deÄŸil. Kodlar 0, 1, I, L veya O iÃ§ermeyen 6 harf ve rakamdan oluÅŸur.',
+			'watchTogether.errors.roomNotFound' => 'Bu koda sahip bir oda yok. SonlandÄ±rÄ±lmÄ±ÅŸ olabilir.',
 			'watchTogether.errors.roomFull' => 'Bu oda dolu.',
-			'watchTogether.errors.roomLocked' => 'Kurucu bu odayı kilitledi.',
-			'watchTogether.errors.relayFull' => 'Birlikte İzle şu anda yoğun. Daha sonra tekrar deneyin.',
-			'watchTogether.errors.unreachable' => 'Birlikte İzle aktarıcısına ulaşılamadı. Bağlantınızı kontrol edin.',
-			'watchTogether.errors.rateLimited' => 'Çok fazla deneme yapıldı. Biraz bekleyip tekrar deneyin.',
-			'watchTogether.errors.clientBlocked' => 'Plezy\'nin bu sürümü aktarıcıyı kullanamıyor. Uygulamayı güncelleyin.',
-			'watchTogether.errors.forbidden' => 'Bunu yalnızca kurucu yapabilir.',
-			'watchTogether.errors.notInRoom' => 'Bir odada değilsiniz.',
-			'watchTogether.errors.alreadyInRoom' => 'Zaten bir odadasınız.',
-			'watchTogether.errors.resumeFailed' => 'Odaya yeniden katılınamadı.',
-			'watchTogether.errors.unsupported' => 'Aktarıcı bunu desteklemiyor.',
-			'watchTogether.errors.generic' => 'Bir şeyler ters gitti. Tekrar deneyin.',
-			'watchTogether.untitledEpisode' => ({required Object number}) => 'Bölüm ${number}',
-			'downloads.title' => 'İndirmeler',
-			'downloads.manage' => 'Yönet',
+			'watchTogether.errors.roomLocked' => 'Kurucu bu odayÄ± kilitledi.',
+			'watchTogether.errors.relayFull' => 'Birlikte Ä°zle ÅŸu anda yoÄŸun. Daha sonra tekrar deneyin.',
+			'watchTogether.errors.unreachable' => 'Birlikte Ä°zle aktarÄ±cÄ±sÄ±na ulaÅŸÄ±lamadÄ±. BaÄŸlantÄ±nÄ±zÄ± kontrol edin.',
+			'watchTogether.errors.rateLimited' => 'Ã‡ok fazla deneme yapÄ±ldÄ±. Biraz bekleyip tekrar deneyin.',
+			'watchTogether.errors.clientBlocked' => 'Frenzy\'nin bu sÃ¼rÃ¼mÃ¼ aktarÄ±cÄ±yÄ± kullanamÄ±yor. UygulamayÄ± gÃ¼ncelleyin.',
+			'watchTogether.errors.forbidden' => 'Bunu yalnÄ±zca kurucu yapabilir.',
+			'watchTogether.errors.notInRoom' => 'Bir odada deÄŸilsiniz.',
+			'watchTogether.errors.alreadyInRoom' => 'Zaten bir odadasÄ±nÄ±z.',
+			'watchTogether.errors.resumeFailed' => 'Odaya yeniden katÄ±lÄ±namadÄ±.',
+			'watchTogether.errors.unsupported' => 'AktarÄ±cÄ± bunu desteklemiyor.',
+			'watchTogether.errors.generic' => 'Bir ÅŸeyler ters gitti. Tekrar deneyin.',
+			'watchTogether.untitledEpisode' => ({required Object number}) => 'BÃ¶lÃ¼m ${number}',
+			'downloads.title' => 'Ä°ndirmeler',
+			'downloads.manage' => 'YÃ¶net',
 			'downloads.tvShows' => 'TV Dizileri',
 			'downloads.movies' => 'Filmler',
-			'downloads.music' => 'Müzik',
-			'downloads.tracksQueued' => ({required Object count}) => 'İndirmek için ${count} parça kuyruğa alındı',
-			'downloads.noDownloads' => 'Henüz indirme yok',
-			'downloads.noDownloadsDescription' => 'İndirilen içerik çevrimdışı izlemek için burada görünecektir',
-			'downloads.downloadNow' => 'İndir',
-			'downloads.deleteDownload' => 'İndirmeyi sil',
-			'downloads.retryDownload' => 'İndirmeyi tekrar dene',
-			'downloads.downloadQueued' => 'İndirme kuyruğa alındı',
-			'downloads.downloadResumed' => 'İndirme devam ettirildi',
-			'downloads.serverErrorBitrate' => 'Sunucu hatası: dosya uzak bit hızı sınırını aşıyor olabilir',
-			'downloads.storageFull' => 'Kullanılabilir depolama alanını korumak için indirmeler durduruldu. Alan boşaltın veya başka bir indirme konumu seçin, ardından tekrar deneyin.',
-			'downloads.storageUnavailable' => 'Kullanılabilir depolama alanı kontrol edilemediği için indirmeler durduruldu. İndirme konumunu kontrol edip tekrar deneyin.',
-			'downloads.episodesQueued' => ({required Object count}) => 'İndirmek için ${count} bölüm kuyruğa alındı',
-			'downloads.downloadDeleted' => 'İndirme silindi',
+			'downloads.music' => 'MÃ¼zik',
+			'downloads.tracksQueued' => ({required Object count}) => 'Ä°ndirmek iÃ§in ${count} parÃ§a kuyruÄŸa alÄ±ndÄ±',
+			'downloads.noDownloads' => 'HenÃ¼z indirme yok',
+			'downloads.noDownloadsDescription' => 'Ä°ndirilen iÃ§erik Ã§evrimdÄ±ÅŸÄ± izlemek iÃ§in burada gÃ¶rÃ¼necektir',
+			'downloads.downloadNow' => 'Ä°ndir',
+			'downloads.deleteDownload' => 'Ä°ndirmeyi sil',
+			'downloads.retryDownload' => 'Ä°ndirmeyi tekrar dene',
+			'downloads.downloadQueued' => 'Ä°ndirme kuyruÄŸa alÄ±ndÄ±',
+			'downloads.downloadResumed' => 'Ä°ndirme devam ettirildi',
+			'downloads.serverErrorBitrate' => 'Sunucu hatasÄ±: dosya uzak bit hÄ±zÄ± sÄ±nÄ±rÄ±nÄ± aÅŸÄ±yor olabilir',
+			'downloads.storageFull' => 'KullanÄ±labilir depolama alanÄ±nÄ± korumak iÃ§in indirmeler durduruldu. Alan boÅŸaltÄ±n veya baÅŸka bir indirme konumu seÃ§in, ardÄ±ndan tekrar deneyin.',
+			'downloads.storageUnavailable' => 'KullanÄ±labilir depolama alanÄ± kontrol edilemediÄŸi iÃ§in indirmeler durduruldu. Ä°ndirme konumunu kontrol edip tekrar deneyin.',
+			'downloads.episodesQueued' => ({required Object count}) => 'Ä°ndirmek iÃ§in ${count} bÃ¶lÃ¼m kuyruÄŸa alÄ±ndÄ±',
+			'downloads.downloadDeleted' => 'Ä°ndirme silindi',
 			'downloads.deleteConfirm' => ({required Object title}) => '"${title}" bu cihazdan silinsin mi?',
-			'downloads.deleteCollectionDownloads' => 'İndirmeleri sil',
-			'downloads.deleteCollectionDownloadsConfirm' => ({required Object title}) => '"${title}" içindeki tüm indirmeler bu cihazdan silinsin mi?',
-			'downloads.collectionDownloadsDeleted' => 'İndirmeler silindi',
-			'downloads.cancelledDownloadTitle' => 'İptal Edilen İndirme',
+			'downloads.deleteCollectionDownloads' => 'Ä°ndirmeleri sil',
+			'downloads.deleteCollectionDownloadsConfirm' => ({required Object title}) => '"${title}" iÃ§indeki tÃ¼m indirmeler bu cihazdan silinsin mi?',
+			'downloads.collectionDownloadsDeleted' => 'Ä°ndirmeler silindi',
+			'downloads.cancelledDownloadTitle' => 'Ä°ptal Edilen Ä°ndirme',
 			'downloads.cancelledDownloadMessage' => 'Bu indirme iptal edildi. Ne yapmak istersiniz?',
-			'downloads.allEpisodesAlreadyDownloaded' => 'Tüm bölümler zaten indirildi',
-			'downloads.resumeDownload' => 'İndirmeyi devam ettir',
-			'downloads.cancelledDownload' => 'İptal edilen indirme',
-			'downloads.syncingFile' => ({required Object file, required Object status}) => '${file} (${status} eşitleniyor)',
-			'downloads.downloadedFileClickToComplete' => ({required Object file}) => 'İndirildi ${file} - Tamamlamak için tıklayın',
-			'downloads.partialDownloadClickToComplete' => 'Kısmen indirildi - Tamamlamak için tıklayın',
+			'downloads.allEpisodesAlreadyDownloaded' => 'TÃ¼m bÃ¶lÃ¼mler zaten indirildi',
+			'downloads.resumeDownload' => 'Ä°ndirmeyi devam ettir',
+			'downloads.cancelledDownload' => 'Ä°ptal edilen indirme',
+			'downloads.syncingFile' => ({required Object file, required Object status}) => '${file} (${status} eÅŸitleniyor)',
+			'downloads.downloadedFileClickToComplete' => ({required Object file}) => 'Ä°ndirildi ${file} - Tamamlamak iÃ§in tÄ±klayÄ±n',
+			'downloads.partialDownloadClickToComplete' => 'KÄ±smen indirildi - Tamamlamak iÃ§in tÄ±klayÄ±n',
 			'downloads.deleting' => 'Siliniyor...',
 			'downloads.deletingWithProgress' => ({required Object title, required Object current, required Object total}) => '${title} siliniyor... (${current} / ${total})',
 			'downloads.queuedTooltip' => 'Kuyrukta',
-			'downloads.queuedFilesTooltip' => ({required Object files}) => 'Kuyruğa alınan dosyalar: ${files}',
-			'downloads.downloadingTooltip' => 'İndiriliyor...',
-			'downloads.downloadingFilesTooltip' => ({required Object files}) => 'İndirilen dosyalar: ${files}',
-			'downloads.noDownloadsTree' => 'İndirme yok',
-			'downloads.pauseAll' => 'Tümünü duraklat',
-			'downloads.resumeAll' => 'Tümünü devam ettir',
-			'downloads.retryAll' => 'Tümünü tekrar dene',
-			'downloads.retryFailed' => 'Başarısız indirmeleri tekrar dene',
-			'downloads.deleteAll' => 'Tümünü sil',
-			'downloads.selectVersion' => 'Sürüm Seç',
-			'downloads.allEpisodes' => 'Tüm bölümler',
-			'downloads.unwatchedOnly' => 'Yalnızca izlenmeyenler',
+			'downloads.queuedFilesTooltip' => ({required Object files}) => 'KuyruÄŸa alÄ±nan dosyalar: ${files}',
+			'downloads.downloadingTooltip' => 'Ä°ndiriliyor...',
+			'downloads.downloadingFilesTooltip' => ({required Object files}) => 'Ä°ndirilen dosyalar: ${files}',
+			'downloads.noDownloadsTree' => 'Ä°ndirme yok',
+			'downloads.pauseAll' => 'TÃ¼mÃ¼nÃ¼ duraklat',
+			'downloads.resumeAll' => 'TÃ¼mÃ¼nÃ¼ devam ettir',
+			'downloads.retryAll' => 'TÃ¼mÃ¼nÃ¼ tekrar dene',
+			'downloads.retryFailed' => 'BaÅŸarÄ±sÄ±z indirmeleri tekrar dene',
+			'downloads.deleteAll' => 'TÃ¼mÃ¼nÃ¼ sil',
+			'downloads.selectVersion' => 'SÃ¼rÃ¼m SeÃ§',
+			'downloads.allEpisodes' => 'TÃ¼m bÃ¶lÃ¼mler',
+			'downloads.unwatchedOnly' => 'YalnÄ±zca izlenmeyenler',
 			'downloads.nextNUnwatched' => ({required Object count}) => 'Sonraki ${count} izlenmeyen',
-			'downloads.customAmount' => 'Özel miktar...',
-			'downloads.includeSpecials' => 'Özel Bölümleri Dahil Et',
-			'downloads.howManyEpisodes' => 'Kaç bölüm?',
-			'downloads.invalidEpisodeCount' => 'Geçerli bir bölüm sayısı girin.',
-			'downloads.keepSynced' => 'Eşitlenmiş tut',
+			'downloads.customAmount' => 'Ã–zel miktar...',
+			'downloads.includeSpecials' => 'Ã–zel BÃ¶lÃ¼mleri Dahil Et',
+			'downloads.howManyEpisodes' => 'KaÃ§ bÃ¶lÃ¼m?',
+			'downloads.invalidEpisodeCount' => 'GeÃ§erli bir bÃ¶lÃ¼m sayÄ±sÄ± girin.',
+			'downloads.keepSynced' => 'EÅŸitlenmiÅŸ tut',
 			'downloads.downloadOnce' => 'Bir kez indir',
-			'downloads.keepNUnwatched' => ({required Object count}) => '${count} izlenmeyen bölümü tut',
-			'downloads.editSyncRule' => 'Eşitleme kuralını düzenle',
-			'downloads.removeSyncRule' => 'Eşitleme kuralını kaldır',
-			'downloads.removeSyncRuleConfirm' => ({required Object title}) => '"${title}" eşitlemesi durdurulsun mu? İndirilen bölümler saklanacaktır.',
-			'downloads.removeListSyncRuleConfirm' => ({required Object title}) => '"${title}" eşitlemesi durdurulsun mu?',
-			'downloads.deleteSyncRuleDownloads' => 'İlişkili indirmeleri de sil',
-			'downloads.deleteSyncRuleDownloadsDescription' => 'Başka bir eşitleme kuralı veya profil tarafından kullanılan indirmeler saklanır.',
-			'downloads.syncRuleCreated' => ({required Object count}) => 'Eşitleme kuralı oluşturuldu — ${count} izlenmeyen bölüm saklanıyor',
-			'downloads.syncRuleUpdated' => 'Eşitleme kuralı güncellendi',
-			'downloads.syncRuleRemoved' => 'Eşitleme kuralı kaldırıldı',
-			'downloads.syncRuleAndDownloadsRemoved' => 'Eşitleme kuralı ve ilişkili indirmeler kaldırıldı',
-			'downloads.syncRuleCleanupBusy' => 'Eşitleme kuralları şu anda güncelleniyor. Birazdan tekrar deneyin.',
-			'downloads.syncRuleCleanupUnavailable' => 'İlişkili indirmeler güvenli biçimde belirlenemedi. Sunucuya yeniden bağlanıp tekrar deneyin veya kuralı indirmeleri silmeden kaldırın.',
-			'downloads.syncedNewEpisodes' => ({required Object title, required Object count}) => '${title} için ${count} yeni bölüm eşitlendi',
-			'downloads.activeSyncRules' => 'Eşitleme kuralları',
-			'downloads.noSyncRules' => 'Eşitleme kuralı yok',
-			'downloads.manageSyncRule' => 'Eşitlemeyi yönet',
-			'downloads.editEpisodeCount' => 'Bölüm sayısı',
-			'downloads.editSyncFilter' => 'Eşitleme filtresi',
-			'downloads.syncAllItems' => 'Tüm ögeler eşitleniyor',
-			'downloads.syncUnwatchedItems' => 'İzlenmeyen ögeler eşitleniyor',
-			'downloads.syncRuleServerContext' => ({required Object server, required Object status}) => 'Sunucu: ${server} • ${status}',
-			'downloads.syncRuleAvailable' => 'Kullanılabilir',
-			'downloads.syncRuleOffline' => 'Çevrimdışı',
-			'downloads.syncRuleSignInRequired' => 'Giriş gerekli',
-			'downloads.syncRuleAccessDenied' => 'Erişim reddedildi',
-			'downloads.syncRuleNotAvailableForProfile' => 'Mevcut profil için kullanılamaz',
+			'downloads.keepNUnwatched' => ({required Object count}) => '${count} izlenmeyen bÃ¶lÃ¼mÃ¼ tut',
+			'downloads.editSyncRule' => 'EÅŸitleme kuralÄ±nÄ± dÃ¼zenle',
+			'downloads.removeSyncRule' => 'EÅŸitleme kuralÄ±nÄ± kaldÄ±r',
+			'downloads.removeSyncRuleConfirm' => ({required Object title}) => '"${title}" eÅŸitlemesi durdurulsun mu? Ä°ndirilen bÃ¶lÃ¼mler saklanacaktÄ±r.',
+			'downloads.removeListSyncRuleConfirm' => ({required Object title}) => '"${title}" eÅŸitlemesi durdurulsun mu?',
+			'downloads.deleteSyncRuleDownloads' => 'Ä°liÅŸkili indirmeleri de sil',
+			'downloads.deleteSyncRuleDownloadsDescription' => 'BaÅŸka bir eÅŸitleme kuralÄ± veya profil tarafÄ±ndan kullanÄ±lan indirmeler saklanÄ±r.',
+			'downloads.syncRuleCreated' => ({required Object count}) => 'EÅŸitleme kuralÄ± oluÅŸturuldu â€” ${count} izlenmeyen bÃ¶lÃ¼m saklanÄ±yor',
+			'downloads.syncRuleUpdated' => 'EÅŸitleme kuralÄ± gÃ¼ncellendi',
+			'downloads.syncRuleRemoved' => 'EÅŸitleme kuralÄ± kaldÄ±rÄ±ldÄ±',
+			'downloads.syncRuleAndDownloadsRemoved' => 'EÅŸitleme kuralÄ± ve iliÅŸkili indirmeler kaldÄ±rÄ±ldÄ±',
+			'downloads.syncRuleCleanupBusy' => 'EÅŸitleme kurallarÄ± ÅŸu anda gÃ¼ncelleniyor. Birazdan tekrar deneyin.',
+			'downloads.syncRuleCleanupUnavailable' => 'Ä°liÅŸkili indirmeler gÃ¼venli biÃ§imde belirlenemedi. Sunucuya yeniden baÄŸlanÄ±p tekrar deneyin veya kuralÄ± indirmeleri silmeden kaldÄ±rÄ±n.',
+			'downloads.syncedNewEpisodes' => ({required Object title, required Object count}) => '${title} iÃ§in ${count} yeni bÃ¶lÃ¼m eÅŸitlendi',
+			'downloads.activeSyncRules' => 'EÅŸitleme kurallarÄ±',
+			'downloads.noSyncRules' => 'EÅŸitleme kuralÄ± yok',
+			'downloads.manageSyncRule' => 'EÅŸitlemeyi yÃ¶net',
+			'downloads.editEpisodeCount' => 'BÃ¶lÃ¼m sayÄ±sÄ±',
+			'downloads.editSyncFilter' => 'EÅŸitleme filtresi',
+			'downloads.syncAllItems' => 'TÃ¼m Ã¶geler eÅŸitleniyor',
+			'downloads.syncUnwatchedItems' => 'Ä°zlenmeyen Ã¶geler eÅŸitleniyor',
+			'downloads.syncRuleServerContext' => ({required Object server, required Object status}) => 'Sunucu: ${server} â€¢ ${status}',
+			'downloads.syncRuleAvailable' => 'KullanÄ±labilir',
+			'downloads.syncRuleOffline' => 'Ã‡evrimdÄ±ÅŸÄ±',
+			'downloads.syncRuleSignInRequired' => 'GiriÅŸ gerekli',
+			'downloads.syncRuleAccessDenied' => 'EriÅŸim reddedildi',
+			'downloads.syncRuleNotAvailableForProfile' => 'Mevcut profil iÃ§in kullanÄ±lamaz',
 			'downloads.syncRuleUnknownServer' => 'Bilinmeyen sunucu',
-			'downloads.syncRuleListCreated' => 'Eşitleme kuralı oluşturuldu',
-			'downloads.backgroundWarning.bannerBlocked' => 'Uygulamadan çıktığınızda indirmeler duracak',
-			'downloads.backgroundWarning.bannerDegraded' => 'Arka plan indirmeleri sınırlı olabilir',
+			'downloads.syncRuleListCreated' => 'EÅŸitleme kuralÄ± oluÅŸturuldu',
+			'downloads.backgroundWarning.bannerBlocked' => 'Uygulamadan Ã§Ä±ktÄ±ÄŸÄ±nÄ±zda indirmeler duracak',
+			'downloads.backgroundWarning.bannerDegraded' => 'Arka plan indirmeleri sÄ±nÄ±rlÄ± olabilir',
 			'downloads.backgroundWarning.bannerAction' => 'Detaylar',
 			'downloads.backgroundWarning.sheetTitle' => 'Arka plan indirmeleri engellendi',
-			'downloads.backgroundWarning.sheetTitleDegraded' => 'Arka plan indirmeleri sınırlı olabilir',
-			'downloads.backgroundWarning.sheetIntro' => 'Android, Plezy\'nin arka planda güvenilir şekilde indirme yapmasını engelliyor.',
-			'downloads.backgroundWarning.sheetIntroDegraded' => 'Cihazınız, Plezy\'nin arka planda ne zaman indirme yapabileceğini sınırlıyor.',
-			'downloads.backgroundWarning.reasonBackgroundRestricted' => 'Plezy\'nin arka plan kullanımı kısıtlanmış. Pil veya arka plan kullanımını "Kısıtlanmamış" olarak ayarlayın.',
-			'downloads.backgroundWarning.reasonStandbyRestricted' => 'Android, Plezy\'yi kısıtlı bekleme durumuna aldı. Pil kullanımını "Kısıtlanmamış" olarak ayarlayın.',
-			'downloads.backgroundWarning.reasonDownloadChannelBlocked' => 'İndirme bildirimleri kapalı; bu nedenle ilerleme ve kontroller kullanılamayabilir.',
-			'downloads.backgroundWarning.reasonNotificationsDisabled' => 'Bildirimler kapalı. Android 13 ve sonraki sürümlerde uzun arka plan indirmeleri için gereklidir.',
-			'downloads.backgroundWarning.reasonDataSaver' => 'Veri Tasarrufu açık; bu, mobil veride arka plan indirmelerini engeller. Wi-Fi üzerinde indirmeler yine de çalışır.',
-			'downloads.backgroundWarning.reasonOemUnknown' => 'Plezy arka plandayken indirmeler tekrar tekrar durdu. Plezy\'nin pil veya arka plan kullanım ayarlarını kontrol edin.',
-			'downloads.backgroundWarning.openSettings' => 'Ayarları aç',
-			'downloads.backgroundWarning.stillNotWorking' => 'Cihaza özel yardım',
-			'downloads.backgroundWarning.stillNotWorkingDescription' => 'Cihazınıza yönelik adımlara bakın veya sorun sürerse Ayarlar › Günlükleri Görüntüle bölümünden bir günlük gönderin.',
-			'downloads.backgroundWarning.dialogTitle' => 'İndirmeler tamamlanmayabilir',
+			'downloads.backgroundWarning.sheetTitleDegraded' => 'Arka plan indirmeleri sÄ±nÄ±rlÄ± olabilir',
+			'downloads.backgroundWarning.sheetIntro' => 'Android, Frenzy\'nin arka planda gÃ¼venilir ÅŸekilde indirme yapmasÄ±nÄ± engelliyor.',
+			'downloads.backgroundWarning.sheetIntroDegraded' => 'CihazÄ±nÄ±z, Frenzy\'nin arka planda ne zaman indirme yapabileceÄŸini sÄ±nÄ±rlÄ±yor.',
+			'downloads.backgroundWarning.reasonBackgroundRestricted' => 'Frenzy\'nin arka plan kullanÄ±mÄ± kÄ±sÄ±tlanmÄ±ÅŸ. Pil veya arka plan kullanÄ±mÄ±nÄ± "KÄ±sÄ±tlanmamÄ±ÅŸ" olarak ayarlayÄ±n.',
+			'downloads.backgroundWarning.reasonStandbyRestricted' => 'Android, Frenzy\'yi kÄ±sÄ±tlÄ± bekleme durumuna aldÄ±. Pil kullanÄ±mÄ±nÄ± "KÄ±sÄ±tlanmamÄ±ÅŸ" olarak ayarlayÄ±n.',
+			'downloads.backgroundWarning.reasonDownloadChannelBlocked' => 'Ä°ndirme bildirimleri kapalÄ±; bu nedenle ilerleme ve kontroller kullanÄ±lamayabilir.',
+			'downloads.backgroundWarning.reasonNotificationsDisabled' => 'Bildirimler kapalÄ±. Android 13 ve sonraki sÃ¼rÃ¼mlerde uzun arka plan indirmeleri iÃ§in gereklidir.',
+			'downloads.backgroundWarning.reasonDataSaver' => 'Veri Tasarrufu aÃ§Ä±k; bu, mobil veride arka plan indirmelerini engeller. Wi-Fi Ã¼zerinde indirmeler yine de Ã§alÄ±ÅŸÄ±r.',
+			'downloads.backgroundWarning.reasonOemUnknown' => 'Frenzy arka plandayken indirmeler tekrar tekrar durdu. Frenzy\'nin pil veya arka plan kullanÄ±m ayarlarÄ±nÄ± kontrol edin.',
+			'downloads.backgroundWarning.openSettings' => 'AyarlarÄ± aÃ§',
+			'downloads.backgroundWarning.stillNotWorking' => 'Cihaza Ã¶zel yardÄ±m',
+			'downloads.backgroundWarning.stillNotWorkingDescription' => 'CihazÄ±nÄ±za yÃ¶nelik adÄ±mlara bakÄ±n veya sorun sÃ¼rerse Ayarlar â€º GÃ¼nlÃ¼kleri GÃ¶rÃ¼ntÃ¼le bÃ¶lÃ¼mÃ¼nden bir gÃ¼nlÃ¼k gÃ¶nderin.',
+			'downloads.backgroundWarning.dialogTitle' => 'Ä°ndirmeler tamamlanmayabilir',
 			'downloads.backgroundWarning.dialogDownloadAnyway' => 'Yine de indir',
-			'downloads.backgroundWarning.dialogFixFirst' => 'Önce bunu düzelt',
+			'downloads.backgroundWarning.dialogFixFirst' => 'Ã–nce bunu dÃ¼zelt',
 			'downloads.backgroundWarning.statusTile' => 'Arka plan indirmeleri',
-			'downloads.backgroundWarning.statusOk' => 'Arka planda çalışmasına izin veriliyor',
-			'downloads.backgroundWarning.statusBlocked' => 'Sistem ayarları tarafından engellendi',
-			'downloads.backgroundWarning.statusDegraded' => 'Sistem ayarları tarafından sınırlandırıldı',
-			'downloads.backgroundWarning.statusUnknown' => 'Henüz kontrol edilmedi',
-			'downloads.backgroundWarning.settingsUnavailable' => 'Bu cihazda sistem ayarları açılamadı',
-			'downloads.backgroundWarning.linkUnavailable' => 'Bu cihazda dontkillmyapp.com açılamadı',
-			'downloads.options' => 'İndirme seçenekleri',
-			'downloads.groupings.library' => 'Kitaplık',
+			'downloads.backgroundWarning.statusOk' => 'Arka planda Ã§alÄ±ÅŸmasÄ±na izin veriliyor',
+			'downloads.backgroundWarning.statusBlocked' => 'Sistem ayarlarÄ± tarafÄ±ndan engellendi',
+			'downloads.backgroundWarning.statusDegraded' => 'Sistem ayarlarÄ± tarafÄ±ndan sÄ±nÄ±rlandÄ±rÄ±ldÄ±',
+			'downloads.backgroundWarning.statusUnknown' => 'HenÃ¼z kontrol edilmedi',
+			'downloads.backgroundWarning.settingsUnavailable' => 'Bu cihazda sistem ayarlarÄ± aÃ§Ä±lamadÄ±',
+			'downloads.backgroundWarning.linkUnavailable' => 'Bu cihazda dontkillmyapp.com aÃ§Ä±lamadÄ±',
+			'downloads.options' => 'Ä°ndirme seÃ§enekleri',
+			'downloads.groupings.library' => 'KitaplÄ±k',
 			'downloads.groupings.collections' => 'Koleksiyonlar',
-			'downloads.unknownLibrary' => 'Bilinmeyen kitaplık',
+			'downloads.unknownLibrary' => 'Bilinmeyen kitaplÄ±k',
 			'downloads.unknownShow' => 'Bilinmeyen Dizi',
 			'downloads.unknownSeason' => 'Bilinmeyen Sezon',
-			'downloads.unknownAlbum' => 'Bilinmeyen Albüm',
-			'downloads.completedOfTotal' => ({required Object completed, required Object total}) => '${completed}/${total} tamamlandı',
-			'downloads.errorFileNotFound' => 'Dosya bulunamadı (404)',
+			'downloads.unknownAlbum' => 'Bilinmeyen AlbÃ¼m',
+			'downloads.completedOfTotal' => ({required Object completed, required Object total}) => '${completed}/${total} tamamlandÄ±',
+			'downloads.errorFileNotFound' => 'Dosya bulunamadÄ± (404)',
 			'downloads.errorDownloadNotAllowed' => 'Sunucu indirmeye izin vermiyor (403)',
-			'downloads.errorDownloadFailed' => 'İndirme başarısız oldu',
-			'downloads.errorDownloadFailedWithReason' => ({required Object reason}) => 'İndirme başarısız oldu: ${reason}',
-			'downloads.errorHttpStatus' => ({required Object status}) => 'İndirme başarısız oldu (HTTP ${status})',
-			'downloads.errorPostProcessing' => ({required Object reason}) => 'Son işleme başarısız oldu: ${reason}',
+			'downloads.errorDownloadFailed' => 'Ä°ndirme baÅŸarÄ±sÄ±z oldu',
+			'downloads.errorDownloadFailedWithReason' => ({required Object reason}) => 'Ä°ndirme baÅŸarÄ±sÄ±z oldu: ${reason}',
+			'downloads.errorHttpStatus' => ({required Object status}) => 'Ä°ndirme baÅŸarÄ±sÄ±z oldu (HTTP ${status})',
+			'downloads.errorPostProcessing' => ({required Object reason}) => 'Son iÅŸleme baÅŸarÄ±sÄ±z oldu: ${reason}',
 			'downloads.reasonFileNotSaved' => 'dosya bu cihaza kaydedilemedi',
-			'downloads.reasonCannotResume' => 'yarım kalan indirme sürdürülemedi',
-			'downloads.reasonDeviceStorageFull' => 'bu cihazda depolama alanı kalmadı',
-			'downloads.notificationDownloading' => 'İndiriliyor...',
-			'downloads.notificationComplete' => 'İndirme tamamlandı',
-			'downloads.notificationPaused' => 'İndirme duraklatıldı',
-			'shaders.title' => 'Gölgelendiriciler',
-			'shaders.noShaderDescription' => 'Video iyileştirmesi yok',
-			'shaders.nvscalerDescription' => 'Daha keskin video için NVIDIA görsel ölçekleme',
-			'shaders.artcnnVariantNeutral' => 'Nötr',
+			'downloads.reasonCannotResume' => 'yarÄ±m kalan indirme sÃ¼rdÃ¼rÃ¼lemedi',
+			'downloads.reasonDeviceStorageFull' => 'bu cihazda depolama alanÄ± kalmadÄ±',
+			'downloads.notificationDownloading' => 'Ä°ndiriliyor...',
+			'downloads.notificationComplete' => 'Ä°ndirme tamamlandÄ±',
+			'downloads.notificationPaused' => 'Ä°ndirme duraklatÄ±ldÄ±',
+			'shaders.title' => 'GÃ¶lgelendiriciler',
+			'shaders.noShaderDescription' => 'Video iyileÅŸtirmesi yok',
+			'shaders.nvscalerDescription' => 'Daha keskin video iÃ§in NVIDIA gÃ¶rsel Ã¶lÃ§ekleme',
+			'shaders.artcnnVariantNeutral' => 'NÃ¶tr',
 			'shaders.artcnnVariantDenoise' => 'Parazit Giderme',
-			'shaders.artcnnVariantDenoiseSharpen' => 'Parazit Giderme + Keskinleştirme',
-			'shaders.qualityFast' => 'Hızlı',
-			'shaders.qualityHQ' => 'Yüksek Kalite',
+			'shaders.artcnnVariantDenoiseSharpen' => 'Parazit Giderme + KeskinleÅŸtirme',
+			'shaders.qualityFast' => 'HÄ±zlÄ±',
+			'shaders.qualityHQ' => 'YÃ¼ksek Kalite',
 			'shaders.mode' => 'Mod',
-			'shaders.importShader' => 'Gölgelendirici İçe Aktar',
-			'shaders.customShaderDescription' => 'Özel GLSL gölgelendirici',
-			'shaders.shaderImported' => 'Gölgelendirici içe aktarıldı',
-			'shaders.shaderImportFailed' => 'Gölgelendirici içe aktarılamadı',
-			'shaders.deleteShader' => 'Gölgelendiriciyi Sil',
+			'shaders.importShader' => 'GÃ¶lgelendirici Ä°Ã§e Aktar',
+			'shaders.customShaderDescription' => 'Ã–zel GLSL gÃ¶lgelendirici',
+			'shaders.shaderImported' => 'GÃ¶lgelendirici iÃ§e aktarÄ±ldÄ±',
+			'shaders.shaderImportFailed' => 'GÃ¶lgelendirici iÃ§e aktarÄ±lamadÄ±',
+			'shaders.deleteShader' => 'GÃ¶lgelendiriciyi Sil',
 			'shaders.deleteShaderConfirm' => ({required Object name}) => '"${name}" silinsin mi?',
-			'companionRemote.title' => 'Yardımcı Kumanda',
-			'companionRemote.connectedTo' => ({required Object name}) => '${name} cihazına bağlandı',
+			'companionRemote.title' => 'YardÄ±mcÄ± Kumanda',
+			'companionRemote.connectedTo' => ({required Object name}) => '${name} cihazÄ±na baÄŸlandÄ±',
 			'companionRemote.unknownDevice' => 'Bilinmeyen Cihaz',
-			'companionRemote.session.startingServer' => 'Uzaktan kumanda sunucusu başlatılıyor...',
+			'companionRemote.session.startingServer' => 'Uzaktan kumanda sunucusu baÅŸlatÄ±lÄ±yor...',
 			'companionRemote.session.hostAddress' => 'Ana Bilgisayar Adresi',
-			'companionRemote.session.connected' => 'Bağlandı',
+			'companionRemote.session.connected' => 'BaÄŸlandÄ±',
 			'companionRemote.session.serverRunning' => 'Uzaktan kumanda sunucusu aktif',
 			'companionRemote.session.serverStopped' => 'Uzaktan kumanda sunucusu durduruldu',
-			'companionRemote.session.serverRunningDescription' => 'Ağınızdaki mobil cihazlar bu uygulamaya bağlanabilir',
-			'companionRemote.session.serverStoppedDescription' => 'Mobil cihazların bağlanmasına izin vermek için sunucuyu başlatın',
-			'companionRemote.session.usePhoneToControl' => 'Bu uygulamayı kontrol etmek için mobil cihazınızı kullanın',
-			'companionRemote.session.startServer' => 'Sunucuyu Başlat',
+			'companionRemote.session.serverRunningDescription' => 'AÄŸÄ±nÄ±zdaki mobil cihazlar bu uygulamaya baÄŸlanabilir',
+			'companionRemote.session.serverStoppedDescription' => 'Mobil cihazlarÄ±n baÄŸlanmasÄ±na izin vermek iÃ§in sunucuyu baÅŸlatÄ±n',
+			'companionRemote.session.usePhoneToControl' => 'Bu uygulamayÄ± kontrol etmek iÃ§in mobil cihazÄ±nÄ±zÄ± kullanÄ±n',
+			'companionRemote.session.startServer' => 'Sunucuyu BaÅŸlat',
 			'companionRemote.session.stopServer' => 'Sunucuyu Durdur',
-			'companionRemote.session.minimize' => 'Küçült',
-			'companionRemote.session.manualAddressHint' => 'Manuel bağlantı adresi:',
-			'companionRemote.pairing.discoveryDescription' => 'Aynı Plex hesabına sahip Plezy cihazları burada görünür',
+			'companionRemote.session.minimize' => 'KÃ¼Ã§Ã¼lt',
+			'companionRemote.session.manualAddressHint' => 'Manuel baÄŸlantÄ± adresi:',
+			'companionRemote.pairing.discoveryDescription' => 'AynÄ± Plex hesabÄ±na sahip Frenzy cihazlarÄ± burada gÃ¶rÃ¼nÃ¼r',
 			'companionRemote.pairing.hostAddressHint' => '192.168.1.100:48632',
-			'companionRemote.pairing.connecting' => 'Bağlanılıyor...',
-			'companionRemote.pairing.searchingForDevices' => 'Cihazlar aranıyor...',
-			'companionRemote.pairing.noDevicesFound' => 'Ağınızda cihaz bulunamadı',
-			'companionRemote.pairing.noDevicesHint' => 'Masaüstünde Plezy\'yi açın ve aynı Wi-Fi ağını kullanın',
-			'companionRemote.pairing.availableDevices' => 'Kullanılabilir Cihazlar',
-			'companionRemote.pairing.manualConnection' => 'Manuel Bağlantı',
-			'companionRemote.pairing.cryptoInitFailed' => 'Güvenli bağlantı başlatılamadı. Önce Plex\'e giriş yapın.',
-			'companionRemote.pairing.validationHostRequired' => 'Lütfen ana bilgisayar adresini girin',
-			'companionRemote.pairing.validationHostFormat' => 'Biçim IP:port şeklinde olmalıdır (ör. 192.168.1.100:48632)',
-			'companionRemote.pairing.connectionTimedOut' => 'Bağlantı zaman aşımına uğradı. Her iki cihazda da aynı ağı kullanın.',
-			'companionRemote.pairing.sessionNotFound' => 'Cihaz bulunamadı. Plezy\'nin ana bilgisayarda çalıştığından emin olun.',
-			'companionRemote.pairing.authFailed' => 'Kimlik doğrulama başarısız oldu. Her iki cihazın da aynı Plex hesabına ihtiyacı var.',
-			'companionRemote.pairing.failedToConnect' => ({required Object error}) => 'Bağlantı başarısız: ${error}',
-			'companionRemote.remote.disconnectConfirm' => 'Uzaktan kumanda oturumundan ayrılmak istiyor musunuz?',
-			'companionRemote.remote.reconnecting' => 'Yeniden bağlanılıyor...',
+			'companionRemote.pairing.connecting' => 'BaÄŸlanÄ±lÄ±yor...',
+			'companionRemote.pairing.searchingForDevices' => 'Cihazlar aranÄ±yor...',
+			'companionRemote.pairing.noDevicesFound' => 'AÄŸÄ±nÄ±zda cihaz bulunamadÄ±',
+			'companionRemote.pairing.noDevicesHint' => 'MasaÃ¼stÃ¼nde Frenzy\'yi aÃ§Ä±n ve aynÄ± Wi-Fi aÄŸÄ±nÄ± kullanÄ±n',
+			'companionRemote.pairing.availableDevices' => 'KullanÄ±labilir Cihazlar',
+			'companionRemote.pairing.manualConnection' => 'Manuel BaÄŸlantÄ±',
+			'companionRemote.pairing.cryptoInitFailed' => 'GÃ¼venli baÄŸlantÄ± baÅŸlatÄ±lamadÄ±. Ã–nce Plex\'e giriÅŸ yapÄ±n.',
+			'companionRemote.pairing.validationHostRequired' => 'LÃ¼tfen ana bilgisayar adresini girin',
+			'companionRemote.pairing.validationHostFormat' => 'BiÃ§im IP:port ÅŸeklinde olmalÄ±dÄ±r (Ã¶r. 192.168.1.100:48632)',
+			'companionRemote.pairing.connectionTimedOut' => 'BaÄŸlantÄ± zaman aÅŸÄ±mÄ±na uÄŸradÄ±. Her iki cihazda da aynÄ± aÄŸÄ± kullanÄ±n.',
+			'companionRemote.pairing.sessionNotFound' => 'Cihaz bulunamadÄ±. Frenzy\'nin ana bilgisayarda Ã§alÄ±ÅŸtÄ±ÄŸÄ±ndan emin olun.',
+			'companionRemote.pairing.authFailed' => 'Kimlik doÄŸrulama baÅŸarÄ±sÄ±z oldu. Her iki cihazÄ±n da aynÄ± Plex hesabÄ±na ihtiyacÄ± var.',
+			'companionRemote.pairing.failedToConnect' => ({required Object error}) => 'BaÄŸlantÄ± baÅŸarÄ±sÄ±z: ${error}',
+			'companionRemote.remote.disconnectConfirm' => 'Uzaktan kumanda oturumundan ayrÄ±lmak istiyor musunuz?',
+			'companionRemote.remote.reconnecting' => 'Yeniden baÄŸlanÄ±lÄ±yor...',
 			'companionRemote.remote.attemptOf' => ({required Object current}) => 'Deneme ${current} / 5',
-			'companionRemote.remote.retryNow' => 'Şimdi Tekrar Dene',
+			'companionRemote.remote.retryNow' => 'Åžimdi Tekrar Dene',
 			'companionRemote.remote.tabRemote' => 'Kumanda',
 			'companionRemote.remote.tabPlay' => 'Oynat',
 			'companionRemote.remote.tabMore' => 'Daha Fazla',
-			'companionRemote.remote.menu' => 'Menü',
+			'companionRemote.remote.menu' => 'MenÃ¼',
 			'companionRemote.remote.tabNavigation' => 'Sekme Gezinmesi',
-			'companionRemote.remote.tabDiscover' => 'Keşfet',
-			'companionRemote.remote.tabLibraries' => 'Kitaplıklar',
+			'companionRemote.remote.tabDiscover' => 'KeÅŸfet',
+			'companionRemote.remote.tabLibraries' => 'KitaplÄ±klar',
 			'companionRemote.remote.tabSearch' => 'Ara',
-			'companionRemote.remote.tabDownloads' => 'İndirmeler',
+			'companionRemote.remote.tabDownloads' => 'Ä°ndirmeler',
 			'companionRemote.remote.tabSettings' => 'Ayarlar',
-			'companionRemote.remote.previous' => 'Önceki',
+			'companionRemote.remote.previous' => 'Ã–nceki',
 			'companionRemote.remote.playPause' => 'Oynat/Duraklat',
 			'companionRemote.remote.next' => 'Sonraki',
 			'companionRemote.remote.seekBack' => 'Geri Sar',
 			'companionRemote.remote.stop' => 'Durdur',
-			'companionRemote.remote.seekForward' => 'İleri Sar',
+			'companionRemote.remote.seekForward' => 'Ä°leri Sar',
 			'companionRemote.remote.volume' => 'Ses',
-			'companionRemote.remote.volumeDown' => 'Kıs',
-			'companionRemote.remote.volumeUp' => 'Aç',
+			'companionRemote.remote.volumeDown' => 'KÄ±s',
+			'companionRemote.remote.volumeUp' => 'AÃ§',
 			'companionRemote.remote.fullscreen' => 'Tam Ekran',
-			'companionRemote.remote.subtitles' => 'Altyazılar',
+			'companionRemote.remote.subtitles' => 'AltyazÄ±lar',
 			'companionRemote.remote.audio' => 'Ses',
-			'companionRemote.remote.searchHint' => 'Masaüstünde ara...',
-			'companionRemote.errors.noNetworkInterface' => 'Ağ arabirimi bulunamadı',
-			'companionRemote.errors.authenticationFailed' => 'Kimlik doğrulama başarısız oldu',
-			'companionRemote.errors.serverStartFailed' => ({required Object error}) => 'Uzaktan kumanda sunucusu başlatılamadı: ${error}',
-			'companionRemote.errors.commandFailed' => ({required Object error}) => 'Uzaktan komut gönderilemedi: ${error}',
-			'companionRemote.errors.joinTimedOut' => 'Oturuma katılma zaman aşımına uğradı',
-			'companionRemote.errors.failedToConnectAnyAddress' => 'Hiçbir adrese bağlanılamadı',
-			'companionRemote.errors.connectionLostAfterAttempts' => ({required Object attempts}) => '${attempts} denemeden sonra bağlantı kesildi',
-			'companionRemote.errors.connectionLost' => 'Bağlantı kesildi',
-			'companionRemote.closedBeforeAuth' => 'Bağlantı, kimlik doğrulamadan önce kapandı',
-			'videoSettings.playbackSpeed' => 'Oynatma Hızı',
+			'companionRemote.remote.searchHint' => 'MasaÃ¼stÃ¼nde ara...',
+			'companionRemote.errors.noNetworkInterface' => 'AÄŸ arabirimi bulunamadÄ±',
+			'companionRemote.errors.authenticationFailed' => 'Kimlik doÄŸrulama baÅŸarÄ±sÄ±z oldu',
+			'companionRemote.errors.serverStartFailed' => ({required Object error}) => 'Uzaktan kumanda sunucusu baÅŸlatÄ±lamadÄ±: ${error}',
+			'companionRemote.errors.commandFailed' => ({required Object error}) => 'Uzaktan komut gÃ¶nderilemedi: ${error}',
+			'companionRemote.errors.joinTimedOut' => 'Oturuma katÄ±lma zaman aÅŸÄ±mÄ±na uÄŸradÄ±',
+			'companionRemote.errors.failedToConnectAnyAddress' => 'HiÃ§bir adrese baÄŸlanÄ±lamadÄ±',
+			'companionRemote.errors.connectionLostAfterAttempts' => ({required Object attempts}) => '${attempts} denemeden sonra baÄŸlantÄ± kesildi',
+			'companionRemote.errors.connectionLost' => 'BaÄŸlantÄ± kesildi',
+			'companionRemote.closedBeforeAuth' => 'BaÄŸlantÄ±, kimlik doÄŸrulamadan Ã¶nce kapandÄ±',
+			'videoSettings.playbackSpeed' => 'Oynatma HÄ±zÄ±',
 			'videoSettings.normalSpeed' => 'Normal',
 			'videoSettings.sleepTimerActive' => ({required Object duration}) => 'Aktif (${duration})',
-			'videoSettings.zoom' => 'Yakınlaştırma',
-			'videoSettings.sleepTimer' => 'Uyku Zamanlayıcısı',
+			'videoSettings.zoom' => 'YakÄ±nlaÅŸtÄ±rma',
+			'videoSettings.sleepTimer' => 'Uyku ZamanlayÄ±cÄ±sÄ±',
 			'videoSettings.audioSync' => 'Ses Senkronizasyonu',
-			'videoSettings.subtitleSync' => 'Altyazı Senkronizasyonu',
+			'videoSettings.subtitleSync' => 'AltyazÄ± Senkronizasyonu',
 			'videoSettings.hdr' => 'HDR',
-			'videoSettings.hdrUnsupported' => 'HDR burada kullanılamıyor — bu masaüstü birleştiricisi veya video çıkışı HDR\'yi taşıyamıyor.',
-			'videoSettings.hdrToneMapping' => 'HDR ton eşleme',
-			'videoSettings.hdrToneMappingCompositor' => 'Birleştirici',
-			'videoSettings.hdrToneMappingCompositorDescription' => 'Kaynağın HDR meta verilerini olduğu gibi iletip eşlemeyi masaüstü birleştiricisine bırakın.',
-			'videoSettings.hdrToneMappingPlayer' => 'Oynatıcı',
-			'videoSettings.hdrToneMappingPlayerDescription' => 'Oynatıcıda ekranın en yüksek parlaklığına göre eşleyin, ardından sonucu birleştiriciye bildirin.',
-			'videoSettings.hdrToneMappingFailed' => 'HDR ton eşleme değiştirilemedi — önceki mod hâlâ etkin.',
-			'videoSettings.audioOutput' => 'Ses Çıkışı',
-			'videoSettings.performanceOverlay' => 'Performans Katmanı',
+			'videoSettings.hdrUnsupported' => 'HDR burada kullanÄ±lamÄ±yor â€” bu masaÃ¼stÃ¼ birleÅŸtiricisi veya video Ã§Ä±kÄ±ÅŸÄ± HDR\'yi taÅŸÄ±yamÄ±yor.',
+			'videoSettings.hdrToneMapping' => 'HDR ton eÅŸleme',
+			'videoSettings.hdrToneMappingCompositor' => 'BirleÅŸtirici',
+			'videoSettings.hdrToneMappingCompositorDescription' => 'KaynaÄŸÄ±n HDR meta verilerini olduÄŸu gibi iletip eÅŸlemeyi masaÃ¼stÃ¼ birleÅŸtiricisine bÄ±rakÄ±n.',
+			'videoSettings.hdrToneMappingPlayer' => 'OynatÄ±cÄ±',
+			'videoSettings.hdrToneMappingPlayerDescription' => 'OynatÄ±cÄ±da ekranÄ±n en yÃ¼ksek parlaklÄ±ÄŸÄ±na gÃ¶re eÅŸleyin, ardÄ±ndan sonucu birleÅŸtiriciye bildirin.',
+			'videoSettings.hdrToneMappingFailed' => 'HDR ton eÅŸleme deÄŸiÅŸtirilemedi â€” Ã¶nceki mod hÃ¢lÃ¢ etkin.',
+			'videoSettings.audioOutput' => 'Ses Ã‡Ä±kÄ±ÅŸÄ±',
+			'videoSettings.performanceOverlay' => 'Performans KatmanÄ±',
 			'videoSettings.audioOutputDolbyAtmos' => 'Dolby Atmos',
 			'videoSettings.audioOutputDolbyAudio' => 'Dolby Audio',
-			'videoSettings.audioOutputSurround' => 'Çevreleyen Ses',
+			'videoSettings.audioOutputSurround' => 'Ã‡evreleyen Ses',
 			'videoSettings.audioOutputSpatial' => 'Uzamsal Ses',
 			'videoSettings.audioOutputStereo' => 'Stereo',
-			'videoSettings.audioNormalization' => 'Ses Yüksekliğini Normalleştir',
-			'videoSettings.audioNormalizationDisablesPassthrough' => 'Sesi PCM\'e çözer; bu açıkken doğrudan geçiş kapalıdır',
+			'videoSettings.audioNormalization' => 'Ses YÃ¼ksekliÄŸini NormalleÅŸtir',
+			'videoSettings.audioNormalizationDisablesPassthrough' => 'Sesi PCM\'e Ã§Ã¶zer; bu aÃ§Ä±kken doÄŸrudan geÃ§iÅŸ kapalÄ±dÄ±r',
 			'performanceOverlay.color' => 'Renk',
 			'performanceOverlay.performance' => 'Performans',
 			'performanceOverlay.buffer' => 'Arabellek',
 			'performanceOverlay.app' => 'Uygulama',
-			'performanceOverlay.decoder' => 'Çözücü',
-			'performanceOverlay.rawDecoder' => 'Ham Çözücü',
-			'performanceOverlay.tunneling' => 'Tünelleme',
-			'performanceOverlay.passthrough' => 'Doğrudan geçiş',
+			'performanceOverlay.decoder' => 'Ã‡Ã¶zÃ¼cÃ¼',
+			'performanceOverlay.rawDecoder' => 'Ham Ã‡Ã¶zÃ¼cÃ¼',
+			'performanceOverlay.tunneling' => 'TÃ¼nelleme',
+			'performanceOverlay.passthrough' => 'DoÄŸrudan geÃ§iÅŸ',
 			'performanceOverlay.aspect' => 'Oran',
-			'performanceOverlay.rotation' => 'Döndürme',
-			'performanceOverlay.dvSource' => 'DV Kaynağı',
+			'performanceOverlay.rotation' => 'DÃ¶ndÃ¼rme',
+			'performanceOverlay.dvSource' => 'DV KaynaÄŸÄ±',
 			'performanceOverlay.dvPath' => 'DV Yolu',
-			'performanceOverlay.dvRouteDecoder' => 'Dolby Vision çözücüsü',
-			'performanceOverlay.dvRouteDecoderP81' => 'Dolby Vision çözücüsü (P7→8.1)',
+			'performanceOverlay.dvRouteDecoder' => 'Dolby Vision Ã§Ã¶zÃ¼cÃ¼sÃ¼',
+			'performanceOverlay.dvRouteDecoderP81' => 'Dolby Vision Ã§Ã¶zÃ¼cÃ¼sÃ¼ (P7â†’8.1)',
 			'performanceOverlay.dvRouteBaseLayer' => 'Temel katman',
-			'performanceOverlay.dvRouteBaseLayerHdr10' => 'HDR10 temel katmanı',
-			'performanceOverlay.dvRouteBaseLayerHlg' => 'HLG temel katmanı',
-			'performanceOverlay.dvRouteBaseLayerSdr' => 'SDR temel katmanı',
-			'performanceOverlay.dvRouteReshaped' => 'RPU ile yeniden şekillendirilmiş (gpu-next)',
-			'performanceOverlay.p7Conversion' => 'P7 Dönüştürme',
-			'performanceOverlay.sampleRate' => 'Örnekleme Hızı',
-			'performanceOverlay.pixelFormat' => 'Piksel Biçimi',
-			'performanceOverlay.hwFormat' => 'HW Biçimi',
+			'performanceOverlay.dvRouteBaseLayerHdr10' => 'HDR10 temel katmanÄ±',
+			'performanceOverlay.dvRouteBaseLayerHlg' => 'HLG temel katmanÄ±',
+			'performanceOverlay.dvRouteBaseLayerSdr' => 'SDR temel katmanÄ±',
+			'performanceOverlay.dvRouteReshaped' => 'RPU ile yeniden ÅŸekillendirilmiÅŸ (gpu-next)',
+			'performanceOverlay.p7Conversion' => 'P7 DÃ¶nÃ¼ÅŸtÃ¼rme',
+			'performanceOverlay.sampleRate' => 'Ã–rnekleme HÄ±zÄ±',
+			'performanceOverlay.pixelFormat' => 'Piksel BiÃ§imi',
+			'performanceOverlay.hwFormat' => 'HW BiÃ§imi',
 			'performanceOverlay.matrix' => 'Matris',
 			'performanceOverlay.primaries' => 'Ana Renkler',
-			'performanceOverlay.transfer' => 'Aktarım',
-			'performanceOverlay.renderFps' => 'İşleme FPS',
+			'performanceOverlay.transfer' => 'AktarÄ±m',
+			'performanceOverlay.renderFps' => 'Ä°ÅŸleme FPS',
 			'performanceOverlay.displayFps' => 'Ekran FPS',
-			'performanceOverlay.avSync' => 'A/V Eşitleme',
-			'performanceOverlay.dropped' => 'Kare Kaybı',
-			'performanceOverlay.dvRpus' => 'DV RPU\'ları',
+			'performanceOverlay.avSync' => 'A/V EÅŸitleme',
+			'performanceOverlay.dropped' => 'Kare KaybÄ±',
+			'performanceOverlay.dvRpus' => 'DV RPU\'larÄ±',
 			'performanceOverlay.dvRpuAverage' => 'DV RPU Ort.',
-			'performanceOverlay.dvSampleAverage' => 'DV Örnek Ort.',
+			'performanceOverlay.dvSampleAverage' => 'DV Ã–rnek Ort.',
 			'performanceOverlay.maxLuma' => 'Maks Luma',
 			'performanceOverlay.minLuma' => 'Min Luma',
 			'performanceOverlay.maxCll' => 'MaxCLL',
 			'performanceOverlay.maxFall' => 'MaxFALL',
-			'performanceOverlay.cacheUsed' => 'Kullanılan Önbellek',
-			'performanceOverlay.cacheLimit' => 'Önbellek Sınırı',
-			'performanceOverlay.speed' => 'Hız',
-			'performanceOverlay.player' => 'Oynatıcı',
+			'performanceOverlay.cacheUsed' => 'KullanÄ±lan Ã–nbellek',
+			'performanceOverlay.cacheLimit' => 'Ã–nbellek SÄ±nÄ±rÄ±',
+			'performanceOverlay.speed' => 'HÄ±z',
+			'performanceOverlay.player' => 'OynatÄ±cÄ±',
 			'performanceOverlay.memory' => 'Bellek',
-			'performanceOverlay.uiFps' => 'Arayüz (UI) FPS',
+			'performanceOverlay.uiFps' => 'ArayÃ¼z (UI) FPS',
 			'performanceOverlay.fps' => 'FPS',
-			'performanceOverlay.decoderAndroidHw' => 'Android Donanım',
-			'performanceOverlay.decoderNvidiaHw' => 'NVIDIA Donanım',
-			'performanceOverlay.decoderQualcommHw' => 'Qualcomm Donanım',
-			'performanceOverlay.decoderMediatekHw' => 'MediaTek Donanım',
-			'performanceOverlay.decoderExynosHw' => 'Exynos Donanım',
-			'performanceOverlay.decoderSoftware' => 'Yazılım',
+			'performanceOverlay.decoderAndroidHw' => 'Android DonanÄ±m',
+			'performanceOverlay.decoderNvidiaHw' => 'NVIDIA DonanÄ±m',
+			'performanceOverlay.decoderQualcommHw' => 'Qualcomm DonanÄ±m',
+			'performanceOverlay.decoderMediatekHw' => 'MediaTek DonanÄ±m',
+			'performanceOverlay.decoderExynosHw' => 'Exynos DonanÄ±m',
+			'performanceOverlay.decoderSoftware' => 'YazÄ±lÄ±m',
 			_ => null,
 		} ?? switch (path) {
-			'performanceOverlay.decoderHardware' => 'Donanım',
+			'performanceOverlay.decoderHardware' => 'DonanÄ±m',
 			'performanceOverlay.tunnelingActive' => 'Etkin',
-			'performanceOverlay.dvRpuFailed' => ({required Object converted, required Object failures}) => '${converted} (${failures} başarısız)',
-			'externalPlayer.title' => 'Harici Oynatıcı',
-			'externalPlayer.useExternalPlayer' => 'Harici Oynatıcı Kullan',
-			'externalPlayer.useExternalPlayerDescription' => 'Videoları başka bir uygulamada açın',
-			'externalPlayer.selectPlayer' => 'Oynatıcı Seç',
-			'externalPlayer.customPlayers' => 'Özel Oynatıcılar',
-			'externalPlayer.systemDefault' => 'Sistem Varsayılanı',
-			'externalPlayer.addCustomPlayer' => 'Özel Oynatıcı Ekle',
-			'externalPlayer.playerName' => 'Oynatıcı Adı',
-			'externalPlayer.playerNameHint' => 'Oynatıcım',
+			'performanceOverlay.dvRpuFailed' => ({required Object converted, required Object failures}) => '${converted} (${failures} baÅŸarÄ±sÄ±z)',
+			'externalPlayer.title' => 'Harici OynatÄ±cÄ±',
+			'externalPlayer.useExternalPlayer' => 'Harici OynatÄ±cÄ± Kullan',
+			'externalPlayer.useExternalPlayerDescription' => 'VideolarÄ± baÅŸka bir uygulamada aÃ§Ä±n',
+			'externalPlayer.selectPlayer' => 'OynatÄ±cÄ± SeÃ§',
+			'externalPlayer.customPlayers' => 'Ã–zel OynatÄ±cÄ±lar',
+			'externalPlayer.systemDefault' => 'Sistem VarsayÄ±lanÄ±',
+			'externalPlayer.addCustomPlayer' => 'Ã–zel OynatÄ±cÄ± Ekle',
+			'externalPlayer.playerName' => 'OynatÄ±cÄ± AdÄ±',
+			'externalPlayer.playerNameHint' => 'OynatÄ±cÄ±m',
 			'externalPlayer.playerCommand' => 'Komut',
-			'externalPlayer.playerPackage' => 'Paket Adı',
-			'externalPlayer.playerUrlScheme' => 'URL Şeması',
-			'externalPlayer.off' => 'Kapalı',
-			'externalPlayer.launchFailed' => 'Harici oynatıcı açılamadı',
-			'externalPlayer.appNotInstalled' => ({required Object name}) => '${name} yüklü değil',
-			'externalPlayer.playInExternalPlayer' => 'Harici Oynatıcıda Oynat',
-			'metadataEdit.editMetadata' => 'Düzenle...',
-			'metadataEdit.screenTitle' => 'Meta Verileri Düzenle',
+			'externalPlayer.playerPackage' => 'Paket AdÄ±',
+			'externalPlayer.playerUrlScheme' => 'URL ÅžemasÄ±',
+			'externalPlayer.off' => 'KapalÄ±',
+			'externalPlayer.launchFailed' => 'Harici oynatÄ±cÄ± aÃ§Ä±lamadÄ±',
+			'externalPlayer.appNotInstalled' => ({required Object name}) => '${name} yÃ¼klÃ¼ deÄŸil',
+			'externalPlayer.playInExternalPlayer' => 'Harici OynatÄ±cÄ±da Oynat',
+			'metadataEdit.editMetadata' => 'DÃ¼zenle...',
+			'metadataEdit.screenTitle' => 'Meta Verileri DÃ¼zenle',
 			'metadataEdit.basicInfo' => 'Temel Bilgiler',
-			'metadataEdit.artwork' => 'Görseller',
-			'metadataEdit.advancedSettings' => 'Gelişmiş Ayarlar',
-			'metadataEdit.title' => 'Başlık',
-			'metadataEdit.sortTitle' => 'Sıralama Başlığı',
-			'metadataEdit.originalTitle' => 'Orijinal Başlık',
-			'metadataEdit.releaseDate' => 'Yayınlanma Tarihi',
-			'metadataEdit.contentRating' => 'İçerik Derecelendirmesi',
-			'metadataEdit.studio' => 'Stüdyo',
+			'metadataEdit.artwork' => 'GÃ¶rseller',
+			'metadataEdit.advancedSettings' => 'GeliÅŸmiÅŸ Ayarlar',
+			'metadataEdit.title' => 'BaÅŸlÄ±k',
+			'metadataEdit.sortTitle' => 'SÄ±ralama BaÅŸlÄ±ÄŸÄ±',
+			'metadataEdit.originalTitle' => 'Orijinal BaÅŸlÄ±k',
+			'metadataEdit.releaseDate' => 'YayÄ±nlanma Tarihi',
+			'metadataEdit.contentRating' => 'Ä°Ã§erik Derecelendirmesi',
+			'metadataEdit.studio' => 'StÃ¼dyo',
 			'metadataEdit.tagline' => 'Slogan',
-			'metadataEdit.summary' => 'Özet',
-			'metadataEdit.poster' => 'Afiş',
+			'metadataEdit.summary' => 'Ã–zet',
+			'metadataEdit.poster' => 'AfiÅŸ',
 			'metadataEdit.background' => 'Arka Plan',
 			'metadataEdit.logo' => 'Logo',
-			'metadataEdit.squareArt' => 'Kare Görsel',
-			'metadataEdit.selectPoster' => 'Afiş Seç',
-			'metadataEdit.selectBackground' => 'Arka Plan Seç',
-			'metadataEdit.selectLogo' => 'Logo Seç',
-			'metadataEdit.selectSquareArt' => 'Kare Görsel Seç',
+			'metadataEdit.squareArt' => 'Kare GÃ¶rsel',
+			'metadataEdit.selectPoster' => 'AfiÅŸ SeÃ§',
+			'metadataEdit.selectBackground' => 'Arka Plan SeÃ§',
+			'metadataEdit.selectLogo' => 'Logo SeÃ§',
+			'metadataEdit.selectSquareArt' => 'Kare GÃ¶rsel SeÃ§',
 			'metadataEdit.fromUrl' => 'URL\'den',
-			'metadataEdit.uploadFile' => 'Dosya Yükle',
-			'metadataEdit.enterImageUrl' => 'Görsel URL\'si girin',
-			'metadataEdit.imageUrl' => 'Görsel URL\'si',
-			'metadataEdit.metadataUpdated' => 'Meta veriler güncellendi',
-			'metadataEdit.metadataUpdateFailed' => 'Meta veriler güncellenemedi',
-			'metadataEdit.artworkUpdated' => 'Görseller güncellendi',
-			'metadataEdit.artworkUpdateFailed' => 'Görseller güncellenemedi',
-			'metadataEdit.noArtworkAvailable' => 'Görsel bulunmuyor',
-			'metadataEdit.artworkOption' => ({required Object index}) => 'Görsel seçeneği ${index}',
-			'metadataEdit.selectedArtworkOption' => ({required Object index}) => 'Görsel seçeneği ${index}, seçildi',
-			'metadataEdit.notSet' => 'Ayarlanmadı',
-			'metadataEdit.libraryDefault' => 'Kitaplık varsayılanı',
-			'metadataEdit.accountDefault' => 'Hesap varsayılanı',
-			'metadataEdit.seriesDefault' => 'Dizi varsayılanı',
-			'metadataEdit.episodeSorting' => 'Bölüm Sıralaması',
-			'metadataEdit.oldestFirst' => 'Önce en eski',
-			'metadataEdit.newestFirst' => 'Önce en yeni',
+			'metadataEdit.uploadFile' => 'Dosya YÃ¼kle',
+			'metadataEdit.enterImageUrl' => 'GÃ¶rsel URL\'si girin',
+			'metadataEdit.imageUrl' => 'GÃ¶rsel URL\'si',
+			'metadataEdit.metadataUpdated' => 'Meta veriler gÃ¼ncellendi',
+			'metadataEdit.metadataUpdateFailed' => 'Meta veriler gÃ¼ncellenemedi',
+			'metadataEdit.artworkUpdated' => 'GÃ¶rseller gÃ¼ncellendi',
+			'metadataEdit.artworkUpdateFailed' => 'GÃ¶rseller gÃ¼ncellenemedi',
+			'metadataEdit.noArtworkAvailable' => 'GÃ¶rsel bulunmuyor',
+			'metadataEdit.artworkOption' => ({required Object index}) => 'GÃ¶rsel seÃ§eneÄŸi ${index}',
+			'metadataEdit.selectedArtworkOption' => ({required Object index}) => 'GÃ¶rsel seÃ§eneÄŸi ${index}, seÃ§ildi',
+			'metadataEdit.notSet' => 'AyarlanmadÄ±',
+			'metadataEdit.libraryDefault' => 'KitaplÄ±k varsayÄ±lanÄ±',
+			'metadataEdit.accountDefault' => 'Hesap varsayÄ±lanÄ±',
+			'metadataEdit.seriesDefault' => 'Dizi varsayÄ±lanÄ±',
+			'metadataEdit.episodeSorting' => 'BÃ¶lÃ¼m SÄ±ralamasÄ±',
+			'metadataEdit.oldestFirst' => 'Ã–nce en eski',
+			'metadataEdit.newestFirst' => 'Ã–nce en yeni',
 			'metadataEdit.keep' => 'Sakla',
-			'metadataEdit.allEpisodes' => 'Tüm bölümler',
-			'metadataEdit.latestEpisodes' => ({required Object count}) => 'En son ${count} bölüm',
-			'metadataEdit.latestEpisode' => 'En son bölüm',
-			'metadataEdit.episodesAddedPastDays' => ({required Object count}) => 'Son ${count} günde eklenen bölümler',
-			'metadataEdit.deleteAfterPlaying' => 'Oynatıldıktan Sonra Bölümleri Sil',
+			'metadataEdit.allEpisodes' => 'TÃ¼m bÃ¶lÃ¼mler',
+			'metadataEdit.latestEpisodes' => ({required Object count}) => 'En son ${count} bÃ¶lÃ¼m',
+			'metadataEdit.latestEpisode' => 'En son bÃ¶lÃ¼m',
+			'metadataEdit.episodesAddedPastDays' => ({required Object count}) => 'Son ${count} gÃ¼nde eklenen bÃ¶lÃ¼mler',
+			'metadataEdit.deleteAfterPlaying' => 'OynatÄ±ldÄ±ktan Sonra BÃ¶lÃ¼mleri Sil',
 			'metadataEdit.never' => 'Asla',
-			'metadataEdit.afterADay' => 'Bir gün sonra',
+			'metadataEdit.afterADay' => 'Bir gÃ¼n sonra',
 			'metadataEdit.afterAWeek' => 'Bir hafta sonra',
 			'metadataEdit.afterAMonth' => 'Bir ay sonra',
 			'metadataEdit.onNextRefresh' => 'Sonraki yenilemede',
 			'metadataEdit.seasons' => 'Sezonlar',
-			'metadataEdit.show' => 'Göster',
+			'metadataEdit.show' => 'GÃ¶ster',
 			'metadataEdit.hide' => 'Gizle',
-			'metadataEdit.episodeOrdering' => 'Bölüm Düzeni',
-			'metadataEdit.tmdbAiring' => 'The Movie Database (Yayınlanma)',
-			'metadataEdit.tvdbAiring' => 'TheTVDB (Yayınlanma)',
+			'metadataEdit.episodeOrdering' => 'BÃ¶lÃ¼m DÃ¼zeni',
+			'metadataEdit.tmdbAiring' => 'The Movie Database (YayÄ±nlanma)',
+			'metadataEdit.tvdbAiring' => 'TheTVDB (YayÄ±nlanma)',
 			'metadataEdit.tvdbAbsolute' => 'TheTVDB (Mutlak)',
 			'metadataEdit.metadataLanguage' => 'Meta Veri Dili',
-			'metadataEdit.useOriginalTitle' => 'Orijinal Başlığı Kullan',
+			'metadataEdit.useOriginalTitle' => 'Orijinal BaÅŸlÄ±ÄŸÄ± Kullan',
 			'metadataEdit.preferredAudioLanguage' => 'Tercih Edilen Ses Dili',
-			'metadataEdit.preferredSubtitleLanguage' => 'Tercih Edilen Altyazı Dili',
-			'metadataEdit.subtitleMode' => 'Otomatik Altyazı Seçim Modu',
-			'metadataEdit.manuallySelected' => 'Manuel seçilen',
-			'metadataEdit.shownWithForeignAudio' => 'Yabancı sesle gösterilen',
+			'metadataEdit.preferredSubtitleLanguage' => 'Tercih Edilen AltyazÄ± Dili',
+			'metadataEdit.subtitleMode' => 'Otomatik AltyazÄ± SeÃ§im Modu',
+			'metadataEdit.manuallySelected' => 'Manuel seÃ§ilen',
+			'metadataEdit.shownWithForeignAudio' => 'YabancÄ± sesle gÃ¶sterilen',
 			'metadataEdit.alwaysEnabled' => 'Her zaman etkin',
 			'metadataEdit.tags' => 'Etiketler',
 			'metadataEdit.addTag' => 'Etiket ekle',
-			'metadataEdit.genre' => 'Tür',
-			'metadataEdit.director' => 'Yönetmen',
+			'metadataEdit.genre' => 'TÃ¼r',
+			'metadataEdit.director' => 'YÃ¶netmen',
 			'metadataEdit.writer' => 'Yazar',
-			'metadataEdit.producer' => 'Yapımcı',
-			'metadataEdit.country' => 'Ülke',
+			'metadataEdit.producer' => 'YapÄ±mcÄ±',
+			'metadataEdit.country' => 'Ãœlke',
 			'metadataEdit.collection' => 'Koleksiyon',
 			'metadataEdit.label' => 'Etiket',
-			'metadataEdit.quickTag' => 'Hızlı etiket...',
-			'matchScreen.match' => 'Eşleştir...',
-			'matchScreen.fixMatch' => 'Eşleşmeyi Düzelt...',
-			'matchScreen.unmatch' => 'Eşleşmeyi Kaldır',
-			'matchScreen.unmatchConfirm' => 'Bu eşleşme temizlensin mi? Plex, tekrar eşleştirilene kadar bunu eşleşmemiş sayacaktır.',
-			'matchScreen.unmatchSuccess' => 'Öge eşleşmesi kaldırıldı',
-			'matchScreen.unmatchFailed' => 'Eşleşme kaldırılamadı',
-			'matchScreen.matchApplied' => 'Eşleşme uygulandı',
-			'matchScreen.matchFailed' => 'Eşleşme uygulanamadı',
-			'matchScreen.titleHint' => 'Başlık',
-			'matchScreen.yearHint' => 'Yıl',
+			'metadataEdit.quickTag' => 'HÄ±zlÄ± etiket...',
+			'matchScreen.match' => 'EÅŸleÅŸtir...',
+			'matchScreen.fixMatch' => 'EÅŸleÅŸmeyi DÃ¼zelt...',
+			'matchScreen.unmatch' => 'EÅŸleÅŸmeyi KaldÄ±r',
+			'matchScreen.unmatchConfirm' => 'Bu eÅŸleÅŸme temizlensin mi? Plex, tekrar eÅŸleÅŸtirilene kadar bunu eÅŸleÅŸmemiÅŸ sayacaktÄ±r.',
+			'matchScreen.unmatchSuccess' => 'Ã–ge eÅŸleÅŸmesi kaldÄ±rÄ±ldÄ±',
+			'matchScreen.unmatchFailed' => 'EÅŸleÅŸme kaldÄ±rÄ±lamadÄ±',
+			'matchScreen.matchApplied' => 'EÅŸleÅŸme uygulandÄ±',
+			'matchScreen.matchFailed' => 'EÅŸleÅŸme uygulanamadÄ±',
+			'matchScreen.titleHint' => 'BaÅŸlÄ±k',
+			'matchScreen.yearHint' => 'YÄ±l',
 			'matchScreen.search' => 'Ara',
-			'matchScreen.noMatchesFound' => 'Eşleşme bulunamadı',
-			'serverTasks.title' => 'Sunucu Görevleri',
-			'serverTasks.failedToLoad' => 'Görevler yüklenemedi',
-			'serverTasks.noTasks' => 'Çalışan görev yok',
+			'matchScreen.noMatchesFound' => 'EÅŸleÅŸme bulunamadÄ±',
+			'serverTasks.title' => 'Sunucu GÃ¶revleri',
+			'serverTasks.failedToLoad' => 'GÃ¶revler yÃ¼klenemedi',
+			'serverTasks.noTasks' => 'Ã‡alÄ±ÅŸan gÃ¶rev yok',
 			'trakt.title' => 'Trakt',
-			'trakt.connected' => 'Bağlandı',
-			'trakt.connectedAs' => ({required Object username}) => '@${username} olarak bağlandı',
-			'trakt.disconnectConfirm' => 'Trakt hesabının bağlantısı kesilsin mi?',
-			'trakt.disconnectConfirmBody' => 'Plezy, Trakt\'a olay göndermeyi durduracak. İstediğiniz zaman yeniden bağlanabilirsiniz.',
-			'trakt.scrobble' => 'Gerçek zamanlı scrobble',
-			'trakt.scrobbleDescription' => 'Oynatma sırasında Trakt\'a oynatma, duraklatma ve durdurma olayları gönderin.',
-			'trakt.watchedSync' => 'İzleme durumunu eşitle',
-			'trakt.watchedSyncDescription' => 'Plezy\'de ögeleri izlendi olarak işaretlediğinizde, Trakt üzerinde de izlendi olarak işaretlenir.',
+			'trakt.connected' => 'BaÄŸlandÄ±',
+			'trakt.connectedAs' => ({required Object username}) => '@${username} olarak baÄŸlandÄ±',
+			'trakt.disconnectConfirm' => 'Trakt hesabÄ±nÄ±n baÄŸlantÄ±sÄ± kesilsin mi?',
+			'trakt.disconnectConfirmBody' => 'Frenzy, Trakt\'a olay gÃ¶ndermeyi durduracak. Ä°stediÄŸiniz zaman yeniden baÄŸlanabilirsiniz.',
+			'trakt.scrobble' => 'GerÃ§ek zamanlÄ± scrobble',
+			'trakt.scrobbleDescription' => 'Oynatma sÄ±rasÄ±nda Trakt\'a oynatma, duraklatma ve durdurma olaylarÄ± gÃ¶nderin.',
+			'trakt.watchedSync' => 'Ä°zleme durumunu eÅŸitle',
+			'trakt.watchedSyncDescription' => 'Frenzy\'de Ã¶geleri izlendi olarak iÅŸaretlediÄŸinizde, Trakt Ã¼zerinde de izlendi olarak iÅŸaretlenir.',
 			'seerr.title' => 'Seerr',
-			'seerr.connectTitle' => 'Seerr Bağla',
+			'seerr.connectTitle' => 'Seerr BaÄŸla',
 			'seerr.serverUrl' => 'Sunucu URL\'si',
-			'seerr.serverUrlHelper' => 'Seerr örneğinizin adresi',
+			'seerr.serverUrlHelper' => 'Seerr Ã¶rneÄŸinizin adresi',
 			'seerr.checkServer' => 'Devam Et',
-			'seerr.signInWithJellyfin' => 'Jellyfin ile Giriş Yap',
-			'seerr.signInWithEmby' => 'Emby ile Giriş Yap',
+			'seerr.signInWithJellyfin' => 'Jellyfin ile GiriÅŸ Yap',
+			'seerr.signInWithEmby' => 'Emby ile GiriÅŸ Yap',
 			'seerr.signInWithLocal' => 'Yerel hesap kullan',
 			'seerr.email' => 'E-posta',
-			'seerr.noSignInMethods' => 'Bu Seerr örneği Plezy\'nin desteklediği bir giriş yöntemi sunmuyor.',
-			'seerr.instance' => 'Örnek (Instance)',
-			'seerr.disconnectConfirm' => 'Seerr bağlantısı kesilsin mi?',
-			'seerr.disconnectConfirmBody' => 'Plezy bu Seerr örneğini unutacak. İstediğiniz zaman yeniden bağlanabilirsiniz.',
-			'seerr.request' => 'İstek Gönder',
-			'seerr.request4k' => '4K İstek Gönder',
+			'seerr.noSignInMethods' => 'Bu Seerr Ã¶rneÄŸi Frenzy\'nin desteklediÄŸi bir giriÅŸ yÃ¶ntemi sunmuyor.',
+			'seerr.instance' => 'Ã–rnek (Instance)',
+			'seerr.disconnectConfirm' => 'Seerr baÄŸlantÄ±sÄ± kesilsin mi?',
+			'seerr.disconnectConfirmBody' => 'Frenzy bu Seerr Ã¶rneÄŸini unutacak. Ä°stediÄŸiniz zaman yeniden baÄŸlanabilirsiniz.',
+			'seerr.request' => 'Ä°stek GÃ¶nder',
+			'seerr.request4k' => '4K Ä°stek GÃ¶nder',
 			'seerr.seasons' => 'Sezonlar',
-			'seerr.allSeasons' => 'Tüm sezonlar',
-			'seerr.advancedOptions' => 'Gelişmiş',
+			'seerr.allSeasons' => 'TÃ¼m sezonlar',
+			'seerr.advancedOptions' => 'GeliÅŸmiÅŸ',
 			'seerr.destinationServer' => 'Hedef sunucu',
 			'seerr.qualityProfile' => 'Kalite profili',
-			'seerr.rootFolder' => 'Kök klasör',
+			'seerr.rootFolder' => 'KÃ¶k klasÃ¶r',
 			'seerr.languageProfile' => 'Dil profili',
 			'seerr.tags' => 'Etiketler',
 			'seerr.noTags' => 'Etiket yok',
-			'seerr.defaultOption' => ({required Object name}) => '${name} (Varsayılan)',
+			'seerr.defaultOption' => ({required Object name}) => '${name} (VarsayÄ±lan)',
 			'seerr.animeNote' => 'Bu dizi bir anime.',
-			'seerr.requestSubmitted' => 'İstek gönderildi',
-			'seerr.requestFailed' => ({required Object error}) => 'İstek başarısız oldu: ${error}',
-			'seerr.requestsLoadFailed' => 'İstek seçenekleri yüklenemedi',
-			'seerr.nothingToRequest' => 'Her şey zaten mevcut veya istendi.',
+			'seerr.requestSubmitted' => 'Ä°stek gÃ¶nderildi',
+			'seerr.requestFailed' => ({required Object error}) => 'Ä°stek baÅŸarÄ±sÄ±z oldu: ${error}',
+			'seerr.requestsLoadFailed' => 'Ä°stek seÃ§enekleri yÃ¼klenemedi',
+			'seerr.nothingToRequest' => 'Her ÅŸey zaten mevcut veya istendi.',
 			'seerr.statusAvailable' => 'Mevcut',
-			'seerr.statusPartiallyAvailable' => 'Kısmen mevcut',
-			'seerr.statusRequested' => 'İstendi',
-			'seerr.statusProcessing' => 'İşleniyor',
+			'seerr.statusPartiallyAvailable' => 'KÄ±smen mevcut',
+			'seerr.statusRequested' => 'Ä°stendi',
+			'seerr.statusProcessing' => 'Ä°ÅŸleniyor',
 			'seerr.statusBlocklisted' => 'Engelleme listesinde',
-			'seerr.couldNotReach' => ({required Object url, required Object error}) => '${url} adresine ulaşılamadı: ${error}',
-			'seerr.noInstanceAtUrl' => ({required Object url, required Object status}) => '${url} adresinde Seerr örneği bulunamadı (HTTP ${status})',
-			'seerr.behindAuthProxy' => 'Seerr yerine kimlik doğrulayan bir ters proxy (SSO veya HTTP kimlik doğrulaması) yanıt verdi. Plezy bunun üzerinden giriş yapamaz: bu uygulama için Seerr\'in /api/v1 yolunun proxy\'yi atlamasına izin verin veya Seerr\'e doğrudan ulaşan bir adres kullanın.',
+			'seerr.couldNotReach' => ({required Object url, required Object error}) => '${url} adresine ulaÅŸÄ±lamadÄ±: ${error}',
+			'seerr.noInstanceAtUrl' => ({required Object url, required Object status}) => '${url} adresinde Seerr Ã¶rneÄŸi bulunamadÄ± (HTTP ${status})',
+			'seerr.behindAuthProxy' => 'Seerr yerine kimlik doÄŸrulayan bir ters proxy (SSO veya HTTP kimlik doÄŸrulamasÄ±) yanÄ±t verdi. Frenzy bunun Ã¼zerinden giriÅŸ yapamaz: bu uygulama iÃ§in Seerr\'in /api/v1 yolunun proxy\'yi atlamasÄ±na izin verin veya Seerr\'e doÄŸrudan ulaÅŸan bir adres kullanÄ±n.',
 			'seerr.invalidUrl' => 'https://seerr.example.com gibi bir sunucu adresi girin',
-			'seerr.quickConnectUnsupported' => 'Bu Seerr örneği Quick Connect\'i desteklemiyor. Seerr 3.4 veya daha yenisini gerektiriyor.',
-			'seerr.notInitialized' => 'Bu Seerr örneği ilk çalıştırma kurulumunu tamamlamadı',
-			'seerr.noPlexTokenForReauth' => 'Yeniden giriş yapmak için kullanılabilir Plex belirteci yok',
-			'seerr.noStoredCredentials' => 'Yeniden giriş yapmak için kullanılabilir kayıtlı kimlik bilgisi yok',
-			'seerr.signInRejected' => 'Giriş reddedildi',
-			'seerr.noSessionCookie' => 'Seerr bir oturum çerezi oluşturmadı',
-			'seerr.freshCookieRejected' => 'Seerr yeni oturum çerezini reddetti',
-			'seerr.noUserInformation' => 'Seerr kullanıcı bilgilerini döndürmedi',
-			'seerr.sessionRejectedAfterReauth' => 'Yeniden giriş yapıldıktan sonra oturum reddedildi',
-			'seerr.permissionDenied' => 'Seerr bu eylemi reddetti: hesabınız artık gerekli izne sahip değil',
-			'seerr.permissionRevoked' => 'Bunu isteme izniniz artık yok',
+			'seerr.quickConnectUnsupported' => 'Bu Seerr Ã¶rneÄŸi Quick Connect\'i desteklemiyor. Seerr 3.4 veya daha yenisini gerektiriyor.',
+			'seerr.notInitialized' => 'Bu Seerr Ã¶rneÄŸi ilk Ã§alÄ±ÅŸtÄ±rma kurulumunu tamamlamadÄ±',
+			'seerr.noPlexTokenForReauth' => 'Yeniden giriÅŸ yapmak iÃ§in kullanÄ±labilir Plex belirteci yok',
+			'seerr.noStoredCredentials' => 'Yeniden giriÅŸ yapmak iÃ§in kullanÄ±labilir kayÄ±tlÄ± kimlik bilgisi yok',
+			'seerr.signInRejected' => 'GiriÅŸ reddedildi',
+			'seerr.noSessionCookie' => 'Seerr bir oturum Ã§erezi oluÅŸturmadÄ±',
+			'seerr.freshCookieRejected' => 'Seerr yeni oturum Ã§erezini reddetti',
+			'seerr.noUserInformation' => 'Seerr kullanÄ±cÄ± bilgilerini dÃ¶ndÃ¼rmedi',
+			'seerr.sessionRejectedAfterReauth' => 'Yeniden giriÅŸ yapÄ±ldÄ±ktan sonra oturum reddedildi',
+			'seerr.permissionDenied' => 'Seerr bu eylemi reddetti: hesabÄ±nÄ±z artÄ±k gerekli izne sahip deÄŸil',
+			'seerr.permissionRevoked' => 'Bunu isteme izniniz artÄ±k yok',
 			'services.title' => 'Servisler',
-			'services.hubSubtitle' => 'İzleme ilerlemesini eşitleyin ve yeni başlıklar isteyin.',
+			'services.hubSubtitle' => 'Ä°zleme ilerlemesini eÅŸitleyin ve yeni baÅŸlÄ±klar isteyin.',
 			'services.integrations' => 'Entegrasyonlar',
-			'services.notConnected' => 'Bağlı değil',
-			'services.connectedAs' => ({required Object username}) => '@${username} olarak bağlandı',
-			'services.scrobble' => 'İlerlemeyi otomatik takip et',
-			'services.scrobbleDescription' => 'Bir bölümü veya filmi bitirdiğinizde listenizi güncelleyin.',
-			'services.disconnectConfirm' => ({required Object service}) => '${service} bağlantısı kesilsin mi?',
-			'services.disconnectConfirmBody' => ({required Object service}) => 'Plezy, ${service} güncellemeyi durduracak. İstediğiniz zaman yeniden bağlanabilirsiniz.',
-			'services.connectFailed' => ({required Object service}) => '${service} ile bağlantı kurulamadı. Tekrar deneyin.',
+			'services.notConnected' => 'BaÄŸlÄ± deÄŸil',
+			'services.connectedAs' => ({required Object username}) => '@${username} olarak baÄŸlandÄ±',
+			'services.scrobble' => 'Ä°lerlemeyi otomatik takip et',
+			'services.scrobbleDescription' => 'Bir bÃ¶lÃ¼mÃ¼ veya filmi bitirdiÄŸinizde listenizi gÃ¼ncelleyin.',
+			'services.disconnectConfirm' => ({required Object service}) => '${service} baÄŸlantÄ±sÄ± kesilsin mi?',
+			'services.disconnectConfirmBody' => ({required Object service}) => 'Frenzy, ${service} gÃ¼ncellemeyi durduracak. Ä°stediÄŸiniz zaman yeniden baÄŸlanabilirsiniz.',
+			'services.connectFailed' => ({required Object service}) => '${service} ile baÄŸlantÄ± kurulamadÄ±. Tekrar deneyin.',
 			'services.names.mal' => 'MyAnimeList',
 			'services.names.anilist' => 'AniList',
 			'services.names.simkl' => 'Simkl',
 			'services.names.seerr' => 'Seerr',
 			'services.names.mdblist' => 'MDBList',
-			'services.simklReconnect.title' => 'Simkl\'i Yeniden Bağla',
-			'services.simklReconnect.subtitle' => 'Simkl, bu bağlantının kullandığı giriş yöntemini kullanımdan kaldırıyor. Yeniden bağlandığınızda Plezy\'yi onaylamanız için simkl.com açılır — Plezy şifrenizi asla görmez. İzleme geçmişiniz Simkl\'de kalır.',
-			'services.deviceCode.title' => ({required Object service}) => 'Plezy\'yi ${service} üzerinde etkinleştirin',
-			'services.deviceCode.instructions' => 'QR kodunu tarayın veya aşağıdaki adresi ziyaret edip bu kodu girin:',
-			'services.deviceCode.openToActivate' => ({required Object service}) => 'Etkinleştirmek için ${service} servisini açın',
-			'services.deviceCode.copyCode' => 'Etkinleştirme kodunu kopyala',
-			'services.deviceCode.waitingForAuthorization' => 'Yetkilendirme bekleniyor…',
-			'services.deviceCode.codeCopied' => 'Kod kopyalandı',
-			'services.oauthProxy.title' => ({required Object service}) => '${service} servisine giriş yapın',
-			'services.oauthProxy.body' => 'Bu QR kodunu tarayın veya URL\'yi herhangi bir cihazda açın.',
-			'services.oauthProxy.openToSignIn' => ({required Object service}) => 'Giriş yapmak için ${service} servisini açın',
-			'services.pendingAuth.copyUrl' => 'Giriş URL\'sini kopyala',
-			'services.pendingAuth.urlCopied' => 'URL kopyalandı',
-			'services.libraryFilter.title' => 'Kitaplık filtresi',
-			'services.libraryFilter.subtitleAllSyncing' => 'Tüm kitaplıklar eşitleniyor',
-			'services.libraryFilter.subtitleNoneSyncing' => 'Hiçbir şey eşitlenmiyor',
+			'services.simklReconnect.title' => 'Simkl\'i Yeniden BaÄŸla',
+			'services.simklReconnect.subtitle' => 'Simkl, bu baÄŸlantÄ±nÄ±n kullandÄ±ÄŸÄ± giriÅŸ yÃ¶ntemini kullanÄ±mdan kaldÄ±rÄ±yor. Yeniden baÄŸlandÄ±ÄŸÄ±nÄ±zda Frenzy\'yi onaylamanÄ±z iÃ§in simkl.com aÃ§Ä±lÄ±r â€” Plezy ÅŸifrenizi asla gÃ¶rmez. Ä°zleme geÃ§miÅŸiniz Simkl\'de kalÄ±r.',
+			'services.deviceCode.title' => ({required Object service}) => 'Frenzy\'yi ${service} Ã¼zerinde etkinleÅŸtirin',
+			'services.deviceCode.instructions' => 'QR kodunu tarayÄ±n veya aÅŸaÄŸÄ±daki adresi ziyaret edip bu kodu girin:',
+			'services.deviceCode.openToActivate' => ({required Object service}) => 'EtkinleÅŸtirmek iÃ§in ${service} servisini aÃ§Ä±n',
+			'services.deviceCode.copyCode' => 'EtkinleÅŸtirme kodunu kopyala',
+			'services.deviceCode.waitingForAuthorization' => 'Yetkilendirme bekleniyorâ€¦',
+			'services.deviceCode.codeCopied' => 'Kod kopyalandÄ±',
+			'services.oauthProxy.title' => ({required Object service}) => '${service} servisine giriÅŸ yapÄ±n',
+			'services.oauthProxy.body' => 'Bu QR kodunu tarayÄ±n veya URL\'yi herhangi bir cihazda aÃ§Ä±n.',
+			'services.oauthProxy.openToSignIn' => ({required Object service}) => 'GiriÅŸ yapmak iÃ§in ${service} servisini aÃ§Ä±n',
+			'services.pendingAuth.copyUrl' => 'GiriÅŸ URL\'sini kopyala',
+			'services.pendingAuth.urlCopied' => 'URL kopyalandÄ±',
+			'services.libraryFilter.title' => 'KitaplÄ±k filtresi',
+			'services.libraryFilter.subtitleAllSyncing' => 'TÃ¼m kitaplÄ±klar eÅŸitleniyor',
+			'services.libraryFilter.subtitleNoneSyncing' => 'HiÃ§bir ÅŸey eÅŸitlenmiyor',
 			'services.libraryFilter.subtitleBlocked' => ({required Object count}) => '${count} engellendi',
 			'services.libraryFilter.subtitleAllowed' => ({required Object count}) => '${count} izin verildi',
 			'services.libraryFilter.mode' => 'Filtre modu',
 			'services.libraryFilter.modeBlacklist' => 'Kara Liste',
 			'services.libraryFilter.modeWhitelist' => 'Beyaz Liste',
-			'services.libraryFilter.modeHintBlacklist' => 'Aşağıda işaretlenenler dışındaki tüm kitaplıkları eşitle.',
-			'services.libraryFilter.modeHintWhitelist' => 'Yalnızca aşağıda işaretlenen kitaplıkları eşitle.',
-			'services.libraryFilter.libraries' => 'Kitaplıklar',
-			'services.libraryFilter.noLibraries' => 'Kitaplık bulunmuyor',
+			'services.libraryFilter.modeHintBlacklist' => 'AÅŸaÄŸÄ±da iÅŸaretlenenler dÄ±ÅŸÄ±ndaki tÃ¼m kitaplÄ±klarÄ± eÅŸitle.',
+			'services.libraryFilter.modeHintWhitelist' => 'YalnÄ±zca aÅŸaÄŸÄ±da iÅŸaretlenen kitaplÄ±klarÄ± eÅŸitle.',
+			'services.libraryFilter.libraries' => 'KitaplÄ±klar',
+			'services.libraryFilter.noLibraries' => 'KitaplÄ±k bulunmuyor',
 			'addServer.addMediaBrowserTitle' => ({required Object product}) => '${product} sunucusu ekle',
 			'addServer.serverUrls' => 'Sunucu URL\'leri',
-			'addServer.serverUrlsHelper' => 'Virgülle ayrılmış birden fazla URL\'ye izin verilir.',
+			'addServer.serverUrlsHelper' => 'VirgÃ¼lle ayrÄ±lmÄ±ÅŸ birden fazla URL\'ye izin verilir.',
 			'addServer.findServer' => 'Sunucu bul',
-			'addServer.searchingLocalMediaBrowserServers' => ({required Object product}) => 'Yerel ${product} sunucuları aranıyor...',
-			'addServer.localMediaBrowserServers' => ({required Object product}) => 'Yerel ${product} sunucuları',
-			'addServer.username' => 'Kullanıcı adı',
-			'addServer.password' => 'Şifre',
-			'addServer.signIn' => 'Giriş Yap',
-			'addServer.change' => 'Değiştir',
+			'addServer.searchingLocalMediaBrowserServers' => ({required Object product}) => 'Yerel ${product} sunucularÄ± aranÄ±yor...',
+			'addServer.localMediaBrowserServers' => ({required Object product}) => 'Yerel ${product} sunucularÄ±',
+			'addServer.username' => 'KullanÄ±cÄ± adÄ±',
+			'addServer.password' => 'Åžifre',
+			'addServer.signIn' => 'GiriÅŸ Yap',
+			'addServer.change' => 'DeÄŸiÅŸtir',
 			'addServer.required' => 'Gerekli',
-			'addServer.couldNotReachServer' => ({required Object error}) => 'Sunucuya ulaşılamadı: ${error}',
-			'addServer.signInFailed' => ({required Object error}) => 'Giriş başarısız: ${error}',
-			'addServer.quickConnectFailed' => ({required Object error}) => 'Hızlı Bağlantı başarısız: ${error}',
-			'addServer.addPlexTitle' => 'Plex ile Giriş Yap',
-			'addServer.pinExpired' => 'Giriş yapmadan önce PIN süresi doldu. Lütfen tekrar deneyin.',
-			'addServer.failedToRegisterAccount' => ({required Object error}) => 'Hesap kaydı başarısız oldu: ${error}',
+			'addServer.couldNotReachServer' => ({required Object error}) => 'Sunucuya ulaÅŸÄ±lamadÄ±: ${error}',
+			'addServer.signInFailed' => ({required Object error}) => 'GiriÅŸ baÅŸarÄ±sÄ±z: ${error}',
+			'addServer.quickConnectFailed' => ({required Object error}) => 'HÄ±zlÄ± BaÄŸlantÄ± baÅŸarÄ±sÄ±z: ${error}',
+			'addServer.addPlexTitle' => 'Plex ile GiriÅŸ Yap',
+			'addServer.pinExpired' => 'GiriÅŸ yapmadan Ã¶nce PIN sÃ¼resi doldu. LÃ¼tfen tekrar deneyin.',
+			'addServer.failedToRegisterAccount' => ({required Object error}) => 'Hesap kaydÄ± baÅŸarÄ±sÄ±z oldu: ${error}',
 			'addServer.enterMediaBrowserUrlError' => ({required Object product}) => '${product} sunucu URL\'nizi girin',
-			'addServer.addConnectionTitle' => 'Bağlantı ekle',
+			'addServer.addConnectionTitle' => 'BaÄŸlantÄ± ekle',
 			'addServer.addConnectionTitleScoped' => ({required Object name}) => '${name} profiline ekle',
-			'addServer.signInWithPlexCard' => 'Plex ile Giriş Yap',
-			'addServer.signInWithPlexCardSubtitle' => 'Bu cihazı yetkilendirin. Paylaşılan sunucular eklenir.',
-			'addServer.signInWithPlexCardSubtitleScoped' => 'Bir Plex hesabını yetkilendirin. Ev kullanıcıları profile dönüşür.',
-			'addServer.connectToMediaBrowserCard' => ({required Object product}) => '${product} ile Bağlan',
-			'addServer.connectToMediaBrowserCardSubtitle' => 'Sunucu URL\'nizi, kullanıcı adınızı ve şifrenizi girin.',
-			'addServer.connectToMediaBrowserCardSubtitleScoped' => ({required Object product, required Object name}) => '${product} sunucunuza giriş yapın. ${name} profiline bağlanır.',
-			'addServer.borrowFromAnotherProfile' => 'Başka bir profilden ödünç al',
-			'addServer.borrowFromAnotherProfileSubtitle' => 'Başka bir profilin bağlantısını yeniden kullanın. PIN korumalı profiller bir PIN gerektirir.',
-			'addServer.invalidCredentials' => 'Geçersiz kullanıcı adı veya şifre',
-			'addServer.authResponseNotJson' => 'Kimlik doğrulama yanıtı geçerli bir JSON değildi',
-			'addServer.authResponseIncomplete' => 'Sunucudan gelen oturum açma yanıtı eksikti',
-			'addServer.quickConnectRejected' => 'Quick Connect sunucu tarafından reddedildi',
-			'addServer.quickConnectNotJson' => 'Quick Connect yanıtı geçerli bir JSON değildi',
-			'addServer.quickConnectMissingFields' => 'Quick Connect yanıtında kod veya gizli anahtar eksik',
-			'addServer.quickConnectPollRejected' => 'Quick Connect yoklaması sunucu tarafından reddedildi',
-			'addServer.serverTimedOut' => 'Sunucu zamanında yanıt vermedi',
-			'addServer.responseNotJson' => 'Sunucu yanıtı geçerli bir JSON değildi',
-			'addServer.responseMissingIdentity' => ({required Object product}) => 'Yanıtta kimlik veya sunucu adı eksik — bu bir ${product} sunucusu mu?',
-			'addServer.probeFailed' => ({required Object error}) => 'Sunucuya ulaşılamadı: ${error}',
+			'addServer.signInWithPlexCard' => 'Plex ile GiriÅŸ Yap',
+			'addServer.signInWithPlexCardSubtitle' => 'Bu cihazÄ± yetkilendirin. PaylaÅŸÄ±lan sunucular eklenir.',
+			'addServer.signInWithPlexCardSubtitleScoped' => 'Bir Plex hesabÄ±nÄ± yetkilendirin. Ev kullanÄ±cÄ±larÄ± profile dÃ¶nÃ¼ÅŸÃ¼r.',
+			'addServer.connectToMediaBrowserCard' => ({required Object product}) => '${product} ile BaÄŸlan',
+			'addServer.connectToMediaBrowserCardSubtitle' => 'Sunucu URL\'nizi, kullanÄ±cÄ± adÄ±nÄ±zÄ± ve ÅŸifrenizi girin.',
+			'addServer.connectToMediaBrowserCardSubtitleScoped' => ({required Object product, required Object name}) => '${product} sunucunuza giriÅŸ yapÄ±n. ${name} profiline baÄŸlanÄ±r.',
+			'addServer.borrowFromAnotherProfile' => 'BaÅŸka bir profilden Ã¶dÃ¼nÃ§ al',
+			'addServer.borrowFromAnotherProfileSubtitle' => 'BaÅŸka bir profilin baÄŸlantÄ±sÄ±nÄ± yeniden kullanÄ±n. PIN korumalÄ± profiller bir PIN gerektirir.',
+			'addServer.invalidCredentials' => 'GeÃ§ersiz kullanÄ±cÄ± adÄ± veya ÅŸifre',
+			'addServer.authResponseNotJson' => 'Kimlik doÄŸrulama yanÄ±tÄ± geÃ§erli bir JSON deÄŸildi',
+			'addServer.authResponseIncomplete' => 'Sunucudan gelen oturum aÃ§ma yanÄ±tÄ± eksikti',
+			'addServer.quickConnectRejected' => 'Quick Connect sunucu tarafÄ±ndan reddedildi',
+			'addServer.quickConnectNotJson' => 'Quick Connect yanÄ±tÄ± geÃ§erli bir JSON deÄŸildi',
+			'addServer.quickConnectMissingFields' => 'Quick Connect yanÄ±tÄ±nda kod veya gizli anahtar eksik',
+			'addServer.quickConnectPollRejected' => 'Quick Connect yoklamasÄ± sunucu tarafÄ±ndan reddedildi',
+			'addServer.serverTimedOut' => 'Sunucu zamanÄ±nda yanÄ±t vermedi',
+			'addServer.responseNotJson' => 'Sunucu yanÄ±tÄ± geÃ§erli bir JSON deÄŸildi',
+			'addServer.responseMissingIdentity' => ({required Object product}) => 'YanÄ±tta kimlik veya sunucu adÄ± eksik â€” bu bir ${product} sunucusu mu?',
+			'addServer.probeFailed' => ({required Object error}) => 'Sunucuya ulaÅŸÄ±lamadÄ±: ${error}',
 			'addServer.enterAtLeastOneUrl' => ({required Object product}) => 'En az bir ${product} sunucu URL\'si girin',
-			'addServer.noReachableServer' => ({required Object product}) => 'Ulaşılabilir ${product} sunucusu bulunamadı',
-			'addServer.urlsPointToDifferentServers' => ({required Object product}) => 'Bu URL\'ler farklı ${product} sunucularını gösteriyor',
-			'addServer.urlDoesNotMatchServer' => ({required Object product}) => 'Bu URL, ${product} sunucusuyla eşleşmiyor',
-			'addServer.redirectUnsupported' => 'Sunucu desteklenmeyen bir URL\'ye yönlendirdi',
-			'addServer.redirectDifferentHost' => ({required Object product}) => 'Sunucu farklı bir ana makineye yönlendirdi. Nihai ${product} URL\'sini doğrudan girin.',
-			'addServer.redirectInsecure' => 'Sunucu HTTPS\'den güvenli olmayan bir URL\'ye yönlendirdi',
-			'addServer.redirectUnsupportedEnterFinal' => ({required Object product}) => 'Sunucu desteklenmeyen bir URL\'ye yönlendirdi. Nihai ${product} URL\'sini doğrudan girin.',
+			'addServer.noReachableServer' => ({required Object product}) => 'UlaÅŸÄ±labilir ${product} sunucusu bulunamadÄ±',
+			'addServer.urlsPointToDifferentServers' => ({required Object product}) => 'Bu URL\'ler farklÄ± ${product} sunucularÄ±nÄ± gÃ¶steriyor',
+			'addServer.urlDoesNotMatchServer' => ({required Object product}) => 'Bu URL, ${product} sunucusuyla eÅŸleÅŸmiyor',
+			'addServer.redirectUnsupported' => 'Sunucu desteklenmeyen bir URL\'ye yÃ¶nlendirdi',
+			'addServer.redirectDifferentHost' => ({required Object product}) => 'Sunucu farklÄ± bir ana makineye yÃ¶nlendirdi. Nihai ${product} URL\'sini doÄŸrudan girin.',
+			'addServer.redirectInsecure' => 'Sunucu HTTPS\'den gÃ¼venli olmayan bir URL\'ye yÃ¶nlendirdi',
+			'addServer.redirectUnsupportedEnterFinal' => ({required Object product}) => 'Sunucu desteklenmeyen bir URL\'ye yÃ¶nlendirdi. Nihai ${product} URL\'sini doÄŸrudan girin.',
 			_ => null,
 		};
 	}

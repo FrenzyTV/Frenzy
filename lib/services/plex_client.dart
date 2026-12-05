@@ -1,4 +1,6 @@
 import 'dart:async';
+import 'dart:io' show Platform;
+import '../mpv/player/player_native.dart';
 import '../utils/isolate_helper.dart';
 import '../utils/json_utils.dart';
 import 'package:flutter/foundation.dart';
@@ -120,7 +122,7 @@ String _plexHlsVodVideoTranscodeTarget() =>
     'add-transcode-target(type=videoProfile&context=streaming'
     '&protocol=hls&container=mp4'
     '&videoCodec=${VideoDecodeCapabilities.transcodeVideoCodecs.map((codec) => codec.id).join('%2C')}'
-    '&audioCodec=aac%2Cac3%2Ceac3%2Cmp3)';
+    '&audioCodec=eac3%2Cac3%2Caac%2Cmp3)';
 
 /// Fallback VOD target for a server whose decision does not honour the fMP4
 /// container: H.264-only MPEG-TS, the combination Plex's own legacy clients
@@ -2923,6 +2925,7 @@ class PlexClient
     MediaSubtitleTrack? selectedSubtitleTrack,
     int? partId,
     bool withholdDirectPlay = false,
+    bool forceAudioTranscode = false,
   }) async {
     try {
       await selectSubtitleStreamForBurn(partId: partId, track: selectedSubtitleTrack);
@@ -2937,6 +2940,7 @@ class PlexClient
         selectedSubtitleTrack: selectedSubtitleTrack,
         useTsFallbackTarget: useTsFallbackTarget,
         withholdDirectPlay: withholdDirectPlay,
+        forceAudioTranscode: forceAudioTranscode,
       );
 
       final primary = await _runTranscodeDecision(
@@ -3135,6 +3139,7 @@ class PlexClient
     MediaSubtitleTrack? selectedSubtitleTrack,
     bool useTsFallbackTarget = false,
     bool withholdDirectPlay = false,
+    bool forceAudioTranscode = false,
   }) {
     final isOriginal = preset.isOriginal;
     final selectedInternalSubtitle = _selectedInternalSubtitleForHls(selectedSubtitleTrack);
@@ -3182,7 +3187,7 @@ class PlexClient
       // Null exactly for the original preset.
       if (preset.videoResolution != null) 'videoResolution': preset.videoResolution!,
       if (preset.videoQuality != null) 'videoQuality': preset.videoQuality!.toString(),
-      'directStreamAudio': '1',
+      'directStreamAudio': forceAudioTranscode ? '0' : '1',
       'mediaBufferSize': '102400',
       'session': transcodeSessionId,
       // `subtitles` is the only subtitle knob this endpoint honours. Which
@@ -3796,7 +3801,7 @@ class PlexClient
         throw PlaybackException(t.messages.fileInfoNotAvailable, reason: PlaybackFailureReason.noPlayableSource);
       }
       final carriedAudioTrack = options.selectedAudioStreamId == null ? options.preferredAudioTrack : null;
-      final carriedAudioStreamId = carriedAudioTrack == null || data.mediaInfo == null
+      var carriedAudioStreamId = carriedAudioTrack == null || data.mediaInfo == null
           ? null
           : findSourceAudioTrackForIntent(carriedAudioTrack, data.mediaInfo!.audioTracks)?.id;
 
@@ -3805,6 +3810,47 @@ class PlexClient
       final isTrack = options.metadata.kind == MediaKind.track;
       final audioPreset = options.audioQualityPreset ?? AudioQualityPreset.original;
       final sourceCodecRefused = !isTrack && _sourceCodecRefused(data);
+
+      // On Android, when the output route cannot passthrough 7.1 lossless audio (TrueHD/DTS-HD),
+      // prefer an AC3/EAC3 track in the same language so hardware tunneling stays active while
+      // keeping Direct Play (file.mkv) — avoid forcing Plex Direct Stream HLS remuxing, which
+      // stalls on 100+ Mbps 4K HEVC streams.
+      if (!isTrack &&
+          Platform.isAndroid &&
+          options.qualityPreset.isOriginal &&
+          !options.forceTranscode &&
+          !sourceCodecRefused &&
+          data.mediaInfo != null &&
+          data.mediaInfo!.audioTracks.isNotEmpty) {
+        final passthrough = await PlayerNative.getSupportedPassthroughCodecs();
+        final tracks = data.mediaInfo!.audioTracks;
+        final targetId = options.selectedAudioStreamId ?? carriedAudioStreamId;
+        final selectedAudio =
+            (targetId != null ? tracks.where((t) => t.id == targetId).firstOrNull : null) ??
+            tracks.where((t) => t.selected).firstOrNull ??
+            tracks.first;
+        final codec = selectedAudio.codec?.toLowerCase() ?? '';
+        final isTrueHd = codec.contains('truehd');
+        final isDts = codec.contains('dts') || codec == 'dca';
+        final unsupportedLossless =
+            (isTrueHd && !passthrough.contains('truehd')) ||
+            (isDts && !passthrough.contains('dts-hd') && !passthrough.contains('dts'));
+
+        if (unsupportedLossless) {
+          final fallbackTrack = _findCompatibleAc3Eac3Track(selectedAudio, tracks);
+          if (fallbackTrack != null) {
+            carriedAudioStreamId = fallbackTrack.id;
+            appLogger.i(
+              'Audio passthrough unavailable for $codec; preferring ${fallbackTrack.codec} track (id=${fallbackTrack.id}) with Direct Play',
+            );
+          } else {
+            appLogger.i(
+              'Audio passthrough unavailable for $codec and no AC3/EAC3 track found; keeping Direct Play (FfmpegAudioRenderer)',
+            );
+          }
+        }
+      }
+
       final wantTranscode = isTrack
           ? !audioPreset.isOriginal
           : sourceCodecRefused || options.forceTranscode || _presetNeedsTranscode(options.qualityPreset, data);
@@ -3941,6 +3987,29 @@ class PlexClient
 
   MediaVersion? _selectedVersion(PlexVideoPlaybackData data) =>
       data.selectedMediaIndex < data.availableVersions.length ? data.availableVersions[data.selectedMediaIndex] : null;
+
+  MediaAudioTrack? _findCompatibleAc3Eac3Track(MediaAudioTrack selected, List<MediaAudioTrack> tracks) {
+    final targetLang = selected.languageCode?.toLowerCase();
+    MediaAudioTrack? bestEac3;
+    MediaAudioTrack? bestAc3;
+    for (final candidate in tracks) {
+      final candidateLang = candidate.languageCode?.toLowerCase();
+      if (targetLang != null && candidateLang != null && targetLang != candidateLang) {
+        continue;
+      }
+      final codec = candidate.codec?.toLowerCase() ?? '';
+      if (codec == 'eac3' || codec == 'ec-3' || codec == 'e-ac-3') {
+        if (bestEac3 == null || (candidate.channels ?? 0) > (bestEac3.channels ?? 0)) {
+          bestEac3 = candidate;
+        }
+      } else if (codec == 'ac3' || codec == 'ac-3') {
+        if (bestAc3 == null || (candidate.channels ?? 0) > (bestAc3.channels ?? 0)) {
+          bestAc3 = candidate;
+        }
+      }
+    }
+    return bestEac3 ?? bestAc3;
+  }
 
   /// A forced transcode ([PlaybackInitializationOptions.forceTranscode]) the
   /// server would not start. The direct-play URL is not an answer here: the

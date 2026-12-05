@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 
+import '../services/settings_service.dart';
+import '../utils/platform_detector.dart';
 import 'card_focus_scope.dart';
+import 'cyberpunk_focus_halo.dart';
 import 'focus_glow_overlay.dart';
 import 'focus_theme.dart';
 
@@ -24,13 +27,40 @@ Widget buildFocusChrome(
   bool useBackgroundFocus = false,
   bool useFocusGlow = false,
   bool delegateFocusBorder = false,
+  bool keepDelegatedFocusScopeWhenHaloActive = false,
+  FocusHaloRectBuilder? haloRectBuilder,
   bool? showGlow,
   Size? glowSize,
   required Widget child,
 }) {
+  final haloVariant = SettingsService.instanceOrNull?.read(SettingsService.focusHaloVariant);
+  final haloEnabled = haloVariant != null && haloVariant != FocusHaloVariant.off && !useBackgroundFocus;
+
+  if (haloEnabled) {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!context.mounted) return;
+      if (showFocus) {
+        FocusHaloController.instance.setFocused(
+          context,
+          borderRadius: borderRadius,
+          rectBuilder: haloRectBuilder,
+        );
+      } else {
+        FocusHaloController.instance.clearFocused(context);
+      }
+    });
+  }
+
   Widget card;
   if (delegateFocusBorder) {
-    card = CardFocusScope(showFocus: showFocus, child: child);
+    card = CardFocusScope(
+      showFocus: showFocus && (!haloEnabled || keepDelegatedFocusScopeWhenHaloActive),
+      child: child,
+    );
+  } else if (haloEnabled) {
+    // When the cyberpunk halo is active, omit the old grey/solid focus border & fill
+    // so only the clean glowing halo highlights the item.
+    card = child;
   } else {
     final decoration = useBackgroundFocus
         ? FocusTheme.focusBackgroundDecoration(
@@ -60,6 +90,18 @@ Widget buildFocusChrome(
       borderRadius: borderRadius,
       color: focusColor ?? FocusTheme.getFocusBorderColor(context),
       glowSize: glowSize,
+      child: card,
+    );
+  }
+
+  if (PlatformDetector.isDesktopOS()) {
+    card = MouseRegion(
+      onEnter: (_) => FocusHaloController.instance.setHovered(
+        context,
+        borderRadius: borderRadius,
+        rectBuilder: haloRectBuilder,
+      ),
+      onExit: (_) => FocusHaloController.instance.clearHovered(context),
       child: card,
     );
   }

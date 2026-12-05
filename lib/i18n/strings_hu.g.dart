@@ -1,4 +1,4 @@
-///
+﻿///
 /// Generated file. Do not edit.
 ///
 // coverage:ignore-file
@@ -102,7 +102,7 @@ class _Translations$app$hu extends Translations$app$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Plezy';
+	@override String get title => 'Frenzy';
 }
 
 // Path: appIcon
@@ -112,14 +112,14 @@ class _Translations$appIcon$hu extends Translations$appIcon$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Alkalmazásikon';
-	@override String get defaultIcon => 'Alapértelmezett';
+	@override String get title => 'AlkalmazÃ¡sikon';
+	@override String get defaultIcon => 'AlapÃ©rtelmezett';
 	@override String get current => 'Jelenlegi ikon';
-	@override String get locked => 'A Téma- és ikoncsomag része';
-	@override String get lockedHint => 'Az alternatív ikonok a Téma- és ikoncsomag részei.';
-	@override String get changeFailed => 'Nem sikerült módosítani az alkalmazásikont';
-	@override String get launcherHint => 'Az új ikon azután jelenik meg a kezdőképernyőn, hogy kiléptél a Plezyből.';
-	@override String get tvLauncherHint => 'Az új banner azután jelenik meg, hogy kiléptél a Plezyből. Az Android TV a TV újraindításáig még a régit is mutathatja.';
+	@override String get locked => 'A TÃ©ma- Ã©s ikoncsomag rÃ©sze';
+	@override String get lockedHint => 'Az alternatÃ­v ikonok a TÃ©ma- Ã©s ikoncsomag rÃ©szei.';
+	@override String get changeFailed => 'Nem sikerÃ¼lt mÃ³dosÃ­tani az alkalmazÃ¡sikont';
+	@override String get launcherHint => 'Az Ãºj ikon azutÃ¡n jelenik meg a kezdÅ‘kÃ©pernyÅ‘n, hogy kilÃ©ptÃ©l a PlezybÅ‘l.';
+	@override String get tvLauncherHint => 'Az Ãºj banner azutÃ¡n jelenik meg, hogy kilÃ©ptÃ©l a PlezybÅ‘l. Az Android TV a TV ÃºjraindÃ­tÃ¡sÃ¡ig mÃ©g a rÃ©git is mutathatja.';
 	@override late final _Translations$appIcon$names$hu names = _Translations$appIcon$names$hu._(_root);
 }
 
@@ -130,23 +130,23 @@ class _Translations$auth$hu extends Translations$auth$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get signInWithPlex => 'Bejelentkezés Plexszel';
-	@override String get showQRCode => 'QR-kód megjelenítése';
-	@override String get authenticate => 'Hitelesítés';
-	@override String get authenticationTimeout => 'A hitelesítés időtúllépés miatt megszakadt. Próbáld újra.';
-	@override String get scanQRToSignIn => 'Olvasd be ezt a QR-kódot a bejelentkezéshez';
-	@override String get waitingForAuth => 'Várakozás a hitelesítésre...\nJelentkezz be a böngésződben.';
-	@override String get useBrowser => 'Böngésző használata';
+	@override String get signInWithPlex => 'BejelentkezÃ©s Plexszel';
+	@override String get showQRCode => 'QR-kÃ³d megjelenÃ­tÃ©se';
+	@override String get authenticate => 'HitelesÃ­tÃ©s';
+	@override String get authenticationTimeout => 'A hitelesÃ­tÃ©s idÅ‘tÃºllÃ©pÃ©s miatt megszakadt. PrÃ³bÃ¡ld Ãºjra.';
+	@override String get scanQRToSignIn => 'Olvasd be ezt a QR-kÃ³dot a bejelentkezÃ©shez';
+	@override String get waitingForAuth => 'VÃ¡rakozÃ¡s a hitelesÃ­tÃ©sre...\nJelentkezz be a bÃ¶ngÃ©szÅ‘dben.';
+	@override String get useBrowser => 'BÃ¶ngÃ©szÅ‘ hasznÃ¡lata';
 	@override String get or => 'vagy';
-	@override String connectToMediaBrowser({required Object product}) => 'Csatlakozás a(z) ${product} szolgáltatáshoz';
+	@override String connectToMediaBrowser({required Object product}) => 'CsatlakozÃ¡s a(z) ${product} szolgÃ¡ltatÃ¡shoz';
 	@override String get quickConnect => 'Quick Connect';
-	@override String get useQuickConnect => 'Quick Connect használata';
-	@override String get quickConnectInstructions => 'Nyisd meg a Quick Connect-et a Jellyfinben, és add meg ezt a kódot.';
-	@override String get quickConnectWaiting => 'Várakozás a jóváhagyásra…';
-	@override String get quickConnectCancel => 'Mégse';
-	@override String get quickConnectExpired => 'A Quick Connect kód lejárt. Próbáld újra.';
-	@override String get localDataRecoveryRequired => 'A Plezy nem tudta biztonságosan helyreállítani a helyi bejelentkezés és a függőben lévő lejátszás adatait. Jelentkezz be újra.';
-	@override String get pinCheckRejected => 'A Plex PIN ellenőrzését elutasították';
+	@override String get useQuickConnect => 'Quick Connect hasznÃ¡lata';
+	@override String get quickConnectInstructions => 'Nyisd meg a Quick Connect-et a Jellyfinben, Ã©s add meg ezt a kÃ³dot.';
+	@override String get quickConnectWaiting => 'VÃ¡rakozÃ¡s a jÃ³vÃ¡hagyÃ¡sraâ€¦';
+	@override String get quickConnectCancel => 'MÃ©gse';
+	@override String get quickConnectExpired => 'A Quick Connect kÃ³d lejÃ¡rt. PrÃ³bÃ¡ld Ãºjra.';
+	@override String get localDataRecoveryRequired => 'A Frenzy nem tudta biztonsÃ¡gosan helyreÃ¡llÃ­tani a helyi bejelentkezÃ©s Ã©s a fÃ¼ggÅ‘ben lÃ©vÅ‘ lejÃ¡tszÃ¡s adatait. Jelentkezz be Ãºjra.';
+	@override String get pinCheckRejected => 'A Plex PIN ellenÅ‘rzÃ©sÃ©t elutasÃ­tottÃ¡k';
 }
 
 // Path: common
@@ -156,52 +156,52 @@ class _Translations$common$hu extends Translations$common$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get cancel => 'Mégse';
-	@override String get save => 'Mentés';
-	@override String get close => 'Bezárás';
-	@override String get clear => 'Törlés';
-	@override String get reset => 'Visszaállítás';
-	@override String get later => 'Később';
-	@override String get submit => 'Beküldés';
-	@override String get confirm => 'Megerősítés';
-	@override String get retry => 'Újra';
-	@override String get logout => 'Kijelentkezés';
+	@override String get cancel => 'MÃ©gse';
+	@override String get save => 'MentÃ©s';
+	@override String get close => 'BezÃ¡rÃ¡s';
+	@override String get clear => 'TÃ¶rlÃ©s';
+	@override String get reset => 'VisszaÃ¡llÃ­tÃ¡s';
+	@override String get later => 'KÃ©sÅ‘bb';
+	@override String get submit => 'BekÃ¼ldÃ©s';
+	@override String get confirm => 'MegerÅ‘sÃ­tÃ©s';
+	@override String get retry => 'Ãšjra';
+	@override String get logout => 'KijelentkezÃ©s';
 	@override String get unknown => 'Ismeretlen';
-	@override String get refresh => 'Frissítés';
+	@override String get refresh => 'FrissÃ­tÃ©s';
 	@override String get yes => 'Igen';
 	@override String get no => 'Nem';
-	@override String get delete => 'Törlés';
-	@override String get edit => 'Szerkesztés';
-	@override String get shuffle => 'Véletlenszerű lejátszás';
-	@override String get addTo => 'Hozzáadás...';
-	@override String get createNew => 'Új létrehozása';
-	@override String get connect => 'Csatlakozás';
-	@override String get disconnect => 'Kapcsolat bontása';
-	@override String get play => 'Lejátszás';
-	@override String get pause => 'Szünet';
-	@override String get resume => 'Folytatás';
+	@override String get delete => 'TÃ¶rlÃ©s';
+	@override String get edit => 'SzerkesztÃ©s';
+	@override String get shuffle => 'VÃ©letlenszerÅ± lejÃ¡tszÃ¡s';
+	@override String get addTo => 'HozzÃ¡adÃ¡s...';
+	@override String get createNew => 'Ãšj lÃ©trehozÃ¡sa';
+	@override String get connect => 'CsatlakozÃ¡s';
+	@override String get disconnect => 'Kapcsolat bontÃ¡sa';
+	@override String get play => 'LejÃ¡tszÃ¡s';
+	@override String get pause => 'SzÃ¼net';
+	@override String get resume => 'FolytatÃ¡s';
 	@override String get error => 'Hiba';
-	@override String get search => 'Keresés';
-	@override String get home => 'Kezdőlap';
+	@override String get search => 'KeresÃ©s';
+	@override String get home => 'KezdÅ‘lap';
 	@override String get back => 'Vissza';
-	@override String get settings => 'Beállítások';
-	@override String get mute => 'Némítás';
+	@override String get settings => 'BeÃ¡llÃ­tÃ¡sok';
+	@override String get mute => 'NÃ©mÃ­tÃ¡s';
 	@override String get ok => 'OK';
 	@override String get off => 'Ki';
-	@override String get options => 'Lehetőségek';
-	@override String seasonNumber({required Object number}) => '${number}. évad';
-	@override String episodeNumberTitle({required Object number, required Object title}) => '${number}. epizód - ${title}';
+	@override String get options => 'LehetÅ‘sÃ©gek';
+	@override String seasonNumber({required Object number}) => '${number}. Ã©vad';
+	@override String episodeNumberTitle({required Object number, required Object title}) => '${number}. epizÃ³d - ${title}';
 	@override String chapterNumber({required Object number}) => '${number}. fejezet';
-	@override String get reconnect => 'Újracsatlakozás';
-	@override String get viewAll => 'Összes megtekintése';
-	@override String get checkingNetwork => 'Hálózat ellenőrzése...';
-	@override String get loadingServers => 'Szerverek betöltése...';
-	@override String get connectingToServers => 'Csatlakozás a szerverekhez...';
-	@override String get startingOfflineMode => 'Kapcsolat nélküli mód indítása...';
-	@override String get loading => 'Betöltés...';
-	@override String get fullscreen => 'Teljes képernyő';
-	@override String get exitFullscreen => 'Kilépés a teljes képernyőből';
-	@override String get pressBackAgainToExit => 'A kilépéshez nyomd meg újra a Vissza gombot';
+	@override String get reconnect => 'ÃšjracsatlakozÃ¡s';
+	@override String get viewAll => 'Ã–sszes megtekintÃ©se';
+	@override String get checkingNetwork => 'HÃ¡lÃ³zat ellenÅ‘rzÃ©se...';
+	@override String get loadingServers => 'Szerverek betÃ¶ltÃ©se...';
+	@override String get connectingToServers => 'CsatlakozÃ¡s a szerverekhez...';
+	@override String get startingOfflineMode => 'Kapcsolat nÃ©lkÃ¼li mÃ³d indÃ­tÃ¡sa...';
+	@override String get loading => 'BetÃ¶ltÃ©s...';
+	@override String get fullscreen => 'Teljes kÃ©pernyÅ‘';
+	@override String get exitFullscreen => 'KilÃ©pÃ©s a teljes kÃ©pernyÅ‘bÅ‘l';
+	@override String get pressBackAgainToExit => 'A kilÃ©pÃ©shez nyomd meg Ãºjra a Vissza gombot';
 	@override late final _Translations$common$ratingSource$hu ratingSource = _Translations$common$ratingSource$hu._(_root);
 	@override String get notAvailable => 'N/A';
 	@override String get url => 'URL';
@@ -217,10 +217,10 @@ class _Translations$screens$hu extends Translations$screens$en {
 
 	// Translations
 	@override String get licenses => 'Licencek';
-	@override String get switchProfile => 'Profilváltás';
-	@override String get subtitleStyling => 'Feliratok stílusa';
+	@override String get switchProfile => 'ProfilvÃ¡ltÃ¡s';
+	@override String get subtitleStyling => 'Feliratok stÃ­lusa';
 	@override String get mpvConfig => 'mpv.conf';
-	@override String get logs => 'Naplók';
+	@override String get logs => 'NaplÃ³k';
 }
 
 // Path: update
@@ -230,13 +230,13 @@ class _Translations$update$hu extends Translations$update$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get available => 'Frissítés érhető el';
-	@override String versionAvailable({required Object version}) => 'A(z) ${version} verzió elérhető';
+	@override String get available => 'FrissÃ­tÃ©s Ã©rhetÅ‘ el';
+	@override String versionAvailable({required Object version}) => 'A(z) ${version} verziÃ³ elÃ©rhetÅ‘';
 	@override String currentVersion({required Object version}) => 'Jelenlegi: ${version}';
-	@override String get skipVersion => 'Verzió kihagyása';
-	@override String get viewRelease => 'Kiadási megjegyzések';
-	@override String get latestVersion => 'A legújabb verziót használod';
-	@override String get checkFailed => 'Nem sikerült az újabb frissítések ellenőrzése';
+	@override String get skipVersion => 'VerziÃ³ kihagyÃ¡sa';
+	@override String get viewRelease => 'KiadÃ¡si megjegyzÃ©sek';
+	@override String get latestVersion => 'A legÃºjabb verziÃ³t hasznÃ¡lod';
+	@override String get checkFailed => 'Nem sikerÃ¼lt az Ãºjabb frissÃ­tÃ©sek ellenÅ‘rzÃ©se';
 }
 
 // Path: supporter
@@ -246,23 +246,23 @@ class _Translations$supporter$hu extends Translations$supporter$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Téma- és ikoncsomag';
-	@override String get intro => 'Opcionális, egyszeri vásárlás kozmetikai extrákkal:';
-	@override String get presetThemes => 'Előre beállított témák';
-	@override String get presetThemesDescription => 'Parázs, Gleccser, Erdő, Szilva és Papír';
-	@override String get customTheme => 'Egyéni téma';
-	@override String get customThemeDescription => 'Minden színt te választasz ki';
-	@override String get appIcons => 'Alkalmazásikonok';
-	@override String get appIconsDescription => 'Válassz egy alternatív Plezy-ikont';
-	@override String buy({required Object price}) => 'Megvásárlás: ${price}';
-	@override String get loadingPrice => 'Ár betöltése...';
-	@override String get restore => 'Vásárlások visszaállítása';
-	@override String get pending => 'A vásárlásod fizetésre vagy jóváhagyásra vár. Az extrák azonnal feloldódnak, amint az áruház lezárja a folyamatot.';
-	@override String get thankYouTitle => 'Köszönjük a vásárlást';
-	@override String get thankYouBody => 'A Téma- és ikoncsomag fel van oldva.';
-	@override String get tileSubtitle => 'Témák és alkalmazásikonok feloldása egyszeri vásárlással';
-	@override String get tileSubtitleThemesOnly => 'Témák feloldása egyszeri vásárlással';
-	@override String get tileUnlocked => 'Feloldva — köszönjük a vásárlást';
+	@override String get title => 'TÃ©ma- Ã©s ikoncsomag';
+	@override String get intro => 'OpcionÃ¡lis, egyszeri vÃ¡sÃ¡rlÃ¡s kozmetikai extrÃ¡kkal:';
+	@override String get presetThemes => 'ElÅ‘re beÃ¡llÃ­tott tÃ©mÃ¡k';
+	@override String get presetThemesDescription => 'ParÃ¡zs, Gleccser, ErdÅ‘, Szilva Ã©s PapÃ­r';
+	@override String get customTheme => 'EgyÃ©ni tÃ©ma';
+	@override String get customThemeDescription => 'Minden szÃ­nt te vÃ¡lasztasz ki';
+	@override String get appIcons => 'AlkalmazÃ¡sikonok';
+	@override String get appIconsDescription => 'VÃ¡lassz egy alternatÃ­v Frenzy-ikont';
+	@override String buy({required Object price}) => 'MegvÃ¡sÃ¡rlÃ¡s: ${price}';
+	@override String get loadingPrice => 'Ãr betÃ¶ltÃ©se...';
+	@override String get restore => 'VÃ¡sÃ¡rlÃ¡sok visszaÃ¡llÃ­tÃ¡sa';
+	@override String get pending => 'A vÃ¡sÃ¡rlÃ¡sod fizetÃ©sre vagy jÃ³vÃ¡hagyÃ¡sra vÃ¡r. Az extrÃ¡k azonnal feloldÃ³dnak, amint az Ã¡ruhÃ¡z lezÃ¡rja a folyamatot.';
+	@override String get thankYouTitle => 'KÃ¶szÃ¶njÃ¼k a vÃ¡sÃ¡rlÃ¡st';
+	@override String get thankYouBody => 'A TÃ©ma- Ã©s ikoncsomag fel van oldva.';
+	@override String get tileSubtitle => 'TÃ©mÃ¡k Ã©s alkalmazÃ¡sikonok feloldÃ¡sa egyszeri vÃ¡sÃ¡rlÃ¡ssal';
+	@override String get tileSubtitleThemesOnly => 'TÃ©mÃ¡k feloldÃ¡sa egyszeri vÃ¡sÃ¡rlÃ¡ssal';
+	@override String get tileUnlocked => 'Feloldva â€” kÃ¶szÃ¶njÃ¼k a vÃ¡sÃ¡rlÃ¡st';
 	@override late final _Translations$supporter$errors$hu errors = _Translations$supporter$errors$hu._(_root);
 }
 
@@ -273,342 +273,342 @@ class _Translations$settings$hu extends Translations$settings$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Beállítások';
-	@override String get supportDeveloper => 'Plezy támogatása';
-	@override String get supportDeveloperDescription => 'A fejlesztés támogatása Liberapay-en keresztül';
+	@override String get title => 'BeÃ¡llÃ­tÃ¡sok';
+	@override String get supportDeveloper => 'Frenzy tÃ¡mogatÃ¡sa';
+	@override String get supportDeveloperDescription => 'A fejlesztÃ©s tÃ¡mogatÃ¡sa Liberapay-en keresztÃ¼l';
 	@override String get language => 'Nyelv';
-	@override String get theme => 'Téma';
-	@override String get appearance => 'Megjelenés';
-	@override String get videoPlayback => 'Videólejátszás';
-	@override String get videoPlaybackDescription => 'Lejátszási viselkedés beállítása';
-	@override String get advanced => 'Haladó';
-	@override String get episodePosterMode => 'Epizódborító stílusa';
-	@override String get seriesPoster => 'Sorozatborító';
-	@override String get seasonPoster => 'Évadborító';
-	@override String get episodeThumbnail => 'Bélyegkép';
-	@override String get showHeroSectionDescription => 'Kiemelt tartalmak sávjának megjelenítése a kezdőlapon';
-	@override String get secondsLabel => 'Másodperc';
+	@override String get theme => 'TÃ©ma';
+	@override String get appearance => 'MegjelenÃ©s';
+	@override String get videoPlayback => 'VideÃ³lejÃ¡tszÃ¡s';
+	@override String get videoPlaybackDescription => 'LejÃ¡tszÃ¡si viselkedÃ©s beÃ¡llÃ­tÃ¡sa';
+	@override String get advanced => 'HaladÃ³';
+	@override String get episodePosterMode => 'EpizÃ³dborÃ­tÃ³ stÃ­lusa';
+	@override String get seriesPoster => 'SorozatborÃ­tÃ³';
+	@override String get seasonPoster => 'Ã‰vadborÃ­tÃ³';
+	@override String get episodeThumbnail => 'BÃ©lyegkÃ©p';
+	@override String get showHeroSectionDescription => 'Kiemelt tartalmak sÃ¡vjÃ¡nak megjelenÃ­tÃ©se a kezdÅ‘lapon';
+	@override String get secondsLabel => 'MÃ¡sodperc';
 	@override String get minutesLabel => 'Perc';
 	@override String get secondsShort => 'mp';
 	@override String get minutesShort => 'p';
-	@override String durationHint({required Object min, required Object max}) => 'Add meg az időtartamot (${min}-${max})';
+	@override String durationHint({required Object min, required Object max}) => 'Add meg az idÅ‘tartamot (${min}-${max})';
 	@override String get systemTheme => 'Rendszer';
-	@override String get lightTheme => 'Világos';
-	@override String get darkTheme => 'Sötét';
+	@override String get lightTheme => 'VilÃ¡gos';
+	@override String get darkTheme => 'SÃ¶tÃ©t';
 	@override String get oledTheme => 'OLED';
-	@override String get emberTheme => 'Parázs';
+	@override String get emberTheme => 'ParÃ¡zs';
 	@override String get glacierTheme => 'Gleccser';
-	@override String get forestTheme => 'Erdő';
+	@override String get forestTheme => 'ErdÅ‘';
 	@override String get plumTheme => 'Szilva';
-	@override String get paperTheme => 'Papír';
-	@override String get libraryDensity => 'Könyvtársűrűség';
-	@override String get displayScale => 'Kijelző méretezése';
+	@override String get paperTheme => 'PapÃ­r';
+	@override String get libraryDensity => 'KÃ¶nyvtÃ¡rsÅ±rÅ±sÃ©g';
+	@override String get displayScale => 'KijelzÅ‘ mÃ©retezÃ©se';
 	@override String get compact => 'Kompakt';
-	@override String get comfortable => 'Kényelmes';
-	@override String get gridSpacing => 'Rácstávolság';
-	@override String get gridSpacingTight => 'Sűrű';
-	@override String get gridSpacingNormal => 'Normál';
-	@override String get gridSpacingSpacious => 'Tágas';
-	@override String get tvCornerSpotlightBackdrop => 'Sarokban megjelenő kiemelt háttérkép';
-	@override String get tvCornerSpotlightBackdropDescription => 'A kiemelt háttérkép megjelenítése a jobb felső sarokban a teljes képernyő helyett';
-	@override String get viewMode => 'Nézetmód';
-	@override String get gridView => 'Rács';
+	@override String get comfortable => 'KÃ©nyelmes';
+	@override String get gridSpacing => 'RÃ¡cstÃ¡volsÃ¡g';
+	@override String get gridSpacingTight => 'SÅ±rÅ±';
+	@override String get gridSpacingNormal => 'NormÃ¡l';
+	@override String get gridSpacingSpacious => 'TÃ¡gas';
+	@override String get tvCornerSpotlightBackdrop => 'Sarokban megjelenÅ‘ kiemelt hÃ¡ttÃ©rkÃ©p';
+	@override String get tvCornerSpotlightBackdropDescription => 'A kiemelt hÃ¡ttÃ©rkÃ©p megjelenÃ­tÃ©se a jobb felsÅ‘ sarokban a teljes kÃ©pernyÅ‘ helyett';
+	@override String get viewMode => 'NÃ©zetmÃ³d';
+	@override String get gridView => 'RÃ¡cs';
 	@override String get listView => 'Lista';
-	@override String get showHeroSection => 'Kiemelt sáv megjelenítése';
-	@override String get continueWatchingAction => 'A „Folytatás” művelete';
-	@override String get continueWatchingPlay => 'Lejátszás';
-	@override String get continueWatchingDetails => 'Részletek megnyitása';
-	@override String get episodeAction => 'Az epizódkártya művelete';
-	@override String get episodePlay => 'Lejátszás';
-	@override String get episodeDetails => 'Részletek megnyitása';
-	@override String get useGlobalHubs => 'Kezdőlap elrendezés használata';
-	@override String get useGlobalHubsDescription => 'Egyesített kezdőlapi blokkok megjelenítése. Egyébként a könyvtári ajánlások jelennek meg.';
-	@override String get showServerNameOnHubs => 'Szervernév megjelenítése a blokkoknál';
-	@override String get showServerNameOnHubsDescription => 'Mindig jelenjen meg a szerver neve a blokkok címében.';
-	@override String get groupLibrariesByServer => 'Könyvtárak csoportosítása szerver szerint';
-	@override String get groupLibrariesByServerDescription => 'Az oldalsáv könyvtárainak csoportosítása a médiaszerverek alatt.';
-	@override String get alwaysKeepSidebarOpen => 'Oldalsáv mindig nyitva';
-	@override String get alwaysKeepSidebarOpenDescription => 'Az oldalsáv kibontva marad, a tartalom területe igazodik hozzá';
-	@override String get showUnwatchedCount => 'Nem látott elemek számának megjelenítése';
-	@override String get showUnwatchedCountDescription => 'Megjeleníti a még nem látott epizódok számát a sorozatoknál és évadoknál';
-	@override String get showWatchedIndicators => 'Megtekintésjelölők megjelenítése';
-	@override String get showWatchedIndicatorsDescription => 'Pipa megjelenítése a megtekintett filmeken, sorozatokon és epizódokon';
-	@override String get showEpisodeNumberOnCards => 'Epizódszám megjelenítése a kártyákon';
-	@override String get showEpisodeNumberOnCardsDescription => 'Megjeleníti az évad- és epizódszámot az epizódkártyákon';
-	@override String get showSeasonPostersOnTabs => 'Évadborítók megjelenítése a füleken';
-	@override String get showSeasonPostersOnTabsDescription => 'Megjeleníti az egyes évadok borítóját a fülük felett';
-	@override String get tvFullCardLayout => 'Teljes TV-kártyák';
-	@override String get tvFullCardLayoutDescription => 'Csak képet tartalmazó TV-kártyák használata, rájuk helyezett színésznevekkel';
-	@override String get focusGlow => 'Kijelölési ragyogás';
-	@override String get focusGlowDescription => 'Finom ragyogás rajzolása a kijelölt kártya köré';
-	@override String get visualEffects => 'Vizuális effektek';
+	@override String get showHeroSection => 'Kiemelt sÃ¡v megjelenÃ­tÃ©se';
+	@override String get continueWatchingAction => 'A â€žFolytatÃ¡sâ€ mÅ±velete';
+	@override String get continueWatchingPlay => 'LejÃ¡tszÃ¡s';
+	@override String get continueWatchingDetails => 'RÃ©szletek megnyitÃ¡sa';
+	@override String get episodeAction => 'Az epizÃ³dkÃ¡rtya mÅ±velete';
+	@override String get episodePlay => 'LejÃ¡tszÃ¡s';
+	@override String get episodeDetails => 'RÃ©szletek megnyitÃ¡sa';
+	@override String get useGlobalHubs => 'KezdÅ‘lap elrendezÃ©s hasznÃ¡lata';
+	@override String get useGlobalHubsDescription => 'EgyesÃ­tett kezdÅ‘lapi blokkok megjelenÃ­tÃ©se. EgyÃ©bkÃ©nt a kÃ¶nyvtÃ¡ri ajÃ¡nlÃ¡sok jelennek meg.';
+	@override String get showServerNameOnHubs => 'SzervernÃ©v megjelenÃ­tÃ©se a blokkoknÃ¡l';
+	@override String get showServerNameOnHubsDescription => 'Mindig jelenjen meg a szerver neve a blokkok cÃ­mÃ©ben.';
+	@override String get groupLibrariesByServer => 'KÃ¶nyvtÃ¡rak csoportosÃ­tÃ¡sa szerver szerint';
+	@override String get groupLibrariesByServerDescription => 'Az oldalsÃ¡v kÃ¶nyvtÃ¡rainak csoportosÃ­tÃ¡sa a mÃ©diaszerverek alatt.';
+	@override String get alwaysKeepSidebarOpen => 'OldalsÃ¡v mindig nyitva';
+	@override String get alwaysKeepSidebarOpenDescription => 'Az oldalsÃ¡v kibontva marad, a tartalom terÃ¼lete igazodik hozzÃ¡';
+	@override String get showUnwatchedCount => 'Nem lÃ¡tott elemek szÃ¡mÃ¡nak megjelenÃ­tÃ©se';
+	@override String get showUnwatchedCountDescription => 'MegjelenÃ­ti a mÃ©g nem lÃ¡tott epizÃ³dok szÃ¡mÃ¡t a sorozatoknÃ¡l Ã©s Ã©vadoknÃ¡l';
+	@override String get showWatchedIndicators => 'MegtekintÃ©sjelÃ¶lÅ‘k megjelenÃ­tÃ©se';
+	@override String get showWatchedIndicatorsDescription => 'Pipa megjelenÃ­tÃ©se a megtekintett filmeken, sorozatokon Ã©s epizÃ³dokon';
+	@override String get showEpisodeNumberOnCards => 'EpizÃ³dszÃ¡m megjelenÃ­tÃ©se a kÃ¡rtyÃ¡kon';
+	@override String get showEpisodeNumberOnCardsDescription => 'MegjelenÃ­ti az Ã©vad- Ã©s epizÃ³dszÃ¡mot az epizÃ³dkÃ¡rtyÃ¡kon';
+	@override String get showSeasonPostersOnTabs => 'Ã‰vadborÃ­tÃ³k megjelenÃ­tÃ©se a fÃ¼leken';
+	@override String get showSeasonPostersOnTabsDescription => 'MegjelenÃ­ti az egyes Ã©vadok borÃ­tÃ³jÃ¡t a fÃ¼lÃ¼k felett';
+	@override String get tvFullCardLayout => 'Teljes TV-kÃ¡rtyÃ¡k';
+	@override String get tvFullCardLayoutDescription => 'Csak kÃ©pet tartalmazÃ³ TV-kÃ¡rtyÃ¡k hasznÃ¡lata, rÃ¡juk helyezett szÃ­nÃ©sznevekkel';
+	@override String get focusGlow => 'KijelÃ¶lÃ©si ragyogÃ¡s';
+	@override String get focusGlowDescription => 'Finom ragyogÃ¡s rajzolÃ¡sa a kijelÃ¶lt kÃ¡rtya kÃ¶rÃ©';
+	@override String get visualEffects => 'VizuÃ¡lis effektek';
 	@override String get visualEffectsAuto => 'Automatikus';
-	@override String get visualEffectsAutoDescription => 'Effektek automatikus csökkentése alacsony teljesítményű eszközökön';
+	@override String get visualEffectsAutoDescription => 'Effektek automatikus csÃ¶kkentÃ©se alacsony teljesÃ­tmÃ©nyÅ± eszkÃ¶zÃ¶kÃ¶n';
 	@override String get visualEffectsFull => 'Teljes';
-	@override String get visualEffectsReduced => 'Csökkentett';
-	@override String get visualEffectsReducedDescription => 'Kevesebb animáció és alacsonyabb felbontású képek';
-	@override String get hideSpoilers => 'Spoilerek elrejtése a nem látott epizódoknál';
-	@override String get hideSpoilersDescription => 'Bélyegképek és leírások elhomályosítása a még meg nem nézett epizódoknál';
-	@override String get playerBackend => 'Lejátszómotor';
+	@override String get visualEffectsReduced => 'CsÃ¶kkentett';
+	@override String get visualEffectsReducedDescription => 'Kevesebb animÃ¡ciÃ³ Ã©s alacsonyabb felbontÃ¡sÃº kÃ©pek';
+	@override String get hideSpoilers => 'Spoilerek elrejtÃ©se a nem lÃ¡tott epizÃ³doknÃ¡l';
+	@override String get hideSpoilersDescription => 'BÃ©lyegkÃ©pek Ã©s leÃ­rÃ¡sok elhomÃ¡lyosÃ­tÃ¡sa a mÃ©g meg nem nÃ©zett epizÃ³doknÃ¡l';
+	@override String get playerBackend => 'LejÃ¡tszÃ³motor';
 	@override String get exoPlayer => 'ExoPlayer';
 	@override String get mpv => 'mpv';
-	@override String get hardwareDecoding => 'Hardveres dekódolás';
-	@override String get hardwareDecodingDescription => 'Hardveres gyorsítás használata, ha elérhető';
-	@override String get playbackBuffer => 'Lejátszási puffer';
-	@override String get playbackBufferAuto => 'Automatikus (ajánlott)';
+	@override String get hardwareDecoding => 'Hardveres dekÃ³dolÃ¡s';
+	@override String get hardwareDecodingDescription => 'Hardveres gyorsÃ­tÃ¡s hasznÃ¡lata, ha elÃ©rhetÅ‘';
+	@override String get playbackBuffer => 'LejÃ¡tszÃ¡si puffer';
+	@override String get playbackBufferAuto => 'Automatikus (ajÃ¡nlott)';
 	@override String get playbackBufferLarge => 'Nagy';
 	@override String get playbackBufferExtraLarge => 'Extra nagy';
-	@override String get playbackBufferDescription => 'Több puffert használ instabil kapcsolatok ellen. A pufferméret is korlátozza.';
-	@override String get defaultQualityTitle => 'Alapértelmezett minőség';
-	@override String get cellularQualityTitle => 'Alapértelmezett minőség mobilhálózaton';
-	@override String get cellularQualitySameAsDefault => 'Ugyanaz, mint az alapértelmezett minőség';
-	@override String get directPlayCoveredQuality => 'Kisebb videók lejátszása eredeti minőségben';
-	@override String get directPlayCoveredQualityDescription => 'A minőségi korláton belüli videók közvetlen lejátszása átkódolás helyett';
+	@override String get playbackBufferDescription => 'TÃ¶bb puffert hasznÃ¡l instabil kapcsolatok ellen. A puffermÃ©ret is korlÃ¡tozza.';
+	@override String get defaultQualityTitle => 'AlapÃ©rtelmezett minÅ‘sÃ©g';
+	@override String get cellularQualityTitle => 'AlapÃ©rtelmezett minÅ‘sÃ©g mobilhÃ¡lÃ³zaton';
+	@override String get cellularQualitySameAsDefault => 'Ugyanaz, mint az alapÃ©rtelmezett minÅ‘sÃ©g';
+	@override String get directPlayCoveredQuality => 'Kisebb videÃ³k lejÃ¡tszÃ¡sa eredeti minÅ‘sÃ©gben';
+	@override String get directPlayCoveredQualityDescription => 'A minÅ‘sÃ©gi korlÃ¡ton belÃ¼li videÃ³k kÃ¶zvetlen lejÃ¡tszÃ¡sa Ã¡tkÃ³dolÃ¡s helyett';
 	@override String get videoCodecs => 'Videokodekek';
-	@override String get videoCodecsDescription => 'A nem bejelölt kodekeket a szerver átkódolja';
+	@override String get videoCodecsDescription => 'A nem bejelÃ¶lt kodekeket a szerver Ã¡tkÃ³dolja';
 	@override String get videoCodecsAlwaysAccepted => 'Mindig elfogadva';
-	@override String get musicQualityTitle => 'Zene minősége';
-	@override String get subtitleStyling => 'Feliratok stílusa';
-	@override String get subtitleStylingDescription => 'Feliratok megjelenésének testreszabása';
-	@override String get smallSkipDuration => 'Kis ugrás időtartama';
-	@override String get largeSkipDuration => 'Nagy ugrás időtartama';
-	@override String get rewindOnResume => 'Visszatekerés folytatáskor';
-	@override String secondsUnit({required Object seconds}) => '${seconds} másodperc';
-	@override String get defaultSleepTimer => 'Alapértelmezett elalvási időzítő';
+	@override String get musicQualityTitle => 'Zene minÅ‘sÃ©ge';
+	@override String get subtitleStyling => 'Feliratok stÃ­lusa';
+	@override String get subtitleStylingDescription => 'Feliratok megjelenÃ©sÃ©nek testreszabÃ¡sa';
+	@override String get smallSkipDuration => 'Kis ugrÃ¡s idÅ‘tartama';
+	@override String get largeSkipDuration => 'Nagy ugrÃ¡s idÅ‘tartama';
+	@override String get rewindOnResume => 'VisszatekerÃ©s folytatÃ¡skor';
+	@override String secondsUnit({required Object seconds}) => '${seconds} mÃ¡sodperc';
+	@override String get defaultSleepTimer => 'AlapÃ©rtelmezett elalvÃ¡si idÅ‘zÃ­tÅ‘';
 	@override String minutesUnit({required Object minutes}) => '${minutes} perc';
-	@override String get rememberTrackSelections => 'Sávválasztások megjegyzése sorozatonként/filmenként';
-	@override String get rememberTrackSelectionsDescription => 'Hang- és feliratválasztások megjegyzése címenként';
-	@override String get rememberTrackSelectionsBackendRule => 'A Plex minden választást fájlonként a szerveren ment; a Jellyfin a fiók „Választások megjegyzése” funkcióját is bekapcsolja; az Emby nem támogatott';
-	@override String get followServerTrackSelections => 'A szerver epizódonkénti sávválasztásának használata';
-	@override String get followServerTrackSelectionsDescription => 'Epizódváltáskor a szerveren kiválasztott hang és felirat lép életbe az aktuális választás átvitele helyett';
-	@override String get resumeMusicOnLaunch => 'Zenei munkamenet megjegyzése';
-	@override String get resumeMusicOnLaunchDescription => 'Az alkalmazás indításakor az utolsó szám szüneteltetve nyílik meg ott, ahol abbamaradt';
-	@override String get showChapterMarkersOnTimeline => 'Fejezetjelölők megjelenítése az idősávon';
-	@override String get showChapterMarkersOnTimelineDescription => 'Az idősáv felosztása a fejezetek határainál';
-	@override String get specialsOrdering => 'Különkiadások epizódsorrendben';
-	@override String get specialsOrderingDescription => 'A különkiadások helye a sorozat lejátszási sorrendjében';
+	@override String get rememberTrackSelections => 'SÃ¡vvÃ¡lasztÃ¡sok megjegyzÃ©se sorozatonkÃ©nt/filmenkÃ©nt';
+	@override String get rememberTrackSelectionsDescription => 'Hang- Ã©s feliratvÃ¡lasztÃ¡sok megjegyzÃ©se cÃ­menkÃ©nt';
+	@override String get rememberTrackSelectionsBackendRule => 'A Plex minden vÃ¡lasztÃ¡st fÃ¡jlonkÃ©nt a szerveren ment; a Jellyfin a fiÃ³k â€žVÃ¡lasztÃ¡sok megjegyzÃ©seâ€ funkciÃ³jÃ¡t is bekapcsolja; az Emby nem tÃ¡mogatott';
+	@override String get followServerTrackSelections => 'A szerver epizÃ³donkÃ©nti sÃ¡vvÃ¡lasztÃ¡sÃ¡nak hasznÃ¡lata';
+	@override String get followServerTrackSelectionsDescription => 'EpizÃ³dvÃ¡ltÃ¡skor a szerveren kivÃ¡lasztott hang Ã©s felirat lÃ©p Ã©letbe az aktuÃ¡lis vÃ¡lasztÃ¡s Ã¡tvitele helyett';
+	@override String get resumeMusicOnLaunch => 'Zenei munkamenet megjegyzÃ©se';
+	@override String get resumeMusicOnLaunchDescription => 'Az alkalmazÃ¡s indÃ­tÃ¡sakor az utolsÃ³ szÃ¡m szÃ¼neteltetve nyÃ­lik meg ott, ahol abbamaradt';
+	@override String get showChapterMarkersOnTimeline => 'FejezetjelÃ¶lÅ‘k megjelenÃ­tÃ©se az idÅ‘sÃ¡von';
+	@override String get showChapterMarkersOnTimelineDescription => 'Az idÅ‘sÃ¡v felosztÃ¡sa a fejezetek hatÃ¡rainÃ¡l';
+	@override String get specialsOrdering => 'KÃ¼lÃ¶nkiadÃ¡sok epizÃ³dsorrendben';
+	@override String get specialsOrderingDescription => 'A kÃ¼lÃ¶nkiadÃ¡sok helye a sorozat lejÃ¡tszÃ¡si sorrendjÃ©ben';
 	@override String get specialsOrderingServer => 'Szerver szerinti sorrend';
-	@override String get specialsOrderingAirDate => 'Adás dátuma szerint közbeszúrva';
-	@override String get specialsOrderingLast => 'A normál évadok után';
-	@override String get clickVideoTogglesPlayback => 'Kattintás a videóra a lejátszás/szünet váltásához';
-	@override String get clickVideoTogglesPlaybackDescription => 'A videóra kattintva vált a lejátszás/szünet, a vezérlők megjelenítése helyett.';
-	@override String get videoPlayerControls => 'Videólejátszó vezérlői';
-	@override String get keyboardShortcuts => 'Billentyűparancsok';
-	@override String get keyboardShortcutsDescription => 'Billentyűparancsok testreszabása';
-	@override String get videoPlayerNavigation => 'Videólejátszó-navigáció';
-	@override String get videoPlayerNavigationDescription => 'A nyílbillentyűk használata a videólejátszó vezérlői közötti navigáláshoz';
-	@override String get watchTogetherRelay => 'Watch Together-relé';
-	@override String get watchTogetherRelayDescription => 'Nyilvános Open Watch Party-relék, hacsak nem adsz meg sajátot';
+	@override String get specialsOrderingAirDate => 'AdÃ¡s dÃ¡tuma szerint kÃ¶zbeszÃºrva';
+	@override String get specialsOrderingLast => 'A normÃ¡l Ã©vadok utÃ¡n';
+	@override String get clickVideoTogglesPlayback => 'KattintÃ¡s a videÃ³ra a lejÃ¡tszÃ¡s/szÃ¼net vÃ¡ltÃ¡sÃ¡hoz';
+	@override String get clickVideoTogglesPlaybackDescription => 'A videÃ³ra kattintva vÃ¡lt a lejÃ¡tszÃ¡s/szÃ¼net, a vezÃ©rlÅ‘k megjelenÃ­tÃ©se helyett.';
+	@override String get videoPlayerControls => 'VideÃ³lejÃ¡tszÃ³ vezÃ©rlÅ‘i';
+	@override String get keyboardShortcuts => 'BillentyÅ±parancsok';
+	@override String get keyboardShortcutsDescription => 'BillentyÅ±parancsok testreszabÃ¡sa';
+	@override String get videoPlayerNavigation => 'VideÃ³lejÃ¡tszÃ³-navigÃ¡ciÃ³';
+	@override String get videoPlayerNavigationDescription => 'A nyÃ­lbillentyÅ±k hasznÃ¡lata a videÃ³lejÃ¡tszÃ³ vezÃ©rlÅ‘i kÃ¶zÃ¶tti navigÃ¡lÃ¡shoz';
+	@override String get watchTogetherRelay => 'Watch Together-relÃ©';
+	@override String get watchTogetherRelayDescription => 'NyilvÃ¡nos Open Watch Party-relÃ©k, hacsak nem adsz meg sajÃ¡tot';
 	@override String get watchTogetherRelayHint => 'https://my-relay.example.com';
-	@override String get watchTogetherRelayInvalid => 'Adj meg egy érvényes HTTP- vagy HTTPS-alapú relészerver-URL-t.';
-	@override String get crashReporting => 'Összeomlási jelentések';
-	@override String get crashReportingDescription => 'Összeomlási jelentések küldése az alkalmazás fejlesztésének elősegítéséhez';
-	@override String get debugLogging => 'Hibakeresési naplózás';
-	@override String get debugLoggingDescription => 'Részletes naplózás engedélyezése a hibaelhárításhoz';
-	@override String get viewLogs => 'Naplók megtekintése';
-	@override String get viewLogsDescription => 'Alkalmazásnaplók megtekintése';
-	@override String get clearImageCache => 'Képgyorsítótár törlése';
-	@override String get clearImageCacheDescription => 'Törli a gyorsítótárazott borítókat és miniatűröket. A képek lassabban tölthetők be, amíg újra le nem töltődnek.';
-	@override String get clearImageCacheSuccess => 'A képgyorsítótár sikeresen törölve';
-	@override String get resetSettings => 'Beállítások visszaállítása';
-	@override String get resetSettingsDescription => 'Az alapértelmezett beállítások visszaállítása. Ez a művelet nem vonható vissza.';
-	@override String get resetSettingsSuccess => 'A beállítások sikeresen visszaállítva';
-	@override String get backup => 'Biztonsági mentés';
-	@override String get exportSettings => 'Beállítások exportálása';
-	@override String get exportSettingsDescription => 'Beállítások mentése fájlba';
-	@override String get exportSettingsSuccess => 'Beállítások exportálva';
-	@override String get importSettings => 'Beállítások importálása';
-	@override String get importSettingsDescription => 'Beállítások visszaállítása fájlból';
-	@override String get importSettingsConfirm => 'Ez felülírja a jelenlegi beállításaidat. Folytatod?';
-	@override String get importSettingsSuccess => 'Beállítások importálva';
-	@override String get importSettingsInvalidFile => 'Ez a fájl nem érvényes Plezy-beállításexport';
-	@override String get importSettingsNoUser => 'Jelentkezz be a beállítások importálása előtt';
-	@override String get shortcutsReset => 'A billentyűparancsok visszaálltak az alapértelmezettekre';
-	@override String get resetShortcutsConfirm => 'Ezzel az egyéni billentyűparancsaid helyére az alapértelmezettek kerülnek. Folytatod?';
-	@override String get about => 'Névjegy';
-	@override String get aboutDescription => 'Alkalmazásadatok és licencek';
-	@override String get updates => 'Frissítések';
-	@override String get updateAvailable => 'Frissítés érhető el';
-	@override String get checkForUpdates => 'Frissítések keresése';
-	@override String get autoCheckUpdatesOnStartup => 'Frissítések automatikus keresése indításkor';
-	@override String get autoCheckUpdatesOnStartupDescription => 'Értesítés küldése indításkor, ha új frissítés érhető el';
-	@override String get validationErrorEnterNumber => 'Adj meg egy érvényes számot';
-	@override String validationErrorDuration({required Object min, required Object max, required Object unit}) => 'Az időtartamnak ${min} és ${max} ${unit} között kell lennie';
-	@override String shortcutAlreadyAssigned({required Object action}) => 'A billentyűparancs már hozzá van rendelve a következőhöz: ${action}';
-	@override String shortcutUpdated({required Object action}) => 'Billentyűparancs frissítve a következőhöz: ${action}';
-	@override String get saveFailed => 'Nem sikerült menteni a módosításokat. Próbáld újra.';
-	@override String get autoPlayAndSkip => 'Automatikus lejátszás és átugrás';
-	@override String get autoPlayNextEpisode => 'Következő epizód automatikus lejátszása';
-	@override String get autoPlayNextEpisodeDescription => 'A következő epizód automatikus elindítása, amikor az aktuális véget ér';
-	@override String get shuffleStartsFromBeginning => 'Véletlenszerű lejátszás az elejétől';
-	@override String get shuffleStartsFromBeginningDescription => 'Minden epizód az elejétől indul véletlenszerű lejátszáskor a folytatás helyett';
-	@override String get playNextCountdown => 'Visszaszámlálás a következő epizódig';
-	@override String get playNextCountdownImmediate => 'Azonnali lejátszás';
-	@override String get skipIntroMode => 'Intró átugrása';
-	@override String get skipIntroModeOffDescription => 'Az intrók normálisan lejátszódnak, átugró gomb nélkül';
-	@override String get skipIntroModeButtonDescription => 'Átugró gomb megjelenítése az intró kezdetekor';
-	@override String get skipIntroModeAutoDescription => 'Az intrók automatikus átugrása az alábbi késleltetés után';
-	@override String get skipCreditsMode => 'Stáblista átugrása';
-	@override String get skipCreditsModeOffDescription => 'A stáblista normálisan lejátszódik, átugró gomb nélkül';
-	@override String get skipCreditsModeButtonDescription => 'Átugró gomb megjelenítése a stáblista kezdetekor';
-	@override String get skipCreditsModeAutoDescription => 'A stáblista automatikus átugrása és a következő epizód lejátszása';
+	@override String get watchTogetherRelayInvalid => 'Adj meg egy Ã©rvÃ©nyes HTTP- vagy HTTPS-alapÃº relÃ©szerver-URL-t.';
+	@override String get crashReporting => 'Ã–sszeomlÃ¡si jelentÃ©sek';
+	@override String get crashReportingDescription => 'Ã–sszeomlÃ¡si jelentÃ©sek kÃ¼ldÃ©se az alkalmazÃ¡s fejlesztÃ©sÃ©nek elÅ‘segÃ­tÃ©sÃ©hez';
+	@override String get debugLogging => 'HibakeresÃ©si naplÃ³zÃ¡s';
+	@override String get debugLoggingDescription => 'RÃ©szletes naplÃ³zÃ¡s engedÃ©lyezÃ©se a hibaelhÃ¡rÃ­tÃ¡shoz';
+	@override String get viewLogs => 'NaplÃ³k megtekintÃ©se';
+	@override String get viewLogsDescription => 'AlkalmazÃ¡snaplÃ³k megtekintÃ©se';
+	@override String get clearImageCache => 'KÃ©pgyorsÃ­tÃ³tÃ¡r tÃ¶rlÃ©se';
+	@override String get clearImageCacheDescription => 'TÃ¶rli a gyorsÃ­tÃ³tÃ¡razott borÃ­tÃ³kat Ã©s miniatÅ±rÃ¶ket. A kÃ©pek lassabban tÃ¶lthetÅ‘k be, amÃ­g Ãºjra le nem tÃ¶ltÅ‘dnek.';
+	@override String get clearImageCacheSuccess => 'A kÃ©pgyorsÃ­tÃ³tÃ¡r sikeresen tÃ¶rÃ¶lve';
+	@override String get resetSettings => 'BeÃ¡llÃ­tÃ¡sok visszaÃ¡llÃ­tÃ¡sa';
+	@override String get resetSettingsDescription => 'Az alapÃ©rtelmezett beÃ¡llÃ­tÃ¡sok visszaÃ¡llÃ­tÃ¡sa. Ez a mÅ±velet nem vonhatÃ³ vissza.';
+	@override String get resetSettingsSuccess => 'A beÃ¡llÃ­tÃ¡sok sikeresen visszaÃ¡llÃ­tva';
+	@override String get backup => 'BiztonsÃ¡gi mentÃ©s';
+	@override String get exportSettings => 'BeÃ¡llÃ­tÃ¡sok exportÃ¡lÃ¡sa';
+	@override String get exportSettingsDescription => 'BeÃ¡llÃ­tÃ¡sok mentÃ©se fÃ¡jlba';
+	@override String get exportSettingsSuccess => 'BeÃ¡llÃ­tÃ¡sok exportÃ¡lva';
+	@override String get importSettings => 'BeÃ¡llÃ­tÃ¡sok importÃ¡lÃ¡sa';
+	@override String get importSettingsDescription => 'BeÃ¡llÃ­tÃ¡sok visszaÃ¡llÃ­tÃ¡sa fÃ¡jlbÃ³l';
+	@override String get importSettingsConfirm => 'Ez felÃ¼lÃ­rja a jelenlegi beÃ¡llÃ­tÃ¡saidat. Folytatod?';
+	@override String get importSettingsSuccess => 'BeÃ¡llÃ­tÃ¡sok importÃ¡lva';
+	@override String get importSettingsInvalidFile => 'Ez a fÃ¡jl nem Ã©rvÃ©nyes Frenzy-beÃ¡llÃ­tÃ¡sexport';
+	@override String get importSettingsNoUser => 'Jelentkezz be a beÃ¡llÃ­tÃ¡sok importÃ¡lÃ¡sa elÅ‘tt';
+	@override String get shortcutsReset => 'A billentyÅ±parancsok visszaÃ¡lltak az alapÃ©rtelmezettekre';
+	@override String get resetShortcutsConfirm => 'Ezzel az egyÃ©ni billentyÅ±parancsaid helyÃ©re az alapÃ©rtelmezettek kerÃ¼lnek. Folytatod?';
+	@override String get about => 'NÃ©vjegy';
+	@override String get aboutDescription => 'AlkalmazÃ¡sadatok Ã©s licencek';
+	@override String get updates => 'FrissÃ­tÃ©sek';
+	@override String get updateAvailable => 'FrissÃ­tÃ©s Ã©rhetÅ‘ el';
+	@override String get checkForUpdates => 'FrissÃ­tÃ©sek keresÃ©se';
+	@override String get autoCheckUpdatesOnStartup => 'FrissÃ­tÃ©sek automatikus keresÃ©se indÃ­tÃ¡skor';
+	@override String get autoCheckUpdatesOnStartupDescription => 'Ã‰rtesÃ­tÃ©s kÃ¼ldÃ©se indÃ­tÃ¡skor, ha Ãºj frissÃ­tÃ©s Ã©rhetÅ‘ el';
+	@override String get validationErrorEnterNumber => 'Adj meg egy Ã©rvÃ©nyes szÃ¡mot';
+	@override String validationErrorDuration({required Object min, required Object max, required Object unit}) => 'Az idÅ‘tartamnak ${min} Ã©s ${max} ${unit} kÃ¶zÃ¶tt kell lennie';
+	@override String shortcutAlreadyAssigned({required Object action}) => 'A billentyÅ±parancs mÃ¡r hozzÃ¡ van rendelve a kÃ¶vetkezÅ‘hÃ¶z: ${action}';
+	@override String shortcutUpdated({required Object action}) => 'BillentyÅ±parancs frissÃ­tve a kÃ¶vetkezÅ‘hÃ¶z: ${action}';
+	@override String get saveFailed => 'Nem sikerÃ¼lt menteni a mÃ³dosÃ­tÃ¡sokat. PrÃ³bÃ¡ld Ãºjra.';
+	@override String get autoPlayAndSkip => 'Automatikus lejÃ¡tszÃ¡s Ã©s Ã¡tugrÃ¡s';
+	@override String get autoPlayNextEpisode => 'KÃ¶vetkezÅ‘ epizÃ³d automatikus lejÃ¡tszÃ¡sa';
+	@override String get autoPlayNextEpisodeDescription => 'A kÃ¶vetkezÅ‘ epizÃ³d automatikus elindÃ­tÃ¡sa, amikor az aktuÃ¡lis vÃ©get Ã©r';
+	@override String get shuffleStartsFromBeginning => 'VÃ©letlenszerÅ± lejÃ¡tszÃ¡s az elejÃ©tÅ‘l';
+	@override String get shuffleStartsFromBeginningDescription => 'Minden epizÃ³d az elejÃ©tÅ‘l indul vÃ©letlenszerÅ± lejÃ¡tszÃ¡skor a folytatÃ¡s helyett';
+	@override String get playNextCountdown => 'VisszaszÃ¡mlÃ¡lÃ¡s a kÃ¶vetkezÅ‘ epizÃ³dig';
+	@override String get playNextCountdownImmediate => 'Azonnali lejÃ¡tszÃ¡s';
+	@override String get skipIntroMode => 'IntrÃ³ Ã¡tugrÃ¡sa';
+	@override String get skipIntroModeOffDescription => 'Az intrÃ³k normÃ¡lisan lejÃ¡tszÃ³dnak, Ã¡tugrÃ³ gomb nÃ©lkÃ¼l';
+	@override String get skipIntroModeButtonDescription => 'ÃtugrÃ³ gomb megjelenÃ­tÃ©se az intrÃ³ kezdetekor';
+	@override String get skipIntroModeAutoDescription => 'Az intrÃ³k automatikus Ã¡tugrÃ¡sa az alÃ¡bbi kÃ©sleltetÃ©s utÃ¡n';
+	@override String get skipCreditsMode => 'StÃ¡blista Ã¡tugrÃ¡sa';
+	@override String get skipCreditsModeOffDescription => 'A stÃ¡blista normÃ¡lisan lejÃ¡tszÃ³dik, Ã¡tugrÃ³ gomb nÃ©lkÃ¼l';
+	@override String get skipCreditsModeButtonDescription => 'ÃtugrÃ³ gomb megjelenÃ­tÃ©se a stÃ¡blista kezdetekor';
+	@override String get skipCreditsModeAutoDescription => 'A stÃ¡blista automatikus Ã¡tugrÃ¡sa Ã©s a kÃ¶vetkezÅ‘ epizÃ³d lejÃ¡tszÃ¡sa';
 	@override String get skipMarkerModeOff => 'Ki';
-	@override String get skipMarkerModeButton => 'Gomb megjelenítése';
+	@override String get skipMarkerModeButton => 'Gomb megjelenÃ­tÃ©se';
 	@override String get skipMarkerModeAuto => 'Automatikus';
-	@override String get forceSkipMarkerFallback => 'Tartalék jelölők kényszerítése';
-	@override String get forceSkipMarkerFallbackDescription => 'Fejezetcím-minták használata akkor is, ha a Plex rendelkezik jelölőkkel';
-	@override String get autoSkipDelay => 'Automatikus átugrás késleltetése';
-	@override String autoSkipDelayDescription({required Object seconds}) => 'Várakozás ${seconds} másodpercig az automatikus átugrás előtt';
-	@override String get introPattern => 'Intrójelölő mintája';
-	@override String get introPatternDescription => 'Reguláris kifejezés az intrójelölők illesztéséhez a fejezetcímekben';
-	@override String get creditsPattern => 'Stáblistajelölő mintája';
-	@override String get creditsPatternDescription => 'Reguláris kifejezés a stáblistajelölők illesztéséhez a fejezetcímekben';
-	@override String get invalidRegex => 'Érvénytelen reguláris kifejezés';
-	@override String get regex => 'Reguláris kifejezés';
-	@override String get downloads => 'Letöltések';
-	@override String get downloadLocationDescription => 'Válaszd ki a letöltött tartalom tárolási helyét';
-	@override String get downloadLocationDefault => 'Alapértelmezett (alkalmazástárhely)';
-	@override String get downloadLocationCustom => 'Egyéni hely';
-	@override String get selectFolder => 'Mappa kiválasztása';
-	@override String get resetToDefault => 'Visszaállítás alapértelmezettre';
+	@override String get forceSkipMarkerFallback => 'TartalÃ©k jelÃ¶lÅ‘k kÃ©nyszerÃ­tÃ©se';
+	@override String get forceSkipMarkerFallbackDescription => 'FejezetcÃ­m-mintÃ¡k hasznÃ¡lata akkor is, ha a Plex rendelkezik jelÃ¶lÅ‘kkel';
+	@override String get autoSkipDelay => 'Automatikus Ã¡tugrÃ¡s kÃ©sleltetÃ©se';
+	@override String autoSkipDelayDescription({required Object seconds}) => 'VÃ¡rakozÃ¡s ${seconds} mÃ¡sodpercig az automatikus Ã¡tugrÃ¡s elÅ‘tt';
+	@override String get introPattern => 'IntrÃ³jelÃ¶lÅ‘ mintÃ¡ja';
+	@override String get introPatternDescription => 'RegulÃ¡ris kifejezÃ©s az intrÃ³jelÃ¶lÅ‘k illesztÃ©sÃ©hez a fejezetcÃ­mekben';
+	@override String get creditsPattern => 'StÃ¡blistajelÃ¶lÅ‘ mintÃ¡ja';
+	@override String get creditsPatternDescription => 'RegulÃ¡ris kifejezÃ©s a stÃ¡blistajelÃ¶lÅ‘k illesztÃ©sÃ©hez a fejezetcÃ­mekben';
+	@override String get invalidRegex => 'Ã‰rvÃ©nytelen regulÃ¡ris kifejezÃ©s';
+	@override String get regex => 'RegulÃ¡ris kifejezÃ©s';
+	@override String get downloads => 'LetÃ¶ltÃ©sek';
+	@override String get downloadLocationDescription => 'VÃ¡laszd ki a letÃ¶ltÃ¶tt tartalom tÃ¡rolÃ¡si helyÃ©t';
+	@override String get downloadLocationDefault => 'AlapÃ©rtelmezett (alkalmazÃ¡stÃ¡rhely)';
+	@override String get downloadLocationCustom => 'EgyÃ©ni hely';
+	@override String get selectFolder => 'Mappa kivÃ¡lasztÃ¡sa';
+	@override String get resetToDefault => 'VisszaÃ¡llÃ­tÃ¡s alapÃ©rtelmezettre';
 	@override String currentPath({required Object path}) => 'Jelenlegi: ${path}';
-	@override String get downloadLocationChanged => 'A letöltési hely megváltozott';
-	@override String get downloadLocationReset => 'A letöltési hely visszaállt az alapértelmezettre';
-	@override String get downloadLocationInvalid => 'A kiválasztott mappa nem írható';
-	@override String get downloadLocationPickerUnavailable => 'A mappaválasztás ezen az eszközön nem érhető el';
-	@override String get downloadOnWifiOnly => 'Letöltés csak Wi-Fi-n';
-	@override String get downloadOnWifiOnlyDescription => 'Letöltések megakadályozása mobiladat-használat esetén';
-	@override String get autoRemoveWatchedDownloads => 'Megnézett letöltések automatikus eltávolítása';
-	@override String get autoRemoveWatchedDownloadsDescription => 'A megnézett letöltések automatikus törlése';
-	@override String get cellularDownloadBlocked => 'A letöltések mobilhálózaton le vannak tiltva. Használj Wi-Fi-t, vagy módosítsd a beállítást.';
-	@override String get maxVolume => 'Maximális hangerő';
-	@override String get maxVolumeDescription => 'A hangerő 100% fölé emelésének engedélyezése halk tartalmak esetén';
+	@override String get downloadLocationChanged => 'A letÃ¶ltÃ©si hely megvÃ¡ltozott';
+	@override String get downloadLocationReset => 'A letÃ¶ltÃ©si hely visszaÃ¡llt az alapÃ©rtelmezettre';
+	@override String get downloadLocationInvalid => 'A kivÃ¡lasztott mappa nem Ã­rhatÃ³';
+	@override String get downloadLocationPickerUnavailable => 'A mappavÃ¡lasztÃ¡s ezen az eszkÃ¶zÃ¶n nem Ã©rhetÅ‘ el';
+	@override String get downloadOnWifiOnly => 'LetÃ¶ltÃ©s csak Wi-Fi-n';
+	@override String get downloadOnWifiOnlyDescription => 'LetÃ¶ltÃ©sek megakadÃ¡lyozÃ¡sa mobiladat-hasznÃ¡lat esetÃ©n';
+	@override String get autoRemoveWatchedDownloads => 'MegnÃ©zett letÃ¶ltÃ©sek automatikus eltÃ¡volÃ­tÃ¡sa';
+	@override String get autoRemoveWatchedDownloadsDescription => 'A megnÃ©zett letÃ¶ltÃ©sek automatikus tÃ¶rlÃ©se';
+	@override String get cellularDownloadBlocked => 'A letÃ¶ltÃ©sek mobilhÃ¡lÃ³zaton le vannak tiltva. HasznÃ¡lj Wi-Fi-t, vagy mÃ³dosÃ­tsd a beÃ¡llÃ­tÃ¡st.';
+	@override String get maxVolume => 'MaximÃ¡lis hangerÅ‘';
+	@override String get maxVolumeDescription => 'A hangerÅ‘ 100% fÃ¶lÃ© emelÃ©sÃ©nek engedÃ©lyezÃ©se halk tartalmak esetÃ©n';
 	@override String maxVolumePercent({required Object percent}) => '${percent}%';
 	@override String get discordRichPresence => 'Discord Rich Presence';
-	@override String get discordRichPresenceDescription => 'Megjeleníti a Discordon, hogy éppen mit nézel';
-	@override String get services => 'Szolgáltatások';
-	@override String get servicesDescription => 'Trakt, MyAnimeList, Seerr és egyéb szolgáltatások csatlakoztatása';
-	@override String get manageLibrariesDescription => 'Könyvtárak sorrendjének módosítása és elrejtése';
-	@override String get companionRemoteServer => 'Kísérőtávirányító szervere';
-	@override String get companionRemoteServerDescription => 'Lehetővé teszi, hogy a hálózaton lévő mobileszközökről vezéreld az alkalmazást';
-	@override String get companionRemoteServerStartFailed => 'Nem sikerült elindítani a kísérőtávirányító szerverét';
-	@override String get companionRemoteServerStopFailed => 'Nem sikerült leállítani a kísérőtávirányító szerverét';
-	@override String get autoPip => 'Automatikus kép a képben (PiP)';
-	@override String get autoPipDescription => 'Lejátszás közben az alkalmazás elhagyásakor automatikusan kép a képben módra vált';
-	@override String get matchContentFrameRate => 'Képkockasebesség illesztése a tartalomhoz';
-	@override String get matchContentFrameRateDescription => 'A kijelző frissítési frekvenciájának igazítása a videóhoz';
-	@override String get matchContentResolution => 'Igazítás a tartalom felbontásához';
-	@override String get matchContentResolutionDescription => 'A kijelzőt a videó natív felbontására váltja, hogy a felskálázást a tévé végezze. Lejátszás közben a menük és a feliratok is felskálázódnak';
-	@override String get matchRefreshRate => 'Frissítési frekvencia illesztése';
-	@override String get matchRefreshRateDescription => 'A kijelző frissítési frekvenciájának igazítása teljes képernyőn';
-	@override String get matchDynamicRange => 'Dinamikatartomány illesztése';
-	@override String get matchDynamicRangeDescription => 'HDR bekapcsolása HDR-tartalmak esetén, majd visszaváltás SDR-re';
-	@override String get displaySwitchDelay => 'Kijelzőváltási késleltetés';
-	@override String get tunneledPlayback => 'Alagutas lejátszás';
-	@override String get tunneledPlaybackDescription => 'Videóalagút használata. Tiltsd le, ha HDR-lejátszáskor fekete a kép vagy akadozik a mozgás.';
-	@override String get audioPassthrough => 'Hangtovábbítás (passthrough)';
-	@override String get audioPassthroughDescription => 'Dolby/DTS-hang továbbítása az erősítőre vagy a TV-re újrakódolás nélkül, a térhangzás megőrzésével. Kapcsold ki, ha nincs hang.';
-	@override String get audioPassthroughDescriptionApple => 'Az Apple natív Dolby-dekóderének használata Dolby Digital Plushoz, az Atmost is beleértve. A DTS és a TrueHD továbbra is többcsatornás PCM-ként szól. Kapcsold ki, ha nincs hang.';
-	@override String get audioPassthroughDescriptionAppleSpatial => 'Az Apple natív Dolby-dekóderének használata Dolby Digital Plushoz, az Atmost is beleértve. iOS, iPadOS és tvOS 26 vagy újabb rendszeren a TrueHD Atmos és a DTS:X térbeli hangzásként szól. A többi DTS- és TrueHD-sáv többcsatornás PCM-ként szól. Kapcsold ki, ha nincs hang.';
-	@override String get audioPassthroughOverriddenByNormalization => 'Ki, amíg a hangerőnormalizálás be van kapcsolva';
-	@override String get audioChannelLimit => 'Hangcsatornák';
-	@override String get audioChannelLimitDescription => 'A dekódolt hang lekeverése olyan hangszórókhoz, fejhallgatókhoz vagy HDMI-rendszerekhez, amelyek nem tudják lejátszani az összes csatornát';
+	@override String get discordRichPresenceDescription => 'MegjelenÃ­ti a Discordon, hogy Ã©ppen mit nÃ©zel';
+	@override String get services => 'SzolgÃ¡ltatÃ¡sok';
+	@override String get servicesDescription => 'Trakt, MyAnimeList, Seerr Ã©s egyÃ©b szolgÃ¡ltatÃ¡sok csatlakoztatÃ¡sa';
+	@override String get manageLibrariesDescription => 'KÃ¶nyvtÃ¡rak sorrendjÃ©nek mÃ³dosÃ­tÃ¡sa Ã©s elrejtÃ©se';
+	@override String get companionRemoteServer => 'KÃ­sÃ©rÅ‘tÃ¡virÃ¡nyÃ­tÃ³ szervere';
+	@override String get companionRemoteServerDescription => 'LehetÅ‘vÃ© teszi, hogy a hÃ¡lÃ³zaton lÃ©vÅ‘ mobileszkÃ¶zÃ¶krÅ‘l vezÃ©reld az alkalmazÃ¡st';
+	@override String get companionRemoteServerStartFailed => 'Nem sikerÃ¼lt elindÃ­tani a kÃ­sÃ©rÅ‘tÃ¡virÃ¡nyÃ­tÃ³ szerverÃ©t';
+	@override String get companionRemoteServerStopFailed => 'Nem sikerÃ¼lt leÃ¡llÃ­tani a kÃ­sÃ©rÅ‘tÃ¡virÃ¡nyÃ­tÃ³ szerverÃ©t';
+	@override String get autoPip => 'Automatikus kÃ©p a kÃ©pben (PiP)';
+	@override String get autoPipDescription => 'LejÃ¡tszÃ¡s kÃ¶zben az alkalmazÃ¡s elhagyÃ¡sakor automatikusan kÃ©p a kÃ©pben mÃ³dra vÃ¡lt';
+	@override String get matchContentFrameRate => 'KÃ©pkockasebessÃ©g illesztÃ©se a tartalomhoz';
+	@override String get matchContentFrameRateDescription => 'A kijelzÅ‘ frissÃ­tÃ©si frekvenciÃ¡jÃ¡nak igazÃ­tÃ¡sa a videÃ³hoz';
+	@override String get matchContentResolution => 'IgazÃ­tÃ¡s a tartalom felbontÃ¡sÃ¡hoz';
+	@override String get matchContentResolutionDescription => 'A kijelzÅ‘t a videÃ³ natÃ­v felbontÃ¡sÃ¡ra vÃ¡ltja, hogy a felskÃ¡lÃ¡zÃ¡st a tÃ©vÃ© vÃ©gezze. LejÃ¡tszÃ¡s kÃ¶zben a menÃ¼k Ã©s a feliratok is felskÃ¡lÃ¡zÃ³dnak';
+	@override String get matchRefreshRate => 'FrissÃ­tÃ©si frekvencia illesztÃ©se';
+	@override String get matchRefreshRateDescription => 'A kijelzÅ‘ frissÃ­tÃ©si frekvenciÃ¡jÃ¡nak igazÃ­tÃ¡sa teljes kÃ©pernyÅ‘n';
+	@override String get matchDynamicRange => 'DinamikatartomÃ¡ny illesztÃ©se';
+	@override String get matchDynamicRangeDescription => 'HDR bekapcsolÃ¡sa HDR-tartalmak esetÃ©n, majd visszavÃ¡ltÃ¡s SDR-re';
+	@override String get displaySwitchDelay => 'KijelzÅ‘vÃ¡ltÃ¡si kÃ©sleltetÃ©s';
+	@override String get tunneledPlayback => 'Alagutas lejÃ¡tszÃ¡s';
+	@override String get tunneledPlaybackDescription => 'VideÃ³alagÃºt hasznÃ¡lata. Tiltsd le, ha HDR-lejÃ¡tszÃ¡skor fekete a kÃ©p vagy akadozik a mozgÃ¡s.';
+	@override String get audioPassthrough => 'HangtovÃ¡bbÃ­tÃ¡s (passthrough)';
+	@override String get audioPassthroughDescription => 'Dolby/DTS-hang tovÃ¡bbÃ­tÃ¡sa az erÅ‘sÃ­tÅ‘re vagy a TV-re ÃºjrakÃ³dolÃ¡s nÃ©lkÃ¼l, a tÃ©rhangzÃ¡s megÅ‘rzÃ©sÃ©vel. Kapcsold ki, ha nincs hang.';
+	@override String get audioPassthroughDescriptionApple => 'Az Apple natÃ­v Dolby-dekÃ³derÃ©nek hasznÃ¡lata Dolby Digital Plushoz, az Atmost is beleÃ©rtve. A DTS Ã©s a TrueHD tovÃ¡bbra is tÃ¶bbcsatornÃ¡s PCM-kÃ©nt szÃ³l. Kapcsold ki, ha nincs hang.';
+	@override String get audioPassthroughDescriptionAppleSpatial => 'Az Apple natÃ­v Dolby-dekÃ³derÃ©nek hasznÃ¡lata Dolby Digital Plushoz, az Atmost is beleÃ©rtve. iOS, iPadOS Ã©s tvOS 26 vagy Ãºjabb rendszeren a TrueHD Atmos Ã©s a DTS:X tÃ©rbeli hangzÃ¡skÃ©nt szÃ³l. A tÃ¶bbi DTS- Ã©s TrueHD-sÃ¡v tÃ¶bbcsatornÃ¡s PCM-kÃ©nt szÃ³l. Kapcsold ki, ha nincs hang.';
+	@override String get audioPassthroughOverriddenByNormalization => 'Ki, amÃ­g a hangerÅ‘normalizÃ¡lÃ¡s be van kapcsolva';
+	@override String get audioChannelLimit => 'HangcsatornÃ¡k';
+	@override String get audioChannelLimitDescription => 'A dekÃ³dolt hang lekeverÃ©se olyan hangszÃ³rÃ³khoz, fejhallgatÃ³khoz vagy HDMI-rendszerekhez, amelyek nem tudjÃ¡k lejÃ¡tszani az Ã¶sszes csatornÃ¡t';
 	@override String get audioChannelLimitOriginal => 'Eredeti';
-	@override String get audioChannelLimitOriginalDescription => 'A sáv összes csatornájának lejátszása';
+	@override String get audioChannelLimitOriginalDescription => 'A sÃ¡v Ã¶sszes csatornÃ¡jÃ¡nak lejÃ¡tszÃ¡sa';
 	@override String get audioChannelLimitSurround51 => 'Legfeljebb 5.1';
-	@override String get audioChannelLimitSurround51Description => '7.1 lekeverése 5.1-re olyan TV-khez és erősítőkhöz, amelyek csak 5.1-es PCM-et fogadnak. A hangtovábbítást nem érinti.';
-	@override String get audioChannelLimitStereo => 'Sztereó';
-	@override String get audioChannelLimitStereoDescription => 'Lekeverés két csatornára sztereó hangszórókhoz vagy fejhallgatóhoz. Kikapcsolja a hangtovábbítást.';
-	@override String get downmixCenterBoost => 'Középső csatorna kiemelése';
+	@override String get audioChannelLimitSurround51Description => '7.1 lekeverÃ©se 5.1-re olyan TV-khez Ã©s erÅ‘sÃ­tÅ‘khÃ¶z, amelyek csak 5.1-es PCM-et fogadnak. A hangtovÃ¡bbÃ­tÃ¡st nem Ã©rinti.';
+	@override String get audioChannelLimitStereo => 'SztereÃ³';
+	@override String get audioChannelLimitStereoDescription => 'LekeverÃ©s kÃ©t csatornÃ¡ra sztereÃ³ hangszÃ³rÃ³khoz vagy fejhallgatÃ³hoz. Kikapcsolja a hangtovÃ¡bbÃ­tÃ¡st.';
+	@override String get downmixCenterBoost => 'KÃ¶zÃ©psÅ‘ csatorna kiemelÃ©se';
 	@override String downmixCenterBoostValue({required Object db}) => '${db} dB';
-	@override String get downmixCenterBoostLabel => 'Kiemelés (dB)';
+	@override String get downmixCenterBoostLabel => 'KiemelÃ©s (dB)';
 	@override String get downmixCenterBoostShort => 'dB';
-	@override String get audioDownmixNormalize => 'Hangerő normalizálása lekeveréskor';
-	@override String get audioDownmixNormalizeDescription => 'A keverés szintjének csökkentése a torzítás elkerülésére. Kapcsold ki az eredeti hangerő megőrzéséhez (a hangos jelenetek torzíthatnak).';
-	@override String get dvConversionMode => 'Dolby Vision-átalakítás';
-	@override String get dvConversionModeDescription => 'Válaszd ki, hogyan legyenek kezelve a Dolby Vision Profile 7 fájlok.';
+	@override String get audioDownmixNormalize => 'HangerÅ‘ normalizÃ¡lÃ¡sa lekeverÃ©skor';
+	@override String get audioDownmixNormalizeDescription => 'A keverÃ©s szintjÃ©nek csÃ¶kkentÃ©se a torzÃ­tÃ¡s elkerÃ¼lÃ©sÃ©re. Kapcsold ki az eredeti hangerÅ‘ megÅ‘rzÃ©sÃ©hez (a hangos jelenetek torzÃ­thatnak).';
+	@override String get dvConversionMode => 'Dolby Vision-Ã¡talakÃ­tÃ¡s';
+	@override String get dvConversionModeDescription => 'VÃ¡laszd ki, hogyan legyenek kezelve a Dolby Vision Profile 7 fÃ¡jlok.';
 	@override String get dvConversionAuto => 'Automatikus';
-	@override String get dvConversionNative => 'Natív / letiltva';
-	@override String get dvConversionDv81 => 'P7 → P8.1';
-	@override String get dvConversionHevcStrip => 'P7 → HEVC';
-	@override String get dvConversionAutoDescription => 'Az eszköz képességeinek felismerése és szükség esetén a szokásos tartalék megoldás használata';
-	@override String get dvConversionNativeDescription => 'A natív DV7 kényszerítése és a DV-átalakítási újrapróbálkozás letiltása';
-	@override String get dvConversionDv81Description => 'A közvetlen RPU-átalakítás kényszerítése Dolby Vision Profile 8.1-re';
-	@override String get dvConversionHevcStripDescription => 'A Dolby Vision RPU/EL-rétegek eltávolítása és egyszerű HEVC-ként való megjelenítés';
-	@override String get disableDolbyVision => 'Dolby Vision letiltása';
-	@override String get disableDolbyVisionDescription => 'A Dolby Vision helyett a fájl HDR10 vagy HLG rétegének lejátszása, ha van ilyen';
-	@override String get hdrSdrConversion => 'HDR–SDR átalakítás';
-	@override String get hdrSdrConversionDescription => 'Válaszd ki, mi alakítsa át a HDR-videót, ha a kijelző nem tud HDR-t megjeleníteni.';
+	@override String get dvConversionNative => 'NatÃ­v / letiltva';
+	@override String get dvConversionDv81 => 'P7 â†’ P8.1';
+	@override String get dvConversionHevcStrip => 'P7 â†’ HEVC';
+	@override String get dvConversionAutoDescription => 'Az eszkÃ¶z kÃ©pessÃ©geinek felismerÃ©se Ã©s szÃ¼ksÃ©g esetÃ©n a szokÃ¡sos tartalÃ©k megoldÃ¡s hasznÃ¡lata';
+	@override String get dvConversionNativeDescription => 'A natÃ­v DV7 kÃ©nyszerÃ­tÃ©se Ã©s a DV-Ã¡talakÃ­tÃ¡si ÃºjraprÃ³bÃ¡lkozÃ¡s letiltÃ¡sa';
+	@override String get dvConversionDv81Description => 'A kÃ¶zvetlen RPU-Ã¡talakÃ­tÃ¡s kÃ©nyszerÃ­tÃ©se Dolby Vision Profile 8.1-re';
+	@override String get dvConversionHevcStripDescription => 'A Dolby Vision RPU/EL-rÃ©tegek eltÃ¡volÃ­tÃ¡sa Ã©s egyszerÅ± HEVC-kÃ©nt valÃ³ megjelenÃ­tÃ©s';
+	@override String get disableDolbyVision => 'Dolby Vision letiltÃ¡sa';
+	@override String get disableDolbyVisionDescription => 'A Dolby Vision helyett a fÃ¡jl HDR10 vagy HLG rÃ©tegÃ©nek lejÃ¡tszÃ¡sa, ha van ilyen';
+	@override String get hdrSdrConversion => 'HDRâ€“SDR Ã¡talakÃ­tÃ¡s';
+	@override String get hdrSdrConversionDescription => 'VÃ¡laszd ki, mi alakÃ­tsa Ã¡t a HDR-videÃ³t, ha a kijelzÅ‘ nem tud HDR-t megjelenÃ­teni.';
 	@override String get hdrSdrConversionAuto => 'Automatikus';
-	@override String get hdrSdrConversionAutoDescription => 'Eszköz Android 9-től, lejátszó a régebbi verziókon';
-	@override String get hdrSdrConversionDevice => 'Eszköz';
-	@override String get hdrSdrConversionDeviceDescription => 'Az eszköz videohardvere alakítja át. A leggyorsabb, de a színek az eszköztől függnek';
-	@override String get hdrSdrConversionPlayer => 'Lejátszó';
-	@override String get hdrSdrConversionPlayerDescription => 'A lejátszó alakítja át. Egységes színek, de a 4K akadozhat a gyengébb TV-boxokon';
+	@override String get hdrSdrConversionAutoDescription => 'EszkÃ¶z Android 9-tÅ‘l, lejÃ¡tszÃ³ a rÃ©gebbi verziÃ³kon';
+	@override String get hdrSdrConversionDevice => 'EszkÃ¶z';
+	@override String get hdrSdrConversionDeviceDescription => 'Az eszkÃ¶z videohardvere alakÃ­tja Ã¡t. A leggyorsabb, de a szÃ­nek az eszkÃ¶ztÅ‘l fÃ¼ggnek';
+	@override String get hdrSdrConversionPlayer => 'LejÃ¡tszÃ³';
+	@override String get hdrSdrConversionPlayerDescription => 'A lejÃ¡tszÃ³ alakÃ­tja Ã¡t. EgysÃ©ges szÃ­nek, de a 4K akadozhat a gyengÃ©bb TV-boxokon';
 	@override String get deinterlace => 'Deinterlacing';
-	@override String get deinterlaceDescription => 'Fésűfog-műtermékek eltávolítása a váltott soros videóból (csak mpv lejátszóval)';
+	@override String get deinterlaceDescription => 'FÃ©sÅ±fog-mÅ±termÃ©kek eltÃ¡volÃ­tÃ¡sa a vÃ¡ltott soros videÃ³bÃ³l (csak mpv lejÃ¡tszÃ³val)';
 	@override String get deinterlaceOff => 'Ki';
-	@override String get deinterlaceOffDescription => 'A váltott soros videó megjelenítése úgy, ahogy dekódolva lett';
-	@override String get deinterlaceVideo => 'Videó';
-	@override String get deinterlaceVideoDescription => 'Minden félképből teljes képkocka lesz. TV-re rögzített felvételekhez, például sporthoz, hírekhez és koncertekhez';
+	@override String get deinterlaceOffDescription => 'A vÃ¡ltott soros videÃ³ megjelenÃ­tÃ©se Ãºgy, ahogy dekÃ³dolva lett';
+	@override String get deinterlaceVideo => 'VideÃ³';
+	@override String get deinterlaceVideoDescription => 'Minden fÃ©lkÃ©pbÅ‘l teljes kÃ©pkocka lesz. TV-re rÃ¶gzÃ­tett felvÃ©telekhez, pÃ©ldÃ¡ul sporthoz, hÃ­rekhez Ã©s koncertekhez';
 	@override String get deinterlaceFilm => 'Film';
-	@override String get deinterlaceFilmDescription => 'A 29,97 fps-re telecine-eljárással átalakított filmek és animációk eredeti képkockáinak helyreállítása, ami gyakori az NTSC DVD-ken. A TV-re rögzített felvételek akadoznak. Az Élő TV a Videó módot használja';
-	@override String get requireProfileSelectionOnOpen => 'Profil kérése az alkalmazás megnyitásakor';
-	@override String get requireProfileSelectionOnOpenDescription => 'Profilválasztó megjelenítése minden alkalommal, amikor az alkalmazást megnyitod';
-	@override String get forceTvMode => 'TV-mód kényszerítése';
-	@override String get forceTvModeDescription => 'TV-elrendezés kényszerítése az automatikus felismeréssel nem rendelkező eszközökön. Újraindítást igényel.';
-	@override String get startInFullscreen => 'Indítás teljes képernyőn';
-	@override String get startInFullscreenDescription => 'A Plezy megnyitása teljes képernyős módban indításkor';
-	@override String get exitFullscreenOnPlayerClose => 'Kilépés a teljes képernyőből a lejátszó bezárásakor';
-	@override String get exitFullscreenOnPlayerCloseDescription => 'Automatikus kilépés a teljes képernyőből a videólejátszó bezárásakor';
-	@override String get autoHidePerformanceOverlay => 'Teljesítményadatok automatikus elrejtése';
-	@override String get autoHidePerformanceOverlayDescription => 'A teljesítményadatok elhalványítása a lejátszásvezérlőkkel együtt';
-	@override String get showNavBarLabels => 'Navigációs sáv címkéinek megjelenítése';
-	@override String get showNavBarLabelsDescription => 'Szöveges címkék megjelenítése a navigációs sáv ikonjai alatt';
-	@override String get startupSection => 'Indítási oldal';
-	@override String get showExploreTab => 'Felfedezés lap megjelenítése';
-	@override String get showExploreTabDescription => 'A Plex Discover és a csatlakoztatott követők tartalmait megjelenítő Felfedezés lap megjelenítése';
-	@override String get liveTvDefaultFavorites => 'Kedvenc csatornák alapértelmezés szerint';
-	@override String get liveTvDefaultFavoritesDescription => 'Csak a kedvenc csatornák megjelenítése az Élő TV megnyitásakor';
-	@override String get general => 'Általános';
-	@override String get generalDescription => 'Nyelv, indítás és ablakviselkedés';
-	@override String get languageAndRegion => 'Nyelv és régió';
-	@override String get startup => 'Indítás';
-	@override String get display => 'Kijelző';
-	@override String get libraryAndCards => 'Könyvtár és kártyák';
-	@override String get homeScreen => 'Kezdőképernyő';
-	@override String get navigation => 'Navigáció';
+	@override String get deinterlaceFilmDescription => 'A 29,97 fps-re telecine-eljÃ¡rÃ¡ssal Ã¡talakÃ­tott filmek Ã©s animÃ¡ciÃ³k eredeti kÃ©pkockÃ¡inak helyreÃ¡llÃ­tÃ¡sa, ami gyakori az NTSC DVD-ken. A TV-re rÃ¶gzÃ­tett felvÃ©telek akadoznak. Az Ã‰lÅ‘ TV a VideÃ³ mÃ³dot hasznÃ¡lja';
+	@override String get requireProfileSelectionOnOpen => 'Profil kÃ©rÃ©se az alkalmazÃ¡s megnyitÃ¡sakor';
+	@override String get requireProfileSelectionOnOpenDescription => 'ProfilvÃ¡lasztÃ³ megjelenÃ­tÃ©se minden alkalommal, amikor az alkalmazÃ¡st megnyitod';
+	@override String get forceTvMode => 'TV-mÃ³d kÃ©nyszerÃ­tÃ©se';
+	@override String get forceTvModeDescription => 'TV-elrendezÃ©s kÃ©nyszerÃ­tÃ©se az automatikus felismerÃ©ssel nem rendelkezÅ‘ eszkÃ¶zÃ¶kÃ¶n. ÃšjraindÃ­tÃ¡st igÃ©nyel.';
+	@override String get startInFullscreen => 'IndÃ­tÃ¡s teljes kÃ©pernyÅ‘n';
+	@override String get startInFullscreenDescription => 'A Frenzy megnyitÃ¡sa teljes kÃ©pernyÅ‘s mÃ³dban indÃ­tÃ¡skor';
+	@override String get exitFullscreenOnPlayerClose => 'KilÃ©pÃ©s a teljes kÃ©pernyÅ‘bÅ‘l a lejÃ¡tszÃ³ bezÃ¡rÃ¡sakor';
+	@override String get exitFullscreenOnPlayerCloseDescription => 'Automatikus kilÃ©pÃ©s a teljes kÃ©pernyÅ‘bÅ‘l a videÃ³lejÃ¡tszÃ³ bezÃ¡rÃ¡sakor';
+	@override String get autoHidePerformanceOverlay => 'TeljesÃ­tmÃ©nyadatok automatikus elrejtÃ©se';
+	@override String get autoHidePerformanceOverlayDescription => 'A teljesÃ­tmÃ©nyadatok elhalvÃ¡nyÃ­tÃ¡sa a lejÃ¡tszÃ¡svezÃ©rlÅ‘kkel egyÃ¼tt';
+	@override String get showNavBarLabels => 'NavigÃ¡ciÃ³s sÃ¡v cÃ­mkÃ©inek megjelenÃ­tÃ©se';
+	@override String get showNavBarLabelsDescription => 'SzÃ¶veges cÃ­mkÃ©k megjelenÃ­tÃ©se a navigÃ¡ciÃ³s sÃ¡v ikonjai alatt';
+	@override String get startupSection => 'IndÃ­tÃ¡si oldal';
+	@override String get showExploreTab => 'FelfedezÃ©s lap megjelenÃ­tÃ©se';
+	@override String get showExploreTabDescription => 'A Plex Discover Ã©s a csatlakoztatott kÃ¶vetÅ‘k tartalmait megjelenÃ­tÅ‘ FelfedezÃ©s lap megjelenÃ­tÃ©se';
+	@override String get liveTvDefaultFavorites => 'Kedvenc csatornÃ¡k alapÃ©rtelmezÃ©s szerint';
+	@override String get liveTvDefaultFavoritesDescription => 'Csak a kedvenc csatornÃ¡k megjelenÃ­tÃ©se az Ã‰lÅ‘ TV megnyitÃ¡sakor';
+	@override String get general => 'ÃltalÃ¡nos';
+	@override String get generalDescription => 'Nyelv, indÃ­tÃ¡s Ã©s ablakviselkedÃ©s';
+	@override String get languageAndRegion => 'Nyelv Ã©s rÃ©giÃ³';
+	@override String get startup => 'IndÃ­tÃ¡s';
+	@override String get display => 'KijelzÅ‘';
+	@override String get libraryAndCards => 'KÃ¶nyvtÃ¡r Ã©s kÃ¡rtyÃ¡k';
+	@override String get homeScreen => 'KezdÅ‘kÃ©pernyÅ‘';
+	@override String get navigation => 'NavigÃ¡ciÃ³';
 	@override String get window => 'Ablak';
-	@override String get liveTv => 'Élő TV';
-	@override String get player => 'Lejátszó';
-	@override String get videoAndDisplay => 'Videó és kijelző';
+	@override String get liveTv => 'Ã‰lÅ‘ TV';
+	@override String get player => 'LejÃ¡tszÃ³';
+	@override String get videoAndDisplay => 'VideÃ³ Ã©s kijelzÅ‘';
 	@override String get audio => 'Hang';
-	@override String get quality => 'Minőség';
+	@override String get quality => 'MinÅ‘sÃ©g';
 	@override String get subtitles => 'Feliratok';
-	@override String get seekAndTiming => 'Tekerés és időzítés';
-	@override String get behavior => 'Viselkedés';
+	@override String get seekAndTiming => 'TekerÃ©s Ã©s idÅ‘zÃ­tÃ©s';
+	@override String get behavior => 'ViselkedÃ©s';
 	@override String get gestures => 'Mozdulatok';
-	@override String get gestureBrightnessSwipe => 'Fényerő-húzás';
-	@override String get gestureBrightnessSwipeDescription => 'Húzd felfelé vagy lefelé a bal szélén a fényerő beállításához';
-	@override String get gestureVolumeSwipe => 'Hangerő-húzás';
-	@override String get gestureVolumeSwipeDescription => 'Húzd felfelé vagy lefelé a jobb szélén a hangerő beállításához';
-	@override String get gesturePinchToZoom => 'Csípés a nagyításhoz';
-	@override String get gesturePinchToZoomDescription => 'Csípj a videóra a nagyításhoz vagy kicsinyítéshez';
-	@override String get rememberBrightnessLevel => 'Fényerőszint megjegyzése';
-	@override String get rememberBrightnessLevelDescription => 'A lejátszás az utolsó húzással beállított fényerővel indul';
-	@override String get controls => 'Vezérlők';
-	@override String get rememberPlayerChanges => 'Lejátszó módosításainak megjegyzése';
-	@override String get rememberPlayerChangesDescription => 'A lejátszás közben végzett módosítások mentési és újbóli alkalmazási helye';
-	@override String get scopePlaybackSpeed => 'Lejátszási sebesség';
-	@override String get scopeShaderPreset => 'Shader-előbeállítás';
-	@override String get scopeAspectRatio => 'Képarány';
-	@override String get scopeZoom => 'Nagyítás';
-	@override String get scopeSyncOffsets => 'Hang- és feliratszinkronizálás';
+	@override String get gestureBrightnessSwipe => 'FÃ©nyerÅ‘-hÃºzÃ¡s';
+	@override String get gestureBrightnessSwipeDescription => 'HÃºzd felfelÃ© vagy lefelÃ© a bal szÃ©lÃ©n a fÃ©nyerÅ‘ beÃ¡llÃ­tÃ¡sÃ¡hoz';
+	@override String get gestureVolumeSwipe => 'HangerÅ‘-hÃºzÃ¡s';
+	@override String get gestureVolumeSwipeDescription => 'HÃºzd felfelÃ© vagy lefelÃ© a jobb szÃ©lÃ©n a hangerÅ‘ beÃ¡llÃ­tÃ¡sÃ¡hoz';
+	@override String get gesturePinchToZoom => 'CsÃ­pÃ©s a nagyÃ­tÃ¡shoz';
+	@override String get gesturePinchToZoomDescription => 'CsÃ­pj a videÃ³ra a nagyÃ­tÃ¡shoz vagy kicsinyÃ­tÃ©shez';
+	@override String get rememberBrightnessLevel => 'FÃ©nyerÅ‘szint megjegyzÃ©se';
+	@override String get rememberBrightnessLevelDescription => 'A lejÃ¡tszÃ¡s az utolsÃ³ hÃºzÃ¡ssal beÃ¡llÃ­tott fÃ©nyerÅ‘vel indul';
+	@override String get controls => 'VezÃ©rlÅ‘k';
+	@override String get rememberPlayerChanges => 'LejÃ¡tszÃ³ mÃ³dosÃ­tÃ¡sainak megjegyzÃ©se';
+	@override String get rememberPlayerChangesDescription => 'A lejÃ¡tszÃ¡s kÃ¶zben vÃ©gzett mÃ³dosÃ­tÃ¡sok mentÃ©si Ã©s ÃºjbÃ³li alkalmazÃ¡si helye';
+	@override String get scopePlaybackSpeed => 'LejÃ¡tszÃ¡si sebessÃ©g';
+	@override String get scopeShaderPreset => 'Shader-elÅ‘beÃ¡llÃ­tÃ¡s';
+	@override String get scopeAspectRatio => 'KÃ©parÃ¡ny';
+	@override String get scopeZoom => 'NagyÃ­tÃ¡s';
+	@override String get scopeSyncOffsets => 'Hang- Ã©s feliratszinkronizÃ¡lÃ¡s';
 	@override String get playerScopeOff => 'Ne mentse';
 	@override String get playerScopeGlobal => 'Mindenhol';
-	@override String get playerScopeLibrary => 'Könyvtáronként';
-	@override String get playerScopeTitle => 'Sorozatonként vagy filmenként';
-	@override String get exportDialogTitle => 'Plezy-beállítások exportálása';
+	@override String get playerScopeLibrary => 'KÃ¶nyvtÃ¡ronkÃ©nt';
+	@override String get playerScopeTitle => 'SorozatonkÃ©nt vagy filmenkÃ©nt';
+	@override String get exportDialogTitle => 'Frenzy-beÃ¡llÃ­tÃ¡sok exportÃ¡lÃ¡sa';
 }
 
 // Path: themeEditor
@@ -618,33 +618,33 @@ class _Translations$themeEditor$hu extends Translations$themeEditor$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get builtIn => 'Beépített';
-	@override String get presets => 'Előre beállított';
-	@override String get custom => 'Egyéni';
-	@override String get customEmpty => 'Még nincs létrehozva';
-	@override String get editCustom => 'Egyéni téma szerkesztése';
-	@override String get editCustomDescription => 'Válaszd ki magad az összes színt';
-	@override String get locked => 'A Téma- és ikoncsomaggal oldható fel';
-	@override String get savedLocked => 'Mentve — a Téma- és ikoncsomaggal oldható fel';
-	@override String get title => 'Egyéni téma';
-	@override String get startFrom => 'Kiindulási téma';
-	@override String get startFromDescription => 'Az összes szín átmásolása egy másik témából';
-	@override String get colors => 'Színek';
-	@override String get preview => 'Előnézet';
+	@override String get builtIn => 'BeÃ©pÃ­tett';
+	@override String get presets => 'ElÅ‘re beÃ¡llÃ­tott';
+	@override String get custom => 'EgyÃ©ni';
+	@override String get customEmpty => 'MÃ©g nincs lÃ©trehozva';
+	@override String get editCustom => 'EgyÃ©ni tÃ©ma szerkesztÃ©se';
+	@override String get editCustomDescription => 'VÃ¡laszd ki magad az Ã¶sszes szÃ­nt';
+	@override String get locked => 'A TÃ©ma- Ã©s ikoncsomaggal oldhatÃ³ fel';
+	@override String get savedLocked => 'Mentve â€” a TÃ©ma- Ã©s ikoncsomaggal oldhatÃ³ fel';
+	@override String get title => 'EgyÃ©ni tÃ©ma';
+	@override String get startFrom => 'KiindulÃ¡si tÃ©ma';
+	@override String get startFromDescription => 'Az Ã¶sszes szÃ­n Ã¡tmÃ¡solÃ¡sa egy mÃ¡sik tÃ©mÃ¡bÃ³l';
+	@override String get colors => 'SzÃ­nek';
+	@override String get preview => 'ElÅ‘nÃ©zet';
 	@override late final _Translations$themeEditor$slots$hu slots = _Translations$themeEditor$slots$hu._(_root);
-	@override String get opacity => 'Átlátszatlanság';
+	@override String get opacity => 'ÃtlÃ¡tszatlansÃ¡g';
 	@override String get hexHint => '#RRGGBB vagy #AARRGGBB';
-	@override String get fromOtherThemes => 'Más témákból';
-	@override String swatchLabel({required Object theme, required Object color}) => '${theme} – ${color}';
+	@override String get fromOtherThemes => 'MÃ¡s tÃ©mÃ¡kbÃ³l';
+	@override String swatchLabel({required Object theme, required Object color}) => '${theme} â€“ ${color}';
 	@override late final _Translations$themeEditor$contrast$hu contrast = _Translations$themeEditor$contrast$hu._(_root);
-	@override String lowContrast({required Object pair, required Object ratio, required Object minimum}) => '${pair}: ${ratio}:1, az ajánlott ${minimum}:1 alatt';
-	@override String get discardTitle => 'Elveted a módosításokat?';
-	@override String get discardMessage => 'A nem mentett színmódosítások elvesznek.';
-	@override String get discard => 'Elvetés';
-	@override String previewCardTitle({required Object number}) => '${number}. epizód';
-	@override String previewCardSubtitle({required Object minutes}) => '${minutes} perc van hátra';
-	@override String get previewSwitch => 'Automatikus lejátszás';
-	@override String get previewMutedText => 'Így néz ki a másodlagos szöveg';
+	@override String lowContrast({required Object pair, required Object ratio, required Object minimum}) => '${pair}: ${ratio}:1, az ajÃ¡nlott ${minimum}:1 alatt';
+	@override String get discardTitle => 'Elveted a mÃ³dosÃ­tÃ¡sokat?';
+	@override String get discardMessage => 'A nem mentett szÃ­nmÃ³dosÃ­tÃ¡sok elvesznek.';
+	@override String get discard => 'ElvetÃ©s';
+	@override String previewCardTitle({required Object number}) => '${number}. epizÃ³d';
+	@override String previewCardSubtitle({required Object minutes}) => '${minutes} perc van hÃ¡tra';
+	@override String get previewSwitch => 'Automatikus lejÃ¡tszÃ¡s';
+	@override String get previewMutedText => 'Ãgy nÃ©z ki a mÃ¡sodlagos szÃ¶veg';
 }
 
 // Path: search
@@ -654,11 +654,11 @@ class _Translations$search$hu extends Translations$search$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get hint => 'Keresés filmek, sorozatok és zenék között...';
-	@override String get tryDifferentTerm => 'Próbálj másik keresési kifejezést';
-	@override String get searchYourMedia => 'Keresés a saját médiatartalmak között';
-	@override String get enterTitleActorOrKeyword => 'Adj meg egy címet, színészt vagy kulcsszót';
-	@override String get people => 'Személyek';
+	@override String get hint => 'KeresÃ©s filmek, sorozatok Ã©s zenÃ©k kÃ¶zÃ¶tt...';
+	@override String get tryDifferentTerm => 'PrÃ³bÃ¡lj mÃ¡sik keresÃ©si kifejezÃ©st';
+	@override String get searchYourMedia => 'KeresÃ©s a sajÃ¡t mÃ©diatartalmak kÃ¶zÃ¶tt';
+	@override String get enterTitleActorOrKeyword => 'Adj meg egy cÃ­met, szÃ­nÃ©szt vagy kulcsszÃ³t';
+	@override String get people => 'SzemÃ©lyek';
 }
 
 // Path: hotkeys
@@ -668,12 +668,12 @@ class _Translations$hotkeys$hu extends Translations$hotkeys$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String setShortcutFor({required Object actionName}) => 'Billentyűparancs beállítása ehhez: ${actionName}';
-	@override String get clearShortcut => 'Billentyűparancs törlése';
-	@override String get noShortcutSet => 'Nincs billentyűparancs beállítva';
-	@override String get currentShortcut => 'Jelenlegi billentyűparancs:';
-	@override String get pressToRecord => 'Válaszd ki a billentyűparancs rögzítéséhez';
-	@override String get recordingShortcut => 'Nyomd meg most a billentyűparancsot';
+	@override String setShortcutFor({required Object actionName}) => 'BillentyÅ±parancs beÃ¡llÃ­tÃ¡sa ehhez: ${actionName}';
+	@override String get clearShortcut => 'BillentyÅ±parancs tÃ¶rlÃ©se';
+	@override String get noShortcutSet => 'Nincs billentyÅ±parancs beÃ¡llÃ­tva';
+	@override String get currentShortcut => 'Jelenlegi billentyÅ±parancs:';
+	@override String get pressToRecord => 'VÃ¡laszd ki a billentyÅ±parancs rÃ¶gzÃ­tÃ©sÃ©hez';
+	@override String get recordingShortcut => 'Nyomd meg most a billentyÅ±parancsot';
 	@override late final _Translations$hotkeys$actions$hu actions = _Translations$hotkeys$actions$hu._(_root);
 }
 
@@ -684,120 +684,120 @@ class _Translations$fileInfo$hu extends Translations$fileInfo$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Fájlinformáció';
-	@override String get overview => 'Áttekintés';
-	@override String get video => 'Videó';
+	@override String get title => 'FÃ¡jlinformÃ¡ciÃ³';
+	@override String get overview => 'ÃttekintÃ©s';
+	@override String get video => 'VideÃ³';
 	@override String get audio => 'Hang';
 	@override String get subtitles => 'Feliratok';
-	@override String get images => 'Beágyazott képek';
+	@override String get images => 'BeÃ¡gyazott kÃ©pek';
 	@override String get dataStreams => 'Adatfolyamok';
-	@override String get lyrics => 'Dalszövegek';
-	@override String get file => 'Fájl';
-	@override String get attachments => 'Mellékletek';
-	@override String get delivery => 'Kézbesítés';
-	@override String versionCounter({required Object index, required Object count}) => '${index}. verzió a(z) ${count} közül';
-	@override String fileCounter({required Object index, required Object count}) => '${index}. fájl a(z) ${count} közül';
-	@override String get noStreams => 'A szerver nem jelentett adatfolyamot ehhez a fájlhoz.';
-	@override String get copyPath => 'Útvonal másolása';
-	@override String get pathCopied => 'Fájlútvonal kimásolva';
+	@override String get lyrics => 'DalszÃ¶vegek';
+	@override String get file => 'FÃ¡jl';
+	@override String get attachments => 'MellÃ©kletek';
+	@override String get delivery => 'KÃ©zbesÃ­tÃ©s';
+	@override String versionCounter({required Object index, required Object count}) => '${index}. verziÃ³ a(z) ${count} kÃ¶zÃ¼l';
+	@override String fileCounter({required Object index, required Object count}) => '${index}. fÃ¡jl a(z) ${count} kÃ¶zÃ¼l';
+	@override String get noStreams => 'A szerver nem jelentett adatfolyamot ehhez a fÃ¡jlhoz.';
+	@override String get copyPath => 'Ãštvonal mÃ¡solÃ¡sa';
+	@override String get pathCopied => 'FÃ¡jlÃºtvonal kimÃ¡solva';
 	@override String get codec => 'Kodek';
-	@override String get codecTag => 'Kodekcímke';
-	@override String get resolution => 'Felbontás';
-	@override String get codedResolution => 'Kódolt felbontás';
-	@override String get bitrate => 'Bitráta';
-	@override String get frameRate => 'Képkockasebesség';
-	@override String get rotation => 'Forgatás';
-	@override String get comment => 'Megjegyzés';
-	@override String get audioDescription => 'Hangleírás';
-	@override String get headerCompression => 'Fejléc-tömörítés';
-	@override String get sidecarFile => 'Kísérő fájl';
-	@override String get transportTimestamp => 'Szállítási időbélyeg';
-	@override String get displayOffset => 'Megjelenítési eltolás';
-	@override String get previewFailureCode => 'Előnézeti hibakód';
-	@override String get previewRetries => 'Előnézeti újrapróbálkozások';
-	@override String get aspectRatio => 'Méretarány';
-	@override String get pixelAspectRatio => 'Pixel képarány';
+	@override String get codecTag => 'KodekcÃ­mke';
+	@override String get resolution => 'FelbontÃ¡s';
+	@override String get codedResolution => 'KÃ³dolt felbontÃ¡s';
+	@override String get bitrate => 'BitrÃ¡ta';
+	@override String get frameRate => 'KÃ©pkockasebessÃ©g';
+	@override String get rotation => 'ForgatÃ¡s';
+	@override String get comment => 'MegjegyzÃ©s';
+	@override String get audioDescription => 'HangleÃ­rÃ¡s';
+	@override String get headerCompression => 'FejlÃ©c-tÃ¶mÃ¶rÃ­tÃ©s';
+	@override String get sidecarFile => 'KÃ­sÃ©rÅ‘ fÃ¡jl';
+	@override String get transportTimestamp => 'SzÃ¡llÃ­tÃ¡si idÅ‘bÃ©lyeg';
+	@override String get displayOffset => 'MegjelenÃ­tÃ©si eltolÃ¡s';
+	@override String get previewFailureCode => 'ElÅ‘nÃ©zeti hibakÃ³d';
+	@override String get previewRetries => 'ElÅ‘nÃ©zeti ÃºjraprÃ³bÃ¡lkozÃ¡sok';
+	@override String get aspectRatio => 'MÃ©retarÃ¡ny';
+	@override String get pixelAspectRatio => 'Pixel kÃ©parÃ¡ny';
 	@override String get profile => 'Profil';
 	@override String get level => 'Szint';
-	@override String get bitDepth => 'Bitmélység';
-	@override String get pixelFormat => 'Pixelformátum';
-	@override String get colorSpace => 'Színtér';
-	@override String get colorRange => 'Színtartomány';
-	@override String get colorPrimaries => 'Elsődleges színek';
-	@override String get colorTransfer => 'Színátvitel';
-	@override String get chromaSubsampling => 'Krominancia-alulmintavételezés';
-	@override String get chromaLocation => 'Kroma elhelyezkedés';
-	@override String get scanType => 'Pásztázási típus';
-	@override String get interlaced => 'Váltott soros';
+	@override String get bitDepth => 'BitmÃ©lysÃ©g';
+	@override String get pixelFormat => 'PixelformÃ¡tum';
+	@override String get colorSpace => 'SzÃ­ntÃ©r';
+	@override String get colorRange => 'SzÃ­ntartomÃ¡ny';
+	@override String get colorPrimaries => 'ElsÅ‘dleges szÃ­nek';
+	@override String get colorTransfer => 'SzÃ­nÃ¡tvitel';
+	@override String get chromaSubsampling => 'Krominancia-alulmintavÃ©telezÃ©s';
+	@override String get chromaLocation => 'Kroma elhelyezkedÃ©s';
+	@override String get scanType => 'PÃ¡sztÃ¡zÃ¡si tÃ­pus';
+	@override String get interlaced => 'VÃ¡ltott soros';
 	@override String get anamorphic => 'Anamorf';
-	@override String get referenceFrames => 'Referencia képkockák';
-	@override String get dynamicRange => 'Dinamikatartomány';
+	@override String get referenceFrames => 'Referencia kÃ©pkockÃ¡k';
+	@override String get dynamicRange => 'DinamikatartomÃ¡ny';
 	@override String get dolbyVision => 'Dolby Vision';
 	@override String get dolbyVisionLevel => 'Dolby Vision szint';
-	@override String get dolbyVisionVersion => 'Dolby Vision verzió';
-	@override String get dolbyVisionLayers => 'Dolby Vision rétegek';
-	@override String get baseLayerCompatibility => 'Alapréteg-kompatibilitás';
+	@override String get dolbyVisionVersion => 'Dolby Vision verziÃ³';
+	@override String get dolbyVisionLayers => 'Dolby Vision rÃ©tegek';
+	@override String get baseLayerCompatibility => 'AlaprÃ©teg-kompatibilitÃ¡s';
 	@override String get avcBitstream => 'AVC bitfolyam';
-	@override String get nalLengthSize => 'NAL hosszméret';
-	@override String get scalingMatrix => 'Egyéni méretezési mátrix';
-	@override String get streamIdentifier => 'Adatfolyam-azonosító';
+	@override String get nalLengthSize => 'NAL hosszmÃ©ret';
+	@override String get scalingMatrix => 'EgyÃ©ni mÃ©retezÃ©si mÃ¡trix';
+	@override String get streamIdentifier => 'Adatfolyam-azonosÃ­tÃ³';
 	@override String get streamIndex => 'Adatfolyam-index';
-	@override String get streamId => 'Adatfolyam azonosítója';
+	@override String get streamId => 'Adatfolyam azonosÃ­tÃ³ja';
 	@override String get language => 'Nyelv';
-	@override String get languageCode => 'Nyelvkód';
-	@override String get streamTitle => 'Sáv címe';
-	@override String get channels => 'Csatornák';
-	@override String get sampleRate => 'Mintavételi frekvencia';
-	@override String get spatialAudio => 'Térbeli hang';
-	@override String get textBased => 'Szövegalapú';
-	@override String get subtitleFormat => 'Kísérő formátum';
-	@override String get provider => 'Szolgáltató';
-	@override String get matchScore => 'Egyezési pontszám';
-	@override String get externalDelivery => 'Külön is kiszolgálható';
-	@override String get sidecarPath => 'Kísérő fájl útvonala';
-	@override String get sourceStream => 'Másolva innen';
+	@override String get languageCode => 'NyelvkÃ³d';
+	@override String get streamTitle => 'SÃ¡v cÃ­me';
+	@override String get channels => 'CsatornÃ¡k';
+	@override String get sampleRate => 'MintavÃ©teli frekvencia';
+	@override String get spatialAudio => 'TÃ©rbeli hang';
+	@override String get textBased => 'SzÃ¶vegalapÃº';
+	@override String get subtitleFormat => 'KÃ­sÃ©rÅ‘ formÃ¡tum';
+	@override String get provider => 'SzolgÃ¡ltatÃ³';
+	@override String get matchScore => 'EgyezÃ©si pontszÃ¡m';
+	@override String get externalDelivery => 'KÃ¼lÃ¶n is kiszolgÃ¡lhatÃ³';
+	@override String get sidecarPath => 'KÃ­sÃ©rÅ‘ fÃ¡jl Ãºtvonala';
+	@override String get sourceStream => 'MÃ¡solva innen';
 	@override String get temporary => 'Ideiglenes';
-	@override String get timeBase => 'Időalap';
-	@override String get overallBitrate => 'Összesített bitráta';
-	@override String get path => 'Elérési út';
-	@override String get fileName => 'Fájlnév';
-	@override String get size => 'Méret';
-	@override String get totalSize => 'Teljes méret';
-	@override String get container => 'Konténer';
-	@override String get duration => 'Időtartam';
-	@override String get previewThumbnails => 'Előnézeti miniatűrök';
-	@override String get previewIndex => 'Előnézeti index';
+	@override String get timeBase => 'IdÅ‘alap';
+	@override String get overallBitrate => 'Ã–sszesÃ­tett bitrÃ¡ta';
+	@override String get path => 'ElÃ©rÃ©si Ãºt';
+	@override String get fileName => 'FÃ¡jlnÃ©v';
+	@override String get size => 'MÃ©ret';
+	@override String get totalSize => 'Teljes mÃ©ret';
+	@override String get container => 'KontÃ©ner';
+	@override String get duration => 'IdÅ‘tartam';
+	@override String get previewThumbnails => 'ElÅ‘nÃ©zeti miniatÅ±rÃ¶k';
+	@override String get previewIndex => 'ElÅ‘nÃ©zeti index';
 	@override String get packetLength => 'Csomaghossz';
-	@override String get filePresent => 'Fájl jelen van';
-	@override String get fileReadable => 'A szerver számára olvasható';
-	@override String get streamPath => 'Adatfolyam útvonala';
-	@override String get optimizedForStreaming => 'Adatfolyam-továbbításra optimalizálva';
-	@override String get has64bitOffsets => '64 bites eltolások';
+	@override String get filePresent => 'FÃ¡jl jelen van';
+	@override String get fileReadable => 'A szerver szÃ¡mÃ¡ra olvashatÃ³';
+	@override String get streamPath => 'Adatfolyam Ãºtvonala';
+	@override String get optimizedForStreaming => 'Adatfolyam-tovÃ¡bbÃ­tÃ¡sra optimalizÃ¡lva';
+	@override String get has64bitOffsets => '64 bites eltolÃ¡sok';
 	@override String get protocol => 'Protokoll';
-	@override String get mediaType => 'Médiatípus';
-	@override String get sourceKind => 'Forrás típusa';
-	@override String get optimizedVersion => 'Optimalizált verzió';
-	@override String get optimizationTarget => 'Optimalizálási cél';
-	@override String get deletedAt => 'Törölve';
-	@override String get remoteSource => 'Távoli forrás';
-	@override String get infiniteStream => 'Végtelen adatfolyam';
-	@override String get directPlay => 'Közvetlen lejátszás';
-	@override String get directStream => 'Közvetlen adatfolyam';
-	@override String get transcoding => 'Átkódolás';
+	@override String get mediaType => 'MÃ©diatÃ­pus';
+	@override String get sourceKind => 'ForrÃ¡s tÃ­pusa';
+	@override String get optimizedVersion => 'OptimalizÃ¡lt verziÃ³';
+	@override String get optimizationTarget => 'OptimalizÃ¡lÃ¡si cÃ©l';
+	@override String get deletedAt => 'TÃ¶rÃ¶lve';
+	@override String get remoteSource => 'TÃ¡voli forrÃ¡s';
+	@override String get infiniteStream => 'VÃ©gtelen adatfolyam';
+	@override String get directPlay => 'KÃ¶zvetlen lejÃ¡tszÃ¡s';
+	@override String get directStream => 'KÃ¶zvetlen adatfolyam';
+	@override String get transcoding => 'ÃtkÃ³dolÃ¡s';
 	@override String get etag => 'ETag';
-	@override String get versionId => 'Verzióazonosító';
-	@override String get fileId => 'Fájlazonosító';
-	@override String get defaultAudioTrack => 'Alapértelmezett hangsáv';
-	@override String get defaultSubtitleTrack => 'Alapértelmezett feliratsáv';
+	@override String get versionId => 'VerziÃ³azonosÃ­tÃ³';
+	@override String get fileId => 'FÃ¡jlazonosÃ­tÃ³';
+	@override String get defaultAudioTrack => 'AlapÃ©rtelmezett hangsÃ¡v';
+	@override String get defaultSubtitleTrack => 'AlapÃ©rtelmezett feliratsÃ¡v';
 	@override String get subtitlesOff => 'Ki';
-	@override String get flagDefault => 'Alapértelmezett';
-	@override String get flagForced => 'Kényszerített';
-	@override String get flagSelected => 'Kiválasztva';
-	@override String get flagExternal => 'Külső';
-	@override String get flagHearingImpaired => 'Nagyothallóknak';
+	@override String get flagDefault => 'AlapÃ©rtelmezett';
+	@override String get flagForced => 'KÃ©nyszerÃ­tett';
+	@override String get flagSelected => 'KivÃ¡lasztva';
+	@override String get flagExternal => 'KÃ¼lsÅ‘';
+	@override String get flagHearingImpaired => 'NagyothallÃ³knak';
 	@override String get flagDub => 'Szinkron';
 	@override String get flagOriginal => 'Eredeti';
-	@override String get channelsMono => 'Monó';
+	@override String get channelsMono => 'MonÃ³';
 	@override String dolbyVisionProfile({required Object profile}) => '${profile} profil';
 }
 
@@ -808,48 +808,48 @@ class _Translations$mediaMenu$hu extends Translations$mediaMenu$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get markAsWatched => 'Megjelölés megtekintettként';
-	@override String get markAsUnwatched => 'Megjelölés nem megtekintettként';
-	@override String get removeFromContinueWatching => 'Eltávolítás a folytatásból';
-	@override String get viewDetails => 'Részletek megtekintése';
-	@override String get goToSeries => 'Ugrás a sorozathoz';
-	@override String get shufflePlay => 'Véletlenszerű lejátszás';
-	@override String get shuffleNotAvailableOffline => 'A véletlenszerű lejátszás nem érhető el offline';
-	@override String get fileInfo => 'Fájlinformáció';
-	@override String get deleteEpisodeFromServer => 'Epizód törlése a szerverről';
-	@override String get deleteSeasonFromServer => 'Évad törlése a szerverről';
-	@override String get deleteShowFromServer => 'Sorozat törlése a szerverről';
-	@override String get deleteMovieFromServer => 'Film törlése a szerverről';
-	@override String get deleteEpisodeTitle => 'Töröljük ezt az epizódot?';
-	@override String get deleteSeasonTitle => 'Töröljük ezt az évadot?';
-	@override String get deleteShowTitle => 'Töröljük ezt a sorozatot?';
-	@override String get deleteMovieTitle => 'Töröljük ezt a filmet?';
-	@override String get deleteEpisodeConfirm => 'Epizód törlése';
-	@override String get deleteSeasonConfirm => 'Évad törlése';
-	@override String get deleteShowConfirm => 'Sorozat törlése';
-	@override String get deleteMovieConfirm => 'Film törlése';
-	@override String get deleteAnyway => 'Törlés mindenképp';
-	@override String confirmDeleteTarget({required Object title}) => 'Véglegesen töröljük a(z) ${title} elemet a szerverről?';
-	@override String get deleteMultipleWarning => 'Ez magában foglalja az összes epizódot és azok fájljait.';
+	@override String get markAsWatched => 'MegjelÃ¶lÃ©s megtekintettkÃ©nt';
+	@override String get markAsUnwatched => 'MegjelÃ¶lÃ©s nem megtekintettkÃ©nt';
+	@override String get removeFromContinueWatching => 'EltÃ¡volÃ­tÃ¡s a folytatÃ¡sbÃ³l';
+	@override String get viewDetails => 'RÃ©szletek megtekintÃ©se';
+	@override String get goToSeries => 'UgrÃ¡s a sorozathoz';
+	@override String get shufflePlay => 'VÃ©letlenszerÅ± lejÃ¡tszÃ¡s';
+	@override String get shuffleNotAvailableOffline => 'A vÃ©letlenszerÅ± lejÃ¡tszÃ¡s nem Ã©rhetÅ‘ el offline';
+	@override String get fileInfo => 'FÃ¡jlinformÃ¡ciÃ³';
+	@override String get deleteEpisodeFromServer => 'EpizÃ³d tÃ¶rlÃ©se a szerverrÅ‘l';
+	@override String get deleteSeasonFromServer => 'Ã‰vad tÃ¶rlÃ©se a szerverrÅ‘l';
+	@override String get deleteShowFromServer => 'Sorozat tÃ¶rlÃ©se a szerverrÅ‘l';
+	@override String get deleteMovieFromServer => 'Film tÃ¶rlÃ©se a szerverrÅ‘l';
+	@override String get deleteEpisodeTitle => 'TÃ¶rÃ¶ljÃ¼k ezt az epizÃ³dot?';
+	@override String get deleteSeasonTitle => 'TÃ¶rÃ¶ljÃ¼k ezt az Ã©vadot?';
+	@override String get deleteShowTitle => 'TÃ¶rÃ¶ljÃ¼k ezt a sorozatot?';
+	@override String get deleteMovieTitle => 'TÃ¶rÃ¶ljÃ¼k ezt a filmet?';
+	@override String get deleteEpisodeConfirm => 'EpizÃ³d tÃ¶rlÃ©se';
+	@override String get deleteSeasonConfirm => 'Ã‰vad tÃ¶rlÃ©se';
+	@override String get deleteShowConfirm => 'Sorozat tÃ¶rlÃ©se';
+	@override String get deleteMovieConfirm => 'Film tÃ¶rlÃ©se';
+	@override String get deleteAnyway => 'TÃ¶rlÃ©s mindenkÃ©pp';
+	@override String confirmDeleteTarget({required Object title}) => 'VÃ©glegesen tÃ¶rÃ¶ljÃ¼k a(z) ${title} elemet a szerverrÅ‘l?';
+	@override String get deleteMultipleWarning => 'Ez magÃ¡ban foglalja az Ã¶sszes epizÃ³dot Ã©s azok fÃ¡jljait.';
 	@override String deleteEpisodeCountWarning({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n,
-		one: 'Ez törli az összes (${n}) epizódot benne és a hozzá tartozó fájlt.',
-		other: 'Ez törli az összes (${n}) epizódot benne és a fájljaikat.',
+		one: 'Ez tÃ¶rli az Ã¶sszes (${n}) epizÃ³dot benne Ã©s a hozzÃ¡ tartozÃ³ fÃ¡jlt.',
+		other: 'Ez tÃ¶rli az Ã¶sszes (${n}) epizÃ³dot benne Ã©s a fÃ¡jljaikat.',
 	);
 	@override String deleteMultiPartWarning({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n,
-		one: 'Ez az elem ${n} fájlban van tárolva, amely törlésre kerül.',
-		other: 'Ez az elem ${n} fájlban van tárolva, és mindegyik törlésre kerül.',
+		one: 'Ez az elem ${n} fÃ¡jlban van tÃ¡rolva, amely tÃ¶rlÃ©sre kerÃ¼l.',
+		other: 'Ez az elem ${n} fÃ¡jlban van tÃ¡rolva, Ã©s mindegyik tÃ¶rlÃ©sre kerÃ¼l.',
 	);
 	@override String deleteSharedFileHeading({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n,
-		one: 'További ${n} epizód is ugyanabban a fájlban van, és szintén törlésre kerül:',
-		other: 'További ${n} epizód is ugyanabban a fájlban van, és szintén törlésre kerül:',
+		one: 'TovÃ¡bbi ${n} epizÃ³d is ugyanabban a fÃ¡jlban van, Ã©s szintÃ©n tÃ¶rlÃ©sre kerÃ¼l:',
+		other: 'TovÃ¡bbi ${n} epizÃ³d is ugyanabban a fÃ¡jlban van, Ã©s szintÃ©n tÃ¶rlÃ©sre kerÃ¼l:',
 	);
-	@override String get deleteScopeUnverifiedProbeFailed => 'A Plezy nem tudta ellenőrizni, mely fájlokat távolítja el ez, ezért a fent nevezett elemnél többet is törölhet. Szakítsa meg és próbálja újra, vagy töröljön mindenképp.';
-	@override String get deleteScopeUnverifiedNoFileInfo => 'A szerver nem szolgáltatott fájladatokat ehhez az elemhez, ezért a Plezy nem tudja ellenőrizni, mely fájlokat távolít el. A fent nevezett elemnél többet is törölhet.';
-	@override String get mediaDeletedSuccessfully => 'Médiaelem sikeresen törölve';
-	@override String get mediaFailedToDelete => 'Nem sikerült a médiaelem törlése';
-	@override String get rate => 'Értékelés';
-	@override String get playFromBeginning => 'Lejátszás az elejétől';
-	@override String get playVersion => 'Verzió lejátszása...';
+	@override String get deleteScopeUnverifiedProbeFailed => 'A Frenzy nem tudta ellenÅ‘rizni, mely fÃ¡jlokat tÃ¡volÃ­tja el ez, ezÃ©rt a fent nevezett elemnÃ©l tÃ¶bbet is tÃ¶rÃ¶lhet. SzakÃ­tsa meg Ã©s prÃ³bÃ¡lja Ãºjra, vagy tÃ¶rÃ¶ljÃ¶n mindenkÃ©pp.';
+	@override String get deleteScopeUnverifiedNoFileInfo => 'A szerver nem szolgÃ¡ltatott fÃ¡jladatokat ehhez az elemhez, ezÃ©rt a Frenzy nem tudja ellenÅ‘rizni, mely fÃ¡jlokat tÃ¡volÃ­t el. A fent nevezett elemnÃ©l tÃ¶bbet is tÃ¶rÃ¶lhet.';
+	@override String get mediaDeletedSuccessfully => 'MÃ©diaelem sikeresen tÃ¶rÃ¶lve';
+	@override String get mediaFailedToDelete => 'Nem sikerÃ¼lt a mÃ©diaelem tÃ¶rlÃ©se';
+	@override String get rate => 'Ã‰rtÃ©kelÃ©s';
+	@override String get playFromBeginning => 'LejÃ¡tszÃ¡s az elejÃ©tÅ‘l';
+	@override String get playVersion => 'VerziÃ³ lejÃ¡tszÃ¡sa...';
 }
 
 // Path: rateSheet
@@ -859,13 +859,13 @@ class _Translations$rateSheet$hu extends Translations$rateSheet$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Értékelés';
+	@override String get title => 'Ã‰rtÃ©kelÃ©s';
 	@override String get server => 'Szerver';
 	@override String get favorite => 'Kedvenc';
-	@override String get favorited => 'Kedvencekhez hozzáadva';
+	@override String get favorited => 'Kedvencekhez hozzÃ¡adva';
 	@override String get saved => 'Mentve';
-	@override String get notAvailable => 'Nincs találat';
-	@override String get noConnectedServices => 'Az értékeléshez csatlakoztass egy szolgáltatást a Beállításokban.';
+	@override String get notAvailable => 'Nincs talÃ¡lat';
+	@override String get noConnectedServices => 'Az Ã©rtÃ©kelÃ©shez csatlakoztass egy szolgÃ¡ltatÃ¡st a BeÃ¡llÃ­tÃ¡sokban.';
 }
 
 // Path: accessibility
@@ -880,25 +880,25 @@ class _Translations$accessibility$hu extends Translations$accessibility$en {
 	@override String mediaCardEpisode({required Object title, required Object episodeInfo}) => '${title}, ${episodeInfo}';
 	@override String mediaCardSeason({required Object title, required Object seasonInfo}) => '${title}, ${seasonInfo}';
 	@override String get mediaCardWatched => 'megtekintve';
-	@override String mediaCardPartiallyWatched({required Object percent}) => '${percent} százalék megtekintve';
-	@override String get mediaCardUnwatched => 'még nem láttad';
-	@override String get tapToPlay => 'Koppints a lejátszáshoz';
-	@override String get decrease => 'Csökkentés';
-	@override String get increase => 'Növelés';
-	@override String decreaseValue({required Object label}) => '${label} csökkentése';
-	@override String increaseValue({required Object label}) => '${label} növelése';
-	@override String get hue => 'Árnyalat';
-	@override String get saturation => 'Telítettség';
-	@override String get brightness => 'Fényerő';
-	@override String get hexColor => 'Hex színkód';
-	@override String get expandText => 'Szöveg kibontása';
-	@override String get collapseText => 'Szöveg összecsukása';
-	@override String get alphabetNavigation => 'Ábécé szerinti navigáció';
-	@override String get alphabetScrollHint => 'A betűnkénti léptetéshez pöccints felfelé vagy lefelé';
-	@override String rowColumnPosition({required Object row, required Object rowCount, required Object column, required Object columnCount}) => '${row}. sor a(z) ${rowCount} sorból, ${column}. oszlop a(z) ${columnCount} oszlopból';
-	@override String rowPosition({required Object row, required Object rowCount}) => '${row}. sor a(z) ${rowCount} sorból';
-	@override String get autoScrollPlay => 'Automatikus görgetés indítása';
-	@override String get autoScrollPause => 'Automatikus görgetés szüneteltetése';
+	@override String mediaCardPartiallyWatched({required Object percent}) => '${percent} szÃ¡zalÃ©k megtekintve';
+	@override String get mediaCardUnwatched => 'mÃ©g nem lÃ¡ttad';
+	@override String get tapToPlay => 'Koppints a lejÃ¡tszÃ¡shoz';
+	@override String get decrease => 'CsÃ¶kkentÃ©s';
+	@override String get increase => 'NÃ¶velÃ©s';
+	@override String decreaseValue({required Object label}) => '${label} csÃ¶kkentÃ©se';
+	@override String increaseValue({required Object label}) => '${label} nÃ¶velÃ©se';
+	@override String get hue => 'Ãrnyalat';
+	@override String get saturation => 'TelÃ­tettsÃ©g';
+	@override String get brightness => 'FÃ©nyerÅ‘';
+	@override String get hexColor => 'Hex szÃ­nkÃ³d';
+	@override String get expandText => 'SzÃ¶veg kibontÃ¡sa';
+	@override String get collapseText => 'SzÃ¶veg Ã¶sszecsukÃ¡sa';
+	@override String get alphabetNavigation => 'ÃbÃ©cÃ© szerinti navigÃ¡ciÃ³';
+	@override String get alphabetScrollHint => 'A betÅ±nkÃ©nti lÃ©ptetÃ©shez pÃ¶ccints felfelÃ© vagy lefelÃ©';
+	@override String rowColumnPosition({required Object row, required Object rowCount, required Object column, required Object columnCount}) => '${row}. sor a(z) ${rowCount} sorbÃ³l, ${column}. oszlop a(z) ${columnCount} oszlopbÃ³l';
+	@override String rowPosition({required Object row, required Object rowCount}) => '${row}. sor a(z) ${rowCount} sorbÃ³l';
+	@override String get autoScrollPlay => 'Automatikus gÃ¶rgetÃ©s indÃ­tÃ¡sa';
+	@override String get autoScrollPause => 'Automatikus gÃ¶rgetÃ©s szÃ¼neteltetÃ©se';
 	@override String get hueShort => 'H';
 	@override String get saturationShort => 'S';
 	@override String get valueShort => 'V';
@@ -911,10 +911,10 @@ class _Translations$tooltips$hu extends Translations$tooltips$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get shufflePlay => 'Véletlenszerű lejátszás';
-	@override String get playTrailer => 'Előzetes lejátszása';
-	@override String get markAsWatched => 'Megjelölés megtekintettként';
-	@override String get markAsUnwatched => 'Megjelölés nem megtekintettként';
+	@override String get shufflePlay => 'VÃ©letlenszerÅ± lejÃ¡tszÃ¡s';
+	@override String get playTrailer => 'ElÅ‘zetes lejÃ¡tszÃ¡sa';
+	@override String get markAsWatched => 'MegjelÃ¶lÃ©s megtekintettkÃ©nt';
+	@override String get markAsUnwatched => 'MegjelÃ¶lÃ©s nem megtekintettkÃ©nt';
 }
 
 // Path: audioTracks
@@ -924,7 +924,7 @@ class _Translations$audioTracks$hu extends Translations$audioTracks$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String track({required Object n}) => '${n}. hangsáv';
+	@override String track({required Object n}) => '${n}. hangsÃ¡v';
 }
 
 // Path: videoControls
@@ -937,85 +937,85 @@ class _Translations$videoControls$hu extends Translations$videoControls$en {
 	@override String get audioLabel => 'Hang';
 	@override String get subtitlesLabel => 'Feliratok';
 	@override String addTime({required Object amount, required Object unit}) => '+${amount}${unit}';
-	@override String get letterbox => 'Fekete sávok';
-	@override String get fillScreen => 'Képernyő kitöltése';
-	@override String get stretch => 'Nyújtás';
-	@override String get lockRotation => 'Forgatás zárolása';
-	@override String get unlockRotation => 'Forgatás feloldása';
-	@override String get timerActive => 'Időzítő aktív';
-	@override String playbackWillPauseIn({required Object duration}) => 'A lejátszás ${duration} múlva szünetel';
-	@override String get sleepTimerEndOfVideo => 'Jelenlegi videó vége';
-	@override String get sleepTimerStopAtHeader => 'Leállítás ekkor';
-	@override String get sleepTimerDurationHeader => 'Időzítő';
-	@override String get playbackWillPauseAtEnd => 'A lejátszás szünetel a videó végén';
-	@override String get stillWatching => 'Még nézed?';
-	@override String pausingIn({required Object seconds}) => 'Szüneteltetés ${seconds} mp múlva';
-	@override String get continueWatching => 'Folytatás';
-	@override String get autoPlayNext => 'Következő automatikus lejátszása';
-	@override String get playNext => 'Következő lejátszása';
-	@override String get playButton => 'Lejátszás';
-	@override String get pauseButton => 'Szünet';
-	@override String get playbackPaused => 'Szüneteltetve';
-	@override String get playbackResumed => 'Lejátszás';
-	@override String get loadingVideo => 'Videó betöltése';
-	@override String get showPlaybackControls => 'Lejátszásvezérlők megjelenítése';
-	@override String get hidePlaybackControls => 'Lejátszásvezérlők elrejtése';
-	@override String seekBackwardButton({required Object seconds}) => 'Tekerés hátra ${seconds} másodperccel';
-	@override String seekForwardButton({required Object seconds}) => 'Tekerés előre ${seconds} másodperccel';
-	@override String get previousButton => 'Előző epizód';
-	@override String get nextButton => 'Következő epizód';
-	@override String get previousChapterButton => 'Előző fejezet';
-	@override String get nextChapterButton => 'Következő fejezet';
-	@override String get muteButton => 'Némítás';
-	@override String get unmuteButton => 'Hang visszakapcsolása';
-	@override String get settingsButton => 'Lejátszási beállítások';
-	@override String get tracksButton => 'Hang és feliratok';
+	@override String get letterbox => 'Fekete sÃ¡vok';
+	@override String get fillScreen => 'KÃ©pernyÅ‘ kitÃ¶ltÃ©se';
+	@override String get stretch => 'NyÃºjtÃ¡s';
+	@override String get lockRotation => 'ForgatÃ¡s zÃ¡rolÃ¡sa';
+	@override String get unlockRotation => 'ForgatÃ¡s feloldÃ¡sa';
+	@override String get timerActive => 'IdÅ‘zÃ­tÅ‘ aktÃ­v';
+	@override String playbackWillPauseIn({required Object duration}) => 'A lejÃ¡tszÃ¡s ${duration} mÃºlva szÃ¼netel';
+	@override String get sleepTimerEndOfVideo => 'Jelenlegi videÃ³ vÃ©ge';
+	@override String get sleepTimerStopAtHeader => 'LeÃ¡llÃ­tÃ¡s ekkor';
+	@override String get sleepTimerDurationHeader => 'IdÅ‘zÃ­tÅ‘';
+	@override String get playbackWillPauseAtEnd => 'A lejÃ¡tszÃ¡s szÃ¼netel a videÃ³ vÃ©gÃ©n';
+	@override String get stillWatching => 'MÃ©g nÃ©zed?';
+	@override String pausingIn({required Object seconds}) => 'SzÃ¼neteltetÃ©s ${seconds} mp mÃºlva';
+	@override String get continueWatching => 'FolytatÃ¡s';
+	@override String get autoPlayNext => 'KÃ¶vetkezÅ‘ automatikus lejÃ¡tszÃ¡sa';
+	@override String get playNext => 'KÃ¶vetkezÅ‘ lejÃ¡tszÃ¡sa';
+	@override String get playButton => 'LejÃ¡tszÃ¡s';
+	@override String get pauseButton => 'SzÃ¼net';
+	@override String get playbackPaused => 'SzÃ¼neteltetve';
+	@override String get playbackResumed => 'LejÃ¡tszÃ¡s';
+	@override String get loadingVideo => 'VideÃ³ betÃ¶ltÃ©se';
+	@override String get showPlaybackControls => 'LejÃ¡tszÃ¡svezÃ©rlÅ‘k megjelenÃ­tÃ©se';
+	@override String get hidePlaybackControls => 'LejÃ¡tszÃ¡svezÃ©rlÅ‘k elrejtÃ©se';
+	@override String seekBackwardButton({required Object seconds}) => 'TekerÃ©s hÃ¡tra ${seconds} mÃ¡sodperccel';
+	@override String seekForwardButton({required Object seconds}) => 'TekerÃ©s elÅ‘re ${seconds} mÃ¡sodperccel';
+	@override String get previousButton => 'ElÅ‘zÅ‘ epizÃ³d';
+	@override String get nextButton => 'KÃ¶vetkezÅ‘ epizÃ³d';
+	@override String get previousChapterButton => 'ElÅ‘zÅ‘ fejezet';
+	@override String get nextChapterButton => 'KÃ¶vetkezÅ‘ fejezet';
+	@override String get muteButton => 'NÃ©mÃ­tÃ¡s';
+	@override String get unmuteButton => 'Hang visszakapcsolÃ¡sa';
+	@override String get settingsButton => 'LejÃ¡tszÃ¡si beÃ¡llÃ­tÃ¡sok';
+	@override String get tracksButton => 'Hang Ã©s feliratok';
 	@override String get chaptersButton => 'Fejezetek';
-	@override String get versionQualityButton => 'Verzió és minőség';
-	@override String get versionColumnHeader => 'Verzió';
-	@override String get qualityColumnHeader => 'Minőség';
+	@override String get versionQualityButton => 'VerziÃ³ Ã©s minÅ‘sÃ©g';
+	@override String get versionColumnHeader => 'VerziÃ³';
+	@override String get qualityColumnHeader => 'MinÅ‘sÃ©g';
 	@override String get qualityOriginal => 'Eredeti';
 	@override String qualityPresetLabel({required Object resolution, required Object bitrate}) => '${resolution}p ${bitrate} Mbps';
-	@override String get transcodeUnavailableFallback => 'A transzkódolás nem érhető el — eredeti minőség lejátszása';
-	@override String get subtitleUnavailableFallback => 'A kiválasztott feliratot nem sikerült betölteni — folytatás felirat nélkül';
-	@override String get pipButton => 'Kép a képben mód';
-	@override String get aspectRatioButton => 'Méretarány';
-	@override String get ambientLighting => 'Környezeti megvilágítás';
-	@override String get fullscreenButton => 'Teljes képernyős mód bekapcsolása';
-	@override String get exitFullscreenButton => 'Teljes képernyős mód kikapcsolása';
-	@override String get alwaysOnTopButton => 'Mindig legfelül';
-	@override String get rotationLockButton => 'Elforgatás zárolása';
-	@override String get lockScreen => 'Képernyő zárolása';
-	@override String get screenLockButton => 'Képernyőzár';
-	@override String get timelineSlider => 'Videó idősáv';
-	@override String get volumeSlider => 'Hangerő';
-	@override String endsAt({required Object time}) => 'Vége: ${time}';
-	@override String get pipActive => 'Lejátszás kép a képben módban';
-	@override String get pipFailed => 'Nem sikerült elindítani a kép a képben módot';
-	@override String get screenshotSaved => 'Képernyőkép elmentve';
-	@override String get screenshotFailed => 'Nem sikerült képernyőképet készíteni';
-	@override String zoomPercent({required Object percent}) => 'Nagyítás ${percent}%';
-	@override String volumePercent({required Object percent}) => 'Hangerő ${percent}%';
+	@override String get transcodeUnavailableFallback => 'A transzkÃ³dolÃ¡s nem Ã©rhetÅ‘ el â€” eredeti minÅ‘sÃ©g lejÃ¡tszÃ¡sa';
+	@override String get subtitleUnavailableFallback => 'A kivÃ¡lasztott feliratot nem sikerÃ¼lt betÃ¶lteni â€” folytatÃ¡s felirat nÃ©lkÃ¼l';
+	@override String get pipButton => 'KÃ©p a kÃ©pben mÃ³d';
+	@override String get aspectRatioButton => 'MÃ©retarÃ¡ny';
+	@override String get ambientLighting => 'KÃ¶rnyezeti megvilÃ¡gÃ­tÃ¡s';
+	@override String get fullscreenButton => 'Teljes kÃ©pernyÅ‘s mÃ³d bekapcsolÃ¡sa';
+	@override String get exitFullscreenButton => 'Teljes kÃ©pernyÅ‘s mÃ³d kikapcsolÃ¡sa';
+	@override String get alwaysOnTopButton => 'Mindig legfelÃ¼l';
+	@override String get rotationLockButton => 'ElforgatÃ¡s zÃ¡rolÃ¡sa';
+	@override String get lockScreen => 'KÃ©pernyÅ‘ zÃ¡rolÃ¡sa';
+	@override String get screenLockButton => 'KÃ©pernyÅ‘zÃ¡r';
+	@override String get timelineSlider => 'VideÃ³ idÅ‘sÃ¡v';
+	@override String get volumeSlider => 'HangerÅ‘';
+	@override String endsAt({required Object time}) => 'VÃ©ge: ${time}';
+	@override String get pipActive => 'LejÃ¡tszÃ¡s kÃ©p a kÃ©pben mÃ³dban';
+	@override String get pipFailed => 'Nem sikerÃ¼lt elindÃ­tani a kÃ©p a kÃ©pben mÃ³dot';
+	@override String get screenshotSaved => 'KÃ©pernyÅ‘kÃ©p elmentve';
+	@override String get screenshotFailed => 'Nem sikerÃ¼lt kÃ©pernyÅ‘kÃ©pet kÃ©szÃ­teni';
+	@override String zoomPercent({required Object percent}) => 'NagyÃ­tÃ¡s ${percent}%';
+	@override String volumePercent({required Object percent}) => 'HangerÅ‘ ${percent}%';
 	@override late final _Translations$videoControls$pipErrors$hu pipErrors = _Translations$videoControls$pipErrors$hu._(_root);
 	@override String get chapters => 'Fejezetek';
-	@override String get noChaptersAvailable => 'Nincsenek elérhető fejezetek';
-	@override String get queue => 'Lejátszási sor';
+	@override String get noChaptersAvailable => 'Nincsenek elÃ©rhetÅ‘ fejezetek';
+	@override String get queue => 'LejÃ¡tszÃ¡si sor';
 	@override String get noQueueItems => 'Nincsenek elemek a sorban';
-	@override String get noAudioDevicesAvailable => 'Nincsenek elérhető audioeszközök';
-	@override String get searchSubtitles => 'Feliratok keresése';
+	@override String get noAudioDevicesAvailable => 'Nincsenek elÃ©rhetÅ‘ audioeszkÃ¶zÃ¶k';
+	@override String get searchSubtitles => 'Feliratok keresÃ©se';
 	@override String get language => 'Nyelv';
-	@override String get noSubtitlesFound => 'Nem találhatók feliratok';
-	@override String get subtitleDownloaded => 'Felirat letöltve';
-	@override String get subtitleDownloadedNotApplied => 'Felirat letöltve, de nem sikerült kiválasztani';
-	@override String get subtitleDownloadFailed => 'Nem sikerült a felirat letöltése';
-	@override String get subtitleDownloadTimedOut => 'A felirat nem jelent meg időben. Lehet, hogy a letöltés nem sikerült';
-	@override String get searchLanguages => 'Nyelvek keresése...';
-	@override String get skipIntro => 'Főcím átugrása';
-	@override String get skipCredits => 'Stáblista átugrása';
-	@override String get nextEpisode => 'Következő epizód';
-	@override String subtitleTrack({required Object n}) => '${n}. sáv';
+	@override String get noSubtitlesFound => 'Nem talÃ¡lhatÃ³k feliratok';
+	@override String get subtitleDownloaded => 'Felirat letÃ¶ltve';
+	@override String get subtitleDownloadedNotApplied => 'Felirat letÃ¶ltve, de nem sikerÃ¼lt kivÃ¡lasztani';
+	@override String get subtitleDownloadFailed => 'Nem sikerÃ¼lt a felirat letÃ¶ltÃ©se';
+	@override String get subtitleDownloadTimedOut => 'A felirat nem jelent meg idÅ‘ben. Lehet, hogy a letÃ¶ltÃ©s nem sikerÃ¼lt';
+	@override String get searchLanguages => 'Nyelvek keresÃ©se...';
+	@override String get skipIntro => 'FÅ‘cÃ­m Ã¡tugrÃ¡sa';
+	@override String get skipCredits => 'StÃ¡blista Ã¡tugrÃ¡sa';
+	@override String get nextEpisode => 'KÃ¶vetkezÅ‘ epizÃ³d';
+	@override String subtitleTrack({required Object n}) => '${n}. sÃ¡v';
 	@override String subtitleFile({required Object name}) => '${name} felirat';
-	@override String forcedTrack({required Object label}) => '${label} (kényszerített)';
+	@override String forcedTrack({required Object label}) => '${label} (kÃ©nyszerÃ­tett)';
 	@override String get osdSubtitlesOff => 'Feliratok: ki';
 	@override String osdSubtitles({required Object track}) => 'Feliratok: ${track}';
 	@override String osdAudio({required Object track}) => 'Hang: ${track}';
@@ -1028,76 +1028,76 @@ class _Translations$messages$hu extends Translations$messages$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get markedAsWatched => 'Megjelölve megtekintettként';
-	@override String get markedAsUnwatched => 'Megjelölve nem megtekintettként';
-	@override String get markedAsWatchedOffline => 'Megjelölve megtekintettként (szinkronizálás online állapotban)';
-	@override String get markedAsUnwatchedOffline => 'Megjelölve nem megtekintettként (szinkronizálás online állapotban)';
-	@override String autoRemovedWatchedDownload({required Object title}) => 'Automatikusan eltávolítva: ${title}';
+	@override String get markedAsWatched => 'MegjelÃ¶lve megtekintettkÃ©nt';
+	@override String get markedAsUnwatched => 'MegjelÃ¶lve nem megtekintettkÃ©nt';
+	@override String get markedAsWatchedOffline => 'MegjelÃ¶lve megtekintettkÃ©nt (szinkronizÃ¡lÃ¡s online Ã¡llapotban)';
+	@override String get markedAsUnwatchedOffline => 'MegjelÃ¶lve nem megtekintettkÃ©nt (szinkronizÃ¡lÃ¡s online Ã¡llapotban)';
+	@override String autoRemovedWatchedDownload({required Object title}) => 'Automatikusan eltÃ¡volÃ­tva: ${title}';
 	@override String autoRemovedWatchedDownloads({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n,
-		one: '${n} megtekintett letöltés automatikusan eltávolítva',
-		other: '${n} megtekintett letöltés automatikusan eltávolítva',
+		one: '${n} megtekintett letÃ¶ltÃ©s automatikusan eltÃ¡volÃ­tva',
+		other: '${n} megtekintett letÃ¶ltÃ©s automatikusan eltÃ¡volÃ­tva',
 	);
-	@override String get removedFromContinueWatching => 'Eltávolítva a folytatásból';
+	@override String get removedFromContinueWatching => 'EltÃ¡volÃ­tva a folytatÃ¡sbÃ³l';
 	@override String errorLoading({required Object error}) => 'Hiba: ${error}';
-	@override String get searchPartialResults => 'Néhány médiaszervert nem sikerült keresni. Az elérhető találatok megjelenítése.';
-	@override String get streamInterrupted => 'Az adatfolyam megszakadt. Az újrapróbálkozáshoz indítsd el a lejátszást, vagy tekerj másik pozícióra.';
-	@override String get liveStreamInterrupted => 'Az élő adás megszakadt. Nyomd meg a lejátszást az újrapróbálkozáshoz.';
-	@override String get fileInfoNotAvailable => 'A fájlinformáció nem érhető el';
-	@override String get playbackAuthenticationRequired => 'Az elem lejátszásához jelentkezz be újra a médiaszerverre.';
-	@override String get playbackServerUnavailable => 'A médiaszerver nem érhető el. Próbáld újra később.';
-	@override String get playbackDataInvalid => 'A szerver érvénytelen lejátszási adatokat küldött.';
-	@override String get playbackCancelled => 'A lejátszás megszakítva.';
-	@override String get playbackFailed => 'Nem sikerült elindítani a lejátszást.';
-	@override String playbackFailedDetail({required Object error}) => 'Nem sikerült elindítani a lejátszást: ${error}';
-	@override String get audioOutputFailed => 'A hangkimenet nem válaszol. Ellenőrizd a TV vagy az erősítő hangcsatlakozását; ha más alkalmazásokban sincs hang, indítsd újra az eszközt.';
-	@override String get mediaUnavailable => 'Ez a tartalom már nem érhető el.';
-	@override String errorLoadingFileInfo({required Object error}) => 'Hiba a fájlinformációk betöltésekor: ${error}';
-	@override String get errorLoadingSeries => 'Hiba a sorozat betöltésekor';
-	@override String get musicNotSupported => 'A zenelejátszás még nem támogatott';
-	@override String get noDescriptionAvailable => 'Nincs elérhető leírás';
-	@override String get noProfilesAvailable => 'Nincsenek elérhető profilok';
-	@override String get contactAdminForProfiles => 'Lépj kapcsolatba a szerver adminisztrátorával profilok hozzáadásához';
-	@override String get unableToDetermineLibrarySection => 'Nem sikerült meghatározni az elem könyvtári részlegét';
-	@override String get logsCleared => 'Naplók törölve';
-	@override String get logsCopied => 'Naplók a vágólapra másolva';
-	@override String get noLogsAvailable => 'Nincsenek elérhető naplók';
-	@override String libraryScanning({required Object title}) => '"${title}" beolvasása...';
-	@override String libraryScanStarted({required Object title}) => 'Könyvtár beolvasása elindítva a következőhöz: "${title}"';
-	@override String libraryScanFailed({required Object error}) => 'Nem sikerült a könyvtár beolvasása: ${error}';
-	@override String metadataRefreshing({required Object title}) => 'Metaadatok frissítése a következőhöz: "${title}"...';
-	@override String metadataRefreshStarted({required Object title}) => 'Metaadatok frissítése elindítva a következőhöz: "${title}"';
-	@override String metadataRefreshFailed({required Object error}) => 'Nem sikerült a metaadatok frissítése: ${error}';
-	@override String get logoutConfirm => 'Biztosan ki szeretnél jelentkezni?';
-	@override String get noSeasonsFound => 'Nem találhatók évadok';
-	@override String get seasonsLoadFailed => 'Nem sikerült az évadok betöltése';
-	@override String get noEpisodesFound => 'Nem találhatók epizódok az első évadban';
-	@override String get noEpisodesFoundGeneral => 'Nem találhatók epizódok';
-	@override String get episodesLoadFailed => 'Nem sikerült az epizódok betöltése';
-	@override String get noResultsFound => 'Nincs találat';
-	@override String sleepTimerSet({required Object label}) => 'Elalvási időzítő beállítva: ${label}';
-	@override String get noItemsAvailable => 'Nincsenek elérhető elemek';
-	@override String get failedToCreatePlayQueueNoItems => 'Nem sikerült létrehozni a lejátszási sort — nincsenek elemek';
-	@override String failedPlayback({required Object action, required Object error}) => 'Nem sikerült a művelet (${action}): ${error}';
-	@override String get switchingToCompatiblePlayer => 'Váltás kompatibilis lejátszóra...';
-	@override String get serverLimitTitle => 'A lejátszás nem sikerült';
-	@override String get serverLimitBody => 'Szerverhiba (HTTP 500). A munkamenetet valószínűleg egy sávszélességi vagy átkódolási korlát utasította el. Kérd meg a tulajdonost a korlát módosítására.';
-	@override String get mediaUnreadableTitle => 'A fájl nem érhető el';
-	@override String get mediaUnreadableBody => 'A szerver megtalálta ezt az elemet, de nem tudta beolvasni a fájlját (HTTP 404). A fájl valószínűleg áthelyezésre vagy törlésre került, vagy a tárhelye offline. Kérje meg a szerver tulajdonosát, hogy ellenőrizze a fájlt, és vizsgálja újra a könyvtárat.';
-	@override String get serverBusyTitle => 'A stream nem érhető el';
-	@override String get serverBusyBody => 'A szerver ismételten megtagadta ennek a fájlnak a streamelését (HTTP 503). Lehet, hogy újraindul, túlterhelt, vagy a fájl tárhelye nem érhető el. Próbáld újra egy kis idő múlva – ha a probléma továbbra is fennáll, kérd meg a szerver tulajdonosát, hogy ellenőrizze a szervert és a fájl tárhelyét.';
-	@override String get playbackNotAllowedTitle => 'A lejátszás nem engedélyezett';
-	@override String get playbackNotAllowedBody => 'A szerver megtagadta ennek az elemnek a streamelését (HTTP 403). Lehet, hogy a fiókodnak nincs engedélye a lejátszására, vagy a szerver csak a helyi hálózatán engedélyezi a lejátszást.';
-	@override String get logsUploaded => 'Naplók feltöltve';
-	@override String get logsUploadFailed => 'Nem sikerült a naplók feltöltése';
-	@override String get logId => 'Naplóazonosító';
-	@override String get burnedSubtitlesUseMenu => 'A feliratok bele vannak égetve ebbe a streambe. A feliratmenüben módosíthatod őket.';
-	@override String get noVideoUrl => 'Nem érhető el videó-URL';
-	@override String get playbackNoMediaSources => 'A szerver nem adott vissza lejátszható médiaforrást';
-	@override String get playbackDataNotPrepared => 'A lejátszás az adatok elkészülte előtt indult el';
-	@override String get streamSelectionUnavailable => 'Ehhez a forráshoz nem érhető el a streamek kiválasztása';
-	@override String get streamSelectionFailed => 'Nem sikerült alkalmazni a kiválasztott streameket';
-	@override String get trackSelectionNotRemembered => 'Ez a sávválasztás csak az aktuális lejátszásra érvényes.';
-	@override String get serverUnavailableForProfile => 'Az aktív profilhoz nem érhető el szerver';
+	@override String get searchPartialResults => 'NÃ©hÃ¡ny mÃ©diaszervert nem sikerÃ¼lt keresni. Az elÃ©rhetÅ‘ talÃ¡latok megjelenÃ­tÃ©se.';
+	@override String get streamInterrupted => 'Az adatfolyam megszakadt. Az ÃºjraprÃ³bÃ¡lkozÃ¡shoz indÃ­tsd el a lejÃ¡tszÃ¡st, vagy tekerj mÃ¡sik pozÃ­ciÃ³ra.';
+	@override String get liveStreamInterrupted => 'Az Ã©lÅ‘ adÃ¡s megszakadt. Nyomd meg a lejÃ¡tszÃ¡st az ÃºjraprÃ³bÃ¡lkozÃ¡shoz.';
+	@override String get fileInfoNotAvailable => 'A fÃ¡jlinformÃ¡ciÃ³ nem Ã©rhetÅ‘ el';
+	@override String get playbackAuthenticationRequired => 'Az elem lejÃ¡tszÃ¡sÃ¡hoz jelentkezz be Ãºjra a mÃ©diaszerverre.';
+	@override String get playbackServerUnavailable => 'A mÃ©diaszerver nem Ã©rhetÅ‘ el. PrÃ³bÃ¡ld Ãºjra kÃ©sÅ‘bb.';
+	@override String get playbackDataInvalid => 'A szerver Ã©rvÃ©nytelen lejÃ¡tszÃ¡si adatokat kÃ¼ldÃ¶tt.';
+	@override String get playbackCancelled => 'A lejÃ¡tszÃ¡s megszakÃ­tva.';
+	@override String get playbackFailed => 'Nem sikerÃ¼lt elindÃ­tani a lejÃ¡tszÃ¡st.';
+	@override String playbackFailedDetail({required Object error}) => 'Nem sikerÃ¼lt elindÃ­tani a lejÃ¡tszÃ¡st: ${error}';
+	@override String get audioOutputFailed => 'A hangkimenet nem vÃ¡laszol. EllenÅ‘rizd a TV vagy az erÅ‘sÃ­tÅ‘ hangcsatlakozÃ¡sÃ¡t; ha mÃ¡s alkalmazÃ¡sokban sincs hang, indÃ­tsd Ãºjra az eszkÃ¶zt.';
+	@override String get mediaUnavailable => 'Ez a tartalom mÃ¡r nem Ã©rhetÅ‘ el.';
+	@override String errorLoadingFileInfo({required Object error}) => 'Hiba a fÃ¡jlinformÃ¡ciÃ³k betÃ¶ltÃ©sekor: ${error}';
+	@override String get errorLoadingSeries => 'Hiba a sorozat betÃ¶ltÃ©sekor';
+	@override String get musicNotSupported => 'A zenelejÃ¡tszÃ¡s mÃ©g nem tÃ¡mogatott';
+	@override String get noDescriptionAvailable => 'Nincs elÃ©rhetÅ‘ leÃ­rÃ¡s';
+	@override String get noProfilesAvailable => 'Nincsenek elÃ©rhetÅ‘ profilok';
+	@override String get contactAdminForProfiles => 'LÃ©pj kapcsolatba a szerver adminisztrÃ¡torÃ¡val profilok hozzÃ¡adÃ¡sÃ¡hoz';
+	@override String get unableToDetermineLibrarySection => 'Nem sikerÃ¼lt meghatÃ¡rozni az elem kÃ¶nyvtÃ¡ri rÃ©szlegÃ©t';
+	@override String get logsCleared => 'NaplÃ³k tÃ¶rÃ¶lve';
+	@override String get logsCopied => 'NaplÃ³k a vÃ¡gÃ³lapra mÃ¡solva';
+	@override String get noLogsAvailable => 'Nincsenek elÃ©rhetÅ‘ naplÃ³k';
+	@override String libraryScanning({required Object title}) => '"${title}" beolvasÃ¡sa...';
+	@override String libraryScanStarted({required Object title}) => 'KÃ¶nyvtÃ¡r beolvasÃ¡sa elindÃ­tva a kÃ¶vetkezÅ‘hÃ¶z: "${title}"';
+	@override String libraryScanFailed({required Object error}) => 'Nem sikerÃ¼lt a kÃ¶nyvtÃ¡r beolvasÃ¡sa: ${error}';
+	@override String metadataRefreshing({required Object title}) => 'Metaadatok frissÃ­tÃ©se a kÃ¶vetkezÅ‘hÃ¶z: "${title}"...';
+	@override String metadataRefreshStarted({required Object title}) => 'Metaadatok frissÃ­tÃ©se elindÃ­tva a kÃ¶vetkezÅ‘hÃ¶z: "${title}"';
+	@override String metadataRefreshFailed({required Object error}) => 'Nem sikerÃ¼lt a metaadatok frissÃ­tÃ©se: ${error}';
+	@override String get logoutConfirm => 'Biztosan ki szeretnÃ©l jelentkezni?';
+	@override String get noSeasonsFound => 'Nem talÃ¡lhatÃ³k Ã©vadok';
+	@override String get seasonsLoadFailed => 'Nem sikerÃ¼lt az Ã©vadok betÃ¶ltÃ©se';
+	@override String get noEpisodesFound => 'Nem talÃ¡lhatÃ³k epizÃ³dok az elsÅ‘ Ã©vadban';
+	@override String get noEpisodesFoundGeneral => 'Nem talÃ¡lhatÃ³k epizÃ³dok';
+	@override String get episodesLoadFailed => 'Nem sikerÃ¼lt az epizÃ³dok betÃ¶ltÃ©se';
+	@override String get noResultsFound => 'Nincs talÃ¡lat';
+	@override String sleepTimerSet({required Object label}) => 'ElalvÃ¡si idÅ‘zÃ­tÅ‘ beÃ¡llÃ­tva: ${label}';
+	@override String get noItemsAvailable => 'Nincsenek elÃ©rhetÅ‘ elemek';
+	@override String get failedToCreatePlayQueueNoItems => 'Nem sikerÃ¼lt lÃ©trehozni a lejÃ¡tszÃ¡si sort â€” nincsenek elemek';
+	@override String failedPlayback({required Object action, required Object error}) => 'Nem sikerÃ¼lt a mÅ±velet (${action}): ${error}';
+	@override String get switchingToCompatiblePlayer => 'VÃ¡ltÃ¡s kompatibilis lejÃ¡tszÃ³ra...';
+	@override String get serverLimitTitle => 'A lejÃ¡tszÃ¡s nem sikerÃ¼lt';
+	@override String get serverLimitBody => 'Szerverhiba (HTTP 500). A munkamenetet valÃ³szÃ­nÅ±leg egy sÃ¡vszÃ©lessÃ©gi vagy Ã¡tkÃ³dolÃ¡si korlÃ¡t utasÃ­totta el. KÃ©rd meg a tulajdonost a korlÃ¡t mÃ³dosÃ­tÃ¡sÃ¡ra.';
+	@override String get mediaUnreadableTitle => 'A fÃ¡jl nem Ã©rhetÅ‘ el';
+	@override String get mediaUnreadableBody => 'A szerver megtalÃ¡lta ezt az elemet, de nem tudta beolvasni a fÃ¡jljÃ¡t (HTTP 404). A fÃ¡jl valÃ³szÃ­nÅ±leg Ã¡thelyezÃ©sre vagy tÃ¶rlÃ©sre kerÃ¼lt, vagy a tÃ¡rhelye offline. KÃ©rje meg a szerver tulajdonosÃ¡t, hogy ellenÅ‘rizze a fÃ¡jlt, Ã©s vizsgÃ¡lja Ãºjra a kÃ¶nyvtÃ¡rat.';
+	@override String get serverBusyTitle => 'A stream nem Ã©rhetÅ‘ el';
+	@override String get serverBusyBody => 'A szerver ismÃ©telten megtagadta ennek a fÃ¡jlnak a streamelÃ©sÃ©t (HTTP 503). Lehet, hogy Ãºjraindul, tÃºlterhelt, vagy a fÃ¡jl tÃ¡rhelye nem Ã©rhetÅ‘ el. PrÃ³bÃ¡ld Ãºjra egy kis idÅ‘ mÃºlva â€“ ha a problÃ©ma tovÃ¡bbra is fennÃ¡ll, kÃ©rd meg a szerver tulajdonosÃ¡t, hogy ellenÅ‘rizze a szervert Ã©s a fÃ¡jl tÃ¡rhelyÃ©t.';
+	@override String get playbackNotAllowedTitle => 'A lejÃ¡tszÃ¡s nem engedÃ©lyezett';
+	@override String get playbackNotAllowedBody => 'A szerver megtagadta ennek az elemnek a streamelÃ©sÃ©t (HTTP 403). Lehet, hogy a fiÃ³kodnak nincs engedÃ©lye a lejÃ¡tszÃ¡sÃ¡ra, vagy a szerver csak a helyi hÃ¡lÃ³zatÃ¡n engedÃ©lyezi a lejÃ¡tszÃ¡st.';
+	@override String get logsUploaded => 'NaplÃ³k feltÃ¶ltve';
+	@override String get logsUploadFailed => 'Nem sikerÃ¼lt a naplÃ³k feltÃ¶ltÃ©se';
+	@override String get logId => 'NaplÃ³azonosÃ­tÃ³';
+	@override String get burnedSubtitlesUseMenu => 'A feliratok bele vannak Ã©getve ebbe a streambe. A feliratmenÃ¼ben mÃ³dosÃ­thatod Å‘ket.';
+	@override String get noVideoUrl => 'Nem Ã©rhetÅ‘ el videÃ³-URL';
+	@override String get playbackNoMediaSources => 'A szerver nem adott vissza lejÃ¡tszhatÃ³ mÃ©diaforrÃ¡st';
+	@override String get playbackDataNotPrepared => 'A lejÃ¡tszÃ¡s az adatok elkÃ©szÃ¼lte elÅ‘tt indult el';
+	@override String get streamSelectionUnavailable => 'Ehhez a forrÃ¡shoz nem Ã©rhetÅ‘ el a streamek kivÃ¡lasztÃ¡sa';
+	@override String get streamSelectionFailed => 'Nem sikerÃ¼lt alkalmazni a kivÃ¡lasztott streameket';
+	@override String get trackSelectionNotRemembered => 'Ez a sÃ¡vvÃ¡lasztÃ¡s csak az aktuÃ¡lis lejÃ¡tszÃ¡sra Ã©rvÃ©nyes.';
+	@override String get serverUnavailableForProfile => 'Az aktÃ­v profilhoz nem Ã©rhetÅ‘ el szerver';
 }
 
 // Path: subtitlingStyling
@@ -1107,31 +1107,31 @@ class _Translations$subtitlingStyling$hu extends Translations$subtitlingStyling$
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get text => 'Szöveg';
+	@override String get text => 'SzÃ¶veg';
 	@override String get border => 'Keret';
-	@override String get background => 'Háttér';
-	@override String get fontSize => 'Betűméret';
-	@override String get textColor => 'Szövegszín';
-	@override String get borderSize => 'Keretméret';
-	@override String get borderColor => 'Keretszín';
-	@override String get backgroundOpacity => 'Háttér átlátszatlansága';
-	@override String get backgroundColor => 'Háttérszín';
-	@override String get position => 'Pozíció';
-	@override String get assOverride => 'ASS felülbírálása';
-	@override String get overrideScale => 'Skálázás';
-	@override String get overrideForce => 'Kényszerítés';
-	@override String get overrideStrip => 'Stílus eltávolítása';
+	@override String get background => 'HÃ¡ttÃ©r';
+	@override String get fontSize => 'BetÅ±mÃ©ret';
+	@override String get textColor => 'SzÃ¶vegszÃ­n';
+	@override String get borderSize => 'KeretmÃ©ret';
+	@override String get borderColor => 'KeretszÃ­n';
+	@override String get backgroundOpacity => 'HÃ¡ttÃ©r Ã¡tlÃ¡tszatlansÃ¡ga';
+	@override String get backgroundColor => 'HÃ¡ttÃ©rszÃ­n';
+	@override String get position => 'PozÃ­ciÃ³';
+	@override String get assOverride => 'ASS felÃ¼lbÃ­rÃ¡lÃ¡sa';
+	@override String get overrideScale => 'SkÃ¡lÃ¡zÃ¡s';
+	@override String get overrideForce => 'KÃ©nyszerÃ­tÃ©s';
+	@override String get overrideStrip => 'StÃ­lus eltÃ¡volÃ­tÃ¡sa';
 	@override String get positionTop => 'Fent';
 	@override String get positionBottom => 'Lent';
-	@override String get useMargins => 'Margók használata';
-	@override String get useMarginsDescription => 'A szöveges feliratok a videón kívüli területen is megjelenhetnek. A stilizált feliratok megtarthatják eredeti pozíciójukat.';
-	@override String get anchorToScreen => 'Képernyőhöz rögzítés';
-	@override String get anchorToScreenDescription => 'A szöveges feliratok megjelenítése a szélesvásznú videó alatti fekete sávban';
-	@override String get bold => 'Félkövér';
-	@override String get italic => 'Dőlt';
-	@override String get renderResolution => 'Renderelési felbontás';
-	@override String get renderResolutionScreen => 'Képernyőfelbontás';
-	@override String get renderResolutionVideo => 'Videófelbontás';
+	@override String get useMargins => 'MargÃ³k hasznÃ¡lata';
+	@override String get useMarginsDescription => 'A szÃ¶veges feliratok a videÃ³n kÃ­vÃ¼li terÃ¼leten is megjelenhetnek. A stilizÃ¡lt feliratok megtarthatjÃ¡k eredeti pozÃ­ciÃ³jukat.';
+	@override String get anchorToScreen => 'KÃ©pernyÅ‘hÃ¶z rÃ¶gzÃ­tÃ©s';
+	@override String get anchorToScreenDescription => 'A szÃ¶veges feliratok megjelenÃ­tÃ©se a szÃ©lesvÃ¡sznÃº videÃ³ alatti fekete sÃ¡vban';
+	@override String get bold => 'FÃ©lkÃ¶vÃ©r';
+	@override String get italic => 'DÅ‘lt';
+	@override String get renderResolution => 'RenderelÃ©si felbontÃ¡s';
+	@override String get renderResolutionScreen => 'KÃ©pernyÅ‘felbontÃ¡s';
+	@override String get renderResolutionVideo => 'VideÃ³felbontÃ¡s';
 }
 
 // Path: mpvConfig
@@ -1142,23 +1142,23 @@ class _Translations$mpvConfig$hu extends Translations$mpvConfig$en {
 
 	// Translations
 	@override String get title => 'mpv.conf';
-	@override String get description => 'Haladó videólejátszó beállítások';
-	@override String get presets => 'Előbeállítások';
-	@override String get noPresets => 'Nincsenek mentett előbeállítások';
-	@override String get saveAsPreset => 'Mentés előbeállításként...';
-	@override String get presetName => 'Előbeállítás neve';
-	@override String get presetNameHint => 'Add meg az előbeállítás nevét';
-	@override String get loadPreset => 'Betöltés';
-	@override String get deletePreset => 'Törlés';
-	@override String get presetSaved => 'Előbeállítás mentve';
-	@override String get presetLoaded => 'Előbeállítás betöltve';
-	@override String get presetDeleted => 'Előbeállítás törölve';
-	@override String get confirmDeletePreset => 'Biztosan törölni szeretnéd ezt az előbeállítást?';
-	@override String get configPlaceholder => 'gpu-api=vulkan\nhwdec=auto\n# megjegyzés';
+	@override String get description => 'HaladÃ³ videÃ³lejÃ¡tszÃ³ beÃ¡llÃ­tÃ¡sok';
+	@override String get presets => 'ElÅ‘beÃ¡llÃ­tÃ¡sok';
+	@override String get noPresets => 'Nincsenek mentett elÅ‘beÃ¡llÃ­tÃ¡sok';
+	@override String get saveAsPreset => 'MentÃ©s elÅ‘beÃ¡llÃ­tÃ¡skÃ©nt...';
+	@override String get presetName => 'ElÅ‘beÃ¡llÃ­tÃ¡s neve';
+	@override String get presetNameHint => 'Add meg az elÅ‘beÃ¡llÃ­tÃ¡s nevÃ©t';
+	@override String get loadPreset => 'BetÃ¶ltÃ©s';
+	@override String get deletePreset => 'TÃ¶rlÃ©s';
+	@override String get presetSaved => 'ElÅ‘beÃ¡llÃ­tÃ¡s mentve';
+	@override String get presetLoaded => 'ElÅ‘beÃ¡llÃ­tÃ¡s betÃ¶ltve';
+	@override String get presetDeleted => 'ElÅ‘beÃ¡llÃ­tÃ¡s tÃ¶rÃ¶lve';
+	@override String get confirmDeletePreset => 'Biztosan tÃ¶rÃ¶lni szeretnÃ©d ezt az elÅ‘beÃ¡llÃ­tÃ¡st?';
+	@override String get configPlaceholder => 'gpu-api=vulkan\nhwdec=auto\n# megjegyzÃ©s';
 	@override String get lineHint => 'option=value';
-	@override String get addLine => 'Sor hozzáadása';
-	@override String get removeLine => 'Sor eltávolítása';
-	@override String get embeddedVoHint => 'A vo, gpu-context és gpu-api beállítások Linuxon figyelmen kívül maradnak: a beágyazott videó mindig a vo=libmpv-n keresztül jelenik meg a videósíkon, a gpu-next (amelyre az ArtCNN-hez hasonló compute shadereknek szükségük van) pedig nem futhat beágyazva.';
+	@override String get addLine => 'Sor hozzÃ¡adÃ¡sa';
+	@override String get removeLine => 'Sor eltÃ¡volÃ­tÃ¡sa';
+	@override String get embeddedVoHint => 'A vo, gpu-context Ã©s gpu-api beÃ¡llÃ­tÃ¡sok Linuxon figyelmen kÃ­vÃ¼l maradnak: a beÃ¡gyazott videÃ³ mindig a vo=libmpv-n keresztÃ¼l jelenik meg a videÃ³sÃ­kon, a gpu-next (amelyre az ArtCNN-hez hasonlÃ³ compute shadereknek szÃ¼ksÃ©gÃ¼k van) pedig nem futhat beÃ¡gyazva.';
 }
 
 // Path: dialog
@@ -1168,7 +1168,7 @@ class _Translations$dialog$hu extends Translations$dialog$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get confirmAction => 'Művelet megerősítése';
+	@override String get confirmAction => 'MÅ±velet megerÅ‘sÃ­tÃ©se';
 }
 
 // Path: profiles
@@ -1178,71 +1178,71 @@ class _Translations$profiles$hu extends Translations$profiles$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get addPlezyProfile => 'Plezy profil hozzáadása';
-	@override String get switchingProfile => 'Profilváltás…';
-	@override String get deleteThisProfileTitle => 'Törlöd ezt a profilt?';
-	@override String deleteThisProfileMessage({required Object displayName}) => '${displayName} eltávolítása. A kapcsolatokat nem érinti.';
-	@override String get active => 'Aktív';
-	@override String get manage => 'Kezelés';
-	@override String get delete => 'Törlés';
-	@override String get signOut => 'Kijelentkezés';
-	@override String get signOutPlexTitle => 'Kijelentkezel a Plexből?';
-	@override String signOutPlexMessage({required Object displayName}) => 'Eltávolítod a(z) ${displayName} profilt és az összes Plex Home-felhasználót? Bármikor visszajelentkezhetsz.';
-	@override String get signOutPlexDeleteDownloads => 'A letöltések törlése is';
-	@override String get signOutPlexDeleteDownloadsDescription => 'Ellenkező esetben az eszközön maradnak, és újra megjelennek, amikor visszajelentkezel ebbe a fiókba.';
-	@override String get signedOutPlex => 'Kijelentkezve a Plexből.';
-	@override String get signOutFailed => 'A kijelentkezés nem sikerült.';
+	@override String get addPlezyProfile => 'Frenzy profil hozzÃ¡adÃ¡sa';
+	@override String get switchingProfile => 'ProfilvÃ¡ltÃ¡sâ€¦';
+	@override String get deleteThisProfileTitle => 'TÃ¶rlÃ¶d ezt a profilt?';
+	@override String deleteThisProfileMessage({required Object displayName}) => '${displayName} eltÃ¡volÃ­tÃ¡sa. A kapcsolatokat nem Ã©rinti.';
+	@override String get active => 'AktÃ­v';
+	@override String get manage => 'KezelÃ©s';
+	@override String get delete => 'TÃ¶rlÃ©s';
+	@override String get signOut => 'KijelentkezÃ©s';
+	@override String get signOutPlexTitle => 'Kijelentkezel a PlexbÅ‘l?';
+	@override String signOutPlexMessage({required Object displayName}) => 'EltÃ¡volÃ­tod a(z) ${displayName} profilt Ã©s az Ã¶sszes Plex Home-felhasznÃ¡lÃ³t? BÃ¡rmikor visszajelentkezhetsz.';
+	@override String get signOutPlexDeleteDownloads => 'A letÃ¶ltÃ©sek tÃ¶rlÃ©se is';
+	@override String get signOutPlexDeleteDownloadsDescription => 'EllenkezÅ‘ esetben az eszkÃ¶zÃ¶n maradnak, Ã©s Ãºjra megjelennek, amikor visszajelentkezel ebbe a fiÃ³kba.';
+	@override String get signedOutPlex => 'Kijelentkezve a PlexbÅ‘l.';
+	@override String get signOutFailed => 'A kijelentkezÃ©s nem sikerÃ¼lt.';
 	@override String get sectionTitle => 'Profilok';
-	@override String get summarySingle => 'Adj hozzá profilokat a kezelt felhasználók és a helyi profilok együttes használatához';
-	@override String summaryMultipleWithActive({required Object count, required Object activeName}) => '${count} profil · aktív: ${activeName}';
+	@override String get summarySingle => 'Adj hozzÃ¡ profilokat a kezelt felhasznÃ¡lÃ³k Ã©s a helyi profilok egyÃ¼ttes hasznÃ¡latÃ¡hoz';
+	@override String summaryMultipleWithActive({required Object count, required Object activeName}) => '${count} profil Â· aktÃ­v: ${activeName}';
 	@override String summaryMultiple({required Object count}) => '${count} profil';
-	@override String get removeConnectionTitle => 'Eltávolítod a kapcsolatot?';
-	@override String removeConnectionMessage({required Object displayName, required Object connectionLabel}) => 'Eltávolítod ${displayName} hozzáférését a(z) ${connectionLabel} kapcsolathoz. Más profilok megtartják.';
-	@override String get deleteProfileTitle => 'Törlöd a profilt?';
-	@override String deleteProfileMessage({required Object displayName}) => 'Eltávolítod a(z) ${displayName} profilt és annak kapcsolatait. A szerverek elérhetőek maradnak.';
+	@override String get removeConnectionTitle => 'EltÃ¡volÃ­tod a kapcsolatot?';
+	@override String removeConnectionMessage({required Object displayName, required Object connectionLabel}) => 'EltÃ¡volÃ­tod ${displayName} hozzÃ¡fÃ©rÃ©sÃ©t a(z) ${connectionLabel} kapcsolathoz. MÃ¡s profilok megtartjÃ¡k.';
+	@override String get deleteProfileTitle => 'TÃ¶rlÃ¶d a profilt?';
+	@override String deleteProfileMessage({required Object displayName}) => 'EltÃ¡volÃ­tod a(z) ${displayName} profilt Ã©s annak kapcsolatait. A szerverek elÃ©rhetÅ‘ek maradnak.';
 	@override String get profileNameLabel => 'Profil neve';
-	@override String get pinProtectionLabel => 'PIN-kódos védelem';
-	@override String get pinManagedByPlex => 'A PIN-kódot a Plex kezeli. Szerkesztés a plex.tv oldalon.';
-	@override String get noPinSetEditOnPlex => 'Nincs PIN beállítva. PIN kéréséhez szerkeszd az otthoni felhasználót a plex.tv-n.';
-	@override String get setPin => 'PIN beállítása';
-	@override String get setPinTitle => 'PIN beállítása';
-	@override String get confirmPinTitle => 'PIN megerősítése';
-	@override String get pinSet => 'PIN beállítva';
-	@override String get changePin => 'Módosítás';
-	@override String get removePin => 'Eltávolítás';
+	@override String get pinProtectionLabel => 'PIN-kÃ³dos vÃ©delem';
+	@override String get pinManagedByPlex => 'A PIN-kÃ³dot a Plex kezeli. SzerkesztÃ©s a plex.tv oldalon.';
+	@override String get noPinSetEditOnPlex => 'Nincs PIN beÃ¡llÃ­tva. PIN kÃ©rÃ©sÃ©hez szerkeszd az otthoni felhasznÃ¡lÃ³t a plex.tv-n.';
+	@override String get setPin => 'PIN beÃ¡llÃ­tÃ¡sa';
+	@override String get setPinTitle => 'PIN beÃ¡llÃ­tÃ¡sa';
+	@override String get confirmPinTitle => 'PIN megerÅ‘sÃ­tÃ©se';
+	@override String get pinSet => 'PIN beÃ¡llÃ­tva';
+	@override String get changePin => 'MÃ³dosÃ­tÃ¡s';
+	@override String get removePin => 'EltÃ¡volÃ­tÃ¡s';
 	@override String get connectionsLabel => 'Kapcsolatok';
-	@override String get add => 'Hozzáadás';
-	@override String get deleteProfileButton => 'Profil törlése';
-	@override String get noConnectionsHint => 'Nincsenek kapcsolatok — adj hozzá egyet a profil használatához.';
+	@override String get add => 'HozzÃ¡adÃ¡s';
+	@override String get deleteProfileButton => 'Profil tÃ¶rlÃ©se';
+	@override String get noConnectionsHint => 'Nincsenek kapcsolatok â€” adj hozzÃ¡ egyet a profil hasznÃ¡latÃ¡hoz.';
 	@override String get noConnections => 'Nincsenek kapcsolatok';
-	@override String get plexHomeAccount => 'Plex Home-fiók';
-	@override String plexAccountChip({required Object account}) => 'Plex-fiók: ${account}';
-	@override String plexAccountUserChip({required Object account, required Object user}) => '${account} fiókján keresztül: ${user}';
-	@override String get connectionDefault => 'Alapértelmezett';
+	@override String get plexHomeAccount => 'Plex Home-fiÃ³k';
+	@override String plexAccountChip({required Object account}) => 'Plex-fiÃ³k: ${account}';
+	@override String plexAccountUserChip({required Object account, required Object user}) => '${account} fiÃ³kjÃ¡n keresztÃ¼l: ${user}';
+	@override String get connectionDefault => 'AlapÃ©rtelmezett';
 	@override String connectionAs({required Object displayName}) => 'mint ${displayName}';
-	@override String get makeDefault => 'Beállítás alapértelmezettként';
-	@override String get removeConnection => 'Eltávolítás';
-	@override String get profileRenamed => 'Profil átnevezve.';
-	@override String borrowAddTo({required Object displayName}) => 'Hozzáadás a következőhöz: ${displayName}';
-	@override String get borrowExplain => 'Használd egy másik profil kapcsolatát. A PIN-kóddal védett profilokhoz PIN-kód szükséges.';
-	@override String get borrowEmpty => 'Még nincs használható kapcsolat.';
-	@override String get borrowEmptySubtitle => 'Először csatlakoztasd a Plexet, a Jellyfint vagy az Embyt egy másik profilhoz.';
-	@override String get borrowLoadFailed => 'Nem sikerült betölteni az elérhető kapcsolatokat. Próbáld újra.';
+	@override String get makeDefault => 'BeÃ¡llÃ­tÃ¡s alapÃ©rtelmezettkÃ©nt';
+	@override String get removeConnection => 'EltÃ¡volÃ­tÃ¡s';
+	@override String get profileRenamed => 'Profil Ã¡tnevezve.';
+	@override String borrowAddTo({required Object displayName}) => 'HozzÃ¡adÃ¡s a kÃ¶vetkezÅ‘hÃ¶z: ${displayName}';
+	@override String get borrowExplain => 'HasznÃ¡ld egy mÃ¡sik profil kapcsolatÃ¡t. A PIN-kÃ³ddal vÃ©dett profilokhoz PIN-kÃ³d szÃ¼ksÃ©ges.';
+	@override String get borrowEmpty => 'MÃ©g nincs hasznÃ¡lhatÃ³ kapcsolat.';
+	@override String get borrowEmptySubtitle => 'ElÅ‘szÃ¶r csatlakoztasd a Plexet, a Jellyfint vagy az Embyt egy mÃ¡sik profilhoz.';
+	@override String get borrowLoadFailed => 'Nem sikerÃ¼lt betÃ¶lteni az elÃ©rhetÅ‘ kapcsolatokat. PrÃ³bÃ¡ld Ãºjra.';
 	@override String borrowFromProfile({required Object displayName}) => 'Innen: ${displayName}';
-	@override String get borrowConnectionBorrowed => 'Kapcsolat átvéve.';
-	@override String get borrowFailed => 'Nem sikerült átvenni a kapcsolatot.';
-	@override String get incorrectPin => 'Helytelen PIN-kód.';
-	@override String get incorrectPinTryAgain => 'Helytelen PIN-kód. Próbáld újra.';
-	@override String get sourceProfileMissingParentAccount => 'A forrásprofilból hiányzik a szülőfiók.';
-	@override String get failedToLoadHomeUsers => 'Nem sikerült betölteni a Plex Home-felhasználókat. Ellenőrizd a kapcsolatot, majd próbáld újra.';
-	@override String get failedToVerifyPin => 'Nem sikerült a PIN-kód ellenőrzése.';
-	@override String get newProfile => 'Új profil';
-	@override String get profileNameHint => 'pl. Vendégek, Gyerekek, Nappali';
-	@override String get pinProtectionOptional => 'PIN-védelem (opcionális)';
-	@override String get pinExplain => '4 jegyű PIN-kód szükséges a profilváltáshoz.';
-	@override String get continueButton => 'Folytatás';
-	@override String get pinsDontMatch => 'A PIN-kódok nem egyeznek';
-	@override String get tokenIdentityMismatch => 'A Plex-profil tokenje nem a várt szerverhez tartozik';
+	@override String get borrowConnectionBorrowed => 'Kapcsolat Ã¡tvÃ©ve.';
+	@override String get borrowFailed => 'Nem sikerÃ¼lt Ã¡tvenni a kapcsolatot.';
+	@override String get incorrectPin => 'Helytelen PIN-kÃ³d.';
+	@override String get incorrectPinTryAgain => 'Helytelen PIN-kÃ³d. PrÃ³bÃ¡ld Ãºjra.';
+	@override String get sourceProfileMissingParentAccount => 'A forrÃ¡sprofilbÃ³l hiÃ¡nyzik a szÃ¼lÅ‘fiÃ³k.';
+	@override String get failedToLoadHomeUsers => 'Nem sikerÃ¼lt betÃ¶lteni a Plex Home-felhasznÃ¡lÃ³kat. EllenÅ‘rizd a kapcsolatot, majd prÃ³bÃ¡ld Ãºjra.';
+	@override String get failedToVerifyPin => 'Nem sikerÃ¼lt a PIN-kÃ³d ellenÅ‘rzÃ©se.';
+	@override String get newProfile => 'Ãšj profil';
+	@override String get profileNameHint => 'pl. VendÃ©gek, Gyerekek, Nappali';
+	@override String get pinProtectionOptional => 'PIN-vÃ©delem (opcionÃ¡lis)';
+	@override String get pinExplain => '4 jegyÅ± PIN-kÃ³d szÃ¼ksÃ©ges a profilvÃ¡ltÃ¡shoz.';
+	@override String get continueButton => 'FolytatÃ¡s';
+	@override String get pinsDontMatch => 'A PIN-kÃ³dok nem egyeznek';
+	@override String get tokenIdentityMismatch => 'A Plex-profil tokenje nem a vÃ¡rt szerverhez tartozik';
 }
 
 // Path: connections
@@ -1253,16 +1253,16 @@ class _Translations$connections$hu extends Translations$connections$en {
 
 	// Translations
 	@override String get sectionTitle => 'Kapcsolatok';
-	@override String get addConnection => 'Kapcsolat hozzáadása';
+	@override String get addConnection => 'Kapcsolat hozzÃ¡adÃ¡sa';
 	@override String get addConnectionSubtitleNoProfile => 'Jelentkezz be Plexszel, vagy csatlakoztass egy Jellyfin- vagy Emby-szervert';
-	@override String addConnectionSubtitleScoped({required Object displayName}) => 'Hozzáadás a következőhöz (${displayName}): Plex, Jellyfin, Emby vagy más profilkapcsolat';
-	@override String sessionExpiredOne({required Object name}) => 'A(z) ${name} munkamenete lejárt';
-	@override String sessionExpiredMany({required Object count}) => '${count} szerver munkamenete lejárt';
-	@override String accessDeniedOne({required Object name}) => 'A(z) ${name} megtagadta a hozzáférést ettől a fióktól';
-	@override String accessDeniedMany({required Object count}) => '${count} szerver megtagadta a hozzáférést ettől a fióktól';
-	@override String get signInAgain => 'Bejelentkezés újra';
-	@override String editMediaBrowserTitle({required Object product}) => 'A(z) ${product} kapcsolat szerkesztése';
-	@override String editMediaBrowserIntro({required Object serverName}) => 'Adjon hozzá vagy távolítson el URL-eket a(z) ${serverName} esetén. A Plezy a legkisebb késleltetésű, elérhető URL-t fogja használni.';
+	@override String addConnectionSubtitleScoped({required Object displayName}) => 'HozzÃ¡adÃ¡s a kÃ¶vetkezÅ‘hÃ¶z (${displayName}): Plex, Jellyfin, Emby vagy mÃ¡s profilkapcsolat';
+	@override String sessionExpiredOne({required Object name}) => 'A(z) ${name} munkamenete lejÃ¡rt';
+	@override String sessionExpiredMany({required Object count}) => '${count} szerver munkamenete lejÃ¡rt';
+	@override String accessDeniedOne({required Object name}) => 'A(z) ${name} megtagadta a hozzÃ¡fÃ©rÃ©st ettÅ‘l a fiÃ³ktÃ³l';
+	@override String accessDeniedMany({required Object count}) => '${count} szerver megtagadta a hozzÃ¡fÃ©rÃ©st ettÅ‘l a fiÃ³ktÃ³l';
+	@override String get signInAgain => 'BejelentkezÃ©s Ãºjra';
+	@override String editMediaBrowserTitle({required Object product}) => 'A(z) ${product} kapcsolat szerkesztÃ©se';
+	@override String editMediaBrowserIntro({required Object serverName}) => 'Adjon hozzÃ¡ vagy tÃ¡volÃ­tson el URL-eket a(z) ${serverName} esetÃ©n. A Frenzy a legkisebb kÃ©sleltetÃ©sÅ±, elÃ©rhetÅ‘ URL-t fogja hasznÃ¡lni.';
 }
 
 // Path: accountPreferences
@@ -1272,39 +1272,39 @@ class _Translations$accountPreferences$hu extends Translations$accountPreference
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get sectionTitle => 'Fiókbeállítások';
-	@override String hubSubtitleSingle({required Object account}) => 'Hang-, felirat- és könyvtárbeállítások mentve a(z) ${account} fiókra';
-	@override String hubSubtitleMultiple({required Object count}) => 'Hang-, felirat- és könyvtárbeállítások mentve ${count} fiókra';
-	@override String get pickAccount => 'Minden fiók a saját beállításait tárolja. Válaszd ki a szerkesztendőt.';
-	@override String get storedOnAccount => 'Ezek a beállítások magán a fiókon tárolódnak, így minden bejelentkezett alkalmazás használja őket — beleértve a Plezyt a többi eszközödön.';
-	@override String get noAccounts => 'Nincs beállítható fiók';
-	@override String get noAccountsHint => 'Jelentkezz be a Plexbe, vagy csatlakoztass egy Jellyfin- vagy Emby-szervert, és az azon a fiókon tárolt beállítások itt jelennek meg.';
-	@override String get unavailable => 'Ez a fiók nem érhető el';
-	@override String get loadFailed => 'Nem sikerült betölteni ezeket a beállításokat';
+	@override String get sectionTitle => 'FiÃ³kbeÃ¡llÃ­tÃ¡sok';
+	@override String hubSubtitleSingle({required Object account}) => 'Hang-, felirat- Ã©s kÃ¶nyvtÃ¡rbeÃ¡llÃ­tÃ¡sok mentve a(z) ${account} fiÃ³kra';
+	@override String hubSubtitleMultiple({required Object count}) => 'Hang-, felirat- Ã©s kÃ¶nyvtÃ¡rbeÃ¡llÃ­tÃ¡sok mentve ${count} fiÃ³kra';
+	@override String get pickAccount => 'Minden fiÃ³k a sajÃ¡t beÃ¡llÃ­tÃ¡sait tÃ¡rolja. VÃ¡laszd ki a szerkesztendÅ‘t.';
+	@override String get storedOnAccount => 'Ezek a beÃ¡llÃ­tÃ¡sok magÃ¡n a fiÃ³kon tÃ¡rolÃ³dnak, Ã­gy minden bejelentkezett alkalmazÃ¡s hasznÃ¡lja Å‘ket â€” beleÃ©rtve a Plezyt a tÃ¶bbi eszkÃ¶zÃ¶dÃ¶n.';
+	@override String get noAccounts => 'Nincs beÃ¡llÃ­thatÃ³ fiÃ³k';
+	@override String get noAccountsHint => 'Jelentkezz be a Plexbe, vagy csatlakoztass egy Jellyfin- vagy Emby-szervert, Ã©s az azon a fiÃ³kon tÃ¡rolt beÃ¡llÃ­tÃ¡sok itt jelennek meg.';
+	@override String get unavailable => 'Ez a fiÃ³k nem Ã©rhetÅ‘ el';
+	@override String get loadFailed => 'Nem sikerÃ¼lt betÃ¶lteni ezeket a beÃ¡llÃ­tÃ¡sokat';
 	@override String get noPreference => 'Nincs preferencia';
-	@override String get notSet => 'Nincs beállítva';
+	@override String get notSet => 'Nincs beÃ¡llÃ­tva';
 	@override late final _Translations$accountPreferences$groups$hu groups = _Translations$accountPreferences$groups$hu._(_root);
-	@override String get preferredAudioLanguage => 'Elsődleges hangnyelv';
-	@override String get autoSelectAudio => 'Hangsáv kiválasztása nyelv alapján';
-	@override String get autoSelectAudioDescription => 'Ki kapcsolásnál a fájl által alapértelmezettként megjelölt hangsáv marad.';
-	@override String get preferredSubtitleLanguage => 'Elsődleges feliratnyelv';
-	@override String get subtitleMode => 'Feliratok bekapcsolása';
+	@override String get preferredAudioLanguage => 'ElsÅ‘dleges hangnyelv';
+	@override String get autoSelectAudio => 'HangsÃ¡v kivÃ¡lasztÃ¡sa nyelv alapjÃ¡n';
+	@override String get autoSelectAudioDescription => 'Ki kapcsolÃ¡snÃ¡l a fÃ¡jl Ã¡ltal alapÃ©rtelmezettkÃ©nt megjelÃ¶lt hangsÃ¡v marad.';
+	@override String get preferredSubtitleLanguage => 'ElsÅ‘dleges feliratnyelv';
+	@override String get subtitleMode => 'Feliratok bekapcsolÃ¡sa';
 	@override late final _Translations$accountPreferences$subtitleModes$hu subtitleModes = _Translations$accountPreferences$subtitleModes$hu._(_root);
 	@override String get subtitleAccessibility => 'SDH-feliratok';
 	@override late final _Translations$accountPreferences$subtitleAccessibilityOptions$hu subtitleAccessibilityOptions = _Translations$accountPreferences$subtitleAccessibilityOptions$hu._(_root);
-	@override String get forcedSubtitles => 'Kényszerített feliratok';
+	@override String get forcedSubtitles => 'KÃ©nyszerÃ­tett feliratok';
 	@override late final _Translations$accountPreferences$forcedSubtitleOptions$hu forcedSubtitleOptions = _Translations$accountPreferences$forcedSubtitleOptions$hu._(_root);
-	@override String get displayMissingEpisodes => 'Hiányzó epizódok megjelenítése';
-	@override String get displayMissingEpisodesDescription => 'Azoknak az epizódoknak a listázása, amelyeket a szerver ismer, de nincs hozzájuk fájl.';
-	@override String get hidePlayedInLatest => 'Megnézett elemek elrejtése a Legújabbak között';
-	@override String get hidePlayedInLatestDescription => 'A már megnézett elemek kimaradnak a szerver Legújabbak soraiból.';
-	@override String get displayCollectionsView => 'Gyűjtemények nézet megjelenítése';
-	@override String get displayCollectionsViewDescription => 'A szerver Gyűjtemények nézetének megjelenítése a könyvtárak mellett.';
-	@override String get rewatchingInNextUp => 'Újranézett sorozatok megtartása a Következikben';
-	@override String get rewatchingInNextUpDescription => 'Ha befejezel egy sorozatot, és újra elkezded, a Következik az újranézést követi, ahelyett hogy eldobná a sorozatot.';
-	@override String get watchedIndicator => 'Megtekintett jelzések';
+	@override String get displayMissingEpisodes => 'HiÃ¡nyzÃ³ epizÃ³dok megjelenÃ­tÃ©se';
+	@override String get displayMissingEpisodesDescription => 'Azoknak az epizÃ³doknak a listÃ¡zÃ¡sa, amelyeket a szerver ismer, de nincs hozzÃ¡juk fÃ¡jl.';
+	@override String get hidePlayedInLatest => 'MegnÃ©zett elemek elrejtÃ©se a LegÃºjabbak kÃ¶zÃ¶tt';
+	@override String get hidePlayedInLatestDescription => 'A mÃ¡r megnÃ©zett elemek kimaradnak a szerver LegÃºjabbak soraibÃ³l.';
+	@override String get displayCollectionsView => 'GyÅ±jtemÃ©nyek nÃ©zet megjelenÃ­tÃ©se';
+	@override String get displayCollectionsViewDescription => 'A szerver GyÅ±jtemÃ©nyek nÃ©zetÃ©nek megjelenÃ­tÃ©se a kÃ¶nyvtÃ¡rak mellett.';
+	@override String get rewatchingInNextUp => 'ÃšjranÃ©zett sorozatok megtartÃ¡sa a KÃ¶vetkezikben';
+	@override String get rewatchingInNextUpDescription => 'Ha befejezel egy sorozatot, Ã©s Ãºjra elkezded, a KÃ¶vetkezik az ÃºjranÃ©zÃ©st kÃ¶veti, ahelyett hogy eldobnÃ¡ a sorozatot.';
+	@override String get watchedIndicator => 'Megtekintett jelzÃ©sek';
 	@override late final _Translations$accountPreferences$watchedIndicatorOptions$hu watchedIndicatorOptions = _Translations$accountPreferences$watchedIndicatorOptions$hu._(_root);
-	@override String get mediaReviewsVisibility => 'Értékelések és kritikák';
+	@override String get mediaReviewsVisibility => 'Ã‰rtÃ©kelÃ©sek Ã©s kritikÃ¡k';
 	@override late final _Translations$accountPreferences$mediaReviewsOptions$hu mediaReviewsOptions = _Translations$accountPreferences$mediaReviewsOptions$hu._(_root);
 }
 
@@ -1315,33 +1315,33 @@ class _Translations$discover$hu extends Translations$discover$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Felfedezés';
-	@override String get noContentAvailable => 'Nincs elérhető tartalom';
-	@override String get addMediaToLibraries => 'Adj hozzá médiát a könyvtáraidhoz';
-	@override String get continueWatching => 'Folytatás';
-	@override String continueWatchingIn({required Object library}) => 'Folytatás itt: ${library}';
-	@override String get nextUp => 'Következik';
-	@override String nextUpIn({required Object library}) => 'Következik itt: ${library}';
-	@override String get recentlyAdded => 'Legutóbb hozzáadva';
-	@override String recentlyAddedIn({required Object library}) => 'Legutóbb hozzáadva itt: ${library}';
-	@override String latestAlbumsIn({required Object library}) => 'Legújabb albumok itt: ${library}';
-	@override String recentlyPlayedIn({required Object library}) => 'Legutóbb lejátszva itt: ${library}';
-	@override String mostPlayedIn({required Object library}) => 'Legtöbbször lejátszva itt: ${library}';
-	@override String playEpisode({required Object season, required Object episode}) => '${season}. évad, ${episode}. epizód';
-	@override String get overview => 'Áttekintés';
-	@override String get cast => 'Szereplők';
-	@override String get extras => 'Előzetesek és extrák';
-	@override String get studio => 'Stúdió';
-	@override String get rating => 'Értékelés';
-	@override String get director => 'Rendező';
-	@override String get directors => 'Rendezők';
+	@override String get title => 'FelfedezÃ©s';
+	@override String get noContentAvailable => 'Nincs elÃ©rhetÅ‘ tartalom';
+	@override String get addMediaToLibraries => 'Adj hozzÃ¡ mÃ©diÃ¡t a kÃ¶nyvtÃ¡raidhoz';
+	@override String get continueWatching => 'FolytatÃ¡s';
+	@override String continueWatchingIn({required Object library}) => 'FolytatÃ¡s itt: ${library}';
+	@override String get nextUp => 'KÃ¶vetkezik';
+	@override String nextUpIn({required Object library}) => 'KÃ¶vetkezik itt: ${library}';
+	@override String get recentlyAdded => 'LegutÃ³bb hozzÃ¡adva';
+	@override String recentlyAddedIn({required Object library}) => 'LegutÃ³bb hozzÃ¡adva itt: ${library}';
+	@override String latestAlbumsIn({required Object library}) => 'LegÃºjabb albumok itt: ${library}';
+	@override String recentlyPlayedIn({required Object library}) => 'LegutÃ³bb lejÃ¡tszva itt: ${library}';
+	@override String mostPlayedIn({required Object library}) => 'LegtÃ¶bbszÃ¶r lejÃ¡tszva itt: ${library}';
+	@override String playEpisode({required Object season, required Object episode}) => '${season}. Ã©vad, ${episode}. epizÃ³d';
+	@override String get overview => 'ÃttekintÃ©s';
+	@override String get cast => 'SzereplÅ‘k';
+	@override String get extras => 'ElÅ‘zetesek Ã©s extrÃ¡k';
+	@override String get studio => 'StÃºdiÃ³';
+	@override String get rating => 'Ã‰rtÃ©kelÃ©s';
+	@override String get director => 'RendezÅ‘';
+	@override String get directors => 'RendezÅ‘k';
 	@override String get movie => 'Film';
 	@override String get tvShow => 'TV-sorozat';
-	@override String minutesLeft({required Object minutes}) => '${minutes} perc van hátra';
-	@override String get moreLikeThis => 'Hasonló tartalmak';
+	@override String minutesLeft({required Object minutes}) => '${minutes} perc van hÃ¡tra';
+	@override String get moreLikeThis => 'HasonlÃ³ tartalmak';
 	@override String titleCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n,
-		one: '${n} cím',
-		other: '${n} cím',
+		one: '${n} cÃ­m',
+		other: '${n} cÃ­m',
 	);
 	@override late final _Translations$discover$person$hu person = _Translations$discover$person$hu._(_root);
 }
@@ -1353,25 +1353,25 @@ class _Translations$errors$hu extends Translations$errors$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String searchFailed({required Object error}) => 'Keresés sikertelen: ${error}';
-	@override String get searchUnavailable => 'A keresés egyetlen médiaszervert sem tudott elérni.';
-	@override String connectionTimeout({required Object context}) => 'Hálózati időtúllépés a következő betöltésekor: ${context}';
-	@override String get connectionFailed => 'Nem sikerült csatlakozni a médiaszerverhez';
-	@override String unableToLoad({required Object context}) => 'Nem sikerült betölteni a következőt: ${context}. Próbáld újra.';
-	@override String get noClientAvailable => 'Nincs elérhető kliens';
+	@override String searchFailed({required Object error}) => 'KeresÃ©s sikertelen: ${error}';
+	@override String get searchUnavailable => 'A keresÃ©s egyetlen mÃ©diaszervert sem tudott elÃ©rni.';
+	@override String connectionTimeout({required Object context}) => 'HÃ¡lÃ³zati idÅ‘tÃºllÃ©pÃ©s a kÃ¶vetkezÅ‘ betÃ¶ltÃ©sekor: ${context}';
+	@override String get connectionFailed => 'Nem sikerÃ¼lt csatlakozni a mÃ©diaszerverhez';
+	@override String unableToLoad({required Object context}) => 'Nem sikerÃ¼lt betÃ¶lteni a kÃ¶vetkezÅ‘t: ${context}. PrÃ³bÃ¡ld Ãºjra.';
+	@override String get noClientAvailable => 'Nincs elÃ©rhetÅ‘ kliens';
 	@override String get pleaseEnterToken => 'Adj meg egy tokent';
-	@override String get invalidToken => 'Érvénytelen token';
-	@override String failedToVerifyToken({required Object error}) => 'Nem sikerült a token ellenőrzése: ${error}';
-	@override String failedToSwitchProfile({required Object displayName}) => 'Nem sikerült átváltani a következő profilra: ${displayName}';
-	@override String failedToDeleteProfile({required Object displayName}) => 'Nem sikerült törölni a következőt: ${displayName}';
-	@override String get failedToRate => 'Nem sikerült frissíteni az értékelést';
-	@override String get reasonTimedOut => 'időtúllépés történt a kapcsolatban';
-	@override String get reasonUnreachable => 'a médiaszerver nem érhető el';
-	@override String get reasonRefused => 'a médiaszerver elutasította a kérést';
-	@override String get reasonNotFound => 'az elem már nem található a médiaszerveren';
-	@override String get reasonServerError => 'a médiaszerver hibát jelzett';
-	@override String get reasonCancelled => 'a kérés meg lett szakítva';
-	@override String get reasonUnexpected => 'váratlan hiba történt';
+	@override String get invalidToken => 'Ã‰rvÃ©nytelen token';
+	@override String failedToVerifyToken({required Object error}) => 'Nem sikerÃ¼lt a token ellenÅ‘rzÃ©se: ${error}';
+	@override String failedToSwitchProfile({required Object displayName}) => 'Nem sikerÃ¼lt Ã¡tvÃ¡ltani a kÃ¶vetkezÅ‘ profilra: ${displayName}';
+	@override String failedToDeleteProfile({required Object displayName}) => 'Nem sikerÃ¼lt tÃ¶rÃ¶lni a kÃ¶vetkezÅ‘t: ${displayName}';
+	@override String get failedToRate => 'Nem sikerÃ¼lt frissÃ­teni az Ã©rtÃ©kelÃ©st';
+	@override String get reasonTimedOut => 'idÅ‘tÃºllÃ©pÃ©s tÃ¶rtÃ©nt a kapcsolatban';
+	@override String get reasonUnreachable => 'a mÃ©diaszerver nem Ã©rhetÅ‘ el';
+	@override String get reasonRefused => 'a mÃ©diaszerver elutasÃ­totta a kÃ©rÃ©st';
+	@override String get reasonNotFound => 'az elem mÃ¡r nem talÃ¡lhatÃ³ a mÃ©diaszerveren';
+	@override String get reasonServerError => 'a mÃ©diaszerver hibÃ¡t jelzett';
+	@override String get reasonCancelled => 'a kÃ©rÃ©s meg lett szakÃ­tva';
+	@override String get reasonUnexpected => 'vÃ¡ratlan hiba tÃ¶rtÃ©nt';
 }
 
 // Path: libraries
@@ -1381,47 +1381,47 @@ class _Translations$libraries$hu extends Translations$libraries$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Könyvtárak';
-	@override String get fallbackTitle => 'Könyvtár';
-	@override String get scanLibraryFiles => 'Könyvtárfájlok beolvasása';
-	@override String get scanLibrary => 'Könyvtár beolvasása';
-	@override String get analyze => 'Elemzés';
-	@override String get analyzeLibrary => 'Könyvtár elemzése';
-	@override String get refreshMetadata => 'Metaadatok frissítése';
-	@override String get emptyTrash => 'Lomtár ürítése';
-	@override String emptyingTrash({required Object title}) => 'Lomtár ürítése a következőhöz: "${title}"...';
-	@override String trashEmptied({required Object title}) => 'Lomtár kiürítve a következőhöz: "${title}"';
-	@override String failedToEmptyTrash({required Object error}) => 'Nem sikerült a lomtár ürítése: ${error}';
-	@override String analyzing({required Object title}) => '"${title}" elemzése...';
-	@override String analysisStarted({required Object title}) => 'Elemzés elindítva a következőhöz: "${title}"';
-	@override String failedToAnalyze({required Object error}) => 'Nem sikerült a könyvtár elemzése: ${error}';
-	@override String get noLibrariesFound => 'Nem találhatók könyvtárak';
-	@override String get allLibrariesHidden => 'Minden könyvtár el van rejtve';
-	@override String hiddenLibrariesCount({required Object count}) => 'Rejtett könyvtárak (${count})';
-	@override String get thisLibraryIsEmpty => 'Ez a könyvtár üres';
-	@override String get noItemsMatchFilters => 'Nincs az aktív szűrőknek megfelelő elem';
-	@override String get resetFilters => 'Szűrők visszaállítása';
-	@override String get all => 'Összes';
-	@override String get clearAll => 'Összes törlése';
-	@override String scanLibraryConfirm({required Object title}) => 'Biztosan be szeretnéd olvasni a következőt: "${title}"?';
-	@override String analyzeLibraryConfirm({required Object title}) => 'Biztosan elemezni szeretnéd a következőt: "${title}"?';
-	@override String refreshMetadataConfirm({required Object title}) => 'Biztosan frissíteni szeretnéd a metaadatokat a következőhöz: "${title}"?';
-	@override String emptyTrashConfirm({required Object title}) => 'Biztosan ki szeretnéd üríteni a lomtárat a következőnél: "${title}"?';
-	@override String get manageLibraries => 'Könyvtárak kezelése';
-	@override String get sort => 'Rendezés';
-	@override String get sortBy => 'Rendezés ez alapján';
-	@override String get filters => 'Szűrők';
-	@override String get confirmActionMessage => 'Biztosan végre szeretnéd hajtani ezt a műveletet?';
-	@override String get showLibrary => 'Könyvtár megjelenítése';
-	@override String get hideLibrary => 'Könyvtár elrejtése';
-	@override String get libraryOptions => 'Könyvtár beállításai';
-	@override String get content => 'könyvtár tartalma';
-	@override String get selectLibrary => 'Könyvtár kiválasztása';
-	@override String filtersWithCount({required Object count}) => 'Szűrők (${count})';
-	@override String get noRecommendations => 'Nincsenek elérhető ajánlások';
-	@override String get noCollections => 'Nincsenek gyűjtemények ebben a könyvtárban';
-	@override String get noFoldersFound => 'Nem találhatók mappák';
-	@override String get folders => 'mappák';
+	@override String get title => 'KÃ¶nyvtÃ¡rak';
+	@override String get fallbackTitle => 'KÃ¶nyvtÃ¡r';
+	@override String get scanLibraryFiles => 'KÃ¶nyvtÃ¡rfÃ¡jlok beolvasÃ¡sa';
+	@override String get scanLibrary => 'KÃ¶nyvtÃ¡r beolvasÃ¡sa';
+	@override String get analyze => 'ElemzÃ©s';
+	@override String get analyzeLibrary => 'KÃ¶nyvtÃ¡r elemzÃ©se';
+	@override String get refreshMetadata => 'Metaadatok frissÃ­tÃ©se';
+	@override String get emptyTrash => 'LomtÃ¡r Ã¼rÃ­tÃ©se';
+	@override String emptyingTrash({required Object title}) => 'LomtÃ¡r Ã¼rÃ­tÃ©se a kÃ¶vetkezÅ‘hÃ¶z: "${title}"...';
+	@override String trashEmptied({required Object title}) => 'LomtÃ¡r kiÃ¼rÃ­tve a kÃ¶vetkezÅ‘hÃ¶z: "${title}"';
+	@override String failedToEmptyTrash({required Object error}) => 'Nem sikerÃ¼lt a lomtÃ¡r Ã¼rÃ­tÃ©se: ${error}';
+	@override String analyzing({required Object title}) => '"${title}" elemzÃ©se...';
+	@override String analysisStarted({required Object title}) => 'ElemzÃ©s elindÃ­tva a kÃ¶vetkezÅ‘hÃ¶z: "${title}"';
+	@override String failedToAnalyze({required Object error}) => 'Nem sikerÃ¼lt a kÃ¶nyvtÃ¡r elemzÃ©se: ${error}';
+	@override String get noLibrariesFound => 'Nem talÃ¡lhatÃ³k kÃ¶nyvtÃ¡rak';
+	@override String get allLibrariesHidden => 'Minden kÃ¶nyvtÃ¡r el van rejtve';
+	@override String hiddenLibrariesCount({required Object count}) => 'Rejtett kÃ¶nyvtÃ¡rak (${count})';
+	@override String get thisLibraryIsEmpty => 'Ez a kÃ¶nyvtÃ¡r Ã¼res';
+	@override String get noItemsMatchFilters => 'Nincs az aktÃ­v szÅ±rÅ‘knek megfelelÅ‘ elem';
+	@override String get resetFilters => 'SzÅ±rÅ‘k visszaÃ¡llÃ­tÃ¡sa';
+	@override String get all => 'Ã–sszes';
+	@override String get clearAll => 'Ã–sszes tÃ¶rlÃ©se';
+	@override String scanLibraryConfirm({required Object title}) => 'Biztosan be szeretnÃ©d olvasni a kÃ¶vetkezÅ‘t: "${title}"?';
+	@override String analyzeLibraryConfirm({required Object title}) => 'Biztosan elemezni szeretnÃ©d a kÃ¶vetkezÅ‘t: "${title}"?';
+	@override String refreshMetadataConfirm({required Object title}) => 'Biztosan frissÃ­teni szeretnÃ©d a metaadatokat a kÃ¶vetkezÅ‘hÃ¶z: "${title}"?';
+	@override String emptyTrashConfirm({required Object title}) => 'Biztosan ki szeretnÃ©d Ã¼rÃ­teni a lomtÃ¡rat a kÃ¶vetkezÅ‘nÃ©l: "${title}"?';
+	@override String get manageLibraries => 'KÃ¶nyvtÃ¡rak kezelÃ©se';
+	@override String get sort => 'RendezÃ©s';
+	@override String get sortBy => 'RendezÃ©s ez alapjÃ¡n';
+	@override String get filters => 'SzÅ±rÅ‘k';
+	@override String get confirmActionMessage => 'Biztosan vÃ©gre szeretnÃ©d hajtani ezt a mÅ±veletet?';
+	@override String get showLibrary => 'KÃ¶nyvtÃ¡r megjelenÃ­tÃ©se';
+	@override String get hideLibrary => 'KÃ¶nyvtÃ¡r elrejtÃ©se';
+	@override String get libraryOptions => 'KÃ¶nyvtÃ¡r beÃ¡llÃ­tÃ¡sai';
+	@override String get content => 'kÃ¶nyvtÃ¡r tartalma';
+	@override String get selectLibrary => 'KÃ¶nyvtÃ¡r kivÃ¡lasztÃ¡sa';
+	@override String filtersWithCount({required Object count}) => 'SzÅ±rÅ‘k (${count})';
+	@override String get noRecommendations => 'Nincsenek elÃ©rhetÅ‘ ajÃ¡nlÃ¡sok';
+	@override String get noCollections => 'Nincsenek gyÅ±jtemÃ©nyek ebben a kÃ¶nyvtÃ¡rban';
+	@override String get noFoldersFound => 'Nem talÃ¡lhatÃ³k mappÃ¡k';
+	@override String get folders => 'mappÃ¡k';
 	@override late final _Translations$libraries$tabs$hu tabs = _Translations$libraries$tabs$hu._(_root);
 	@override late final _Translations$libraries$groupings$hu groupings = _Translations$libraries$groupings$hu._(_root);
 	@override late final _Translations$libraries$filterCategories$hu filterCategories = _Translations$libraries$filterCategories$hu._(_root);
@@ -1436,11 +1436,11 @@ class _Translations$about$hu extends Translations$about$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Névjegy';
-	@override String get openSourceLicenses => 'Nyílt forráskódú licencek';
-	@override String versionLabel({required Object version}) => 'Verzió: ${version}';
-	@override String get appDescription => 'Gyönyörű Flutter-kliens a Plexhez, a Jellyfinhez és az Embyhez';
-	@override String get viewLicensesDescription => 'Külső fejlesztésű programkönyvtárak licenceinek megtekintése';
+	@override String get title => 'NÃ©vjegy';
+	@override String get openSourceLicenses => 'NyÃ­lt forrÃ¡skÃ³dÃº licencek';
+	@override String versionLabel({required Object version}) => 'VerziÃ³: ${version}';
+	@override String get appDescription => 'GyÃ¶nyÃ¶rÅ± Flutter-kliens a Plexhez, a Jellyfinhez Ã©s az Embyhez';
+	@override String get viewLicensesDescription => 'KÃ¼lsÅ‘ fejlesztÃ©sÅ± programkÃ¶nyvtÃ¡rak licenceinek megtekintÃ©se';
 }
 
 // Path: serverSelection
@@ -1450,9 +1450,9 @@ class _Translations$serverSelection$hu extends Translations$serverSelection$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String noServersFoundForAccount({required Object username, required Object email}) => 'Nem találhatók szerverek ehhez a fiókhoz: ${username} (${email})';
-	@override String failedToLoadServers({required Object error}) => 'Nem sikerült a szerverek betöltése: ${error}';
-	@override String get noValidServers => 'Nem található használható szerver ehhez a fiókhoz';
+	@override String noServersFoundForAccount({required Object username, required Object email}) => 'Nem talÃ¡lhatÃ³k szerverek ehhez a fiÃ³khoz: ${username} (${email})';
+	@override String failedToLoadServers({required Object error}) => 'Nem sikerÃ¼lt a szerverek betÃ¶ltÃ©se: ${error}';
+	@override String get noValidServers => 'Nem talÃ¡lhatÃ³ hasznÃ¡lhatÃ³ szerver ehhez a fiÃ³khoz';
 }
 
 // Path: hubDetail
@@ -1462,11 +1462,11 @@ class _Translations$hubDetail$hu extends Translations$hubDetail$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Cím';
-	@override String get releaseYear => 'Kiadási év';
-	@override String get dateAdded => 'Hozzáadás dátuma';
-	@override String get rating => 'Értékelés';
-	@override String get noItemsFound => 'Nem találhatók elemek';
+	@override String get title => 'CÃ­m';
+	@override String get releaseYear => 'KiadÃ¡si Ã©v';
+	@override String get dateAdded => 'HozzÃ¡adÃ¡s dÃ¡tuma';
+	@override String get rating => 'Ã‰rtÃ©kelÃ©s';
+	@override String get noItemsFound => 'Nem talÃ¡lhatÃ³k elemek';
 }
 
 // Path: logs
@@ -1476,9 +1476,9 @@ class _Translations$logs$hu extends Translations$logs$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get clearLogs => 'Naplók törlése';
-	@override String get copyLogs => 'Naplók másolása';
-	@override String get uploadLogs => 'Naplók feltöltése';
+	@override String get clearLogs => 'NaplÃ³k tÃ¶rlÃ©se';
+	@override String get copyLogs => 'NaplÃ³k mÃ¡solÃ¡sa';
+	@override String get uploadLogs => 'NaplÃ³k feltÃ¶ltÃ©se';
 }
 
 // Path: startup
@@ -1488,36 +1488,36 @@ class _Translations$startup$hu extends Translations$startup$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get failedTitle => 'A Plezy nem tudott elindulni';
-	@override String get failedBody => 'Valami hiba történt az indítás során. Az alábbi részletek mutatják, mi hibázott.';
-	@override String get failedBodyRepairable => 'A Plezy mentett beállításfájlja sérült, és újra kell építeni, mielőtt a Plezy elindulhatna. Az újrapróbálkozás nem segít – válassza a Tárhely javítása lehetőséget.';
-	@override String get phaseLabel => 'Lépés';
-	@override String get showDetails => 'Részletek megjelenítése';
-	@override String get hideDetails => 'Részletek elrejtése';
-	@override String get copyDetails => 'Részletek másolása';
-	@override String get detailsCopied => 'A részletek a vágólapra kerültek';
-	@override String get uploadDetails => 'Részletek feltöltése';
-	@override String get repairStorage => 'Tárhely javítása';
-	@override String get repairTitle => 'Javítsuk a tárolt adatokat?';
-	@override String get repairBodyCommon => 'A Plezy beállításfájlja sérült, és nem olvasható. A javítás minden beállítást visszaállít az alapértelmezettre.';
-	@override String get repairBodyOneCredential => 'Egy mentett bejelentkezés sérült, és nem olvasható. A javítás csak azt távolítja el; a többi beállítása érintetlen marad.';
-	@override String get repairBodySignInsKept => 'A szervereinek és profiljainak bejelentkezve kell maradniuk.';
-	@override String get repairBodySignInsLost => 'A mentett bejelentkezéseket védő kulcs nem nyerhető vissza ebből a fájlból, ezért minden szerverre és profilba újra be kell jelentkeznie. A médiaszerveren semmi nem érintett.';
-	@override String get repairBodySessionsUncertain => 'A nyomkövetők (MAL, AniList, Simkl, Trakt) és a Seerr külön vannak tárolva, és megmaradhatnak vagy nem. A Plezy pontosan megmondja, mit őrzött meg.';
-	@override String get repairConfirm => 'Javítás';
-	@override String get repairSucceeded => 'A tárhely javítva';
-	@override String get repairNeedsRestart => 'A tárhely javítva – újraindítás szükséges';
-	@override String get restartRequiredBody => 'Az adatait kijavítottuk, de a Plezy-nek frissen kell elindulnia, mielőtt használhatná. Zárja be a Plezy-t, és nyissa meg újra.';
-	@override String get quitPlezy => 'Kilépés a Plezy-ből';
-	@override String get repairFailed => 'A javítás nem sikerült';
-	@override String get repairKeptSignIns => 'A szerverei és profiljai továbbra is be vannak jelentkezve.';
-	@override String get repairLostSignIns => 'A mentett bejelentkezéseket védő kulcs nem volt visszanyerhető. Minden szerverre és profilba újra be kell jelentkeznie.';
-	@override String get repairLostSessions => 'Legalább egy nyomkövető- vagy Seerr-kapcsolat elveszett, és újra kell csatlakoztatni.';
-	@override String get backupTitle => 'A sérült fájlról másolat készült';
-	@override String get backupWarning => 'Bejelentkezési adatait tartalmazza. Ne töltse fel és ne ossza meg.';
-	@override String get deleteBackup => 'Másolat törlése';
-	@override String get backupDeleted => 'A másolat törölve.';
-	@override String get previousFailureTitle => 'A Plezy legutóbb nem tudott elindulni';
+	@override String get failedTitle => 'A Frenzy nem tudott elindulni';
+	@override String get failedBody => 'Valami hiba tÃ¶rtÃ©nt az indÃ­tÃ¡s sorÃ¡n. Az alÃ¡bbi rÃ©szletek mutatjÃ¡k, mi hibÃ¡zott.';
+	@override String get failedBodyRepairable => 'A Frenzy mentett beÃ¡llÃ­tÃ¡sfÃ¡jlja sÃ©rÃ¼lt, Ã©s Ãºjra kell Ã©pÃ­teni, mielÅ‘tt a Frenzy elindulhatna. Az ÃºjraprÃ³bÃ¡lkozÃ¡s nem segÃ­t â€“ vÃ¡lassza a TÃ¡rhely javÃ­tÃ¡sa lehetÅ‘sÃ©get.';
+	@override String get phaseLabel => 'LÃ©pÃ©s';
+	@override String get showDetails => 'RÃ©szletek megjelenÃ­tÃ©se';
+	@override String get hideDetails => 'RÃ©szletek elrejtÃ©se';
+	@override String get copyDetails => 'RÃ©szletek mÃ¡solÃ¡sa';
+	@override String get detailsCopied => 'A rÃ©szletek a vÃ¡gÃ³lapra kerÃ¼ltek';
+	@override String get uploadDetails => 'RÃ©szletek feltÃ¶ltÃ©se';
+	@override String get repairStorage => 'TÃ¡rhely javÃ­tÃ¡sa';
+	@override String get repairTitle => 'JavÃ­tsuk a tÃ¡rolt adatokat?';
+	@override String get repairBodyCommon => 'A Frenzy beÃ¡llÃ­tÃ¡sfÃ¡jlja sÃ©rÃ¼lt, Ã©s nem olvashatÃ³. A javÃ­tÃ¡s minden beÃ¡llÃ­tÃ¡st visszaÃ¡llÃ­t az alapÃ©rtelmezettre.';
+	@override String get repairBodyOneCredential => 'Egy mentett bejelentkezÃ©s sÃ©rÃ¼lt, Ã©s nem olvashatÃ³. A javÃ­tÃ¡s csak azt tÃ¡volÃ­tja el; a tÃ¶bbi beÃ¡llÃ­tÃ¡sa Ã©rintetlen marad.';
+	@override String get repairBodySignInsKept => 'A szervereinek Ã©s profiljainak bejelentkezve kell maradniuk.';
+	@override String get repairBodySignInsLost => 'A mentett bejelentkezÃ©seket vÃ©dÅ‘ kulcs nem nyerhetÅ‘ vissza ebbÅ‘l a fÃ¡jlbÃ³l, ezÃ©rt minden szerverre Ã©s profilba Ãºjra be kell jelentkeznie. A mÃ©diaszerveren semmi nem Ã©rintett.';
+	@override String get repairBodySessionsUncertain => 'A nyomkÃ¶vetÅ‘k (MAL, AniList, Simkl, Trakt) Ã©s a Seerr kÃ¼lÃ¶n vannak tÃ¡rolva, Ã©s megmaradhatnak vagy nem. A Frenzy pontosan megmondja, mit Å‘rzÃ¶tt meg.';
+	@override String get repairConfirm => 'JavÃ­tÃ¡s';
+	@override String get repairSucceeded => 'A tÃ¡rhely javÃ­tva';
+	@override String get repairNeedsRestart => 'A tÃ¡rhely javÃ­tva â€“ ÃºjraindÃ­tÃ¡s szÃ¼ksÃ©ges';
+	@override String get restartRequiredBody => 'Az adatait kijavÃ­tottuk, de a Frenzy-nek frissen kell elindulnia, mielÅ‘tt hasznÃ¡lhatnÃ¡. ZÃ¡rja be a Frenzy-t, Ã©s nyissa meg Ãºjra.';
+	@override String get quitPlezy => 'KilÃ©pÃ©s a Frenzy-bÅ‘l';
+	@override String get repairFailed => 'A javÃ­tÃ¡s nem sikerÃ¼lt';
+	@override String get repairKeptSignIns => 'A szerverei Ã©s profiljai tovÃ¡bbra is be vannak jelentkezve.';
+	@override String get repairLostSignIns => 'A mentett bejelentkezÃ©seket vÃ©dÅ‘ kulcs nem volt visszanyerhetÅ‘. Minden szerverre Ã©s profilba Ãºjra be kell jelentkeznie.';
+	@override String get repairLostSessions => 'LegalÃ¡bb egy nyomkÃ¶vetÅ‘- vagy Seerr-kapcsolat elveszett, Ã©s Ãºjra kell csatlakoztatni.';
+	@override String get backupTitle => 'A sÃ©rÃ¼lt fÃ¡jlrÃ³l mÃ¡solat kÃ©szÃ¼lt';
+	@override String get backupWarning => 'BejelentkezÃ©si adatait tartalmazza. Ne tÃ¶ltse fel Ã©s ne ossza meg.';
+	@override String get deleteBackup => 'MÃ¡solat tÃ¶rlÃ©se';
+	@override String get backupDeleted => 'A mÃ¡solat tÃ¶rÃ¶lve.';
+	@override String get previousFailureTitle => 'A Frenzy legutÃ³bb nem tudott elindulni';
 }
 
 // Path: licenses
@@ -1527,7 +1527,7 @@ class _Translations$licenses$hu extends Translations$licenses$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get relatedPackages => 'Kapcsolódó csomagok';
+	@override String get relatedPackages => 'KapcsolÃ³dÃ³ csomagok';
 	@override String get license => 'Licenc';
 	@override String licenseNumber({required Object number}) => '${number}. licenc';
 	@override String licensesCount({required Object count}) => '${count} licenc';
@@ -1540,10 +1540,10 @@ class _Translations$navigation$hu extends Translations$navigation$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get libraries => 'Könyvtárak';
-	@override String get downloads => 'Letöltések';
-	@override String get liveTv => 'Élő TV';
-	@override String get explore => 'Böngészés';
+	@override String get libraries => 'KÃ¶nyvtÃ¡rak';
+	@override String get downloads => 'LetÃ¶ltÃ©sek';
+	@override String get liveTv => 'Ã‰lÅ‘ TV';
+	@override String get explore => 'BÃ¶ngÃ©szÃ©s';
 }
 
 // Path: explore
@@ -1553,35 +1553,35 @@ class _Translations$explore$hu extends Translations$explore$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Böngészés';
-	@override String get selectSource => 'Forrás kiválasztása';
+	@override String get title => 'BÃ¶ngÃ©szÃ©s';
+	@override String get selectSource => 'ForrÃ¡s kivÃ¡lasztÃ¡sa';
 	@override late final _Translations$explore$rows$hu rows = _Translations$explore$rows$hu._(_root);
 	@override late final _Translations$explore$status$hu status = _Translations$explore$status$hu._(_root);
 	@override String episodeCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n,
-		one: '${n} epizód',
-		other: '${n} epizód',
+		one: '${n} epizÃ³d',
+		other: '${n} epizÃ³d',
 	);
-	@override String get cast => 'Szereplők';
+	@override String get cast => 'SzereplÅ‘k';
 	@override String get characters => 'Karakterek';
-	@override String get addToWatchlist => 'Hozzáadás a Néznivalókhoz';
-	@override String get removeFromWatchlist => 'Eltávolítás a Néznivalókból';
-	@override String get addedToWatchlist => 'Hozzáadva a figyelőlistához';
-	@override String get removedFromWatchlist => 'Eltávolítva a figyelőlistáról';
-	@override String get watchlistUpdateFailed => 'Nem sikerült a Néznivalók frissítése';
-	@override String get watchlistNoMatch => 'Nem sikerült ezt az elemet figyelőlistához társítani';
-	@override String get notInLibrary => 'Nincs a könyvtáradban';
-	@override String get inTheseLibraries => 'Ezekben a könyvtárakban';
-	@override String get checkingLibrary => 'Könyvtár ellenőrzése...';
+	@override String get addToWatchlist => 'HozzÃ¡adÃ¡s a NÃ©znivalÃ³khoz';
+	@override String get removeFromWatchlist => 'EltÃ¡volÃ­tÃ¡s a NÃ©znivalÃ³kbÃ³l';
+	@override String get addedToWatchlist => 'HozzÃ¡adva a figyelÅ‘listÃ¡hoz';
+	@override String get removedFromWatchlist => 'EltÃ¡volÃ­tva a figyelÅ‘listÃ¡rÃ³l';
+	@override String get watchlistUpdateFailed => 'Nem sikerÃ¼lt a NÃ©znivalÃ³k frissÃ­tÃ©se';
+	@override String get watchlistNoMatch => 'Nem sikerÃ¼lt ezt az elemet figyelÅ‘listÃ¡hoz tÃ¡rsÃ­tani';
+	@override String get notInLibrary => 'Nincs a kÃ¶nyvtÃ¡radban';
+	@override String get inTheseLibraries => 'Ezekben a kÃ¶nyvtÃ¡rakban';
+	@override String get checkingLibrary => 'KÃ¶nyvtÃ¡r ellenÅ‘rzÃ©se...';
 	@override String libraryCheckFailed({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n,
-		one: 'Nem sikerült ${n} szervert ellenőrizni',
-		other: 'Nem sikerült ${n} szervert ellenőrizni',
+		one: 'Nem sikerÃ¼lt ${n} szervert ellenÅ‘rizni',
+		other: 'Nem sikerÃ¼lt ${n} szervert ellenÅ‘rizni',
 	);
-	@override String get emptyTitle => 'Még nincs itt semmi';
-	@override String emptyMessage({required Object source}) => 'A(z) ${source} forrásból származó sorok itt fognak megjelenni, amint van tartalmuk.';
-	@override String searchHint({required Object source}) => 'Keresés itt: ${source}';
-	@override String searchEmpty({required Object query}) => 'Nincs találat a következőre: "${query}"';
-	@override String searchPrompt({required Object source}) => 'Filmek és sorozatok keresése a következőn: ${source}.';
-	@override String get searchFailed => 'A keresés nem sikerült. Ellenőrizd a kapcsolatot és próbáld újra.';
+	@override String get emptyTitle => 'MÃ©g nincs itt semmi';
+	@override String emptyMessage({required Object source}) => 'A(z) ${source} forrÃ¡sbÃ³l szÃ¡rmazÃ³ sorok itt fognak megjelenni, amint van tartalmuk.';
+	@override String searchHint({required Object source}) => 'KeresÃ©s itt: ${source}';
+	@override String searchEmpty({required Object query}) => 'Nincs talÃ¡lat a kÃ¶vetkezÅ‘re: "${query}"';
+	@override String searchPrompt({required Object source}) => 'Filmek Ã©s sorozatok keresÃ©se a kÃ¶vetkezÅ‘n: ${source}.';
+	@override String get searchFailed => 'A keresÃ©s nem sikerÃ¼lt. EllenÅ‘rizd a kapcsolatot Ã©s prÃ³bÃ¡ld Ãºjra.';
 	@override late final _Translations$explore$badge$hu badge = _Translations$explore$badge$hu._(_root);
 	@override late final _Translations$explore$stats$hu stats = _Translations$explore$stats$hu._(_root);
 	@override late final _Translations$explore$season$hu season = _Translations$explore$season$hu._(_root);
@@ -1589,12 +1589,12 @@ class _Translations$explore$hu extends Translations$explore$en {
 	@override late final _Translations$explore$sourceMaterial$hu sourceMaterial = _Translations$explore$sourceMaterial$hu._(_root);
 	@override late final _Translations$explore$creditRole$hu creditRole = _Translations$explore$creditRole$hu._(_root);
 	@override late final _Translations$explore$relation$hu relation = _Translations$explore$relation$hu._(_root);
-	@override String broadcast({required Object day, required Object time}) => 'Adásban: ${day}, ${time} órakor';
-	@override String broadcastWithZone({required Object day, required Object time, required Object timezone}) => 'Adásban: ${day}, ${time} ${timezone}';
+	@override String broadcast({required Object day, required Object time}) => 'AdÃ¡sban: ${day}, ${time} Ã³rakor';
+	@override String broadcastWithZone({required Object day, required Object time, required Object timezone}) => 'AdÃ¡sban: ${day}, ${time} ${timezone}';
 	@override late final _Translations$explore$detail$hu detail = _Translations$explore$detail$hu._(_root);
 	@override String totalResults({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n,
-		one: '${n} találat',
-		other: '${n} találat',
+		one: '${n} talÃ¡lat',
+		other: '${n} talÃ¡lat',
 	);
 }
 
@@ -1605,91 +1605,91 @@ class _Translations$liveTv$hu extends Translations$liveTv$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Élő TV';
-	@override String get guide => 'Műsorújság';
-	@override String get noChannels => 'Nincsenek elérhető csatornák';
-	@override String get noDvr => 'Egyik szerveren sincs beállítva DVR';
-	@override String get serverUnavailable => 'Az Élő TV szerver nem érhető el.';
-	@override String get serverNotConnected => 'Az Élő TV szerver nincs csatlakoztatva.';
-	@override String get noPrograms => 'Nincsenek elérhető műsoradatok';
-	@override String get liveStreamFailed => 'Nem sikerült elindítani az élő adást';
-	@override String get unknownProgram => 'Ismeretlen műsor';
+	@override String get title => 'Ã‰lÅ‘ TV';
+	@override String get guide => 'MÅ±sorÃºjsÃ¡g';
+	@override String get noChannels => 'Nincsenek elÃ©rhetÅ‘ csatornÃ¡k';
+	@override String get noDvr => 'Egyik szerveren sincs beÃ¡llÃ­tva DVR';
+	@override String get serverUnavailable => 'Az Ã‰lÅ‘ TV szerver nem Ã©rhetÅ‘ el.';
+	@override String get serverNotConnected => 'Az Ã‰lÅ‘ TV szerver nincs csatlakoztatva.';
+	@override String get noPrograms => 'Nincsenek elÃ©rhetÅ‘ mÅ±soradatok';
+	@override String get liveStreamFailed => 'Nem sikerÃ¼lt elindÃ­tani az Ã©lÅ‘ adÃ¡st';
+	@override String get unknownProgram => 'Ismeretlen mÅ±sor';
 	@override String get unknownHub => 'Ismeretlen';
 	@override String get unknownError => 'Ismeretlen hiba';
 	@override String channelNumber({required Object number}) => '${number}. csatorna';
 	@override String get unknownChannel => 'Ismeretlen csatorna';
-	@override String get live => 'ÉLŐ';
-	@override String get reloadGuide => 'Műsorújság újratöltése';
-	@override String get searchGuide => 'Keresés a műsorújságban';
-	@override String get searchHint => 'Csatornák és műsorok keresése';
-	@override String searchNoResults({required Object query}) => 'Nincs találat a következőre: "${query}"';
-	@override String get channelsSection => 'Csatornák';
-	@override String get programsSection => 'Műsorok';
+	@override String get live => 'Ã‰LÅ';
+	@override String get reloadGuide => 'MÅ±sorÃºjsÃ¡g ÃºjratÃ¶ltÃ©se';
+	@override String get searchGuide => 'KeresÃ©s a mÅ±sorÃºjsÃ¡gban';
+	@override String get searchHint => 'CsatornÃ¡k Ã©s mÅ±sorok keresÃ©se';
+	@override String searchNoResults({required Object query}) => 'Nincs talÃ¡lat a kÃ¶vetkezÅ‘re: "${query}"';
+	@override String get channelsSection => 'CsatornÃ¡k';
+	@override String get programsSection => 'MÅ±sorok';
 	@override String get now => 'Most';
 	@override String get today => 'Ma';
 	@override String get tomorrow => 'Holnap';
-	@override String get midnight => 'Éjfél';
-	@override String get overnight => 'Késő éjszaka';
+	@override String get midnight => 'Ã‰jfÃ©l';
+	@override String get overnight => 'KÃ©sÅ‘ Ã©jszaka';
 	@override String get morning => 'Reggel';
-	@override String get daytime => 'Napközben';
+	@override String get daytime => 'NapkÃ¶zben';
 	@override String get evening => 'Este';
-	@override String get lateNight => 'Éjszaka';
+	@override String get lateNight => 'Ã‰jszaka';
 	@override String get whatsOn => 'Mi megy most?';
-	@override String get watchChannel => 'Csatorna nézése';
+	@override String get watchChannel => 'Csatorna nÃ©zÃ©se';
 	@override String get favorites => 'Kedvencek';
-	@override String get reorderFavorites => 'Kedvencek rendezése';
-	@override String get noFavoriteChannels => 'Nincsenek kedvenc csatornák';
-	@override String get noFavoriteChannelsHint => 'Jelenítsd meg az összes csatornát, majd hosszan nyomj meg egy csatornát, hogy hozzáadd a kedvenceidhez.';
-	@override String get showAllChannels => 'Összes csatorna megjelenítése';
-	@override String get favoritesLoadFailed => 'Nem sikerült a kedvencek betöltése. Ellenőrizd a kapcsolatot és próbáld újra.';
-	@override String get favoritesUpdateFailed => 'Nem sikerült frissíteni a kedvenceket. Ellenőrizd a kapcsolatot, majd próbáld újra.';
-	@override String get joinSession => 'Csatlakozás a folyamatban lévő adáshoz';
-	@override String watchFromStart({required Object minutes}) => 'Nézés az elejétől (${minutes} perce megy)';
-	@override String get watchLive => 'Élő adás nézése';
-	@override String get goToLive => 'Ugrás az élő adásra';
-	@override String get record => 'Felvétel';
-	@override String get recordEpisode => 'Epizód rögzítése';
-	@override String get recordSeries => 'Sorozat rögzítése';
-	@override String get recordOptions => 'Felvételi beállítások';
-	@override String get saveTo => 'Mentés ide';
-	@override String get recordings => 'Felvételek';
-	@override String get scheduledRecordings => 'Ütemezve';
-	@override String get recordingRules => 'Felvételi szabályok';
-	@override String get noScheduledRecordings => 'Nincs semmi felvételre ütemezve';
-	@override String get manageRecording => 'Felvétel kezelése';
-	@override String get cancelRecording => 'Felvétel megszakítása';
-	@override String get cancelRecordingTitle => 'Megszakítod ezt a felvételt?';
-	@override String cancelRecordingMessage({required Object title}) => 'A(z) ${title} nem kerül rögzítésre.';
-	@override String get deleteRule => 'Szabály törlése';
-	@override String get deleteRuleTitle => 'Törlöd a felvételi szabályt?';
-	@override String deleteRuleMessage({required Object title}) => 'A(z) ${title} jövőbeli epizódjai nem kerülnek rögzítésre.';
-	@override String get recordingScheduled => 'Felvétel ütemezve';
-	@override String get alreadyScheduled => 'Ez a műsor már ütemezve van';
-	@override String get dvrAdminRequired => 'A DVR beállításokhoz adminisztrátori fiók szükséges';
-	@override String get recordingFailed => 'Nem sikerült a felvétel ütemezése';
-	@override String get recordingTargetMissing => 'Nem sikerült meghatározni a felvételi könyvtárat';
-	@override String get recordNotAvailable => 'A felvétel nem érhető el ehhez a műsorhoz';
-	@override String get recordingCancelled => 'Felvétel megszakítva';
-	@override String get recordingRuleDeleted => 'Felvételi szabály törölve';
-	@override String get processRecordingRules => 'Szabályok újraértékelése';
-	@override String get recordingInProgress => 'Rögzítés folyamatban';
-	@override String recordingsCount({required Object count}) => '${count} ütemezve';
-	@override String get editRule => 'Szabály szerkesztése';
-	@override String get editRuleAction => 'Szerkesztés';
-	@override String get recordingRuleUpdated => 'Felvételi szabály frissítve';
-	@override String get guideReloadRequested => 'Műsorújság frissítése kérve';
-	@override String get guideReloadFailed => 'Nem sikerült frissíteni a műsorújságot';
-	@override String get rulesProcessRequested => 'Szabályok újraértékelése kérve';
-	@override String get rulesProcessFailed => 'Nem sikerült újra kiértékelni a felvételi szabályokat';
-	@override String get recordShow => 'Műsor rögzítése';
+	@override String get reorderFavorites => 'Kedvencek rendezÃ©se';
+	@override String get noFavoriteChannels => 'Nincsenek kedvenc csatornÃ¡k';
+	@override String get noFavoriteChannelsHint => 'JelenÃ­tsd meg az Ã¶sszes csatornÃ¡t, majd hosszan nyomj meg egy csatornÃ¡t, hogy hozzÃ¡add a kedvenceidhez.';
+	@override String get showAllChannels => 'Ã–sszes csatorna megjelenÃ­tÃ©se';
+	@override String get favoritesLoadFailed => 'Nem sikerÃ¼lt a kedvencek betÃ¶ltÃ©se. EllenÅ‘rizd a kapcsolatot Ã©s prÃ³bÃ¡ld Ãºjra.';
+	@override String get favoritesUpdateFailed => 'Nem sikerÃ¼lt frissÃ­teni a kedvenceket. EllenÅ‘rizd a kapcsolatot, majd prÃ³bÃ¡ld Ãºjra.';
+	@override String get joinSession => 'CsatlakozÃ¡s a folyamatban lÃ©vÅ‘ adÃ¡shoz';
+	@override String watchFromStart({required Object minutes}) => 'NÃ©zÃ©s az elejÃ©tÅ‘l (${minutes} perce megy)';
+	@override String get watchLive => 'Ã‰lÅ‘ adÃ¡s nÃ©zÃ©se';
+	@override String get goToLive => 'UgrÃ¡s az Ã©lÅ‘ adÃ¡sra';
+	@override String get record => 'FelvÃ©tel';
+	@override String get recordEpisode => 'EpizÃ³d rÃ¶gzÃ­tÃ©se';
+	@override String get recordSeries => 'Sorozat rÃ¶gzÃ­tÃ©se';
+	@override String get recordOptions => 'FelvÃ©teli beÃ¡llÃ­tÃ¡sok';
+	@override String get saveTo => 'MentÃ©s ide';
+	@override String get recordings => 'FelvÃ©telek';
+	@override String get scheduledRecordings => 'Ãœtemezve';
+	@override String get recordingRules => 'FelvÃ©teli szabÃ¡lyok';
+	@override String get noScheduledRecordings => 'Nincs semmi felvÃ©telre Ã¼temezve';
+	@override String get manageRecording => 'FelvÃ©tel kezelÃ©se';
+	@override String get cancelRecording => 'FelvÃ©tel megszakÃ­tÃ¡sa';
+	@override String get cancelRecordingTitle => 'MegszakÃ­tod ezt a felvÃ©telt?';
+	@override String cancelRecordingMessage({required Object title}) => 'A(z) ${title} nem kerÃ¼l rÃ¶gzÃ­tÃ©sre.';
+	@override String get deleteRule => 'SzabÃ¡ly tÃ¶rlÃ©se';
+	@override String get deleteRuleTitle => 'TÃ¶rlÃ¶d a felvÃ©teli szabÃ¡lyt?';
+	@override String deleteRuleMessage({required Object title}) => 'A(z) ${title} jÃ¶vÅ‘beli epizÃ³djai nem kerÃ¼lnek rÃ¶gzÃ­tÃ©sre.';
+	@override String get recordingScheduled => 'FelvÃ©tel Ã¼temezve';
+	@override String get alreadyScheduled => 'Ez a mÅ±sor mÃ¡r Ã¼temezve van';
+	@override String get dvrAdminRequired => 'A DVR beÃ¡llÃ­tÃ¡sokhoz adminisztrÃ¡tori fiÃ³k szÃ¼ksÃ©ges';
+	@override String get recordingFailed => 'Nem sikerÃ¼lt a felvÃ©tel Ã¼temezÃ©se';
+	@override String get recordingTargetMissing => 'Nem sikerÃ¼lt meghatÃ¡rozni a felvÃ©teli kÃ¶nyvtÃ¡rat';
+	@override String get recordNotAvailable => 'A felvÃ©tel nem Ã©rhetÅ‘ el ehhez a mÅ±sorhoz';
+	@override String get recordingCancelled => 'FelvÃ©tel megszakÃ­tva';
+	@override String get recordingRuleDeleted => 'FelvÃ©teli szabÃ¡ly tÃ¶rÃ¶lve';
+	@override String get processRecordingRules => 'SzabÃ¡lyok ÃºjraÃ©rtÃ©kelÃ©se';
+	@override String get recordingInProgress => 'RÃ¶gzÃ­tÃ©s folyamatban';
+	@override String recordingsCount({required Object count}) => '${count} Ã¼temezve';
+	@override String get editRule => 'SzabÃ¡ly szerkesztÃ©se';
+	@override String get editRuleAction => 'SzerkesztÃ©s';
+	@override String get recordingRuleUpdated => 'FelvÃ©teli szabÃ¡ly frissÃ­tve';
+	@override String get guideReloadRequested => 'MÅ±sorÃºjsÃ¡g frissÃ­tÃ©se kÃ©rve';
+	@override String get guideReloadFailed => 'Nem sikerÃ¼lt frissÃ­teni a mÅ±sorÃºjsÃ¡got';
+	@override String get rulesProcessRequested => 'SzabÃ¡lyok ÃºjraÃ©rtÃ©kelÃ©se kÃ©rve';
+	@override String get rulesProcessFailed => 'Nem sikerÃ¼lt Ãºjra kiÃ©rtÃ©kelni a felvÃ©teli szabÃ¡lyokat';
+	@override String get recordShow => 'MÅ±sor rÃ¶gzÃ­tÃ©se';
 	@override late final _Translations$liveTv$recordSettings$hu recordSettings = _Translations$liveTv$recordSettings$hu._(_root);
-	@override String startingInMinutes({required Object minutes}) => '${minutes} perc múlva kezdődik';
+	@override String startingInMinutes({required Object minutes}) => '${minutes} perc mÃºlva kezdÅ‘dik';
 	@override String dayAtTime({required Object day, required Object time}) => '${day}, ${time}';
-	@override String invalidPlaybackData({required Object product}) => 'A(z) ${product} érvénytelen Élő TV-lejátszási adatokat adott vissza';
-	@override String get failedToStartChannel => 'Nem sikerült elindítani az élő csatornát';
-	@override String get failedToBuildStreamUrl => 'Nem sikerült összeállítani a stream URL-címét';
-	@override String playbackStartFailed({required Object reason}) => 'Nem sikerült elindítani a csatornát: ${reason}';
-	@override String channelSwitchFailed({required Object reason}) => 'Nem sikerült csatornát váltani: ${reason}';
+	@override String invalidPlaybackData({required Object product}) => 'A(z) ${product} Ã©rvÃ©nytelen Ã‰lÅ‘ TV-lejÃ¡tszÃ¡si adatokat adott vissza';
+	@override String get failedToStartChannel => 'Nem sikerÃ¼lt elindÃ­tani az Ã©lÅ‘ csatornÃ¡t';
+	@override String get failedToBuildStreamUrl => 'Nem sikerÃ¼lt Ã¶sszeÃ¡llÃ­tani a stream URL-cÃ­mÃ©t';
+	@override String playbackStartFailed({required Object reason}) => 'Nem sikerÃ¼lt elindÃ­tani a csatornÃ¡t: ${reason}';
+	@override String channelSwitchFailed({required Object reason}) => 'Nem sikerÃ¼lt csatornÃ¡t vÃ¡ltani: ${reason}';
 }
 
 // Path: collections
@@ -1699,26 +1699,26 @@ class _Translations$collections$hu extends Translations$collections$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Gyűjtemények';
-	@override String get collection => 'Gyűjtemény';
-	@override String get empty => 'A gyűjtemény üres';
-	@override String get deleteCollection => 'Gyűjtemény törlése';
-	@override String deleteConfirm({required Object title}) => 'Törlöd a következőt: "${title}"? Ez nem vonható vissza.';
-	@override String get deleted => 'Gyűjtemény törölve';
-	@override String get deleteFailed => 'Nem sikerült a gyűjtemény törlése';
-	@override String deleteFailedWithError({required Object error}) => 'Nem sikerült a gyűjtemény törlése: ${error}';
-	@override String get selectCollection => 'Gyűjtemény kiválasztása';
-	@override String get collectionName => 'Gyűjtemény neve';
-	@override String get enterCollectionName => 'Add meg a gyűjtemény nevét';
-	@override String get addedToCollection => 'Hozzáadva a gyűjteményhez';
-	@override String get errorAddingToCollection => 'Nem sikerült a gyűjteményhez adni';
-	@override String get created => 'Gyűjtemény létrehozva';
-	@override String get removeFromCollection => 'Eltávolítás a gyűjteményből';
-	@override String removeFromCollectionConfirm({required Object title}) => 'Eltávolítod a következőt: "${title}" ebből a gyűjteményből?';
-	@override String get removedFromCollection => 'Eltávolítva a gyűjteményből';
-	@override String get removeFromCollectionFailed => 'Nem sikerült az eltávolítás a gyűjteményből';
-	@override String removeFromCollectionError({required Object error}) => 'Hiba a gyűjteményből való eltávolításkor: ${error}';
-	@override String get searchCollections => 'Gyűjtemények keresése...';
+	@override String get title => 'GyÅ±jtemÃ©nyek';
+	@override String get collection => 'GyÅ±jtemÃ©ny';
+	@override String get empty => 'A gyÅ±jtemÃ©ny Ã¼res';
+	@override String get deleteCollection => 'GyÅ±jtemÃ©ny tÃ¶rlÃ©se';
+	@override String deleteConfirm({required Object title}) => 'TÃ¶rlÃ¶d a kÃ¶vetkezÅ‘t: "${title}"? Ez nem vonhatÃ³ vissza.';
+	@override String get deleted => 'GyÅ±jtemÃ©ny tÃ¶rÃ¶lve';
+	@override String get deleteFailed => 'Nem sikerÃ¼lt a gyÅ±jtemÃ©ny tÃ¶rlÃ©se';
+	@override String deleteFailedWithError({required Object error}) => 'Nem sikerÃ¼lt a gyÅ±jtemÃ©ny tÃ¶rlÃ©se: ${error}';
+	@override String get selectCollection => 'GyÅ±jtemÃ©ny kivÃ¡lasztÃ¡sa';
+	@override String get collectionName => 'GyÅ±jtemÃ©ny neve';
+	@override String get enterCollectionName => 'Add meg a gyÅ±jtemÃ©ny nevÃ©t';
+	@override String get addedToCollection => 'HozzÃ¡adva a gyÅ±jtemÃ©nyhez';
+	@override String get errorAddingToCollection => 'Nem sikerÃ¼lt a gyÅ±jtemÃ©nyhez adni';
+	@override String get created => 'GyÅ±jtemÃ©ny lÃ©trehozva';
+	@override String get removeFromCollection => 'EltÃ¡volÃ­tÃ¡s a gyÅ±jtemÃ©nybÅ‘l';
+	@override String removeFromCollectionConfirm({required Object title}) => 'EltÃ¡volÃ­tod a kÃ¶vetkezÅ‘t: "${title}" ebbÅ‘l a gyÅ±jtemÃ©nybÅ‘l?';
+	@override String get removedFromCollection => 'EltÃ¡volÃ­tva a gyÅ±jtemÃ©nybÅ‘l';
+	@override String get removeFromCollectionFailed => 'Nem sikerÃ¼lt az eltÃ¡volÃ­tÃ¡s a gyÅ±jtemÃ©nybÅ‘l';
+	@override String removeFromCollectionError({required Object error}) => 'Hiba a gyÅ±jtemÃ©nybÅ‘l valÃ³ eltÃ¡volÃ­tÃ¡skor: ${error}';
+	@override String get searchCollections => 'GyÅ±jtemÃ©nyek keresÃ©se...';
 }
 
 // Path: playlists
@@ -1728,32 +1728,32 @@ class _Translations$playlists$hu extends Translations$playlists$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Lejátszási listák';
-	@override String get playlist => 'Lejátszási lista';
-	@override String get noPlaylists => 'Nem találhatók lejátszási listák';
-	@override String get create => 'Lejátszási lista létrehozása';
-	@override String get playlistName => 'Lejátszási lista neve';
-	@override String get enterPlaylistName => 'Add meg a lejátszási lista nevét';
-	@override String get delete => 'Lejátszási lista törlése';
-	@override String get removeItem => 'Eltávolítás a lejátszási listáról';
-	@override String get smartPlaylist => 'Okos lejátszási lista';
+	@override String get title => 'LejÃ¡tszÃ¡si listÃ¡k';
+	@override String get playlist => 'LejÃ¡tszÃ¡si lista';
+	@override String get noPlaylists => 'Nem talÃ¡lhatÃ³k lejÃ¡tszÃ¡si listÃ¡k';
+	@override String get create => 'LejÃ¡tszÃ¡si lista lÃ©trehozÃ¡sa';
+	@override String get playlistName => 'LejÃ¡tszÃ¡si lista neve';
+	@override String get enterPlaylistName => 'Add meg a lejÃ¡tszÃ¡si lista nevÃ©t';
+	@override String get delete => 'LejÃ¡tszÃ¡si lista tÃ¶rlÃ©se';
+	@override String get removeItem => 'EltÃ¡volÃ­tÃ¡s a lejÃ¡tszÃ¡si listÃ¡rÃ³l';
+	@override String get smartPlaylist => 'Okos lejÃ¡tszÃ¡si lista';
 	@override String itemCount({required Object count}) => '${count} elem';
 	@override String get oneItem => '1 elem';
-	@override String get emptyPlaylist => 'Ez a lejátszási lista üres';
-	@override String get deleteConfirm => 'Törlöd a lejátszási listát?';
-	@override String deleteMessage({required Object name}) => 'Biztosan törölni szeretnéd a következőt: "${name}"?';
-	@override String get created => 'Lejátszási lista létrehozva';
-	@override String get deleted => 'Lejátszási lista törölve';
-	@override String get itemAdded => 'Hozzáadva a lejátszási listához';
-	@override String get itemRemoved => 'Eltávolítva a lejátszási listáról';
-	@override String get selectPlaylist => 'Lejátszási lista kiválasztása';
-	@override String get searchPlaylists => 'Lejátszási listák keresése...';
-	@override String get errorCreating => 'Nem sikerült a lejátszási lista létrehozása';
-	@override String get errorDeleting => 'Nem sikerült a lejátszási lista törlése';
-	@override String get errorLoading => 'Nem sikerült a lejátszási listák betöltése';
-	@override String get errorAdding => 'Nem sikerült a lejátszási listához adni';
-	@override String get errorReordering => 'Nem sikerült átrendezni a lejátszási lista elemét';
-	@override String get errorRemoving => 'Nem sikerült az eltávolítás a lejátszási listáról';
+	@override String get emptyPlaylist => 'Ez a lejÃ¡tszÃ¡si lista Ã¼res';
+	@override String get deleteConfirm => 'TÃ¶rlÃ¶d a lejÃ¡tszÃ¡si listÃ¡t?';
+	@override String deleteMessage({required Object name}) => 'Biztosan tÃ¶rÃ¶lni szeretnÃ©d a kÃ¶vetkezÅ‘t: "${name}"?';
+	@override String get created => 'LejÃ¡tszÃ¡si lista lÃ©trehozva';
+	@override String get deleted => 'LejÃ¡tszÃ¡si lista tÃ¶rÃ¶lve';
+	@override String get itemAdded => 'HozzÃ¡adva a lejÃ¡tszÃ¡si listÃ¡hoz';
+	@override String get itemRemoved => 'EltÃ¡volÃ­tva a lejÃ¡tszÃ¡si listÃ¡rÃ³l';
+	@override String get selectPlaylist => 'LejÃ¡tszÃ¡si lista kivÃ¡lasztÃ¡sa';
+	@override String get searchPlaylists => 'LejÃ¡tszÃ¡si listÃ¡k keresÃ©se...';
+	@override String get errorCreating => 'Nem sikerÃ¼lt a lejÃ¡tszÃ¡si lista lÃ©trehozÃ¡sa';
+	@override String get errorDeleting => 'Nem sikerÃ¼lt a lejÃ¡tszÃ¡si lista tÃ¶rlÃ©se';
+	@override String get errorLoading => 'Nem sikerÃ¼lt a lejÃ¡tszÃ¡si listÃ¡k betÃ¶ltÃ©se';
+	@override String get errorAdding => 'Nem sikerÃ¼lt a lejÃ¡tszÃ¡si listÃ¡hoz adni';
+	@override String get errorReordering => 'Nem sikerÃ¼lt Ã¡trendezni a lejÃ¡tszÃ¡si lista elemÃ©t';
+	@override String get errorRemoving => 'Nem sikerÃ¼lt az eltÃ¡volÃ­tÃ¡s a lejÃ¡tszÃ¡si listÃ¡rÃ³l';
 }
 
 // Path: music
@@ -1763,35 +1763,35 @@ class _Translations$music$hu extends Translations$music$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get goToAlbum => 'Ugrás az albumhoz';
-	@override String get goToArtist => 'Ugrás az előadóhoz';
-	@override String get instantMix => 'Azonnali keverés';
-	@override String get playNext => 'Következő lejátszása';
-	@override String get addToQueue => 'Hozzáadás a lejátszási sorhoz';
+	@override String get goToAlbum => 'UgrÃ¡s az albumhoz';
+	@override String get goToArtist => 'UgrÃ¡s az elÅ‘adÃ³hoz';
+	@override String get instantMix => 'Azonnali keverÃ©s';
+	@override String get playNext => 'KÃ¶vetkezÅ‘ lejÃ¡tszÃ¡sa';
+	@override String get addToQueue => 'HozzÃ¡adÃ¡s a lejÃ¡tszÃ¡si sorhoz';
 	@override String discNumber({required Object n}) => '${n}. lemez';
 	@override String trackCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n,
-		one: '${n} zeneszám',
-		other: '${n} zeneszám',
+		one: '${n} zeneszÃ¡m',
+		other: '${n} zeneszÃ¡m',
 	);
-	@override String get nowPlaying => 'Most szól';
-	@override String playingFrom({required Object title}) => 'Lejátszás innen: ${title}';
-	@override String get queue => 'Lejátszási sor';
-	@override String get clearQueue => 'Sor törlése';
-	@override String get lyrics => 'Dalszöveg';
-	@override String get noLyrics => 'Nincs elérhető dalszöveg';
-	@override String get sleepTimer => 'Elalvási időzítő';
-	@override String get sleepTimerEndOfTrack => 'Zeneszám vége';
+	@override String get nowPlaying => 'Most szÃ³l';
+	@override String playingFrom({required Object title}) => 'LejÃ¡tszÃ¡s innen: ${title}';
+	@override String get queue => 'LejÃ¡tszÃ¡si sor';
+	@override String get clearQueue => 'Sor tÃ¶rlÃ©se';
+	@override String get lyrics => 'DalszÃ¶veg';
+	@override String get noLyrics => 'Nincs elÃ©rhetÅ‘ dalszÃ¶veg';
+	@override String get sleepTimer => 'ElalvÃ¡si idÅ‘zÃ­tÅ‘';
+	@override String get sleepTimerEndOfTrack => 'ZeneszÃ¡m vÃ©ge';
 	@override String sleepTimerMinutes({required Object n}) => '${n} perc';
-	@override String get stopPlayback => 'Lejátszás leállítása';
-	@override String get previousTrack => 'Előző szám';
-	@override String get nextTrack => 'Következő szám';
-	@override String get repeat => 'Ismétlés';
-	@override String get repeatAll => 'Összes ismétlése';
-	@override String get repeatOne => 'Egy szám ismétlése';
-	@override String get instantMixNoServer => 'Nem érhető el szerver az azonnali mixhez';
-	@override String get instantMixFailed => 'Nem sikerült betölteni az azonnali mixet';
-	@override String get instantMixEmpty => 'Az azonnali mix nem adott vissza zeneszámokat';
-	@override String noAudioUrl({required Object track}) => 'Nem érhető el hang-URL ehhez: ${track}';
+	@override String get stopPlayback => 'LejÃ¡tszÃ¡s leÃ¡llÃ­tÃ¡sa';
+	@override String get previousTrack => 'ElÅ‘zÅ‘ szÃ¡m';
+	@override String get nextTrack => 'KÃ¶vetkezÅ‘ szÃ¡m';
+	@override String get repeat => 'IsmÃ©tlÃ©s';
+	@override String get repeatAll => 'Ã–sszes ismÃ©tlÃ©se';
+	@override String get repeatOne => 'Egy szÃ¡m ismÃ©tlÃ©se';
+	@override String get instantMixNoServer => 'Nem Ã©rhetÅ‘ el szerver az azonnali mixhez';
+	@override String get instantMixFailed => 'Nem sikerÃ¼lt betÃ¶lteni az azonnali mixet';
+	@override String get instantMixEmpty => 'Az azonnali mix nem adott vissza zeneszÃ¡mokat';
+	@override String noAudioUrl({required Object track}) => 'Nem Ã©rhetÅ‘ el hang-URL ehhez: ${track}';
 	@override late final _Translations$music$discography$hu discography = _Translations$music$discography$hu._(_root);
 }
 
@@ -1802,115 +1802,115 @@ class _Translations$watchTogether$hu extends Translations$watchTogether$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Watch Together (Közös nézés)';
-	@override String get description => 'Nézz tartalmat szinkronban barátaiddal és családoddal';
-	@override String get createRoom => 'Szoba létrehozása';
-	@override String get creatingRoom => 'Szoba létrehozása...';
-	@override String get joinRoom => 'Csatlakozás szobához';
-	@override String get joiningRoom => 'Csatlakozás a szobához...';
-	@override String get connecting => 'Csatlakozás...';
-	@override String get relayPublic => 'A szobák a nyilvános Open Watch Party-reléket használják.';
-	@override String relayCustom({required Object url}) => 'A szobák a saját relédet használják: ${url}.';
-	@override String get recentRooms => 'Legutóbbi szobák';
-	@override String get roomActions => 'Szobaműveletek';
-	@override String get renameRoom => 'Szoba átnevezése';
-	@override String get removeRoom => 'Eltávolítás';
-	@override String get enterRoomCode => 'Add meg a házigazdától kapott 6 karakteres kódot.';
-	@override String get roomCode => 'Szobakód';
-	@override String get paste => 'Beillesztés';
-	@override String get noCodeInClipboard => 'A vágólapon nincs szobakód';
-	@override String get copyCode => 'Kód másolása';
-	@override String get codeCopied => 'Szobakód másolva';
-	@override String get shareInvite => 'Meghívó megosztása';
-	@override String get inviteCopied => 'Meghívó másolva. Illeszd be egy üzenetbe.';
-	@override String inviteMessage({required Object code}) => 'Csatlakozz a Watch Together-szobámhoz a Plezyben: nyisd meg a Watch Together (Közös nézés) menüt, válaszd a Csatlakozás szobához lehetőséget, és írd be ezt a kódot: ${code}.';
-	@override String get openSessionControls => 'Watch Together munkamenet-vezérlők megnyitása';
-	@override String get reconnecting => 'Újracsatlakozás...';
-	@override String get reconnectingDescription => 'Megszakadt a kapcsolat. Automatikusan visszacsatlakozol a szobához.';
+	@override String get title => 'Watch Together (KÃ¶zÃ¶s nÃ©zÃ©s)';
+	@override String get description => 'NÃ©zz tartalmat szinkronban barÃ¡taiddal Ã©s csalÃ¡doddal';
+	@override String get createRoom => 'Szoba lÃ©trehozÃ¡sa';
+	@override String get creatingRoom => 'Szoba lÃ©trehozÃ¡sa...';
+	@override String get joinRoom => 'CsatlakozÃ¡s szobÃ¡hoz';
+	@override String get joiningRoom => 'CsatlakozÃ¡s a szobÃ¡hoz...';
+	@override String get connecting => 'CsatlakozÃ¡s...';
+	@override String get relayPublic => 'A szobÃ¡k a nyilvÃ¡nos Open Watch Party-relÃ©ket hasznÃ¡ljÃ¡k.';
+	@override String relayCustom({required Object url}) => 'A szobÃ¡k a sajÃ¡t relÃ©det hasznÃ¡ljÃ¡k: ${url}.';
+	@override String get recentRooms => 'LegutÃ³bbi szobÃ¡k';
+	@override String get roomActions => 'SzobamÅ±veletek';
+	@override String get renameRoom => 'Szoba Ã¡tnevezÃ©se';
+	@override String get removeRoom => 'EltÃ¡volÃ­tÃ¡s';
+	@override String get enterRoomCode => 'Add meg a hÃ¡zigazdÃ¡tÃ³l kapott 6 karakteres kÃ³dot.';
+	@override String get roomCode => 'SzobakÃ³d';
+	@override String get paste => 'BeillesztÃ©s';
+	@override String get noCodeInClipboard => 'A vÃ¡gÃ³lapon nincs szobakÃ³d';
+	@override String get copyCode => 'KÃ³d mÃ¡solÃ¡sa';
+	@override String get codeCopied => 'SzobakÃ³d mÃ¡solva';
+	@override String get shareInvite => 'MeghÃ­vÃ³ megosztÃ¡sa';
+	@override String get inviteCopied => 'MeghÃ­vÃ³ mÃ¡solva. Illeszd be egy Ã¼zenetbe.';
+	@override String inviteMessage({required Object code}) => 'Csatlakozz a Watch Together-szobÃ¡mhoz a Plezyben: nyisd meg a Watch Together (KÃ¶zÃ¶s nÃ©zÃ©s) menÃ¼t, vÃ¡laszd a CsatlakozÃ¡s szobÃ¡hoz lehetÅ‘sÃ©get, Ã©s Ã­rd be ezt a kÃ³dot: ${code}.';
+	@override String get openSessionControls => 'Watch Together munkamenet-vezÃ©rlÅ‘k megnyitÃ¡sa';
+	@override String get reconnecting => 'ÃšjracsatlakozÃ¡s...';
+	@override String get reconnectingDescription => 'Megszakadt a kapcsolat. Automatikusan visszacsatlakozol a szobÃ¡hoz.';
 	@override String get connected => 'Csatlakozva';
 	@override String get disconnected => 'Kapcsolat bontva';
-	@override String get youAreHost => 'Te vagy a házigazda';
-	@override String hostedBy({required Object name}) => 'Házigazda: ${name}';
-	@override String get hostControlsPlayback => 'A házigazda vezérli a lejátszást';
-	@override String get anyoneCanControl => 'Bárki vezérelheti a lejátszást';
-	@override String get roomLocked => 'Szoba zárolva';
+	@override String get youAreHost => 'Te vagy a hÃ¡zigazda';
+	@override String hostedBy({required Object name}) => 'HÃ¡zigazda: ${name}';
+	@override String get hostControlsPlayback => 'A hÃ¡zigazda vezÃ©rli a lejÃ¡tszÃ¡st';
+	@override String get anyoneCanControl => 'BÃ¡rki vezÃ©relheti a lejÃ¡tszÃ¡st';
+	@override String get roomLocked => 'Szoba zÃ¡rolva';
 	@override String get nowPlaying => 'Most megy';
-	@override String get nothingPlaying => 'Nincs lejátszás';
-	@override String get nothingPlayingHost => 'Játssz le valamit bármelyik könyvtárból, hogy megoszd a szobával.';
-	@override String get nothingPlayingGuest => 'Amikor a házigazda lejátszik valamit, itt fog megnyílni.';
-	@override String get notShareable => 'Ehhez a videóhoz nincs katalógusbeli egyezés, ezért csak azok tudják lejátszani, akik hozzáférnek ugyanahhoz a szerverhez.';
-	@override String get searching => 'A videó keresése a könyvtáraidban...';
-	@override String get yourCopy => 'A saját példányod';
-	@override String get sharingYourCopy => 'A saját példányodat osztod meg';
-	@override String playingOtherLength({required Object difference}) => 'Saját példányod lejátszása (${difference})';
-	@override String get mismatchTitle => 'A példányod hossza eltér';
-	@override String mismatchDescription({required Object difference}) => 'A legközelebbi példányod ${difference}, mint a szoba videója. Lehet, hogy más vágás vagy változat.';
-	@override String get playAnyway => 'Lejátszás mégis';
-	@override String get chooseAnotherCopy => 'Másik példány választása';
-	@override String get dontPlay => 'Ne játszd le';
-	@override String get unavailableTitle => 'Ez a videó nincs meg neked';
-	@override String get unavailableDescription => 'A Plezy nem találta meg a könyvtáraidban. Válassz ki magad egy példányt, vagy keress újra.';
-	@override String get chooseCopy => 'Példány választása';
-	@override String get searchAgain => 'Keresés újra';
-	@override String get noCandidates => 'Nem található példány a könyvtáraidban.';
-	@override String get choiceFailed => 'Nem sikerült lejátszani ezt a példányt a szobának';
-	@override String lengthLonger({required Object duration}) => '${duration} különbséggel hosszabb';
-	@override String lengthShorter({required Object duration}) => '${duration} különbséggel rövidebb';
-	@override String get lengthSame => 'Azonos hosszúságú';
-	@override String get lengthUnknown => 'Ismeretlen hosszúságú';
-	@override String get joinCurrentPlayback => 'Csatlakozás a jelenlegi lejátszáshoz';
-	@override String get joinCurrentPlaybackDescription => 'Visszatérés ahhoz, amit a házigazda éppen néz';
-	@override String get stopMedia => 'Videó leállítása mindenkinél';
-	@override String get syncOffset => 'Szinkroneltolás';
-	@override String get syncOffsetDescription => 'Told el a videódat, ha a szobához képest előrébb jár vagy lemarad.';
-	@override String offsetHint({required Object difference}) => 'A példányod ${difference}, mint a szoba videója.';
-	@override String applyDifference({required Object offset}) => '${offset} alkalmazása';
+	@override String get nothingPlaying => 'Nincs lejÃ¡tszÃ¡s';
+	@override String get nothingPlayingHost => 'JÃ¡tssz le valamit bÃ¡rmelyik kÃ¶nyvtÃ¡rbÃ³l, hogy megoszd a szobÃ¡val.';
+	@override String get nothingPlayingGuest => 'Amikor a hÃ¡zigazda lejÃ¡tszik valamit, itt fog megnyÃ­lni.';
+	@override String get notShareable => 'Ehhez a videÃ³hoz nincs katalÃ³gusbeli egyezÃ©s, ezÃ©rt csak azok tudjÃ¡k lejÃ¡tszani, akik hozzÃ¡fÃ©rnek ugyanahhoz a szerverhez.';
+	@override String get searching => 'A videÃ³ keresÃ©se a kÃ¶nyvtÃ¡raidban...';
+	@override String get yourCopy => 'A sajÃ¡t pÃ©ldÃ¡nyod';
+	@override String get sharingYourCopy => 'A sajÃ¡t pÃ©ldÃ¡nyodat osztod meg';
+	@override String playingOtherLength({required Object difference}) => 'SajÃ¡t pÃ©ldÃ¡nyod lejÃ¡tszÃ¡sa (${difference})';
+	@override String get mismatchTitle => 'A pÃ©ldÃ¡nyod hossza eltÃ©r';
+	@override String mismatchDescription({required Object difference}) => 'A legkÃ¶zelebbi pÃ©ldÃ¡nyod ${difference}, mint a szoba videÃ³ja. Lehet, hogy mÃ¡s vÃ¡gÃ¡s vagy vÃ¡ltozat.';
+	@override String get playAnyway => 'LejÃ¡tszÃ¡s mÃ©gis';
+	@override String get chooseAnotherCopy => 'MÃ¡sik pÃ©ldÃ¡ny vÃ¡lasztÃ¡sa';
+	@override String get dontPlay => 'Ne jÃ¡tszd le';
+	@override String get unavailableTitle => 'Ez a videÃ³ nincs meg neked';
+	@override String get unavailableDescription => 'A Frenzy nem talÃ¡lta meg a kÃ¶nyvtÃ¡raidban. VÃ¡lassz ki magad egy pÃ©ldÃ¡nyt, vagy keress Ãºjra.';
+	@override String get chooseCopy => 'PÃ©ldÃ¡ny vÃ¡lasztÃ¡sa';
+	@override String get searchAgain => 'KeresÃ©s Ãºjra';
+	@override String get noCandidates => 'Nem talÃ¡lhatÃ³ pÃ©ldÃ¡ny a kÃ¶nyvtÃ¡raidban.';
+	@override String get choiceFailed => 'Nem sikerÃ¼lt lejÃ¡tszani ezt a pÃ©ldÃ¡nyt a szobÃ¡nak';
+	@override String lengthLonger({required Object duration}) => '${duration} kÃ¼lÃ¶nbsÃ©ggel hosszabb';
+	@override String lengthShorter({required Object duration}) => '${duration} kÃ¼lÃ¶nbsÃ©ggel rÃ¶videbb';
+	@override String get lengthSame => 'Azonos hosszÃºsÃ¡gÃº';
+	@override String get lengthUnknown => 'Ismeretlen hosszÃºsÃ¡gÃº';
+	@override String get joinCurrentPlayback => 'CsatlakozÃ¡s a jelenlegi lejÃ¡tszÃ¡shoz';
+	@override String get joinCurrentPlaybackDescription => 'VisszatÃ©rÃ©s ahhoz, amit a hÃ¡zigazda Ã©ppen nÃ©z';
+	@override String get stopMedia => 'VideÃ³ leÃ¡llÃ­tÃ¡sa mindenkinÃ©l';
+	@override String get syncOffset => 'SzinkroneltolÃ¡s';
+	@override String get syncOffsetDescription => 'Told el a videÃ³dat, ha a szobÃ¡hoz kÃ©pest elÅ‘rÃ©bb jÃ¡r vagy lemarad.';
+	@override String offsetHint({required Object difference}) => 'A pÃ©ldÃ¡nyod ${difference}, mint a szoba videÃ³ja.';
+	@override String applyDifference({required Object offset}) => '${offset} alkalmazÃ¡sa';
 	@override String get offsetMinusSecond => '-1 mp';
 	@override String get offsetMinusTenth => '-100 ms';
 	@override String get offsetPlusTenth => '+100 ms';
 	@override String get offsetPlusSecond => '+1 mp';
-	@override String get participants => 'Résztvevők';
+	@override String get participants => 'RÃ©sztvevÅ‘k';
 	@override String participantCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n,
-		one: '${n} résztvevő',
-		other: '${n} résztvevő',
+		one: '${n} rÃ©sztvevÅ‘',
+		other: '${n} rÃ©sztvevÅ‘',
 	);
-	@override String get hostBadge => 'HÁZIGAZDA';
+	@override String get hostBadge => 'HÃZIGAZDA';
 	@override String nameYou({required Object name}) => '${name} (te)';
-	@override String get playerIdle => 'Tétlen';
-	@override String get playerLoading => 'Betöltés';
-	@override String get playerReady => 'Kész';
-	@override String get playerBuffering => 'Pufferelés';
-	@override String get matchSearching => 'Keresés';
-	@override String get matchMatched => 'Megvan a videó';
-	@override String get matchMismatched => 'Eltérő hosszúságú';
-	@override String get matchUnavailable => 'Nincs meg a videó';
-	@override String participantOffset({required Object offset}) => 'Eltolás: ${offset}';
-	@override String get makeHost => 'Házigazdává tétel';
-	@override String get makeHostQuestion => 'Átadod a házigazdaságot?';
-	@override String makeHostConfirm({required Object name}) => '${name} vezérli majd a lejátszást és a munkamenetet mindenki számára.';
-	@override String get transfer => 'Átadás';
-	@override String get removeParticipant => 'Eltávolítás a szobából';
-	@override String removeParticipantQuestion({required Object name}) => '${name} eltávolítása?';
-	@override String removeParticipantConfirm({required Object name}) => '${name} kikerül a szobából. A kóddal újra csatlakozhat, hacsak nem zárolod a szobát.';
-	@override String get remove => 'Eltávolítás';
-	@override String get roomSettings => 'Szobabeállítások';
-	@override String get letEveryoneControl => 'Mindenki vezérelheti a lejátszást';
-	@override String get lockRoom => 'Szoba zárolása';
-	@override String get lockRoomDescription => 'Új résztvevők nem csatlakozhatnak';
-	@override String get leaveRoom => 'Kilépés a szobából';
-	@override String get leaveRoomQuestion => 'Kilépsz a szobából?';
-	@override String get leaveRoomConfirm => 'A szobakóddal újra csatlakozhatsz.';
-	@override String get leave => 'Kilépés';
-	@override String get endRoom => 'Szoba bezárása';
-	@override String get endRoomQuestion => 'Bezárod a szobát?';
-	@override String get endRoomConfirm => 'Ezzel mindenki számára bezárod a szobát.';
-	@override String get end => 'Befejezés';
-	@override String get playBlockedTitle => 'A lejátszás nem indult el';
-	@override String get playBlockedDescription => 'Nyomd meg a lejátszás gombot, hogy együtt nézhesd a szobával.';
+	@override String get playerIdle => 'TÃ©tlen';
+	@override String get playerLoading => 'BetÃ¶ltÃ©s';
+	@override String get playerReady => 'KÃ©sz';
+	@override String get playerBuffering => 'PufferelÃ©s';
+	@override String get matchSearching => 'KeresÃ©s';
+	@override String get matchMatched => 'Megvan a videÃ³';
+	@override String get matchMismatched => 'EltÃ©rÅ‘ hosszÃºsÃ¡gÃº';
+	@override String get matchUnavailable => 'Nincs meg a videÃ³';
+	@override String participantOffset({required Object offset}) => 'EltolÃ¡s: ${offset}';
+	@override String get makeHost => 'HÃ¡zigazdÃ¡vÃ¡ tÃ©tel';
+	@override String get makeHostQuestion => 'Ãtadod a hÃ¡zigazdasÃ¡got?';
+	@override String makeHostConfirm({required Object name}) => '${name} vezÃ©rli majd a lejÃ¡tszÃ¡st Ã©s a munkamenetet mindenki szÃ¡mÃ¡ra.';
+	@override String get transfer => 'ÃtadÃ¡s';
+	@override String get removeParticipant => 'EltÃ¡volÃ­tÃ¡s a szobÃ¡bÃ³l';
+	@override String removeParticipantQuestion({required Object name}) => '${name} eltÃ¡volÃ­tÃ¡sa?';
+	@override String removeParticipantConfirm({required Object name}) => '${name} kikerÃ¼l a szobÃ¡bÃ³l. A kÃ³ddal Ãºjra csatlakozhat, hacsak nem zÃ¡rolod a szobÃ¡t.';
+	@override String get remove => 'EltÃ¡volÃ­tÃ¡s';
+	@override String get roomSettings => 'SzobabeÃ¡llÃ­tÃ¡sok';
+	@override String get letEveryoneControl => 'Mindenki vezÃ©relheti a lejÃ¡tszÃ¡st';
+	@override String get lockRoom => 'Szoba zÃ¡rolÃ¡sa';
+	@override String get lockRoomDescription => 'Ãšj rÃ©sztvevÅ‘k nem csatlakozhatnak';
+	@override String get leaveRoom => 'KilÃ©pÃ©s a szobÃ¡bÃ³l';
+	@override String get leaveRoomQuestion => 'KilÃ©psz a szobÃ¡bÃ³l?';
+	@override String get leaveRoomConfirm => 'A szobakÃ³ddal Ãºjra csatlakozhatsz.';
+	@override String get leave => 'KilÃ©pÃ©s';
+	@override String get endRoom => 'Szoba bezÃ¡rÃ¡sa';
+	@override String get endRoomQuestion => 'BezÃ¡rod a szobÃ¡t?';
+	@override String get endRoomConfirm => 'Ezzel mindenki szÃ¡mÃ¡ra bezÃ¡rod a szobÃ¡t.';
+	@override String get end => 'BefejezÃ©s';
+	@override String get playBlockedTitle => 'A lejÃ¡tszÃ¡s nem indult el';
+	@override String get playBlockedDescription => 'Nyomd meg a lejÃ¡tszÃ¡s gombot, hogy egyÃ¼tt nÃ©zhesd a szobÃ¡val.';
 	@override late final _Translations$watchTogether$notices$hu notices = _Translations$watchTogether$notices$hu._(_root);
 	@override late final _Translations$watchTogether$ended$hu ended = _Translations$watchTogether$ended$hu._(_root);
 	@override late final _Translations$watchTogether$errors$hu errors = _Translations$watchTogether$errors$hu._(_root);
-	@override String untitledEpisode({required Object number}) => '${number}. epizód';
+	@override String untitledEpisode({required Object number}) => '${number}. epizÃ³d';
 }
 
 // Path: downloads
@@ -1920,107 +1920,107 @@ class _Translations$downloads$hu extends Translations$downloads$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Letöltések';
-	@override String get manage => 'Kezelés';
+	@override String get title => 'LetÃ¶ltÃ©sek';
+	@override String get manage => 'KezelÃ©s';
 	@override String get tvShows => 'TV-sorozatok';
 	@override String get movies => 'Filmek';
 	@override String get music => 'Zene';
-	@override String tracksQueued({required Object count}) => '${count} zeneszám letöltésre sorba állítva';
-	@override String get noDownloads => 'Még nincsenek letöltések';
-	@override String get noDownloadsDescription => 'A letöltött tartalmak itt jelennek meg az offline megtekintéshez';
-	@override String get downloadNow => 'Letöltés';
-	@override String get deleteDownload => 'Letöltés törlése';
-	@override String get retryDownload => 'Letöltés újrapróbálása';
-	@override String get downloadQueued => 'Letöltés sorba állítva';
-	@override String get downloadResumed => 'Letöltés folytatva';
-	@override String get serverErrorBitrate => 'Szerverhiba: a fájl meghaladhatja a távoli bitrátakorlátot';
-	@override String get storageFull => 'A letöltések leálltak a szabad tárhely védelme érdekében. Szabadíts fel helyet, vagy válassz másik letöltési helyet, majd próbáld újra.';
-	@override String get storageUnavailable => 'A letöltések leálltak, mert a rendelkezésre álló tárhely nem ellenőrizhető. Ellenőrizd a letöltési helyet, majd próbáld újra.';
-	@override String episodesQueued({required Object count}) => '${count} epizód letöltésre sorba állítva';
-	@override String get downloadDeleted => 'Letöltés törölve';
-	@override String deleteConfirm({required Object title}) => 'Törlöd a következőt: "${title}" erről az eszközről?';
-	@override String get deleteCollectionDownloads => 'Letöltések törlése';
-	@override String deleteCollectionDownloadsConfirm({required Object title}) => 'Törlöd a(z) "${title}" összes letöltését erről az eszközről?';
-	@override String get collectionDownloadsDeleted => 'Letöltések törölve';
-	@override String get cancelledDownloadTitle => 'Megszakított letöltés';
-	@override String get cancelledDownloadMessage => 'Ez a letöltés meg lett szakítva. Mit szeretnél tenni?';
-	@override String get allEpisodesAlreadyDownloaded => 'Minden epizód le van töltve';
-	@override String get resumeDownload => 'Letöltés folytatása';
-	@override String get cancelledDownload => 'Megszakított letöltés';
-	@override String syncingFile({required Object file, required Object status}) => '${file} (${status} szinkronizálása)';
-	@override String downloadedFileClickToComplete({required Object file}) => 'Letöltve: ${file} - Kattints a befejezéshez';
-	@override String get partialDownloadClickToComplete => 'Részben letöltve - Kattints a befejezéshez';
-	@override String get deleting => 'Törlés...';
-	@override String deletingWithProgress({required Object title, required Object current, required Object total}) => '${title} törlése... (${current}/${total})';
-	@override String get queuedTooltip => 'Sorban áll';
-	@override String queuedFilesTooltip({required Object files}) => 'Sorba állítva: ${files}';
-	@override String get downloadingTooltip => 'Letöltés...';
-	@override String downloadingFilesTooltip({required Object files}) => 'Letöltés alatt: ${files}';
-	@override String get noDownloadsTree => 'Nincsenek letöltések';
-	@override String get pauseAll => 'Összes szüneteltetése';
-	@override String get resumeAll => 'Összes folytatása';
-	@override String get retryAll => 'Összes újrapróbálása';
-	@override String get retryFailed => 'Sikertelen letöltések újrapróbálása';
-	@override String get deleteAll => 'Összes törlése';
-	@override String get selectVersion => 'Verzió kiválasztása';
-	@override String get allEpisodes => 'Minden epizód';
-	@override String get unwatchedOnly => 'Csak a nem látottak';
-	@override String nextNUnwatched({required Object count}) => 'A következő ${count} nem látott epizód';
-	@override String get customAmount => 'Egyéni mennyiség...';
-	@override String get includeSpecials => 'Különkiadások is';
-	@override String get howManyEpisodes => 'Hány epizód?';
-	@override String get invalidEpisodeCount => 'Adj meg egy érvényes epizódszámot.';
-	@override String get keepSynced => 'Szinkronban tartás';
-	@override String get downloadOnce => 'Egyszeri letöltés';
-	@override String keepNUnwatched({required Object count}) => '${count} nem látott epizód megtartása';
-	@override String get editSyncRule => 'Szinkronizálási szabály szerkesztése';
-	@override String get removeSyncRule => 'Szinkronizálási szabály eltávolítása';
-	@override String removeSyncRuleConfirm({required Object title}) => 'Leállítod a(z) "${title}" szinkronizálását? A letöltött epizódok megmaradnak.';
-	@override String removeListSyncRuleConfirm({required Object title}) => 'Leállítjuk a(z) "${title}" szinkronizálását?';
-	@override String get deleteSyncRuleDownloads => 'A kapcsolódó letöltések törlése is';
-	@override String get deleteSyncRuleDownloadsDescription => 'A másik szinkronszabály vagy profil által használt letöltések megmaradnak.';
-	@override String syncRuleCreated({required Object count}) => 'Szinkronizálási szabály létrehozva — ${count} nem látott epizód megtartása';
-	@override String get syncRuleUpdated => 'Szinkronizálási szabály frissítve';
-	@override String get syncRuleRemoved => 'Szinkronizálási szabály eltávolítva';
-	@override String get syncRuleAndDownloadsRemoved => 'A szinkronszabály és a kapcsolódó letöltések eltávolítva';
-	@override String get syncRuleCleanupBusy => 'A szinkronszabályok éppen frissülnek. Próbálja újra egy pillanat múlva.';
-	@override String get syncRuleCleanupUnavailable => 'A kapcsolódó letöltések nem azonosíthatók biztonságosan. Csatlakoztassa újra a szervert, és próbálja újra, vagy távolítsa el a szabályt a letöltések törlése nélkül.';
-	@override String syncedNewEpisodes({required Object count, required Object title}) => '${count} új epizód szinkronizálva a következőhöz: ${title}';
-	@override String get activeSyncRules => 'Szinkronizálási szabályok';
-	@override String get noSyncRules => 'Nincsenek szinkronizálási szabályok';
-	@override String get manageSyncRule => 'Szinkronizálás kezelése';
-	@override String get editEpisodeCount => 'Epizódszám';
-	@override String get editSyncFilter => 'Szinkronizálási szűrő';
-	@override String get syncAllItems => 'Minden elem szinkronizálása';
-	@override String get syncUnwatchedItems => 'Nem látott elemek szinkronizálása';
-	@override String syncRuleServerContext({required Object server, required Object status}) => 'Szerver: ${server} • ${status}';
-	@override String get syncRuleAvailable => 'Elérhető';
+	@override String tracksQueued({required Object count}) => '${count} zeneszÃ¡m letÃ¶ltÃ©sre sorba Ã¡llÃ­tva';
+	@override String get noDownloads => 'MÃ©g nincsenek letÃ¶ltÃ©sek';
+	@override String get noDownloadsDescription => 'A letÃ¶ltÃ¶tt tartalmak itt jelennek meg az offline megtekintÃ©shez';
+	@override String get downloadNow => 'LetÃ¶ltÃ©s';
+	@override String get deleteDownload => 'LetÃ¶ltÃ©s tÃ¶rlÃ©se';
+	@override String get retryDownload => 'LetÃ¶ltÃ©s ÃºjraprÃ³bÃ¡lÃ¡sa';
+	@override String get downloadQueued => 'LetÃ¶ltÃ©s sorba Ã¡llÃ­tva';
+	@override String get downloadResumed => 'LetÃ¶ltÃ©s folytatva';
+	@override String get serverErrorBitrate => 'Szerverhiba: a fÃ¡jl meghaladhatja a tÃ¡voli bitrÃ¡takorlÃ¡tot';
+	@override String get storageFull => 'A letÃ¶ltÃ©sek leÃ¡lltak a szabad tÃ¡rhely vÃ©delme Ã©rdekÃ©ben. SzabadÃ­ts fel helyet, vagy vÃ¡lassz mÃ¡sik letÃ¶ltÃ©si helyet, majd prÃ³bÃ¡ld Ãºjra.';
+	@override String get storageUnavailable => 'A letÃ¶ltÃ©sek leÃ¡lltak, mert a rendelkezÃ©sre Ã¡llÃ³ tÃ¡rhely nem ellenÅ‘rizhetÅ‘. EllenÅ‘rizd a letÃ¶ltÃ©si helyet, majd prÃ³bÃ¡ld Ãºjra.';
+	@override String episodesQueued({required Object count}) => '${count} epizÃ³d letÃ¶ltÃ©sre sorba Ã¡llÃ­tva';
+	@override String get downloadDeleted => 'LetÃ¶ltÃ©s tÃ¶rÃ¶lve';
+	@override String deleteConfirm({required Object title}) => 'TÃ¶rlÃ¶d a kÃ¶vetkezÅ‘t: "${title}" errÅ‘l az eszkÃ¶zrÅ‘l?';
+	@override String get deleteCollectionDownloads => 'LetÃ¶ltÃ©sek tÃ¶rlÃ©se';
+	@override String deleteCollectionDownloadsConfirm({required Object title}) => 'TÃ¶rlÃ¶d a(z) "${title}" Ã¶sszes letÃ¶ltÃ©sÃ©t errÅ‘l az eszkÃ¶zrÅ‘l?';
+	@override String get collectionDownloadsDeleted => 'LetÃ¶ltÃ©sek tÃ¶rÃ¶lve';
+	@override String get cancelledDownloadTitle => 'MegszakÃ­tott letÃ¶ltÃ©s';
+	@override String get cancelledDownloadMessage => 'Ez a letÃ¶ltÃ©s meg lett szakÃ­tva. Mit szeretnÃ©l tenni?';
+	@override String get allEpisodesAlreadyDownloaded => 'Minden epizÃ³d le van tÃ¶ltve';
+	@override String get resumeDownload => 'LetÃ¶ltÃ©s folytatÃ¡sa';
+	@override String get cancelledDownload => 'MegszakÃ­tott letÃ¶ltÃ©s';
+	@override String syncingFile({required Object file, required Object status}) => '${file} (${status} szinkronizÃ¡lÃ¡sa)';
+	@override String downloadedFileClickToComplete({required Object file}) => 'LetÃ¶ltve: ${file} - Kattints a befejezÃ©shez';
+	@override String get partialDownloadClickToComplete => 'RÃ©szben letÃ¶ltve - Kattints a befejezÃ©shez';
+	@override String get deleting => 'TÃ¶rlÃ©s...';
+	@override String deletingWithProgress({required Object title, required Object current, required Object total}) => '${title} tÃ¶rlÃ©se... (${current}/${total})';
+	@override String get queuedTooltip => 'Sorban Ã¡ll';
+	@override String queuedFilesTooltip({required Object files}) => 'Sorba Ã¡llÃ­tva: ${files}';
+	@override String get downloadingTooltip => 'LetÃ¶ltÃ©s...';
+	@override String downloadingFilesTooltip({required Object files}) => 'LetÃ¶ltÃ©s alatt: ${files}';
+	@override String get noDownloadsTree => 'Nincsenek letÃ¶ltÃ©sek';
+	@override String get pauseAll => 'Ã–sszes szÃ¼neteltetÃ©se';
+	@override String get resumeAll => 'Ã–sszes folytatÃ¡sa';
+	@override String get retryAll => 'Ã–sszes ÃºjraprÃ³bÃ¡lÃ¡sa';
+	@override String get retryFailed => 'Sikertelen letÃ¶ltÃ©sek ÃºjraprÃ³bÃ¡lÃ¡sa';
+	@override String get deleteAll => 'Ã–sszes tÃ¶rlÃ©se';
+	@override String get selectVersion => 'VerziÃ³ kivÃ¡lasztÃ¡sa';
+	@override String get allEpisodes => 'Minden epizÃ³d';
+	@override String get unwatchedOnly => 'Csak a nem lÃ¡tottak';
+	@override String nextNUnwatched({required Object count}) => 'A kÃ¶vetkezÅ‘ ${count} nem lÃ¡tott epizÃ³d';
+	@override String get customAmount => 'EgyÃ©ni mennyisÃ©g...';
+	@override String get includeSpecials => 'KÃ¼lÃ¶nkiadÃ¡sok is';
+	@override String get howManyEpisodes => 'HÃ¡ny epizÃ³d?';
+	@override String get invalidEpisodeCount => 'Adj meg egy Ã©rvÃ©nyes epizÃ³dszÃ¡mot.';
+	@override String get keepSynced => 'Szinkronban tartÃ¡s';
+	@override String get downloadOnce => 'Egyszeri letÃ¶ltÃ©s';
+	@override String keepNUnwatched({required Object count}) => '${count} nem lÃ¡tott epizÃ³d megtartÃ¡sa';
+	@override String get editSyncRule => 'SzinkronizÃ¡lÃ¡si szabÃ¡ly szerkesztÃ©se';
+	@override String get removeSyncRule => 'SzinkronizÃ¡lÃ¡si szabÃ¡ly eltÃ¡volÃ­tÃ¡sa';
+	@override String removeSyncRuleConfirm({required Object title}) => 'LeÃ¡llÃ­tod a(z) "${title}" szinkronizÃ¡lÃ¡sÃ¡t? A letÃ¶ltÃ¶tt epizÃ³dok megmaradnak.';
+	@override String removeListSyncRuleConfirm({required Object title}) => 'LeÃ¡llÃ­tjuk a(z) "${title}" szinkronizÃ¡lÃ¡sÃ¡t?';
+	@override String get deleteSyncRuleDownloads => 'A kapcsolÃ³dÃ³ letÃ¶ltÃ©sek tÃ¶rlÃ©se is';
+	@override String get deleteSyncRuleDownloadsDescription => 'A mÃ¡sik szinkronszabÃ¡ly vagy profil Ã¡ltal hasznÃ¡lt letÃ¶ltÃ©sek megmaradnak.';
+	@override String syncRuleCreated({required Object count}) => 'SzinkronizÃ¡lÃ¡si szabÃ¡ly lÃ©trehozva â€” ${count} nem lÃ¡tott epizÃ³d megtartÃ¡sa';
+	@override String get syncRuleUpdated => 'SzinkronizÃ¡lÃ¡si szabÃ¡ly frissÃ­tve';
+	@override String get syncRuleRemoved => 'SzinkronizÃ¡lÃ¡si szabÃ¡ly eltÃ¡volÃ­tva';
+	@override String get syncRuleAndDownloadsRemoved => 'A szinkronszabÃ¡ly Ã©s a kapcsolÃ³dÃ³ letÃ¶ltÃ©sek eltÃ¡volÃ­tva';
+	@override String get syncRuleCleanupBusy => 'A szinkronszabÃ¡lyok Ã©ppen frissÃ¼lnek. PrÃ³bÃ¡lja Ãºjra egy pillanat mÃºlva.';
+	@override String get syncRuleCleanupUnavailable => 'A kapcsolÃ³dÃ³ letÃ¶ltÃ©sek nem azonosÃ­thatÃ³k biztonsÃ¡gosan. Csatlakoztassa Ãºjra a szervert, Ã©s prÃ³bÃ¡lja Ãºjra, vagy tÃ¡volÃ­tsa el a szabÃ¡lyt a letÃ¶ltÃ©sek tÃ¶rlÃ©se nÃ©lkÃ¼l.';
+	@override String syncedNewEpisodes({required Object count, required Object title}) => '${count} Ãºj epizÃ³d szinkronizÃ¡lva a kÃ¶vetkezÅ‘hÃ¶z: ${title}';
+	@override String get activeSyncRules => 'SzinkronizÃ¡lÃ¡si szabÃ¡lyok';
+	@override String get noSyncRules => 'Nincsenek szinkronizÃ¡lÃ¡si szabÃ¡lyok';
+	@override String get manageSyncRule => 'SzinkronizÃ¡lÃ¡s kezelÃ©se';
+	@override String get editEpisodeCount => 'EpizÃ³dszÃ¡m';
+	@override String get editSyncFilter => 'SzinkronizÃ¡lÃ¡si szÅ±rÅ‘';
+	@override String get syncAllItems => 'Minden elem szinkronizÃ¡lÃ¡sa';
+	@override String get syncUnwatchedItems => 'Nem lÃ¡tott elemek szinkronizÃ¡lÃ¡sa';
+	@override String syncRuleServerContext({required Object server, required Object status}) => 'Szerver: ${server} â€¢ ${status}';
+	@override String get syncRuleAvailable => 'ElÃ©rhetÅ‘';
 	@override String get syncRuleOffline => 'Offline';
-	@override String get syncRuleSignInRequired => 'Bejelentkezés szükséges';
-	@override String get syncRuleAccessDenied => 'Hozzáférés megtagadva';
-	@override String get syncRuleNotAvailableForProfile => 'Nem érhető el a jelenlegi profilhoz';
+	@override String get syncRuleSignInRequired => 'BejelentkezÃ©s szÃ¼ksÃ©ges';
+	@override String get syncRuleAccessDenied => 'HozzÃ¡fÃ©rÃ©s megtagadva';
+	@override String get syncRuleNotAvailableForProfile => 'Nem Ã©rhetÅ‘ el a jelenlegi profilhoz';
 	@override String get syncRuleUnknownServer => 'Ismeretlen szerver';
-	@override String get syncRuleListCreated => 'Szinkronizálási szabály létrehozva';
+	@override String get syncRuleListCreated => 'SzinkronizÃ¡lÃ¡si szabÃ¡ly lÃ©trehozva';
 	@override late final _Translations$downloads$backgroundWarning$hu backgroundWarning = _Translations$downloads$backgroundWarning$hu._(_root);
-	@override String get options => 'Letöltések lehetőségei';
+	@override String get options => 'LetÃ¶ltÃ©sek lehetÅ‘sÃ©gei';
 	@override late final _Translations$downloads$groupings$hu groupings = _Translations$downloads$groupings$hu._(_root);
-	@override String get unknownLibrary => 'Ismeretlen könyvtár';
+	@override String get unknownLibrary => 'Ismeretlen kÃ¶nyvtÃ¡r';
 	@override String get unknownShow => 'Ismeretlen sorozat';
-	@override String get unknownSeason => 'Ismeretlen évad';
+	@override String get unknownSeason => 'Ismeretlen Ã©vad';
 	@override String get unknownAlbum => 'Ismeretlen album';
-	@override String completedOfTotal({required Object completed, required Object total}) => '${completed}/${total} kész';
-	@override String get errorFileNotFound => 'A fájl nem található (404)';
-	@override String get errorDownloadNotAllowed => 'A szerver nem engedélyezi a letöltést (403)';
-	@override String get errorDownloadFailed => 'A letöltés nem sikerült';
-	@override String errorDownloadFailedWithReason({required Object reason}) => 'A letöltés nem sikerült: ${reason}';
-	@override String errorHttpStatus({required Object status}) => 'A letöltés nem sikerült (HTTP ${status})';
-	@override String errorPostProcessing({required Object reason}) => 'Az utófeldolgozás nem sikerült: ${reason}';
-	@override String get reasonFileNotSaved => 'a fájlt nem sikerült menteni erre az eszközre';
-	@override String get reasonCannotResume => 'a részleges letöltést nem sikerült folytatni';
-	@override String get reasonDeviceStorageFull => 'az eszközön elfogyott a tárhely';
-	@override String get notificationDownloading => 'Letöltés...';
-	@override String get notificationComplete => 'Letöltés kész';
-	@override String get notificationPaused => 'Letöltés szüneteltetve';
+	@override String completedOfTotal({required Object completed, required Object total}) => '${completed}/${total} kÃ©sz';
+	@override String get errorFileNotFound => 'A fÃ¡jl nem talÃ¡lhatÃ³ (404)';
+	@override String get errorDownloadNotAllowed => 'A szerver nem engedÃ©lyezi a letÃ¶ltÃ©st (403)';
+	@override String get errorDownloadFailed => 'A letÃ¶ltÃ©s nem sikerÃ¼lt';
+	@override String errorDownloadFailedWithReason({required Object reason}) => 'A letÃ¶ltÃ©s nem sikerÃ¼lt: ${reason}';
+	@override String errorHttpStatus({required Object status}) => 'A letÃ¶ltÃ©s nem sikerÃ¼lt (HTTP ${status})';
+	@override String errorPostProcessing({required Object reason}) => 'Az utÃ³feldolgozÃ¡s nem sikerÃ¼lt: ${reason}';
+	@override String get reasonFileNotSaved => 'a fÃ¡jlt nem sikerÃ¼lt menteni erre az eszkÃ¶zre';
+	@override String get reasonCannotResume => 'a rÃ©szleges letÃ¶ltÃ©st nem sikerÃ¼lt folytatni';
+	@override String get reasonDeviceStorageFull => 'az eszkÃ¶zÃ¶n elfogyott a tÃ¡rhely';
+	@override String get notificationDownloading => 'LetÃ¶ltÃ©s...';
+	@override String get notificationComplete => 'LetÃ¶ltÃ©s kÃ©sz';
+	@override String get notificationPaused => 'LetÃ¶ltÃ©s szÃ¼neteltetve';
 }
 
 // Path: shaders
@@ -2031,20 +2031,20 @@ class _Translations$shaders$hu extends Translations$shaders$en {
 
 	// Translations
 	@override String get title => 'Shaderek';
-	@override String get noShaderDescription => 'Nincs videójavítás';
-	@override String get nvscalerDescription => 'NVIDIA képskálázás az élesebb videóért';
+	@override String get noShaderDescription => 'Nincs videÃ³javÃ­tÃ¡s';
+	@override String get nvscalerDescription => 'NVIDIA kÃ©pskÃ¡lÃ¡zÃ¡s az Ã©lesebb videÃ³Ã©rt';
 	@override String get artcnnVariantNeutral => 'Semleges';
-	@override String get artcnnVariantDenoise => 'Zajcsökkentés';
-	@override String get artcnnVariantDenoiseSharpen => 'Zajcsökkentés + Élesítés';
+	@override String get artcnnVariantDenoise => 'ZajcsÃ¶kkentÃ©s';
+	@override String get artcnnVariantDenoiseSharpen => 'ZajcsÃ¶kkentÃ©s + Ã‰lesÃ­tÃ©s';
 	@override String get qualityFast => 'Gyors';
-	@override String get qualityHQ => 'Kiváló minőség';
-	@override String get mode => 'Mód';
-	@override String get importShader => 'Shader importálása';
-	@override String get customShaderDescription => 'Egyéni GLSL shader';
-	@override String get shaderImported => 'Shader importálva';
-	@override String get shaderImportFailed => 'Nem sikerült a shader importálása';
-	@override String get deleteShader => 'Shader törlése';
-	@override String deleteShaderConfirm({required Object name}) => 'Törlöd a következőt: "${name}"?';
+	@override String get qualityHQ => 'KivÃ¡lÃ³ minÅ‘sÃ©g';
+	@override String get mode => 'MÃ³d';
+	@override String get importShader => 'Shader importÃ¡lÃ¡sa';
+	@override String get customShaderDescription => 'EgyÃ©ni GLSL shader';
+	@override String get shaderImported => 'Shader importÃ¡lva';
+	@override String get shaderImportFailed => 'Nem sikerÃ¼lt a shader importÃ¡lÃ¡sa';
+	@override String get deleteShader => 'Shader tÃ¶rlÃ©se';
+	@override String deleteShaderConfirm({required Object name}) => 'TÃ¶rlÃ¶d a kÃ¶vetkezÅ‘t: "${name}"?';
 }
 
 // Path: companionRemote
@@ -2054,14 +2054,14 @@ class _Translations$companionRemote$hu extends Translations$companionRemote$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Kísérőtávirányító';
-	@override String connectedTo({required Object name}) => 'Csatlakoztatva a következőhöz: ${name}';
-	@override String get unknownDevice => 'Ismeretlen eszköz';
+	@override String get title => 'KÃ­sÃ©rÅ‘tÃ¡virÃ¡nyÃ­tÃ³';
+	@override String connectedTo({required Object name}) => 'Csatlakoztatva a kÃ¶vetkezÅ‘hÃ¶z: ${name}';
+	@override String get unknownDevice => 'Ismeretlen eszkÃ¶z';
 	@override late final _Translations$companionRemote$session$hu session = _Translations$companionRemote$session$hu._(_root);
 	@override late final _Translations$companionRemote$pairing$hu pairing = _Translations$companionRemote$pairing$hu._(_root);
 	@override late final _Translations$companionRemote$remote$hu remote = _Translations$companionRemote$remote$hu._(_root);
 	@override late final _Translations$companionRemote$errors$hu errors = _Translations$companionRemote$errors$hu._(_root);
-	@override String get closedBeforeAuth => 'A kapcsolat a hitelesítés előtt megszakadt';
+	@override String get closedBeforeAuth => 'A kapcsolat a hitelesÃ­tÃ©s elÅ‘tt megszakadt';
 }
 
 // Path: videoSettings
@@ -2071,30 +2071,30 @@ class _Translations$videoSettings$hu extends Translations$videoSettings$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get playbackSpeed => 'Lejátszási sebesség';
-	@override String get normalSpeed => 'Normál';
-	@override String sleepTimerActive({required Object duration}) => 'Aktív (${duration})';
-	@override String get zoom => 'Nagyítás';
-	@override String get sleepTimer => 'Elalvási időzítő';
-	@override String get audioSync => 'Hang szinkronizálása';
-	@override String get subtitleSync => 'Felirat szinkronizálása';
+	@override String get playbackSpeed => 'LejÃ¡tszÃ¡si sebessÃ©g';
+	@override String get normalSpeed => 'NormÃ¡l';
+	@override String sleepTimerActive({required Object duration}) => 'AktÃ­v (${duration})';
+	@override String get zoom => 'NagyÃ­tÃ¡s';
+	@override String get sleepTimer => 'ElalvÃ¡si idÅ‘zÃ­tÅ‘';
+	@override String get audioSync => 'Hang szinkronizÃ¡lÃ¡sa';
+	@override String get subtitleSync => 'Felirat szinkronizÃ¡lÃ¡sa';
 	@override String get hdr => 'HDR';
-	@override String get hdrUnsupported => 'A HDR itt nem érhető el – ez az asztali kompozitor vagy videókimenet nem képes továbbítani.';
-	@override String get hdrToneMapping => 'HDR-tónusleképezés';
+	@override String get hdrUnsupported => 'A HDR itt nem Ã©rhetÅ‘ el â€“ ez az asztali kompozitor vagy videÃ³kimenet nem kÃ©pes tovÃ¡bbÃ­tani.';
+	@override String get hdrToneMapping => 'HDR-tÃ³nuslekÃ©pezÃ©s';
 	@override String get hdrToneMappingCompositor => 'Kompozitor';
-	@override String get hdrToneMappingCompositorDescription => 'Továbbítja a forrás HDR-metaadatait, és az asztali kompozitorra bízza a tónusleképezést.';
-	@override String get hdrToneMappingPlayer => 'Lejátszó';
-	@override String get hdrToneMappingPlayerDescription => 'A lejátszóban a kijelző maximális fényerejéhez igazítja a képet, majd közli az eredményt a kompozitorral.';
-	@override String get hdrToneMappingFailed => 'Nem sikerült módosítani a HDR-tónusleképezést – továbbra is az előző mód aktív.';
+	@override String get hdrToneMappingCompositorDescription => 'TovÃ¡bbÃ­tja a forrÃ¡s HDR-metaadatait, Ã©s az asztali kompozitorra bÃ­zza a tÃ³nuslekÃ©pezÃ©st.';
+	@override String get hdrToneMappingPlayer => 'LejÃ¡tszÃ³';
+	@override String get hdrToneMappingPlayerDescription => 'A lejÃ¡tszÃ³ban a kijelzÅ‘ maximÃ¡lis fÃ©nyerejÃ©hez igazÃ­tja a kÃ©pet, majd kÃ¶zli az eredmÃ©nyt a kompozitorral.';
+	@override String get hdrToneMappingFailed => 'Nem sikerÃ¼lt mÃ³dosÃ­tani a HDR-tÃ³nuslekÃ©pezÃ©st â€“ tovÃ¡bbra is az elÅ‘zÅ‘ mÃ³d aktÃ­v.';
 	@override String get audioOutput => 'Hangkimenet';
-	@override String get performanceOverlay => 'Teljesítményadatok';
+	@override String get performanceOverlay => 'TeljesÃ­tmÃ©nyadatok';
 	@override String get audioOutputDolbyAtmos => 'Dolby Atmos';
 	@override String get audioOutputDolbyAudio => 'Dolby Audio';
-	@override String get audioOutputSurround => 'Térhatású';
-	@override String get audioOutputSpatial => 'Térbeli hang';
-	@override String get audioOutputStereo => 'Sztereó';
-	@override String get audioNormalization => 'Hangerő normalizálása';
-	@override String get audioNormalizationDisablesPassthrough => 'PCM-mé dekódolja a hangot; a passthrough ki van kapcsolva, amíg ez be van kapcsolva';
+	@override String get audioOutputSurround => 'TÃ©rhatÃ¡sÃº';
+	@override String get audioOutputSpatial => 'TÃ©rbeli hang';
+	@override String get audioOutputStereo => 'SztereÃ³';
+	@override String get audioNormalization => 'HangerÅ‘ normalizÃ¡lÃ¡sa';
+	@override String get audioNormalizationDisablesPassthrough => 'PCM-mÃ© dekÃ³dolja a hangot; a passthrough ki van kapcsolva, amÃ­g ez be van kapcsolva';
 }
 
 // Path: performanceOverlay
@@ -2104,49 +2104,49 @@ class _Translations$performanceOverlay$hu extends Translations$performanceOverla
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get color => 'Szín';
-	@override String get performance => 'Teljesítmény';
+	@override String get color => 'SzÃ­n';
+	@override String get performance => 'TeljesÃ­tmÃ©ny';
 	@override String get buffer => 'Puffer';
-	@override String get app => 'Alkalmazás';
-	@override String get decoder => 'Dekóder';
-	@override String get rawDecoder => 'Nyers dekóder';
-	@override String get tunneling => 'Alagutazás';
+	@override String get app => 'AlkalmazÃ¡s';
+	@override String get decoder => 'DekÃ³der';
+	@override String get rawDecoder => 'Nyers dekÃ³der';
+	@override String get tunneling => 'AlagutazÃ¡s';
 	@override String get passthrough => 'Passthrough';
-	@override String get aspect => 'Méretarány';
-	@override String get rotation => 'Forgatás';
-	@override String get dvSource => 'DV-forrás';
-	@override String get dvPath => 'DV-útvonal';
-	@override String get dvRouteDecoder => 'Dolby Vision-dekóder';
-	@override String get dvRouteDecoderP81 => 'Dolby Vision-dekóder (P7→8.1)';
-	@override String get dvRouteBaseLayer => 'Alapréteg';
-	@override String get dvRouteBaseLayerHdr10 => 'HDR10-alapréteg';
-	@override String get dvRouteBaseLayerHlg => 'HLG-alapréteg';
-	@override String get dvRouteBaseLayerSdr => 'SDR-alapréteg';
-	@override String get dvRouteReshaped => 'RPU-átformálás (gpu-next)';
-	@override String get p7Conversion => 'P7-átalakítás';
-	@override String get sampleRate => 'Mintavételezési frekvencia';
-	@override String get pixelFormat => 'Képpontformátum';
-	@override String get hwFormat => 'Hardverformátum';
-	@override String get matrix => 'Mátrix';
-	@override String get primaries => 'Elsődleges színek';
-	@override String get transfer => 'Átvitel';
-	@override String get renderFps => 'Renderelési FPS';
-	@override String get displayFps => 'Kijelző-FPS';
+	@override String get aspect => 'MÃ©retarÃ¡ny';
+	@override String get rotation => 'ForgatÃ¡s';
+	@override String get dvSource => 'DV-forrÃ¡s';
+	@override String get dvPath => 'DV-Ãºtvonal';
+	@override String get dvRouteDecoder => 'Dolby Vision-dekÃ³der';
+	@override String get dvRouteDecoderP81 => 'Dolby Vision-dekÃ³der (P7â†’8.1)';
+	@override String get dvRouteBaseLayer => 'AlaprÃ©teg';
+	@override String get dvRouteBaseLayerHdr10 => 'HDR10-alaprÃ©teg';
+	@override String get dvRouteBaseLayerHlg => 'HLG-alaprÃ©teg';
+	@override String get dvRouteBaseLayerSdr => 'SDR-alaprÃ©teg';
+	@override String get dvRouteReshaped => 'RPU-Ã¡tformÃ¡lÃ¡s (gpu-next)';
+	@override String get p7Conversion => 'P7-Ã¡talakÃ­tÃ¡s';
+	@override String get sampleRate => 'MintavÃ©telezÃ©si frekvencia';
+	@override String get pixelFormat => 'KÃ©ppontformÃ¡tum';
+	@override String get hwFormat => 'HardverformÃ¡tum';
+	@override String get matrix => 'MÃ¡trix';
+	@override String get primaries => 'ElsÅ‘dleges szÃ­nek';
+	@override String get transfer => 'Ãtvitel';
+	@override String get renderFps => 'RenderelÃ©si FPS';
+	@override String get displayFps => 'KijelzÅ‘-FPS';
 	@override String get avSync => 'A/V-szinkron';
 	@override String get dropped => 'Eldobva';
 	@override String get dvRpus => 'DV RPU-k';
-	@override String get dvRpuAverage => 'DV RPU-átlag';
-	@override String get dvSampleAverage => 'DV-mintaátlag';
-	@override String get maxLuma => 'Maximális luma';
-	@override String get minLuma => 'Minimális luma';
+	@override String get dvRpuAverage => 'DV RPU-Ã¡tlag';
+	@override String get dvSampleAverage => 'DV-mintaÃ¡tlag';
+	@override String get maxLuma => 'MaximÃ¡lis luma';
+	@override String get minLuma => 'MinimÃ¡lis luma';
 	@override String get maxCll => 'MaxCLL';
 	@override String get maxFall => 'MaxFALL';
-	@override String get cacheUsed => 'Használt gyorsítótár';
-	@override String get cacheLimit => 'Gyorsítótár korlátja';
-	@override String get speed => 'Sebesség';
-	@override String get player => 'Lejátszó';
-	@override String get memory => 'Memória';
-	@override String get uiFps => 'Felület-FPS';
+	@override String get cacheUsed => 'HasznÃ¡lt gyorsÃ­tÃ³tÃ¡r';
+	@override String get cacheLimit => 'GyorsÃ­tÃ³tÃ¡r korlÃ¡tja';
+	@override String get speed => 'SebessÃ©g';
+	@override String get player => 'LejÃ¡tszÃ³';
+	@override String get memory => 'MemÃ³ria';
+	@override String get uiFps => 'FelÃ¼let-FPS';
 	@override String get fps => 'FPS';
 	@override String get decoderAndroidHw => 'Android HW';
 	@override String get decoderNvidiaHw => 'NVIDIA HW';
@@ -2155,7 +2155,7 @@ class _Translations$performanceOverlay$hu extends Translations$performanceOverla
 	@override String get decoderExynosHw => 'Exynos HW';
 	@override String get decoderSoftware => 'Szoftveres';
 	@override String get decoderHardware => 'Hardveres';
-	@override String get tunnelingActive => 'Aktív';
+	@override String get tunnelingActive => 'AktÃ­v';
 	@override String dvRpuFailed({required Object converted, required Object failures}) => '${converted} (${failures} sikertelen)';
 }
 
@@ -2166,22 +2166,22 @@ class _Translations$externalPlayer$hu extends Translations$externalPlayer$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Külső lejátszó';
-	@override String get useExternalPlayer => 'Külső lejátszó használata';
-	@override String get useExternalPlayerDescription => 'Videók megnyitása egy másik alkalmazásban';
-	@override String get selectPlayer => 'Lejátszó kiválasztása';
-	@override String get customPlayers => 'Egyéni lejátszók';
-	@override String get systemDefault => 'Rendszer alapértelmezése';
-	@override String get addCustomPlayer => 'Egyéni lejátszó hozzáadása';
-	@override String get playerName => 'Lejátszó neve';
-	@override String get playerNameHint => 'Saját lejátszó';
+	@override String get title => 'KÃ¼lsÅ‘ lejÃ¡tszÃ³';
+	@override String get useExternalPlayer => 'KÃ¼lsÅ‘ lejÃ¡tszÃ³ hasznÃ¡lata';
+	@override String get useExternalPlayerDescription => 'VideÃ³k megnyitÃ¡sa egy mÃ¡sik alkalmazÃ¡sban';
+	@override String get selectPlayer => 'LejÃ¡tszÃ³ kivÃ¡lasztÃ¡sa';
+	@override String get customPlayers => 'EgyÃ©ni lejÃ¡tszÃ³k';
+	@override String get systemDefault => 'Rendszer alapÃ©rtelmezÃ©se';
+	@override String get addCustomPlayer => 'EgyÃ©ni lejÃ¡tszÃ³ hozzÃ¡adÃ¡sa';
+	@override String get playerName => 'LejÃ¡tszÃ³ neve';
+	@override String get playerNameHint => 'SajÃ¡t lejÃ¡tszÃ³';
 	@override String get playerCommand => 'Parancs';
-	@override String get playerPackage => 'Csomagnév';
-	@override String get playerUrlScheme => 'URL-séma';
+	@override String get playerPackage => 'CsomagnÃ©v';
+	@override String get playerUrlScheme => 'URL-sÃ©ma';
 	@override String get off => 'Ki';
-	@override String get launchFailed => 'Nem sikerült megnyitni a külső lejátszót';
-	@override String appNotInstalled({required Object name}) => 'A(z) ${name} nincs telepítve';
-	@override String get playInExternalPlayer => 'Lejátszás külső lejátszóban';
+	@override String get launchFailed => 'Nem sikerÃ¼lt megnyitni a kÃ¼lsÅ‘ lejÃ¡tszÃ³t';
+	@override String appNotInstalled({required Object name}) => 'A(z) ${name} nincs telepÃ­tve';
+	@override String get playInExternalPlayer => 'LejÃ¡tszÃ¡s kÃ¼lsÅ‘ lejÃ¡tszÃ³ban';
 }
 
 // Path: metadataEdit
@@ -2191,81 +2191,81 @@ class _Translations$metadataEdit$hu extends Translations$metadataEdit$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get editMetadata => 'Szerkesztés...';
-	@override String get screenTitle => 'Metaadatok szerkesztése';
-	@override String get basicInfo => 'Alapinformációk';
-	@override String get artwork => 'Borítók és képek';
-	@override String get advancedSettings => 'Haladó beállítások';
-	@override String get title => 'Cím';
-	@override String get sortTitle => 'Rendezési cím';
-	@override String get originalTitle => 'Eredeti cím';
-	@override String get releaseDate => 'Bemutató dátuma';
-	@override String get contentRating => 'Korhatár-besorolás';
-	@override String get studio => 'Stúdió';
+	@override String get editMetadata => 'SzerkesztÃ©s...';
+	@override String get screenTitle => 'Metaadatok szerkesztÃ©se';
+	@override String get basicInfo => 'AlapinformÃ¡ciÃ³k';
+	@override String get artwork => 'BorÃ­tÃ³k Ã©s kÃ©pek';
+	@override String get advancedSettings => 'HaladÃ³ beÃ¡llÃ­tÃ¡sok';
+	@override String get title => 'CÃ­m';
+	@override String get sortTitle => 'RendezÃ©si cÃ­m';
+	@override String get originalTitle => 'Eredeti cÃ­m';
+	@override String get releaseDate => 'BemutatÃ³ dÃ¡tuma';
+	@override String get contentRating => 'KorhatÃ¡r-besorolÃ¡s';
+	@override String get studio => 'StÃºdiÃ³';
 	@override String get tagline => 'Jelmondat';
-	@override String get summary => 'Összefoglaló';
+	@override String get summary => 'Ã–sszefoglalÃ³';
 	@override String get poster => 'Poszter';
-	@override String get background => 'Háttér';
-	@override String get logo => 'Logó';
-	@override String get squareArt => 'Négyzetes kép';
-	@override String get selectPoster => 'Poszter kiválasztása';
-	@override String get selectBackground => 'Háttér kiválasztása';
-	@override String get selectLogo => 'Logó kiválasztása';
-	@override String get selectSquareArt => 'Négyzetes kép kiválasztása';
-	@override String get fromUrl => 'URL-ről';
-	@override String get uploadFile => 'Fájl feltöltése';
-	@override String get enterImageUrl => 'Add meg a kép URL-címét';
-	@override String get imageUrl => 'Kép URL-címe';
-	@override String get metadataUpdated => 'Metaadatok frissítve';
-	@override String get metadataUpdateFailed => 'Nem sikerült a metaadatok frissítése';
-	@override String get artworkUpdated => 'Képek frissítve';
-	@override String get artworkUpdateFailed => 'Nem sikerült a képek frissítése';
-	@override String get noArtworkAvailable => 'Nincsenek elérhető képek';
-	@override String artworkOption({required Object index}) => '${index}. képváltozat';
-	@override String selectedArtworkOption({required Object index}) => '${index}. képváltozat, kiválasztva';
-	@override String get notSet => 'Nincs beállítva';
-	@override String get libraryDefault => 'Könyvtári alapértelmezés';
-	@override String get accountDefault => 'Fiók alapértelmezése';
-	@override String get seriesDefault => 'Sorozat alapértelmezése';
-	@override String get episodeSorting => 'Epizódok rendezése';
-	@override String get oldestFirst => 'Legrégebbi elöl';
-	@override String get newestFirst => 'Legújabb elöl';
-	@override String get keep => 'Megtartás';
-	@override String get allEpisodes => 'Minden epizód';
-	@override String latestEpisodes({required Object count}) => 'Legutóbbi ${count} epizód';
-	@override String get latestEpisode => 'Legutóbbi epizód';
-	@override String episodesAddedPastDays({required Object count}) => 'Az elmúlt ${count} napban hozzáadott epizódok';
-	@override String get deleteAfterPlaying => 'Epizódok törlése lejátszás után';
+	@override String get background => 'HÃ¡ttÃ©r';
+	@override String get logo => 'LogÃ³';
+	@override String get squareArt => 'NÃ©gyzetes kÃ©p';
+	@override String get selectPoster => 'Poszter kivÃ¡lasztÃ¡sa';
+	@override String get selectBackground => 'HÃ¡ttÃ©r kivÃ¡lasztÃ¡sa';
+	@override String get selectLogo => 'LogÃ³ kivÃ¡lasztÃ¡sa';
+	@override String get selectSquareArt => 'NÃ©gyzetes kÃ©p kivÃ¡lasztÃ¡sa';
+	@override String get fromUrl => 'URL-rÅ‘l';
+	@override String get uploadFile => 'FÃ¡jl feltÃ¶ltÃ©se';
+	@override String get enterImageUrl => 'Add meg a kÃ©p URL-cÃ­mÃ©t';
+	@override String get imageUrl => 'KÃ©p URL-cÃ­me';
+	@override String get metadataUpdated => 'Metaadatok frissÃ­tve';
+	@override String get metadataUpdateFailed => 'Nem sikerÃ¼lt a metaadatok frissÃ­tÃ©se';
+	@override String get artworkUpdated => 'KÃ©pek frissÃ­tve';
+	@override String get artworkUpdateFailed => 'Nem sikerÃ¼lt a kÃ©pek frissÃ­tÃ©se';
+	@override String get noArtworkAvailable => 'Nincsenek elÃ©rhetÅ‘ kÃ©pek';
+	@override String artworkOption({required Object index}) => '${index}. kÃ©pvÃ¡ltozat';
+	@override String selectedArtworkOption({required Object index}) => '${index}. kÃ©pvÃ¡ltozat, kivÃ¡lasztva';
+	@override String get notSet => 'Nincs beÃ¡llÃ­tva';
+	@override String get libraryDefault => 'KÃ¶nyvtÃ¡ri alapÃ©rtelmezÃ©s';
+	@override String get accountDefault => 'FiÃ³k alapÃ©rtelmezÃ©se';
+	@override String get seriesDefault => 'Sorozat alapÃ©rtelmezÃ©se';
+	@override String get episodeSorting => 'EpizÃ³dok rendezÃ©se';
+	@override String get oldestFirst => 'LegrÃ©gebbi elÃ¶l';
+	@override String get newestFirst => 'LegÃºjabb elÃ¶l';
+	@override String get keep => 'MegtartÃ¡s';
+	@override String get allEpisodes => 'Minden epizÃ³d';
+	@override String latestEpisodes({required Object count}) => 'LegutÃ³bbi ${count} epizÃ³d';
+	@override String get latestEpisode => 'LegutÃ³bbi epizÃ³d';
+	@override String episodesAddedPastDays({required Object count}) => 'Az elmÃºlt ${count} napban hozzÃ¡adott epizÃ³dok';
+	@override String get deleteAfterPlaying => 'EpizÃ³dok tÃ¶rlÃ©se lejÃ¡tszÃ¡s utÃ¡n';
 	@override String get never => 'Soha';
-	@override String get afterADay => 'Egy nap után';
-	@override String get afterAWeek => 'Egy hét után';
-	@override String get afterAMonth => 'Egy hónap után';
-	@override String get onNextRefresh => 'A következő frissítéskor';
-	@override String get seasons => 'Évadok';
-	@override String get show => 'Megjelenítés';
-	@override String get hide => 'Elrejtés';
-	@override String get episodeOrdering => 'Epizódok sorrendje';
-	@override String get tmdbAiring => 'The Movie Database (sugárzási sorrend)';
-	@override String get tvdbAiring => 'TheTVDB (sugárzási sorrend)';
-	@override String get tvdbAbsolute => 'TheTVDB (abszolút sorrend)';
+	@override String get afterADay => 'Egy nap utÃ¡n';
+	@override String get afterAWeek => 'Egy hÃ©t utÃ¡n';
+	@override String get afterAMonth => 'Egy hÃ³nap utÃ¡n';
+	@override String get onNextRefresh => 'A kÃ¶vetkezÅ‘ frissÃ­tÃ©skor';
+	@override String get seasons => 'Ã‰vadok';
+	@override String get show => 'MegjelenÃ­tÃ©s';
+	@override String get hide => 'ElrejtÃ©s';
+	@override String get episodeOrdering => 'EpizÃ³dok sorrendje';
+	@override String get tmdbAiring => 'The Movie Database (sugÃ¡rzÃ¡si sorrend)';
+	@override String get tvdbAiring => 'TheTVDB (sugÃ¡rzÃ¡si sorrend)';
+	@override String get tvdbAbsolute => 'TheTVDB (abszolÃºt sorrend)';
 	@override String get metadataLanguage => 'Metaadatok nyelve';
-	@override String get useOriginalTitle => 'Eredeti cím használata';
-	@override String get preferredAudioLanguage => 'Elsődleges hangnyelv';
-	@override String get preferredSubtitleLanguage => 'Elsődleges feliratnyelv';
-	@override String get subtitleMode => 'Automatikus feliratválasztási mód';
-	@override String get manuallySelected => 'Kézzel kiválasztva';
-	@override String get shownWithForeignAudio => 'Idegen nyelvű hang esetén megjelenítve';
-	@override String get alwaysEnabled => 'Mindig engedélyezve';
-	@override String get tags => 'Címkék';
-	@override String get addTag => 'Címke hozzáadása';
-	@override String get genre => 'Műfaj';
-	@override String get director => 'Rendező';
-	@override String get writer => 'Író';
+	@override String get useOriginalTitle => 'Eredeti cÃ­m hasznÃ¡lata';
+	@override String get preferredAudioLanguage => 'ElsÅ‘dleges hangnyelv';
+	@override String get preferredSubtitleLanguage => 'ElsÅ‘dleges feliratnyelv';
+	@override String get subtitleMode => 'Automatikus feliratvÃ¡lasztÃ¡si mÃ³d';
+	@override String get manuallySelected => 'KÃ©zzel kivÃ¡lasztva';
+	@override String get shownWithForeignAudio => 'Idegen nyelvÅ± hang esetÃ©n megjelenÃ­tve';
+	@override String get alwaysEnabled => 'Mindig engedÃ©lyezve';
+	@override String get tags => 'CÃ­mkÃ©k';
+	@override String get addTag => 'CÃ­mke hozzÃ¡adÃ¡sa';
+	@override String get genre => 'MÅ±faj';
+	@override String get director => 'RendezÅ‘';
+	@override String get writer => 'ÃrÃ³';
 	@override String get producer => 'Producer';
-	@override String get country => 'Ország';
-	@override String get collection => 'Gyűjtemény';
-	@override String get label => 'Kiadó';
-	@override String get quickTag => 'Gyors címke...';
+	@override String get country => 'OrszÃ¡g';
+	@override String get collection => 'GyÅ±jtemÃ©ny';
+	@override String get label => 'KiadÃ³';
+	@override String get quickTag => 'Gyors cÃ­mke...';
 }
 
 // Path: matchScreen
@@ -2275,18 +2275,18 @@ class _Translations$matchScreen$hu extends Translations$matchScreen$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get match => 'Párosítás...';
-	@override String get fixMatch => 'Párosítás javítása...';
-	@override String get unmatch => 'Párosítás megszüntetése';
-	@override String get unmatchConfirm => 'Törlöd ezt a párosítást? A Plex párosítatlanként kezeli az újrapárosításig.';
-	@override String get unmatchSuccess => 'Párosítás megszüntetve';
-	@override String get unmatchFailed => 'Nem sikerült a párosítás megszüntetése';
-	@override String get matchApplied => 'Párosítás alkalmazva';
-	@override String get matchFailed => 'Nem sikerült a párosítás alkalmazása';
-	@override String get titleHint => 'Cím';
-	@override String get yearHint => 'Év';
-	@override String get search => 'Keresés';
-	@override String get noMatchesFound => 'Nincsenek egyezések';
+	@override String get match => 'PÃ¡rosÃ­tÃ¡s...';
+	@override String get fixMatch => 'PÃ¡rosÃ­tÃ¡s javÃ­tÃ¡sa...';
+	@override String get unmatch => 'PÃ¡rosÃ­tÃ¡s megszÃ¼ntetÃ©se';
+	@override String get unmatchConfirm => 'TÃ¶rlÃ¶d ezt a pÃ¡rosÃ­tÃ¡st? A Plex pÃ¡rosÃ­tatlankÃ©nt kezeli az ÃºjrapÃ¡rosÃ­tÃ¡sig.';
+	@override String get unmatchSuccess => 'PÃ¡rosÃ­tÃ¡s megszÃ¼ntetve';
+	@override String get unmatchFailed => 'Nem sikerÃ¼lt a pÃ¡rosÃ­tÃ¡s megszÃ¼ntetÃ©se';
+	@override String get matchApplied => 'PÃ¡rosÃ­tÃ¡s alkalmazva';
+	@override String get matchFailed => 'Nem sikerÃ¼lt a pÃ¡rosÃ­tÃ¡s alkalmazÃ¡sa';
+	@override String get titleHint => 'CÃ­m';
+	@override String get yearHint => 'Ã‰v';
+	@override String get search => 'KeresÃ©s';
+	@override String get noMatchesFound => 'Nincsenek egyezÃ©sek';
 }
 
 // Path: serverTasks
@@ -2297,8 +2297,8 @@ class _Translations$serverTasks$hu extends Translations$serverTasks$en {
 
 	// Translations
 	@override String get title => 'Szerverfeladatok';
-	@override String get failedToLoad => 'Nem sikerült a feladatok betöltése';
-	@override String get noTasks => 'Nincsenek futó feladatok';
+	@override String get failedToLoad => 'Nem sikerÃ¼lt a feladatok betÃ¶ltÃ©se';
+	@override String get noTasks => 'Nincsenek futÃ³ feladatok';
 }
 
 // Path: trakt
@@ -2310,13 +2310,13 @@ class _Translations$trakt$hu extends Translations$trakt$en {
 	// Translations
 	@override String get title => 'Trakt';
 	@override String get connected => 'Csatlakoztatva';
-	@override String connectedAs({required Object username}) => '@${username} néven csatlakoztatva';
-	@override String get disconnectConfirm => 'Leválasztod a Trakt-fiókot?';
-	@override String get disconnectConfirmBody => 'A Plezy nem küld több eseményt a Traktnak. Bármikor újracsatlakozhatsz.';
-	@override String get scrobble => 'Valós idejű scrobbling';
-	@override String get scrobbleDescription => 'Lejátszási, szüneteltetési és leállítási események küldése a Traktnak lejátszás közben.';
-	@override String get watchedSync => 'Megtekintési állapot szinkronizálása';
-	@override String get watchedSyncDescription => 'Ha egy elemet megtekintettként jelölsz meg a Plezyben, a Trakt is megtekintettként jelöli.';
+	@override String connectedAs({required Object username}) => '@${username} nÃ©ven csatlakoztatva';
+	@override String get disconnectConfirm => 'LevÃ¡lasztod a Trakt-fiÃ³kot?';
+	@override String get disconnectConfirmBody => 'A Frenzy nem kÃ¼ld tÃ¶bb esemÃ©nyt a Traktnak. BÃ¡rmikor Ãºjracsatlakozhatsz.';
+	@override String get scrobble => 'ValÃ³s idejÅ± scrobbling';
+	@override String get scrobbleDescription => 'LejÃ¡tszÃ¡si, szÃ¼neteltetÃ©si Ã©s leÃ¡llÃ­tÃ¡si esemÃ©nyek kÃ¼ldÃ©se a Traktnak lejÃ¡tszÃ¡s kÃ¶zben.';
+	@override String get watchedSync => 'MegtekintÃ©si Ã¡llapot szinkronizÃ¡lÃ¡sa';
+	@override String get watchedSyncDescription => 'Ha egy elemet megtekintettkÃ©nt jelÃ¶lsz meg a Plezyben, a Trakt is megtekintettkÃ©nt jelÃ¶li.';
 }
 
 // Path: seerr
@@ -2327,55 +2327,55 @@ class _Translations$seerr$hu extends Translations$seerr$en {
 
 	// Translations
 	@override String get title => 'Seerr';
-	@override String get connectTitle => 'Seerr csatlakoztatása';
-	@override String get serverUrl => 'Szerver URL-címe';
-	@override String get serverUrlHelper => 'A Seerr példányod címe';
-	@override String get checkServer => 'Folytatás';
-	@override String get signInWithJellyfin => 'Bejelentkezés Jellyfinnel';
-	@override String get signInWithEmby => 'Bejelentkezés Emby-vel';
-	@override String get signInWithLocal => 'Helyi fiók használata';
+	@override String get connectTitle => 'Seerr csatlakoztatÃ¡sa';
+	@override String get serverUrl => 'Szerver URL-cÃ­me';
+	@override String get serverUrlHelper => 'A Seerr pÃ©ldÃ¡nyod cÃ­me';
+	@override String get checkServer => 'FolytatÃ¡s';
+	@override String get signInWithJellyfin => 'BejelentkezÃ©s Jellyfinnel';
+	@override String get signInWithEmby => 'BejelentkezÃ©s Emby-vel';
+	@override String get signInWithLocal => 'Helyi fiÃ³k hasznÃ¡lata';
 	@override String get email => 'E-mail';
-	@override String get noSignInMethods => 'Ez a Seerr példány nem kínál olyan bejelentkezési módot, amit a Plezy támogat.';
-	@override String get instance => 'Példány';
-	@override String get disconnectConfirm => 'Leválasztod a Seerr-kapcsolatot?';
-	@override String get disconnectConfirmBody => 'A Plezy elfelejti ezt a Seerr példányt. Bármikor újracsatlakozhatsz.';
-	@override String get request => 'Igénylés';
-	@override String get request4k => 'Igénylés 4K-ban';
-	@override String get seasons => 'Évadok';
-	@override String get allSeasons => 'Minden évad';
-	@override String get advancedOptions => 'Haladó';
-	@override String get destinationServer => 'Célszerver';
-	@override String get qualityProfile => 'Minőségi profil';
-	@override String get rootFolder => 'Gyökérmappa';
+	@override String get noSignInMethods => 'Ez a Seerr pÃ©ldÃ¡ny nem kÃ­nÃ¡l olyan bejelentkezÃ©si mÃ³dot, amit a Frenzy tÃ¡mogat.';
+	@override String get instance => 'PÃ©ldÃ¡ny';
+	@override String get disconnectConfirm => 'LevÃ¡lasztod a Seerr-kapcsolatot?';
+	@override String get disconnectConfirmBody => 'A Frenzy elfelejti ezt a Seerr pÃ©ldÃ¡nyt. BÃ¡rmikor Ãºjracsatlakozhatsz.';
+	@override String get request => 'IgÃ©nylÃ©s';
+	@override String get request4k => 'IgÃ©nylÃ©s 4K-ban';
+	@override String get seasons => 'Ã‰vadok';
+	@override String get allSeasons => 'Minden Ã©vad';
+	@override String get advancedOptions => 'HaladÃ³';
+	@override String get destinationServer => 'CÃ©lszerver';
+	@override String get qualityProfile => 'MinÅ‘sÃ©gi profil';
+	@override String get rootFolder => 'GyÃ¶kÃ©rmappa';
 	@override String get languageProfile => 'Nyelvi profil';
-	@override String get tags => 'Címkék';
-	@override String get noTags => 'Nincsenek címkék';
-	@override String defaultOption({required Object name}) => '${name} (alapértelmezett)';
+	@override String get tags => 'CÃ­mkÃ©k';
+	@override String get noTags => 'Nincsenek cÃ­mkÃ©k';
+	@override String defaultOption({required Object name}) => '${name} (alapÃ©rtelmezett)';
 	@override String get animeNote => 'Ez a sorozat anime.';
-	@override String get requestSubmitted => 'Igénylés elküldve';
-	@override String requestFailed({required Object error}) => 'Az igénylés nem sikerült: ${error}';
-	@override String get requestsLoadFailed => 'Nem sikerült betölteni az igénylési opciókat';
-	@override String get nothingToRequest => 'Minden elem már elérhető vagy igényelve van.';
-	@override String get statusAvailable => 'Elérhető';
-	@override String get statusPartiallyAvailable => 'Részben elérhető';
-	@override String get statusRequested => 'Igényelve';
-	@override String get statusProcessing => 'Feldolgozás alatt';
-	@override String get statusBlocklisted => 'Tiltólistán';
-	@override String couldNotReach({required Object url, required Object error}) => 'Nem sikerült elérni ezt: ${url}: ${error}';
-	@override String noInstanceAtUrl({required Object url, required Object status}) => 'Nem található Seerr-példány ezen a címen: ${url} (HTTP ${status})';
-	@override String get behindAuthProxy => 'A Seerr helyett egy hitelesítő fordított proxy (SSO vagy HTTP-hitelesítés) válaszolt. A Plezy nem tud rajta bejelentkezni: engedd, hogy a Seerr /api/v1 útvonala megkerülje a proxyt ennél az alkalmazásnál, vagy használj olyan címet, amely közvetlenül eléri a Seerr-t.';
-	@override String get invalidUrl => 'Adj meg egy szervercímet, például: https://seerr.example.com';
-	@override String get quickConnectUnsupported => 'Ez a Seerr-példány nem támogatja a Quick Connectet. Seerr 3.4 vagy újabb verzió szükséges.';
-	@override String get notInitialized => 'Ennek a Seerr-példánynak a kezdeti beállítása még nem fejeződött be';
-	@override String get noPlexTokenForReauth => 'Nem áll rendelkezésre Plex-token az újbóli bejelentkezéshez';
-	@override String get noStoredCredentials => 'Nem állnak rendelkezésre mentett hitelesítő adatok az újbóli bejelentkezéshez';
-	@override String get signInRejected => 'A bejelentkezést elutasították';
-	@override String get noSessionCookie => 'A Seerr nem adott ki munkamenet-sütit';
-	@override String get freshCookieRejected => 'A Seerr elutasította az új munkamenet-sütit';
-	@override String get noUserInformation => 'A Seerr nem adott vissza felhasználói adatokat';
-	@override String get sessionRejectedAfterReauth => 'A munkamenetet az újbóli bejelentkezés után elutasították';
-	@override String get permissionDenied => 'A Seerr elutasította ezt a műveletet: a fiókod már nem rendelkezik a szükséges jogosultsággal';
-	@override String get permissionRevoked => 'Már nincs jogosultságod ennek az igényléséhez';
+	@override String get requestSubmitted => 'IgÃ©nylÃ©s elkÃ¼ldve';
+	@override String requestFailed({required Object error}) => 'Az igÃ©nylÃ©s nem sikerÃ¼lt: ${error}';
+	@override String get requestsLoadFailed => 'Nem sikerÃ¼lt betÃ¶lteni az igÃ©nylÃ©si opciÃ³kat';
+	@override String get nothingToRequest => 'Minden elem mÃ¡r elÃ©rhetÅ‘ vagy igÃ©nyelve van.';
+	@override String get statusAvailable => 'ElÃ©rhetÅ‘';
+	@override String get statusPartiallyAvailable => 'RÃ©szben elÃ©rhetÅ‘';
+	@override String get statusRequested => 'IgÃ©nyelve';
+	@override String get statusProcessing => 'FeldolgozÃ¡s alatt';
+	@override String get statusBlocklisted => 'TiltÃ³listÃ¡n';
+	@override String couldNotReach({required Object url, required Object error}) => 'Nem sikerÃ¼lt elÃ©rni ezt: ${url}: ${error}';
+	@override String noInstanceAtUrl({required Object url, required Object status}) => 'Nem talÃ¡lhatÃ³ Seerr-pÃ©ldÃ¡ny ezen a cÃ­men: ${url} (HTTP ${status})';
+	@override String get behindAuthProxy => 'A Seerr helyett egy hitelesÃ­tÅ‘ fordÃ­tott proxy (SSO vagy HTTP-hitelesÃ­tÃ©s) vÃ¡laszolt. A Frenzy nem tud rajta bejelentkezni: engedd, hogy a Seerr /api/v1 Ãºtvonala megkerÃ¼lje a proxyt ennÃ©l az alkalmazÃ¡snÃ¡l, vagy hasznÃ¡lj olyan cÃ­met, amely kÃ¶zvetlenÃ¼l elÃ©ri a Seerr-t.';
+	@override String get invalidUrl => 'Adj meg egy szervercÃ­met, pÃ©ldÃ¡ul: https://seerr.example.com';
+	@override String get quickConnectUnsupported => 'Ez a Seerr-pÃ©ldÃ¡ny nem tÃ¡mogatja a Quick Connectet. Seerr 3.4 vagy Ãºjabb verziÃ³ szÃ¼ksÃ©ges.';
+	@override String get notInitialized => 'Ennek a Seerr-pÃ©ldÃ¡nynak a kezdeti beÃ¡llÃ­tÃ¡sa mÃ©g nem fejezÅ‘dÃ¶tt be';
+	@override String get noPlexTokenForReauth => 'Nem Ã¡ll rendelkezÃ©sre Plex-token az ÃºjbÃ³li bejelentkezÃ©shez';
+	@override String get noStoredCredentials => 'Nem Ã¡llnak rendelkezÃ©sre mentett hitelesÃ­tÅ‘ adatok az ÃºjbÃ³li bejelentkezÃ©shez';
+	@override String get signInRejected => 'A bejelentkezÃ©st elutasÃ­tottÃ¡k';
+	@override String get noSessionCookie => 'A Seerr nem adott ki munkamenet-sÃ¼tit';
+	@override String get freshCookieRejected => 'A Seerr elutasÃ­totta az Ãºj munkamenet-sÃ¼tit';
+	@override String get noUserInformation => 'A Seerr nem adott vissza felhasznÃ¡lÃ³i adatokat';
+	@override String get sessionRejectedAfterReauth => 'A munkamenetet az ÃºjbÃ³li bejelentkezÃ©s utÃ¡n elutasÃ­tottÃ¡k';
+	@override String get permissionDenied => 'A Seerr elutasÃ­totta ezt a mÅ±veletet: a fiÃ³kod mÃ¡r nem rendelkezik a szÃ¼ksÃ©ges jogosultsÃ¡ggal';
+	@override String get permissionRevoked => 'MÃ¡r nincs jogosultsÃ¡god ennek az igÃ©nylÃ©sÃ©hez';
 }
 
 // Path: services
@@ -2385,16 +2385,16 @@ class _Translations$services$hu extends Translations$services$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Szolgáltatások';
-	@override String get hubSubtitle => 'Megtekintési haladás szinkronizálása és új tartalmak igénylése.';
-	@override String get integrations => 'Integrációk';
+	@override String get title => 'SzolgÃ¡ltatÃ¡sok';
+	@override String get hubSubtitle => 'MegtekintÃ©si haladÃ¡s szinkronizÃ¡lÃ¡sa Ã©s Ãºj tartalmak igÃ©nylÃ©se.';
+	@override String get integrations => 'IntegrÃ¡ciÃ³k';
 	@override String get notConnected => 'Nincs csatlakoztatva';
-	@override String connectedAs({required Object username}) => '@${username} néven csatlakoztatva';
-	@override String get scrobble => 'Haladás automatikus követése';
-	@override String get scrobbleDescription => 'Lista frissítése, amikor befejezel egy epizódot vagy filmet.';
-	@override String disconnectConfirm({required Object service}) => 'Leválasztod a(z) ${service} szolgáltatást?';
-	@override String disconnectConfirmBody({required Object service}) => 'A Plezy nem frissíti többé a(z) ${service} adatait. Bármikor újracsatlakozhatsz.';
-	@override String connectFailed({required Object service}) => 'Nem sikerült csatlakozni a következőhöz: ${service}. Próbáld újra.';
+	@override String connectedAs({required Object username}) => '@${username} nÃ©ven csatlakoztatva';
+	@override String get scrobble => 'HaladÃ¡s automatikus kÃ¶vetÃ©se';
+	@override String get scrobbleDescription => 'Lista frissÃ­tÃ©se, amikor befejezel egy epizÃ³dot vagy filmet.';
+	@override String disconnectConfirm({required Object service}) => 'LevÃ¡lasztod a(z) ${service} szolgÃ¡ltatÃ¡st?';
+	@override String disconnectConfirmBody({required Object service}) => 'A Frenzy nem frissÃ­ti tÃ¶bbÃ© a(z) ${service} adatait. BÃ¡rmikor Ãºjracsatlakozhatsz.';
+	@override String connectFailed({required Object service}) => 'Nem sikerÃ¼lt csatlakozni a kÃ¶vetkezÅ‘hÃ¶z: ${service}. PrÃ³bÃ¡ld Ãºjra.';
 	@override late final _Translations$services$names$hu names = _Translations$services$names$hu._(_root);
 	@override late final _Translations$services$simklReconnect$hu simklReconnect = _Translations$services$simklReconnect$hu._(_root);
 	@override late final _Translations$services$deviceCode$hu deviceCode = _Translations$services$deviceCode$hu._(_root);
@@ -2410,53 +2410,53 @@ class _Translations$addServer$hu extends Translations$addServer$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String addMediaBrowserTitle({required Object product}) => '${product} szerver hozzáadása';
-	@override String get serverUrls => 'Szerver URL-címei';
-	@override String get serverUrlsHelper => 'Több URL is megadható, vesszővel elválasztva.';
-	@override String get findServer => 'Szerver keresése';
-	@override String searchingLocalMediaBrowserServers({required Object product}) => 'Helyi ${product} szerverek keresése...';
+	@override String addMediaBrowserTitle({required Object product}) => '${product} szerver hozzÃ¡adÃ¡sa';
+	@override String get serverUrls => 'Szerver URL-cÃ­mei';
+	@override String get serverUrlsHelper => 'TÃ¶bb URL is megadhatÃ³, vesszÅ‘vel elvÃ¡lasztva.';
+	@override String get findServer => 'Szerver keresÃ©se';
+	@override String searchingLocalMediaBrowserServers({required Object product}) => 'Helyi ${product} szerverek keresÃ©se...';
 	@override String localMediaBrowserServers({required Object product}) => 'Helyi ${product} szerverek';
-	@override String get username => 'Felhasználónév';
-	@override String get password => 'Jelszó';
-	@override String get signIn => 'Bejelentkezés';
-	@override String get change => 'Módosítás';
-	@override String get required => 'Kötelező';
-	@override String couldNotReachServer({required Object error}) => 'Nem sikerült elérni a szervert: ${error}';
-	@override String signInFailed({required Object error}) => 'A bejelentkezés nem sikerült: ${error}';
-	@override String quickConnectFailed({required Object error}) => 'A Quick Connect használata nem sikerült: ${error}';
-	@override String get addPlexTitle => 'Bejelentkezés Plexszel';
-	@override String get pinExpired => 'A PIN-kód a bejelentkezés előtt lejárt. Próbáld újra.';
-	@override String failedToRegisterAccount({required Object error}) => 'Nem sikerült a fiók regisztrálása: ${error}';
-	@override String enterMediaBrowserUrlError({required Object product}) => 'Adja meg a(z) ${product} szerver URL-jét';
-	@override String get addConnectionTitle => 'Kapcsolat hozzáadása';
-	@override String addConnectionTitleScoped({required Object name}) => 'Hozzáadás a következőhöz: ${name}';
-	@override String get signInWithPlexCard => 'Bejelentkezés Plexszel';
-	@override String get signInWithPlexCardSubtitle => 'Eszköz engedélyezése. A megosztott szerverek hozzáadásra kerülnek.';
-	@override String get signInWithPlexCardSubtitleScoped => 'Plex-fiók engedélyezése. A Plex Home-felhasználókból profilok lesznek.';
-	@override String connectToMediaBrowserCard({required Object product}) => 'Csatlakozás a(z) ${product} szolgáltatáshoz';
-	@override String get connectToMediaBrowserCardSubtitle => 'Adja meg a szerver URL-jét, felhasználónevét és jelszavát.';
-	@override String connectToMediaBrowserCardSubtitleScoped({required Object product, required Object name}) => 'Jelentkezzen be a(z) ${product} szerverére. A(z) ${name} szolgáltatáshoz kötődik.';
-	@override String get borrowFromAnotherProfile => 'Kapcsolat használata másik profilból';
-	@override String get borrowFromAnotherProfileSubtitle => 'Egy másik profil kapcsolatának használata. A PIN-kóddal védett profilokhoz PIN-kód szükséges.';
-	@override String get invalidCredentials => 'Érvénytelen felhasználónév vagy jelszó';
-	@override String get authResponseNotJson => 'A hitelesítési válasz nem érvényes JSON';
-	@override String get authResponseIncomplete => 'A szerver bejelentkezési válasza hiányos volt';
-	@override String get quickConnectRejected => 'A szerver elutasította a Quick Connect-kérést';
-	@override String get quickConnectNotJson => 'A Quick Connect válasza nem érvényes JSON';
-	@override String get quickConnectMissingFields => 'A Quick Connect válaszából hiányzik a kód vagy a titkos kulcs';
-	@override String get quickConnectPollRejected => 'A szerver elutasította a Quick Connect lekérdezését';
-	@override String get serverTimedOut => 'A szerver nem válaszolt időben';
-	@override String get responseNotJson => 'A szerver válasza nem érvényes JSON';
-	@override String responseMissingIdentity({required Object product}) => 'A válaszból hiányzik az azonosító vagy a szerver neve – ez valóban ${product}-szerver?';
-	@override String probeFailed({required Object error}) => 'Nem sikerült elérni a szervert: ${error}';
-	@override String enterAtLeastOneUrl({required Object product}) => 'Adj meg legalább egy ${product}-szerverhez tartozó URL-t';
-	@override String noReachableServer({required Object product}) => 'Nem található elérhető ${product}-szerver';
-	@override String urlsPointToDifferentServers({required Object product}) => 'Ezek az URL-ek különböző ${product}-szerverekre mutatnak';
+	@override String get username => 'FelhasznÃ¡lÃ³nÃ©v';
+	@override String get password => 'JelszÃ³';
+	@override String get signIn => 'BejelentkezÃ©s';
+	@override String get change => 'MÃ³dosÃ­tÃ¡s';
+	@override String get required => 'KÃ¶telezÅ‘';
+	@override String couldNotReachServer({required Object error}) => 'Nem sikerÃ¼lt elÃ©rni a szervert: ${error}';
+	@override String signInFailed({required Object error}) => 'A bejelentkezÃ©s nem sikerÃ¼lt: ${error}';
+	@override String quickConnectFailed({required Object error}) => 'A Quick Connect hasznÃ¡lata nem sikerÃ¼lt: ${error}';
+	@override String get addPlexTitle => 'BejelentkezÃ©s Plexszel';
+	@override String get pinExpired => 'A PIN-kÃ³d a bejelentkezÃ©s elÅ‘tt lejÃ¡rt. PrÃ³bÃ¡ld Ãºjra.';
+	@override String failedToRegisterAccount({required Object error}) => 'Nem sikerÃ¼lt a fiÃ³k regisztrÃ¡lÃ¡sa: ${error}';
+	@override String enterMediaBrowserUrlError({required Object product}) => 'Adja meg a(z) ${product} szerver URL-jÃ©t';
+	@override String get addConnectionTitle => 'Kapcsolat hozzÃ¡adÃ¡sa';
+	@override String addConnectionTitleScoped({required Object name}) => 'HozzÃ¡adÃ¡s a kÃ¶vetkezÅ‘hÃ¶z: ${name}';
+	@override String get signInWithPlexCard => 'BejelentkezÃ©s Plexszel';
+	@override String get signInWithPlexCardSubtitle => 'EszkÃ¶z engedÃ©lyezÃ©se. A megosztott szerverek hozzÃ¡adÃ¡sra kerÃ¼lnek.';
+	@override String get signInWithPlexCardSubtitleScoped => 'Plex-fiÃ³k engedÃ©lyezÃ©se. A Plex Home-felhasznÃ¡lÃ³kbÃ³l profilok lesznek.';
+	@override String connectToMediaBrowserCard({required Object product}) => 'CsatlakozÃ¡s a(z) ${product} szolgÃ¡ltatÃ¡shoz';
+	@override String get connectToMediaBrowserCardSubtitle => 'Adja meg a szerver URL-jÃ©t, felhasznÃ¡lÃ³nevÃ©t Ã©s jelszavÃ¡t.';
+	@override String connectToMediaBrowserCardSubtitleScoped({required Object product, required Object name}) => 'Jelentkezzen be a(z) ${product} szerverÃ©re. A(z) ${name} szolgÃ¡ltatÃ¡shoz kÃ¶tÅ‘dik.';
+	@override String get borrowFromAnotherProfile => 'Kapcsolat hasznÃ¡lata mÃ¡sik profilbÃ³l';
+	@override String get borrowFromAnotherProfileSubtitle => 'Egy mÃ¡sik profil kapcsolatÃ¡nak hasznÃ¡lata. A PIN-kÃ³ddal vÃ©dett profilokhoz PIN-kÃ³d szÃ¼ksÃ©ges.';
+	@override String get invalidCredentials => 'Ã‰rvÃ©nytelen felhasznÃ¡lÃ³nÃ©v vagy jelszÃ³';
+	@override String get authResponseNotJson => 'A hitelesÃ­tÃ©si vÃ¡lasz nem Ã©rvÃ©nyes JSON';
+	@override String get authResponseIncomplete => 'A szerver bejelentkezÃ©si vÃ¡lasza hiÃ¡nyos volt';
+	@override String get quickConnectRejected => 'A szerver elutasÃ­totta a Quick Connect-kÃ©rÃ©st';
+	@override String get quickConnectNotJson => 'A Quick Connect vÃ¡lasza nem Ã©rvÃ©nyes JSON';
+	@override String get quickConnectMissingFields => 'A Quick Connect vÃ¡laszÃ¡bÃ³l hiÃ¡nyzik a kÃ³d vagy a titkos kulcs';
+	@override String get quickConnectPollRejected => 'A szerver elutasÃ­totta a Quick Connect lekÃ©rdezÃ©sÃ©t';
+	@override String get serverTimedOut => 'A szerver nem vÃ¡laszolt idÅ‘ben';
+	@override String get responseNotJson => 'A szerver vÃ¡lasza nem Ã©rvÃ©nyes JSON';
+	@override String responseMissingIdentity({required Object product}) => 'A vÃ¡laszbÃ³l hiÃ¡nyzik az azonosÃ­tÃ³ vagy a szerver neve â€“ ez valÃ³ban ${product}-szerver?';
+	@override String probeFailed({required Object error}) => 'Nem sikerÃ¼lt elÃ©rni a szervert: ${error}';
+	@override String enterAtLeastOneUrl({required Object product}) => 'Adj meg legalÃ¡bb egy ${product}-szerverhez tartozÃ³ URL-t';
+	@override String noReachableServer({required Object product}) => 'Nem talÃ¡lhatÃ³ elÃ©rhetÅ‘ ${product}-szerver';
+	@override String urlsPointToDifferentServers({required Object product}) => 'Ezek az URL-ek kÃ¼lÃ¶nbÃ¶zÅ‘ ${product}-szerverekre mutatnak';
 	@override String urlDoesNotMatchServer({required Object product}) => 'Ez az URL nem egyezik a(z) ${product}-szerverrel';
-	@override String get redirectUnsupported => 'A szerver nem támogatott URL-re irányított át';
-	@override String redirectDifferentHost({required Object product}) => 'A szerver egy másik gazdagépre irányított át. Add meg közvetlenül a végleges ${product} URL-t.';
-	@override String get redirectInsecure => 'A szerver HTTPS-ről nem biztonságos URL-re irányított át';
-	@override String redirectUnsupportedEnterFinal({required Object product}) => 'A szerver nem támogatott URL-re irányított át. Add meg közvetlenül a végleges ${product} URL-t.';
+	@override String get redirectUnsupported => 'A szerver nem tÃ¡mogatott URL-re irÃ¡nyÃ­tott Ã¡t';
+	@override String redirectDifferentHost({required Object product}) => 'A szerver egy mÃ¡sik gazdagÃ©pre irÃ¡nyÃ­tott Ã¡t. Add meg kÃ¶zvetlenÃ¼l a vÃ©gleges ${product} URL-t.';
+	@override String get redirectInsecure => 'A szerver HTTPS-rÅ‘l nem biztonsÃ¡gos URL-re irÃ¡nyÃ­tott Ã¡t';
+	@override String redirectUnsupportedEnterFinal({required Object product}) => 'A szerver nem tÃ¡mogatott URL-re irÃ¡nyÃ­tott Ã¡t. Add meg kÃ¶zvetlenÃ¼l a vÃ©gleges ${product} URL-t.';
 }
 
 // Path: appIcon.names
@@ -2466,18 +2466,18 @@ class _Translations$appIcon$names$hu extends Translations$appIcon$names$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get midnight => 'Éjfél';
-	@override String get ember => 'Parázs';
-	@override String get paper => 'Papír';
+	@override String get midnight => 'Ã‰jfÃ©l';
+	@override String get ember => 'ParÃ¡zs';
+	@override String get paper => 'PapÃ­r';
 	@override String get oled => 'OLED';
 	@override String get line => 'Vonal';
-	@override String get ocean => 'Óceán';
+	@override String get ocean => 'Ã“ceÃ¡n';
 	@override String get ultraviolet => 'Ultraibolya';
 	@override String get matcha => 'Matcha';
 	@override String get sunset => 'Naplemente';
 	@override String get gold => 'Arany';
-	@override String get titanium => 'Titán';
-	@override String get glass => 'Üveg';
+	@override String get titanium => 'TitÃ¡n';
+	@override String get glass => 'Ãœveg';
 	@override String get crt => 'CRT';
 	@override String get vhs => 'VHS';
 	@override String get synthwave => 'Synthwave';
@@ -2486,7 +2486,7 @@ class _Translations$appIcon$names$hu extends Translations$appIcon$names$en {
 	@override String get sticker => 'Matrica';
 	@override String get ticket => 'Jegy';
 	@override String get pop => 'Pop';
-	@override String get strata => 'Rétegek';
+	@override String get strata => 'RÃ©tegek';
 	@override String get facet => 'Fazetta';
 	@override String get tilde => 'Tilde';
 }
@@ -2499,7 +2499,7 @@ class _Translations$common$ratingSource$hu extends Translations$common$ratingSou
 
 	// Translations
 	@override String get critic => 'Kritikusok';
-	@override String get audience => 'Közönség';
+	@override String get audience => 'KÃ¶zÃ¶nsÃ©g';
 	@override String get imdb => 'IMDb';
 	@override String get tmdb => 'TMDB';
 	@override String get rottenTomatoes => 'Rotten Tomatoes';
@@ -2508,7 +2508,7 @@ class _Translations$common$ratingSource$hu extends Translations$common$ratingSou
 	@override String get anilist => 'AniList';
 	@override String get trakt => 'Trakt';
 	@override String get rottenTomatoesCritic => 'Rotten Tomatoes kritikusok';
-	@override String get rottenTomatoesAudience => 'Rotten Tomatoes közönség';
+	@override String get rottenTomatoesAudience => 'Rotten Tomatoes kÃ¶zÃ¶nsÃ©g';
 	@override String get metacritic => 'Metacritic';
 	@override String get letterboxd => 'Letterboxd';
 }
@@ -2522,15 +2522,15 @@ class _Translations$common$mediaKind$hu extends Translations$common$mediaKind$en
 	// Translations
 	@override String get movie => 'Film';
 	@override String get show => 'Sorozat';
-	@override String get season => 'Évad';
-	@override String get episode => 'Epizód';
-	@override String get artist => 'Előadó';
+	@override String get season => 'Ã‰vad';
+	@override String get episode => 'EpizÃ³d';
+	@override String get artist => 'ElÅ‘adÃ³';
 	@override String get album => 'Album';
-	@override String get track => 'Szám';
-	@override String get collection => 'Gyűjtemény';
-	@override String get playlist => 'Lejátszási lista';
+	@override String get track => 'SzÃ¡m';
+	@override String get collection => 'GyÅ±jtemÃ©ny';
+	@override String get playlist => 'LejÃ¡tszÃ¡si lista';
 	@override String get clip => 'Klip';
-	@override String get photo => 'Fénykép';
+	@override String get photo => 'FÃ©nykÃ©p';
 	@override String get folder => 'Mappa';
 }
 
@@ -2541,12 +2541,12 @@ class _Translations$supporter$errors$hu extends Translations$supporter$errors$en
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get storeUnavailable => 'A vásárlás nem érhető el. Ellenőrizd, hogy be vagy-e jelentkezve az áruházba, és engedélyezett-e a vásárlás ezen az eszközön.';
-	@override String get productNotFound => 'A Téma- és ikoncsomag jelenleg nem érhető el az áruházadban.';
-	@override String get productQueryFailed => 'Nem sikerült betölteni az árat. Ellenőrizd a kapcsolatot, majd próbáld újra.';
-	@override String get purchaseFailed => 'A vásárlás nem sikerült. Próbáld újra.';
-	@override String get restoreFailed => 'Nem sikerült elérni az áruházat a vásárlás visszaállításához. Próbáld újra.';
-	@override String get nothingToRestore => 'Ehhez az áruházfiókhoz nem található Téma- és ikoncsomag-vásárlás.';
+	@override String get storeUnavailable => 'A vÃ¡sÃ¡rlÃ¡s nem Ã©rhetÅ‘ el. EllenÅ‘rizd, hogy be vagy-e jelentkezve az Ã¡ruhÃ¡zba, Ã©s engedÃ©lyezett-e a vÃ¡sÃ¡rlÃ¡s ezen az eszkÃ¶zÃ¶n.';
+	@override String get productNotFound => 'A TÃ©ma- Ã©s ikoncsomag jelenleg nem Ã©rhetÅ‘ el az Ã¡ruhÃ¡zadban.';
+	@override String get productQueryFailed => 'Nem sikerÃ¼lt betÃ¶lteni az Ã¡rat. EllenÅ‘rizd a kapcsolatot, majd prÃ³bÃ¡ld Ãºjra.';
+	@override String get purchaseFailed => 'A vÃ¡sÃ¡rlÃ¡s nem sikerÃ¼lt. PrÃ³bÃ¡ld Ãºjra.';
+	@override String get restoreFailed => 'Nem sikerÃ¼lt elÃ©rni az Ã¡ruhÃ¡zat a vÃ¡sÃ¡rlÃ¡s visszaÃ¡llÃ­tÃ¡sÃ¡hoz. PrÃ³bÃ¡ld Ãºjra.';
+	@override String get nothingToRestore => 'Ehhez az Ã¡ruhÃ¡zfiÃ³khoz nem talÃ¡lhatÃ³ TÃ©ma- Ã©s ikoncsomag-vÃ¡sÃ¡rlÃ¡s.';
 }
 
 // Path: themeEditor.slots
@@ -2556,12 +2556,12 @@ class _Translations$themeEditor$slots$hu extends Translations$themeEditor$slots$
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get bg => 'Háttér';
-	@override String get surface => 'Felület';
-	@override String get outline => 'Körvonal';
-	@override String get text => 'Szöveg';
-	@override String get textMuted => 'Másodlagos szöveg';
-	@override String get accent => 'Kiemelőszín';
+	@override String get bg => 'HÃ¡ttÃ©r';
+	@override String get surface => 'FelÃ¼let';
+	@override String get outline => 'KÃ¶rvonal';
+	@override String get text => 'SzÃ¶veg';
+	@override String get textMuted => 'MÃ¡sodlagos szÃ¶veg';
+	@override String get accent => 'KiemelÅ‘szÃ­n';
 }
 
 // Path: themeEditor.contrast
@@ -2571,13 +2571,13 @@ class _Translations$themeEditor$contrast$hu extends Translations$themeEditor$con
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get textOnBg => 'Szöveg a háttéren';
-	@override String get textOnSurface => 'Szöveg a felületen';
-	@override String get textMutedOnBg => 'Másodlagos szöveg a háttéren';
-	@override String get textMutedOnSurface => 'Másodlagos szöveg a felületen';
-	@override String get accentOnBg => 'Kiemelőszín a háttéren';
-	@override String get accentOnSurface => 'Kiemelőszín a felületen';
-	@override String get labelOnAccent => 'Gombfelirat a kiemelőszínen';
+	@override String get textOnBg => 'SzÃ¶veg a hÃ¡ttÃ©ren';
+	@override String get textOnSurface => 'SzÃ¶veg a felÃ¼leten';
+	@override String get textMutedOnBg => 'MÃ¡sodlagos szÃ¶veg a hÃ¡ttÃ©ren';
+	@override String get textMutedOnSurface => 'MÃ¡sodlagos szÃ¶veg a felÃ¼leten';
+	@override String get accentOnBg => 'KiemelÅ‘szÃ­n a hÃ¡ttÃ©ren';
+	@override String get accentOnSurface => 'KiemelÅ‘szÃ­n a felÃ¼leten';
+	@override String get labelOnAccent => 'Gombfelirat a kiemelÅ‘szÃ­nen';
 }
 
 // Path: hotkeys.actions
@@ -2587,31 +2587,31 @@ class _Translations$hotkeys$actions$hu extends Translations$hotkeys$actions$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get playPause => 'Lejátszás/Szünet';
-	@override String get volumeUp => 'Hangerő fel';
-	@override String get volumeDown => 'Hangerő le';
-	@override String seekForward({required Object seconds}) => 'Tekerés előre (${seconds} mp)';
-	@override String seekBackward({required Object seconds}) => 'Tekerés hátra (${seconds} mp)';
-	@override String get fullscreenToggle => 'Teljes képernyős mód váltása';
-	@override String get muteToggle => 'Némítás be- és kikapcsolása';
-	@override String get subtitleToggle => 'Feliratok be- és kikapcsolása';
-	@override String get audioTrackNext => 'Következő hangsáv';
-	@override String get subtitleTrackNext => 'Következő feliratsáv';
-	@override String get chapterNext => 'Következő fejezet';
-	@override String get chapterPrevious => 'Előző fejezet';
-	@override String get episodeNext => 'Következő epizód';
-	@override String get episodePrevious => 'Előző epizód';
-	@override String get speedIncrease => 'Sebesség növelése';
-	@override String get speedDecrease => 'Sebesség csökkentése';
-	@override String get speedReset => 'Sebesség alaphelyzetbe állítása';
-	@override String get zoomIn => 'Nagyítás';
-	@override String get zoomOut => 'Kicsinyítés';
-	@override String get zoomReset => 'Nagyítás alaphelyzetbe állítása';
-	@override String get subSeekNext => 'Ugrás a következő feliratra';
-	@override String get subSeekPrev => 'Ugrás az előző feliratra';
-	@override String get shaderToggle => 'Shaderek be- és kikapcsolása';
-	@override String get skipMarker => 'Intró/stáblista átugrása';
-	@override String get screenshot => 'Képernyőkép készítése';
+	@override String get playPause => 'LejÃ¡tszÃ¡s/SzÃ¼net';
+	@override String get volumeUp => 'HangerÅ‘ fel';
+	@override String get volumeDown => 'HangerÅ‘ le';
+	@override String seekForward({required Object seconds}) => 'TekerÃ©s elÅ‘re (${seconds} mp)';
+	@override String seekBackward({required Object seconds}) => 'TekerÃ©s hÃ¡tra (${seconds} mp)';
+	@override String get fullscreenToggle => 'Teljes kÃ©pernyÅ‘s mÃ³d vÃ¡ltÃ¡sa';
+	@override String get muteToggle => 'NÃ©mÃ­tÃ¡s be- Ã©s kikapcsolÃ¡sa';
+	@override String get subtitleToggle => 'Feliratok be- Ã©s kikapcsolÃ¡sa';
+	@override String get audioTrackNext => 'KÃ¶vetkezÅ‘ hangsÃ¡v';
+	@override String get subtitleTrackNext => 'KÃ¶vetkezÅ‘ feliratsÃ¡v';
+	@override String get chapterNext => 'KÃ¶vetkezÅ‘ fejezet';
+	@override String get chapterPrevious => 'ElÅ‘zÅ‘ fejezet';
+	@override String get episodeNext => 'KÃ¶vetkezÅ‘ epizÃ³d';
+	@override String get episodePrevious => 'ElÅ‘zÅ‘ epizÃ³d';
+	@override String get speedIncrease => 'SebessÃ©g nÃ¶velÃ©se';
+	@override String get speedDecrease => 'SebessÃ©g csÃ¶kkentÃ©se';
+	@override String get speedReset => 'SebessÃ©g alaphelyzetbe Ã¡llÃ­tÃ¡sa';
+	@override String get zoomIn => 'NagyÃ­tÃ¡s';
+	@override String get zoomOut => 'KicsinyÃ­tÃ©s';
+	@override String get zoomReset => 'NagyÃ­tÃ¡s alaphelyzetbe Ã¡llÃ­tÃ¡sa';
+	@override String get subSeekNext => 'UgrÃ¡s a kÃ¶vetkezÅ‘ feliratra';
+	@override String get subSeekPrev => 'UgrÃ¡s az elÅ‘zÅ‘ feliratra';
+	@override String get shaderToggle => 'Shaderek be- Ã©s kikapcsolÃ¡sa';
+	@override String get skipMarker => 'IntrÃ³/stÃ¡blista Ã¡tugrÃ¡sa';
+	@override String get screenshot => 'KÃ©pernyÅ‘kÃ©p kÃ©szÃ­tÃ©se';
 }
 
 // Path: videoControls.pipErrors
@@ -2621,14 +2621,14 @@ class _Translations$videoControls$pipErrors$hu extends Translations$videoControl
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get androidVersion => 'Android 8.0 vagy újabb szükséges';
-	@override String get iosVersion => 'iOS 15.0 vagy újabb szükséges';
-	@override String get permissionDisabled => 'A kép a képben mód le van tiltva. Engedélyezd a rendszerbeállításokban.';
-	@override String get notSupported => 'Az eszköz nem támogatja a kép a képben módot';
-	@override String get voSwitchFailed => 'Nem sikerült átváltani a videókimenetet a kép a képben módhoz';
-	@override String get failed => 'Nem sikerült elindítani a kép a képben módot';
-	@override String get prepareFailed => 'Nem sikerült előkészíteni a kép a képben módot';
-	@override String unknown({required Object error}) => 'Hiba történt: ${error}';
+	@override String get androidVersion => 'Android 8.0 vagy Ãºjabb szÃ¼ksÃ©ges';
+	@override String get iosVersion => 'iOS 15.0 vagy Ãºjabb szÃ¼ksÃ©ges';
+	@override String get permissionDisabled => 'A kÃ©p a kÃ©pben mÃ³d le van tiltva. EngedÃ©lyezd a rendszerbeÃ¡llÃ­tÃ¡sokban.';
+	@override String get notSupported => 'Az eszkÃ¶z nem tÃ¡mogatja a kÃ©p a kÃ©pben mÃ³dot';
+	@override String get voSwitchFailed => 'Nem sikerÃ¼lt Ã¡tvÃ¡ltani a videÃ³kimenetet a kÃ©p a kÃ©pben mÃ³dhoz';
+	@override String get failed => 'Nem sikerÃ¼lt elindÃ­tani a kÃ©p a kÃ©pben mÃ³dot';
+	@override String get prepareFailed => 'Nem sikerÃ¼lt elÅ‘kÃ©szÃ­teni a kÃ©p a kÃ©pben mÃ³dot';
+	@override String unknown({required Object error}) => 'Hiba tÃ¶rtÃ©nt: ${error}';
 }
 
 // Path: accountPreferences.groups
@@ -2638,9 +2638,9 @@ class _Translations$accountPreferences$groups$hu extends Translations$accountPre
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get audioAndSubtitles => 'Hang és feliratok';
-	@override String get libraryDisplay => 'Könyvtár';
-	@override String get personalMedia => 'Személyes média';
+	@override String get audioAndSubtitles => 'Hang Ã©s feliratok';
+	@override String get libraryDisplay => 'KÃ¶nyvtÃ¡r';
+	@override String get personalMedia => 'SzemÃ©lyes mÃ©dia';
 }
 
 // Path: accountPreferences.subtitleModes
@@ -2650,16 +2650,16 @@ class _Translations$accountPreferences$subtitleModes$hu extends Translations$acc
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get none => 'Kézzel kiválasztva';
-	@override String get noneDescription => 'Soha ne kapcsolja be magától a feliratokat.';
-	@override String get defaultMode => 'A sáv jelzőinek követése';
-	@override String get defaultModeDescription => 'Az egyes feliratsávokon tárolt alapértelmezett és kényszerített jelzők használata.';
-	@override String get always => 'Mindig engedélyezve';
-	@override String get alwaysDescription => 'Feliratsáv bekapcsolása az elsődleges nyelven, ha van ilyen.';
-	@override String get onlyForced => 'Csak kényszerített feliratok';
-	@override String get onlyForcedDescription => 'Csak a kényszerítettként megjelölt sávok betöltése.';
-	@override String get smart => 'Idegen nyelvű hang esetén megjelenítve';
-	@override String get smartDescription => 'Feliratok bekapcsolása csak akkor, ha a hang más nyelven szól.';
+	@override String get none => 'KÃ©zzel kivÃ¡lasztva';
+	@override String get noneDescription => 'Soha ne kapcsolja be magÃ¡tÃ³l a feliratokat.';
+	@override String get defaultMode => 'A sÃ¡v jelzÅ‘inek kÃ¶vetÃ©se';
+	@override String get defaultModeDescription => 'Az egyes feliratsÃ¡vokon tÃ¡rolt alapÃ©rtelmezett Ã©s kÃ©nyszerÃ­tett jelzÅ‘k hasznÃ¡lata.';
+	@override String get always => 'Mindig engedÃ©lyezve';
+	@override String get alwaysDescription => 'FeliratsÃ¡v bekapcsolÃ¡sa az elsÅ‘dleges nyelven, ha van ilyen.';
+	@override String get onlyForced => 'Csak kÃ©nyszerÃ­tett feliratok';
+	@override String get onlyForcedDescription => 'Csak a kÃ©nyszerÃ­tettkÃ©nt megjelÃ¶lt sÃ¡vok betÃ¶ltÃ©se.';
+	@override String get smart => 'Idegen nyelvÅ± hang esetÃ©n megjelenÃ­tve';
+	@override String get smartDescription => 'Feliratok bekapcsolÃ¡sa csak akkor, ha a hang mÃ¡s nyelven szÃ³l.';
 }
 
 // Path: accountPreferences.subtitleAccessibilityOptions
@@ -2669,8 +2669,8 @@ class _Translations$accountPreferences$subtitleAccessibilityOptions$hu extends T
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get preferNonSdh => 'Nem SDH-feliratok előnyben részesítése';
-	@override String get preferSdh => 'SDH-feliratok előnyben részesítése';
+	@override String get preferNonSdh => 'Nem SDH-feliratok elÅ‘nyben rÃ©szesÃ­tÃ©se';
+	@override String get preferSdh => 'SDH-feliratok elÅ‘nyben rÃ©szesÃ­tÃ©se';
 	@override String get onlySdh => 'Csak SDH-feliratok';
 	@override String get onlyNonSdh => 'Csak nem SDH-feliratok';
 }
@@ -2682,10 +2682,10 @@ class _Translations$accountPreferences$forcedSubtitleOptions$hu extends Translat
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get preferNonForced => 'Nem kényszerített feliratok előnyben részesítése';
-	@override String get preferForced => 'Kényszerített feliratok előnyben részesítése';
-	@override String get onlyForced => 'Csak kényszerített feliratok';
-	@override String get onlyNonForced => 'Csak nem kényszerített feliratok';
+	@override String get preferNonForced => 'Nem kÃ©nyszerÃ­tett feliratok elÅ‘nyben rÃ©szesÃ­tÃ©se';
+	@override String get preferForced => 'KÃ©nyszerÃ­tett feliratok elÅ‘nyben rÃ©szesÃ­tÃ©se';
+	@override String get onlyForced => 'Csak kÃ©nyszerÃ­tett feliratok';
+	@override String get onlyNonForced => 'Csak nem kÃ©nyszerÃ­tett feliratok';
 }
 
 // Path: accountPreferences.watchedIndicatorOptions
@@ -2696,7 +2696,7 @@ class _Translations$accountPreferences$watchedIndicatorOptions$hu extends Transl
 
 	// Translations
 	@override String get none => 'Soha';
-	@override String get moviesAndShows => 'Filmek és TV-sorozatok';
+	@override String get moviesAndShows => 'Filmek Ã©s TV-sorozatok';
 	@override String get movies => 'Csak filmek';
 	@override String get shows => 'Csak TV-sorozatok';
 }
@@ -2708,8 +2708,8 @@ class _Translations$accountPreferences$mediaReviewsOptions$hu extends Translatio
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get usersAndCritics => 'Felhasználók és kritikusok';
-	@override String get usersOnly => 'Csak felhasználók';
+	@override String get usersAndCritics => 'FelhasznÃ¡lÃ³k Ã©s kritikusok';
+	@override String get usersOnly => 'Csak felhasznÃ¡lÃ³k';
 	@override String get criticsOnly => 'Csak kritikusok';
 	@override String get nobody => 'Rejtett';
 }
@@ -2721,11 +2721,11 @@ class _Translations$discover$person$hu extends Translations$discover$person$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get born => 'Született';
+	@override String get born => 'SzÃ¼letett';
 	@override String get died => 'Elhunyt';
-	@override String get birthplace => 'Születési hely';
-	@override String dateWithAge({required Object date, required Object age}) => '${date} (${age} éves)';
-	@override String dateWithAgeAtDeath({required Object date, required Object age}) => '${date} (${age} évesen)';
+	@override String get birthplace => 'SzÃ¼letÃ©si hely';
+	@override String dateWithAge({required Object date, required Object age}) => '${date} (${age} Ã©ves)';
+	@override String dateWithAgeAtDeath({required Object date, required Object age}) => '${date} (${age} Ã©vesen)';
 }
 
 // Path: libraries.tabs
@@ -2735,10 +2735,10 @@ class _Translations$libraries$tabs$hu extends Translations$libraries$tabs$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get recommended => 'Ajánlott';
-	@override String get browse => 'Böngészés';
-	@override String get collections => 'Gyűjtemények';
-	@override String get playlists => 'Lejátszási listák';
+	@override String get recommended => 'AjÃ¡nlott';
+	@override String get browse => 'BÃ¶ngÃ©szÃ©s';
+	@override String get collections => 'GyÅ±jtemÃ©nyek';
+	@override String get playlists => 'LejÃ¡tszÃ¡si listÃ¡k';
 }
 
 // Path: libraries.groupings
@@ -2748,16 +2748,16 @@ class _Translations$libraries$groupings$hu extends Translations$libraries$groupi
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Csoportosítás';
-	@override String get all => 'Összes';
+	@override String get title => 'CsoportosÃ­tÃ¡s';
+	@override String get all => 'Ã–sszes';
 	@override String get movies => 'Filmek';
 	@override String get shows => 'TV-sorozatok';
-	@override String get seasons => 'Évadok';
-	@override String get episodes => 'Epizódok';
-	@override String get artists => 'Előadók';
+	@override String get seasons => 'Ã‰vadok';
+	@override String get episodes => 'EpizÃ³dok';
+	@override String get artists => 'ElÅ‘adÃ³k';
 	@override String get albums => 'Albumok';
-	@override String get tracks => 'Zeneszámok';
-	@override String get folders => 'Mappák';
+	@override String get tracks => 'ZeneszÃ¡mok';
+	@override String get folders => 'MappÃ¡k';
 }
 
 // Path: libraries.filterCategories
@@ -2767,14 +2767,14 @@ class _Translations$libraries$filterCategories$hu extends Translations$libraries
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get genre => 'Műfaj';
-	@override String get year => 'Év';
-	@override String get contentRating => 'Korhatár-besorolás';
-	@override String get tag => 'Címke';
-	@override String get unwatched => 'Nem látott';
-	@override String get unplayed => 'Nem lejátszott';
+	@override String get genre => 'MÅ±faj';
+	@override String get year => 'Ã‰v';
+	@override String get contentRating => 'KorhatÃ¡r-besorolÃ¡s';
+	@override String get tag => 'CÃ­mke';
+	@override String get unwatched => 'Nem lÃ¡tott';
+	@override String get unplayed => 'Nem lejÃ¡tszott';
 	@override String get favorites => 'Kedvencek';
-	@override String get filePath => 'Fájl elérési útja';
+	@override String get filePath => 'FÃ¡jl elÃ©rÃ©si Ãºtja';
 }
 
 // Path: libraries.sortLabels
@@ -2784,29 +2784,29 @@ class _Translations$libraries$sortLabels$hu extends Translations$libraries$sortL
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Cím';
-	@override String get dateAdded => 'Hozzáadás dátuma';
-	@override String get releaseDate => 'Bemutató dátuma';
-	@override String get rating => 'Értékelés';
-	@override String get communityRating => 'Közösségi értékelés';
-	@override String get criticRating => 'Kritikusi értékelés';
-	@override String get userRating => 'Saját értékelés';
-	@override String get datePlayed => 'Lejátszás dátuma';
-	@override String get playCount => 'Lejátszások száma';
-	@override String get productionYear => 'Gyártási év';
-	@override String get runtime => 'Játékidő';
-	@override String get officialRating => 'Hivatalos besorolás';
-	@override String get premiereDate => 'Premier dátuma';
-	@override String get startDate => 'Kezdés dátuma';
-	@override String get airTime => 'Adásidő';
-	@override String get studio => 'Stúdió';
-	@override String get random => 'Véletlenszerű';
-	@override String get dateShared => 'Megosztás dátuma';
-	@override String get latestEpisodeAirDate => 'A legutóbbi epizód sugárzási dátuma';
-	@override String get lastEpisodeDateAdded => 'Utolsó epizód hozzáadásának dátuma';
-	@override String get dateDownloaded => 'Letöltés dátuma';
-	@override String get size => 'Méret';
-	@override String get library => 'Könyvtár';
+	@override String get title => 'CÃ­m';
+	@override String get dateAdded => 'HozzÃ¡adÃ¡s dÃ¡tuma';
+	@override String get releaseDate => 'BemutatÃ³ dÃ¡tuma';
+	@override String get rating => 'Ã‰rtÃ©kelÃ©s';
+	@override String get communityRating => 'KÃ¶zÃ¶ssÃ©gi Ã©rtÃ©kelÃ©s';
+	@override String get criticRating => 'Kritikusi Ã©rtÃ©kelÃ©s';
+	@override String get userRating => 'SajÃ¡t Ã©rtÃ©kelÃ©s';
+	@override String get datePlayed => 'LejÃ¡tszÃ¡s dÃ¡tuma';
+	@override String get playCount => 'LejÃ¡tszÃ¡sok szÃ¡ma';
+	@override String get productionYear => 'GyÃ¡rtÃ¡si Ã©v';
+	@override String get runtime => 'JÃ¡tÃ©kidÅ‘';
+	@override String get officialRating => 'Hivatalos besorolÃ¡s';
+	@override String get premiereDate => 'Premier dÃ¡tuma';
+	@override String get startDate => 'KezdÃ©s dÃ¡tuma';
+	@override String get airTime => 'AdÃ¡sidÅ‘';
+	@override String get studio => 'StÃºdiÃ³';
+	@override String get random => 'VÃ©letlenszerÅ±';
+	@override String get dateShared => 'MegosztÃ¡s dÃ¡tuma';
+	@override String get latestEpisodeAirDate => 'A legutÃ³bbi epizÃ³d sugÃ¡rzÃ¡si dÃ¡tuma';
+	@override String get lastEpisodeDateAdded => 'UtolsÃ³ epizÃ³d hozzÃ¡adÃ¡sÃ¡nak dÃ¡tuma';
+	@override String get dateDownloaded => 'LetÃ¶ltÃ©s dÃ¡tuma';
+	@override String get size => 'MÃ©ret';
+	@override String get library => 'KÃ¶nyvtÃ¡r';
 }
 
 // Path: libraries.advancedFilters
@@ -2816,32 +2816,32 @@ class _Translations$libraries$advancedFilters$hu extends Translations$libraries$
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get include => 'Belefoglalás';
-	@override String get exclude => 'Kizárás';
+	@override String get include => 'BelefoglalÃ¡s';
+	@override String get exclude => 'KizÃ¡rÃ¡s';
 	@override String get any => 'Mindegy';
 	@override String get yes => 'Igen';
 	@override String get no => 'Nem';
-	@override String not({required Object value}) => 'Kivéve: ${value}';
-	@override String valueCount({required Object count}) => '${count} kiválasztva';
-	@override String valueCountExcluded({required Object count}) => '${count} kizárva';
-	@override String get searchValues => 'Értékek keresése';
-	@override String get noValues => 'Nincsenek értékek';
+	@override String not({required Object value}) => 'KivÃ©ve: ${value}';
+	@override String valueCount({required Object count}) => '${count} kivÃ¡lasztva';
+	@override String valueCountExcluded({required Object count}) => '${count} kizÃ¡rva';
+	@override String get searchValues => 'Ã‰rtÃ©kek keresÃ©se';
+	@override String get noValues => 'Nincsenek Ã©rtÃ©kek';
 	@override String get matchContains => 'Tartalmazza';
 	@override String get matchNotContains => 'Nem tartalmazza';
 	@override String get matchIs => 'Egyezik';
 	@override String get matchIsNot => 'Nem egyezik';
-	@override String get matchBeginsWith => 'Ezzel kezdődik';
-	@override String get matchEndsWith => 'Erre végződik';
-	@override String get textHint => 'Írd be a keresett szöveget';
-	@override String get from => 'Ettől';
+	@override String get matchBeginsWith => 'Ezzel kezdÅ‘dik';
+	@override String get matchEndsWith => 'Erre vÃ©gzÅ‘dik';
+	@override String get textHint => 'Ãrd be a keresett szÃ¶veget';
+	@override String get from => 'EttÅ‘l';
 	@override String get to => 'Eddig';
-	@override String range({required Object from, required Object to}) => '${from} – ${to}';
-	@override String atLeast({required Object value}) => 'Legalább ${value}';
+	@override String range({required Object from, required Object to}) => '${from} â€“ ${to}';
+	@override String atLeast({required Object value}) => 'LegalÃ¡bb ${value}';
 	@override String atMost({required Object value}) => 'Legfeljebb ${value}';
-	@override String dateLastDays({required Object count}) => 'Az elmúlt ${count} nap';
-	@override String get dateLastYear => 'Az elmúlt év';
-	@override String dateOlderThanDays({required Object count}) => '${count} napnál régebbi';
-	@override String get dateOlderThanYear => 'Egy évnél régebbi';
+	@override String dateLastDays({required Object count}) => 'Az elmÃºlt ${count} nap';
+	@override String get dateLastYear => 'Az elmÃºlt Ã©v';
+	@override String dateOlderThanDays({required Object count}) => '${count} napnÃ¡l rÃ©gebbi';
+	@override String get dateOlderThanYear => 'Egy Ã©vnÃ©l rÃ©gebbi';
 }
 
 // Path: explore.rows
@@ -2851,20 +2851,20 @@ class _Translations$explore$rows$hu extends Translations$explore$rows$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get watchlist => 'Néznivalók listája';
-	@override String get recommendedMovies => 'Ajánlott filmek';
-	@override String get recommendedShows => 'Ajánlott sorozatok';
+	@override String get watchlist => 'NÃ©znivalÃ³k listÃ¡ja';
+	@override String get recommendedMovies => 'AjÃ¡nlott filmek';
+	@override String get recommendedShows => 'AjÃ¡nlott sorozatok';
 	@override String get trendingMovies => 'Felkapott filmek';
 	@override String get trendingShows => 'Felkapott sorozatok';
-	@override String get popularMovies => 'Népszerű filmek';
-	@override String get popularShows => 'Népszerű sorozatok';
-	@override String get trendingAnime => 'Felkapott animék';
-	@override String get suggestedAnime => 'Ajánlott animék';
-	@override String get airingAnime => 'Jelenleg futó top animék';
-	@override String get popularAnime => 'Legnépszerűbb animék';
+	@override String get popularMovies => 'NÃ©pszerÅ± filmek';
+	@override String get popularShows => 'NÃ©pszerÅ± sorozatok';
+	@override String get trendingAnime => 'Felkapott animÃ©k';
+	@override String get suggestedAnime => 'AjÃ¡nlott animÃ©k';
+	@override String get airingAnime => 'Jelenleg futÃ³ top animÃ©k';
+	@override String get popularAnime => 'LegnÃ©pszerÅ±bb animÃ©k';
 	@override String get trending => 'Felkapott';
-	@override String get upcomingMovies => 'Közelgő filmek';
-	@override String get upcomingShows => 'Közelgő sorozatok';
+	@override String get upcomingMovies => 'KÃ¶zelgÅ‘ filmek';
+	@override String get upcomingShows => 'KÃ¶zelgÅ‘ sorozatok';
 }
 
 // Path: explore.status
@@ -2874,10 +2874,10 @@ class _Translations$explore$status$hu extends Translations$explore$status$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get airing => 'Adásban';
-	@override String get ended => 'Befejeződött';
-	@override String get canceled => 'Törölve';
-	@override String get upcoming => 'Közelgő';
+	@override String get airing => 'AdÃ¡sban';
+	@override String get ended => 'BefejezÅ‘dÃ¶tt';
+	@override String get canceled => 'TÃ¶rÃ¶lve';
+	@override String get upcoming => 'KÃ¶zelgÅ‘';
 }
 
 // Path: explore.badge
@@ -2887,24 +2887,24 @@ class _Translations$explore$badge$hu extends Translations$explore$badge$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String rankPopular({required Object n}) => '#${n} népszerű';
-	@override String rankAiring({required Object n}) => '#${n} adásban';
-	@override String rankRated({required Object n}) => '#${n} értékelt';
+	@override String rankPopular({required Object n}) => '#${n} nÃ©pszerÅ±';
+	@override String rankAiring({required Object n}) => '#${n} adÃ¡sban';
+	@override String rankRated({required Object n}) => '#${n} Ã©rtÃ©kelt';
 	@override String rankTrending({required Object n}) => '#${n} felkapott';
-	@override String rankSeasonal({required Object n, required Object season}) => '#${n} a(z) ${season} évadban';
-	@override String watchingNow({required Object n}) => '${n} nézi';
-	@override String get available => 'Elérhető';
-	@override String get partiallyAvailable => 'Részben elérhető';
-	@override String get availableIn4k => '4K elérhető';
-	@override String get requested => 'Kérve';
-	@override String get pendingApproval => 'Jóváhagyásra vár';
-	@override String get processing => 'Feldolgozás alatt';
-	@override String get declined => 'Elutasítva';
-	@override String get requestFailed => 'A kérés nem sikerült';
-	@override String get requested4k => '4K kérve';
-	@override String seasonsAvailable({required Object available, required Object total}) => '${available}/${total} évad';
-	@override String nextEpisodeIn({required Object episode, required Object duration}) => '${episode}. ep. ${duration} múlva';
-	@override String nextAiringIn({required Object duration}) => 'Következő ${duration} múlva';
+	@override String rankSeasonal({required Object n, required Object season}) => '#${n} a(z) ${season} Ã©vadban';
+	@override String watchingNow({required Object n}) => '${n} nÃ©zi';
+	@override String get available => 'ElÃ©rhetÅ‘';
+	@override String get partiallyAvailable => 'RÃ©szben elÃ©rhetÅ‘';
+	@override String get availableIn4k => '4K elÃ©rhetÅ‘';
+	@override String get requested => 'KÃ©rve';
+	@override String get pendingApproval => 'JÃ³vÃ¡hagyÃ¡sra vÃ¡r';
+	@override String get processing => 'FeldolgozÃ¡s alatt';
+	@override String get declined => 'ElutasÃ­tva';
+	@override String get requestFailed => 'A kÃ©rÃ©s nem sikerÃ¼lt';
+	@override String get requested4k => '4K kÃ©rve';
+	@override String seasonsAvailable({required Object available, required Object total}) => '${available}/${total} Ã©vad';
+	@override String nextEpisodeIn({required Object episode, required Object duration}) => '${episode}. ep. ${duration} mÃºlva';
+	@override String nextAiringIn({required Object duration}) => 'KÃ¶vetkezÅ‘ ${duration} mÃºlva';
 	@override String episodesShort({required Object n}) => '${n} ep.';
 	@override String minutesPerEpisode({required Object n}) => '${n} perc/ep.';
 	@override String get adult => '18+';
@@ -2917,23 +2917,23 @@ class _Translations$explore$stats$hu extends Translations$explore$stats$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String listed({required Object n}) => '${n} listázva';
-	@override String viewersDay({required Object n}) => '${n} nézte ma';
-	@override String viewersWeek({required Object n}) => '${n} nézte ezen a héten';
-	@override String viewersMonth({required Object n}) => '${n} nézte ebben a hónapban';
-	@override String viewersYear({required Object n}) => '${n} nézte ebben az évben';
-	@override String viewersAllTime({required Object n}) => '${n} néző';
-	@override String planning({required Object n}) => '${n} tervezi megnézni';
+	@override String listed({required Object n}) => '${n} listÃ¡zva';
+	@override String viewersDay({required Object n}) => '${n} nÃ©zte ma';
+	@override String viewersWeek({required Object n}) => '${n} nÃ©zte ezen a hÃ©ten';
+	@override String viewersMonth({required Object n}) => '${n} nÃ©zte ebben a hÃ³napban';
+	@override String viewersYear({required Object n}) => '${n} nÃ©zte ebben az Ã©vben';
+	@override String viewersAllTime({required Object n}) => '${n} nÃ©zÅ‘';
+	@override String planning({required Object n}) => '${n} tervezi megnÃ©zni';
 	@override String favorited({required Object n}) => '${n} kedvenc';
 	@override String dropRate({required Object percent}) => '${percent} felhagyott vele';
 	@override String comments({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n,
-		one: '${n} hozzászólás',
-		other: '${n} hozzászólás',
+		one: '${n} hozzÃ¡szÃ³lÃ¡s',
+		other: '${n} hozzÃ¡szÃ³lÃ¡s',
 	);
 	@override String votes({required Object n}) => '${n} szavazat';
-	@override String watching({required Object n}) => '${n} nézi';
+	@override String watching({required Object n}) => '${n} nÃ©zi';
 	@override String completed({required Object n}) => '${n} befejezte';
-	@override String onHold({required Object n}) => '${n} szünetelteti';
+	@override String onHold({required Object n}) => '${n} szÃ¼netelteti';
 	@override String dropped({required Object n}) => '${n} felhagyott vele';
 }
 
@@ -2944,10 +2944,10 @@ class _Translations$explore$season$hu extends Translations$explore$season$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get winter => 'Tél';
+	@override String get winter => 'TÃ©l';
 	@override String get spring => 'Tavasz';
-	@override String get summer => 'Nyár';
-	@override String get fall => 'Ősz';
+	@override String get summer => 'NyÃ¡r';
+	@override String get fall => 'Åsz';
 	@override String withYear({required Object season, required Object year}) => '${season} ${year}';
 }
 
@@ -2959,13 +2959,13 @@ class _Translations$explore$format$hu extends Translations$explore$format$en {
 
 	// Translations
 	@override String get tv => 'TV';
-	@override String get tvShort => 'TV rövid';
+	@override String get tvShort => 'TV rÃ¶vid';
 	@override String get movie => 'Film';
-	@override String get special => 'Különkiadás';
+	@override String get special => 'KÃ¼lÃ¶nkiadÃ¡s';
 	@override String get ova => 'OVA';
 	@override String get ona => 'ONA';
 	@override String get music => 'Zene';
-	@override String get other => 'Egyéb';
+	@override String get other => 'EgyÃ©b';
 }
 
 // Path: explore.sourceMaterial
@@ -2978,12 +2978,12 @@ class _Translations$explore$sourceMaterial$hu extends Translations$explore$sourc
 	@override String get original => 'Eredeti';
 	@override String get manga => 'Manga';
 	@override String get lightNovel => 'Light novel';
-	@override String get novel => 'Regény';
+	@override String get novel => 'RegÃ©ny';
 	@override String get visualNovel => 'Visual novel';
-	@override String get game => 'Játék';
-	@override String get webComic => 'Webképregény';
+	@override String get game => 'JÃ¡tÃ©k';
+	@override String get webComic => 'WebkÃ©pregÃ©ny';
 	@override String get musicRelease => 'Zene';
-	@override String get otherMedia => 'Egyéb';
+	@override String get otherMedia => 'EgyÃ©b';
 }
 
 // Path: explore.creditRole
@@ -2993,12 +2993,12 @@ class _Translations$explore$creditRole$hu extends Translations$explore$creditRol
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get actor => 'Színész';
-	@override String get director => 'Rendező';
-	@override String get writer => 'Író';
+	@override String get actor => 'SzÃ­nÃ©sz';
+	@override String get director => 'RendezÅ‘';
+	@override String get writer => 'ÃrÃ³';
 	@override String get producer => 'Producer';
-	@override String get creator => 'Alkotó';
-	@override String get composer => 'Zeneszerző';
+	@override String get creator => 'AlkotÃ³';
+	@override String get composer => 'ZeneszerzÅ‘';
 }
 
 // Path: explore.relation
@@ -3008,15 +3008,15 @@ class _Translations$explore$relation$hu extends Translations$explore$relation$en
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get prequel => 'Előzmény';
-	@override String get sequel => 'Folytatás';
-	@override String get sideStory => 'Melléktörténet';
+	@override String get prequel => 'ElÅ‘zmÃ©ny';
+	@override String get sequel => 'FolytatÃ¡s';
+	@override String get sideStory => 'MellÃ©ktÃ¶rtÃ©net';
 	@override String get spinOff => 'Spin-off';
-	@override String get alternativeVersion => 'Alternatív verzió';
-	@override String get summary => 'Összefoglaló';
-	@override String get parentStory => 'Fő történet';
-	@override String get adaptation => 'Adaptáció';
-	@override String get other => 'Kapcsolódó';
+	@override String get alternativeVersion => 'AlternatÃ­v verziÃ³';
+	@override String get summary => 'Ã–sszefoglalÃ³';
+	@override String get parentStory => 'FÅ‘ tÃ¶rtÃ©net';
+	@override String get adaptation => 'AdaptÃ¡ciÃ³';
+	@override String get other => 'KapcsolÃ³dÃ³';
 }
 
 // Path: explore.detail
@@ -3026,40 +3026,40 @@ class _Translations$explore$detail$hu extends Translations$explore$detail$en {
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get originalTitle => 'Eredeti cím';
-	@override String get alsoKnownAs => 'Más néven';
-	@override String get studios => 'Stúdiók';
-	@override String get country => 'Ország';
+	@override String get originalTitle => 'Eredeti cÃ­m';
+	@override String get alsoKnownAs => 'MÃ¡s nÃ©ven';
+	@override String get studios => 'StÃºdiÃ³k';
+	@override String get country => 'OrszÃ¡g';
 	@override String get language => 'Nyelv';
 	@override String get released => 'Megjelent';
 	@override String get physicalRelease => 'Lemezes';
-	@override String get ended => 'Befejeződött';
-	@override String addedOn({required Object date}) => 'Hozzáadva: ${date}';
-	@override String get yourRating => 'Az Ön értékelése';
-	@override String get budget => 'Költségvetés';
-	@override String get revenue => 'Bevétel';
-	@override String get contentAdvisory => 'Korhatár';
-	@override String get tags => 'Címkék';
-	@override String get revealSpoilerTags => 'Spoiler címkék megjelenítése';
-	@override String get links => 'Hivatkozások';
-	@override String get watchOn => 'Megnézhető itt';
-	@override String get watchTrailer => 'Előzetes megtekintése';
-	@override String openOn({required Object site}) => 'Megnyitás itt: ${site}';
-	@override String get trailerUnavailable => 'Ezen az eszközön nem sikerült megnyitni az előzetest';
-	@override String get linkUnavailable => 'Ezen az eszközön nem sikerült megnyitni a hivatkozást';
-	@override String get crew => 'Stáb';
-	@override String get ratings => 'Értékelések';
-	@override String get schedule => 'Műsorrend';
+	@override String get ended => 'BefejezÅ‘dÃ¶tt';
+	@override String addedOn({required Object date}) => 'HozzÃ¡adva: ${date}';
+	@override String get yourRating => 'Az Ã–n Ã©rtÃ©kelÃ©se';
+	@override String get budget => 'KÃ¶ltsÃ©gvetÃ©s';
+	@override String get revenue => 'BevÃ©tel';
+	@override String get contentAdvisory => 'KorhatÃ¡r';
+	@override String get tags => 'CÃ­mkÃ©k';
+	@override String get revealSpoilerTags => 'Spoiler cÃ­mkÃ©k megjelenÃ­tÃ©se';
+	@override String get links => 'HivatkozÃ¡sok';
+	@override String get watchOn => 'MegnÃ©zhetÅ‘ itt';
+	@override String get watchTrailer => 'ElÅ‘zetes megtekintÃ©se';
+	@override String openOn({required Object site}) => 'MegnyitÃ¡s itt: ${site}';
+	@override String get trailerUnavailable => 'Ezen az eszkÃ¶zÃ¶n nem sikerÃ¼lt megnyitni az elÅ‘zetest';
+	@override String get linkUnavailable => 'Ezen az eszkÃ¶zÃ¶n nem sikerÃ¼lt megnyitni a hivatkozÃ¡st';
+	@override String get crew => 'StÃ¡b';
+	@override String get ratings => 'Ã‰rtÃ©kelÃ©sek';
+	@override String get schedule => 'MÅ±sorrend';
 	@override String recommendedByUsers({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n,
-		one: '${n} felhasználó ajánlja',
-		other: '${n} felhasználó ajánlja',
+		one: '${n} felhasznÃ¡lÃ³ ajÃ¡nlja',
+		other: '${n} felhasznÃ¡lÃ³ ajÃ¡nlja',
 	);
-	@override String recommendedBy({required Object who}) => 'Ajánlotta: ${who}';
-	@override String favoritedBy({required Object who}) => 'Kedvencek közt: ${who}';
-	@override String unairedEpisodes({required Object n}) => '${n} még nem került adásba';
-	@override String recommendedByPercent({required Object percent}) => 'A nézők ${percent}-a ajánlja';
-	@override String get relatedTitles => 'Kapcsolódó címek';
-	@override String get background => 'Háttér';
+	@override String recommendedBy({required Object who}) => 'AjÃ¡nlotta: ${who}';
+	@override String favoritedBy({required Object who}) => 'Kedvencek kÃ¶zt: ${who}';
+	@override String unairedEpisodes({required Object n}) => '${n} mÃ©g nem kerÃ¼lt adÃ¡sba';
+	@override String recommendedByPercent({required Object percent}) => 'A nÃ©zÅ‘k ${percent}-a ajÃ¡nlja';
+	@override String get relatedTitles => 'KapcsolÃ³dÃ³ cÃ­mek';
+	@override String get background => 'HÃ¡ttÃ©r';
 }
 
 // Path: liveTv.recordSettings
@@ -3069,14 +3069,14 @@ class _Translations$liveTv$recordSettings$hu extends Translations$liveTv$recordS
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get startEarly => 'Korábbi kezdés (másodperc)';
-	@override String get endLate => 'Későbbi befejezés (másodperc)';
-	@override String get newOnly => 'Csak új epizódok';
-	@override String get anyChannel => 'Felvétel bármelyik csatornáról';
-	@override String get anyTime => 'Felvétel bármikor';
-	@override String get skipInLibrary => 'A könyvtárban már meglévő epizódok kihagyása';
-	@override String get keepUpTo => 'Megtartandó epizódok';
-	@override String get keepUpToHint => 'A 0 minden epizódot megtart';
+	@override String get startEarly => 'KorÃ¡bbi kezdÃ©s (mÃ¡sodperc)';
+	@override String get endLate => 'KÃ©sÅ‘bbi befejezÃ©s (mÃ¡sodperc)';
+	@override String get newOnly => 'Csak Ãºj epizÃ³dok';
+	@override String get anyChannel => 'FelvÃ©tel bÃ¡rmelyik csatornÃ¡rÃ³l';
+	@override String get anyTime => 'FelvÃ©tel bÃ¡rmikor';
+	@override String get skipInLibrary => 'A kÃ¶nyvtÃ¡rban mÃ¡r meglÃ©vÅ‘ epizÃ³dok kihagyÃ¡sa';
+	@override String get keepUpTo => 'MegtartandÃ³ epizÃ³dok';
+	@override String get keepUpToHint => 'A 0 minden epizÃ³dot megtart';
 }
 
 // Path: music.discography
@@ -3086,9 +3086,9 @@ class _Translations$music$discography$hu extends Translations$music$discography$
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get singlesAndEps => 'Kislemezek és EP-k';
-	@override String get live => 'Élő';
-	@override String get compilations => 'Válogatások';
+	@override String get singlesAndEps => 'Kislemezek Ã©s EP-k';
+	@override String get live => 'Ã‰lÅ‘';
+	@override String get compilations => 'VÃ¡logatÃ¡sok';
 }
 
 // Path: watchTogether.notices
@@ -3098,31 +3098,31 @@ class _Translations$watchTogether$notices$hu extends Translations$watchTogether$
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String pressedPlay({required Object name}) => '${name} elindította a lejátszást';
-	@override String get playbackStarted => 'A lejátszás elindult';
-	@override String paused({required Object name}) => '${name} szüneteltette a lejátszást';
-	@override String get playbackPaused => 'A lejátszás szünetel';
+	@override String pressedPlay({required Object name}) => '${name} elindÃ­totta a lejÃ¡tszÃ¡st';
+	@override String get playbackStarted => 'A lejÃ¡tszÃ¡s elindult';
+	@override String paused({required Object name}) => '${name} szÃ¼neteltette a lejÃ¡tszÃ¡st';
+	@override String get playbackPaused => 'A lejÃ¡tszÃ¡s szÃ¼netel';
 	@override String jumpedTo({required Object name, required Object position}) => '${name} ide ugrott: ${position}';
-	@override String roomJumpedTo({required Object position}) => 'Ugrás ide: ${position}';
-	@override String changedSpeed({required Object name, required Object speed}) => '${name} a sebességet ${speed} értékre állította';
-	@override String speedChanged({required Object speed}) => 'Sebesség beállítva: ${speed}';
-	@override String startedMedia({required Object name, required Object title}) => '${name} elindította: ${title}';
+	@override String roomJumpedTo({required Object position}) => 'UgrÃ¡s ide: ${position}';
+	@override String changedSpeed({required Object name, required Object speed}) => '${name} a sebessÃ©get ${speed} Ã©rtÃ©kre Ã¡llÃ­totta';
+	@override String speedChanged({required Object speed}) => 'SebessÃ©g beÃ¡llÃ­tva: ${speed}';
+	@override String startedMedia({required Object name, required Object title}) => '${name} elindÃ­totta: ${title}';
 	@override String mediaStarted({required Object title}) => 'Most megy: ${title}';
-	@override String stoppedMedia({required Object name}) => '${name} leállította a videót';
-	@override String get mediaStopped => 'A videó leállt';
-	@override String waitingFor({required Object name}) => 'Várakozás: ${name}...';
-	@override String get waitingForSomeone => 'Várakozás a lemaradókra...';
-	@override String get finished => 'Befejeződött';
-	@override String hostChangedTo({required Object name}) => '${name} lett a házigazda';
-	@override String get youAreNowHost => 'Mostantól te vagy a házigazda';
+	@override String stoppedMedia({required Object name}) => '${name} leÃ¡llÃ­totta a videÃ³t';
+	@override String get mediaStopped => 'A videÃ³ leÃ¡llt';
+	@override String waitingFor({required Object name}) => 'VÃ¡rakozÃ¡s: ${name}...';
+	@override String get waitingForSomeone => 'VÃ¡rakozÃ¡s a lemaradÃ³kra...';
+	@override String get finished => 'BefejezÅ‘dÃ¶tt';
+	@override String hostChangedTo({required Object name}) => '${name} lett a hÃ¡zigazda';
+	@override String get youAreNowHost => 'MostantÃ³l te vagy a hÃ¡zigazda';
 	@override String joined({required Object name}) => '${name} csatlakozott';
-	@override String left({required Object name}) => '${name} kilépett';
-	@override String get controlRefused => 'Csak a házigazda vezérelheti a lejátszást';
-	@override String get searchFailed => 'Néhány szerveren nem sikerült megkeresni a szoba videóját';
-	@override String get playBlocked => 'Az indításhoz nyomd meg a lejátszás gombot';
-	@override String get shareFailed => 'Nem sikerült megosztani ezt a videót a szobával';
-	@override String get downloadNotShared => 'A letöltések nem oszthatók meg a szobával, amíg a szerverük nem érhető el';
-	@override String get openFailed => 'Nem sikerült megnyitni a szoba videóját';
+	@override String left({required Object name}) => '${name} kilÃ©pett';
+	@override String get controlRefused => 'Csak a hÃ¡zigazda vezÃ©relheti a lejÃ¡tszÃ¡st';
+	@override String get searchFailed => 'NÃ©hÃ¡ny szerveren nem sikerÃ¼lt megkeresni a szoba videÃ³jÃ¡t';
+	@override String get playBlocked => 'Az indÃ­tÃ¡shoz nyomd meg a lejÃ¡tszÃ¡s gombot';
+	@override String get shareFailed => 'Nem sikerÃ¼lt megosztani ezt a videÃ³t a szobÃ¡val';
+	@override String get downloadNotShared => 'A letÃ¶ltÃ©sek nem oszthatÃ³k meg a szobÃ¡val, amÃ­g a szerverÃ¼k nem Ã©rhetÅ‘ el';
+	@override String get openFailed => 'Nem sikerÃ¼lt megnyitni a szoba videÃ³jÃ¡t';
 }
 
 // Path: watchTogether.ended
@@ -3132,11 +3132,11 @@ class _Translations$watchTogether$ended$hu extends Translations$watchTogether$en
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get ended => 'A házigazda bezárta a szobát';
-	@override String get kicked => 'Eltávolítottak a szobából';
-	@override String get expired => 'A szoba lejárt';
-	@override String get replaced => 'Egy másik eszközön csatlakoztál ehhez a szobához';
-	@override String get lost => 'Megszakadt a kapcsolat a szobával';
+	@override String get ended => 'A hÃ¡zigazda bezÃ¡rta a szobÃ¡t';
+	@override String get kicked => 'EltÃ¡volÃ­tottak a szobÃ¡bÃ³l';
+	@override String get expired => 'A szoba lejÃ¡rt';
+	@override String get replaced => 'Egy mÃ¡sik eszkÃ¶zÃ¶n csatlakoztÃ¡l ehhez a szobÃ¡hoz';
+	@override String get lost => 'Megszakadt a kapcsolat a szobÃ¡val';
 }
 
 // Path: watchTogether.errors
@@ -3146,20 +3146,20 @@ class _Translations$watchTogether$errors$hu extends Translations$watchTogether$e
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get invalidCode => 'Ez nem szobakód. A kód 6 betűből és számjegyből áll, 0, 1, I, L és O nélkül.';
-	@override String get roomNotFound => 'Nincs ilyen kódú szoba. Lehet, hogy már bezárták.';
+	@override String get invalidCode => 'Ez nem szobakÃ³d. A kÃ³d 6 betÅ±bÅ‘l Ã©s szÃ¡mjegybÅ‘l Ã¡ll, 0, 1, I, L Ã©s O nÃ©lkÃ¼l.';
+	@override String get roomNotFound => 'Nincs ilyen kÃ³dÃº szoba. Lehet, hogy mÃ¡r bezÃ¡rtÃ¡k.';
 	@override String get roomFull => 'Ez a szoba megtelt.';
-	@override String get roomLocked => 'A házigazda zárolta ezt a szobát.';
-	@override String get relayFull => 'A Watch Together jelenleg túlterhelt. Próbáld újra később.';
-	@override String get unreachable => 'Nem sikerült elérni a Watch Together-relét. Ellenőrizd a kapcsolatot.';
-	@override String get rateLimited => 'Túl sok próbálkozás. Várj egy kicsit, majd próbáld újra.';
-	@override String get clientBlocked => 'A Plezy ezen verziója nem tudja használni a relét. Frissítsd az alkalmazást.';
-	@override String get forbidden => 'Ezt csak a házigazda teheti meg.';
-	@override String get notInRoom => 'Nem vagy szobában.';
-	@override String get alreadyInRoom => 'Már egy szobában vagy.';
-	@override String get resumeFailed => 'Nem sikerült visszacsatlakozni a szobához.';
-	@override String get unsupported => 'A relé ezt nem támogatja.';
-	@override String get generic => 'Hiba történt. Próbáld újra.';
+	@override String get roomLocked => 'A hÃ¡zigazda zÃ¡rolta ezt a szobÃ¡t.';
+	@override String get relayFull => 'A Watch Together jelenleg tÃºlterhelt. PrÃ³bÃ¡ld Ãºjra kÃ©sÅ‘bb.';
+	@override String get unreachable => 'Nem sikerÃ¼lt elÃ©rni a Watch Together-relÃ©t. EllenÅ‘rizd a kapcsolatot.';
+	@override String get rateLimited => 'TÃºl sok prÃ³bÃ¡lkozÃ¡s. VÃ¡rj egy kicsit, majd prÃ³bÃ¡ld Ãºjra.';
+	@override String get clientBlocked => 'A Frenzy ezen verziÃ³ja nem tudja hasznÃ¡lni a relÃ©t. FrissÃ­tsd az alkalmazÃ¡st.';
+	@override String get forbidden => 'Ezt csak a hÃ¡zigazda teheti meg.';
+	@override String get notInRoom => 'Nem vagy szobÃ¡ban.';
+	@override String get alreadyInRoom => 'MÃ¡r egy szobÃ¡ban vagy.';
+	@override String get resumeFailed => 'Nem sikerÃ¼lt visszacsatlakozni a szobÃ¡hoz.';
+	@override String get unsupported => 'A relÃ© ezt nem tÃ¡mogatja.';
+	@override String get generic => 'Hiba tÃ¶rtÃ©nt. PrÃ³bÃ¡ld Ãºjra.';
 }
 
 // Path: downloads.backgroundWarning
@@ -3169,32 +3169,32 @@ class _Translations$downloads$backgroundWarning$hu extends Translations$download
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get bannerBlocked => 'A letöltések leállnak, ha kilépsz az alkalmazásból';
-	@override String get bannerDegraded => 'A háttérbeli letöltések korlátozottak lehetnek';
-	@override String get bannerAction => 'Részletek';
-	@override String get sheetTitle => 'A háttérbeli letöltések le vannak tiltva';
-	@override String get sheetTitleDegraded => 'A háttérbeli letöltések korlátozottak lehetnek';
-	@override String get sheetIntro => 'Az Android megakadályozza, hogy a Plezy megbízhatóan töltsön le a háttérben.';
-	@override String get sheetIntroDegraded => 'Az eszközöd korlátozza, hogy a Plezy mikor tölthet le a háttérben.';
-	@override String get reasonBackgroundRestricted => 'A Plezy háttérbeli használata korlátozva van. Állítsd az akkumulátor- vagy háttérhasználatát „Korlátlan” értékre.';
-	@override String get reasonStandbyRestricted => 'Az Android korlátozott készenléti állapotba helyezte a Plezyt. Állítsd az akkumulátorhasználatát „Korlátlan” értékre.';
-	@override String get reasonDownloadChannelBlocked => 'A letöltési értesítések ki vannak kapcsolva, ezért előfordulhat, hogy a folyamatjelzés és a vezérlők nem érhetők el.';
-	@override String get reasonNotificationsDisabled => 'Az értesítések ki vannak kapcsolva. Android 13 vagy újabb rendszeren szükségesek a hosszú háttérbeli letöltésekhez.';
-	@override String get reasonDataSaver => 'Az Adatforgalom-csökkentő be van kapcsolva, ezért mobiladat-kapcsolaton nem működnek a háttérbeli letöltések. Wi-Fi-n továbbra is működniük kell.';
-	@override String get reasonOemUnknown => 'A letöltések többször leálltak, miközben a Plezy a háttérben futott. Ellenőrizd a Plezy akkumulátor- vagy háttérhasználati beállításait.';
-	@override String get openSettings => 'Beállítások megnyitása';
-	@override String get stillNotWorking => 'Eszközspecifikus segítség';
-	@override String get stillNotWorkingDescription => 'Nézd meg az eszközödhöz tartozó lépéseket, vagy ha a probléma továbbra is fennáll, küldj naplót a Beállítások › Naplók megtekintése menüből.';
-	@override String get dialogTitle => 'A letöltések nem biztos, hogy befejeződnek';
-	@override String get dialogDownloadAnyway => 'Letöltés mégis';
-	@override String get dialogFixFirst => 'Előbb javítom';
-	@override String get statusTile => 'Háttérbeli letöltések';
-	@override String get statusOk => 'Futhat a háttérben';
-	@override String get statusBlocked => 'A rendszerbeállítások blokkolják';
-	@override String get statusDegraded => 'A rendszerbeállítások korlátozzák';
-	@override String get statusUnknown => 'Még nincs ellenőrizve';
-	@override String get settingsUnavailable => 'Ezen az eszközön nem sikerült megnyitni a rendszerbeállításokat';
-	@override String get linkUnavailable => 'Ezen az eszközön nem sikerült megnyitni a dontkillmyapp.com webhelyet';
+	@override String get bannerBlocked => 'A letÃ¶ltÃ©sek leÃ¡llnak, ha kilÃ©psz az alkalmazÃ¡sbÃ³l';
+	@override String get bannerDegraded => 'A hÃ¡ttÃ©rbeli letÃ¶ltÃ©sek korlÃ¡tozottak lehetnek';
+	@override String get bannerAction => 'RÃ©szletek';
+	@override String get sheetTitle => 'A hÃ¡ttÃ©rbeli letÃ¶ltÃ©sek le vannak tiltva';
+	@override String get sheetTitleDegraded => 'A hÃ¡ttÃ©rbeli letÃ¶ltÃ©sek korlÃ¡tozottak lehetnek';
+	@override String get sheetIntro => 'Az Android megakadÃ¡lyozza, hogy a Frenzy megbÃ­zhatÃ³an tÃ¶ltsÃ¶n le a hÃ¡ttÃ©rben.';
+	@override String get sheetIntroDegraded => 'Az eszkÃ¶zÃ¶d korlÃ¡tozza, hogy a Frenzy mikor tÃ¶lthet le a hÃ¡ttÃ©rben.';
+	@override String get reasonBackgroundRestricted => 'A Frenzy hÃ¡ttÃ©rbeli hasznÃ¡lata korlÃ¡tozva van. ÃllÃ­tsd az akkumulÃ¡tor- vagy hÃ¡ttÃ©rhasznÃ¡latÃ¡t â€žKorlÃ¡tlanâ€ Ã©rtÃ©kre.';
+	@override String get reasonStandbyRestricted => 'Az Android korlÃ¡tozott kÃ©szenlÃ©ti Ã¡llapotba helyezte a Plezyt. ÃllÃ­tsd az akkumulÃ¡torhasznÃ¡latÃ¡t â€žKorlÃ¡tlanâ€ Ã©rtÃ©kre.';
+	@override String get reasonDownloadChannelBlocked => 'A letÃ¶ltÃ©si Ã©rtesÃ­tÃ©sek ki vannak kapcsolva, ezÃ©rt elÅ‘fordulhat, hogy a folyamatjelzÃ©s Ã©s a vezÃ©rlÅ‘k nem Ã©rhetÅ‘k el.';
+	@override String get reasonNotificationsDisabled => 'Az Ã©rtesÃ­tÃ©sek ki vannak kapcsolva. Android 13 vagy Ãºjabb rendszeren szÃ¼ksÃ©gesek a hosszÃº hÃ¡ttÃ©rbeli letÃ¶ltÃ©sekhez.';
+	@override String get reasonDataSaver => 'Az Adatforgalom-csÃ¶kkentÅ‘ be van kapcsolva, ezÃ©rt mobiladat-kapcsolaton nem mÅ±kÃ¶dnek a hÃ¡ttÃ©rbeli letÃ¶ltÃ©sek. Wi-Fi-n tovÃ¡bbra is mÅ±kÃ¶dniÃ¼k kell.';
+	@override String get reasonOemUnknown => 'A letÃ¶ltÃ©sek tÃ¶bbszÃ¶r leÃ¡lltak, mikÃ¶zben a Frenzy a hÃ¡ttÃ©rben futott. EllenÅ‘rizd a Frenzy akkumulÃ¡tor- vagy hÃ¡ttÃ©rhasznÃ¡lati beÃ¡llÃ­tÃ¡sait.';
+	@override String get openSettings => 'BeÃ¡llÃ­tÃ¡sok megnyitÃ¡sa';
+	@override String get stillNotWorking => 'EszkÃ¶zspecifikus segÃ­tsÃ©g';
+	@override String get stillNotWorkingDescription => 'NÃ©zd meg az eszkÃ¶zÃ¶dhÃ¶z tartozÃ³ lÃ©pÃ©seket, vagy ha a problÃ©ma tovÃ¡bbra is fennÃ¡ll, kÃ¼ldj naplÃ³t a BeÃ¡llÃ­tÃ¡sok â€º NaplÃ³k megtekintÃ©se menÃ¼bÅ‘l.';
+	@override String get dialogTitle => 'A letÃ¶ltÃ©sek nem biztos, hogy befejezÅ‘dnek';
+	@override String get dialogDownloadAnyway => 'LetÃ¶ltÃ©s mÃ©gis';
+	@override String get dialogFixFirst => 'ElÅ‘bb javÃ­tom';
+	@override String get statusTile => 'HÃ¡ttÃ©rbeli letÃ¶ltÃ©sek';
+	@override String get statusOk => 'Futhat a hÃ¡ttÃ©rben';
+	@override String get statusBlocked => 'A rendszerbeÃ¡llÃ­tÃ¡sok blokkoljÃ¡k';
+	@override String get statusDegraded => 'A rendszerbeÃ¡llÃ­tÃ¡sok korlÃ¡tozzÃ¡k';
+	@override String get statusUnknown => 'MÃ©g nincs ellenÅ‘rizve';
+	@override String get settingsUnavailable => 'Ezen az eszkÃ¶zÃ¶n nem sikerÃ¼lt megnyitni a rendszerbeÃ¡llÃ­tÃ¡sokat';
+	@override String get linkUnavailable => 'Ezen az eszkÃ¶zÃ¶n nem sikerÃ¼lt megnyitni a dontkillmyapp.com webhelyet';
 }
 
 // Path: downloads.groupings
@@ -3204,8 +3204,8 @@ class _Translations$downloads$groupings$hu extends Translations$downloads$groupi
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get library => 'Könyvtár';
-	@override String get collections => 'Gyűjtemények';
+	@override String get library => 'KÃ¶nyvtÃ¡r';
+	@override String get collections => 'GyÅ±jtemÃ©nyek';
 }
 
 // Path: companionRemote.session
@@ -3215,18 +3215,18 @@ class _Translations$companionRemote$session$hu extends Translations$companionRem
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get startingServer => 'Távirányító-szerver indítása...';
-	@override String get hostAddress => 'Gazdagép címe';
+	@override String get startingServer => 'TÃ¡virÃ¡nyÃ­tÃ³-szerver indÃ­tÃ¡sa...';
+	@override String get hostAddress => 'GazdagÃ©p cÃ­me';
 	@override String get connected => 'Csatlakoztatva';
-	@override String get serverRunning => 'A távirányító-szerver aktív';
-	@override String get serverStopped => 'A távirányító-szerver leállítva';
-	@override String get serverRunningDescription => 'A hálózaton lévő mobileszközök csatlakozhatnak ehhez az alkalmazáshoz';
-	@override String get serverStoppedDescription => 'Indítsd el a szervert, hogy a mobileszközök csatlakozhassanak';
-	@override String get usePhoneToControl => 'Használd a mobileszközödet az alkalmazás vezérléséhez';
-	@override String get startServer => 'Szerver indítása';
-	@override String get stopServer => 'Szerver leállítása';
-	@override String get minimize => 'Kis méret';
-	@override String get manualAddressHint => 'Kézi kapcsolódási cím:';
+	@override String get serverRunning => 'A tÃ¡virÃ¡nyÃ­tÃ³-szerver aktÃ­v';
+	@override String get serverStopped => 'A tÃ¡virÃ¡nyÃ­tÃ³-szerver leÃ¡llÃ­tva';
+	@override String get serverRunningDescription => 'A hÃ¡lÃ³zaton lÃ©vÅ‘ mobileszkÃ¶zÃ¶k csatlakozhatnak ehhez az alkalmazÃ¡shoz';
+	@override String get serverStoppedDescription => 'IndÃ­tsd el a szervert, hogy a mobileszkÃ¶zÃ¶k csatlakozhassanak';
+	@override String get usePhoneToControl => 'HasznÃ¡ld a mobileszkÃ¶zÃ¶det az alkalmazÃ¡s vezÃ©rlÃ©sÃ©hez';
+	@override String get startServer => 'Szerver indÃ­tÃ¡sa';
+	@override String get stopServer => 'Szerver leÃ¡llÃ­tÃ¡sa';
+	@override String get minimize => 'Kis mÃ©ret';
+	@override String get manualAddressHint => 'KÃ©zi kapcsolÃ³dÃ¡si cÃ­m:';
 }
 
 // Path: companionRemote.pairing
@@ -3236,21 +3236,21 @@ class _Translations$companionRemote$pairing$hu extends Translations$companionRem
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get discoveryDescription => 'Az azonos Plex-fiókot használó Plezy-eszközök itt jelennek meg';
+	@override String get discoveryDescription => 'Az azonos Plex-fiÃ³kot hasznÃ¡lÃ³ Frenzy-eszkÃ¶zÃ¶k itt jelennek meg';
 	@override String get hostAddressHint => '192.168.1.100:48632';
-	@override String get connecting => 'Csatlakozás...';
-	@override String get searchingForDevices => 'Eszközök keresése...';
-	@override String get noDevicesFound => 'Nem találhatók eszközök a hálózaton';
-	@override String get noDevicesHint => 'Nyisd meg a Plezyt asztali gépen, és használd ugyanazt a Wi-Fi-hálózatot';
-	@override String get availableDevices => 'Elérhető eszközök';
-	@override String get manualConnection => 'Kézi csatlakozás';
-	@override String get cryptoInitFailed => 'Nem sikerült elindítani a biztonságos kapcsolatot. Először jelentkezz be a Plexbe.';
-	@override String get validationHostRequired => 'Add meg a gazdagép címét';
-	@override String get validationHostFormat => 'A formátumnak IP:port kell lennie (pl. 192.168.1.100:48632)';
-	@override String get connectionTimedOut => 'A csatlakozás túllépte az időkorlátot. Használd ugyanazt a hálózatot mindkét eszközön.';
-	@override String get sessionNotFound => 'Az eszköz nem található. Győződj meg arról, hogy a Plezy fut a gazdagépen.';
-	@override String get authFailed => 'A hitelesítés nem sikerült. Mindkét eszközön ugyanazt a Plex-fiókot kell használni.';
-	@override String failedToConnect({required Object error}) => 'Nem sikerült a csatlakozás: ${error}';
+	@override String get connecting => 'CsatlakozÃ¡s...';
+	@override String get searchingForDevices => 'EszkÃ¶zÃ¶k keresÃ©se...';
+	@override String get noDevicesFound => 'Nem talÃ¡lhatÃ³k eszkÃ¶zÃ¶k a hÃ¡lÃ³zaton';
+	@override String get noDevicesHint => 'Nyisd meg a Plezyt asztali gÃ©pen, Ã©s hasznÃ¡ld ugyanazt a Wi-Fi-hÃ¡lÃ³zatot';
+	@override String get availableDevices => 'ElÃ©rhetÅ‘ eszkÃ¶zÃ¶k';
+	@override String get manualConnection => 'KÃ©zi csatlakozÃ¡s';
+	@override String get cryptoInitFailed => 'Nem sikerÃ¼lt elindÃ­tani a biztonsÃ¡gos kapcsolatot. ElÅ‘szÃ¶r jelentkezz be a Plexbe.';
+	@override String get validationHostRequired => 'Add meg a gazdagÃ©p cÃ­mÃ©t';
+	@override String get validationHostFormat => 'A formÃ¡tumnak IP:port kell lennie (pl. 192.168.1.100:48632)';
+	@override String get connectionTimedOut => 'A csatlakozÃ¡s tÃºllÃ©pte az idÅ‘korlÃ¡tot. HasznÃ¡ld ugyanazt a hÃ¡lÃ³zatot mindkÃ©t eszkÃ¶zÃ¶n.';
+	@override String get sessionNotFound => 'Az eszkÃ¶z nem talÃ¡lhatÃ³. GyÅ‘zÅ‘dj meg arrÃ³l, hogy a Frenzy fut a gazdagÃ©pen.';
+	@override String get authFailed => 'A hitelesÃ­tÃ©s nem sikerÃ¼lt. MindkÃ©t eszkÃ¶zÃ¶n ugyanazt a Plex-fiÃ³kot kell hasznÃ¡lni.';
+	@override String failedToConnect({required Object error}) => 'Nem sikerÃ¼lt a csatlakozÃ¡s: ${error}';
 }
 
 // Path: companionRemote.remote
@@ -3260,33 +3260,33 @@ class _Translations$companionRemote$remote$hu extends Translations$companionRemo
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get disconnectConfirm => 'Bontod a kapcsolatot a távoli munkamenettel?';
-	@override String get reconnecting => 'Újracsatlakozás...';
-	@override String attemptOf({required Object current}) => '${current} / 5 próbálkozás';
-	@override String get retryNow => 'Újrapróbálkozás most';
-	@override String get tabRemote => 'Távirányító';
-	@override String get tabPlay => 'Lejátszás';
+	@override String get disconnectConfirm => 'Bontod a kapcsolatot a tÃ¡voli munkamenettel?';
+	@override String get reconnecting => 'ÃšjracsatlakozÃ¡s...';
+	@override String attemptOf({required Object current}) => '${current} / 5 prÃ³bÃ¡lkozÃ¡s';
+	@override String get retryNow => 'ÃšjraprÃ³bÃ¡lkozÃ¡s most';
+	@override String get tabRemote => 'TÃ¡virÃ¡nyÃ­tÃ³';
+	@override String get tabPlay => 'LejÃ¡tszÃ¡s';
 	@override String get tabMore => 'Egyebek';
-	@override String get menu => 'Menü';
-	@override String get tabNavigation => 'Navigációs lap';
-	@override String get tabDiscover => 'Felfedezés';
-	@override String get tabLibraries => 'Könyvtárak';
-	@override String get tabSearch => 'Keresés';
-	@override String get tabDownloads => 'Letöltések';
-	@override String get tabSettings => 'Beállítások';
-	@override String get previous => 'Előző';
-	@override String get playPause => 'Lejátszás/Szünet';
-	@override String get next => 'Következő';
-	@override String get seekBack => 'Visszatekerés';
-	@override String get stop => 'Leállítás';
-	@override String get seekForward => 'Előretekerés';
-	@override String get volume => 'Hangerő';
-	@override String get volumeDown => 'Hangerő le';
-	@override String get volumeUp => 'Hangerő fel';
-	@override String get fullscreen => 'Teljes képernyő';
+	@override String get menu => 'MenÃ¼';
+	@override String get tabNavigation => 'NavigÃ¡ciÃ³s lap';
+	@override String get tabDiscover => 'FelfedezÃ©s';
+	@override String get tabLibraries => 'KÃ¶nyvtÃ¡rak';
+	@override String get tabSearch => 'KeresÃ©s';
+	@override String get tabDownloads => 'LetÃ¶ltÃ©sek';
+	@override String get tabSettings => 'BeÃ¡llÃ­tÃ¡sok';
+	@override String get previous => 'ElÅ‘zÅ‘';
+	@override String get playPause => 'LejÃ¡tszÃ¡s/SzÃ¼net';
+	@override String get next => 'KÃ¶vetkezÅ‘';
+	@override String get seekBack => 'VisszatekerÃ©s';
+	@override String get stop => 'LeÃ¡llÃ­tÃ¡s';
+	@override String get seekForward => 'ElÅ‘retekerÃ©s';
+	@override String get volume => 'HangerÅ‘';
+	@override String get volumeDown => 'HangerÅ‘ le';
+	@override String get volumeUp => 'HangerÅ‘ fel';
+	@override String get fullscreen => 'Teljes kÃ©pernyÅ‘';
 	@override String get subtitles => 'Feliratok';
 	@override String get audio => 'Hang';
-	@override String get searchHint => 'Keresés az asztali gépen...';
+	@override String get searchHint => 'KeresÃ©s az asztali gÃ©pen...';
 }
 
 // Path: companionRemote.errors
@@ -3296,13 +3296,13 @@ class _Translations$companionRemote$errors$hu extends Translations$companionRemo
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get noNetworkInterface => 'Nem található hálózati csatoló';
-	@override String get authenticationFailed => 'A hitelesítés nem sikerült';
-	@override String serverStartFailed({required Object error}) => 'Nem sikerült elindítani a távirányító-szervert: ${error}';
-	@override String commandFailed({required Object error}) => 'Nem sikerült elküldeni a távoli parancsot: ${error}';
-	@override String get joinTimedOut => 'Időtúllépés a munkamenethez való csatlakozáskor';
-	@override String get failedToConnectAnyAddress => 'Egyetlen címhez sem sikerült csatlakozni';
-	@override String connectionLostAfterAttempts({required Object attempts}) => 'A kapcsolat megszakadt ${attempts} próbálkozás után';
+	@override String get noNetworkInterface => 'Nem talÃ¡lhatÃ³ hÃ¡lÃ³zati csatolÃ³';
+	@override String get authenticationFailed => 'A hitelesÃ­tÃ©s nem sikerÃ¼lt';
+	@override String serverStartFailed({required Object error}) => 'Nem sikerÃ¼lt elindÃ­tani a tÃ¡virÃ¡nyÃ­tÃ³-szervert: ${error}';
+	@override String commandFailed({required Object error}) => 'Nem sikerÃ¼lt elkÃ¼ldeni a tÃ¡voli parancsot: ${error}';
+	@override String get joinTimedOut => 'IdÅ‘tÃºllÃ©pÃ©s a munkamenethez valÃ³ csatlakozÃ¡skor';
+	@override String get failedToConnectAnyAddress => 'Egyetlen cÃ­mhez sem sikerÃ¼lt csatlakozni';
+	@override String connectionLostAfterAttempts({required Object attempts}) => 'A kapcsolat megszakadt ${attempts} prÃ³bÃ¡lkozÃ¡s utÃ¡n';
 	@override String get connectionLost => 'A kapcsolat megszakadt';
 }
 
@@ -3327,8 +3327,8 @@ class _Translations$services$simklReconnect$hu extends Translations$services$sim
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Simkl újracsatlakoztatása';
-	@override String get subtitle => 'A Simkl kivezeti a kapcsolat által használt bejelentkezési módot. Az újracsatlakozás megnyitja a simkl.com oldalt, ahol jóváhagyhatod a Plezyt — a Plezy sosem látja a jelszavadat. A megtekintési előzményeid a Simklen maradnak.';
+	@override String get title => 'Simkl ÃºjracsatlakoztatÃ¡sa';
+	@override String get subtitle => 'A Simkl kivezeti a kapcsolat Ã¡ltal hasznÃ¡lt bejelentkezÃ©si mÃ³dot. Az ÃºjracsatlakozÃ¡s megnyitja a simkl.com oldalt, ahol jÃ³vÃ¡hagyhatod a Plezyt â€” a Frenzy sosem lÃ¡tja a jelszavadat. A megtekintÃ©si elÅ‘zmÃ©nyeid a Simklen maradnak.';
 }
 
 // Path: services.deviceCode
@@ -3338,12 +3338,12 @@ class _Translations$services$deviceCode$hu extends Translations$services$deviceC
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String title({required Object service}) => 'Plezy aktiválása a következőn: ${service}';
-	@override String get instructions => 'Olvasd be a QR-kódot, vagy nyisd meg az alábbi címet, és írd be ezt a kódot:';
-	@override String openToActivate({required Object service}) => 'Nyisd meg a(z) ${service} oldalt az aktiváláshoz';
-	@override String get copyCode => 'Aktiválási kód másolása';
-	@override String get waitingForAuthorization => 'Várakozás az engedélyezésre…';
-	@override String get codeCopied => 'Kód másolva';
+	@override String title({required Object service}) => 'Frenzy aktivÃ¡lÃ¡sa a kÃ¶vetkezÅ‘n: ${service}';
+	@override String get instructions => 'Olvasd be a QR-kÃ³dot, vagy nyisd meg az alÃ¡bbi cÃ­met, Ã©s Ã­rd be ezt a kÃ³dot:';
+	@override String openToActivate({required Object service}) => 'Nyisd meg a(z) ${service} oldalt az aktivÃ¡lÃ¡shoz';
+	@override String get copyCode => 'AktivÃ¡lÃ¡si kÃ³d mÃ¡solÃ¡sa';
+	@override String get waitingForAuthorization => 'VÃ¡rakozÃ¡s az engedÃ©lyezÃ©sreâ€¦';
+	@override String get codeCopied => 'KÃ³d mÃ¡solva';
 }
 
 // Path: services.oauthProxy
@@ -3353,9 +3353,9 @@ class _Translations$services$oauthProxy$hu extends Translations$services$oauthPr
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String title({required Object service}) => 'Bejelentkezés ide: ${service}';
-	@override String get body => 'Olvasd be ezt a QR-kódot vagy nyisd meg az URL-t bármelyik eszközön.';
-	@override String openToSignIn({required Object service}) => 'Nyisd meg a(z) ${service} oldalt a bejelentkezéshez';
+	@override String title({required Object service}) => 'BejelentkezÃ©s ide: ${service}';
+	@override String get body => 'Olvasd be ezt a QR-kÃ³dot vagy nyisd meg az URL-t bÃ¡rmelyik eszkÃ¶zÃ¶n.';
+	@override String openToSignIn({required Object service}) => 'Nyisd meg a(z) ${service} oldalt a bejelentkezÃ©shez';
 }
 
 // Path: services.pendingAuth
@@ -3365,8 +3365,8 @@ class _Translations$services$pendingAuth$hu extends Translations$services$pendin
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get copyUrl => 'Bejelentkezési URL másolása';
-	@override String get urlCopied => 'URL másolva';
+	@override String get copyUrl => 'BejelentkezÃ©si URL mÃ¡solÃ¡sa';
+	@override String get urlCopied => 'URL mÃ¡solva';
 }
 
 // Path: services.libraryFilter
@@ -3376,18 +3376,18 @@ class _Translations$services$libraryFilter$hu extends Translations$services$libr
 	final TranslationsHu _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Könyvtárszűrő';
-	@override String get subtitleAllSyncing => 'Minden könyvtár szinkronizálása';
-	@override String get subtitleNoneSyncing => 'Nincs szinkronizálás';
-	@override String subtitleBlocked({required Object count}) => '${count} kizárva';
-	@override String subtitleAllowed({required Object count}) => '${count} engedélyezve';
-	@override String get mode => 'Szűrési mód';
-	@override String get modeBlacklist => 'Tiltólista';
-	@override String get modeWhitelist => 'Engedélyezőlista';
-	@override String get modeHintBlacklist => 'Minden könyvtár szinkronizálása az alább bejelöltek kivételével.';
-	@override String get modeHintWhitelist => 'Csak az alább bejelölt könyvtárak szinkronizálása.';
-	@override String get libraries => 'Könyvtárak';
-	@override String get noLibraries => 'Nincsenek elérhető könyvtárak';
+	@override String get title => 'KÃ¶nyvtÃ¡rszÅ±rÅ‘';
+	@override String get subtitleAllSyncing => 'Minden kÃ¶nyvtÃ¡r szinkronizÃ¡lÃ¡sa';
+	@override String get subtitleNoneSyncing => 'Nincs szinkronizÃ¡lÃ¡s';
+	@override String subtitleBlocked({required Object count}) => '${count} kizÃ¡rva';
+	@override String subtitleAllowed({required Object count}) => '${count} engedÃ©lyezve';
+	@override String get mode => 'SzÅ±rÃ©si mÃ³d';
+	@override String get modeBlacklist => 'TiltÃ³lista';
+	@override String get modeWhitelist => 'EngedÃ©lyezÅ‘lista';
+	@override String get modeHintBlacklist => 'Minden kÃ¶nyvtÃ¡r szinkronizÃ¡lÃ¡sa az alÃ¡bb bejelÃ¶ltek kivÃ©telÃ©vel.';
+	@override String get modeHintWhitelist => 'Csak az alÃ¡bb bejelÃ¶lt kÃ¶nyvtÃ¡rak szinkronizÃ¡lÃ¡sa.';
+	@override String get libraries => 'KÃ¶nyvtÃ¡rak';
+	@override String get noLibraries => 'Nincsenek elÃ©rhetÅ‘ kÃ¶nyvtÃ¡rak';
 }
 
 /// The flat map containing all translations for locale <hu>.
@@ -3398,27 +3398,27 @@ class _Translations$services$libraryFilter$hu extends Translations$services$libr
 extension on TranslationsHu {
 	dynamic _flatMapFunction(String path) {
 		return switch (path) {
-			'app.title' => 'Plezy',
-			'appIcon.title' => 'Alkalmazásikon',
-			'appIcon.defaultIcon' => 'Alapértelmezett',
+			'app.title' => 'Frenzy',
+			'appIcon.title' => 'AlkalmazÃ¡sikon',
+			'appIcon.defaultIcon' => 'AlapÃ©rtelmezett',
 			'appIcon.current' => 'Jelenlegi ikon',
-			'appIcon.locked' => 'A Téma- és ikoncsomag része',
-			'appIcon.lockedHint' => 'Az alternatív ikonok a Téma- és ikoncsomag részei.',
-			'appIcon.changeFailed' => 'Nem sikerült módosítani az alkalmazásikont',
-			'appIcon.launcherHint' => 'Az új ikon azután jelenik meg a kezdőképernyőn, hogy kiléptél a Plezyből.',
-			'appIcon.tvLauncherHint' => 'Az új banner azután jelenik meg, hogy kiléptél a Plezyből. Az Android TV a TV újraindításáig még a régit is mutathatja.',
-			'appIcon.names.midnight' => 'Éjfél',
-			'appIcon.names.ember' => 'Parázs',
-			'appIcon.names.paper' => 'Papír',
+			'appIcon.locked' => 'A TÃ©ma- Ã©s ikoncsomag rÃ©sze',
+			'appIcon.lockedHint' => 'Az alternatÃ­v ikonok a TÃ©ma- Ã©s ikoncsomag rÃ©szei.',
+			'appIcon.changeFailed' => 'Nem sikerÃ¼lt mÃ³dosÃ­tani az alkalmazÃ¡sikont',
+			'appIcon.launcherHint' => 'Az Ãºj ikon azutÃ¡n jelenik meg a kezdÅ‘kÃ©pernyÅ‘n, hogy kilÃ©ptÃ©l a PlezybÅ‘l.',
+			'appIcon.tvLauncherHint' => 'Az Ãºj banner azutÃ¡n jelenik meg, hogy kilÃ©ptÃ©l a PlezybÅ‘l. Az Android TV a TV ÃºjraindÃ­tÃ¡sÃ¡ig mÃ©g a rÃ©git is mutathatja.',
+			'appIcon.names.midnight' => 'Ã‰jfÃ©l',
+			'appIcon.names.ember' => 'ParÃ¡zs',
+			'appIcon.names.paper' => 'PapÃ­r',
 			'appIcon.names.oled' => 'OLED',
 			'appIcon.names.line' => 'Vonal',
-			'appIcon.names.ocean' => 'Óceán',
+			'appIcon.names.ocean' => 'Ã“ceÃ¡n',
 			'appIcon.names.ultraviolet' => 'Ultraibolya',
 			'appIcon.names.matcha' => 'Matcha',
 			'appIcon.names.sunset' => 'Naplemente',
 			'appIcon.names.gold' => 'Arany',
-			'appIcon.names.titanium' => 'Titán',
-			'appIcon.names.glass' => 'Üveg',
+			'appIcon.names.titanium' => 'TitÃ¡n',
+			'appIcon.names.glass' => 'Ãœveg',
 			'appIcon.names.crt' => 'CRT',
 			'appIcon.names.vhs' => 'VHS',
 			'appIcon.names.synthwave' => 'Synthwave',
@@ -3427,74 +3427,74 @@ extension on TranslationsHu {
 			'appIcon.names.sticker' => 'Matrica',
 			'appIcon.names.ticket' => 'Jegy',
 			'appIcon.names.pop' => 'Pop',
-			'appIcon.names.strata' => 'Rétegek',
+			'appIcon.names.strata' => 'RÃ©tegek',
 			'appIcon.names.facet' => 'Fazetta',
 			'appIcon.names.tilde' => 'Tilde',
-			'auth.signInWithPlex' => 'Bejelentkezés Plexszel',
-			'auth.showQRCode' => 'QR-kód megjelenítése',
-			'auth.authenticate' => 'Hitelesítés',
-			'auth.authenticationTimeout' => 'A hitelesítés időtúllépés miatt megszakadt. Próbáld újra.',
-			'auth.scanQRToSignIn' => 'Olvasd be ezt a QR-kódot a bejelentkezéshez',
-			'auth.waitingForAuth' => 'Várakozás a hitelesítésre...\nJelentkezz be a böngésződben.',
-			'auth.useBrowser' => 'Böngésző használata',
+			'auth.signInWithPlex' => 'BejelentkezÃ©s Plexszel',
+			'auth.showQRCode' => 'QR-kÃ³d megjelenÃ­tÃ©se',
+			'auth.authenticate' => 'HitelesÃ­tÃ©s',
+			'auth.authenticationTimeout' => 'A hitelesÃ­tÃ©s idÅ‘tÃºllÃ©pÃ©s miatt megszakadt. PrÃ³bÃ¡ld Ãºjra.',
+			'auth.scanQRToSignIn' => 'Olvasd be ezt a QR-kÃ³dot a bejelentkezÃ©shez',
+			'auth.waitingForAuth' => 'VÃ¡rakozÃ¡s a hitelesÃ­tÃ©sre...\nJelentkezz be a bÃ¶ngÃ©szÅ‘dben.',
+			'auth.useBrowser' => 'BÃ¶ngÃ©szÅ‘ hasznÃ¡lata',
 			'auth.or' => 'vagy',
-			'auth.connectToMediaBrowser' => ({required Object product}) => 'Csatlakozás a(z) ${product} szolgáltatáshoz',
+			'auth.connectToMediaBrowser' => ({required Object product}) => 'CsatlakozÃ¡s a(z) ${product} szolgÃ¡ltatÃ¡shoz',
 			'auth.quickConnect' => 'Quick Connect',
-			'auth.useQuickConnect' => 'Quick Connect használata',
-			'auth.quickConnectInstructions' => 'Nyisd meg a Quick Connect-et a Jellyfinben, és add meg ezt a kódot.',
-			'auth.quickConnectWaiting' => 'Várakozás a jóváhagyásra…',
-			'auth.quickConnectCancel' => 'Mégse',
-			'auth.quickConnectExpired' => 'A Quick Connect kód lejárt. Próbáld újra.',
-			'auth.localDataRecoveryRequired' => 'A Plezy nem tudta biztonságosan helyreállítani a helyi bejelentkezés és a függőben lévő lejátszás adatait. Jelentkezz be újra.',
-			'auth.pinCheckRejected' => 'A Plex PIN ellenőrzését elutasították',
-			'common.cancel' => 'Mégse',
-			'common.save' => 'Mentés',
-			'common.close' => 'Bezárás',
-			'common.clear' => 'Törlés',
-			'common.reset' => 'Visszaállítás',
-			'common.later' => 'Később',
-			'common.submit' => 'Beküldés',
-			'common.confirm' => 'Megerősítés',
-			'common.retry' => 'Újra',
-			'common.logout' => 'Kijelentkezés',
+			'auth.useQuickConnect' => 'Quick Connect hasznÃ¡lata',
+			'auth.quickConnectInstructions' => 'Nyisd meg a Quick Connect-et a Jellyfinben, Ã©s add meg ezt a kÃ³dot.',
+			'auth.quickConnectWaiting' => 'VÃ¡rakozÃ¡s a jÃ³vÃ¡hagyÃ¡sraâ€¦',
+			'auth.quickConnectCancel' => 'MÃ©gse',
+			'auth.quickConnectExpired' => 'A Quick Connect kÃ³d lejÃ¡rt. PrÃ³bÃ¡ld Ãºjra.',
+			'auth.localDataRecoveryRequired' => 'A Frenzy nem tudta biztonsÃ¡gosan helyreÃ¡llÃ­tani a helyi bejelentkezÃ©s Ã©s a fÃ¼ggÅ‘ben lÃ©vÅ‘ lejÃ¡tszÃ¡s adatait. Jelentkezz be Ãºjra.',
+			'auth.pinCheckRejected' => 'A Plex PIN ellenÅ‘rzÃ©sÃ©t elutasÃ­tottÃ¡k',
+			'common.cancel' => 'MÃ©gse',
+			'common.save' => 'MentÃ©s',
+			'common.close' => 'BezÃ¡rÃ¡s',
+			'common.clear' => 'TÃ¶rlÃ©s',
+			'common.reset' => 'VisszaÃ¡llÃ­tÃ¡s',
+			'common.later' => 'KÃ©sÅ‘bb',
+			'common.submit' => 'BekÃ¼ldÃ©s',
+			'common.confirm' => 'MegerÅ‘sÃ­tÃ©s',
+			'common.retry' => 'Ãšjra',
+			'common.logout' => 'KijelentkezÃ©s',
 			'common.unknown' => 'Ismeretlen',
-			'common.refresh' => 'Frissítés',
+			'common.refresh' => 'FrissÃ­tÃ©s',
 			'common.yes' => 'Igen',
 			'common.no' => 'Nem',
-			'common.delete' => 'Törlés',
-			'common.edit' => 'Szerkesztés',
-			'common.shuffle' => 'Véletlenszerű lejátszás',
-			'common.addTo' => 'Hozzáadás...',
-			'common.createNew' => 'Új létrehozása',
-			'common.connect' => 'Csatlakozás',
-			'common.disconnect' => 'Kapcsolat bontása',
-			'common.play' => 'Lejátszás',
-			'common.pause' => 'Szünet',
-			'common.resume' => 'Folytatás',
+			'common.delete' => 'TÃ¶rlÃ©s',
+			'common.edit' => 'SzerkesztÃ©s',
+			'common.shuffle' => 'VÃ©letlenszerÅ± lejÃ¡tszÃ¡s',
+			'common.addTo' => 'HozzÃ¡adÃ¡s...',
+			'common.createNew' => 'Ãšj lÃ©trehozÃ¡sa',
+			'common.connect' => 'CsatlakozÃ¡s',
+			'common.disconnect' => 'Kapcsolat bontÃ¡sa',
+			'common.play' => 'LejÃ¡tszÃ¡s',
+			'common.pause' => 'SzÃ¼net',
+			'common.resume' => 'FolytatÃ¡s',
 			'common.error' => 'Hiba',
-			'common.search' => 'Keresés',
-			'common.home' => 'Kezdőlap',
+			'common.search' => 'KeresÃ©s',
+			'common.home' => 'KezdÅ‘lap',
 			'common.back' => 'Vissza',
-			'common.settings' => 'Beállítások',
-			'common.mute' => 'Némítás',
+			'common.settings' => 'BeÃ¡llÃ­tÃ¡sok',
+			'common.mute' => 'NÃ©mÃ­tÃ¡s',
 			'common.ok' => 'OK',
 			'common.off' => 'Ki',
-			'common.options' => 'Lehetőségek',
-			'common.seasonNumber' => ({required Object number}) => '${number}. évad',
-			'common.episodeNumberTitle' => ({required Object number, required Object title}) => '${number}. epizód - ${title}',
+			'common.options' => 'LehetÅ‘sÃ©gek',
+			'common.seasonNumber' => ({required Object number}) => '${number}. Ã©vad',
+			'common.episodeNumberTitle' => ({required Object number, required Object title}) => '${number}. epizÃ³d - ${title}',
 			'common.chapterNumber' => ({required Object number}) => '${number}. fejezet',
-			'common.reconnect' => 'Újracsatlakozás',
-			'common.viewAll' => 'Összes megtekintése',
-			'common.checkingNetwork' => 'Hálózat ellenőrzése...',
-			'common.loadingServers' => 'Szerverek betöltése...',
-			'common.connectingToServers' => 'Csatlakozás a szerverekhez...',
-			'common.startingOfflineMode' => 'Kapcsolat nélküli mód indítása...',
-			'common.loading' => 'Betöltés...',
-			'common.fullscreen' => 'Teljes képernyő',
-			'common.exitFullscreen' => 'Kilépés a teljes képernyőből',
-			'common.pressBackAgainToExit' => 'A kilépéshez nyomd meg újra a Vissza gombot',
+			'common.reconnect' => 'ÃšjracsatlakozÃ¡s',
+			'common.viewAll' => 'Ã–sszes megtekintÃ©se',
+			'common.checkingNetwork' => 'HÃ¡lÃ³zat ellenÅ‘rzÃ©se...',
+			'common.loadingServers' => 'Szerverek betÃ¶ltÃ©se...',
+			'common.connectingToServers' => 'CsatlakozÃ¡s a szerverekhez...',
+			'common.startingOfflineMode' => 'Kapcsolat nÃ©lkÃ¼li mÃ³d indÃ­tÃ¡sa...',
+			'common.loading' => 'BetÃ¶ltÃ©s...',
+			'common.fullscreen' => 'Teljes kÃ©pernyÅ‘',
+			'common.exitFullscreen' => 'KilÃ©pÃ©s a teljes kÃ©pernyÅ‘bÅ‘l',
+			'common.pressBackAgainToExit' => 'A kilÃ©pÃ©shez nyomd meg Ãºjra a Vissza gombot',
 			'common.ratingSource.critic' => 'Kritikusok',
-			'common.ratingSource.audience' => 'Közönség',
+			'common.ratingSource.audience' => 'KÃ¶zÃ¶nsÃ©g',
 			'common.ratingSource.imdb' => 'IMDb',
 			'common.ratingSource.tmdb' => 'TMDB',
 			'common.ratingSource.rottenTomatoes' => 'Rotten Tomatoes',
@@ -3503,7 +3503,7 @@ extension on TranslationsHu {
 			'common.ratingSource.anilist' => 'AniList',
 			'common.ratingSource.trakt' => 'Trakt',
 			'common.ratingSource.rottenTomatoesCritic' => 'Rotten Tomatoes kritikusok',
-			'common.ratingSource.rottenTomatoesAudience' => 'Rotten Tomatoes közönség',
+			'common.ratingSource.rottenTomatoesAudience' => 'Rotten Tomatoes kÃ¶zÃ¶nsÃ©g',
 			'common.ratingSource.metacritic' => 'Metacritic',
 			'common.ratingSource.letterboxd' => 'Letterboxd',
 			'common.notAvailable' => 'N/A',
@@ -3511,1940 +3511,1940 @@ extension on TranslationsHu {
 			'common.letterKeys' => 'ABC',
 			'common.mediaKind.movie' => 'Film',
 			'common.mediaKind.show' => 'Sorozat',
-			'common.mediaKind.season' => 'Évad',
-			'common.mediaKind.episode' => 'Epizód',
-			'common.mediaKind.artist' => 'Előadó',
+			'common.mediaKind.season' => 'Ã‰vad',
+			'common.mediaKind.episode' => 'EpizÃ³d',
+			'common.mediaKind.artist' => 'ElÅ‘adÃ³',
 			'common.mediaKind.album' => 'Album',
-			'common.mediaKind.track' => 'Szám',
-			'common.mediaKind.collection' => 'Gyűjtemény',
-			'common.mediaKind.playlist' => 'Lejátszási lista',
+			'common.mediaKind.track' => 'SzÃ¡m',
+			'common.mediaKind.collection' => 'GyÅ±jtemÃ©ny',
+			'common.mediaKind.playlist' => 'LejÃ¡tszÃ¡si lista',
 			'common.mediaKind.clip' => 'Klip',
-			'common.mediaKind.photo' => 'Fénykép',
+			'common.mediaKind.photo' => 'FÃ©nykÃ©p',
 			'common.mediaKind.folder' => 'Mappa',
 			'screens.licenses' => 'Licencek',
-			'screens.switchProfile' => 'Profilváltás',
-			'screens.subtitleStyling' => 'Feliratok stílusa',
+			'screens.switchProfile' => 'ProfilvÃ¡ltÃ¡s',
+			'screens.subtitleStyling' => 'Feliratok stÃ­lusa',
 			'screens.mpvConfig' => 'mpv.conf',
-			'screens.logs' => 'Naplók',
-			'update.available' => 'Frissítés érhető el',
-			'update.versionAvailable' => ({required Object version}) => 'A(z) ${version} verzió elérhető',
+			'screens.logs' => 'NaplÃ³k',
+			'update.available' => 'FrissÃ­tÃ©s Ã©rhetÅ‘ el',
+			'update.versionAvailable' => ({required Object version}) => 'A(z) ${version} verziÃ³ elÃ©rhetÅ‘',
 			'update.currentVersion' => ({required Object version}) => 'Jelenlegi: ${version}',
-			'update.skipVersion' => 'Verzió kihagyása',
-			'update.viewRelease' => 'Kiadási megjegyzések',
-			'update.latestVersion' => 'A legújabb verziót használod',
-			'update.checkFailed' => 'Nem sikerült az újabb frissítések ellenőrzése',
-			'supporter.title' => 'Téma- és ikoncsomag',
-			'supporter.intro' => 'Opcionális, egyszeri vásárlás kozmetikai extrákkal:',
-			'supporter.presetThemes' => 'Előre beállított témák',
-			'supporter.presetThemesDescription' => 'Parázs, Gleccser, Erdő, Szilva és Papír',
-			'supporter.customTheme' => 'Egyéni téma',
-			'supporter.customThemeDescription' => 'Minden színt te választasz ki',
-			'supporter.appIcons' => 'Alkalmazásikonok',
-			'supporter.appIconsDescription' => 'Válassz egy alternatív Plezy-ikont',
-			'supporter.buy' => ({required Object price}) => 'Megvásárlás: ${price}',
-			'supporter.loadingPrice' => 'Ár betöltése...',
-			'supporter.restore' => 'Vásárlások visszaállítása',
-			'supporter.pending' => 'A vásárlásod fizetésre vagy jóváhagyásra vár. Az extrák azonnal feloldódnak, amint az áruház lezárja a folyamatot.',
-			'supporter.thankYouTitle' => 'Köszönjük a vásárlást',
-			'supporter.thankYouBody' => 'A Téma- és ikoncsomag fel van oldva.',
-			'supporter.tileSubtitle' => 'Témák és alkalmazásikonok feloldása egyszeri vásárlással',
-			'supporter.tileSubtitleThemesOnly' => 'Témák feloldása egyszeri vásárlással',
-			'supporter.tileUnlocked' => 'Feloldva — köszönjük a vásárlást',
-			'supporter.errors.storeUnavailable' => 'A vásárlás nem érhető el. Ellenőrizd, hogy be vagy-e jelentkezve az áruházba, és engedélyezett-e a vásárlás ezen az eszközön.',
-			'supporter.errors.productNotFound' => 'A Téma- és ikoncsomag jelenleg nem érhető el az áruházadban.',
-			'supporter.errors.productQueryFailed' => 'Nem sikerült betölteni az árat. Ellenőrizd a kapcsolatot, majd próbáld újra.',
-			'supporter.errors.purchaseFailed' => 'A vásárlás nem sikerült. Próbáld újra.',
-			'supporter.errors.restoreFailed' => 'Nem sikerült elérni az áruházat a vásárlás visszaállításához. Próbáld újra.',
-			'supporter.errors.nothingToRestore' => 'Ehhez az áruházfiókhoz nem található Téma- és ikoncsomag-vásárlás.',
-			'settings.title' => 'Beállítások',
-			'settings.supportDeveloper' => 'Plezy támogatása',
-			'settings.supportDeveloperDescription' => 'A fejlesztés támogatása Liberapay-en keresztül',
+			'update.skipVersion' => 'VerziÃ³ kihagyÃ¡sa',
+			'update.viewRelease' => 'KiadÃ¡si megjegyzÃ©sek',
+			'update.latestVersion' => 'A legÃºjabb verziÃ³t hasznÃ¡lod',
+			'update.checkFailed' => 'Nem sikerÃ¼lt az Ãºjabb frissÃ­tÃ©sek ellenÅ‘rzÃ©se',
+			'supporter.title' => 'TÃ©ma- Ã©s ikoncsomag',
+			'supporter.intro' => 'OpcionÃ¡lis, egyszeri vÃ¡sÃ¡rlÃ¡s kozmetikai extrÃ¡kkal:',
+			'supporter.presetThemes' => 'ElÅ‘re beÃ¡llÃ­tott tÃ©mÃ¡k',
+			'supporter.presetThemesDescription' => 'ParÃ¡zs, Gleccser, ErdÅ‘, Szilva Ã©s PapÃ­r',
+			'supporter.customTheme' => 'EgyÃ©ni tÃ©ma',
+			'supporter.customThemeDescription' => 'Minden szÃ­nt te vÃ¡lasztasz ki',
+			'supporter.appIcons' => 'AlkalmazÃ¡sikonok',
+			'supporter.appIconsDescription' => 'VÃ¡lassz egy alternatÃ­v Frenzy-ikont',
+			'supporter.buy' => ({required Object price}) => 'MegvÃ¡sÃ¡rlÃ¡s: ${price}',
+			'supporter.loadingPrice' => 'Ãr betÃ¶ltÃ©se...',
+			'supporter.restore' => 'VÃ¡sÃ¡rlÃ¡sok visszaÃ¡llÃ­tÃ¡sa',
+			'supporter.pending' => 'A vÃ¡sÃ¡rlÃ¡sod fizetÃ©sre vagy jÃ³vÃ¡hagyÃ¡sra vÃ¡r. Az extrÃ¡k azonnal feloldÃ³dnak, amint az Ã¡ruhÃ¡z lezÃ¡rja a folyamatot.',
+			'supporter.thankYouTitle' => 'KÃ¶szÃ¶njÃ¼k a vÃ¡sÃ¡rlÃ¡st',
+			'supporter.thankYouBody' => 'A TÃ©ma- Ã©s ikoncsomag fel van oldva.',
+			'supporter.tileSubtitle' => 'TÃ©mÃ¡k Ã©s alkalmazÃ¡sikonok feloldÃ¡sa egyszeri vÃ¡sÃ¡rlÃ¡ssal',
+			'supporter.tileSubtitleThemesOnly' => 'TÃ©mÃ¡k feloldÃ¡sa egyszeri vÃ¡sÃ¡rlÃ¡ssal',
+			'supporter.tileUnlocked' => 'Feloldva â€” kÃ¶szÃ¶njÃ¼k a vÃ¡sÃ¡rlÃ¡st',
+			'supporter.errors.storeUnavailable' => 'A vÃ¡sÃ¡rlÃ¡s nem Ã©rhetÅ‘ el. EllenÅ‘rizd, hogy be vagy-e jelentkezve az Ã¡ruhÃ¡zba, Ã©s engedÃ©lyezett-e a vÃ¡sÃ¡rlÃ¡s ezen az eszkÃ¶zÃ¶n.',
+			'supporter.errors.productNotFound' => 'A TÃ©ma- Ã©s ikoncsomag jelenleg nem Ã©rhetÅ‘ el az Ã¡ruhÃ¡zadban.',
+			'supporter.errors.productQueryFailed' => 'Nem sikerÃ¼lt betÃ¶lteni az Ã¡rat. EllenÅ‘rizd a kapcsolatot, majd prÃ³bÃ¡ld Ãºjra.',
+			'supporter.errors.purchaseFailed' => 'A vÃ¡sÃ¡rlÃ¡s nem sikerÃ¼lt. PrÃ³bÃ¡ld Ãºjra.',
+			'supporter.errors.restoreFailed' => 'Nem sikerÃ¼lt elÃ©rni az Ã¡ruhÃ¡zat a vÃ¡sÃ¡rlÃ¡s visszaÃ¡llÃ­tÃ¡sÃ¡hoz. PrÃ³bÃ¡ld Ãºjra.',
+			'supporter.errors.nothingToRestore' => 'Ehhez az Ã¡ruhÃ¡zfiÃ³khoz nem talÃ¡lhatÃ³ TÃ©ma- Ã©s ikoncsomag-vÃ¡sÃ¡rlÃ¡s.',
+			'settings.title' => 'BeÃ¡llÃ­tÃ¡sok',
+			'settings.supportDeveloper' => 'Frenzy tÃ¡mogatÃ¡sa',
+			'settings.supportDeveloperDescription' => 'A fejlesztÃ©s tÃ¡mogatÃ¡sa Liberapay-en keresztÃ¼l',
 			'settings.language' => 'Nyelv',
-			'settings.theme' => 'Téma',
-			'settings.appearance' => 'Megjelenés',
-			'settings.videoPlayback' => 'Videólejátszás',
-			'settings.videoPlaybackDescription' => 'Lejátszási viselkedés beállítása',
-			'settings.advanced' => 'Haladó',
-			'settings.episodePosterMode' => 'Epizódborító stílusa',
-			'settings.seriesPoster' => 'Sorozatborító',
-			'settings.seasonPoster' => 'Évadborító',
-			'settings.episodeThumbnail' => 'Bélyegkép',
-			'settings.showHeroSectionDescription' => 'Kiemelt tartalmak sávjának megjelenítése a kezdőlapon',
-			'settings.secondsLabel' => 'Másodperc',
+			'settings.theme' => 'TÃ©ma',
+			'settings.appearance' => 'MegjelenÃ©s',
+			'settings.videoPlayback' => 'VideÃ³lejÃ¡tszÃ¡s',
+			'settings.videoPlaybackDescription' => 'LejÃ¡tszÃ¡si viselkedÃ©s beÃ¡llÃ­tÃ¡sa',
+			'settings.advanced' => 'HaladÃ³',
+			'settings.episodePosterMode' => 'EpizÃ³dborÃ­tÃ³ stÃ­lusa',
+			'settings.seriesPoster' => 'SorozatborÃ­tÃ³',
+			'settings.seasonPoster' => 'Ã‰vadborÃ­tÃ³',
+			'settings.episodeThumbnail' => 'BÃ©lyegkÃ©p',
+			'settings.showHeroSectionDescription' => 'Kiemelt tartalmak sÃ¡vjÃ¡nak megjelenÃ­tÃ©se a kezdÅ‘lapon',
+			'settings.secondsLabel' => 'MÃ¡sodperc',
 			'settings.minutesLabel' => 'Perc',
 			'settings.secondsShort' => 'mp',
 			'settings.minutesShort' => 'p',
-			'settings.durationHint' => ({required Object min, required Object max}) => 'Add meg az időtartamot (${min}-${max})',
+			'settings.durationHint' => ({required Object min, required Object max}) => 'Add meg az idÅ‘tartamot (${min}-${max})',
 			'settings.systemTheme' => 'Rendszer',
-			'settings.lightTheme' => 'Világos',
-			'settings.darkTheme' => 'Sötét',
+			'settings.lightTheme' => 'VilÃ¡gos',
+			'settings.darkTheme' => 'SÃ¶tÃ©t',
 			'settings.oledTheme' => 'OLED',
-			'settings.emberTheme' => 'Parázs',
+			'settings.emberTheme' => 'ParÃ¡zs',
 			'settings.glacierTheme' => 'Gleccser',
-			'settings.forestTheme' => 'Erdő',
+			'settings.forestTheme' => 'ErdÅ‘',
 			'settings.plumTheme' => 'Szilva',
-			'settings.paperTheme' => 'Papír',
-			'settings.libraryDensity' => 'Könyvtársűrűség',
-			'settings.displayScale' => 'Kijelző méretezése',
+			'settings.paperTheme' => 'PapÃ­r',
+			'settings.libraryDensity' => 'KÃ¶nyvtÃ¡rsÅ±rÅ±sÃ©g',
+			'settings.displayScale' => 'KijelzÅ‘ mÃ©retezÃ©se',
 			'settings.compact' => 'Kompakt',
-			'settings.comfortable' => 'Kényelmes',
-			'settings.gridSpacing' => 'Rácstávolság',
-			'settings.gridSpacingTight' => 'Sűrű',
-			'settings.gridSpacingNormal' => 'Normál',
-			'settings.gridSpacingSpacious' => 'Tágas',
-			'settings.tvCornerSpotlightBackdrop' => 'Sarokban megjelenő kiemelt háttérkép',
-			'settings.tvCornerSpotlightBackdropDescription' => 'A kiemelt háttérkép megjelenítése a jobb felső sarokban a teljes képernyő helyett',
-			'settings.viewMode' => 'Nézetmód',
-			'settings.gridView' => 'Rács',
+			'settings.comfortable' => 'KÃ©nyelmes',
+			'settings.gridSpacing' => 'RÃ¡cstÃ¡volsÃ¡g',
+			'settings.gridSpacingTight' => 'SÅ±rÅ±',
+			'settings.gridSpacingNormal' => 'NormÃ¡l',
+			'settings.gridSpacingSpacious' => 'TÃ¡gas',
+			'settings.tvCornerSpotlightBackdrop' => 'Sarokban megjelenÅ‘ kiemelt hÃ¡ttÃ©rkÃ©p',
+			'settings.tvCornerSpotlightBackdropDescription' => 'A kiemelt hÃ¡ttÃ©rkÃ©p megjelenÃ­tÃ©se a jobb felsÅ‘ sarokban a teljes kÃ©pernyÅ‘ helyett',
+			'settings.viewMode' => 'NÃ©zetmÃ³d',
+			'settings.gridView' => 'RÃ¡cs',
 			'settings.listView' => 'Lista',
-			'settings.showHeroSection' => 'Kiemelt sáv megjelenítése',
-			'settings.continueWatchingAction' => 'A „Folytatás” művelete',
-			'settings.continueWatchingPlay' => 'Lejátszás',
-			'settings.continueWatchingDetails' => 'Részletek megnyitása',
-			'settings.episodeAction' => 'Az epizódkártya művelete',
-			'settings.episodePlay' => 'Lejátszás',
-			'settings.episodeDetails' => 'Részletek megnyitása',
-			'settings.useGlobalHubs' => 'Kezdőlap elrendezés használata',
-			'settings.useGlobalHubsDescription' => 'Egyesített kezdőlapi blokkok megjelenítése. Egyébként a könyvtári ajánlások jelennek meg.',
-			'settings.showServerNameOnHubs' => 'Szervernév megjelenítése a blokkoknál',
-			'settings.showServerNameOnHubsDescription' => 'Mindig jelenjen meg a szerver neve a blokkok címében.',
-			'settings.groupLibrariesByServer' => 'Könyvtárak csoportosítása szerver szerint',
-			'settings.groupLibrariesByServerDescription' => 'Az oldalsáv könyvtárainak csoportosítása a médiaszerverek alatt.',
-			'settings.alwaysKeepSidebarOpen' => 'Oldalsáv mindig nyitva',
-			'settings.alwaysKeepSidebarOpenDescription' => 'Az oldalsáv kibontva marad, a tartalom területe igazodik hozzá',
-			'settings.showUnwatchedCount' => 'Nem látott elemek számának megjelenítése',
-			'settings.showUnwatchedCountDescription' => 'Megjeleníti a még nem látott epizódok számát a sorozatoknál és évadoknál',
-			'settings.showWatchedIndicators' => 'Megtekintésjelölők megjelenítése',
-			'settings.showWatchedIndicatorsDescription' => 'Pipa megjelenítése a megtekintett filmeken, sorozatokon és epizódokon',
-			'settings.showEpisodeNumberOnCards' => 'Epizódszám megjelenítése a kártyákon',
-			'settings.showEpisodeNumberOnCardsDescription' => 'Megjeleníti az évad- és epizódszámot az epizódkártyákon',
-			'settings.showSeasonPostersOnTabs' => 'Évadborítók megjelenítése a füleken',
-			'settings.showSeasonPostersOnTabsDescription' => 'Megjeleníti az egyes évadok borítóját a fülük felett',
-			'settings.tvFullCardLayout' => 'Teljes TV-kártyák',
-			'settings.tvFullCardLayoutDescription' => 'Csak képet tartalmazó TV-kártyák használata, rájuk helyezett színésznevekkel',
-			'settings.focusGlow' => 'Kijelölési ragyogás',
-			'settings.focusGlowDescription' => 'Finom ragyogás rajzolása a kijelölt kártya köré',
-			'settings.visualEffects' => 'Vizuális effektek',
+			'settings.showHeroSection' => 'Kiemelt sÃ¡v megjelenÃ­tÃ©se',
+			'settings.continueWatchingAction' => 'A â€žFolytatÃ¡sâ€ mÅ±velete',
+			'settings.continueWatchingPlay' => 'LejÃ¡tszÃ¡s',
+			'settings.continueWatchingDetails' => 'RÃ©szletek megnyitÃ¡sa',
+			'settings.episodeAction' => 'Az epizÃ³dkÃ¡rtya mÅ±velete',
+			'settings.episodePlay' => 'LejÃ¡tszÃ¡s',
+			'settings.episodeDetails' => 'RÃ©szletek megnyitÃ¡sa',
+			'settings.useGlobalHubs' => 'KezdÅ‘lap elrendezÃ©s hasznÃ¡lata',
+			'settings.useGlobalHubsDescription' => 'EgyesÃ­tett kezdÅ‘lapi blokkok megjelenÃ­tÃ©se. EgyÃ©bkÃ©nt a kÃ¶nyvtÃ¡ri ajÃ¡nlÃ¡sok jelennek meg.',
+			'settings.showServerNameOnHubs' => 'SzervernÃ©v megjelenÃ­tÃ©se a blokkoknÃ¡l',
+			'settings.showServerNameOnHubsDescription' => 'Mindig jelenjen meg a szerver neve a blokkok cÃ­mÃ©ben.',
+			'settings.groupLibrariesByServer' => 'KÃ¶nyvtÃ¡rak csoportosÃ­tÃ¡sa szerver szerint',
+			'settings.groupLibrariesByServerDescription' => 'Az oldalsÃ¡v kÃ¶nyvtÃ¡rainak csoportosÃ­tÃ¡sa a mÃ©diaszerverek alatt.',
+			'settings.alwaysKeepSidebarOpen' => 'OldalsÃ¡v mindig nyitva',
+			'settings.alwaysKeepSidebarOpenDescription' => 'Az oldalsÃ¡v kibontva marad, a tartalom terÃ¼lete igazodik hozzÃ¡',
+			'settings.showUnwatchedCount' => 'Nem lÃ¡tott elemek szÃ¡mÃ¡nak megjelenÃ­tÃ©se',
+			'settings.showUnwatchedCountDescription' => 'MegjelenÃ­ti a mÃ©g nem lÃ¡tott epizÃ³dok szÃ¡mÃ¡t a sorozatoknÃ¡l Ã©s Ã©vadoknÃ¡l',
+			'settings.showWatchedIndicators' => 'MegtekintÃ©sjelÃ¶lÅ‘k megjelenÃ­tÃ©se',
+			'settings.showWatchedIndicatorsDescription' => 'Pipa megjelenÃ­tÃ©se a megtekintett filmeken, sorozatokon Ã©s epizÃ³dokon',
+			'settings.showEpisodeNumberOnCards' => 'EpizÃ³dszÃ¡m megjelenÃ­tÃ©se a kÃ¡rtyÃ¡kon',
+			'settings.showEpisodeNumberOnCardsDescription' => 'MegjelenÃ­ti az Ã©vad- Ã©s epizÃ³dszÃ¡mot az epizÃ³dkÃ¡rtyÃ¡kon',
+			'settings.showSeasonPostersOnTabs' => 'Ã‰vadborÃ­tÃ³k megjelenÃ­tÃ©se a fÃ¼leken',
+			'settings.showSeasonPostersOnTabsDescription' => 'MegjelenÃ­ti az egyes Ã©vadok borÃ­tÃ³jÃ¡t a fÃ¼lÃ¼k felett',
+			'settings.tvFullCardLayout' => 'Teljes TV-kÃ¡rtyÃ¡k',
+			'settings.tvFullCardLayoutDescription' => 'Csak kÃ©pet tartalmazÃ³ TV-kÃ¡rtyÃ¡k hasznÃ¡lata, rÃ¡juk helyezett szÃ­nÃ©sznevekkel',
+			'settings.focusGlow' => 'KijelÃ¶lÃ©si ragyogÃ¡s',
+			'settings.focusGlowDescription' => 'Finom ragyogÃ¡s rajzolÃ¡sa a kijelÃ¶lt kÃ¡rtya kÃ¶rÃ©',
+			'settings.visualEffects' => 'VizuÃ¡lis effektek',
 			'settings.visualEffectsAuto' => 'Automatikus',
-			'settings.visualEffectsAutoDescription' => 'Effektek automatikus csökkentése alacsony teljesítményű eszközökön',
+			'settings.visualEffectsAutoDescription' => 'Effektek automatikus csÃ¶kkentÃ©se alacsony teljesÃ­tmÃ©nyÅ± eszkÃ¶zÃ¶kÃ¶n',
 			'settings.visualEffectsFull' => 'Teljes',
-			'settings.visualEffectsReduced' => 'Csökkentett',
-			'settings.visualEffectsReducedDescription' => 'Kevesebb animáció és alacsonyabb felbontású képek',
-			'settings.hideSpoilers' => 'Spoilerek elrejtése a nem látott epizódoknál',
-			'settings.hideSpoilersDescription' => 'Bélyegképek és leírások elhomályosítása a még meg nem nézett epizódoknál',
-			'settings.playerBackend' => 'Lejátszómotor',
+			'settings.visualEffectsReduced' => 'CsÃ¶kkentett',
+			'settings.visualEffectsReducedDescription' => 'Kevesebb animÃ¡ciÃ³ Ã©s alacsonyabb felbontÃ¡sÃº kÃ©pek',
+			'settings.hideSpoilers' => 'Spoilerek elrejtÃ©se a nem lÃ¡tott epizÃ³doknÃ¡l',
+			'settings.hideSpoilersDescription' => 'BÃ©lyegkÃ©pek Ã©s leÃ­rÃ¡sok elhomÃ¡lyosÃ­tÃ¡sa a mÃ©g meg nem nÃ©zett epizÃ³doknÃ¡l',
+			'settings.playerBackend' => 'LejÃ¡tszÃ³motor',
 			'settings.exoPlayer' => 'ExoPlayer',
 			'settings.mpv' => 'mpv',
-			'settings.hardwareDecoding' => 'Hardveres dekódolás',
-			'settings.hardwareDecodingDescription' => 'Hardveres gyorsítás használata, ha elérhető',
-			'settings.playbackBuffer' => 'Lejátszási puffer',
-			'settings.playbackBufferAuto' => 'Automatikus (ajánlott)',
+			'settings.hardwareDecoding' => 'Hardveres dekÃ³dolÃ¡s',
+			'settings.hardwareDecodingDescription' => 'Hardveres gyorsÃ­tÃ¡s hasznÃ¡lata, ha elÃ©rhetÅ‘',
+			'settings.playbackBuffer' => 'LejÃ¡tszÃ¡si puffer',
+			'settings.playbackBufferAuto' => 'Automatikus (ajÃ¡nlott)',
 			'settings.playbackBufferLarge' => 'Nagy',
 			'settings.playbackBufferExtraLarge' => 'Extra nagy',
-			'settings.playbackBufferDescription' => 'Több puffert használ instabil kapcsolatok ellen. A pufferméret is korlátozza.',
-			'settings.defaultQualityTitle' => 'Alapértelmezett minőség',
-			'settings.cellularQualityTitle' => 'Alapértelmezett minőség mobilhálózaton',
-			'settings.cellularQualitySameAsDefault' => 'Ugyanaz, mint az alapértelmezett minőség',
-			'settings.directPlayCoveredQuality' => 'Kisebb videók lejátszása eredeti minőségben',
-			'settings.directPlayCoveredQualityDescription' => 'A minőségi korláton belüli videók közvetlen lejátszása átkódolás helyett',
+			'settings.playbackBufferDescription' => 'TÃ¶bb puffert hasznÃ¡l instabil kapcsolatok ellen. A puffermÃ©ret is korlÃ¡tozza.',
+			'settings.defaultQualityTitle' => 'AlapÃ©rtelmezett minÅ‘sÃ©g',
+			'settings.cellularQualityTitle' => 'AlapÃ©rtelmezett minÅ‘sÃ©g mobilhÃ¡lÃ³zaton',
+			'settings.cellularQualitySameAsDefault' => 'Ugyanaz, mint az alapÃ©rtelmezett minÅ‘sÃ©g',
+			'settings.directPlayCoveredQuality' => 'Kisebb videÃ³k lejÃ¡tszÃ¡sa eredeti minÅ‘sÃ©gben',
+			'settings.directPlayCoveredQualityDescription' => 'A minÅ‘sÃ©gi korlÃ¡ton belÃ¼li videÃ³k kÃ¶zvetlen lejÃ¡tszÃ¡sa Ã¡tkÃ³dolÃ¡s helyett',
 			'settings.videoCodecs' => 'Videokodekek',
-			'settings.videoCodecsDescription' => 'A nem bejelölt kodekeket a szerver átkódolja',
+			'settings.videoCodecsDescription' => 'A nem bejelÃ¶lt kodekeket a szerver Ã¡tkÃ³dolja',
 			'settings.videoCodecsAlwaysAccepted' => 'Mindig elfogadva',
-			'settings.musicQualityTitle' => 'Zene minősége',
-			'settings.subtitleStyling' => 'Feliratok stílusa',
-			'settings.subtitleStylingDescription' => 'Feliratok megjelenésének testreszabása',
-			'settings.smallSkipDuration' => 'Kis ugrás időtartama',
-			'settings.largeSkipDuration' => 'Nagy ugrás időtartama',
-			'settings.rewindOnResume' => 'Visszatekerés folytatáskor',
-			'settings.secondsUnit' => ({required Object seconds}) => '${seconds} másodperc',
-			'settings.defaultSleepTimer' => 'Alapértelmezett elalvási időzítő',
+			'settings.musicQualityTitle' => 'Zene minÅ‘sÃ©ge',
+			'settings.subtitleStyling' => 'Feliratok stÃ­lusa',
+			'settings.subtitleStylingDescription' => 'Feliratok megjelenÃ©sÃ©nek testreszabÃ¡sa',
+			'settings.smallSkipDuration' => 'Kis ugrÃ¡s idÅ‘tartama',
+			'settings.largeSkipDuration' => 'Nagy ugrÃ¡s idÅ‘tartama',
+			'settings.rewindOnResume' => 'VisszatekerÃ©s folytatÃ¡skor',
+			'settings.secondsUnit' => ({required Object seconds}) => '${seconds} mÃ¡sodperc',
+			'settings.defaultSleepTimer' => 'AlapÃ©rtelmezett elalvÃ¡si idÅ‘zÃ­tÅ‘',
 			'settings.minutesUnit' => ({required Object minutes}) => '${minutes} perc',
-			'settings.rememberTrackSelections' => 'Sávválasztások megjegyzése sorozatonként/filmenként',
-			'settings.rememberTrackSelectionsDescription' => 'Hang- és feliratválasztások megjegyzése címenként',
-			'settings.rememberTrackSelectionsBackendRule' => 'A Plex minden választást fájlonként a szerveren ment; a Jellyfin a fiók „Választások megjegyzése” funkcióját is bekapcsolja; az Emby nem támogatott',
-			'settings.followServerTrackSelections' => 'A szerver epizódonkénti sávválasztásának használata',
-			'settings.followServerTrackSelectionsDescription' => 'Epizódváltáskor a szerveren kiválasztott hang és felirat lép életbe az aktuális választás átvitele helyett',
-			'settings.resumeMusicOnLaunch' => 'Zenei munkamenet megjegyzése',
-			'settings.resumeMusicOnLaunchDescription' => 'Az alkalmazás indításakor az utolsó szám szüneteltetve nyílik meg ott, ahol abbamaradt',
-			'settings.showChapterMarkersOnTimeline' => 'Fejezetjelölők megjelenítése az idősávon',
-			'settings.showChapterMarkersOnTimelineDescription' => 'Az idősáv felosztása a fejezetek határainál',
-			'settings.specialsOrdering' => 'Különkiadások epizódsorrendben',
-			'settings.specialsOrderingDescription' => 'A különkiadások helye a sorozat lejátszási sorrendjében',
+			'settings.rememberTrackSelections' => 'SÃ¡vvÃ¡lasztÃ¡sok megjegyzÃ©se sorozatonkÃ©nt/filmenkÃ©nt',
+			'settings.rememberTrackSelectionsDescription' => 'Hang- Ã©s feliratvÃ¡lasztÃ¡sok megjegyzÃ©se cÃ­menkÃ©nt',
+			'settings.rememberTrackSelectionsBackendRule' => 'A Plex minden vÃ¡lasztÃ¡st fÃ¡jlonkÃ©nt a szerveren ment; a Jellyfin a fiÃ³k â€žVÃ¡lasztÃ¡sok megjegyzÃ©seâ€ funkciÃ³jÃ¡t is bekapcsolja; az Emby nem tÃ¡mogatott',
+			'settings.followServerTrackSelections' => 'A szerver epizÃ³donkÃ©nti sÃ¡vvÃ¡lasztÃ¡sÃ¡nak hasznÃ¡lata',
+			'settings.followServerTrackSelectionsDescription' => 'EpizÃ³dvÃ¡ltÃ¡skor a szerveren kivÃ¡lasztott hang Ã©s felirat lÃ©p Ã©letbe az aktuÃ¡lis vÃ¡lasztÃ¡s Ã¡tvitele helyett',
+			'settings.resumeMusicOnLaunch' => 'Zenei munkamenet megjegyzÃ©se',
+			'settings.resumeMusicOnLaunchDescription' => 'Az alkalmazÃ¡s indÃ­tÃ¡sakor az utolsÃ³ szÃ¡m szÃ¼neteltetve nyÃ­lik meg ott, ahol abbamaradt',
+			'settings.showChapterMarkersOnTimeline' => 'FejezetjelÃ¶lÅ‘k megjelenÃ­tÃ©se az idÅ‘sÃ¡von',
+			'settings.showChapterMarkersOnTimelineDescription' => 'Az idÅ‘sÃ¡v felosztÃ¡sa a fejezetek hatÃ¡rainÃ¡l',
+			'settings.specialsOrdering' => 'KÃ¼lÃ¶nkiadÃ¡sok epizÃ³dsorrendben',
+			'settings.specialsOrderingDescription' => 'A kÃ¼lÃ¶nkiadÃ¡sok helye a sorozat lejÃ¡tszÃ¡si sorrendjÃ©ben',
 			'settings.specialsOrderingServer' => 'Szerver szerinti sorrend',
-			'settings.specialsOrderingAirDate' => 'Adás dátuma szerint közbeszúrva',
-			'settings.specialsOrderingLast' => 'A normál évadok után',
-			'settings.clickVideoTogglesPlayback' => 'Kattintás a videóra a lejátszás/szünet váltásához',
-			'settings.clickVideoTogglesPlaybackDescription' => 'A videóra kattintva vált a lejátszás/szünet, a vezérlők megjelenítése helyett.',
-			'settings.videoPlayerControls' => 'Videólejátszó vezérlői',
-			'settings.keyboardShortcuts' => 'Billentyűparancsok',
-			'settings.keyboardShortcutsDescription' => 'Billentyűparancsok testreszabása',
-			'settings.videoPlayerNavigation' => 'Videólejátszó-navigáció',
-			'settings.videoPlayerNavigationDescription' => 'A nyílbillentyűk használata a videólejátszó vezérlői közötti navigáláshoz',
-			'settings.watchTogetherRelay' => 'Watch Together-relé',
-			'settings.watchTogetherRelayDescription' => 'Nyilvános Open Watch Party-relék, hacsak nem adsz meg sajátot',
+			'settings.specialsOrderingAirDate' => 'AdÃ¡s dÃ¡tuma szerint kÃ¶zbeszÃºrva',
+			'settings.specialsOrderingLast' => 'A normÃ¡l Ã©vadok utÃ¡n',
+			'settings.clickVideoTogglesPlayback' => 'KattintÃ¡s a videÃ³ra a lejÃ¡tszÃ¡s/szÃ¼net vÃ¡ltÃ¡sÃ¡hoz',
+			'settings.clickVideoTogglesPlaybackDescription' => 'A videÃ³ra kattintva vÃ¡lt a lejÃ¡tszÃ¡s/szÃ¼net, a vezÃ©rlÅ‘k megjelenÃ­tÃ©se helyett.',
+			'settings.videoPlayerControls' => 'VideÃ³lejÃ¡tszÃ³ vezÃ©rlÅ‘i',
+			'settings.keyboardShortcuts' => 'BillentyÅ±parancsok',
+			'settings.keyboardShortcutsDescription' => 'BillentyÅ±parancsok testreszabÃ¡sa',
+			'settings.videoPlayerNavigation' => 'VideÃ³lejÃ¡tszÃ³-navigÃ¡ciÃ³',
+			'settings.videoPlayerNavigationDescription' => 'A nyÃ­lbillentyÅ±k hasznÃ¡lata a videÃ³lejÃ¡tszÃ³ vezÃ©rlÅ‘i kÃ¶zÃ¶tti navigÃ¡lÃ¡shoz',
+			'settings.watchTogetherRelay' => 'Watch Together-relÃ©',
+			'settings.watchTogetherRelayDescription' => 'NyilvÃ¡nos Open Watch Party-relÃ©k, hacsak nem adsz meg sajÃ¡tot',
 			'settings.watchTogetherRelayHint' => 'https://my-relay.example.com',
-			'settings.watchTogetherRelayInvalid' => 'Adj meg egy érvényes HTTP- vagy HTTPS-alapú relészerver-URL-t.',
-			'settings.crashReporting' => 'Összeomlási jelentések',
-			'settings.crashReportingDescription' => 'Összeomlási jelentések küldése az alkalmazás fejlesztésének elősegítéséhez',
-			'settings.debugLogging' => 'Hibakeresési naplózás',
-			'settings.debugLoggingDescription' => 'Részletes naplózás engedélyezése a hibaelhárításhoz',
-			'settings.viewLogs' => 'Naplók megtekintése',
-			'settings.viewLogsDescription' => 'Alkalmazásnaplók megtekintése',
-			'settings.clearImageCache' => 'Képgyorsítótár törlése',
-			'settings.clearImageCacheDescription' => 'Törli a gyorsítótárazott borítókat és miniatűröket. A képek lassabban tölthetők be, amíg újra le nem töltődnek.',
-			'settings.clearImageCacheSuccess' => 'A képgyorsítótár sikeresen törölve',
-			'settings.resetSettings' => 'Beállítások visszaállítása',
-			'settings.resetSettingsDescription' => 'Az alapértelmezett beállítások visszaállítása. Ez a művelet nem vonható vissza.',
-			'settings.resetSettingsSuccess' => 'A beállítások sikeresen visszaállítva',
-			'settings.backup' => 'Biztonsági mentés',
-			'settings.exportSettings' => 'Beállítások exportálása',
-			'settings.exportSettingsDescription' => 'Beállítások mentése fájlba',
-			'settings.exportSettingsSuccess' => 'Beállítások exportálva',
-			'settings.importSettings' => 'Beállítások importálása',
-			'settings.importSettingsDescription' => 'Beállítások visszaállítása fájlból',
-			'settings.importSettingsConfirm' => 'Ez felülírja a jelenlegi beállításaidat. Folytatod?',
-			'settings.importSettingsSuccess' => 'Beállítások importálva',
-			'settings.importSettingsInvalidFile' => 'Ez a fájl nem érvényes Plezy-beállításexport',
-			'settings.importSettingsNoUser' => 'Jelentkezz be a beállítások importálása előtt',
-			'settings.shortcutsReset' => 'A billentyűparancsok visszaálltak az alapértelmezettekre',
-			'settings.resetShortcutsConfirm' => 'Ezzel az egyéni billentyűparancsaid helyére az alapértelmezettek kerülnek. Folytatod?',
-			'settings.about' => 'Névjegy',
-			'settings.aboutDescription' => 'Alkalmazásadatok és licencek',
-			'settings.updates' => 'Frissítések',
-			'settings.updateAvailable' => 'Frissítés érhető el',
-			'settings.checkForUpdates' => 'Frissítések keresése',
-			'settings.autoCheckUpdatesOnStartup' => 'Frissítések automatikus keresése indításkor',
-			'settings.autoCheckUpdatesOnStartupDescription' => 'Értesítés küldése indításkor, ha új frissítés érhető el',
-			'settings.validationErrorEnterNumber' => 'Adj meg egy érvényes számot',
-			'settings.validationErrorDuration' => ({required Object min, required Object max, required Object unit}) => 'Az időtartamnak ${min} és ${max} ${unit} között kell lennie',
-			'settings.shortcutAlreadyAssigned' => ({required Object action}) => 'A billentyűparancs már hozzá van rendelve a következőhöz: ${action}',
-			'settings.shortcutUpdated' => ({required Object action}) => 'Billentyűparancs frissítve a következőhöz: ${action}',
-			'settings.saveFailed' => 'Nem sikerült menteni a módosításokat. Próbáld újra.',
-			'settings.autoPlayAndSkip' => 'Automatikus lejátszás és átugrás',
-			'settings.autoPlayNextEpisode' => 'Következő epizód automatikus lejátszása',
-			'settings.autoPlayNextEpisodeDescription' => 'A következő epizód automatikus elindítása, amikor az aktuális véget ér',
-			'settings.shuffleStartsFromBeginning' => 'Véletlenszerű lejátszás az elejétől',
-			'settings.shuffleStartsFromBeginningDescription' => 'Minden epizód az elejétől indul véletlenszerű lejátszáskor a folytatás helyett',
-			'settings.playNextCountdown' => 'Visszaszámlálás a következő epizódig',
-			'settings.playNextCountdownImmediate' => 'Azonnali lejátszás',
-			'settings.skipIntroMode' => 'Intró átugrása',
-			'settings.skipIntroModeOffDescription' => 'Az intrók normálisan lejátszódnak, átugró gomb nélkül',
-			'settings.skipIntroModeButtonDescription' => 'Átugró gomb megjelenítése az intró kezdetekor',
-			'settings.skipIntroModeAutoDescription' => 'Az intrók automatikus átugrása az alábbi késleltetés után',
-			'settings.skipCreditsMode' => 'Stáblista átugrása',
-			'settings.skipCreditsModeOffDescription' => 'A stáblista normálisan lejátszódik, átugró gomb nélkül',
-			'settings.skipCreditsModeButtonDescription' => 'Átugró gomb megjelenítése a stáblista kezdetekor',
-			'settings.skipCreditsModeAutoDescription' => 'A stáblista automatikus átugrása és a következő epizód lejátszása',
+			'settings.watchTogetherRelayInvalid' => 'Adj meg egy Ã©rvÃ©nyes HTTP- vagy HTTPS-alapÃº relÃ©szerver-URL-t.',
+			'settings.crashReporting' => 'Ã–sszeomlÃ¡si jelentÃ©sek',
+			'settings.crashReportingDescription' => 'Ã–sszeomlÃ¡si jelentÃ©sek kÃ¼ldÃ©se az alkalmazÃ¡s fejlesztÃ©sÃ©nek elÅ‘segÃ­tÃ©sÃ©hez',
+			'settings.debugLogging' => 'HibakeresÃ©si naplÃ³zÃ¡s',
+			'settings.debugLoggingDescription' => 'RÃ©szletes naplÃ³zÃ¡s engedÃ©lyezÃ©se a hibaelhÃ¡rÃ­tÃ¡shoz',
+			'settings.viewLogs' => 'NaplÃ³k megtekintÃ©se',
+			'settings.viewLogsDescription' => 'AlkalmazÃ¡snaplÃ³k megtekintÃ©se',
+			'settings.clearImageCache' => 'KÃ©pgyorsÃ­tÃ³tÃ¡r tÃ¶rlÃ©se',
+			'settings.clearImageCacheDescription' => 'TÃ¶rli a gyorsÃ­tÃ³tÃ¡razott borÃ­tÃ³kat Ã©s miniatÅ±rÃ¶ket. A kÃ©pek lassabban tÃ¶lthetÅ‘k be, amÃ­g Ãºjra le nem tÃ¶ltÅ‘dnek.',
+			'settings.clearImageCacheSuccess' => 'A kÃ©pgyorsÃ­tÃ³tÃ¡r sikeresen tÃ¶rÃ¶lve',
+			'settings.resetSettings' => 'BeÃ¡llÃ­tÃ¡sok visszaÃ¡llÃ­tÃ¡sa',
+			'settings.resetSettingsDescription' => 'Az alapÃ©rtelmezett beÃ¡llÃ­tÃ¡sok visszaÃ¡llÃ­tÃ¡sa. Ez a mÅ±velet nem vonhatÃ³ vissza.',
+			'settings.resetSettingsSuccess' => 'A beÃ¡llÃ­tÃ¡sok sikeresen visszaÃ¡llÃ­tva',
+			'settings.backup' => 'BiztonsÃ¡gi mentÃ©s',
+			'settings.exportSettings' => 'BeÃ¡llÃ­tÃ¡sok exportÃ¡lÃ¡sa',
+			'settings.exportSettingsDescription' => 'BeÃ¡llÃ­tÃ¡sok mentÃ©se fÃ¡jlba',
+			'settings.exportSettingsSuccess' => 'BeÃ¡llÃ­tÃ¡sok exportÃ¡lva',
+			'settings.importSettings' => 'BeÃ¡llÃ­tÃ¡sok importÃ¡lÃ¡sa',
+			'settings.importSettingsDescription' => 'BeÃ¡llÃ­tÃ¡sok visszaÃ¡llÃ­tÃ¡sa fÃ¡jlbÃ³l',
+			'settings.importSettingsConfirm' => 'Ez felÃ¼lÃ­rja a jelenlegi beÃ¡llÃ­tÃ¡saidat. Folytatod?',
+			'settings.importSettingsSuccess' => 'BeÃ¡llÃ­tÃ¡sok importÃ¡lva',
+			'settings.importSettingsInvalidFile' => 'Ez a fÃ¡jl nem Ã©rvÃ©nyes Frenzy-beÃ¡llÃ­tÃ¡sexport',
+			'settings.importSettingsNoUser' => 'Jelentkezz be a beÃ¡llÃ­tÃ¡sok importÃ¡lÃ¡sa elÅ‘tt',
+			'settings.shortcutsReset' => 'A billentyÅ±parancsok visszaÃ¡lltak az alapÃ©rtelmezettekre',
+			'settings.resetShortcutsConfirm' => 'Ezzel az egyÃ©ni billentyÅ±parancsaid helyÃ©re az alapÃ©rtelmezettek kerÃ¼lnek. Folytatod?',
+			'settings.about' => 'NÃ©vjegy',
+			'settings.aboutDescription' => 'AlkalmazÃ¡sadatok Ã©s licencek',
+			'settings.updates' => 'FrissÃ­tÃ©sek',
+			'settings.updateAvailable' => 'FrissÃ­tÃ©s Ã©rhetÅ‘ el',
+			'settings.checkForUpdates' => 'FrissÃ­tÃ©sek keresÃ©se',
+			'settings.autoCheckUpdatesOnStartup' => 'FrissÃ­tÃ©sek automatikus keresÃ©se indÃ­tÃ¡skor',
+			'settings.autoCheckUpdatesOnStartupDescription' => 'Ã‰rtesÃ­tÃ©s kÃ¼ldÃ©se indÃ­tÃ¡skor, ha Ãºj frissÃ­tÃ©s Ã©rhetÅ‘ el',
+			'settings.validationErrorEnterNumber' => 'Adj meg egy Ã©rvÃ©nyes szÃ¡mot',
+			'settings.validationErrorDuration' => ({required Object min, required Object max, required Object unit}) => 'Az idÅ‘tartamnak ${min} Ã©s ${max} ${unit} kÃ¶zÃ¶tt kell lennie',
+			'settings.shortcutAlreadyAssigned' => ({required Object action}) => 'A billentyÅ±parancs mÃ¡r hozzÃ¡ van rendelve a kÃ¶vetkezÅ‘hÃ¶z: ${action}',
+			'settings.shortcutUpdated' => ({required Object action}) => 'BillentyÅ±parancs frissÃ­tve a kÃ¶vetkezÅ‘hÃ¶z: ${action}',
+			'settings.saveFailed' => 'Nem sikerÃ¼lt menteni a mÃ³dosÃ­tÃ¡sokat. PrÃ³bÃ¡ld Ãºjra.',
+			'settings.autoPlayAndSkip' => 'Automatikus lejÃ¡tszÃ¡s Ã©s Ã¡tugrÃ¡s',
+			'settings.autoPlayNextEpisode' => 'KÃ¶vetkezÅ‘ epizÃ³d automatikus lejÃ¡tszÃ¡sa',
+			'settings.autoPlayNextEpisodeDescription' => 'A kÃ¶vetkezÅ‘ epizÃ³d automatikus elindÃ­tÃ¡sa, amikor az aktuÃ¡lis vÃ©get Ã©r',
+			'settings.shuffleStartsFromBeginning' => 'VÃ©letlenszerÅ± lejÃ¡tszÃ¡s az elejÃ©tÅ‘l',
+			'settings.shuffleStartsFromBeginningDescription' => 'Minden epizÃ³d az elejÃ©tÅ‘l indul vÃ©letlenszerÅ± lejÃ¡tszÃ¡skor a folytatÃ¡s helyett',
+			'settings.playNextCountdown' => 'VisszaszÃ¡mlÃ¡lÃ¡s a kÃ¶vetkezÅ‘ epizÃ³dig',
+			'settings.playNextCountdownImmediate' => 'Azonnali lejÃ¡tszÃ¡s',
+			'settings.skipIntroMode' => 'IntrÃ³ Ã¡tugrÃ¡sa',
+			'settings.skipIntroModeOffDescription' => 'Az intrÃ³k normÃ¡lisan lejÃ¡tszÃ³dnak, Ã¡tugrÃ³ gomb nÃ©lkÃ¼l',
+			'settings.skipIntroModeButtonDescription' => 'ÃtugrÃ³ gomb megjelenÃ­tÃ©se az intrÃ³ kezdetekor',
+			'settings.skipIntroModeAutoDescription' => 'Az intrÃ³k automatikus Ã¡tugrÃ¡sa az alÃ¡bbi kÃ©sleltetÃ©s utÃ¡n',
+			'settings.skipCreditsMode' => 'StÃ¡blista Ã¡tugrÃ¡sa',
+			'settings.skipCreditsModeOffDescription' => 'A stÃ¡blista normÃ¡lisan lejÃ¡tszÃ³dik, Ã¡tugrÃ³ gomb nÃ©lkÃ¼l',
+			'settings.skipCreditsModeButtonDescription' => 'ÃtugrÃ³ gomb megjelenÃ­tÃ©se a stÃ¡blista kezdetekor',
+			'settings.skipCreditsModeAutoDescription' => 'A stÃ¡blista automatikus Ã¡tugrÃ¡sa Ã©s a kÃ¶vetkezÅ‘ epizÃ³d lejÃ¡tszÃ¡sa',
 			'settings.skipMarkerModeOff' => 'Ki',
-			'settings.skipMarkerModeButton' => 'Gomb megjelenítése',
+			'settings.skipMarkerModeButton' => 'Gomb megjelenÃ­tÃ©se',
 			'settings.skipMarkerModeAuto' => 'Automatikus',
-			'settings.forceSkipMarkerFallback' => 'Tartalék jelölők kényszerítése',
-			'settings.forceSkipMarkerFallbackDescription' => 'Fejezetcím-minták használata akkor is, ha a Plex rendelkezik jelölőkkel',
-			'settings.autoSkipDelay' => 'Automatikus átugrás késleltetése',
-			'settings.autoSkipDelayDescription' => ({required Object seconds}) => 'Várakozás ${seconds} másodpercig az automatikus átugrás előtt',
-			'settings.introPattern' => 'Intrójelölő mintája',
-			'settings.introPatternDescription' => 'Reguláris kifejezés az intrójelölők illesztéséhez a fejezetcímekben',
-			'settings.creditsPattern' => 'Stáblistajelölő mintája',
-			'settings.creditsPatternDescription' => 'Reguláris kifejezés a stáblistajelölők illesztéséhez a fejezetcímekben',
-			'settings.invalidRegex' => 'Érvénytelen reguláris kifejezés',
-			'settings.regex' => 'Reguláris kifejezés',
-			'settings.downloads' => 'Letöltések',
-			'settings.downloadLocationDescription' => 'Válaszd ki a letöltött tartalom tárolási helyét',
-			'settings.downloadLocationDefault' => 'Alapértelmezett (alkalmazástárhely)',
-			'settings.downloadLocationCustom' => 'Egyéni hely',
-			'settings.selectFolder' => 'Mappa kiválasztása',
-			'settings.resetToDefault' => 'Visszaállítás alapértelmezettre',
+			'settings.forceSkipMarkerFallback' => 'TartalÃ©k jelÃ¶lÅ‘k kÃ©nyszerÃ­tÃ©se',
+			'settings.forceSkipMarkerFallbackDescription' => 'FejezetcÃ­m-mintÃ¡k hasznÃ¡lata akkor is, ha a Plex rendelkezik jelÃ¶lÅ‘kkel',
+			'settings.autoSkipDelay' => 'Automatikus Ã¡tugrÃ¡s kÃ©sleltetÃ©se',
+			'settings.autoSkipDelayDescription' => ({required Object seconds}) => 'VÃ¡rakozÃ¡s ${seconds} mÃ¡sodpercig az automatikus Ã¡tugrÃ¡s elÅ‘tt',
+			'settings.introPattern' => 'IntrÃ³jelÃ¶lÅ‘ mintÃ¡ja',
+			'settings.introPatternDescription' => 'RegulÃ¡ris kifejezÃ©s az intrÃ³jelÃ¶lÅ‘k illesztÃ©sÃ©hez a fejezetcÃ­mekben',
+			'settings.creditsPattern' => 'StÃ¡blistajelÃ¶lÅ‘ mintÃ¡ja',
+			'settings.creditsPatternDescription' => 'RegulÃ¡ris kifejezÃ©s a stÃ¡blistajelÃ¶lÅ‘k illesztÃ©sÃ©hez a fejezetcÃ­mekben',
+			'settings.invalidRegex' => 'Ã‰rvÃ©nytelen regulÃ¡ris kifejezÃ©s',
+			'settings.regex' => 'RegulÃ¡ris kifejezÃ©s',
+			'settings.downloads' => 'LetÃ¶ltÃ©sek',
+			'settings.downloadLocationDescription' => 'VÃ¡laszd ki a letÃ¶ltÃ¶tt tartalom tÃ¡rolÃ¡si helyÃ©t',
+			'settings.downloadLocationDefault' => 'AlapÃ©rtelmezett (alkalmazÃ¡stÃ¡rhely)',
+			'settings.downloadLocationCustom' => 'EgyÃ©ni hely',
+			'settings.selectFolder' => 'Mappa kivÃ¡lasztÃ¡sa',
+			'settings.resetToDefault' => 'VisszaÃ¡llÃ­tÃ¡s alapÃ©rtelmezettre',
 			'settings.currentPath' => ({required Object path}) => 'Jelenlegi: ${path}',
-			'settings.downloadLocationChanged' => 'A letöltési hely megváltozott',
-			'settings.downloadLocationReset' => 'A letöltési hely visszaállt az alapértelmezettre',
-			'settings.downloadLocationInvalid' => 'A kiválasztott mappa nem írható',
-			'settings.downloadLocationPickerUnavailable' => 'A mappaválasztás ezen az eszközön nem érhető el',
-			'settings.downloadOnWifiOnly' => 'Letöltés csak Wi-Fi-n',
-			'settings.downloadOnWifiOnlyDescription' => 'Letöltések megakadályozása mobiladat-használat esetén',
-			'settings.autoRemoveWatchedDownloads' => 'Megnézett letöltések automatikus eltávolítása',
-			'settings.autoRemoveWatchedDownloadsDescription' => 'A megnézett letöltések automatikus törlése',
-			'settings.cellularDownloadBlocked' => 'A letöltések mobilhálózaton le vannak tiltva. Használj Wi-Fi-t, vagy módosítsd a beállítást.',
-			'settings.maxVolume' => 'Maximális hangerő',
-			'settings.maxVolumeDescription' => 'A hangerő 100% fölé emelésének engedélyezése halk tartalmak esetén',
+			'settings.downloadLocationChanged' => 'A letÃ¶ltÃ©si hely megvÃ¡ltozott',
+			'settings.downloadLocationReset' => 'A letÃ¶ltÃ©si hely visszaÃ¡llt az alapÃ©rtelmezettre',
+			'settings.downloadLocationInvalid' => 'A kivÃ¡lasztott mappa nem Ã­rhatÃ³',
+			'settings.downloadLocationPickerUnavailable' => 'A mappavÃ¡lasztÃ¡s ezen az eszkÃ¶zÃ¶n nem Ã©rhetÅ‘ el',
+			'settings.downloadOnWifiOnly' => 'LetÃ¶ltÃ©s csak Wi-Fi-n',
+			'settings.downloadOnWifiOnlyDescription' => 'LetÃ¶ltÃ©sek megakadÃ¡lyozÃ¡sa mobiladat-hasznÃ¡lat esetÃ©n',
+			'settings.autoRemoveWatchedDownloads' => 'MegnÃ©zett letÃ¶ltÃ©sek automatikus eltÃ¡volÃ­tÃ¡sa',
+			'settings.autoRemoveWatchedDownloadsDescription' => 'A megnÃ©zett letÃ¶ltÃ©sek automatikus tÃ¶rlÃ©se',
+			'settings.cellularDownloadBlocked' => 'A letÃ¶ltÃ©sek mobilhÃ¡lÃ³zaton le vannak tiltva. HasznÃ¡lj Wi-Fi-t, vagy mÃ³dosÃ­tsd a beÃ¡llÃ­tÃ¡st.',
+			'settings.maxVolume' => 'MaximÃ¡lis hangerÅ‘',
+			'settings.maxVolumeDescription' => 'A hangerÅ‘ 100% fÃ¶lÃ© emelÃ©sÃ©nek engedÃ©lyezÃ©se halk tartalmak esetÃ©n',
 			'settings.maxVolumePercent' => ({required Object percent}) => '${percent}%',
 			'settings.discordRichPresence' => 'Discord Rich Presence',
-			'settings.discordRichPresenceDescription' => 'Megjeleníti a Discordon, hogy éppen mit nézel',
-			'settings.services' => 'Szolgáltatások',
-			'settings.servicesDescription' => 'Trakt, MyAnimeList, Seerr és egyéb szolgáltatások csatlakoztatása',
-			'settings.manageLibrariesDescription' => 'Könyvtárak sorrendjének módosítása és elrejtése',
-			'settings.companionRemoteServer' => 'Kísérőtávirányító szervere',
-			'settings.companionRemoteServerDescription' => 'Lehetővé teszi, hogy a hálózaton lévő mobileszközökről vezéreld az alkalmazást',
-			'settings.companionRemoteServerStartFailed' => 'Nem sikerült elindítani a kísérőtávirányító szerverét',
-			'settings.companionRemoteServerStopFailed' => 'Nem sikerült leállítani a kísérőtávirányító szerverét',
-			'settings.autoPip' => 'Automatikus kép a képben (PiP)',
-			'settings.autoPipDescription' => 'Lejátszás közben az alkalmazás elhagyásakor automatikusan kép a képben módra vált',
-			'settings.matchContentFrameRate' => 'Képkockasebesség illesztése a tartalomhoz',
-			'settings.matchContentFrameRateDescription' => 'A kijelző frissítési frekvenciájának igazítása a videóhoz',
-			'settings.matchContentResolution' => 'Igazítás a tartalom felbontásához',
-			'settings.matchContentResolutionDescription' => 'A kijelzőt a videó natív felbontására váltja, hogy a felskálázást a tévé végezze. Lejátszás közben a menük és a feliratok is felskálázódnak',
-			'settings.matchRefreshRate' => 'Frissítési frekvencia illesztése',
-			'settings.matchRefreshRateDescription' => 'A kijelző frissítési frekvenciájának igazítása teljes képernyőn',
-			'settings.matchDynamicRange' => 'Dinamikatartomány illesztése',
-			'settings.matchDynamicRangeDescription' => 'HDR bekapcsolása HDR-tartalmak esetén, majd visszaváltás SDR-re',
-			'settings.displaySwitchDelay' => 'Kijelzőváltási késleltetés',
-			'settings.tunneledPlayback' => 'Alagutas lejátszás',
-			'settings.tunneledPlaybackDescription' => 'Videóalagút használata. Tiltsd le, ha HDR-lejátszáskor fekete a kép vagy akadozik a mozgás.',
-			'settings.audioPassthrough' => 'Hangtovábbítás (passthrough)',
-			'settings.audioPassthroughDescription' => 'Dolby/DTS-hang továbbítása az erősítőre vagy a TV-re újrakódolás nélkül, a térhangzás megőrzésével. Kapcsold ki, ha nincs hang.',
-			'settings.audioPassthroughDescriptionApple' => 'Az Apple natív Dolby-dekóderének használata Dolby Digital Plushoz, az Atmost is beleértve. A DTS és a TrueHD továbbra is többcsatornás PCM-ként szól. Kapcsold ki, ha nincs hang.',
-			'settings.audioPassthroughDescriptionAppleSpatial' => 'Az Apple natív Dolby-dekóderének használata Dolby Digital Plushoz, az Atmost is beleértve. iOS, iPadOS és tvOS 26 vagy újabb rendszeren a TrueHD Atmos és a DTS:X térbeli hangzásként szól. A többi DTS- és TrueHD-sáv többcsatornás PCM-ként szól. Kapcsold ki, ha nincs hang.',
-			'settings.audioPassthroughOverriddenByNormalization' => 'Ki, amíg a hangerőnormalizálás be van kapcsolva',
-			'settings.audioChannelLimit' => 'Hangcsatornák',
-			'settings.audioChannelLimitDescription' => 'A dekódolt hang lekeverése olyan hangszórókhoz, fejhallgatókhoz vagy HDMI-rendszerekhez, amelyek nem tudják lejátszani az összes csatornát',
+			'settings.discordRichPresenceDescription' => 'MegjelenÃ­ti a Discordon, hogy Ã©ppen mit nÃ©zel',
+			'settings.services' => 'SzolgÃ¡ltatÃ¡sok',
+			'settings.servicesDescription' => 'Trakt, MyAnimeList, Seerr Ã©s egyÃ©b szolgÃ¡ltatÃ¡sok csatlakoztatÃ¡sa',
+			'settings.manageLibrariesDescription' => 'KÃ¶nyvtÃ¡rak sorrendjÃ©nek mÃ³dosÃ­tÃ¡sa Ã©s elrejtÃ©se',
+			'settings.companionRemoteServer' => 'KÃ­sÃ©rÅ‘tÃ¡virÃ¡nyÃ­tÃ³ szervere',
+			'settings.companionRemoteServerDescription' => 'LehetÅ‘vÃ© teszi, hogy a hÃ¡lÃ³zaton lÃ©vÅ‘ mobileszkÃ¶zÃ¶krÅ‘l vezÃ©reld az alkalmazÃ¡st',
+			'settings.companionRemoteServerStartFailed' => 'Nem sikerÃ¼lt elindÃ­tani a kÃ­sÃ©rÅ‘tÃ¡virÃ¡nyÃ­tÃ³ szerverÃ©t',
+			'settings.companionRemoteServerStopFailed' => 'Nem sikerÃ¼lt leÃ¡llÃ­tani a kÃ­sÃ©rÅ‘tÃ¡virÃ¡nyÃ­tÃ³ szerverÃ©t',
+			'settings.autoPip' => 'Automatikus kÃ©p a kÃ©pben (PiP)',
+			'settings.autoPipDescription' => 'LejÃ¡tszÃ¡s kÃ¶zben az alkalmazÃ¡s elhagyÃ¡sakor automatikusan kÃ©p a kÃ©pben mÃ³dra vÃ¡lt',
+			'settings.matchContentFrameRate' => 'KÃ©pkockasebessÃ©g illesztÃ©se a tartalomhoz',
+			'settings.matchContentFrameRateDescription' => 'A kijelzÅ‘ frissÃ­tÃ©si frekvenciÃ¡jÃ¡nak igazÃ­tÃ¡sa a videÃ³hoz',
+			'settings.matchContentResolution' => 'IgazÃ­tÃ¡s a tartalom felbontÃ¡sÃ¡hoz',
+			'settings.matchContentResolutionDescription' => 'A kijelzÅ‘t a videÃ³ natÃ­v felbontÃ¡sÃ¡ra vÃ¡ltja, hogy a felskÃ¡lÃ¡zÃ¡st a tÃ©vÃ© vÃ©gezze. LejÃ¡tszÃ¡s kÃ¶zben a menÃ¼k Ã©s a feliratok is felskÃ¡lÃ¡zÃ³dnak',
+			'settings.matchRefreshRate' => 'FrissÃ­tÃ©si frekvencia illesztÃ©se',
+			'settings.matchRefreshRateDescription' => 'A kijelzÅ‘ frissÃ­tÃ©si frekvenciÃ¡jÃ¡nak igazÃ­tÃ¡sa teljes kÃ©pernyÅ‘n',
+			'settings.matchDynamicRange' => 'DinamikatartomÃ¡ny illesztÃ©se',
+			'settings.matchDynamicRangeDescription' => 'HDR bekapcsolÃ¡sa HDR-tartalmak esetÃ©n, majd visszavÃ¡ltÃ¡s SDR-re',
+			'settings.displaySwitchDelay' => 'KijelzÅ‘vÃ¡ltÃ¡si kÃ©sleltetÃ©s',
+			'settings.tunneledPlayback' => 'Alagutas lejÃ¡tszÃ¡s',
+			'settings.tunneledPlaybackDescription' => 'VideÃ³alagÃºt hasznÃ¡lata. Tiltsd le, ha HDR-lejÃ¡tszÃ¡skor fekete a kÃ©p vagy akadozik a mozgÃ¡s.',
+			'settings.audioPassthrough' => 'HangtovÃ¡bbÃ­tÃ¡s (passthrough)',
+			'settings.audioPassthroughDescription' => 'Dolby/DTS-hang tovÃ¡bbÃ­tÃ¡sa az erÅ‘sÃ­tÅ‘re vagy a TV-re ÃºjrakÃ³dolÃ¡s nÃ©lkÃ¼l, a tÃ©rhangzÃ¡s megÅ‘rzÃ©sÃ©vel. Kapcsold ki, ha nincs hang.',
+			'settings.audioPassthroughDescriptionApple' => 'Az Apple natÃ­v Dolby-dekÃ³derÃ©nek hasznÃ¡lata Dolby Digital Plushoz, az Atmost is beleÃ©rtve. A DTS Ã©s a TrueHD tovÃ¡bbra is tÃ¶bbcsatornÃ¡s PCM-kÃ©nt szÃ³l. Kapcsold ki, ha nincs hang.',
+			'settings.audioPassthroughDescriptionAppleSpatial' => 'Az Apple natÃ­v Dolby-dekÃ³derÃ©nek hasznÃ¡lata Dolby Digital Plushoz, az Atmost is beleÃ©rtve. iOS, iPadOS Ã©s tvOS 26 vagy Ãºjabb rendszeren a TrueHD Atmos Ã©s a DTS:X tÃ©rbeli hangzÃ¡skÃ©nt szÃ³l. A tÃ¶bbi DTS- Ã©s TrueHD-sÃ¡v tÃ¶bbcsatornÃ¡s PCM-kÃ©nt szÃ³l. Kapcsold ki, ha nincs hang.',
+			'settings.audioPassthroughOverriddenByNormalization' => 'Ki, amÃ­g a hangerÅ‘normalizÃ¡lÃ¡s be van kapcsolva',
+			'settings.audioChannelLimit' => 'HangcsatornÃ¡k',
+			'settings.audioChannelLimitDescription' => 'A dekÃ³dolt hang lekeverÃ©se olyan hangszÃ³rÃ³khoz, fejhallgatÃ³khoz vagy HDMI-rendszerekhez, amelyek nem tudjÃ¡k lejÃ¡tszani az Ã¶sszes csatornÃ¡t',
 			'settings.audioChannelLimitOriginal' => 'Eredeti',
-			'settings.audioChannelLimitOriginalDescription' => 'A sáv összes csatornájának lejátszása',
+			'settings.audioChannelLimitOriginalDescription' => 'A sÃ¡v Ã¶sszes csatornÃ¡jÃ¡nak lejÃ¡tszÃ¡sa',
 			'settings.audioChannelLimitSurround51' => 'Legfeljebb 5.1',
-			'settings.audioChannelLimitSurround51Description' => '7.1 lekeverése 5.1-re olyan TV-khez és erősítőkhöz, amelyek csak 5.1-es PCM-et fogadnak. A hangtovábbítást nem érinti.',
-			'settings.audioChannelLimitStereo' => 'Sztereó',
-			'settings.audioChannelLimitStereoDescription' => 'Lekeverés két csatornára sztereó hangszórókhoz vagy fejhallgatóhoz. Kikapcsolja a hangtovábbítást.',
-			'settings.downmixCenterBoost' => 'Középső csatorna kiemelése',
+			'settings.audioChannelLimitSurround51Description' => '7.1 lekeverÃ©se 5.1-re olyan TV-khez Ã©s erÅ‘sÃ­tÅ‘khÃ¶z, amelyek csak 5.1-es PCM-et fogadnak. A hangtovÃ¡bbÃ­tÃ¡st nem Ã©rinti.',
+			'settings.audioChannelLimitStereo' => 'SztereÃ³',
+			'settings.audioChannelLimitStereoDescription' => 'LekeverÃ©s kÃ©t csatornÃ¡ra sztereÃ³ hangszÃ³rÃ³khoz vagy fejhallgatÃ³hoz. Kikapcsolja a hangtovÃ¡bbÃ­tÃ¡st.',
+			'settings.downmixCenterBoost' => 'KÃ¶zÃ©psÅ‘ csatorna kiemelÃ©se',
 			'settings.downmixCenterBoostValue' => ({required Object db}) => '${db} dB',
-			'settings.downmixCenterBoostLabel' => 'Kiemelés (dB)',
+			'settings.downmixCenterBoostLabel' => 'KiemelÃ©s (dB)',
 			'settings.downmixCenterBoostShort' => 'dB',
-			'settings.audioDownmixNormalize' => 'Hangerő normalizálása lekeveréskor',
-			'settings.audioDownmixNormalizeDescription' => 'A keverés szintjének csökkentése a torzítás elkerülésére. Kapcsold ki az eredeti hangerő megőrzéséhez (a hangos jelenetek torzíthatnak).',
-			'settings.dvConversionMode' => 'Dolby Vision-átalakítás',
-			'settings.dvConversionModeDescription' => 'Válaszd ki, hogyan legyenek kezelve a Dolby Vision Profile 7 fájlok.',
+			'settings.audioDownmixNormalize' => 'HangerÅ‘ normalizÃ¡lÃ¡sa lekeverÃ©skor',
+			'settings.audioDownmixNormalizeDescription' => 'A keverÃ©s szintjÃ©nek csÃ¶kkentÃ©se a torzÃ­tÃ¡s elkerÃ¼lÃ©sÃ©re. Kapcsold ki az eredeti hangerÅ‘ megÅ‘rzÃ©sÃ©hez (a hangos jelenetek torzÃ­thatnak).',
+			'settings.dvConversionMode' => 'Dolby Vision-Ã¡talakÃ­tÃ¡s',
+			'settings.dvConversionModeDescription' => 'VÃ¡laszd ki, hogyan legyenek kezelve a Dolby Vision Profile 7 fÃ¡jlok.',
 			'settings.dvConversionAuto' => 'Automatikus',
-			'settings.dvConversionNative' => 'Natív / letiltva',
-			'settings.dvConversionDv81' => 'P7 → P8.1',
-			'settings.dvConversionHevcStrip' => 'P7 → HEVC',
-			'settings.dvConversionAutoDescription' => 'Az eszköz képességeinek felismerése és szükség esetén a szokásos tartalék megoldás használata',
-			'settings.dvConversionNativeDescription' => 'A natív DV7 kényszerítése és a DV-átalakítási újrapróbálkozás letiltása',
-			'settings.dvConversionDv81Description' => 'A közvetlen RPU-átalakítás kényszerítése Dolby Vision Profile 8.1-re',
-			'settings.dvConversionHevcStripDescription' => 'A Dolby Vision RPU/EL-rétegek eltávolítása és egyszerű HEVC-ként való megjelenítés',
-			'settings.disableDolbyVision' => 'Dolby Vision letiltása',
-			'settings.disableDolbyVisionDescription' => 'A Dolby Vision helyett a fájl HDR10 vagy HLG rétegének lejátszása, ha van ilyen',
-			'settings.hdrSdrConversion' => 'HDR–SDR átalakítás',
-			'settings.hdrSdrConversionDescription' => 'Válaszd ki, mi alakítsa át a HDR-videót, ha a kijelző nem tud HDR-t megjeleníteni.',
+			'settings.dvConversionNative' => 'NatÃ­v / letiltva',
+			'settings.dvConversionDv81' => 'P7 â†’ P8.1',
+			'settings.dvConversionHevcStrip' => 'P7 â†’ HEVC',
+			'settings.dvConversionAutoDescription' => 'Az eszkÃ¶z kÃ©pessÃ©geinek felismerÃ©se Ã©s szÃ¼ksÃ©g esetÃ©n a szokÃ¡sos tartalÃ©k megoldÃ¡s hasznÃ¡lata',
+			'settings.dvConversionNativeDescription' => 'A natÃ­v DV7 kÃ©nyszerÃ­tÃ©se Ã©s a DV-Ã¡talakÃ­tÃ¡si ÃºjraprÃ³bÃ¡lkozÃ¡s letiltÃ¡sa',
+			'settings.dvConversionDv81Description' => 'A kÃ¶zvetlen RPU-Ã¡talakÃ­tÃ¡s kÃ©nyszerÃ­tÃ©se Dolby Vision Profile 8.1-re',
+			'settings.dvConversionHevcStripDescription' => 'A Dolby Vision RPU/EL-rÃ©tegek eltÃ¡volÃ­tÃ¡sa Ã©s egyszerÅ± HEVC-kÃ©nt valÃ³ megjelenÃ­tÃ©s',
+			'settings.disableDolbyVision' => 'Dolby Vision letiltÃ¡sa',
+			'settings.disableDolbyVisionDescription' => 'A Dolby Vision helyett a fÃ¡jl HDR10 vagy HLG rÃ©tegÃ©nek lejÃ¡tszÃ¡sa, ha van ilyen',
+			'settings.hdrSdrConversion' => 'HDRâ€“SDR Ã¡talakÃ­tÃ¡s',
+			'settings.hdrSdrConversionDescription' => 'VÃ¡laszd ki, mi alakÃ­tsa Ã¡t a HDR-videÃ³t, ha a kijelzÅ‘ nem tud HDR-t megjelenÃ­teni.',
 			'settings.hdrSdrConversionAuto' => 'Automatikus',
-			'settings.hdrSdrConversionAutoDescription' => 'Eszköz Android 9-től, lejátszó a régebbi verziókon',
-			'settings.hdrSdrConversionDevice' => 'Eszköz',
-			'settings.hdrSdrConversionDeviceDescription' => 'Az eszköz videohardvere alakítja át. A leggyorsabb, de a színek az eszköztől függnek',
-			'settings.hdrSdrConversionPlayer' => 'Lejátszó',
-			'settings.hdrSdrConversionPlayerDescription' => 'A lejátszó alakítja át. Egységes színek, de a 4K akadozhat a gyengébb TV-boxokon',
+			'settings.hdrSdrConversionAutoDescription' => 'EszkÃ¶z Android 9-tÅ‘l, lejÃ¡tszÃ³ a rÃ©gebbi verziÃ³kon',
+			'settings.hdrSdrConversionDevice' => 'EszkÃ¶z',
+			'settings.hdrSdrConversionDeviceDescription' => 'Az eszkÃ¶z videohardvere alakÃ­tja Ã¡t. A leggyorsabb, de a szÃ­nek az eszkÃ¶ztÅ‘l fÃ¼ggnek',
+			'settings.hdrSdrConversionPlayer' => 'LejÃ¡tszÃ³',
+			'settings.hdrSdrConversionPlayerDescription' => 'A lejÃ¡tszÃ³ alakÃ­tja Ã¡t. EgysÃ©ges szÃ­nek, de a 4K akadozhat a gyengÃ©bb TV-boxokon',
 			'settings.deinterlace' => 'Deinterlacing',
-			'settings.deinterlaceDescription' => 'Fésűfog-műtermékek eltávolítása a váltott soros videóból (csak mpv lejátszóval)',
+			'settings.deinterlaceDescription' => 'FÃ©sÅ±fog-mÅ±termÃ©kek eltÃ¡volÃ­tÃ¡sa a vÃ¡ltott soros videÃ³bÃ³l (csak mpv lejÃ¡tszÃ³val)',
 			'settings.deinterlaceOff' => 'Ki',
-			'settings.deinterlaceOffDescription' => 'A váltott soros videó megjelenítése úgy, ahogy dekódolva lett',
-			'settings.deinterlaceVideo' => 'Videó',
-			'settings.deinterlaceVideoDescription' => 'Minden félképből teljes képkocka lesz. TV-re rögzített felvételekhez, például sporthoz, hírekhez és koncertekhez',
+			'settings.deinterlaceOffDescription' => 'A vÃ¡ltott soros videÃ³ megjelenÃ­tÃ©se Ãºgy, ahogy dekÃ³dolva lett',
+			'settings.deinterlaceVideo' => 'VideÃ³',
+			'settings.deinterlaceVideoDescription' => 'Minden fÃ©lkÃ©pbÅ‘l teljes kÃ©pkocka lesz. TV-re rÃ¶gzÃ­tett felvÃ©telekhez, pÃ©ldÃ¡ul sporthoz, hÃ­rekhez Ã©s koncertekhez',
 			'settings.deinterlaceFilm' => 'Film',
-			'settings.deinterlaceFilmDescription' => 'A 29,97 fps-re telecine-eljárással átalakított filmek és animációk eredeti képkockáinak helyreállítása, ami gyakori az NTSC DVD-ken. A TV-re rögzített felvételek akadoznak. Az Élő TV a Videó módot használja',
-			'settings.requireProfileSelectionOnOpen' => 'Profil kérése az alkalmazás megnyitásakor',
-			'settings.requireProfileSelectionOnOpenDescription' => 'Profilválasztó megjelenítése minden alkalommal, amikor az alkalmazást megnyitod',
-			'settings.forceTvMode' => 'TV-mód kényszerítése',
-			'settings.forceTvModeDescription' => 'TV-elrendezés kényszerítése az automatikus felismeréssel nem rendelkező eszközökön. Újraindítást igényel.',
-			'settings.startInFullscreen' => 'Indítás teljes képernyőn',
-			'settings.startInFullscreenDescription' => 'A Plezy megnyitása teljes képernyős módban indításkor',
-			'settings.exitFullscreenOnPlayerClose' => 'Kilépés a teljes képernyőből a lejátszó bezárásakor',
-			'settings.exitFullscreenOnPlayerCloseDescription' => 'Automatikus kilépés a teljes képernyőből a videólejátszó bezárásakor',
-			'settings.autoHidePerformanceOverlay' => 'Teljesítményadatok automatikus elrejtése',
-			'settings.autoHidePerformanceOverlayDescription' => 'A teljesítményadatok elhalványítása a lejátszásvezérlőkkel együtt',
-			'settings.showNavBarLabels' => 'Navigációs sáv címkéinek megjelenítése',
-			'settings.showNavBarLabelsDescription' => 'Szöveges címkék megjelenítése a navigációs sáv ikonjai alatt',
-			'settings.startupSection' => 'Indítási oldal',
-			'settings.showExploreTab' => 'Felfedezés lap megjelenítése',
-			'settings.showExploreTabDescription' => 'A Plex Discover és a csatlakoztatott követők tartalmait megjelenítő Felfedezés lap megjelenítése',
-			'settings.liveTvDefaultFavorites' => 'Kedvenc csatornák alapértelmezés szerint',
-			'settings.liveTvDefaultFavoritesDescription' => 'Csak a kedvenc csatornák megjelenítése az Élő TV megnyitásakor',
-			'settings.general' => 'Általános',
-			'settings.generalDescription' => 'Nyelv, indítás és ablakviselkedés',
-			'settings.languageAndRegion' => 'Nyelv és régió',
-			'settings.startup' => 'Indítás',
-			'settings.display' => 'Kijelző',
-			'settings.libraryAndCards' => 'Könyvtár és kártyák',
-			'settings.homeScreen' => 'Kezdőképernyő',
-			'settings.navigation' => 'Navigáció',
+			'settings.deinterlaceFilmDescription' => 'A 29,97 fps-re telecine-eljÃ¡rÃ¡ssal Ã¡talakÃ­tott filmek Ã©s animÃ¡ciÃ³k eredeti kÃ©pkockÃ¡inak helyreÃ¡llÃ­tÃ¡sa, ami gyakori az NTSC DVD-ken. A TV-re rÃ¶gzÃ­tett felvÃ©telek akadoznak. Az Ã‰lÅ‘ TV a VideÃ³ mÃ³dot hasznÃ¡lja',
+			'settings.requireProfileSelectionOnOpen' => 'Profil kÃ©rÃ©se az alkalmazÃ¡s megnyitÃ¡sakor',
+			'settings.requireProfileSelectionOnOpenDescription' => 'ProfilvÃ¡lasztÃ³ megjelenÃ­tÃ©se minden alkalommal, amikor az alkalmazÃ¡st megnyitod',
+			'settings.forceTvMode' => 'TV-mÃ³d kÃ©nyszerÃ­tÃ©se',
+			'settings.forceTvModeDescription' => 'TV-elrendezÃ©s kÃ©nyszerÃ­tÃ©se az automatikus felismerÃ©ssel nem rendelkezÅ‘ eszkÃ¶zÃ¶kÃ¶n. ÃšjraindÃ­tÃ¡st igÃ©nyel.',
+			'settings.startInFullscreen' => 'IndÃ­tÃ¡s teljes kÃ©pernyÅ‘n',
+			'settings.startInFullscreenDescription' => 'A Frenzy megnyitÃ¡sa teljes kÃ©pernyÅ‘s mÃ³dban indÃ­tÃ¡skor',
+			'settings.exitFullscreenOnPlayerClose' => 'KilÃ©pÃ©s a teljes kÃ©pernyÅ‘bÅ‘l a lejÃ¡tszÃ³ bezÃ¡rÃ¡sakor',
+			'settings.exitFullscreenOnPlayerCloseDescription' => 'Automatikus kilÃ©pÃ©s a teljes kÃ©pernyÅ‘bÅ‘l a videÃ³lejÃ¡tszÃ³ bezÃ¡rÃ¡sakor',
+			'settings.autoHidePerformanceOverlay' => 'TeljesÃ­tmÃ©nyadatok automatikus elrejtÃ©se',
+			'settings.autoHidePerformanceOverlayDescription' => 'A teljesÃ­tmÃ©nyadatok elhalvÃ¡nyÃ­tÃ¡sa a lejÃ¡tszÃ¡svezÃ©rlÅ‘kkel egyÃ¼tt',
+			'settings.showNavBarLabels' => 'NavigÃ¡ciÃ³s sÃ¡v cÃ­mkÃ©inek megjelenÃ­tÃ©se',
+			'settings.showNavBarLabelsDescription' => 'SzÃ¶veges cÃ­mkÃ©k megjelenÃ­tÃ©se a navigÃ¡ciÃ³s sÃ¡v ikonjai alatt',
+			'settings.startupSection' => 'IndÃ­tÃ¡si oldal',
+			'settings.showExploreTab' => 'FelfedezÃ©s lap megjelenÃ­tÃ©se',
+			'settings.showExploreTabDescription' => 'A Plex Discover Ã©s a csatlakoztatott kÃ¶vetÅ‘k tartalmait megjelenÃ­tÅ‘ FelfedezÃ©s lap megjelenÃ­tÃ©se',
+			'settings.liveTvDefaultFavorites' => 'Kedvenc csatornÃ¡k alapÃ©rtelmezÃ©s szerint',
+			'settings.liveTvDefaultFavoritesDescription' => 'Csak a kedvenc csatornÃ¡k megjelenÃ­tÃ©se az Ã‰lÅ‘ TV megnyitÃ¡sakor',
+			'settings.general' => 'ÃltalÃ¡nos',
+			'settings.generalDescription' => 'Nyelv, indÃ­tÃ¡s Ã©s ablakviselkedÃ©s',
+			'settings.languageAndRegion' => 'Nyelv Ã©s rÃ©giÃ³',
+			'settings.startup' => 'IndÃ­tÃ¡s',
+			'settings.display' => 'KijelzÅ‘',
+			'settings.libraryAndCards' => 'KÃ¶nyvtÃ¡r Ã©s kÃ¡rtyÃ¡k',
+			'settings.homeScreen' => 'KezdÅ‘kÃ©pernyÅ‘',
+			'settings.navigation' => 'NavigÃ¡ciÃ³',
 			'settings.window' => 'Ablak',
-			'settings.liveTv' => 'Élő TV',
-			'settings.player' => 'Lejátszó',
-			'settings.videoAndDisplay' => 'Videó és kijelző',
+			'settings.liveTv' => 'Ã‰lÅ‘ TV',
+			'settings.player' => 'LejÃ¡tszÃ³',
+			'settings.videoAndDisplay' => 'VideÃ³ Ã©s kijelzÅ‘',
 			'settings.audio' => 'Hang',
-			'settings.quality' => 'Minőség',
+			'settings.quality' => 'MinÅ‘sÃ©g',
 			'settings.subtitles' => 'Feliratok',
-			'settings.seekAndTiming' => 'Tekerés és időzítés',
-			'settings.behavior' => 'Viselkedés',
+			'settings.seekAndTiming' => 'TekerÃ©s Ã©s idÅ‘zÃ­tÃ©s',
+			'settings.behavior' => 'ViselkedÃ©s',
 			'settings.gestures' => 'Mozdulatok',
-			'settings.gestureBrightnessSwipe' => 'Fényerő-húzás',
-			'settings.gestureBrightnessSwipeDescription' => 'Húzd felfelé vagy lefelé a bal szélén a fényerő beállításához',
-			'settings.gestureVolumeSwipe' => 'Hangerő-húzás',
-			'settings.gestureVolumeSwipeDescription' => 'Húzd felfelé vagy lefelé a jobb szélén a hangerő beállításához',
-			'settings.gesturePinchToZoom' => 'Csípés a nagyításhoz',
-			'settings.gesturePinchToZoomDescription' => 'Csípj a videóra a nagyításhoz vagy kicsinyítéshez',
-			'settings.rememberBrightnessLevel' => 'Fényerőszint megjegyzése',
-			'settings.rememberBrightnessLevelDescription' => 'A lejátszás az utolsó húzással beállított fényerővel indul',
-			'settings.controls' => 'Vezérlők',
-			'settings.rememberPlayerChanges' => 'Lejátszó módosításainak megjegyzése',
-			'settings.rememberPlayerChangesDescription' => 'A lejátszás közben végzett módosítások mentési és újbóli alkalmazási helye',
-			'settings.scopePlaybackSpeed' => 'Lejátszási sebesség',
-			'settings.scopeShaderPreset' => 'Shader-előbeállítás',
-			'settings.scopeAspectRatio' => 'Képarány',
-			'settings.scopeZoom' => 'Nagyítás',
-			'settings.scopeSyncOffsets' => 'Hang- és feliratszinkronizálás',
+			'settings.gestureBrightnessSwipe' => 'FÃ©nyerÅ‘-hÃºzÃ¡s',
+			'settings.gestureBrightnessSwipeDescription' => 'HÃºzd felfelÃ© vagy lefelÃ© a bal szÃ©lÃ©n a fÃ©nyerÅ‘ beÃ¡llÃ­tÃ¡sÃ¡hoz',
+			'settings.gestureVolumeSwipe' => 'HangerÅ‘-hÃºzÃ¡s',
+			'settings.gestureVolumeSwipeDescription' => 'HÃºzd felfelÃ© vagy lefelÃ© a jobb szÃ©lÃ©n a hangerÅ‘ beÃ¡llÃ­tÃ¡sÃ¡hoz',
+			'settings.gesturePinchToZoom' => 'CsÃ­pÃ©s a nagyÃ­tÃ¡shoz',
+			'settings.gesturePinchToZoomDescription' => 'CsÃ­pj a videÃ³ra a nagyÃ­tÃ¡shoz vagy kicsinyÃ­tÃ©shez',
+			'settings.rememberBrightnessLevel' => 'FÃ©nyerÅ‘szint megjegyzÃ©se',
+			'settings.rememberBrightnessLevelDescription' => 'A lejÃ¡tszÃ¡s az utolsÃ³ hÃºzÃ¡ssal beÃ¡llÃ­tott fÃ©nyerÅ‘vel indul',
+			'settings.controls' => 'VezÃ©rlÅ‘k',
+			'settings.rememberPlayerChanges' => 'LejÃ¡tszÃ³ mÃ³dosÃ­tÃ¡sainak megjegyzÃ©se',
+			'settings.rememberPlayerChangesDescription' => 'A lejÃ¡tszÃ¡s kÃ¶zben vÃ©gzett mÃ³dosÃ­tÃ¡sok mentÃ©si Ã©s ÃºjbÃ³li alkalmazÃ¡si helye',
+			'settings.scopePlaybackSpeed' => 'LejÃ¡tszÃ¡si sebessÃ©g',
+			'settings.scopeShaderPreset' => 'Shader-elÅ‘beÃ¡llÃ­tÃ¡s',
+			'settings.scopeAspectRatio' => 'KÃ©parÃ¡ny',
+			'settings.scopeZoom' => 'NagyÃ­tÃ¡s',
+			'settings.scopeSyncOffsets' => 'Hang- Ã©s feliratszinkronizÃ¡lÃ¡s',
 			'settings.playerScopeOff' => 'Ne mentse',
 			'settings.playerScopeGlobal' => 'Mindenhol',
-			'settings.playerScopeLibrary' => 'Könyvtáronként',
-			'settings.playerScopeTitle' => 'Sorozatonként vagy filmenként',
-			'settings.exportDialogTitle' => 'Plezy-beállítások exportálása',
-			'themeEditor.builtIn' => 'Beépített',
-			'themeEditor.presets' => 'Előre beállított',
-			'themeEditor.custom' => 'Egyéni',
-			'themeEditor.customEmpty' => 'Még nincs létrehozva',
-			'themeEditor.editCustom' => 'Egyéni téma szerkesztése',
-			'themeEditor.editCustomDescription' => 'Válaszd ki magad az összes színt',
-			'themeEditor.locked' => 'A Téma- és ikoncsomaggal oldható fel',
-			'themeEditor.savedLocked' => 'Mentve — a Téma- és ikoncsomaggal oldható fel',
-			'themeEditor.title' => 'Egyéni téma',
-			'themeEditor.startFrom' => 'Kiindulási téma',
-			'themeEditor.startFromDescription' => 'Az összes szín átmásolása egy másik témából',
-			'themeEditor.colors' => 'Színek',
-			'themeEditor.preview' => 'Előnézet',
-			'themeEditor.slots.bg' => 'Háttér',
-			'themeEditor.slots.surface' => 'Felület',
-			'themeEditor.slots.outline' => 'Körvonal',
-			'themeEditor.slots.text' => 'Szöveg',
-			'themeEditor.slots.textMuted' => 'Másodlagos szöveg',
+			'settings.playerScopeLibrary' => 'KÃ¶nyvtÃ¡ronkÃ©nt',
+			'settings.playerScopeTitle' => 'SorozatonkÃ©nt vagy filmenkÃ©nt',
+			'settings.exportDialogTitle' => 'Frenzy-beÃ¡llÃ­tÃ¡sok exportÃ¡lÃ¡sa',
+			'themeEditor.builtIn' => 'BeÃ©pÃ­tett',
+			'themeEditor.presets' => 'ElÅ‘re beÃ¡llÃ­tott',
+			'themeEditor.custom' => 'EgyÃ©ni',
+			'themeEditor.customEmpty' => 'MÃ©g nincs lÃ©trehozva',
+			'themeEditor.editCustom' => 'EgyÃ©ni tÃ©ma szerkesztÃ©se',
+			'themeEditor.editCustomDescription' => 'VÃ¡laszd ki magad az Ã¶sszes szÃ­nt',
+			'themeEditor.locked' => 'A TÃ©ma- Ã©s ikoncsomaggal oldhatÃ³ fel',
+			'themeEditor.savedLocked' => 'Mentve â€” a TÃ©ma- Ã©s ikoncsomaggal oldhatÃ³ fel',
+			'themeEditor.title' => 'EgyÃ©ni tÃ©ma',
+			'themeEditor.startFrom' => 'KiindulÃ¡si tÃ©ma',
+			'themeEditor.startFromDescription' => 'Az Ã¶sszes szÃ­n Ã¡tmÃ¡solÃ¡sa egy mÃ¡sik tÃ©mÃ¡bÃ³l',
+			'themeEditor.colors' => 'SzÃ­nek',
+			'themeEditor.preview' => 'ElÅ‘nÃ©zet',
+			'themeEditor.slots.bg' => 'HÃ¡ttÃ©r',
+			'themeEditor.slots.surface' => 'FelÃ¼let',
+			'themeEditor.slots.outline' => 'KÃ¶rvonal',
+			'themeEditor.slots.text' => 'SzÃ¶veg',
+			'themeEditor.slots.textMuted' => 'MÃ¡sodlagos szÃ¶veg',
 			_ => null,
 		} ?? switch (path) {
-			'themeEditor.slots.accent' => 'Kiemelőszín',
-			'themeEditor.opacity' => 'Átlátszatlanság',
+			'themeEditor.slots.accent' => 'KiemelÅ‘szÃ­n',
+			'themeEditor.opacity' => 'ÃtlÃ¡tszatlansÃ¡g',
 			'themeEditor.hexHint' => '#RRGGBB vagy #AARRGGBB',
-			'themeEditor.fromOtherThemes' => 'Más témákból',
-			'themeEditor.swatchLabel' => ({required Object theme, required Object color}) => '${theme} – ${color}',
-			'themeEditor.contrast.textOnBg' => 'Szöveg a háttéren',
-			'themeEditor.contrast.textOnSurface' => 'Szöveg a felületen',
-			'themeEditor.contrast.textMutedOnBg' => 'Másodlagos szöveg a háttéren',
-			'themeEditor.contrast.textMutedOnSurface' => 'Másodlagos szöveg a felületen',
-			'themeEditor.contrast.accentOnBg' => 'Kiemelőszín a háttéren',
-			'themeEditor.contrast.accentOnSurface' => 'Kiemelőszín a felületen',
-			'themeEditor.contrast.labelOnAccent' => 'Gombfelirat a kiemelőszínen',
-			'themeEditor.lowContrast' => ({required Object pair, required Object ratio, required Object minimum}) => '${pair}: ${ratio}:1, az ajánlott ${minimum}:1 alatt',
-			'themeEditor.discardTitle' => 'Elveted a módosításokat?',
-			'themeEditor.discardMessage' => 'A nem mentett színmódosítások elvesznek.',
-			'themeEditor.discard' => 'Elvetés',
-			'themeEditor.previewCardTitle' => ({required Object number}) => '${number}. epizód',
-			'themeEditor.previewCardSubtitle' => ({required Object minutes}) => '${minutes} perc van hátra',
-			'themeEditor.previewSwitch' => 'Automatikus lejátszás',
-			'themeEditor.previewMutedText' => 'Így néz ki a másodlagos szöveg',
-			'search.hint' => 'Keresés filmek, sorozatok és zenék között...',
-			'search.tryDifferentTerm' => 'Próbálj másik keresési kifejezést',
-			'search.searchYourMedia' => 'Keresés a saját médiatartalmak között',
-			'search.enterTitleActorOrKeyword' => 'Adj meg egy címet, színészt vagy kulcsszót',
-			'search.people' => 'Személyek',
-			'hotkeys.setShortcutFor' => ({required Object actionName}) => 'Billentyűparancs beállítása ehhez: ${actionName}',
-			'hotkeys.clearShortcut' => 'Billentyűparancs törlése',
-			'hotkeys.noShortcutSet' => 'Nincs billentyűparancs beállítva',
-			'hotkeys.currentShortcut' => 'Jelenlegi billentyűparancs:',
-			'hotkeys.pressToRecord' => 'Válaszd ki a billentyűparancs rögzítéséhez',
-			'hotkeys.recordingShortcut' => 'Nyomd meg most a billentyűparancsot',
-			'hotkeys.actions.playPause' => 'Lejátszás/Szünet',
-			'hotkeys.actions.volumeUp' => 'Hangerő fel',
-			'hotkeys.actions.volumeDown' => 'Hangerő le',
-			'hotkeys.actions.seekForward' => ({required Object seconds}) => 'Tekerés előre (${seconds} mp)',
-			'hotkeys.actions.seekBackward' => ({required Object seconds}) => 'Tekerés hátra (${seconds} mp)',
-			'hotkeys.actions.fullscreenToggle' => 'Teljes képernyős mód váltása',
-			'hotkeys.actions.muteToggle' => 'Némítás be- és kikapcsolása',
-			'hotkeys.actions.subtitleToggle' => 'Feliratok be- és kikapcsolása',
-			'hotkeys.actions.audioTrackNext' => 'Következő hangsáv',
-			'hotkeys.actions.subtitleTrackNext' => 'Következő feliratsáv',
-			'hotkeys.actions.chapterNext' => 'Következő fejezet',
-			'hotkeys.actions.chapterPrevious' => 'Előző fejezet',
-			'hotkeys.actions.episodeNext' => 'Következő epizód',
-			'hotkeys.actions.episodePrevious' => 'Előző epizód',
-			'hotkeys.actions.speedIncrease' => 'Sebesség növelése',
-			'hotkeys.actions.speedDecrease' => 'Sebesség csökkentése',
-			'hotkeys.actions.speedReset' => 'Sebesség alaphelyzetbe állítása',
-			'hotkeys.actions.zoomIn' => 'Nagyítás',
-			'hotkeys.actions.zoomOut' => 'Kicsinyítés',
-			'hotkeys.actions.zoomReset' => 'Nagyítás alaphelyzetbe állítása',
-			'hotkeys.actions.subSeekNext' => 'Ugrás a következő feliratra',
-			'hotkeys.actions.subSeekPrev' => 'Ugrás az előző feliratra',
-			'hotkeys.actions.shaderToggle' => 'Shaderek be- és kikapcsolása',
-			'hotkeys.actions.skipMarker' => 'Intró/stáblista átugrása',
-			'hotkeys.actions.screenshot' => 'Képernyőkép készítése',
-			'fileInfo.title' => 'Fájlinformáció',
-			'fileInfo.overview' => 'Áttekintés',
-			'fileInfo.video' => 'Videó',
+			'themeEditor.fromOtherThemes' => 'MÃ¡s tÃ©mÃ¡kbÃ³l',
+			'themeEditor.swatchLabel' => ({required Object theme, required Object color}) => '${theme} â€“ ${color}',
+			'themeEditor.contrast.textOnBg' => 'SzÃ¶veg a hÃ¡ttÃ©ren',
+			'themeEditor.contrast.textOnSurface' => 'SzÃ¶veg a felÃ¼leten',
+			'themeEditor.contrast.textMutedOnBg' => 'MÃ¡sodlagos szÃ¶veg a hÃ¡ttÃ©ren',
+			'themeEditor.contrast.textMutedOnSurface' => 'MÃ¡sodlagos szÃ¶veg a felÃ¼leten',
+			'themeEditor.contrast.accentOnBg' => 'KiemelÅ‘szÃ­n a hÃ¡ttÃ©ren',
+			'themeEditor.contrast.accentOnSurface' => 'KiemelÅ‘szÃ­n a felÃ¼leten',
+			'themeEditor.contrast.labelOnAccent' => 'Gombfelirat a kiemelÅ‘szÃ­nen',
+			'themeEditor.lowContrast' => ({required Object pair, required Object ratio, required Object minimum}) => '${pair}: ${ratio}:1, az ajÃ¡nlott ${minimum}:1 alatt',
+			'themeEditor.discardTitle' => 'Elveted a mÃ³dosÃ­tÃ¡sokat?',
+			'themeEditor.discardMessage' => 'A nem mentett szÃ­nmÃ³dosÃ­tÃ¡sok elvesznek.',
+			'themeEditor.discard' => 'ElvetÃ©s',
+			'themeEditor.previewCardTitle' => ({required Object number}) => '${number}. epizÃ³d',
+			'themeEditor.previewCardSubtitle' => ({required Object minutes}) => '${minutes} perc van hÃ¡tra',
+			'themeEditor.previewSwitch' => 'Automatikus lejÃ¡tszÃ¡s',
+			'themeEditor.previewMutedText' => 'Ãgy nÃ©z ki a mÃ¡sodlagos szÃ¶veg',
+			'search.hint' => 'KeresÃ©s filmek, sorozatok Ã©s zenÃ©k kÃ¶zÃ¶tt...',
+			'search.tryDifferentTerm' => 'PrÃ³bÃ¡lj mÃ¡sik keresÃ©si kifejezÃ©st',
+			'search.searchYourMedia' => 'KeresÃ©s a sajÃ¡t mÃ©diatartalmak kÃ¶zÃ¶tt',
+			'search.enterTitleActorOrKeyword' => 'Adj meg egy cÃ­met, szÃ­nÃ©szt vagy kulcsszÃ³t',
+			'search.people' => 'SzemÃ©lyek',
+			'hotkeys.setShortcutFor' => ({required Object actionName}) => 'BillentyÅ±parancs beÃ¡llÃ­tÃ¡sa ehhez: ${actionName}',
+			'hotkeys.clearShortcut' => 'BillentyÅ±parancs tÃ¶rlÃ©se',
+			'hotkeys.noShortcutSet' => 'Nincs billentyÅ±parancs beÃ¡llÃ­tva',
+			'hotkeys.currentShortcut' => 'Jelenlegi billentyÅ±parancs:',
+			'hotkeys.pressToRecord' => 'VÃ¡laszd ki a billentyÅ±parancs rÃ¶gzÃ­tÃ©sÃ©hez',
+			'hotkeys.recordingShortcut' => 'Nyomd meg most a billentyÅ±parancsot',
+			'hotkeys.actions.playPause' => 'LejÃ¡tszÃ¡s/SzÃ¼net',
+			'hotkeys.actions.volumeUp' => 'HangerÅ‘ fel',
+			'hotkeys.actions.volumeDown' => 'HangerÅ‘ le',
+			'hotkeys.actions.seekForward' => ({required Object seconds}) => 'TekerÃ©s elÅ‘re (${seconds} mp)',
+			'hotkeys.actions.seekBackward' => ({required Object seconds}) => 'TekerÃ©s hÃ¡tra (${seconds} mp)',
+			'hotkeys.actions.fullscreenToggle' => 'Teljes kÃ©pernyÅ‘s mÃ³d vÃ¡ltÃ¡sa',
+			'hotkeys.actions.muteToggle' => 'NÃ©mÃ­tÃ¡s be- Ã©s kikapcsolÃ¡sa',
+			'hotkeys.actions.subtitleToggle' => 'Feliratok be- Ã©s kikapcsolÃ¡sa',
+			'hotkeys.actions.audioTrackNext' => 'KÃ¶vetkezÅ‘ hangsÃ¡v',
+			'hotkeys.actions.subtitleTrackNext' => 'KÃ¶vetkezÅ‘ feliratsÃ¡v',
+			'hotkeys.actions.chapterNext' => 'KÃ¶vetkezÅ‘ fejezet',
+			'hotkeys.actions.chapterPrevious' => 'ElÅ‘zÅ‘ fejezet',
+			'hotkeys.actions.episodeNext' => 'KÃ¶vetkezÅ‘ epizÃ³d',
+			'hotkeys.actions.episodePrevious' => 'ElÅ‘zÅ‘ epizÃ³d',
+			'hotkeys.actions.speedIncrease' => 'SebessÃ©g nÃ¶velÃ©se',
+			'hotkeys.actions.speedDecrease' => 'SebessÃ©g csÃ¶kkentÃ©se',
+			'hotkeys.actions.speedReset' => 'SebessÃ©g alaphelyzetbe Ã¡llÃ­tÃ¡sa',
+			'hotkeys.actions.zoomIn' => 'NagyÃ­tÃ¡s',
+			'hotkeys.actions.zoomOut' => 'KicsinyÃ­tÃ©s',
+			'hotkeys.actions.zoomReset' => 'NagyÃ­tÃ¡s alaphelyzetbe Ã¡llÃ­tÃ¡sa',
+			'hotkeys.actions.subSeekNext' => 'UgrÃ¡s a kÃ¶vetkezÅ‘ feliratra',
+			'hotkeys.actions.subSeekPrev' => 'UgrÃ¡s az elÅ‘zÅ‘ feliratra',
+			'hotkeys.actions.shaderToggle' => 'Shaderek be- Ã©s kikapcsolÃ¡sa',
+			'hotkeys.actions.skipMarker' => 'IntrÃ³/stÃ¡blista Ã¡tugrÃ¡sa',
+			'hotkeys.actions.screenshot' => 'KÃ©pernyÅ‘kÃ©p kÃ©szÃ­tÃ©se',
+			'fileInfo.title' => 'FÃ¡jlinformÃ¡ciÃ³',
+			'fileInfo.overview' => 'ÃttekintÃ©s',
+			'fileInfo.video' => 'VideÃ³',
 			'fileInfo.audio' => 'Hang',
 			'fileInfo.subtitles' => 'Feliratok',
-			'fileInfo.images' => 'Beágyazott képek',
+			'fileInfo.images' => 'BeÃ¡gyazott kÃ©pek',
 			'fileInfo.dataStreams' => 'Adatfolyamok',
-			'fileInfo.lyrics' => 'Dalszövegek',
-			'fileInfo.file' => 'Fájl',
-			'fileInfo.attachments' => 'Mellékletek',
-			'fileInfo.delivery' => 'Kézbesítés',
-			'fileInfo.versionCounter' => ({required Object index, required Object count}) => '${index}. verzió a(z) ${count} közül',
-			'fileInfo.fileCounter' => ({required Object index, required Object count}) => '${index}. fájl a(z) ${count} közül',
-			'fileInfo.noStreams' => 'A szerver nem jelentett adatfolyamot ehhez a fájlhoz.',
-			'fileInfo.copyPath' => 'Útvonal másolása',
-			'fileInfo.pathCopied' => 'Fájlútvonal kimásolva',
+			'fileInfo.lyrics' => 'DalszÃ¶vegek',
+			'fileInfo.file' => 'FÃ¡jl',
+			'fileInfo.attachments' => 'MellÃ©kletek',
+			'fileInfo.delivery' => 'KÃ©zbesÃ­tÃ©s',
+			'fileInfo.versionCounter' => ({required Object index, required Object count}) => '${index}. verziÃ³ a(z) ${count} kÃ¶zÃ¼l',
+			'fileInfo.fileCounter' => ({required Object index, required Object count}) => '${index}. fÃ¡jl a(z) ${count} kÃ¶zÃ¼l',
+			'fileInfo.noStreams' => 'A szerver nem jelentett adatfolyamot ehhez a fÃ¡jlhoz.',
+			'fileInfo.copyPath' => 'Ãštvonal mÃ¡solÃ¡sa',
+			'fileInfo.pathCopied' => 'FÃ¡jlÃºtvonal kimÃ¡solva',
 			'fileInfo.codec' => 'Kodek',
-			'fileInfo.codecTag' => 'Kodekcímke',
-			'fileInfo.resolution' => 'Felbontás',
-			'fileInfo.codedResolution' => 'Kódolt felbontás',
-			'fileInfo.bitrate' => 'Bitráta',
-			'fileInfo.frameRate' => 'Képkockasebesség',
-			'fileInfo.rotation' => 'Forgatás',
-			'fileInfo.comment' => 'Megjegyzés',
-			'fileInfo.audioDescription' => 'Hangleírás',
-			'fileInfo.headerCompression' => 'Fejléc-tömörítés',
-			'fileInfo.sidecarFile' => 'Kísérő fájl',
-			'fileInfo.transportTimestamp' => 'Szállítási időbélyeg',
-			'fileInfo.displayOffset' => 'Megjelenítési eltolás',
-			'fileInfo.previewFailureCode' => 'Előnézeti hibakód',
-			'fileInfo.previewRetries' => 'Előnézeti újrapróbálkozások',
-			'fileInfo.aspectRatio' => 'Méretarány',
-			'fileInfo.pixelAspectRatio' => 'Pixel képarány',
+			'fileInfo.codecTag' => 'KodekcÃ­mke',
+			'fileInfo.resolution' => 'FelbontÃ¡s',
+			'fileInfo.codedResolution' => 'KÃ³dolt felbontÃ¡s',
+			'fileInfo.bitrate' => 'BitrÃ¡ta',
+			'fileInfo.frameRate' => 'KÃ©pkockasebessÃ©g',
+			'fileInfo.rotation' => 'ForgatÃ¡s',
+			'fileInfo.comment' => 'MegjegyzÃ©s',
+			'fileInfo.audioDescription' => 'HangleÃ­rÃ¡s',
+			'fileInfo.headerCompression' => 'FejlÃ©c-tÃ¶mÃ¶rÃ­tÃ©s',
+			'fileInfo.sidecarFile' => 'KÃ­sÃ©rÅ‘ fÃ¡jl',
+			'fileInfo.transportTimestamp' => 'SzÃ¡llÃ­tÃ¡si idÅ‘bÃ©lyeg',
+			'fileInfo.displayOffset' => 'MegjelenÃ­tÃ©si eltolÃ¡s',
+			'fileInfo.previewFailureCode' => 'ElÅ‘nÃ©zeti hibakÃ³d',
+			'fileInfo.previewRetries' => 'ElÅ‘nÃ©zeti ÃºjraprÃ³bÃ¡lkozÃ¡sok',
+			'fileInfo.aspectRatio' => 'MÃ©retarÃ¡ny',
+			'fileInfo.pixelAspectRatio' => 'Pixel kÃ©parÃ¡ny',
 			'fileInfo.profile' => 'Profil',
 			'fileInfo.level' => 'Szint',
-			'fileInfo.bitDepth' => 'Bitmélység',
-			'fileInfo.pixelFormat' => 'Pixelformátum',
-			'fileInfo.colorSpace' => 'Színtér',
-			'fileInfo.colorRange' => 'Színtartomány',
-			'fileInfo.colorPrimaries' => 'Elsődleges színek',
-			'fileInfo.colorTransfer' => 'Színátvitel',
-			'fileInfo.chromaSubsampling' => 'Krominancia-alulmintavételezés',
-			'fileInfo.chromaLocation' => 'Kroma elhelyezkedés',
-			'fileInfo.scanType' => 'Pásztázási típus',
-			'fileInfo.interlaced' => 'Váltott soros',
+			'fileInfo.bitDepth' => 'BitmÃ©lysÃ©g',
+			'fileInfo.pixelFormat' => 'PixelformÃ¡tum',
+			'fileInfo.colorSpace' => 'SzÃ­ntÃ©r',
+			'fileInfo.colorRange' => 'SzÃ­ntartomÃ¡ny',
+			'fileInfo.colorPrimaries' => 'ElsÅ‘dleges szÃ­nek',
+			'fileInfo.colorTransfer' => 'SzÃ­nÃ¡tvitel',
+			'fileInfo.chromaSubsampling' => 'Krominancia-alulmintavÃ©telezÃ©s',
+			'fileInfo.chromaLocation' => 'Kroma elhelyezkedÃ©s',
+			'fileInfo.scanType' => 'PÃ¡sztÃ¡zÃ¡si tÃ­pus',
+			'fileInfo.interlaced' => 'VÃ¡ltott soros',
 			'fileInfo.anamorphic' => 'Anamorf',
-			'fileInfo.referenceFrames' => 'Referencia képkockák',
-			'fileInfo.dynamicRange' => 'Dinamikatartomány',
+			'fileInfo.referenceFrames' => 'Referencia kÃ©pkockÃ¡k',
+			'fileInfo.dynamicRange' => 'DinamikatartomÃ¡ny',
 			'fileInfo.dolbyVision' => 'Dolby Vision',
 			'fileInfo.dolbyVisionLevel' => 'Dolby Vision szint',
-			'fileInfo.dolbyVisionVersion' => 'Dolby Vision verzió',
-			'fileInfo.dolbyVisionLayers' => 'Dolby Vision rétegek',
-			'fileInfo.baseLayerCompatibility' => 'Alapréteg-kompatibilitás',
+			'fileInfo.dolbyVisionVersion' => 'Dolby Vision verziÃ³',
+			'fileInfo.dolbyVisionLayers' => 'Dolby Vision rÃ©tegek',
+			'fileInfo.baseLayerCompatibility' => 'AlaprÃ©teg-kompatibilitÃ¡s',
 			'fileInfo.avcBitstream' => 'AVC bitfolyam',
-			'fileInfo.nalLengthSize' => 'NAL hosszméret',
-			'fileInfo.scalingMatrix' => 'Egyéni méretezési mátrix',
-			'fileInfo.streamIdentifier' => 'Adatfolyam-azonosító',
+			'fileInfo.nalLengthSize' => 'NAL hosszmÃ©ret',
+			'fileInfo.scalingMatrix' => 'EgyÃ©ni mÃ©retezÃ©si mÃ¡trix',
+			'fileInfo.streamIdentifier' => 'Adatfolyam-azonosÃ­tÃ³',
 			'fileInfo.streamIndex' => 'Adatfolyam-index',
-			'fileInfo.streamId' => 'Adatfolyam azonosítója',
+			'fileInfo.streamId' => 'Adatfolyam azonosÃ­tÃ³ja',
 			'fileInfo.language' => 'Nyelv',
-			'fileInfo.languageCode' => 'Nyelvkód',
-			'fileInfo.streamTitle' => 'Sáv címe',
-			'fileInfo.channels' => 'Csatornák',
-			'fileInfo.sampleRate' => 'Mintavételi frekvencia',
-			'fileInfo.spatialAudio' => 'Térbeli hang',
-			'fileInfo.textBased' => 'Szövegalapú',
-			'fileInfo.subtitleFormat' => 'Kísérő formátum',
-			'fileInfo.provider' => 'Szolgáltató',
-			'fileInfo.matchScore' => 'Egyezési pontszám',
-			'fileInfo.externalDelivery' => 'Külön is kiszolgálható',
-			'fileInfo.sidecarPath' => 'Kísérő fájl útvonala',
-			'fileInfo.sourceStream' => 'Másolva innen',
+			'fileInfo.languageCode' => 'NyelvkÃ³d',
+			'fileInfo.streamTitle' => 'SÃ¡v cÃ­me',
+			'fileInfo.channels' => 'CsatornÃ¡k',
+			'fileInfo.sampleRate' => 'MintavÃ©teli frekvencia',
+			'fileInfo.spatialAudio' => 'TÃ©rbeli hang',
+			'fileInfo.textBased' => 'SzÃ¶vegalapÃº',
+			'fileInfo.subtitleFormat' => 'KÃ­sÃ©rÅ‘ formÃ¡tum',
+			'fileInfo.provider' => 'SzolgÃ¡ltatÃ³',
+			'fileInfo.matchScore' => 'EgyezÃ©si pontszÃ¡m',
+			'fileInfo.externalDelivery' => 'KÃ¼lÃ¶n is kiszolgÃ¡lhatÃ³',
+			'fileInfo.sidecarPath' => 'KÃ­sÃ©rÅ‘ fÃ¡jl Ãºtvonala',
+			'fileInfo.sourceStream' => 'MÃ¡solva innen',
 			'fileInfo.temporary' => 'Ideiglenes',
-			'fileInfo.timeBase' => 'Időalap',
-			'fileInfo.overallBitrate' => 'Összesített bitráta',
-			'fileInfo.path' => 'Elérési út',
-			'fileInfo.fileName' => 'Fájlnév',
-			'fileInfo.size' => 'Méret',
-			'fileInfo.totalSize' => 'Teljes méret',
-			'fileInfo.container' => 'Konténer',
-			'fileInfo.duration' => 'Időtartam',
-			'fileInfo.previewThumbnails' => 'Előnézeti miniatűrök',
-			'fileInfo.previewIndex' => 'Előnézeti index',
+			'fileInfo.timeBase' => 'IdÅ‘alap',
+			'fileInfo.overallBitrate' => 'Ã–sszesÃ­tett bitrÃ¡ta',
+			'fileInfo.path' => 'ElÃ©rÃ©si Ãºt',
+			'fileInfo.fileName' => 'FÃ¡jlnÃ©v',
+			'fileInfo.size' => 'MÃ©ret',
+			'fileInfo.totalSize' => 'Teljes mÃ©ret',
+			'fileInfo.container' => 'KontÃ©ner',
+			'fileInfo.duration' => 'IdÅ‘tartam',
+			'fileInfo.previewThumbnails' => 'ElÅ‘nÃ©zeti miniatÅ±rÃ¶k',
+			'fileInfo.previewIndex' => 'ElÅ‘nÃ©zeti index',
 			'fileInfo.packetLength' => 'Csomaghossz',
-			'fileInfo.filePresent' => 'Fájl jelen van',
-			'fileInfo.fileReadable' => 'A szerver számára olvasható',
-			'fileInfo.streamPath' => 'Adatfolyam útvonala',
-			'fileInfo.optimizedForStreaming' => 'Adatfolyam-továbbításra optimalizálva',
-			'fileInfo.has64bitOffsets' => '64 bites eltolások',
+			'fileInfo.filePresent' => 'FÃ¡jl jelen van',
+			'fileInfo.fileReadable' => 'A szerver szÃ¡mÃ¡ra olvashatÃ³',
+			'fileInfo.streamPath' => 'Adatfolyam Ãºtvonala',
+			'fileInfo.optimizedForStreaming' => 'Adatfolyam-tovÃ¡bbÃ­tÃ¡sra optimalizÃ¡lva',
+			'fileInfo.has64bitOffsets' => '64 bites eltolÃ¡sok',
 			'fileInfo.protocol' => 'Protokoll',
-			'fileInfo.mediaType' => 'Médiatípus',
-			'fileInfo.sourceKind' => 'Forrás típusa',
-			'fileInfo.optimizedVersion' => 'Optimalizált verzió',
-			'fileInfo.optimizationTarget' => 'Optimalizálási cél',
-			'fileInfo.deletedAt' => 'Törölve',
-			'fileInfo.remoteSource' => 'Távoli forrás',
-			'fileInfo.infiniteStream' => 'Végtelen adatfolyam',
-			'fileInfo.directPlay' => 'Közvetlen lejátszás',
-			'fileInfo.directStream' => 'Közvetlen adatfolyam',
-			'fileInfo.transcoding' => 'Átkódolás',
+			'fileInfo.mediaType' => 'MÃ©diatÃ­pus',
+			'fileInfo.sourceKind' => 'ForrÃ¡s tÃ­pusa',
+			'fileInfo.optimizedVersion' => 'OptimalizÃ¡lt verziÃ³',
+			'fileInfo.optimizationTarget' => 'OptimalizÃ¡lÃ¡si cÃ©l',
+			'fileInfo.deletedAt' => 'TÃ¶rÃ¶lve',
+			'fileInfo.remoteSource' => 'TÃ¡voli forrÃ¡s',
+			'fileInfo.infiniteStream' => 'VÃ©gtelen adatfolyam',
+			'fileInfo.directPlay' => 'KÃ¶zvetlen lejÃ¡tszÃ¡s',
+			'fileInfo.directStream' => 'KÃ¶zvetlen adatfolyam',
+			'fileInfo.transcoding' => 'ÃtkÃ³dolÃ¡s',
 			'fileInfo.etag' => 'ETag',
-			'fileInfo.versionId' => 'Verzióazonosító',
-			'fileInfo.fileId' => 'Fájlazonosító',
-			'fileInfo.defaultAudioTrack' => 'Alapértelmezett hangsáv',
-			'fileInfo.defaultSubtitleTrack' => 'Alapértelmezett feliratsáv',
+			'fileInfo.versionId' => 'VerziÃ³azonosÃ­tÃ³',
+			'fileInfo.fileId' => 'FÃ¡jlazonosÃ­tÃ³',
+			'fileInfo.defaultAudioTrack' => 'AlapÃ©rtelmezett hangsÃ¡v',
+			'fileInfo.defaultSubtitleTrack' => 'AlapÃ©rtelmezett feliratsÃ¡v',
 			'fileInfo.subtitlesOff' => 'Ki',
-			'fileInfo.flagDefault' => 'Alapértelmezett',
-			'fileInfo.flagForced' => 'Kényszerített',
-			'fileInfo.flagSelected' => 'Kiválasztva',
-			'fileInfo.flagExternal' => 'Külső',
-			'fileInfo.flagHearingImpaired' => 'Nagyothallóknak',
+			'fileInfo.flagDefault' => 'AlapÃ©rtelmezett',
+			'fileInfo.flagForced' => 'KÃ©nyszerÃ­tett',
+			'fileInfo.flagSelected' => 'KivÃ¡lasztva',
+			'fileInfo.flagExternal' => 'KÃ¼lsÅ‘',
+			'fileInfo.flagHearingImpaired' => 'NagyothallÃ³knak',
 			'fileInfo.flagDub' => 'Szinkron',
 			'fileInfo.flagOriginal' => 'Eredeti',
-			'fileInfo.channelsMono' => 'Monó',
+			'fileInfo.channelsMono' => 'MonÃ³',
 			'fileInfo.dolbyVisionProfile' => ({required Object profile}) => '${profile} profil',
-			'mediaMenu.markAsWatched' => 'Megjelölés megtekintettként',
-			'mediaMenu.markAsUnwatched' => 'Megjelölés nem megtekintettként',
-			'mediaMenu.removeFromContinueWatching' => 'Eltávolítás a folytatásból',
-			'mediaMenu.viewDetails' => 'Részletek megtekintése',
-			'mediaMenu.goToSeries' => 'Ugrás a sorozathoz',
-			'mediaMenu.shufflePlay' => 'Véletlenszerű lejátszás',
-			'mediaMenu.shuffleNotAvailableOffline' => 'A véletlenszerű lejátszás nem érhető el offline',
-			'mediaMenu.fileInfo' => 'Fájlinformáció',
-			'mediaMenu.deleteEpisodeFromServer' => 'Epizód törlése a szerverről',
-			'mediaMenu.deleteSeasonFromServer' => 'Évad törlése a szerverről',
-			'mediaMenu.deleteShowFromServer' => 'Sorozat törlése a szerverről',
-			'mediaMenu.deleteMovieFromServer' => 'Film törlése a szerverről',
-			'mediaMenu.deleteEpisodeTitle' => 'Töröljük ezt az epizódot?',
-			'mediaMenu.deleteSeasonTitle' => 'Töröljük ezt az évadot?',
-			'mediaMenu.deleteShowTitle' => 'Töröljük ezt a sorozatot?',
-			'mediaMenu.deleteMovieTitle' => 'Töröljük ezt a filmet?',
-			'mediaMenu.deleteEpisodeConfirm' => 'Epizód törlése',
-			'mediaMenu.deleteSeasonConfirm' => 'Évad törlése',
-			'mediaMenu.deleteShowConfirm' => 'Sorozat törlése',
-			'mediaMenu.deleteMovieConfirm' => 'Film törlése',
-			'mediaMenu.deleteAnyway' => 'Törlés mindenképp',
-			'mediaMenu.confirmDeleteTarget' => ({required Object title}) => 'Véglegesen töröljük a(z) ${title} elemet a szerverről?',
-			'mediaMenu.deleteMultipleWarning' => 'Ez magában foglalja az összes epizódot és azok fájljait.',
-			'mediaMenu.deleteEpisodeCountWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: 'Ez törli az összes (${n}) epizódot benne és a hozzá tartozó fájlt.', other: 'Ez törli az összes (${n}) epizódot benne és a fájljaikat.', ), 
-			'mediaMenu.deleteMultiPartWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: 'Ez az elem ${n} fájlban van tárolva, amely törlésre kerül.', other: 'Ez az elem ${n} fájlban van tárolva, és mindegyik törlésre kerül.', ), 
-			'mediaMenu.deleteSharedFileHeading' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: 'További ${n} epizód is ugyanabban a fájlban van, és szintén törlésre kerül:', other: 'További ${n} epizód is ugyanabban a fájlban van, és szintén törlésre kerül:', ), 
-			'mediaMenu.deleteScopeUnverifiedProbeFailed' => 'A Plezy nem tudta ellenőrizni, mely fájlokat távolítja el ez, ezért a fent nevezett elemnél többet is törölhet. Szakítsa meg és próbálja újra, vagy töröljön mindenképp.',
-			'mediaMenu.deleteScopeUnverifiedNoFileInfo' => 'A szerver nem szolgáltatott fájladatokat ehhez az elemhez, ezért a Plezy nem tudja ellenőrizni, mely fájlokat távolít el. A fent nevezett elemnél többet is törölhet.',
-			'mediaMenu.mediaDeletedSuccessfully' => 'Médiaelem sikeresen törölve',
-			'mediaMenu.mediaFailedToDelete' => 'Nem sikerült a médiaelem törlése',
-			'mediaMenu.rate' => 'Értékelés',
-			'mediaMenu.playFromBeginning' => 'Lejátszás az elejétől',
-			'mediaMenu.playVersion' => 'Verzió lejátszása...',
-			'rateSheet.title' => 'Értékelés',
+			'mediaMenu.markAsWatched' => 'MegjelÃ¶lÃ©s megtekintettkÃ©nt',
+			'mediaMenu.markAsUnwatched' => 'MegjelÃ¶lÃ©s nem megtekintettkÃ©nt',
+			'mediaMenu.removeFromContinueWatching' => 'EltÃ¡volÃ­tÃ¡s a folytatÃ¡sbÃ³l',
+			'mediaMenu.viewDetails' => 'RÃ©szletek megtekintÃ©se',
+			'mediaMenu.goToSeries' => 'UgrÃ¡s a sorozathoz',
+			'mediaMenu.shufflePlay' => 'VÃ©letlenszerÅ± lejÃ¡tszÃ¡s',
+			'mediaMenu.shuffleNotAvailableOffline' => 'A vÃ©letlenszerÅ± lejÃ¡tszÃ¡s nem Ã©rhetÅ‘ el offline',
+			'mediaMenu.fileInfo' => 'FÃ¡jlinformÃ¡ciÃ³',
+			'mediaMenu.deleteEpisodeFromServer' => 'EpizÃ³d tÃ¶rlÃ©se a szerverrÅ‘l',
+			'mediaMenu.deleteSeasonFromServer' => 'Ã‰vad tÃ¶rlÃ©se a szerverrÅ‘l',
+			'mediaMenu.deleteShowFromServer' => 'Sorozat tÃ¶rlÃ©se a szerverrÅ‘l',
+			'mediaMenu.deleteMovieFromServer' => 'Film tÃ¶rlÃ©se a szerverrÅ‘l',
+			'mediaMenu.deleteEpisodeTitle' => 'TÃ¶rÃ¶ljÃ¼k ezt az epizÃ³dot?',
+			'mediaMenu.deleteSeasonTitle' => 'TÃ¶rÃ¶ljÃ¼k ezt az Ã©vadot?',
+			'mediaMenu.deleteShowTitle' => 'TÃ¶rÃ¶ljÃ¼k ezt a sorozatot?',
+			'mediaMenu.deleteMovieTitle' => 'TÃ¶rÃ¶ljÃ¼k ezt a filmet?',
+			'mediaMenu.deleteEpisodeConfirm' => 'EpizÃ³d tÃ¶rlÃ©se',
+			'mediaMenu.deleteSeasonConfirm' => 'Ã‰vad tÃ¶rlÃ©se',
+			'mediaMenu.deleteShowConfirm' => 'Sorozat tÃ¶rlÃ©se',
+			'mediaMenu.deleteMovieConfirm' => 'Film tÃ¶rlÃ©se',
+			'mediaMenu.deleteAnyway' => 'TÃ¶rlÃ©s mindenkÃ©pp',
+			'mediaMenu.confirmDeleteTarget' => ({required Object title}) => 'VÃ©glegesen tÃ¶rÃ¶ljÃ¼k a(z) ${title} elemet a szerverrÅ‘l?',
+			'mediaMenu.deleteMultipleWarning' => 'Ez magÃ¡ban foglalja az Ã¶sszes epizÃ³dot Ã©s azok fÃ¡jljait.',
+			'mediaMenu.deleteEpisodeCountWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: 'Ez tÃ¶rli az Ã¶sszes (${n}) epizÃ³dot benne Ã©s a hozzÃ¡ tartozÃ³ fÃ¡jlt.', other: 'Ez tÃ¶rli az Ã¶sszes (${n}) epizÃ³dot benne Ã©s a fÃ¡jljaikat.', ), 
+			'mediaMenu.deleteMultiPartWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: 'Ez az elem ${n} fÃ¡jlban van tÃ¡rolva, amely tÃ¶rlÃ©sre kerÃ¼l.', other: 'Ez az elem ${n} fÃ¡jlban van tÃ¡rolva, Ã©s mindegyik tÃ¶rlÃ©sre kerÃ¼l.', ), 
+			'mediaMenu.deleteSharedFileHeading' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: 'TovÃ¡bbi ${n} epizÃ³d is ugyanabban a fÃ¡jlban van, Ã©s szintÃ©n tÃ¶rlÃ©sre kerÃ¼l:', other: 'TovÃ¡bbi ${n} epizÃ³d is ugyanabban a fÃ¡jlban van, Ã©s szintÃ©n tÃ¶rlÃ©sre kerÃ¼l:', ), 
+			'mediaMenu.deleteScopeUnverifiedProbeFailed' => 'A Frenzy nem tudta ellenÅ‘rizni, mely fÃ¡jlokat tÃ¡volÃ­tja el ez, ezÃ©rt a fent nevezett elemnÃ©l tÃ¶bbet is tÃ¶rÃ¶lhet. SzakÃ­tsa meg Ã©s prÃ³bÃ¡lja Ãºjra, vagy tÃ¶rÃ¶ljÃ¶n mindenkÃ©pp.',
+			'mediaMenu.deleteScopeUnverifiedNoFileInfo' => 'A szerver nem szolgÃ¡ltatott fÃ¡jladatokat ehhez az elemhez, ezÃ©rt a Frenzy nem tudja ellenÅ‘rizni, mely fÃ¡jlokat tÃ¡volÃ­t el. A fent nevezett elemnÃ©l tÃ¶bbet is tÃ¶rÃ¶lhet.',
+			'mediaMenu.mediaDeletedSuccessfully' => 'MÃ©diaelem sikeresen tÃ¶rÃ¶lve',
+			'mediaMenu.mediaFailedToDelete' => 'Nem sikerÃ¼lt a mÃ©diaelem tÃ¶rlÃ©se',
+			'mediaMenu.rate' => 'Ã‰rtÃ©kelÃ©s',
+			'mediaMenu.playFromBeginning' => 'LejÃ¡tszÃ¡s az elejÃ©tÅ‘l',
+			'mediaMenu.playVersion' => 'VerziÃ³ lejÃ¡tszÃ¡sa...',
+			'rateSheet.title' => 'Ã‰rtÃ©kelÃ©s',
 			'rateSheet.server' => 'Szerver',
 			'rateSheet.favorite' => 'Kedvenc',
-			'rateSheet.favorited' => 'Kedvencekhez hozzáadva',
+			'rateSheet.favorited' => 'Kedvencekhez hozzÃ¡adva',
 			'rateSheet.saved' => 'Mentve',
-			'rateSheet.notAvailable' => 'Nincs találat',
-			'rateSheet.noConnectedServices' => 'Az értékeléshez csatlakoztass egy szolgáltatást a Beállításokban.',
+			'rateSheet.notAvailable' => 'Nincs talÃ¡lat',
+			'rateSheet.noConnectedServices' => 'Az Ã©rtÃ©kelÃ©shez csatlakoztass egy szolgÃ¡ltatÃ¡st a BeÃ¡llÃ­tÃ¡sokban.',
 			'accessibility.mediaCardMovie' => ({required Object title}) => '${title}, film',
 			'accessibility.mediaCardShow' => ({required Object title}) => '${title}, TV-sorozat',
 			'accessibility.mediaCardEpisode' => ({required Object title, required Object episodeInfo}) => '${title}, ${episodeInfo}',
 			'accessibility.mediaCardSeason' => ({required Object title, required Object seasonInfo}) => '${title}, ${seasonInfo}',
 			'accessibility.mediaCardWatched' => 'megtekintve',
-			'accessibility.mediaCardPartiallyWatched' => ({required Object percent}) => '${percent} százalék megtekintve',
-			'accessibility.mediaCardUnwatched' => 'még nem láttad',
-			'accessibility.tapToPlay' => 'Koppints a lejátszáshoz',
-			'accessibility.decrease' => 'Csökkentés',
-			'accessibility.increase' => 'Növelés',
-			'accessibility.decreaseValue' => ({required Object label}) => '${label} csökkentése',
-			'accessibility.increaseValue' => ({required Object label}) => '${label} növelése',
-			'accessibility.hue' => 'Árnyalat',
-			'accessibility.saturation' => 'Telítettség',
-			'accessibility.brightness' => 'Fényerő',
-			'accessibility.hexColor' => 'Hex színkód',
-			'accessibility.expandText' => 'Szöveg kibontása',
-			'accessibility.collapseText' => 'Szöveg összecsukása',
-			'accessibility.alphabetNavigation' => 'Ábécé szerinti navigáció',
-			'accessibility.alphabetScrollHint' => 'A betűnkénti léptetéshez pöccints felfelé vagy lefelé',
-			'accessibility.rowColumnPosition' => ({required Object row, required Object rowCount, required Object column, required Object columnCount}) => '${row}. sor a(z) ${rowCount} sorból, ${column}. oszlop a(z) ${columnCount} oszlopból',
-			'accessibility.rowPosition' => ({required Object row, required Object rowCount}) => '${row}. sor a(z) ${rowCount} sorból',
-			'accessibility.autoScrollPlay' => 'Automatikus görgetés indítása',
-			'accessibility.autoScrollPause' => 'Automatikus görgetés szüneteltetése',
+			'accessibility.mediaCardPartiallyWatched' => ({required Object percent}) => '${percent} szÃ¡zalÃ©k megtekintve',
+			'accessibility.mediaCardUnwatched' => 'mÃ©g nem lÃ¡ttad',
+			'accessibility.tapToPlay' => 'Koppints a lejÃ¡tszÃ¡shoz',
+			'accessibility.decrease' => 'CsÃ¶kkentÃ©s',
+			'accessibility.increase' => 'NÃ¶velÃ©s',
+			'accessibility.decreaseValue' => ({required Object label}) => '${label} csÃ¶kkentÃ©se',
+			'accessibility.increaseValue' => ({required Object label}) => '${label} nÃ¶velÃ©se',
+			'accessibility.hue' => 'Ãrnyalat',
+			'accessibility.saturation' => 'TelÃ­tettsÃ©g',
+			'accessibility.brightness' => 'FÃ©nyerÅ‘',
+			'accessibility.hexColor' => 'Hex szÃ­nkÃ³d',
+			'accessibility.expandText' => 'SzÃ¶veg kibontÃ¡sa',
+			'accessibility.collapseText' => 'SzÃ¶veg Ã¶sszecsukÃ¡sa',
+			'accessibility.alphabetNavigation' => 'ÃbÃ©cÃ© szerinti navigÃ¡ciÃ³',
+			'accessibility.alphabetScrollHint' => 'A betÅ±nkÃ©nti lÃ©ptetÃ©shez pÃ¶ccints felfelÃ© vagy lefelÃ©',
+			'accessibility.rowColumnPosition' => ({required Object row, required Object rowCount, required Object column, required Object columnCount}) => '${row}. sor a(z) ${rowCount} sorbÃ³l, ${column}. oszlop a(z) ${columnCount} oszlopbÃ³l',
+			'accessibility.rowPosition' => ({required Object row, required Object rowCount}) => '${row}. sor a(z) ${rowCount} sorbÃ³l',
+			'accessibility.autoScrollPlay' => 'Automatikus gÃ¶rgetÃ©s indÃ­tÃ¡sa',
+			'accessibility.autoScrollPause' => 'Automatikus gÃ¶rgetÃ©s szÃ¼neteltetÃ©se',
 			'accessibility.hueShort' => 'H',
 			'accessibility.saturationShort' => 'S',
 			'accessibility.valueShort' => 'V',
-			'tooltips.shufflePlay' => 'Véletlenszerű lejátszás',
-			'tooltips.playTrailer' => 'Előzetes lejátszása',
-			'tooltips.markAsWatched' => 'Megjelölés megtekintettként',
-			'tooltips.markAsUnwatched' => 'Megjelölés nem megtekintettként',
-			'audioTracks.track' => ({required Object n}) => '${n}. hangsáv',
+			'tooltips.shufflePlay' => 'VÃ©letlenszerÅ± lejÃ¡tszÃ¡s',
+			'tooltips.playTrailer' => 'ElÅ‘zetes lejÃ¡tszÃ¡sa',
+			'tooltips.markAsWatched' => 'MegjelÃ¶lÃ©s megtekintettkÃ©nt',
+			'tooltips.markAsUnwatched' => 'MegjelÃ¶lÃ©s nem megtekintettkÃ©nt',
+			'audioTracks.track' => ({required Object n}) => '${n}. hangsÃ¡v',
 			'videoControls.audioLabel' => 'Hang',
 			'videoControls.subtitlesLabel' => 'Feliratok',
 			'videoControls.addTime' => ({required Object amount, required Object unit}) => '+${amount}${unit}',
-			'videoControls.letterbox' => 'Fekete sávok',
-			'videoControls.fillScreen' => 'Képernyő kitöltése',
-			'videoControls.stretch' => 'Nyújtás',
-			'videoControls.lockRotation' => 'Forgatás zárolása',
-			'videoControls.unlockRotation' => 'Forgatás feloldása',
-			'videoControls.timerActive' => 'Időzítő aktív',
-			'videoControls.playbackWillPauseIn' => ({required Object duration}) => 'A lejátszás ${duration} múlva szünetel',
-			'videoControls.sleepTimerEndOfVideo' => 'Jelenlegi videó vége',
-			'videoControls.sleepTimerStopAtHeader' => 'Leállítás ekkor',
-			'videoControls.sleepTimerDurationHeader' => 'Időzítő',
-			'videoControls.playbackWillPauseAtEnd' => 'A lejátszás szünetel a videó végén',
-			'videoControls.stillWatching' => 'Még nézed?',
-			'videoControls.pausingIn' => ({required Object seconds}) => 'Szüneteltetés ${seconds} mp múlva',
-			'videoControls.continueWatching' => 'Folytatás',
-			'videoControls.autoPlayNext' => 'Következő automatikus lejátszása',
-			'videoControls.playNext' => 'Következő lejátszása',
-			'videoControls.playButton' => 'Lejátszás',
-			'videoControls.pauseButton' => 'Szünet',
-			'videoControls.playbackPaused' => 'Szüneteltetve',
-			'videoControls.playbackResumed' => 'Lejátszás',
-			'videoControls.loadingVideo' => 'Videó betöltése',
-			'videoControls.showPlaybackControls' => 'Lejátszásvezérlők megjelenítése',
-			'videoControls.hidePlaybackControls' => 'Lejátszásvezérlők elrejtése',
-			'videoControls.seekBackwardButton' => ({required Object seconds}) => 'Tekerés hátra ${seconds} másodperccel',
-			'videoControls.seekForwardButton' => ({required Object seconds}) => 'Tekerés előre ${seconds} másodperccel',
-			'videoControls.previousButton' => 'Előző epizód',
-			'videoControls.nextButton' => 'Következő epizód',
-			'videoControls.previousChapterButton' => 'Előző fejezet',
-			'videoControls.nextChapterButton' => 'Következő fejezet',
-			'videoControls.muteButton' => 'Némítás',
-			'videoControls.unmuteButton' => 'Hang visszakapcsolása',
-			'videoControls.settingsButton' => 'Lejátszási beállítások',
-			'videoControls.tracksButton' => 'Hang és feliratok',
+			'videoControls.letterbox' => 'Fekete sÃ¡vok',
+			'videoControls.fillScreen' => 'KÃ©pernyÅ‘ kitÃ¶ltÃ©se',
+			'videoControls.stretch' => 'NyÃºjtÃ¡s',
+			'videoControls.lockRotation' => 'ForgatÃ¡s zÃ¡rolÃ¡sa',
+			'videoControls.unlockRotation' => 'ForgatÃ¡s feloldÃ¡sa',
+			'videoControls.timerActive' => 'IdÅ‘zÃ­tÅ‘ aktÃ­v',
+			'videoControls.playbackWillPauseIn' => ({required Object duration}) => 'A lejÃ¡tszÃ¡s ${duration} mÃºlva szÃ¼netel',
+			'videoControls.sleepTimerEndOfVideo' => 'Jelenlegi videÃ³ vÃ©ge',
+			'videoControls.sleepTimerStopAtHeader' => 'LeÃ¡llÃ­tÃ¡s ekkor',
+			'videoControls.sleepTimerDurationHeader' => 'IdÅ‘zÃ­tÅ‘',
+			'videoControls.playbackWillPauseAtEnd' => 'A lejÃ¡tszÃ¡s szÃ¼netel a videÃ³ vÃ©gÃ©n',
+			'videoControls.stillWatching' => 'MÃ©g nÃ©zed?',
+			'videoControls.pausingIn' => ({required Object seconds}) => 'SzÃ¼neteltetÃ©s ${seconds} mp mÃºlva',
+			'videoControls.continueWatching' => 'FolytatÃ¡s',
+			'videoControls.autoPlayNext' => 'KÃ¶vetkezÅ‘ automatikus lejÃ¡tszÃ¡sa',
+			'videoControls.playNext' => 'KÃ¶vetkezÅ‘ lejÃ¡tszÃ¡sa',
+			'videoControls.playButton' => 'LejÃ¡tszÃ¡s',
+			'videoControls.pauseButton' => 'SzÃ¼net',
+			'videoControls.playbackPaused' => 'SzÃ¼neteltetve',
+			'videoControls.playbackResumed' => 'LejÃ¡tszÃ¡s',
+			'videoControls.loadingVideo' => 'VideÃ³ betÃ¶ltÃ©se',
+			'videoControls.showPlaybackControls' => 'LejÃ¡tszÃ¡svezÃ©rlÅ‘k megjelenÃ­tÃ©se',
+			'videoControls.hidePlaybackControls' => 'LejÃ¡tszÃ¡svezÃ©rlÅ‘k elrejtÃ©se',
+			'videoControls.seekBackwardButton' => ({required Object seconds}) => 'TekerÃ©s hÃ¡tra ${seconds} mÃ¡sodperccel',
+			'videoControls.seekForwardButton' => ({required Object seconds}) => 'TekerÃ©s elÅ‘re ${seconds} mÃ¡sodperccel',
+			'videoControls.previousButton' => 'ElÅ‘zÅ‘ epizÃ³d',
+			'videoControls.nextButton' => 'KÃ¶vetkezÅ‘ epizÃ³d',
+			'videoControls.previousChapterButton' => 'ElÅ‘zÅ‘ fejezet',
+			'videoControls.nextChapterButton' => 'KÃ¶vetkezÅ‘ fejezet',
+			'videoControls.muteButton' => 'NÃ©mÃ­tÃ¡s',
+			'videoControls.unmuteButton' => 'Hang visszakapcsolÃ¡sa',
+			'videoControls.settingsButton' => 'LejÃ¡tszÃ¡si beÃ¡llÃ­tÃ¡sok',
+			'videoControls.tracksButton' => 'Hang Ã©s feliratok',
 			'videoControls.chaptersButton' => 'Fejezetek',
-			'videoControls.versionQualityButton' => 'Verzió és minőség',
-			'videoControls.versionColumnHeader' => 'Verzió',
-			'videoControls.qualityColumnHeader' => 'Minőség',
+			'videoControls.versionQualityButton' => 'VerziÃ³ Ã©s minÅ‘sÃ©g',
+			'videoControls.versionColumnHeader' => 'VerziÃ³',
+			'videoControls.qualityColumnHeader' => 'MinÅ‘sÃ©g',
 			'videoControls.qualityOriginal' => 'Eredeti',
 			'videoControls.qualityPresetLabel' => ({required Object resolution, required Object bitrate}) => '${resolution}p ${bitrate} Mbps',
-			'videoControls.transcodeUnavailableFallback' => 'A transzkódolás nem érhető el — eredeti minőség lejátszása',
-			'videoControls.subtitleUnavailableFallback' => 'A kiválasztott feliratot nem sikerült betölteni — folytatás felirat nélkül',
-			'videoControls.pipButton' => 'Kép a képben mód',
-			'videoControls.aspectRatioButton' => 'Méretarány',
-			'videoControls.ambientLighting' => 'Környezeti megvilágítás',
-			'videoControls.fullscreenButton' => 'Teljes képernyős mód bekapcsolása',
-			'videoControls.exitFullscreenButton' => 'Teljes képernyős mód kikapcsolása',
-			'videoControls.alwaysOnTopButton' => 'Mindig legfelül',
-			'videoControls.rotationLockButton' => 'Elforgatás zárolása',
-			'videoControls.lockScreen' => 'Képernyő zárolása',
-			'videoControls.screenLockButton' => 'Képernyőzár',
-			'videoControls.timelineSlider' => 'Videó idősáv',
-			'videoControls.volumeSlider' => 'Hangerő',
-			'videoControls.endsAt' => ({required Object time}) => 'Vége: ${time}',
-			'videoControls.pipActive' => 'Lejátszás kép a képben módban',
-			'videoControls.pipFailed' => 'Nem sikerült elindítani a kép a képben módot',
-			'videoControls.screenshotSaved' => 'Képernyőkép elmentve',
-			'videoControls.screenshotFailed' => 'Nem sikerült képernyőképet készíteni',
-			'videoControls.zoomPercent' => ({required Object percent}) => 'Nagyítás ${percent}%',
-			'videoControls.volumePercent' => ({required Object percent}) => 'Hangerő ${percent}%',
-			'videoControls.pipErrors.androidVersion' => 'Android 8.0 vagy újabb szükséges',
-			'videoControls.pipErrors.iosVersion' => 'iOS 15.0 vagy újabb szükséges',
-			'videoControls.pipErrors.permissionDisabled' => 'A kép a képben mód le van tiltva. Engedélyezd a rendszerbeállításokban.',
-			'videoControls.pipErrors.notSupported' => 'Az eszköz nem támogatja a kép a képben módot',
-			'videoControls.pipErrors.voSwitchFailed' => 'Nem sikerült átváltani a videókimenetet a kép a képben módhoz',
-			'videoControls.pipErrors.failed' => 'Nem sikerült elindítani a kép a képben módot',
-			'videoControls.pipErrors.prepareFailed' => 'Nem sikerült előkészíteni a kép a képben módot',
-			'videoControls.pipErrors.unknown' => ({required Object error}) => 'Hiba történt: ${error}',
+			'videoControls.transcodeUnavailableFallback' => 'A transzkÃ³dolÃ¡s nem Ã©rhetÅ‘ el â€” eredeti minÅ‘sÃ©g lejÃ¡tszÃ¡sa',
+			'videoControls.subtitleUnavailableFallback' => 'A kivÃ¡lasztott feliratot nem sikerÃ¼lt betÃ¶lteni â€” folytatÃ¡s felirat nÃ©lkÃ¼l',
+			'videoControls.pipButton' => 'KÃ©p a kÃ©pben mÃ³d',
+			'videoControls.aspectRatioButton' => 'MÃ©retarÃ¡ny',
+			'videoControls.ambientLighting' => 'KÃ¶rnyezeti megvilÃ¡gÃ­tÃ¡s',
+			'videoControls.fullscreenButton' => 'Teljes kÃ©pernyÅ‘s mÃ³d bekapcsolÃ¡sa',
+			'videoControls.exitFullscreenButton' => 'Teljes kÃ©pernyÅ‘s mÃ³d kikapcsolÃ¡sa',
+			'videoControls.alwaysOnTopButton' => 'Mindig legfelÃ¼l',
+			'videoControls.rotationLockButton' => 'ElforgatÃ¡s zÃ¡rolÃ¡sa',
+			'videoControls.lockScreen' => 'KÃ©pernyÅ‘ zÃ¡rolÃ¡sa',
+			'videoControls.screenLockButton' => 'KÃ©pernyÅ‘zÃ¡r',
+			'videoControls.timelineSlider' => 'VideÃ³ idÅ‘sÃ¡v',
+			'videoControls.volumeSlider' => 'HangerÅ‘',
+			'videoControls.endsAt' => ({required Object time}) => 'VÃ©ge: ${time}',
+			'videoControls.pipActive' => 'LejÃ¡tszÃ¡s kÃ©p a kÃ©pben mÃ³dban',
+			'videoControls.pipFailed' => 'Nem sikerÃ¼lt elindÃ­tani a kÃ©p a kÃ©pben mÃ³dot',
+			'videoControls.screenshotSaved' => 'KÃ©pernyÅ‘kÃ©p elmentve',
+			'videoControls.screenshotFailed' => 'Nem sikerÃ¼lt kÃ©pernyÅ‘kÃ©pet kÃ©szÃ­teni',
+			'videoControls.zoomPercent' => ({required Object percent}) => 'NagyÃ­tÃ¡s ${percent}%',
+			'videoControls.volumePercent' => ({required Object percent}) => 'HangerÅ‘ ${percent}%',
+			'videoControls.pipErrors.androidVersion' => 'Android 8.0 vagy Ãºjabb szÃ¼ksÃ©ges',
+			'videoControls.pipErrors.iosVersion' => 'iOS 15.0 vagy Ãºjabb szÃ¼ksÃ©ges',
+			'videoControls.pipErrors.permissionDisabled' => 'A kÃ©p a kÃ©pben mÃ³d le van tiltva. EngedÃ©lyezd a rendszerbeÃ¡llÃ­tÃ¡sokban.',
+			'videoControls.pipErrors.notSupported' => 'Az eszkÃ¶z nem tÃ¡mogatja a kÃ©p a kÃ©pben mÃ³dot',
+			'videoControls.pipErrors.voSwitchFailed' => 'Nem sikerÃ¼lt Ã¡tvÃ¡ltani a videÃ³kimenetet a kÃ©p a kÃ©pben mÃ³dhoz',
+			'videoControls.pipErrors.failed' => 'Nem sikerÃ¼lt elindÃ­tani a kÃ©p a kÃ©pben mÃ³dot',
+			'videoControls.pipErrors.prepareFailed' => 'Nem sikerÃ¼lt elÅ‘kÃ©szÃ­teni a kÃ©p a kÃ©pben mÃ³dot',
+			'videoControls.pipErrors.unknown' => ({required Object error}) => 'Hiba tÃ¶rtÃ©nt: ${error}',
 			'videoControls.chapters' => 'Fejezetek',
-			'videoControls.noChaptersAvailable' => 'Nincsenek elérhető fejezetek',
-			'videoControls.queue' => 'Lejátszási sor',
+			'videoControls.noChaptersAvailable' => 'Nincsenek elÃ©rhetÅ‘ fejezetek',
+			'videoControls.queue' => 'LejÃ¡tszÃ¡si sor',
 			'videoControls.noQueueItems' => 'Nincsenek elemek a sorban',
-			'videoControls.noAudioDevicesAvailable' => 'Nincsenek elérhető audioeszközök',
-			'videoControls.searchSubtitles' => 'Feliratok keresése',
+			'videoControls.noAudioDevicesAvailable' => 'Nincsenek elÃ©rhetÅ‘ audioeszkÃ¶zÃ¶k',
+			'videoControls.searchSubtitles' => 'Feliratok keresÃ©se',
 			'videoControls.language' => 'Nyelv',
-			'videoControls.noSubtitlesFound' => 'Nem találhatók feliratok',
-			'videoControls.subtitleDownloaded' => 'Felirat letöltve',
-			'videoControls.subtitleDownloadedNotApplied' => 'Felirat letöltve, de nem sikerült kiválasztani',
-			'videoControls.subtitleDownloadFailed' => 'Nem sikerült a felirat letöltése',
-			'videoControls.subtitleDownloadTimedOut' => 'A felirat nem jelent meg időben. Lehet, hogy a letöltés nem sikerült',
-			'videoControls.searchLanguages' => 'Nyelvek keresése...',
-			'videoControls.skipIntro' => 'Főcím átugrása',
-			'videoControls.skipCredits' => 'Stáblista átugrása',
-			'videoControls.nextEpisode' => 'Következő epizód',
-			'videoControls.subtitleTrack' => ({required Object n}) => '${n}. sáv',
+			'videoControls.noSubtitlesFound' => 'Nem talÃ¡lhatÃ³k feliratok',
+			'videoControls.subtitleDownloaded' => 'Felirat letÃ¶ltve',
+			'videoControls.subtitleDownloadedNotApplied' => 'Felirat letÃ¶ltve, de nem sikerÃ¼lt kivÃ¡lasztani',
+			'videoControls.subtitleDownloadFailed' => 'Nem sikerÃ¼lt a felirat letÃ¶ltÃ©se',
+			'videoControls.subtitleDownloadTimedOut' => 'A felirat nem jelent meg idÅ‘ben. Lehet, hogy a letÃ¶ltÃ©s nem sikerÃ¼lt',
+			'videoControls.searchLanguages' => 'Nyelvek keresÃ©se...',
+			'videoControls.skipIntro' => 'FÅ‘cÃ­m Ã¡tugrÃ¡sa',
+			'videoControls.skipCredits' => 'StÃ¡blista Ã¡tugrÃ¡sa',
+			'videoControls.nextEpisode' => 'KÃ¶vetkezÅ‘ epizÃ³d',
+			'videoControls.subtitleTrack' => ({required Object n}) => '${n}. sÃ¡v',
 			'videoControls.subtitleFile' => ({required Object name}) => '${name} felirat',
-			'videoControls.forcedTrack' => ({required Object label}) => '${label} (kényszerített)',
+			'videoControls.forcedTrack' => ({required Object label}) => '${label} (kÃ©nyszerÃ­tett)',
 			'videoControls.osdSubtitlesOff' => 'Feliratok: ki',
 			'videoControls.osdSubtitles' => ({required Object track}) => 'Feliratok: ${track}',
 			'videoControls.osdAudio' => ({required Object track}) => 'Hang: ${track}',
-			'messages.markedAsWatched' => 'Megjelölve megtekintettként',
-			'messages.markedAsUnwatched' => 'Megjelölve nem megtekintettként',
-			'messages.markedAsWatchedOffline' => 'Megjelölve megtekintettként (szinkronizálás online állapotban)',
-			'messages.markedAsUnwatchedOffline' => 'Megjelölve nem megtekintettként (szinkronizálás online állapotban)',
-			'messages.autoRemovedWatchedDownload' => ({required Object title}) => 'Automatikusan eltávolítva: ${title}',
-			'messages.autoRemovedWatchedDownloads' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: '${n} megtekintett letöltés automatikusan eltávolítva', other: '${n} megtekintett letöltés automatikusan eltávolítva', ), 
-			'messages.removedFromContinueWatching' => 'Eltávolítva a folytatásból',
+			'messages.markedAsWatched' => 'MegjelÃ¶lve megtekintettkÃ©nt',
+			'messages.markedAsUnwatched' => 'MegjelÃ¶lve nem megtekintettkÃ©nt',
+			'messages.markedAsWatchedOffline' => 'MegjelÃ¶lve megtekintettkÃ©nt (szinkronizÃ¡lÃ¡s online Ã¡llapotban)',
+			'messages.markedAsUnwatchedOffline' => 'MegjelÃ¶lve nem megtekintettkÃ©nt (szinkronizÃ¡lÃ¡s online Ã¡llapotban)',
+			'messages.autoRemovedWatchedDownload' => ({required Object title}) => 'Automatikusan eltÃ¡volÃ­tva: ${title}',
+			'messages.autoRemovedWatchedDownloads' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: '${n} megtekintett letÃ¶ltÃ©s automatikusan eltÃ¡volÃ­tva', other: '${n} megtekintett letÃ¶ltÃ©s automatikusan eltÃ¡volÃ­tva', ), 
+			'messages.removedFromContinueWatching' => 'EltÃ¡volÃ­tva a folytatÃ¡sbÃ³l',
 			'messages.errorLoading' => ({required Object error}) => 'Hiba: ${error}',
-			'messages.searchPartialResults' => 'Néhány médiaszervert nem sikerült keresni. Az elérhető találatok megjelenítése.',
-			'messages.streamInterrupted' => 'Az adatfolyam megszakadt. Az újrapróbálkozáshoz indítsd el a lejátszást, vagy tekerj másik pozícióra.',
-			'messages.liveStreamInterrupted' => 'Az élő adás megszakadt. Nyomd meg a lejátszást az újrapróbálkozáshoz.',
-			'messages.fileInfoNotAvailable' => 'A fájlinformáció nem érhető el',
-			'messages.playbackAuthenticationRequired' => 'Az elem lejátszásához jelentkezz be újra a médiaszerverre.',
-			'messages.playbackServerUnavailable' => 'A médiaszerver nem érhető el. Próbáld újra később.',
-			'messages.playbackDataInvalid' => 'A szerver érvénytelen lejátszási adatokat küldött.',
-			'messages.playbackCancelled' => 'A lejátszás megszakítva.',
-			'messages.playbackFailed' => 'Nem sikerült elindítani a lejátszást.',
-			'messages.playbackFailedDetail' => ({required Object error}) => 'Nem sikerült elindítani a lejátszást: ${error}',
-			'messages.audioOutputFailed' => 'A hangkimenet nem válaszol. Ellenőrizd a TV vagy az erősítő hangcsatlakozását; ha más alkalmazásokban sincs hang, indítsd újra az eszközt.',
-			'messages.mediaUnavailable' => 'Ez a tartalom már nem érhető el.',
-			'messages.errorLoadingFileInfo' => ({required Object error}) => 'Hiba a fájlinformációk betöltésekor: ${error}',
-			'messages.errorLoadingSeries' => 'Hiba a sorozat betöltésekor',
-			'messages.musicNotSupported' => 'A zenelejátszás még nem támogatott',
-			'messages.noDescriptionAvailable' => 'Nincs elérhető leírás',
-			'messages.noProfilesAvailable' => 'Nincsenek elérhető profilok',
-			'messages.contactAdminForProfiles' => 'Lépj kapcsolatba a szerver adminisztrátorával profilok hozzáadásához',
-			'messages.unableToDetermineLibrarySection' => 'Nem sikerült meghatározni az elem könyvtári részlegét',
-			'messages.logsCleared' => 'Naplók törölve',
-			'messages.logsCopied' => 'Naplók a vágólapra másolva',
-			'messages.noLogsAvailable' => 'Nincsenek elérhető naplók',
-			'messages.libraryScanning' => ({required Object title}) => '"${title}" beolvasása...',
-			'messages.libraryScanStarted' => ({required Object title}) => 'Könyvtár beolvasása elindítva a következőhöz: "${title}"',
-			'messages.libraryScanFailed' => ({required Object error}) => 'Nem sikerült a könyvtár beolvasása: ${error}',
-			'messages.metadataRefreshing' => ({required Object title}) => 'Metaadatok frissítése a következőhöz: "${title}"...',
-			'messages.metadataRefreshStarted' => ({required Object title}) => 'Metaadatok frissítése elindítva a következőhöz: "${title}"',
-			'messages.metadataRefreshFailed' => ({required Object error}) => 'Nem sikerült a metaadatok frissítése: ${error}',
-			'messages.logoutConfirm' => 'Biztosan ki szeretnél jelentkezni?',
-			'messages.noSeasonsFound' => 'Nem találhatók évadok',
-			'messages.seasonsLoadFailed' => 'Nem sikerült az évadok betöltése',
-			'messages.noEpisodesFound' => 'Nem találhatók epizódok az első évadban',
-			'messages.noEpisodesFoundGeneral' => 'Nem találhatók epizódok',
-			'messages.episodesLoadFailed' => 'Nem sikerült az epizódok betöltése',
-			'messages.noResultsFound' => 'Nincs találat',
-			'messages.sleepTimerSet' => ({required Object label}) => 'Elalvási időzítő beállítva: ${label}',
-			'messages.noItemsAvailable' => 'Nincsenek elérhető elemek',
-			'messages.failedToCreatePlayQueueNoItems' => 'Nem sikerült létrehozni a lejátszási sort — nincsenek elemek',
-			'messages.failedPlayback' => ({required Object action, required Object error}) => 'Nem sikerült a művelet (${action}): ${error}',
-			'messages.switchingToCompatiblePlayer' => 'Váltás kompatibilis lejátszóra...',
-			'messages.serverLimitTitle' => 'A lejátszás nem sikerült',
-			'messages.serverLimitBody' => 'Szerverhiba (HTTP 500). A munkamenetet valószínűleg egy sávszélességi vagy átkódolási korlát utasította el. Kérd meg a tulajdonost a korlát módosítására.',
-			'messages.mediaUnreadableTitle' => 'A fájl nem érhető el',
-			'messages.mediaUnreadableBody' => 'A szerver megtalálta ezt az elemet, de nem tudta beolvasni a fájlját (HTTP 404). A fájl valószínűleg áthelyezésre vagy törlésre került, vagy a tárhelye offline. Kérje meg a szerver tulajdonosát, hogy ellenőrizze a fájlt, és vizsgálja újra a könyvtárat.',
-			'messages.serverBusyTitle' => 'A stream nem érhető el',
-			'messages.serverBusyBody' => 'A szerver ismételten megtagadta ennek a fájlnak a streamelését (HTTP 503). Lehet, hogy újraindul, túlterhelt, vagy a fájl tárhelye nem érhető el. Próbáld újra egy kis idő múlva – ha a probléma továbbra is fennáll, kérd meg a szerver tulajdonosát, hogy ellenőrizze a szervert és a fájl tárhelyét.',
-			'messages.playbackNotAllowedTitle' => 'A lejátszás nem engedélyezett',
-			'messages.playbackNotAllowedBody' => 'A szerver megtagadta ennek az elemnek a streamelését (HTTP 403). Lehet, hogy a fiókodnak nincs engedélye a lejátszására, vagy a szerver csak a helyi hálózatán engedélyezi a lejátszást.',
-			'messages.logsUploaded' => 'Naplók feltöltve',
-			'messages.logsUploadFailed' => 'Nem sikerült a naplók feltöltése',
-			'messages.logId' => 'Naplóazonosító',
-			'messages.burnedSubtitlesUseMenu' => 'A feliratok bele vannak égetve ebbe a streambe. A feliratmenüben módosíthatod őket.',
-			'messages.noVideoUrl' => 'Nem érhető el videó-URL',
-			'messages.playbackNoMediaSources' => 'A szerver nem adott vissza lejátszható médiaforrást',
-			'messages.playbackDataNotPrepared' => 'A lejátszás az adatok elkészülte előtt indult el',
-			'messages.streamSelectionUnavailable' => 'Ehhez a forráshoz nem érhető el a streamek kiválasztása',
-			'messages.streamSelectionFailed' => 'Nem sikerült alkalmazni a kiválasztott streameket',
-			'messages.trackSelectionNotRemembered' => 'Ez a sávválasztás csak az aktuális lejátszásra érvényes.',
-			'messages.serverUnavailableForProfile' => 'Az aktív profilhoz nem érhető el szerver',
-			'subtitlingStyling.text' => 'Szöveg',
+			'messages.searchPartialResults' => 'NÃ©hÃ¡ny mÃ©diaszervert nem sikerÃ¼lt keresni. Az elÃ©rhetÅ‘ talÃ¡latok megjelenÃ­tÃ©se.',
+			'messages.streamInterrupted' => 'Az adatfolyam megszakadt. Az ÃºjraprÃ³bÃ¡lkozÃ¡shoz indÃ­tsd el a lejÃ¡tszÃ¡st, vagy tekerj mÃ¡sik pozÃ­ciÃ³ra.',
+			'messages.liveStreamInterrupted' => 'Az Ã©lÅ‘ adÃ¡s megszakadt. Nyomd meg a lejÃ¡tszÃ¡st az ÃºjraprÃ³bÃ¡lkozÃ¡shoz.',
+			'messages.fileInfoNotAvailable' => 'A fÃ¡jlinformÃ¡ciÃ³ nem Ã©rhetÅ‘ el',
+			'messages.playbackAuthenticationRequired' => 'Az elem lejÃ¡tszÃ¡sÃ¡hoz jelentkezz be Ãºjra a mÃ©diaszerverre.',
+			'messages.playbackServerUnavailable' => 'A mÃ©diaszerver nem Ã©rhetÅ‘ el. PrÃ³bÃ¡ld Ãºjra kÃ©sÅ‘bb.',
+			'messages.playbackDataInvalid' => 'A szerver Ã©rvÃ©nytelen lejÃ¡tszÃ¡si adatokat kÃ¼ldÃ¶tt.',
+			'messages.playbackCancelled' => 'A lejÃ¡tszÃ¡s megszakÃ­tva.',
+			'messages.playbackFailed' => 'Nem sikerÃ¼lt elindÃ­tani a lejÃ¡tszÃ¡st.',
+			'messages.playbackFailedDetail' => ({required Object error}) => 'Nem sikerÃ¼lt elindÃ­tani a lejÃ¡tszÃ¡st: ${error}',
+			'messages.audioOutputFailed' => 'A hangkimenet nem vÃ¡laszol. EllenÅ‘rizd a TV vagy az erÅ‘sÃ­tÅ‘ hangcsatlakozÃ¡sÃ¡t; ha mÃ¡s alkalmazÃ¡sokban sincs hang, indÃ­tsd Ãºjra az eszkÃ¶zt.',
+			'messages.mediaUnavailable' => 'Ez a tartalom mÃ¡r nem Ã©rhetÅ‘ el.',
+			'messages.errorLoadingFileInfo' => ({required Object error}) => 'Hiba a fÃ¡jlinformÃ¡ciÃ³k betÃ¶ltÃ©sekor: ${error}',
+			'messages.errorLoadingSeries' => 'Hiba a sorozat betÃ¶ltÃ©sekor',
+			'messages.musicNotSupported' => 'A zenelejÃ¡tszÃ¡s mÃ©g nem tÃ¡mogatott',
+			'messages.noDescriptionAvailable' => 'Nincs elÃ©rhetÅ‘ leÃ­rÃ¡s',
+			'messages.noProfilesAvailable' => 'Nincsenek elÃ©rhetÅ‘ profilok',
+			'messages.contactAdminForProfiles' => 'LÃ©pj kapcsolatba a szerver adminisztrÃ¡torÃ¡val profilok hozzÃ¡adÃ¡sÃ¡hoz',
+			'messages.unableToDetermineLibrarySection' => 'Nem sikerÃ¼lt meghatÃ¡rozni az elem kÃ¶nyvtÃ¡ri rÃ©szlegÃ©t',
+			'messages.logsCleared' => 'NaplÃ³k tÃ¶rÃ¶lve',
+			'messages.logsCopied' => 'NaplÃ³k a vÃ¡gÃ³lapra mÃ¡solva',
+			'messages.noLogsAvailable' => 'Nincsenek elÃ©rhetÅ‘ naplÃ³k',
+			'messages.libraryScanning' => ({required Object title}) => '"${title}" beolvasÃ¡sa...',
+			'messages.libraryScanStarted' => ({required Object title}) => 'KÃ¶nyvtÃ¡r beolvasÃ¡sa elindÃ­tva a kÃ¶vetkezÅ‘hÃ¶z: "${title}"',
+			'messages.libraryScanFailed' => ({required Object error}) => 'Nem sikerÃ¼lt a kÃ¶nyvtÃ¡r beolvasÃ¡sa: ${error}',
+			'messages.metadataRefreshing' => ({required Object title}) => 'Metaadatok frissÃ­tÃ©se a kÃ¶vetkezÅ‘hÃ¶z: "${title}"...',
+			'messages.metadataRefreshStarted' => ({required Object title}) => 'Metaadatok frissÃ­tÃ©se elindÃ­tva a kÃ¶vetkezÅ‘hÃ¶z: "${title}"',
+			'messages.metadataRefreshFailed' => ({required Object error}) => 'Nem sikerÃ¼lt a metaadatok frissÃ­tÃ©se: ${error}',
+			'messages.logoutConfirm' => 'Biztosan ki szeretnÃ©l jelentkezni?',
+			'messages.noSeasonsFound' => 'Nem talÃ¡lhatÃ³k Ã©vadok',
+			'messages.seasonsLoadFailed' => 'Nem sikerÃ¼lt az Ã©vadok betÃ¶ltÃ©se',
+			'messages.noEpisodesFound' => 'Nem talÃ¡lhatÃ³k epizÃ³dok az elsÅ‘ Ã©vadban',
+			'messages.noEpisodesFoundGeneral' => 'Nem talÃ¡lhatÃ³k epizÃ³dok',
+			'messages.episodesLoadFailed' => 'Nem sikerÃ¼lt az epizÃ³dok betÃ¶ltÃ©se',
+			'messages.noResultsFound' => 'Nincs talÃ¡lat',
+			'messages.sleepTimerSet' => ({required Object label}) => 'ElalvÃ¡si idÅ‘zÃ­tÅ‘ beÃ¡llÃ­tva: ${label}',
+			'messages.noItemsAvailable' => 'Nincsenek elÃ©rhetÅ‘ elemek',
+			'messages.failedToCreatePlayQueueNoItems' => 'Nem sikerÃ¼lt lÃ©trehozni a lejÃ¡tszÃ¡si sort â€” nincsenek elemek',
+			'messages.failedPlayback' => ({required Object action, required Object error}) => 'Nem sikerÃ¼lt a mÅ±velet (${action}): ${error}',
+			'messages.switchingToCompatiblePlayer' => 'VÃ¡ltÃ¡s kompatibilis lejÃ¡tszÃ³ra...',
+			'messages.serverLimitTitle' => 'A lejÃ¡tszÃ¡s nem sikerÃ¼lt',
+			'messages.serverLimitBody' => 'Szerverhiba (HTTP 500). A munkamenetet valÃ³szÃ­nÅ±leg egy sÃ¡vszÃ©lessÃ©gi vagy Ã¡tkÃ³dolÃ¡si korlÃ¡t utasÃ­totta el. KÃ©rd meg a tulajdonost a korlÃ¡t mÃ³dosÃ­tÃ¡sÃ¡ra.',
+			'messages.mediaUnreadableTitle' => 'A fÃ¡jl nem Ã©rhetÅ‘ el',
+			'messages.mediaUnreadableBody' => 'A szerver megtalÃ¡lta ezt az elemet, de nem tudta beolvasni a fÃ¡jljÃ¡t (HTTP 404). A fÃ¡jl valÃ³szÃ­nÅ±leg Ã¡thelyezÃ©sre vagy tÃ¶rlÃ©sre kerÃ¼lt, vagy a tÃ¡rhelye offline. KÃ©rje meg a szerver tulajdonosÃ¡t, hogy ellenÅ‘rizze a fÃ¡jlt, Ã©s vizsgÃ¡lja Ãºjra a kÃ¶nyvtÃ¡rat.',
+			'messages.serverBusyTitle' => 'A stream nem Ã©rhetÅ‘ el',
+			'messages.serverBusyBody' => 'A szerver ismÃ©telten megtagadta ennek a fÃ¡jlnak a streamelÃ©sÃ©t (HTTP 503). Lehet, hogy Ãºjraindul, tÃºlterhelt, vagy a fÃ¡jl tÃ¡rhelye nem Ã©rhetÅ‘ el. PrÃ³bÃ¡ld Ãºjra egy kis idÅ‘ mÃºlva â€“ ha a problÃ©ma tovÃ¡bbra is fennÃ¡ll, kÃ©rd meg a szerver tulajdonosÃ¡t, hogy ellenÅ‘rizze a szervert Ã©s a fÃ¡jl tÃ¡rhelyÃ©t.',
+			'messages.playbackNotAllowedTitle' => 'A lejÃ¡tszÃ¡s nem engedÃ©lyezett',
+			'messages.playbackNotAllowedBody' => 'A szerver megtagadta ennek az elemnek a streamelÃ©sÃ©t (HTTP 403). Lehet, hogy a fiÃ³kodnak nincs engedÃ©lye a lejÃ¡tszÃ¡sÃ¡ra, vagy a szerver csak a helyi hÃ¡lÃ³zatÃ¡n engedÃ©lyezi a lejÃ¡tszÃ¡st.',
+			'messages.logsUploaded' => 'NaplÃ³k feltÃ¶ltve',
+			'messages.logsUploadFailed' => 'Nem sikerÃ¼lt a naplÃ³k feltÃ¶ltÃ©se',
+			'messages.logId' => 'NaplÃ³azonosÃ­tÃ³',
+			'messages.burnedSubtitlesUseMenu' => 'A feliratok bele vannak Ã©getve ebbe a streambe. A feliratmenÃ¼ben mÃ³dosÃ­thatod Å‘ket.',
+			'messages.noVideoUrl' => 'Nem Ã©rhetÅ‘ el videÃ³-URL',
+			'messages.playbackNoMediaSources' => 'A szerver nem adott vissza lejÃ¡tszhatÃ³ mÃ©diaforrÃ¡st',
+			'messages.playbackDataNotPrepared' => 'A lejÃ¡tszÃ¡s az adatok elkÃ©szÃ¼lte elÅ‘tt indult el',
+			'messages.streamSelectionUnavailable' => 'Ehhez a forrÃ¡shoz nem Ã©rhetÅ‘ el a streamek kivÃ¡lasztÃ¡sa',
+			'messages.streamSelectionFailed' => 'Nem sikerÃ¼lt alkalmazni a kivÃ¡lasztott streameket',
+			'messages.trackSelectionNotRemembered' => 'Ez a sÃ¡vvÃ¡lasztÃ¡s csak az aktuÃ¡lis lejÃ¡tszÃ¡sra Ã©rvÃ©nyes.',
+			'messages.serverUnavailableForProfile' => 'Az aktÃ­v profilhoz nem Ã©rhetÅ‘ el szerver',
+			'subtitlingStyling.text' => 'SzÃ¶veg',
 			'subtitlingStyling.border' => 'Keret',
-			'subtitlingStyling.background' => 'Háttér',
-			'subtitlingStyling.fontSize' => 'Betűméret',
-			'subtitlingStyling.textColor' => 'Szövegszín',
-			'subtitlingStyling.borderSize' => 'Keretméret',
-			'subtitlingStyling.borderColor' => 'Keretszín',
-			'subtitlingStyling.backgroundOpacity' => 'Háttér átlátszatlansága',
-			'subtitlingStyling.backgroundColor' => 'Háttérszín',
-			'subtitlingStyling.position' => 'Pozíció',
-			'subtitlingStyling.assOverride' => 'ASS felülbírálása',
-			'subtitlingStyling.overrideScale' => 'Skálázás',
-			'subtitlingStyling.overrideForce' => 'Kényszerítés',
-			'subtitlingStyling.overrideStrip' => 'Stílus eltávolítása',
+			'subtitlingStyling.background' => 'HÃ¡ttÃ©r',
+			'subtitlingStyling.fontSize' => 'BetÅ±mÃ©ret',
+			'subtitlingStyling.textColor' => 'SzÃ¶vegszÃ­n',
+			'subtitlingStyling.borderSize' => 'KeretmÃ©ret',
+			'subtitlingStyling.borderColor' => 'KeretszÃ­n',
+			'subtitlingStyling.backgroundOpacity' => 'HÃ¡ttÃ©r Ã¡tlÃ¡tszatlansÃ¡ga',
+			'subtitlingStyling.backgroundColor' => 'HÃ¡ttÃ©rszÃ­n',
+			'subtitlingStyling.position' => 'PozÃ­ciÃ³',
+			'subtitlingStyling.assOverride' => 'ASS felÃ¼lbÃ­rÃ¡lÃ¡sa',
+			'subtitlingStyling.overrideScale' => 'SkÃ¡lÃ¡zÃ¡s',
+			'subtitlingStyling.overrideForce' => 'KÃ©nyszerÃ­tÃ©s',
+			'subtitlingStyling.overrideStrip' => 'StÃ­lus eltÃ¡volÃ­tÃ¡sa',
 			'subtitlingStyling.positionTop' => 'Fent',
 			'subtitlingStyling.positionBottom' => 'Lent',
-			'subtitlingStyling.useMargins' => 'Margók használata',
-			'subtitlingStyling.useMarginsDescription' => 'A szöveges feliratok a videón kívüli területen is megjelenhetnek. A stilizált feliratok megtarthatják eredeti pozíciójukat.',
-			'subtitlingStyling.anchorToScreen' => 'Képernyőhöz rögzítés',
-			'subtitlingStyling.anchorToScreenDescription' => 'A szöveges feliratok megjelenítése a szélesvásznú videó alatti fekete sávban',
-			'subtitlingStyling.bold' => 'Félkövér',
-			'subtitlingStyling.italic' => 'Dőlt',
-			'subtitlingStyling.renderResolution' => 'Renderelési felbontás',
-			'subtitlingStyling.renderResolutionScreen' => 'Képernyőfelbontás',
-			'subtitlingStyling.renderResolutionVideo' => 'Videófelbontás',
+			'subtitlingStyling.useMargins' => 'MargÃ³k hasznÃ¡lata',
+			'subtitlingStyling.useMarginsDescription' => 'A szÃ¶veges feliratok a videÃ³n kÃ­vÃ¼li terÃ¼leten is megjelenhetnek. A stilizÃ¡lt feliratok megtarthatjÃ¡k eredeti pozÃ­ciÃ³jukat.',
+			'subtitlingStyling.anchorToScreen' => 'KÃ©pernyÅ‘hÃ¶z rÃ¶gzÃ­tÃ©s',
+			'subtitlingStyling.anchorToScreenDescription' => 'A szÃ¶veges feliratok megjelenÃ­tÃ©se a szÃ©lesvÃ¡sznÃº videÃ³ alatti fekete sÃ¡vban',
+			'subtitlingStyling.bold' => 'FÃ©lkÃ¶vÃ©r',
+			'subtitlingStyling.italic' => 'DÅ‘lt',
+			'subtitlingStyling.renderResolution' => 'RenderelÃ©si felbontÃ¡s',
+			'subtitlingStyling.renderResolutionScreen' => 'KÃ©pernyÅ‘felbontÃ¡s',
+			'subtitlingStyling.renderResolutionVideo' => 'VideÃ³felbontÃ¡s',
 			'mpvConfig.title' => 'mpv.conf',
-			'mpvConfig.description' => 'Haladó videólejátszó beállítások',
-			'mpvConfig.presets' => 'Előbeállítások',
-			'mpvConfig.noPresets' => 'Nincsenek mentett előbeállítások',
-			'mpvConfig.saveAsPreset' => 'Mentés előbeállításként...',
-			'mpvConfig.presetName' => 'Előbeállítás neve',
-			'mpvConfig.presetNameHint' => 'Add meg az előbeállítás nevét',
-			'mpvConfig.loadPreset' => 'Betöltés',
-			'mpvConfig.deletePreset' => 'Törlés',
-			'mpvConfig.presetSaved' => 'Előbeállítás mentve',
-			'mpvConfig.presetLoaded' => 'Előbeállítás betöltve',
-			'mpvConfig.presetDeleted' => 'Előbeállítás törölve',
-			'mpvConfig.confirmDeletePreset' => 'Biztosan törölni szeretnéd ezt az előbeállítást?',
-			'mpvConfig.configPlaceholder' => 'gpu-api=vulkan\nhwdec=auto\n# megjegyzés',
+			'mpvConfig.description' => 'HaladÃ³ videÃ³lejÃ¡tszÃ³ beÃ¡llÃ­tÃ¡sok',
+			'mpvConfig.presets' => 'ElÅ‘beÃ¡llÃ­tÃ¡sok',
+			'mpvConfig.noPresets' => 'Nincsenek mentett elÅ‘beÃ¡llÃ­tÃ¡sok',
+			'mpvConfig.saveAsPreset' => 'MentÃ©s elÅ‘beÃ¡llÃ­tÃ¡skÃ©nt...',
+			'mpvConfig.presetName' => 'ElÅ‘beÃ¡llÃ­tÃ¡s neve',
+			'mpvConfig.presetNameHint' => 'Add meg az elÅ‘beÃ¡llÃ­tÃ¡s nevÃ©t',
+			'mpvConfig.loadPreset' => 'BetÃ¶ltÃ©s',
+			'mpvConfig.deletePreset' => 'TÃ¶rlÃ©s',
+			'mpvConfig.presetSaved' => 'ElÅ‘beÃ¡llÃ­tÃ¡s mentve',
+			'mpvConfig.presetLoaded' => 'ElÅ‘beÃ¡llÃ­tÃ¡s betÃ¶ltve',
+			'mpvConfig.presetDeleted' => 'ElÅ‘beÃ¡llÃ­tÃ¡s tÃ¶rÃ¶lve',
+			'mpvConfig.confirmDeletePreset' => 'Biztosan tÃ¶rÃ¶lni szeretnÃ©d ezt az elÅ‘beÃ¡llÃ­tÃ¡st?',
+			'mpvConfig.configPlaceholder' => 'gpu-api=vulkan\nhwdec=auto\n# megjegyzÃ©s',
 			'mpvConfig.lineHint' => 'option=value',
-			'mpvConfig.addLine' => 'Sor hozzáadása',
-			'mpvConfig.removeLine' => 'Sor eltávolítása',
-			'mpvConfig.embeddedVoHint' => 'A vo, gpu-context és gpu-api beállítások Linuxon figyelmen kívül maradnak: a beágyazott videó mindig a vo=libmpv-n keresztül jelenik meg a videósíkon, a gpu-next (amelyre az ArtCNN-hez hasonló compute shadereknek szükségük van) pedig nem futhat beágyazva.',
-			'dialog.confirmAction' => 'Művelet megerősítése',
-			'profiles.addPlezyProfile' => 'Plezy profil hozzáadása',
-			'profiles.switchingProfile' => 'Profilváltás…',
-			'profiles.deleteThisProfileTitle' => 'Törlöd ezt a profilt?',
-			'profiles.deleteThisProfileMessage' => ({required Object displayName}) => '${displayName} eltávolítása. A kapcsolatokat nem érinti.',
-			'profiles.active' => 'Aktív',
-			'profiles.manage' => 'Kezelés',
-			'profiles.delete' => 'Törlés',
-			'profiles.signOut' => 'Kijelentkezés',
-			'profiles.signOutPlexTitle' => 'Kijelentkezel a Plexből?',
-			'profiles.signOutPlexMessage' => ({required Object displayName}) => 'Eltávolítod a(z) ${displayName} profilt és az összes Plex Home-felhasználót? Bármikor visszajelentkezhetsz.',
-			'profiles.signOutPlexDeleteDownloads' => 'A letöltések törlése is',
-			'profiles.signOutPlexDeleteDownloadsDescription' => 'Ellenkező esetben az eszközön maradnak, és újra megjelennek, amikor visszajelentkezel ebbe a fiókba.',
-			'profiles.signedOutPlex' => 'Kijelentkezve a Plexből.',
-			'profiles.signOutFailed' => 'A kijelentkezés nem sikerült.',
+			'mpvConfig.addLine' => 'Sor hozzÃ¡adÃ¡sa',
+			'mpvConfig.removeLine' => 'Sor eltÃ¡volÃ­tÃ¡sa',
+			'mpvConfig.embeddedVoHint' => 'A vo, gpu-context Ã©s gpu-api beÃ¡llÃ­tÃ¡sok Linuxon figyelmen kÃ­vÃ¼l maradnak: a beÃ¡gyazott videÃ³ mindig a vo=libmpv-n keresztÃ¼l jelenik meg a videÃ³sÃ­kon, a gpu-next (amelyre az ArtCNN-hez hasonlÃ³ compute shadereknek szÃ¼ksÃ©gÃ¼k van) pedig nem futhat beÃ¡gyazva.',
+			'dialog.confirmAction' => 'MÅ±velet megerÅ‘sÃ­tÃ©se',
+			'profiles.addPlezyProfile' => 'Frenzy profil hozzÃ¡adÃ¡sa',
+			'profiles.switchingProfile' => 'ProfilvÃ¡ltÃ¡sâ€¦',
+			'profiles.deleteThisProfileTitle' => 'TÃ¶rlÃ¶d ezt a profilt?',
+			'profiles.deleteThisProfileMessage' => ({required Object displayName}) => '${displayName} eltÃ¡volÃ­tÃ¡sa. A kapcsolatokat nem Ã©rinti.',
+			'profiles.active' => 'AktÃ­v',
+			'profiles.manage' => 'KezelÃ©s',
+			'profiles.delete' => 'TÃ¶rlÃ©s',
+			'profiles.signOut' => 'KijelentkezÃ©s',
+			'profiles.signOutPlexTitle' => 'Kijelentkezel a PlexbÅ‘l?',
+			'profiles.signOutPlexMessage' => ({required Object displayName}) => 'EltÃ¡volÃ­tod a(z) ${displayName} profilt Ã©s az Ã¶sszes Plex Home-felhasznÃ¡lÃ³t? BÃ¡rmikor visszajelentkezhetsz.',
+			'profiles.signOutPlexDeleteDownloads' => 'A letÃ¶ltÃ©sek tÃ¶rlÃ©se is',
+			'profiles.signOutPlexDeleteDownloadsDescription' => 'EllenkezÅ‘ esetben az eszkÃ¶zÃ¶n maradnak, Ã©s Ãºjra megjelennek, amikor visszajelentkezel ebbe a fiÃ³kba.',
+			'profiles.signedOutPlex' => 'Kijelentkezve a PlexbÅ‘l.',
+			'profiles.signOutFailed' => 'A kijelentkezÃ©s nem sikerÃ¼lt.',
 			'profiles.sectionTitle' => 'Profilok',
-			'profiles.summarySingle' => 'Adj hozzá profilokat a kezelt felhasználók és a helyi profilok együttes használatához',
-			'profiles.summaryMultipleWithActive' => ({required Object count, required Object activeName}) => '${count} profil · aktív: ${activeName}',
+			'profiles.summarySingle' => 'Adj hozzÃ¡ profilokat a kezelt felhasznÃ¡lÃ³k Ã©s a helyi profilok egyÃ¼ttes hasznÃ¡latÃ¡hoz',
+			'profiles.summaryMultipleWithActive' => ({required Object count, required Object activeName}) => '${count} profil Â· aktÃ­v: ${activeName}',
 			'profiles.summaryMultiple' => ({required Object count}) => '${count} profil',
-			'profiles.removeConnectionTitle' => 'Eltávolítod a kapcsolatot?',
-			'profiles.removeConnectionMessage' => ({required Object displayName, required Object connectionLabel}) => 'Eltávolítod ${displayName} hozzáférését a(z) ${connectionLabel} kapcsolathoz. Más profilok megtartják.',
-			'profiles.deleteProfileTitle' => 'Törlöd a profilt?',
-			'profiles.deleteProfileMessage' => ({required Object displayName}) => 'Eltávolítod a(z) ${displayName} profilt és annak kapcsolatait. A szerverek elérhetőek maradnak.',
+			'profiles.removeConnectionTitle' => 'EltÃ¡volÃ­tod a kapcsolatot?',
+			'profiles.removeConnectionMessage' => ({required Object displayName, required Object connectionLabel}) => 'EltÃ¡volÃ­tod ${displayName} hozzÃ¡fÃ©rÃ©sÃ©t a(z) ${connectionLabel} kapcsolathoz. MÃ¡s profilok megtartjÃ¡k.',
+			'profiles.deleteProfileTitle' => 'TÃ¶rlÃ¶d a profilt?',
+			'profiles.deleteProfileMessage' => ({required Object displayName}) => 'EltÃ¡volÃ­tod a(z) ${displayName} profilt Ã©s annak kapcsolatait. A szerverek elÃ©rhetÅ‘ek maradnak.',
 			'profiles.profileNameLabel' => 'Profil neve',
-			'profiles.pinProtectionLabel' => 'PIN-kódos védelem',
-			'profiles.pinManagedByPlex' => 'A PIN-kódot a Plex kezeli. Szerkesztés a plex.tv oldalon.',
-			'profiles.noPinSetEditOnPlex' => 'Nincs PIN beállítva. PIN kéréséhez szerkeszd az otthoni felhasználót a plex.tv-n.',
-			'profiles.setPin' => 'PIN beállítása',
-			'profiles.setPinTitle' => 'PIN beállítása',
-			'profiles.confirmPinTitle' => 'PIN megerősítése',
-			'profiles.pinSet' => 'PIN beállítva',
-			'profiles.changePin' => 'Módosítás',
-			'profiles.removePin' => 'Eltávolítás',
+			'profiles.pinProtectionLabel' => 'PIN-kÃ³dos vÃ©delem',
+			'profiles.pinManagedByPlex' => 'A PIN-kÃ³dot a Plex kezeli. SzerkesztÃ©s a plex.tv oldalon.',
+			'profiles.noPinSetEditOnPlex' => 'Nincs PIN beÃ¡llÃ­tva. PIN kÃ©rÃ©sÃ©hez szerkeszd az otthoni felhasznÃ¡lÃ³t a plex.tv-n.',
+			'profiles.setPin' => 'PIN beÃ¡llÃ­tÃ¡sa',
+			'profiles.setPinTitle' => 'PIN beÃ¡llÃ­tÃ¡sa',
+			'profiles.confirmPinTitle' => 'PIN megerÅ‘sÃ­tÃ©se',
+			'profiles.pinSet' => 'PIN beÃ¡llÃ­tva',
+			'profiles.changePin' => 'MÃ³dosÃ­tÃ¡s',
+			'profiles.removePin' => 'EltÃ¡volÃ­tÃ¡s',
 			'profiles.connectionsLabel' => 'Kapcsolatok',
-			'profiles.add' => 'Hozzáadás',
-			'profiles.deleteProfileButton' => 'Profil törlése',
-			'profiles.noConnectionsHint' => 'Nincsenek kapcsolatok — adj hozzá egyet a profil használatához.',
+			'profiles.add' => 'HozzÃ¡adÃ¡s',
+			'profiles.deleteProfileButton' => 'Profil tÃ¶rlÃ©se',
+			'profiles.noConnectionsHint' => 'Nincsenek kapcsolatok â€” adj hozzÃ¡ egyet a profil hasznÃ¡latÃ¡hoz.',
 			'profiles.noConnections' => 'Nincsenek kapcsolatok',
-			'profiles.plexHomeAccount' => 'Plex Home-fiók',
-			'profiles.plexAccountChip' => ({required Object account}) => 'Plex-fiók: ${account}',
-			'profiles.plexAccountUserChip' => ({required Object account, required Object user}) => '${account} fiókján keresztül: ${user}',
-			'profiles.connectionDefault' => 'Alapértelmezett',
+			'profiles.plexHomeAccount' => 'Plex Home-fiÃ³k',
+			'profiles.plexAccountChip' => ({required Object account}) => 'Plex-fiÃ³k: ${account}',
+			'profiles.plexAccountUserChip' => ({required Object account, required Object user}) => '${account} fiÃ³kjÃ¡n keresztÃ¼l: ${user}',
+			'profiles.connectionDefault' => 'AlapÃ©rtelmezett',
 			'profiles.connectionAs' => ({required Object displayName}) => 'mint ${displayName}',
-			'profiles.makeDefault' => 'Beállítás alapértelmezettként',
-			'profiles.removeConnection' => 'Eltávolítás',
-			'profiles.profileRenamed' => 'Profil átnevezve.',
-			'profiles.borrowAddTo' => ({required Object displayName}) => 'Hozzáadás a következőhöz: ${displayName}',
-			'profiles.borrowExplain' => 'Használd egy másik profil kapcsolatát. A PIN-kóddal védett profilokhoz PIN-kód szükséges.',
-			'profiles.borrowEmpty' => 'Még nincs használható kapcsolat.',
-			'profiles.borrowEmptySubtitle' => 'Először csatlakoztasd a Plexet, a Jellyfint vagy az Embyt egy másik profilhoz.',
-			'profiles.borrowLoadFailed' => 'Nem sikerült betölteni az elérhető kapcsolatokat. Próbáld újra.',
+			'profiles.makeDefault' => 'BeÃ¡llÃ­tÃ¡s alapÃ©rtelmezettkÃ©nt',
+			'profiles.removeConnection' => 'EltÃ¡volÃ­tÃ¡s',
+			'profiles.profileRenamed' => 'Profil Ã¡tnevezve.',
+			'profiles.borrowAddTo' => ({required Object displayName}) => 'HozzÃ¡adÃ¡s a kÃ¶vetkezÅ‘hÃ¶z: ${displayName}',
+			'profiles.borrowExplain' => 'HasznÃ¡ld egy mÃ¡sik profil kapcsolatÃ¡t. A PIN-kÃ³ddal vÃ©dett profilokhoz PIN-kÃ³d szÃ¼ksÃ©ges.',
+			'profiles.borrowEmpty' => 'MÃ©g nincs hasznÃ¡lhatÃ³ kapcsolat.',
+			'profiles.borrowEmptySubtitle' => 'ElÅ‘szÃ¶r csatlakoztasd a Plexet, a Jellyfint vagy az Embyt egy mÃ¡sik profilhoz.',
+			'profiles.borrowLoadFailed' => 'Nem sikerÃ¼lt betÃ¶lteni az elÃ©rhetÅ‘ kapcsolatokat. PrÃ³bÃ¡ld Ãºjra.',
 			'profiles.borrowFromProfile' => ({required Object displayName}) => 'Innen: ${displayName}',
-			'profiles.borrowConnectionBorrowed' => 'Kapcsolat átvéve.',
-			'profiles.borrowFailed' => 'Nem sikerült átvenni a kapcsolatot.',
-			'profiles.incorrectPin' => 'Helytelen PIN-kód.',
-			'profiles.incorrectPinTryAgain' => 'Helytelen PIN-kód. Próbáld újra.',
-			'profiles.sourceProfileMissingParentAccount' => 'A forrásprofilból hiányzik a szülőfiók.',
-			'profiles.failedToLoadHomeUsers' => 'Nem sikerült betölteni a Plex Home-felhasználókat. Ellenőrizd a kapcsolatot, majd próbáld újra.',
-			'profiles.failedToVerifyPin' => 'Nem sikerült a PIN-kód ellenőrzése.',
-			'profiles.newProfile' => 'Új profil',
-			'profiles.profileNameHint' => 'pl. Vendégek, Gyerekek, Nappali',
-			'profiles.pinProtectionOptional' => 'PIN-védelem (opcionális)',
-			'profiles.pinExplain' => '4 jegyű PIN-kód szükséges a profilváltáshoz.',
-			'profiles.continueButton' => 'Folytatás',
-			'profiles.pinsDontMatch' => 'A PIN-kódok nem egyeznek',
-			'profiles.tokenIdentityMismatch' => 'A Plex-profil tokenje nem a várt szerverhez tartozik',
+			'profiles.borrowConnectionBorrowed' => 'Kapcsolat Ã¡tvÃ©ve.',
+			'profiles.borrowFailed' => 'Nem sikerÃ¼lt Ã¡tvenni a kapcsolatot.',
+			'profiles.incorrectPin' => 'Helytelen PIN-kÃ³d.',
+			'profiles.incorrectPinTryAgain' => 'Helytelen PIN-kÃ³d. PrÃ³bÃ¡ld Ãºjra.',
+			'profiles.sourceProfileMissingParentAccount' => 'A forrÃ¡sprofilbÃ³l hiÃ¡nyzik a szÃ¼lÅ‘fiÃ³k.',
+			'profiles.failedToLoadHomeUsers' => 'Nem sikerÃ¼lt betÃ¶lteni a Plex Home-felhasznÃ¡lÃ³kat. EllenÅ‘rizd a kapcsolatot, majd prÃ³bÃ¡ld Ãºjra.',
+			'profiles.failedToVerifyPin' => 'Nem sikerÃ¼lt a PIN-kÃ³d ellenÅ‘rzÃ©se.',
+			'profiles.newProfile' => 'Ãšj profil',
+			'profiles.profileNameHint' => 'pl. VendÃ©gek, Gyerekek, Nappali',
+			'profiles.pinProtectionOptional' => 'PIN-vÃ©delem (opcionÃ¡lis)',
+			'profiles.pinExplain' => '4 jegyÅ± PIN-kÃ³d szÃ¼ksÃ©ges a profilvÃ¡ltÃ¡shoz.',
+			'profiles.continueButton' => 'FolytatÃ¡s',
+			'profiles.pinsDontMatch' => 'A PIN-kÃ³dok nem egyeznek',
+			'profiles.tokenIdentityMismatch' => 'A Plex-profil tokenje nem a vÃ¡rt szerverhez tartozik',
 			'connections.sectionTitle' => 'Kapcsolatok',
 			_ => null,
 		} ?? switch (path) {
-			'connections.addConnection' => 'Kapcsolat hozzáadása',
+			'connections.addConnection' => 'Kapcsolat hozzÃ¡adÃ¡sa',
 			'connections.addConnectionSubtitleNoProfile' => 'Jelentkezz be Plexszel, vagy csatlakoztass egy Jellyfin- vagy Emby-szervert',
-			'connections.addConnectionSubtitleScoped' => ({required Object displayName}) => 'Hozzáadás a következőhöz (${displayName}): Plex, Jellyfin, Emby vagy más profilkapcsolat',
-			'connections.sessionExpiredOne' => ({required Object name}) => 'A(z) ${name} munkamenete lejárt',
-			'connections.sessionExpiredMany' => ({required Object count}) => '${count} szerver munkamenete lejárt',
-			'connections.accessDeniedOne' => ({required Object name}) => 'A(z) ${name} megtagadta a hozzáférést ettől a fióktól',
-			'connections.accessDeniedMany' => ({required Object count}) => '${count} szerver megtagadta a hozzáférést ettől a fióktól',
-			'connections.signInAgain' => 'Bejelentkezés újra',
-			'connections.editMediaBrowserTitle' => ({required Object product}) => 'A(z) ${product} kapcsolat szerkesztése',
-			'connections.editMediaBrowserIntro' => ({required Object serverName}) => 'Adjon hozzá vagy távolítson el URL-eket a(z) ${serverName} esetén. A Plezy a legkisebb késleltetésű, elérhető URL-t fogja használni.',
-			'accountPreferences.sectionTitle' => 'Fiókbeállítások',
-			'accountPreferences.hubSubtitleSingle' => ({required Object account}) => 'Hang-, felirat- és könyvtárbeállítások mentve a(z) ${account} fiókra',
-			'accountPreferences.hubSubtitleMultiple' => ({required Object count}) => 'Hang-, felirat- és könyvtárbeállítások mentve ${count} fiókra',
-			'accountPreferences.pickAccount' => 'Minden fiók a saját beállításait tárolja. Válaszd ki a szerkesztendőt.',
-			'accountPreferences.storedOnAccount' => 'Ezek a beállítások magán a fiókon tárolódnak, így minden bejelentkezett alkalmazás használja őket — beleértve a Plezyt a többi eszközödön.',
-			'accountPreferences.noAccounts' => 'Nincs beállítható fiók',
-			'accountPreferences.noAccountsHint' => 'Jelentkezz be a Plexbe, vagy csatlakoztass egy Jellyfin- vagy Emby-szervert, és az azon a fiókon tárolt beállítások itt jelennek meg.',
-			'accountPreferences.unavailable' => 'Ez a fiók nem érhető el',
-			'accountPreferences.loadFailed' => 'Nem sikerült betölteni ezeket a beállításokat',
+			'connections.addConnectionSubtitleScoped' => ({required Object displayName}) => 'HozzÃ¡adÃ¡s a kÃ¶vetkezÅ‘hÃ¶z (${displayName}): Plex, Jellyfin, Emby vagy mÃ¡s profilkapcsolat',
+			'connections.sessionExpiredOne' => ({required Object name}) => 'A(z) ${name} munkamenete lejÃ¡rt',
+			'connections.sessionExpiredMany' => ({required Object count}) => '${count} szerver munkamenete lejÃ¡rt',
+			'connections.accessDeniedOne' => ({required Object name}) => 'A(z) ${name} megtagadta a hozzÃ¡fÃ©rÃ©st ettÅ‘l a fiÃ³ktÃ³l',
+			'connections.accessDeniedMany' => ({required Object count}) => '${count} szerver megtagadta a hozzÃ¡fÃ©rÃ©st ettÅ‘l a fiÃ³ktÃ³l',
+			'connections.signInAgain' => 'BejelentkezÃ©s Ãºjra',
+			'connections.editMediaBrowserTitle' => ({required Object product}) => 'A(z) ${product} kapcsolat szerkesztÃ©se',
+			'connections.editMediaBrowserIntro' => ({required Object serverName}) => 'Adjon hozzÃ¡ vagy tÃ¡volÃ­tson el URL-eket a(z) ${serverName} esetÃ©n. A Frenzy a legkisebb kÃ©sleltetÃ©sÅ±, elÃ©rhetÅ‘ URL-t fogja hasznÃ¡lni.',
+			'accountPreferences.sectionTitle' => 'FiÃ³kbeÃ¡llÃ­tÃ¡sok',
+			'accountPreferences.hubSubtitleSingle' => ({required Object account}) => 'Hang-, felirat- Ã©s kÃ¶nyvtÃ¡rbeÃ¡llÃ­tÃ¡sok mentve a(z) ${account} fiÃ³kra',
+			'accountPreferences.hubSubtitleMultiple' => ({required Object count}) => 'Hang-, felirat- Ã©s kÃ¶nyvtÃ¡rbeÃ¡llÃ­tÃ¡sok mentve ${count} fiÃ³kra',
+			'accountPreferences.pickAccount' => 'Minden fiÃ³k a sajÃ¡t beÃ¡llÃ­tÃ¡sait tÃ¡rolja. VÃ¡laszd ki a szerkesztendÅ‘t.',
+			'accountPreferences.storedOnAccount' => 'Ezek a beÃ¡llÃ­tÃ¡sok magÃ¡n a fiÃ³kon tÃ¡rolÃ³dnak, Ã­gy minden bejelentkezett alkalmazÃ¡s hasznÃ¡lja Å‘ket â€” beleÃ©rtve a Plezyt a tÃ¶bbi eszkÃ¶zÃ¶dÃ¶n.',
+			'accountPreferences.noAccounts' => 'Nincs beÃ¡llÃ­thatÃ³ fiÃ³k',
+			'accountPreferences.noAccountsHint' => 'Jelentkezz be a Plexbe, vagy csatlakoztass egy Jellyfin- vagy Emby-szervert, Ã©s az azon a fiÃ³kon tÃ¡rolt beÃ¡llÃ­tÃ¡sok itt jelennek meg.',
+			'accountPreferences.unavailable' => 'Ez a fiÃ³k nem Ã©rhetÅ‘ el',
+			'accountPreferences.loadFailed' => 'Nem sikerÃ¼lt betÃ¶lteni ezeket a beÃ¡llÃ­tÃ¡sokat',
 			'accountPreferences.noPreference' => 'Nincs preferencia',
-			'accountPreferences.notSet' => 'Nincs beállítva',
-			'accountPreferences.groups.audioAndSubtitles' => 'Hang és feliratok',
-			'accountPreferences.groups.libraryDisplay' => 'Könyvtár',
-			'accountPreferences.groups.personalMedia' => 'Személyes média',
-			'accountPreferences.preferredAudioLanguage' => 'Elsődleges hangnyelv',
-			'accountPreferences.autoSelectAudio' => 'Hangsáv kiválasztása nyelv alapján',
-			'accountPreferences.autoSelectAudioDescription' => 'Ki kapcsolásnál a fájl által alapértelmezettként megjelölt hangsáv marad.',
-			'accountPreferences.preferredSubtitleLanguage' => 'Elsődleges feliratnyelv',
-			'accountPreferences.subtitleMode' => 'Feliratok bekapcsolása',
-			'accountPreferences.subtitleModes.none' => 'Kézzel kiválasztva',
-			'accountPreferences.subtitleModes.noneDescription' => 'Soha ne kapcsolja be magától a feliratokat.',
-			'accountPreferences.subtitleModes.defaultMode' => 'A sáv jelzőinek követése',
-			'accountPreferences.subtitleModes.defaultModeDescription' => 'Az egyes feliratsávokon tárolt alapértelmezett és kényszerített jelzők használata.',
-			'accountPreferences.subtitleModes.always' => 'Mindig engedélyezve',
-			'accountPreferences.subtitleModes.alwaysDescription' => 'Feliratsáv bekapcsolása az elsődleges nyelven, ha van ilyen.',
-			'accountPreferences.subtitleModes.onlyForced' => 'Csak kényszerített feliratok',
-			'accountPreferences.subtitleModes.onlyForcedDescription' => 'Csak a kényszerítettként megjelölt sávok betöltése.',
-			'accountPreferences.subtitleModes.smart' => 'Idegen nyelvű hang esetén megjelenítve',
-			'accountPreferences.subtitleModes.smartDescription' => 'Feliratok bekapcsolása csak akkor, ha a hang más nyelven szól.',
+			'accountPreferences.notSet' => 'Nincs beÃ¡llÃ­tva',
+			'accountPreferences.groups.audioAndSubtitles' => 'Hang Ã©s feliratok',
+			'accountPreferences.groups.libraryDisplay' => 'KÃ¶nyvtÃ¡r',
+			'accountPreferences.groups.personalMedia' => 'SzemÃ©lyes mÃ©dia',
+			'accountPreferences.preferredAudioLanguage' => 'ElsÅ‘dleges hangnyelv',
+			'accountPreferences.autoSelectAudio' => 'HangsÃ¡v kivÃ¡lasztÃ¡sa nyelv alapjÃ¡n',
+			'accountPreferences.autoSelectAudioDescription' => 'Ki kapcsolÃ¡snÃ¡l a fÃ¡jl Ã¡ltal alapÃ©rtelmezettkÃ©nt megjelÃ¶lt hangsÃ¡v marad.',
+			'accountPreferences.preferredSubtitleLanguage' => 'ElsÅ‘dleges feliratnyelv',
+			'accountPreferences.subtitleMode' => 'Feliratok bekapcsolÃ¡sa',
+			'accountPreferences.subtitleModes.none' => 'KÃ©zzel kivÃ¡lasztva',
+			'accountPreferences.subtitleModes.noneDescription' => 'Soha ne kapcsolja be magÃ¡tÃ³l a feliratokat.',
+			'accountPreferences.subtitleModes.defaultMode' => 'A sÃ¡v jelzÅ‘inek kÃ¶vetÃ©se',
+			'accountPreferences.subtitleModes.defaultModeDescription' => 'Az egyes feliratsÃ¡vokon tÃ¡rolt alapÃ©rtelmezett Ã©s kÃ©nyszerÃ­tett jelzÅ‘k hasznÃ¡lata.',
+			'accountPreferences.subtitleModes.always' => 'Mindig engedÃ©lyezve',
+			'accountPreferences.subtitleModes.alwaysDescription' => 'FeliratsÃ¡v bekapcsolÃ¡sa az elsÅ‘dleges nyelven, ha van ilyen.',
+			'accountPreferences.subtitleModes.onlyForced' => 'Csak kÃ©nyszerÃ­tett feliratok',
+			'accountPreferences.subtitleModes.onlyForcedDescription' => 'Csak a kÃ©nyszerÃ­tettkÃ©nt megjelÃ¶lt sÃ¡vok betÃ¶ltÃ©se.',
+			'accountPreferences.subtitleModes.smart' => 'Idegen nyelvÅ± hang esetÃ©n megjelenÃ­tve',
+			'accountPreferences.subtitleModes.smartDescription' => 'Feliratok bekapcsolÃ¡sa csak akkor, ha a hang mÃ¡s nyelven szÃ³l.',
 			'accountPreferences.subtitleAccessibility' => 'SDH-feliratok',
-			'accountPreferences.subtitleAccessibilityOptions.preferNonSdh' => 'Nem SDH-feliratok előnyben részesítése',
-			'accountPreferences.subtitleAccessibilityOptions.preferSdh' => 'SDH-feliratok előnyben részesítése',
+			'accountPreferences.subtitleAccessibilityOptions.preferNonSdh' => 'Nem SDH-feliratok elÅ‘nyben rÃ©szesÃ­tÃ©se',
+			'accountPreferences.subtitleAccessibilityOptions.preferSdh' => 'SDH-feliratok elÅ‘nyben rÃ©szesÃ­tÃ©se',
 			'accountPreferences.subtitleAccessibilityOptions.onlySdh' => 'Csak SDH-feliratok',
 			'accountPreferences.subtitleAccessibilityOptions.onlyNonSdh' => 'Csak nem SDH-feliratok',
-			'accountPreferences.forcedSubtitles' => 'Kényszerített feliratok',
-			'accountPreferences.forcedSubtitleOptions.preferNonForced' => 'Nem kényszerített feliratok előnyben részesítése',
-			'accountPreferences.forcedSubtitleOptions.preferForced' => 'Kényszerített feliratok előnyben részesítése',
-			'accountPreferences.forcedSubtitleOptions.onlyForced' => 'Csak kényszerített feliratok',
-			'accountPreferences.forcedSubtitleOptions.onlyNonForced' => 'Csak nem kényszerített feliratok',
-			'accountPreferences.displayMissingEpisodes' => 'Hiányzó epizódok megjelenítése',
-			'accountPreferences.displayMissingEpisodesDescription' => 'Azoknak az epizódoknak a listázása, amelyeket a szerver ismer, de nincs hozzájuk fájl.',
-			'accountPreferences.hidePlayedInLatest' => 'Megnézett elemek elrejtése a Legújabbak között',
-			'accountPreferences.hidePlayedInLatestDescription' => 'A már megnézett elemek kimaradnak a szerver Legújabbak soraiból.',
-			'accountPreferences.displayCollectionsView' => 'Gyűjtemények nézet megjelenítése',
-			'accountPreferences.displayCollectionsViewDescription' => 'A szerver Gyűjtemények nézetének megjelenítése a könyvtárak mellett.',
-			'accountPreferences.rewatchingInNextUp' => 'Újranézett sorozatok megtartása a Következikben',
-			'accountPreferences.rewatchingInNextUpDescription' => 'Ha befejezel egy sorozatot, és újra elkezded, a Következik az újranézést követi, ahelyett hogy eldobná a sorozatot.',
-			'accountPreferences.watchedIndicator' => 'Megtekintett jelzések',
+			'accountPreferences.forcedSubtitles' => 'KÃ©nyszerÃ­tett feliratok',
+			'accountPreferences.forcedSubtitleOptions.preferNonForced' => 'Nem kÃ©nyszerÃ­tett feliratok elÅ‘nyben rÃ©szesÃ­tÃ©se',
+			'accountPreferences.forcedSubtitleOptions.preferForced' => 'KÃ©nyszerÃ­tett feliratok elÅ‘nyben rÃ©szesÃ­tÃ©se',
+			'accountPreferences.forcedSubtitleOptions.onlyForced' => 'Csak kÃ©nyszerÃ­tett feliratok',
+			'accountPreferences.forcedSubtitleOptions.onlyNonForced' => 'Csak nem kÃ©nyszerÃ­tett feliratok',
+			'accountPreferences.displayMissingEpisodes' => 'HiÃ¡nyzÃ³ epizÃ³dok megjelenÃ­tÃ©se',
+			'accountPreferences.displayMissingEpisodesDescription' => 'Azoknak az epizÃ³doknak a listÃ¡zÃ¡sa, amelyeket a szerver ismer, de nincs hozzÃ¡juk fÃ¡jl.',
+			'accountPreferences.hidePlayedInLatest' => 'MegnÃ©zett elemek elrejtÃ©se a LegÃºjabbak kÃ¶zÃ¶tt',
+			'accountPreferences.hidePlayedInLatestDescription' => 'A mÃ¡r megnÃ©zett elemek kimaradnak a szerver LegÃºjabbak soraibÃ³l.',
+			'accountPreferences.displayCollectionsView' => 'GyÅ±jtemÃ©nyek nÃ©zet megjelenÃ­tÃ©se',
+			'accountPreferences.displayCollectionsViewDescription' => 'A szerver GyÅ±jtemÃ©nyek nÃ©zetÃ©nek megjelenÃ­tÃ©se a kÃ¶nyvtÃ¡rak mellett.',
+			'accountPreferences.rewatchingInNextUp' => 'ÃšjranÃ©zett sorozatok megtartÃ¡sa a KÃ¶vetkezikben',
+			'accountPreferences.rewatchingInNextUpDescription' => 'Ha befejezel egy sorozatot, Ã©s Ãºjra elkezded, a KÃ¶vetkezik az ÃºjranÃ©zÃ©st kÃ¶veti, ahelyett hogy eldobnÃ¡ a sorozatot.',
+			'accountPreferences.watchedIndicator' => 'Megtekintett jelzÃ©sek',
 			'accountPreferences.watchedIndicatorOptions.none' => 'Soha',
-			'accountPreferences.watchedIndicatorOptions.moviesAndShows' => 'Filmek és TV-sorozatok',
+			'accountPreferences.watchedIndicatorOptions.moviesAndShows' => 'Filmek Ã©s TV-sorozatok',
 			'accountPreferences.watchedIndicatorOptions.movies' => 'Csak filmek',
 			'accountPreferences.watchedIndicatorOptions.shows' => 'Csak TV-sorozatok',
-			'accountPreferences.mediaReviewsVisibility' => 'Értékelések és kritikák',
-			'accountPreferences.mediaReviewsOptions.usersAndCritics' => 'Felhasználók és kritikusok',
-			'accountPreferences.mediaReviewsOptions.usersOnly' => 'Csak felhasználók',
+			'accountPreferences.mediaReviewsVisibility' => 'Ã‰rtÃ©kelÃ©sek Ã©s kritikÃ¡k',
+			'accountPreferences.mediaReviewsOptions.usersAndCritics' => 'FelhasznÃ¡lÃ³k Ã©s kritikusok',
+			'accountPreferences.mediaReviewsOptions.usersOnly' => 'Csak felhasznÃ¡lÃ³k',
 			'accountPreferences.mediaReviewsOptions.criticsOnly' => 'Csak kritikusok',
 			'accountPreferences.mediaReviewsOptions.nobody' => 'Rejtett',
-			'discover.title' => 'Felfedezés',
-			'discover.noContentAvailable' => 'Nincs elérhető tartalom',
-			'discover.addMediaToLibraries' => 'Adj hozzá médiát a könyvtáraidhoz',
-			'discover.continueWatching' => 'Folytatás',
-			'discover.continueWatchingIn' => ({required Object library}) => 'Folytatás itt: ${library}',
-			'discover.nextUp' => 'Következik',
-			'discover.nextUpIn' => ({required Object library}) => 'Következik itt: ${library}',
-			'discover.recentlyAdded' => 'Legutóbb hozzáadva',
-			'discover.recentlyAddedIn' => ({required Object library}) => 'Legutóbb hozzáadva itt: ${library}',
-			'discover.latestAlbumsIn' => ({required Object library}) => 'Legújabb albumok itt: ${library}',
-			'discover.recentlyPlayedIn' => ({required Object library}) => 'Legutóbb lejátszva itt: ${library}',
-			'discover.mostPlayedIn' => ({required Object library}) => 'Legtöbbször lejátszva itt: ${library}',
-			'discover.playEpisode' => ({required Object season, required Object episode}) => '${season}. évad, ${episode}. epizód',
-			'discover.overview' => 'Áttekintés',
-			'discover.cast' => 'Szereplők',
-			'discover.extras' => 'Előzetesek és extrák',
-			'discover.studio' => 'Stúdió',
-			'discover.rating' => 'Értékelés',
-			'discover.director' => 'Rendező',
-			'discover.directors' => 'Rendezők',
+			'discover.title' => 'FelfedezÃ©s',
+			'discover.noContentAvailable' => 'Nincs elÃ©rhetÅ‘ tartalom',
+			'discover.addMediaToLibraries' => 'Adj hozzÃ¡ mÃ©diÃ¡t a kÃ¶nyvtÃ¡raidhoz',
+			'discover.continueWatching' => 'FolytatÃ¡s',
+			'discover.continueWatchingIn' => ({required Object library}) => 'FolytatÃ¡s itt: ${library}',
+			'discover.nextUp' => 'KÃ¶vetkezik',
+			'discover.nextUpIn' => ({required Object library}) => 'KÃ¶vetkezik itt: ${library}',
+			'discover.recentlyAdded' => 'LegutÃ³bb hozzÃ¡adva',
+			'discover.recentlyAddedIn' => ({required Object library}) => 'LegutÃ³bb hozzÃ¡adva itt: ${library}',
+			'discover.latestAlbumsIn' => ({required Object library}) => 'LegÃºjabb albumok itt: ${library}',
+			'discover.recentlyPlayedIn' => ({required Object library}) => 'LegutÃ³bb lejÃ¡tszva itt: ${library}',
+			'discover.mostPlayedIn' => ({required Object library}) => 'LegtÃ¶bbszÃ¶r lejÃ¡tszva itt: ${library}',
+			'discover.playEpisode' => ({required Object season, required Object episode}) => '${season}. Ã©vad, ${episode}. epizÃ³d',
+			'discover.overview' => 'ÃttekintÃ©s',
+			'discover.cast' => 'SzereplÅ‘k',
+			'discover.extras' => 'ElÅ‘zetesek Ã©s extrÃ¡k',
+			'discover.studio' => 'StÃºdiÃ³',
+			'discover.rating' => 'Ã‰rtÃ©kelÃ©s',
+			'discover.director' => 'RendezÅ‘',
+			'discover.directors' => 'RendezÅ‘k',
 			'discover.movie' => 'Film',
 			'discover.tvShow' => 'TV-sorozat',
-			'discover.minutesLeft' => ({required Object minutes}) => '${minutes} perc van hátra',
-			'discover.moreLikeThis' => 'Hasonló tartalmak',
-			'discover.titleCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: '${n} cím', other: '${n} cím', ), 
-			'discover.person.born' => 'Született',
+			'discover.minutesLeft' => ({required Object minutes}) => '${minutes} perc van hÃ¡tra',
+			'discover.moreLikeThis' => 'HasonlÃ³ tartalmak',
+			'discover.titleCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: '${n} cÃ­m', other: '${n} cÃ­m', ), 
+			'discover.person.born' => 'SzÃ¼letett',
 			'discover.person.died' => 'Elhunyt',
-			'discover.person.birthplace' => 'Születési hely',
-			'discover.person.dateWithAge' => ({required Object date, required Object age}) => '${date} (${age} éves)',
-			'discover.person.dateWithAgeAtDeath' => ({required Object date, required Object age}) => '${date} (${age} évesen)',
-			'errors.searchFailed' => ({required Object error}) => 'Keresés sikertelen: ${error}',
-			'errors.searchUnavailable' => 'A keresés egyetlen médiaszervert sem tudott elérni.',
-			'errors.connectionTimeout' => ({required Object context}) => 'Hálózati időtúllépés a következő betöltésekor: ${context}',
-			'errors.connectionFailed' => 'Nem sikerült csatlakozni a médiaszerverhez',
-			'errors.unableToLoad' => ({required Object context}) => 'Nem sikerült betölteni a következőt: ${context}. Próbáld újra.',
-			'errors.noClientAvailable' => 'Nincs elérhető kliens',
+			'discover.person.birthplace' => 'SzÃ¼letÃ©si hely',
+			'discover.person.dateWithAge' => ({required Object date, required Object age}) => '${date} (${age} Ã©ves)',
+			'discover.person.dateWithAgeAtDeath' => ({required Object date, required Object age}) => '${date} (${age} Ã©vesen)',
+			'errors.searchFailed' => ({required Object error}) => 'KeresÃ©s sikertelen: ${error}',
+			'errors.searchUnavailable' => 'A keresÃ©s egyetlen mÃ©diaszervert sem tudott elÃ©rni.',
+			'errors.connectionTimeout' => ({required Object context}) => 'HÃ¡lÃ³zati idÅ‘tÃºllÃ©pÃ©s a kÃ¶vetkezÅ‘ betÃ¶ltÃ©sekor: ${context}',
+			'errors.connectionFailed' => 'Nem sikerÃ¼lt csatlakozni a mÃ©diaszerverhez',
+			'errors.unableToLoad' => ({required Object context}) => 'Nem sikerÃ¼lt betÃ¶lteni a kÃ¶vetkezÅ‘t: ${context}. PrÃ³bÃ¡ld Ãºjra.',
+			'errors.noClientAvailable' => 'Nincs elÃ©rhetÅ‘ kliens',
 			'errors.pleaseEnterToken' => 'Adj meg egy tokent',
-			'errors.invalidToken' => 'Érvénytelen token',
-			'errors.failedToVerifyToken' => ({required Object error}) => 'Nem sikerült a token ellenőrzése: ${error}',
-			'errors.failedToSwitchProfile' => ({required Object displayName}) => 'Nem sikerült átváltani a következő profilra: ${displayName}',
-			'errors.failedToDeleteProfile' => ({required Object displayName}) => 'Nem sikerült törölni a következőt: ${displayName}',
-			'errors.failedToRate' => 'Nem sikerült frissíteni az értékelést',
-			'errors.reasonTimedOut' => 'időtúllépés történt a kapcsolatban',
-			'errors.reasonUnreachable' => 'a médiaszerver nem érhető el',
-			'errors.reasonRefused' => 'a médiaszerver elutasította a kérést',
-			'errors.reasonNotFound' => 'az elem már nem található a médiaszerveren',
-			'errors.reasonServerError' => 'a médiaszerver hibát jelzett',
-			'errors.reasonCancelled' => 'a kérés meg lett szakítva',
-			'errors.reasonUnexpected' => 'váratlan hiba történt',
-			'libraries.title' => 'Könyvtárak',
-			'libraries.fallbackTitle' => 'Könyvtár',
-			'libraries.scanLibraryFiles' => 'Könyvtárfájlok beolvasása',
-			'libraries.scanLibrary' => 'Könyvtár beolvasása',
-			'libraries.analyze' => 'Elemzés',
-			'libraries.analyzeLibrary' => 'Könyvtár elemzése',
-			'libraries.refreshMetadata' => 'Metaadatok frissítése',
-			'libraries.emptyTrash' => 'Lomtár ürítése',
-			'libraries.emptyingTrash' => ({required Object title}) => 'Lomtár ürítése a következőhöz: "${title}"...',
-			'libraries.trashEmptied' => ({required Object title}) => 'Lomtár kiürítve a következőhöz: "${title}"',
-			'libraries.failedToEmptyTrash' => ({required Object error}) => 'Nem sikerült a lomtár ürítése: ${error}',
-			'libraries.analyzing' => ({required Object title}) => '"${title}" elemzése...',
-			'libraries.analysisStarted' => ({required Object title}) => 'Elemzés elindítva a következőhöz: "${title}"',
-			'libraries.failedToAnalyze' => ({required Object error}) => 'Nem sikerült a könyvtár elemzése: ${error}',
-			'libraries.noLibrariesFound' => 'Nem találhatók könyvtárak',
-			'libraries.allLibrariesHidden' => 'Minden könyvtár el van rejtve',
-			'libraries.hiddenLibrariesCount' => ({required Object count}) => 'Rejtett könyvtárak (${count})',
-			'libraries.thisLibraryIsEmpty' => 'Ez a könyvtár üres',
-			'libraries.noItemsMatchFilters' => 'Nincs az aktív szűrőknek megfelelő elem',
-			'libraries.resetFilters' => 'Szűrők visszaállítása',
-			'libraries.all' => 'Összes',
-			'libraries.clearAll' => 'Összes törlése',
-			'libraries.scanLibraryConfirm' => ({required Object title}) => 'Biztosan be szeretnéd olvasni a következőt: "${title}"?',
-			'libraries.analyzeLibraryConfirm' => ({required Object title}) => 'Biztosan elemezni szeretnéd a következőt: "${title}"?',
-			'libraries.refreshMetadataConfirm' => ({required Object title}) => 'Biztosan frissíteni szeretnéd a metaadatokat a következőhöz: "${title}"?',
-			'libraries.emptyTrashConfirm' => ({required Object title}) => 'Biztosan ki szeretnéd üríteni a lomtárat a következőnél: "${title}"?',
-			'libraries.manageLibraries' => 'Könyvtárak kezelése',
-			'libraries.sort' => 'Rendezés',
-			'libraries.sortBy' => 'Rendezés ez alapján',
-			'libraries.filters' => 'Szűrők',
-			'libraries.confirmActionMessage' => 'Biztosan végre szeretnéd hajtani ezt a műveletet?',
-			'libraries.showLibrary' => 'Könyvtár megjelenítése',
-			'libraries.hideLibrary' => 'Könyvtár elrejtése',
-			'libraries.libraryOptions' => 'Könyvtár beállításai',
-			'libraries.content' => 'könyvtár tartalma',
-			'libraries.selectLibrary' => 'Könyvtár kiválasztása',
-			'libraries.filtersWithCount' => ({required Object count}) => 'Szűrők (${count})',
-			'libraries.noRecommendations' => 'Nincsenek elérhető ajánlások',
-			'libraries.noCollections' => 'Nincsenek gyűjtemények ebben a könyvtárban',
-			'libraries.noFoldersFound' => 'Nem találhatók mappák',
-			'libraries.folders' => 'mappák',
-			'libraries.tabs.recommended' => 'Ajánlott',
-			'libraries.tabs.browse' => 'Böngészés',
-			'libraries.tabs.collections' => 'Gyűjtemények',
-			'libraries.tabs.playlists' => 'Lejátszási listák',
-			'libraries.groupings.title' => 'Csoportosítás',
-			'libraries.groupings.all' => 'Összes',
+			'errors.invalidToken' => 'Ã‰rvÃ©nytelen token',
+			'errors.failedToVerifyToken' => ({required Object error}) => 'Nem sikerÃ¼lt a token ellenÅ‘rzÃ©se: ${error}',
+			'errors.failedToSwitchProfile' => ({required Object displayName}) => 'Nem sikerÃ¼lt Ã¡tvÃ¡ltani a kÃ¶vetkezÅ‘ profilra: ${displayName}',
+			'errors.failedToDeleteProfile' => ({required Object displayName}) => 'Nem sikerÃ¼lt tÃ¶rÃ¶lni a kÃ¶vetkezÅ‘t: ${displayName}',
+			'errors.failedToRate' => 'Nem sikerÃ¼lt frissÃ­teni az Ã©rtÃ©kelÃ©st',
+			'errors.reasonTimedOut' => 'idÅ‘tÃºllÃ©pÃ©s tÃ¶rtÃ©nt a kapcsolatban',
+			'errors.reasonUnreachable' => 'a mÃ©diaszerver nem Ã©rhetÅ‘ el',
+			'errors.reasonRefused' => 'a mÃ©diaszerver elutasÃ­totta a kÃ©rÃ©st',
+			'errors.reasonNotFound' => 'az elem mÃ¡r nem talÃ¡lhatÃ³ a mÃ©diaszerveren',
+			'errors.reasonServerError' => 'a mÃ©diaszerver hibÃ¡t jelzett',
+			'errors.reasonCancelled' => 'a kÃ©rÃ©s meg lett szakÃ­tva',
+			'errors.reasonUnexpected' => 'vÃ¡ratlan hiba tÃ¶rtÃ©nt',
+			'libraries.title' => 'KÃ¶nyvtÃ¡rak',
+			'libraries.fallbackTitle' => 'KÃ¶nyvtÃ¡r',
+			'libraries.scanLibraryFiles' => 'KÃ¶nyvtÃ¡rfÃ¡jlok beolvasÃ¡sa',
+			'libraries.scanLibrary' => 'KÃ¶nyvtÃ¡r beolvasÃ¡sa',
+			'libraries.analyze' => 'ElemzÃ©s',
+			'libraries.analyzeLibrary' => 'KÃ¶nyvtÃ¡r elemzÃ©se',
+			'libraries.refreshMetadata' => 'Metaadatok frissÃ­tÃ©se',
+			'libraries.emptyTrash' => 'LomtÃ¡r Ã¼rÃ­tÃ©se',
+			'libraries.emptyingTrash' => ({required Object title}) => 'LomtÃ¡r Ã¼rÃ­tÃ©se a kÃ¶vetkezÅ‘hÃ¶z: "${title}"...',
+			'libraries.trashEmptied' => ({required Object title}) => 'LomtÃ¡r kiÃ¼rÃ­tve a kÃ¶vetkezÅ‘hÃ¶z: "${title}"',
+			'libraries.failedToEmptyTrash' => ({required Object error}) => 'Nem sikerÃ¼lt a lomtÃ¡r Ã¼rÃ­tÃ©se: ${error}',
+			'libraries.analyzing' => ({required Object title}) => '"${title}" elemzÃ©se...',
+			'libraries.analysisStarted' => ({required Object title}) => 'ElemzÃ©s elindÃ­tva a kÃ¶vetkezÅ‘hÃ¶z: "${title}"',
+			'libraries.failedToAnalyze' => ({required Object error}) => 'Nem sikerÃ¼lt a kÃ¶nyvtÃ¡r elemzÃ©se: ${error}',
+			'libraries.noLibrariesFound' => 'Nem talÃ¡lhatÃ³k kÃ¶nyvtÃ¡rak',
+			'libraries.allLibrariesHidden' => 'Minden kÃ¶nyvtÃ¡r el van rejtve',
+			'libraries.hiddenLibrariesCount' => ({required Object count}) => 'Rejtett kÃ¶nyvtÃ¡rak (${count})',
+			'libraries.thisLibraryIsEmpty' => 'Ez a kÃ¶nyvtÃ¡r Ã¼res',
+			'libraries.noItemsMatchFilters' => 'Nincs az aktÃ­v szÅ±rÅ‘knek megfelelÅ‘ elem',
+			'libraries.resetFilters' => 'SzÅ±rÅ‘k visszaÃ¡llÃ­tÃ¡sa',
+			'libraries.all' => 'Ã–sszes',
+			'libraries.clearAll' => 'Ã–sszes tÃ¶rlÃ©se',
+			'libraries.scanLibraryConfirm' => ({required Object title}) => 'Biztosan be szeretnÃ©d olvasni a kÃ¶vetkezÅ‘t: "${title}"?',
+			'libraries.analyzeLibraryConfirm' => ({required Object title}) => 'Biztosan elemezni szeretnÃ©d a kÃ¶vetkezÅ‘t: "${title}"?',
+			'libraries.refreshMetadataConfirm' => ({required Object title}) => 'Biztosan frissÃ­teni szeretnÃ©d a metaadatokat a kÃ¶vetkezÅ‘hÃ¶z: "${title}"?',
+			'libraries.emptyTrashConfirm' => ({required Object title}) => 'Biztosan ki szeretnÃ©d Ã¼rÃ­teni a lomtÃ¡rat a kÃ¶vetkezÅ‘nÃ©l: "${title}"?',
+			'libraries.manageLibraries' => 'KÃ¶nyvtÃ¡rak kezelÃ©se',
+			'libraries.sort' => 'RendezÃ©s',
+			'libraries.sortBy' => 'RendezÃ©s ez alapjÃ¡n',
+			'libraries.filters' => 'SzÅ±rÅ‘k',
+			'libraries.confirmActionMessage' => 'Biztosan vÃ©gre szeretnÃ©d hajtani ezt a mÅ±veletet?',
+			'libraries.showLibrary' => 'KÃ¶nyvtÃ¡r megjelenÃ­tÃ©se',
+			'libraries.hideLibrary' => 'KÃ¶nyvtÃ¡r elrejtÃ©se',
+			'libraries.libraryOptions' => 'KÃ¶nyvtÃ¡r beÃ¡llÃ­tÃ¡sai',
+			'libraries.content' => 'kÃ¶nyvtÃ¡r tartalma',
+			'libraries.selectLibrary' => 'KÃ¶nyvtÃ¡r kivÃ¡lasztÃ¡sa',
+			'libraries.filtersWithCount' => ({required Object count}) => 'SzÅ±rÅ‘k (${count})',
+			'libraries.noRecommendations' => 'Nincsenek elÃ©rhetÅ‘ ajÃ¡nlÃ¡sok',
+			'libraries.noCollections' => 'Nincsenek gyÅ±jtemÃ©nyek ebben a kÃ¶nyvtÃ¡rban',
+			'libraries.noFoldersFound' => 'Nem talÃ¡lhatÃ³k mappÃ¡k',
+			'libraries.folders' => 'mappÃ¡k',
+			'libraries.tabs.recommended' => 'AjÃ¡nlott',
+			'libraries.tabs.browse' => 'BÃ¶ngÃ©szÃ©s',
+			'libraries.tabs.collections' => 'GyÅ±jtemÃ©nyek',
+			'libraries.tabs.playlists' => 'LejÃ¡tszÃ¡si listÃ¡k',
+			'libraries.groupings.title' => 'CsoportosÃ­tÃ¡s',
+			'libraries.groupings.all' => 'Ã–sszes',
 			'libraries.groupings.movies' => 'Filmek',
 			'libraries.groupings.shows' => 'TV-sorozatok',
-			'libraries.groupings.seasons' => 'Évadok',
-			'libraries.groupings.episodes' => 'Epizódok',
-			'libraries.groupings.artists' => 'Előadók',
+			'libraries.groupings.seasons' => 'Ã‰vadok',
+			'libraries.groupings.episodes' => 'EpizÃ³dok',
+			'libraries.groupings.artists' => 'ElÅ‘adÃ³k',
 			'libraries.groupings.albums' => 'Albumok',
-			'libraries.groupings.tracks' => 'Zeneszámok',
-			'libraries.groupings.folders' => 'Mappák',
-			'libraries.filterCategories.genre' => 'Műfaj',
-			'libraries.filterCategories.year' => 'Év',
-			'libraries.filterCategories.contentRating' => 'Korhatár-besorolás',
-			'libraries.filterCategories.tag' => 'Címke',
-			'libraries.filterCategories.unwatched' => 'Nem látott',
-			'libraries.filterCategories.unplayed' => 'Nem lejátszott',
+			'libraries.groupings.tracks' => 'ZeneszÃ¡mok',
+			'libraries.groupings.folders' => 'MappÃ¡k',
+			'libraries.filterCategories.genre' => 'MÅ±faj',
+			'libraries.filterCategories.year' => 'Ã‰v',
+			'libraries.filterCategories.contentRating' => 'KorhatÃ¡r-besorolÃ¡s',
+			'libraries.filterCategories.tag' => 'CÃ­mke',
+			'libraries.filterCategories.unwatched' => 'Nem lÃ¡tott',
+			'libraries.filterCategories.unplayed' => 'Nem lejÃ¡tszott',
 			'libraries.filterCategories.favorites' => 'Kedvencek',
-			'libraries.filterCategories.filePath' => 'Fájl elérési útja',
-			'libraries.sortLabels.title' => 'Cím',
-			'libraries.sortLabels.dateAdded' => 'Hozzáadás dátuma',
-			'libraries.sortLabels.releaseDate' => 'Bemutató dátuma',
-			'libraries.sortLabels.rating' => 'Értékelés',
-			'libraries.sortLabels.communityRating' => 'Közösségi értékelés',
-			'libraries.sortLabels.criticRating' => 'Kritikusi értékelés',
-			'libraries.sortLabels.userRating' => 'Saját értékelés',
-			'libraries.sortLabels.datePlayed' => 'Lejátszás dátuma',
-			'libraries.sortLabels.playCount' => 'Lejátszások száma',
-			'libraries.sortLabels.productionYear' => 'Gyártási év',
-			'libraries.sortLabels.runtime' => 'Játékidő',
-			'libraries.sortLabels.officialRating' => 'Hivatalos besorolás',
-			'libraries.sortLabels.premiereDate' => 'Premier dátuma',
-			'libraries.sortLabels.startDate' => 'Kezdés dátuma',
-			'libraries.sortLabels.airTime' => 'Adásidő',
-			'libraries.sortLabels.studio' => 'Stúdió',
-			'libraries.sortLabels.random' => 'Véletlenszerű',
-			'libraries.sortLabels.dateShared' => 'Megosztás dátuma',
-			'libraries.sortLabels.latestEpisodeAirDate' => 'A legutóbbi epizód sugárzási dátuma',
-			'libraries.sortLabels.lastEpisodeDateAdded' => 'Utolsó epizód hozzáadásának dátuma',
-			'libraries.sortLabels.dateDownloaded' => 'Letöltés dátuma',
-			'libraries.sortLabels.size' => 'Méret',
-			'libraries.sortLabels.library' => 'Könyvtár',
-			'libraries.advancedFilters.include' => 'Belefoglalás',
-			'libraries.advancedFilters.exclude' => 'Kizárás',
+			'libraries.filterCategories.filePath' => 'FÃ¡jl elÃ©rÃ©si Ãºtja',
+			'libraries.sortLabels.title' => 'CÃ­m',
+			'libraries.sortLabels.dateAdded' => 'HozzÃ¡adÃ¡s dÃ¡tuma',
+			'libraries.sortLabels.releaseDate' => 'BemutatÃ³ dÃ¡tuma',
+			'libraries.sortLabels.rating' => 'Ã‰rtÃ©kelÃ©s',
+			'libraries.sortLabels.communityRating' => 'KÃ¶zÃ¶ssÃ©gi Ã©rtÃ©kelÃ©s',
+			'libraries.sortLabels.criticRating' => 'Kritikusi Ã©rtÃ©kelÃ©s',
+			'libraries.sortLabels.userRating' => 'SajÃ¡t Ã©rtÃ©kelÃ©s',
+			'libraries.sortLabels.datePlayed' => 'LejÃ¡tszÃ¡s dÃ¡tuma',
+			'libraries.sortLabels.playCount' => 'LejÃ¡tszÃ¡sok szÃ¡ma',
+			'libraries.sortLabels.productionYear' => 'GyÃ¡rtÃ¡si Ã©v',
+			'libraries.sortLabels.runtime' => 'JÃ¡tÃ©kidÅ‘',
+			'libraries.sortLabels.officialRating' => 'Hivatalos besorolÃ¡s',
+			'libraries.sortLabels.premiereDate' => 'Premier dÃ¡tuma',
+			'libraries.sortLabels.startDate' => 'KezdÃ©s dÃ¡tuma',
+			'libraries.sortLabels.airTime' => 'AdÃ¡sidÅ‘',
+			'libraries.sortLabels.studio' => 'StÃºdiÃ³',
+			'libraries.sortLabels.random' => 'VÃ©letlenszerÅ±',
+			'libraries.sortLabels.dateShared' => 'MegosztÃ¡s dÃ¡tuma',
+			'libraries.sortLabels.latestEpisodeAirDate' => 'A legutÃ³bbi epizÃ³d sugÃ¡rzÃ¡si dÃ¡tuma',
+			'libraries.sortLabels.lastEpisodeDateAdded' => 'UtolsÃ³ epizÃ³d hozzÃ¡adÃ¡sÃ¡nak dÃ¡tuma',
+			'libraries.sortLabels.dateDownloaded' => 'LetÃ¶ltÃ©s dÃ¡tuma',
+			'libraries.sortLabels.size' => 'MÃ©ret',
+			'libraries.sortLabels.library' => 'KÃ¶nyvtÃ¡r',
+			'libraries.advancedFilters.include' => 'BelefoglalÃ¡s',
+			'libraries.advancedFilters.exclude' => 'KizÃ¡rÃ¡s',
 			'libraries.advancedFilters.any' => 'Mindegy',
 			'libraries.advancedFilters.yes' => 'Igen',
 			'libraries.advancedFilters.no' => 'Nem',
-			'libraries.advancedFilters.not' => ({required Object value}) => 'Kivéve: ${value}',
-			'libraries.advancedFilters.valueCount' => ({required Object count}) => '${count} kiválasztva',
-			'libraries.advancedFilters.valueCountExcluded' => ({required Object count}) => '${count} kizárva',
-			'libraries.advancedFilters.searchValues' => 'Értékek keresése',
-			'libraries.advancedFilters.noValues' => 'Nincsenek értékek',
+			'libraries.advancedFilters.not' => ({required Object value}) => 'KivÃ©ve: ${value}',
+			'libraries.advancedFilters.valueCount' => ({required Object count}) => '${count} kivÃ¡lasztva',
+			'libraries.advancedFilters.valueCountExcluded' => ({required Object count}) => '${count} kizÃ¡rva',
+			'libraries.advancedFilters.searchValues' => 'Ã‰rtÃ©kek keresÃ©se',
+			'libraries.advancedFilters.noValues' => 'Nincsenek Ã©rtÃ©kek',
 			'libraries.advancedFilters.matchContains' => 'Tartalmazza',
 			'libraries.advancedFilters.matchNotContains' => 'Nem tartalmazza',
 			'libraries.advancedFilters.matchIs' => 'Egyezik',
 			'libraries.advancedFilters.matchIsNot' => 'Nem egyezik',
-			'libraries.advancedFilters.matchBeginsWith' => 'Ezzel kezdődik',
-			'libraries.advancedFilters.matchEndsWith' => 'Erre végződik',
-			'libraries.advancedFilters.textHint' => 'Írd be a keresett szöveget',
-			'libraries.advancedFilters.from' => 'Ettől',
+			'libraries.advancedFilters.matchBeginsWith' => 'Ezzel kezdÅ‘dik',
+			'libraries.advancedFilters.matchEndsWith' => 'Erre vÃ©gzÅ‘dik',
+			'libraries.advancedFilters.textHint' => 'Ãrd be a keresett szÃ¶veget',
+			'libraries.advancedFilters.from' => 'EttÅ‘l',
 			'libraries.advancedFilters.to' => 'Eddig',
-			'libraries.advancedFilters.range' => ({required Object from, required Object to}) => '${from} – ${to}',
-			'libraries.advancedFilters.atLeast' => ({required Object value}) => 'Legalább ${value}',
+			'libraries.advancedFilters.range' => ({required Object from, required Object to}) => '${from} â€“ ${to}',
+			'libraries.advancedFilters.atLeast' => ({required Object value}) => 'LegalÃ¡bb ${value}',
 			'libraries.advancedFilters.atMost' => ({required Object value}) => 'Legfeljebb ${value}',
-			'libraries.advancedFilters.dateLastDays' => ({required Object count}) => 'Az elmúlt ${count} nap',
-			'libraries.advancedFilters.dateLastYear' => 'Az elmúlt év',
-			'libraries.advancedFilters.dateOlderThanDays' => ({required Object count}) => '${count} napnál régebbi',
-			'libraries.advancedFilters.dateOlderThanYear' => 'Egy évnél régebbi',
-			'about.title' => 'Névjegy',
-			'about.openSourceLicenses' => 'Nyílt forráskódú licencek',
-			'about.versionLabel' => ({required Object version}) => 'Verzió: ${version}',
-			'about.appDescription' => 'Gyönyörű Flutter-kliens a Plexhez, a Jellyfinhez és az Embyhez',
-			'about.viewLicensesDescription' => 'Külső fejlesztésű programkönyvtárak licenceinek megtekintése',
-			'serverSelection.noServersFoundForAccount' => ({required Object username, required Object email}) => 'Nem találhatók szerverek ehhez a fiókhoz: ${username} (${email})',
-			'serverSelection.failedToLoadServers' => ({required Object error}) => 'Nem sikerült a szerverek betöltése: ${error}',
-			'serverSelection.noValidServers' => 'Nem található használható szerver ehhez a fiókhoz',
-			'hubDetail.title' => 'Cím',
-			'hubDetail.releaseYear' => 'Kiadási év',
-			'hubDetail.dateAdded' => 'Hozzáadás dátuma',
-			'hubDetail.rating' => 'Értékelés',
-			'hubDetail.noItemsFound' => 'Nem találhatók elemek',
-			'logs.clearLogs' => 'Naplók törlése',
-			'logs.copyLogs' => 'Naplók másolása',
-			'logs.uploadLogs' => 'Naplók feltöltése',
-			'startup.failedTitle' => 'A Plezy nem tudott elindulni',
-			'startup.failedBody' => 'Valami hiba történt az indítás során. Az alábbi részletek mutatják, mi hibázott.',
-			'startup.failedBodyRepairable' => 'A Plezy mentett beállításfájlja sérült, és újra kell építeni, mielőtt a Plezy elindulhatna. Az újrapróbálkozás nem segít – válassza a Tárhely javítása lehetőséget.',
-			'startup.phaseLabel' => 'Lépés',
-			'startup.showDetails' => 'Részletek megjelenítése',
-			'startup.hideDetails' => 'Részletek elrejtése',
-			'startup.copyDetails' => 'Részletek másolása',
-			'startup.detailsCopied' => 'A részletek a vágólapra kerültek',
-			'startup.uploadDetails' => 'Részletek feltöltése',
-			'startup.repairStorage' => 'Tárhely javítása',
-			'startup.repairTitle' => 'Javítsuk a tárolt adatokat?',
-			'startup.repairBodyCommon' => 'A Plezy beállításfájlja sérült, és nem olvasható. A javítás minden beállítást visszaállít az alapértelmezettre.',
-			'startup.repairBodyOneCredential' => 'Egy mentett bejelentkezés sérült, és nem olvasható. A javítás csak azt távolítja el; a többi beállítása érintetlen marad.',
-			'startup.repairBodySignInsKept' => 'A szervereinek és profiljainak bejelentkezve kell maradniuk.',
-			'startup.repairBodySignInsLost' => 'A mentett bejelentkezéseket védő kulcs nem nyerhető vissza ebből a fájlból, ezért minden szerverre és profilba újra be kell jelentkeznie. A médiaszerveren semmi nem érintett.',
-			'startup.repairBodySessionsUncertain' => 'A nyomkövetők (MAL, AniList, Simkl, Trakt) és a Seerr külön vannak tárolva, és megmaradhatnak vagy nem. A Plezy pontosan megmondja, mit őrzött meg.',
-			'startup.repairConfirm' => 'Javítás',
-			'startup.repairSucceeded' => 'A tárhely javítva',
-			'startup.repairNeedsRestart' => 'A tárhely javítva – újraindítás szükséges',
-			'startup.restartRequiredBody' => 'Az adatait kijavítottuk, de a Plezy-nek frissen kell elindulnia, mielőtt használhatná. Zárja be a Plezy-t, és nyissa meg újra.',
-			'startup.quitPlezy' => 'Kilépés a Plezy-ből',
-			'startup.repairFailed' => 'A javítás nem sikerült',
-			'startup.repairKeptSignIns' => 'A szerverei és profiljai továbbra is be vannak jelentkezve.',
-			'startup.repairLostSignIns' => 'A mentett bejelentkezéseket védő kulcs nem volt visszanyerhető. Minden szerverre és profilba újra be kell jelentkeznie.',
-			'startup.repairLostSessions' => 'Legalább egy nyomkövető- vagy Seerr-kapcsolat elveszett, és újra kell csatlakoztatni.',
-			'startup.backupTitle' => 'A sérült fájlról másolat készült',
-			'startup.backupWarning' => 'Bejelentkezési adatait tartalmazza. Ne töltse fel és ne ossza meg.',
-			'startup.deleteBackup' => 'Másolat törlése',
-			'startup.backupDeleted' => 'A másolat törölve.',
-			'startup.previousFailureTitle' => 'A Plezy legutóbb nem tudott elindulni',
-			'licenses.relatedPackages' => 'Kapcsolódó csomagok',
+			'libraries.advancedFilters.dateLastDays' => ({required Object count}) => 'Az elmÃºlt ${count} nap',
+			'libraries.advancedFilters.dateLastYear' => 'Az elmÃºlt Ã©v',
+			'libraries.advancedFilters.dateOlderThanDays' => ({required Object count}) => '${count} napnÃ¡l rÃ©gebbi',
+			'libraries.advancedFilters.dateOlderThanYear' => 'Egy Ã©vnÃ©l rÃ©gebbi',
+			'about.title' => 'NÃ©vjegy',
+			'about.openSourceLicenses' => 'NyÃ­lt forrÃ¡skÃ³dÃº licencek',
+			'about.versionLabel' => ({required Object version}) => 'VerziÃ³: ${version}',
+			'about.appDescription' => 'GyÃ¶nyÃ¶rÅ± Flutter-kliens a Plexhez, a Jellyfinhez Ã©s az Embyhez',
+			'about.viewLicensesDescription' => 'KÃ¼lsÅ‘ fejlesztÃ©sÅ± programkÃ¶nyvtÃ¡rak licenceinek megtekintÃ©se',
+			'serverSelection.noServersFoundForAccount' => ({required Object username, required Object email}) => 'Nem talÃ¡lhatÃ³k szerverek ehhez a fiÃ³khoz: ${username} (${email})',
+			'serverSelection.failedToLoadServers' => ({required Object error}) => 'Nem sikerÃ¼lt a szerverek betÃ¶ltÃ©se: ${error}',
+			'serverSelection.noValidServers' => 'Nem talÃ¡lhatÃ³ hasznÃ¡lhatÃ³ szerver ehhez a fiÃ³khoz',
+			'hubDetail.title' => 'CÃ­m',
+			'hubDetail.releaseYear' => 'KiadÃ¡si Ã©v',
+			'hubDetail.dateAdded' => 'HozzÃ¡adÃ¡s dÃ¡tuma',
+			'hubDetail.rating' => 'Ã‰rtÃ©kelÃ©s',
+			'hubDetail.noItemsFound' => 'Nem talÃ¡lhatÃ³k elemek',
+			'logs.clearLogs' => 'NaplÃ³k tÃ¶rlÃ©se',
+			'logs.copyLogs' => 'NaplÃ³k mÃ¡solÃ¡sa',
+			'logs.uploadLogs' => 'NaplÃ³k feltÃ¶ltÃ©se',
+			'startup.failedTitle' => 'A Frenzy nem tudott elindulni',
+			'startup.failedBody' => 'Valami hiba tÃ¶rtÃ©nt az indÃ­tÃ¡s sorÃ¡n. Az alÃ¡bbi rÃ©szletek mutatjÃ¡k, mi hibÃ¡zott.',
+			'startup.failedBodyRepairable' => 'A Frenzy mentett beÃ¡llÃ­tÃ¡sfÃ¡jlja sÃ©rÃ¼lt, Ã©s Ãºjra kell Ã©pÃ­teni, mielÅ‘tt a Frenzy elindulhatna. Az ÃºjraprÃ³bÃ¡lkozÃ¡s nem segÃ­t â€“ vÃ¡lassza a TÃ¡rhely javÃ­tÃ¡sa lehetÅ‘sÃ©get.',
+			'startup.phaseLabel' => 'LÃ©pÃ©s',
+			'startup.showDetails' => 'RÃ©szletek megjelenÃ­tÃ©se',
+			'startup.hideDetails' => 'RÃ©szletek elrejtÃ©se',
+			'startup.copyDetails' => 'RÃ©szletek mÃ¡solÃ¡sa',
+			'startup.detailsCopied' => 'A rÃ©szletek a vÃ¡gÃ³lapra kerÃ¼ltek',
+			'startup.uploadDetails' => 'RÃ©szletek feltÃ¶ltÃ©se',
+			'startup.repairStorage' => 'TÃ¡rhely javÃ­tÃ¡sa',
+			'startup.repairTitle' => 'JavÃ­tsuk a tÃ¡rolt adatokat?',
+			'startup.repairBodyCommon' => 'A Frenzy beÃ¡llÃ­tÃ¡sfÃ¡jlja sÃ©rÃ¼lt, Ã©s nem olvashatÃ³. A javÃ­tÃ¡s minden beÃ¡llÃ­tÃ¡st visszaÃ¡llÃ­t az alapÃ©rtelmezettre.',
+			'startup.repairBodyOneCredential' => 'Egy mentett bejelentkezÃ©s sÃ©rÃ¼lt, Ã©s nem olvashatÃ³. A javÃ­tÃ¡s csak azt tÃ¡volÃ­tja el; a tÃ¶bbi beÃ¡llÃ­tÃ¡sa Ã©rintetlen marad.',
+			'startup.repairBodySignInsKept' => 'A szervereinek Ã©s profiljainak bejelentkezve kell maradniuk.',
+			'startup.repairBodySignInsLost' => 'A mentett bejelentkezÃ©seket vÃ©dÅ‘ kulcs nem nyerhetÅ‘ vissza ebbÅ‘l a fÃ¡jlbÃ³l, ezÃ©rt minden szerverre Ã©s profilba Ãºjra be kell jelentkeznie. A mÃ©diaszerveren semmi nem Ã©rintett.',
+			'startup.repairBodySessionsUncertain' => 'A nyomkÃ¶vetÅ‘k (MAL, AniList, Simkl, Trakt) Ã©s a Seerr kÃ¼lÃ¶n vannak tÃ¡rolva, Ã©s megmaradhatnak vagy nem. A Frenzy pontosan megmondja, mit Å‘rzÃ¶tt meg.',
+			'startup.repairConfirm' => 'JavÃ­tÃ¡s',
+			'startup.repairSucceeded' => 'A tÃ¡rhely javÃ­tva',
+			'startup.repairNeedsRestart' => 'A tÃ¡rhely javÃ­tva â€“ ÃºjraindÃ­tÃ¡s szÃ¼ksÃ©ges',
+			'startup.restartRequiredBody' => 'Az adatait kijavÃ­tottuk, de a Frenzy-nek frissen kell elindulnia, mielÅ‘tt hasznÃ¡lhatnÃ¡. ZÃ¡rja be a Frenzy-t, Ã©s nyissa meg Ãºjra.',
+			'startup.quitPlezy' => 'KilÃ©pÃ©s a Frenzy-bÅ‘l',
+			'startup.repairFailed' => 'A javÃ­tÃ¡s nem sikerÃ¼lt',
+			'startup.repairKeptSignIns' => 'A szerverei Ã©s profiljai tovÃ¡bbra is be vannak jelentkezve.',
+			'startup.repairLostSignIns' => 'A mentett bejelentkezÃ©seket vÃ©dÅ‘ kulcs nem volt visszanyerhetÅ‘. Minden szerverre Ã©s profilba Ãºjra be kell jelentkeznie.',
+			'startup.repairLostSessions' => 'LegalÃ¡bb egy nyomkÃ¶vetÅ‘- vagy Seerr-kapcsolat elveszett, Ã©s Ãºjra kell csatlakoztatni.',
+			'startup.backupTitle' => 'A sÃ©rÃ¼lt fÃ¡jlrÃ³l mÃ¡solat kÃ©szÃ¼lt',
+			'startup.backupWarning' => 'BejelentkezÃ©si adatait tartalmazza. Ne tÃ¶ltse fel Ã©s ne ossza meg.',
+			'startup.deleteBackup' => 'MÃ¡solat tÃ¶rlÃ©se',
+			'startup.backupDeleted' => 'A mÃ¡solat tÃ¶rÃ¶lve.',
+			'startup.previousFailureTitle' => 'A Frenzy legutÃ³bb nem tudott elindulni',
+			'licenses.relatedPackages' => 'KapcsolÃ³dÃ³ csomagok',
 			'licenses.license' => 'Licenc',
 			'licenses.licenseNumber' => ({required Object number}) => '${number}. licenc',
 			'licenses.licensesCount' => ({required Object count}) => '${count} licenc',
-			'navigation.libraries' => 'Könyvtárak',
-			'navigation.downloads' => 'Letöltések',
-			'navigation.liveTv' => 'Élő TV',
-			'navigation.explore' => 'Böngészés',
-			'explore.title' => 'Böngészés',
-			'explore.selectSource' => 'Forrás kiválasztása',
-			'explore.rows.watchlist' => 'Néznivalók listája',
-			'explore.rows.recommendedMovies' => 'Ajánlott filmek',
-			'explore.rows.recommendedShows' => 'Ajánlott sorozatok',
+			'navigation.libraries' => 'KÃ¶nyvtÃ¡rak',
+			'navigation.downloads' => 'LetÃ¶ltÃ©sek',
+			'navigation.liveTv' => 'Ã‰lÅ‘ TV',
+			'navigation.explore' => 'BÃ¶ngÃ©szÃ©s',
+			'explore.title' => 'BÃ¶ngÃ©szÃ©s',
+			'explore.selectSource' => 'ForrÃ¡s kivÃ¡lasztÃ¡sa',
+			'explore.rows.watchlist' => 'NÃ©znivalÃ³k listÃ¡ja',
+			'explore.rows.recommendedMovies' => 'AjÃ¡nlott filmek',
+			'explore.rows.recommendedShows' => 'AjÃ¡nlott sorozatok',
 			'explore.rows.trendingMovies' => 'Felkapott filmek',
 			'explore.rows.trendingShows' => 'Felkapott sorozatok',
-			'explore.rows.popularMovies' => 'Népszerű filmek',
-			'explore.rows.popularShows' => 'Népszerű sorozatok',
-			'explore.rows.trendingAnime' => 'Felkapott animék',
-			'explore.rows.suggestedAnime' => 'Ajánlott animék',
-			'explore.rows.airingAnime' => 'Jelenleg futó top animék',
-			'explore.rows.popularAnime' => 'Legnépszerűbb animék',
+			'explore.rows.popularMovies' => 'NÃ©pszerÅ± filmek',
+			'explore.rows.popularShows' => 'NÃ©pszerÅ± sorozatok',
+			'explore.rows.trendingAnime' => 'Felkapott animÃ©k',
+			'explore.rows.suggestedAnime' => 'AjÃ¡nlott animÃ©k',
+			'explore.rows.airingAnime' => 'Jelenleg futÃ³ top animÃ©k',
+			'explore.rows.popularAnime' => 'LegnÃ©pszerÅ±bb animÃ©k',
 			'explore.rows.trending' => 'Felkapott',
-			'explore.rows.upcomingMovies' => 'Közelgő filmek',
-			'explore.rows.upcomingShows' => 'Közelgő sorozatok',
-			'explore.status.airing' => 'Adásban',
-			'explore.status.ended' => 'Befejeződött',
-			'explore.status.canceled' => 'Törölve',
-			'explore.status.upcoming' => 'Közelgő',
-			'explore.episodeCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: '${n} epizód', other: '${n} epizód', ), 
-			'explore.cast' => 'Szereplők',
+			'explore.rows.upcomingMovies' => 'KÃ¶zelgÅ‘ filmek',
+			'explore.rows.upcomingShows' => 'KÃ¶zelgÅ‘ sorozatok',
+			'explore.status.airing' => 'AdÃ¡sban',
+			'explore.status.ended' => 'BefejezÅ‘dÃ¶tt',
+			'explore.status.canceled' => 'TÃ¶rÃ¶lve',
+			'explore.status.upcoming' => 'KÃ¶zelgÅ‘',
+			'explore.episodeCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: '${n} epizÃ³d', other: '${n} epizÃ³d', ), 
+			'explore.cast' => 'SzereplÅ‘k',
 			'explore.characters' => 'Karakterek',
-			'explore.addToWatchlist' => 'Hozzáadás a Néznivalókhoz',
-			'explore.removeFromWatchlist' => 'Eltávolítás a Néznivalókból',
-			'explore.addedToWatchlist' => 'Hozzáadva a figyelőlistához',
-			'explore.removedFromWatchlist' => 'Eltávolítva a figyelőlistáról',
-			'explore.watchlistUpdateFailed' => 'Nem sikerült a Néznivalók frissítése',
-			'explore.watchlistNoMatch' => 'Nem sikerült ezt az elemet figyelőlistához társítani',
-			'explore.notInLibrary' => 'Nincs a könyvtáradban',
-			'explore.inTheseLibraries' => 'Ezekben a könyvtárakban',
-			'explore.checkingLibrary' => 'Könyvtár ellenőrzése...',
-			'explore.libraryCheckFailed' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: 'Nem sikerült ${n} szervert ellenőrizni', other: 'Nem sikerült ${n} szervert ellenőrizni', ), 
-			'explore.emptyTitle' => 'Még nincs itt semmi',
-			'explore.emptyMessage' => ({required Object source}) => 'A(z) ${source} forrásból származó sorok itt fognak megjelenni, amint van tartalmuk.',
-			'explore.searchHint' => ({required Object source}) => 'Keresés itt: ${source}',
-			'explore.searchEmpty' => ({required Object query}) => 'Nincs találat a következőre: "${query}"',
-			'explore.searchPrompt' => ({required Object source}) => 'Filmek és sorozatok keresése a következőn: ${source}.',
-			'explore.searchFailed' => 'A keresés nem sikerült. Ellenőrizd a kapcsolatot és próbáld újra.',
-			'explore.badge.rankPopular' => ({required Object n}) => '#${n} népszerű',
-			'explore.badge.rankAiring' => ({required Object n}) => '#${n} adásban',
-			'explore.badge.rankRated' => ({required Object n}) => '#${n} értékelt',
+			'explore.addToWatchlist' => 'HozzÃ¡adÃ¡s a NÃ©znivalÃ³khoz',
+			'explore.removeFromWatchlist' => 'EltÃ¡volÃ­tÃ¡s a NÃ©znivalÃ³kbÃ³l',
+			'explore.addedToWatchlist' => 'HozzÃ¡adva a figyelÅ‘listÃ¡hoz',
+			'explore.removedFromWatchlist' => 'EltÃ¡volÃ­tva a figyelÅ‘listÃ¡rÃ³l',
+			'explore.watchlistUpdateFailed' => 'Nem sikerÃ¼lt a NÃ©znivalÃ³k frissÃ­tÃ©se',
+			'explore.watchlistNoMatch' => 'Nem sikerÃ¼lt ezt az elemet figyelÅ‘listÃ¡hoz tÃ¡rsÃ­tani',
+			'explore.notInLibrary' => 'Nincs a kÃ¶nyvtÃ¡radban',
+			'explore.inTheseLibraries' => 'Ezekben a kÃ¶nyvtÃ¡rakban',
+			'explore.checkingLibrary' => 'KÃ¶nyvtÃ¡r ellenÅ‘rzÃ©se...',
+			'explore.libraryCheckFailed' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: 'Nem sikerÃ¼lt ${n} szervert ellenÅ‘rizni', other: 'Nem sikerÃ¼lt ${n} szervert ellenÅ‘rizni', ), 
+			'explore.emptyTitle' => 'MÃ©g nincs itt semmi',
+			'explore.emptyMessage' => ({required Object source}) => 'A(z) ${source} forrÃ¡sbÃ³l szÃ¡rmazÃ³ sorok itt fognak megjelenni, amint van tartalmuk.',
+			'explore.searchHint' => ({required Object source}) => 'KeresÃ©s itt: ${source}',
+			'explore.searchEmpty' => ({required Object query}) => 'Nincs talÃ¡lat a kÃ¶vetkezÅ‘re: "${query}"',
+			'explore.searchPrompt' => ({required Object source}) => 'Filmek Ã©s sorozatok keresÃ©se a kÃ¶vetkezÅ‘n: ${source}.',
+			'explore.searchFailed' => 'A keresÃ©s nem sikerÃ¼lt. EllenÅ‘rizd a kapcsolatot Ã©s prÃ³bÃ¡ld Ãºjra.',
+			'explore.badge.rankPopular' => ({required Object n}) => '#${n} nÃ©pszerÅ±',
+			'explore.badge.rankAiring' => ({required Object n}) => '#${n} adÃ¡sban',
+			'explore.badge.rankRated' => ({required Object n}) => '#${n} Ã©rtÃ©kelt',
 			'explore.badge.rankTrending' => ({required Object n}) => '#${n} felkapott',
-			'explore.badge.rankSeasonal' => ({required Object n, required Object season}) => '#${n} a(z) ${season} évadban',
-			'explore.badge.watchingNow' => ({required Object n}) => '${n} nézi',
-			'explore.badge.available' => 'Elérhető',
-			'explore.badge.partiallyAvailable' => 'Részben elérhető',
-			'explore.badge.availableIn4k' => '4K elérhető',
-			'explore.badge.requested' => 'Kérve',
-			'explore.badge.pendingApproval' => 'Jóváhagyásra vár',
-			'explore.badge.processing' => 'Feldolgozás alatt',
-			'explore.badge.declined' => 'Elutasítva',
-			'explore.badge.requestFailed' => 'A kérés nem sikerült',
-			'explore.badge.requested4k' => '4K kérve',
-			'explore.badge.seasonsAvailable' => ({required Object available, required Object total}) => '${available}/${total} évad',
-			'explore.badge.nextEpisodeIn' => ({required Object episode, required Object duration}) => '${episode}. ep. ${duration} múlva',
-			'explore.badge.nextAiringIn' => ({required Object duration}) => 'Következő ${duration} múlva',
+			'explore.badge.rankSeasonal' => ({required Object n, required Object season}) => '#${n} a(z) ${season} Ã©vadban',
+			'explore.badge.watchingNow' => ({required Object n}) => '${n} nÃ©zi',
+			'explore.badge.available' => 'ElÃ©rhetÅ‘',
+			'explore.badge.partiallyAvailable' => 'RÃ©szben elÃ©rhetÅ‘',
+			'explore.badge.availableIn4k' => '4K elÃ©rhetÅ‘',
+			'explore.badge.requested' => 'KÃ©rve',
+			'explore.badge.pendingApproval' => 'JÃ³vÃ¡hagyÃ¡sra vÃ¡r',
+			'explore.badge.processing' => 'FeldolgozÃ¡s alatt',
+			'explore.badge.declined' => 'ElutasÃ­tva',
+			'explore.badge.requestFailed' => 'A kÃ©rÃ©s nem sikerÃ¼lt',
+			'explore.badge.requested4k' => '4K kÃ©rve',
+			'explore.badge.seasonsAvailable' => ({required Object available, required Object total}) => '${available}/${total} Ã©vad',
+			'explore.badge.nextEpisodeIn' => ({required Object episode, required Object duration}) => '${episode}. ep. ${duration} mÃºlva',
+			'explore.badge.nextAiringIn' => ({required Object duration}) => 'KÃ¶vetkezÅ‘ ${duration} mÃºlva',
 			'explore.badge.episodesShort' => ({required Object n}) => '${n} ep.',
 			'explore.badge.minutesPerEpisode' => ({required Object n}) => '${n} perc/ep.',
 			'explore.badge.adult' => '18+',
-			'explore.stats.listed' => ({required Object n}) => '${n} listázva',
-			'explore.stats.viewersDay' => ({required Object n}) => '${n} nézte ma',
-			'explore.stats.viewersWeek' => ({required Object n}) => '${n} nézte ezen a héten',
-			'explore.stats.viewersMonth' => ({required Object n}) => '${n} nézte ebben a hónapban',
-			'explore.stats.viewersYear' => ({required Object n}) => '${n} nézte ebben az évben',
-			'explore.stats.viewersAllTime' => ({required Object n}) => '${n} néző',
-			'explore.stats.planning' => ({required Object n}) => '${n} tervezi megnézni',
+			'explore.stats.listed' => ({required Object n}) => '${n} listÃ¡zva',
+			'explore.stats.viewersDay' => ({required Object n}) => '${n} nÃ©zte ma',
+			'explore.stats.viewersWeek' => ({required Object n}) => '${n} nÃ©zte ezen a hÃ©ten',
+			'explore.stats.viewersMonth' => ({required Object n}) => '${n} nÃ©zte ebben a hÃ³napban',
+			'explore.stats.viewersYear' => ({required Object n}) => '${n} nÃ©zte ebben az Ã©vben',
+			'explore.stats.viewersAllTime' => ({required Object n}) => '${n} nÃ©zÅ‘',
+			'explore.stats.planning' => ({required Object n}) => '${n} tervezi megnÃ©zni',
 			'explore.stats.favorited' => ({required Object n}) => '${n} kedvenc',
 			'explore.stats.dropRate' => ({required Object percent}) => '${percent} felhagyott vele',
-			'explore.stats.comments' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: '${n} hozzászólás', other: '${n} hozzászólás', ), 
+			'explore.stats.comments' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: '${n} hozzÃ¡szÃ³lÃ¡s', other: '${n} hozzÃ¡szÃ³lÃ¡s', ), 
 			'explore.stats.votes' => ({required Object n}) => '${n} szavazat',
-			'explore.stats.watching' => ({required Object n}) => '${n} nézi',
+			'explore.stats.watching' => ({required Object n}) => '${n} nÃ©zi',
 			'explore.stats.completed' => ({required Object n}) => '${n} befejezte',
-			'explore.stats.onHold' => ({required Object n}) => '${n} szünetelteti',
+			'explore.stats.onHold' => ({required Object n}) => '${n} szÃ¼netelteti',
 			'explore.stats.dropped' => ({required Object n}) => '${n} felhagyott vele',
-			'explore.season.winter' => 'Tél',
+			'explore.season.winter' => 'TÃ©l',
 			'explore.season.spring' => 'Tavasz',
-			'explore.season.summer' => 'Nyár',
-			'explore.season.fall' => 'Ősz',
+			'explore.season.summer' => 'NyÃ¡r',
+			'explore.season.fall' => 'Åsz',
 			'explore.season.withYear' => ({required Object season, required Object year}) => '${season} ${year}',
 			'explore.format.tv' => 'TV',
-			'explore.format.tvShort' => 'TV rövid',
+			'explore.format.tvShort' => 'TV rÃ¶vid',
 			'explore.format.movie' => 'Film',
-			'explore.format.special' => 'Különkiadás',
+			'explore.format.special' => 'KÃ¼lÃ¶nkiadÃ¡s',
 			'explore.format.ova' => 'OVA',
 			'explore.format.ona' => 'ONA',
 			'explore.format.music' => 'Zene',
-			'explore.format.other' => 'Egyéb',
+			'explore.format.other' => 'EgyÃ©b',
 			'explore.sourceMaterial.original' => 'Eredeti',
 			'explore.sourceMaterial.manga' => 'Manga',
 			'explore.sourceMaterial.lightNovel' => 'Light novel',
-			'explore.sourceMaterial.novel' => 'Regény',
+			'explore.sourceMaterial.novel' => 'RegÃ©ny',
 			'explore.sourceMaterial.visualNovel' => 'Visual novel',
-			'explore.sourceMaterial.game' => 'Játék',
-			'explore.sourceMaterial.webComic' => 'Webképregény',
+			'explore.sourceMaterial.game' => 'JÃ¡tÃ©k',
+			'explore.sourceMaterial.webComic' => 'WebkÃ©pregÃ©ny',
 			'explore.sourceMaterial.musicRelease' => 'Zene',
-			'explore.sourceMaterial.otherMedia' => 'Egyéb',
-			'explore.creditRole.actor' => 'Színész',
-			'explore.creditRole.director' => 'Rendező',
-			'explore.creditRole.writer' => 'Író',
+			'explore.sourceMaterial.otherMedia' => 'EgyÃ©b',
+			'explore.creditRole.actor' => 'SzÃ­nÃ©sz',
+			'explore.creditRole.director' => 'RendezÅ‘',
+			'explore.creditRole.writer' => 'ÃrÃ³',
 			'explore.creditRole.producer' => 'Producer',
-			'explore.creditRole.creator' => 'Alkotó',
-			'explore.creditRole.composer' => 'Zeneszerző',
-			'explore.relation.prequel' => 'Előzmény',
-			'explore.relation.sequel' => 'Folytatás',
-			'explore.relation.sideStory' => 'Melléktörténet',
+			'explore.creditRole.creator' => 'AlkotÃ³',
+			'explore.creditRole.composer' => 'ZeneszerzÅ‘',
+			'explore.relation.prequel' => 'ElÅ‘zmÃ©ny',
+			'explore.relation.sequel' => 'FolytatÃ¡s',
+			'explore.relation.sideStory' => 'MellÃ©ktÃ¶rtÃ©net',
 			'explore.relation.spinOff' => 'Spin-off',
-			'explore.relation.alternativeVersion' => 'Alternatív verzió',
-			'explore.relation.summary' => 'Összefoglaló',
-			'explore.relation.parentStory' => 'Fő történet',
-			'explore.relation.adaptation' => 'Adaptáció',
-			'explore.relation.other' => 'Kapcsolódó',
-			'explore.broadcast' => ({required Object day, required Object time}) => 'Adásban: ${day}, ${time} órakor',
-			'explore.broadcastWithZone' => ({required Object day, required Object time, required Object timezone}) => 'Adásban: ${day}, ${time} ${timezone}',
-			'explore.detail.originalTitle' => 'Eredeti cím',
-			'explore.detail.alsoKnownAs' => 'Más néven',
-			'explore.detail.studios' => 'Stúdiók',
-			'explore.detail.country' => 'Ország',
+			'explore.relation.alternativeVersion' => 'AlternatÃ­v verziÃ³',
+			'explore.relation.summary' => 'Ã–sszefoglalÃ³',
+			'explore.relation.parentStory' => 'FÅ‘ tÃ¶rtÃ©net',
+			'explore.relation.adaptation' => 'AdaptÃ¡ciÃ³',
+			'explore.relation.other' => 'KapcsolÃ³dÃ³',
+			'explore.broadcast' => ({required Object day, required Object time}) => 'AdÃ¡sban: ${day}, ${time} Ã³rakor',
+			'explore.broadcastWithZone' => ({required Object day, required Object time, required Object timezone}) => 'AdÃ¡sban: ${day}, ${time} ${timezone}',
+			'explore.detail.originalTitle' => 'Eredeti cÃ­m',
+			'explore.detail.alsoKnownAs' => 'MÃ¡s nÃ©ven',
+			'explore.detail.studios' => 'StÃºdiÃ³k',
+			'explore.detail.country' => 'OrszÃ¡g',
 			'explore.detail.language' => 'Nyelv',
 			'explore.detail.released' => 'Megjelent',
 			'explore.detail.physicalRelease' => 'Lemezes',
-			'explore.detail.ended' => 'Befejeződött',
-			'explore.detail.addedOn' => ({required Object date}) => 'Hozzáadva: ${date}',
-			'explore.detail.yourRating' => 'Az Ön értékelése',
-			'explore.detail.budget' => 'Költségvetés',
-			'explore.detail.revenue' => 'Bevétel',
-			'explore.detail.contentAdvisory' => 'Korhatár',
-			'explore.detail.tags' => 'Címkék',
-			'explore.detail.revealSpoilerTags' => 'Spoiler címkék megjelenítése',
-			'explore.detail.links' => 'Hivatkozások',
-			'explore.detail.watchOn' => 'Megnézhető itt',
-			'explore.detail.watchTrailer' => 'Előzetes megtekintése',
-			'explore.detail.openOn' => ({required Object site}) => 'Megnyitás itt: ${site}',
-			'explore.detail.trailerUnavailable' => 'Ezen az eszközön nem sikerült megnyitni az előzetest',
-			'explore.detail.linkUnavailable' => 'Ezen az eszközön nem sikerült megnyitni a hivatkozást',
-			'explore.detail.crew' => 'Stáb',
-			'explore.detail.ratings' => 'Értékelések',
-			'explore.detail.schedule' => 'Műsorrend',
-			'explore.detail.recommendedByUsers' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: '${n} felhasználó ajánlja', other: '${n} felhasználó ajánlja', ), 
-			'explore.detail.recommendedBy' => ({required Object who}) => 'Ajánlotta: ${who}',
-			'explore.detail.favoritedBy' => ({required Object who}) => 'Kedvencek közt: ${who}',
-			'explore.detail.unairedEpisodes' => ({required Object n}) => '${n} még nem került adásba',
-			'explore.detail.recommendedByPercent' => ({required Object percent}) => 'A nézők ${percent}-a ajánlja',
-			'explore.detail.relatedTitles' => 'Kapcsolódó címek',
-			'explore.detail.background' => 'Háttér',
-			'explore.totalResults' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: '${n} találat', other: '${n} találat', ), 
-			'liveTv.title' => 'Élő TV',
-			'liveTv.guide' => 'Műsorújság',
-			'liveTv.noChannels' => 'Nincsenek elérhető csatornák',
-			'liveTv.noDvr' => 'Egyik szerveren sincs beállítva DVR',
-			'liveTv.serverUnavailable' => 'Az Élő TV szerver nem érhető el.',
-			'liveTv.serverNotConnected' => 'Az Élő TV szerver nincs csatlakoztatva.',
-			'liveTv.noPrograms' => 'Nincsenek elérhető műsoradatok',
-			'liveTv.liveStreamFailed' => 'Nem sikerült elindítani az élő adást',
-			'liveTv.unknownProgram' => 'Ismeretlen műsor',
+			'explore.detail.ended' => 'BefejezÅ‘dÃ¶tt',
+			'explore.detail.addedOn' => ({required Object date}) => 'HozzÃ¡adva: ${date}',
+			'explore.detail.yourRating' => 'Az Ã–n Ã©rtÃ©kelÃ©se',
+			'explore.detail.budget' => 'KÃ¶ltsÃ©gvetÃ©s',
+			'explore.detail.revenue' => 'BevÃ©tel',
+			'explore.detail.contentAdvisory' => 'KorhatÃ¡r',
+			'explore.detail.tags' => 'CÃ­mkÃ©k',
+			'explore.detail.revealSpoilerTags' => 'Spoiler cÃ­mkÃ©k megjelenÃ­tÃ©se',
+			'explore.detail.links' => 'HivatkozÃ¡sok',
+			'explore.detail.watchOn' => 'MegnÃ©zhetÅ‘ itt',
+			'explore.detail.watchTrailer' => 'ElÅ‘zetes megtekintÃ©se',
+			'explore.detail.openOn' => ({required Object site}) => 'MegnyitÃ¡s itt: ${site}',
+			'explore.detail.trailerUnavailable' => 'Ezen az eszkÃ¶zÃ¶n nem sikerÃ¼lt megnyitni az elÅ‘zetest',
+			'explore.detail.linkUnavailable' => 'Ezen az eszkÃ¶zÃ¶n nem sikerÃ¼lt megnyitni a hivatkozÃ¡st',
+			'explore.detail.crew' => 'StÃ¡b',
+			'explore.detail.ratings' => 'Ã‰rtÃ©kelÃ©sek',
+			'explore.detail.schedule' => 'MÅ±sorrend',
+			'explore.detail.recommendedByUsers' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: '${n} felhasznÃ¡lÃ³ ajÃ¡nlja', other: '${n} felhasznÃ¡lÃ³ ajÃ¡nlja', ), 
+			'explore.detail.recommendedBy' => ({required Object who}) => 'AjÃ¡nlotta: ${who}',
+			'explore.detail.favoritedBy' => ({required Object who}) => 'Kedvencek kÃ¶zt: ${who}',
+			'explore.detail.unairedEpisodes' => ({required Object n}) => '${n} mÃ©g nem kerÃ¼lt adÃ¡sba',
+			'explore.detail.recommendedByPercent' => ({required Object percent}) => 'A nÃ©zÅ‘k ${percent}-a ajÃ¡nlja',
+			'explore.detail.relatedTitles' => 'KapcsolÃ³dÃ³ cÃ­mek',
+			'explore.detail.background' => 'HÃ¡ttÃ©r',
+			'explore.totalResults' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: '${n} talÃ¡lat', other: '${n} talÃ¡lat', ), 
+			'liveTv.title' => 'Ã‰lÅ‘ TV',
+			'liveTv.guide' => 'MÅ±sorÃºjsÃ¡g',
+			'liveTv.noChannels' => 'Nincsenek elÃ©rhetÅ‘ csatornÃ¡k',
+			'liveTv.noDvr' => 'Egyik szerveren sincs beÃ¡llÃ­tva DVR',
+			'liveTv.serverUnavailable' => 'Az Ã‰lÅ‘ TV szerver nem Ã©rhetÅ‘ el.',
+			'liveTv.serverNotConnected' => 'Az Ã‰lÅ‘ TV szerver nincs csatlakoztatva.',
+			'liveTv.noPrograms' => 'Nincsenek elÃ©rhetÅ‘ mÅ±soradatok',
+			'liveTv.liveStreamFailed' => 'Nem sikerÃ¼lt elindÃ­tani az Ã©lÅ‘ adÃ¡st',
+			'liveTv.unknownProgram' => 'Ismeretlen mÅ±sor',
 			'liveTv.unknownHub' => 'Ismeretlen',
 			'liveTv.unknownError' => 'Ismeretlen hiba',
 			'liveTv.channelNumber' => ({required Object number}) => '${number}. csatorna',
 			'liveTv.unknownChannel' => 'Ismeretlen csatorna',
-			'liveTv.live' => 'ÉLŐ',
-			'liveTv.reloadGuide' => 'Műsorújság újratöltése',
-			'liveTv.searchGuide' => 'Keresés a műsorújságban',
-			'liveTv.searchHint' => 'Csatornák és műsorok keresése',
-			'liveTv.searchNoResults' => ({required Object query}) => 'Nincs találat a következőre: "${query}"',
-			'liveTv.channelsSection' => 'Csatornák',
-			'liveTv.programsSection' => 'Műsorok',
+			'liveTv.live' => 'Ã‰LÅ',
+			'liveTv.reloadGuide' => 'MÅ±sorÃºjsÃ¡g ÃºjratÃ¶ltÃ©se',
+			'liveTv.searchGuide' => 'KeresÃ©s a mÅ±sorÃºjsÃ¡gban',
+			'liveTv.searchHint' => 'CsatornÃ¡k Ã©s mÅ±sorok keresÃ©se',
+			'liveTv.searchNoResults' => ({required Object query}) => 'Nincs talÃ¡lat a kÃ¶vetkezÅ‘re: "${query}"',
+			'liveTv.channelsSection' => 'CsatornÃ¡k',
+			'liveTv.programsSection' => 'MÅ±sorok',
 			'liveTv.now' => 'Most',
 			'liveTv.today' => 'Ma',
 			'liveTv.tomorrow' => 'Holnap',
-			'liveTv.midnight' => 'Éjfél',
-			'liveTv.overnight' => 'Késő éjszaka',
+			'liveTv.midnight' => 'Ã‰jfÃ©l',
+			'liveTv.overnight' => 'KÃ©sÅ‘ Ã©jszaka',
 			'liveTv.morning' => 'Reggel',
-			'liveTv.daytime' => 'Napközben',
+			'liveTv.daytime' => 'NapkÃ¶zben',
 			'liveTv.evening' => 'Este',
-			'liveTv.lateNight' => 'Éjszaka',
+			'liveTv.lateNight' => 'Ã‰jszaka',
 			'liveTv.whatsOn' => 'Mi megy most?',
-			'liveTv.watchChannel' => 'Csatorna nézése',
+			'liveTv.watchChannel' => 'Csatorna nÃ©zÃ©se',
 			'liveTv.favorites' => 'Kedvencek',
-			'liveTv.reorderFavorites' => 'Kedvencek rendezése',
-			'liveTv.noFavoriteChannels' => 'Nincsenek kedvenc csatornák',
-			'liveTv.noFavoriteChannelsHint' => 'Jelenítsd meg az összes csatornát, majd hosszan nyomj meg egy csatornát, hogy hozzáadd a kedvenceidhez.',
-			'liveTv.showAllChannels' => 'Összes csatorna megjelenítése',
-			'liveTv.favoritesLoadFailed' => 'Nem sikerült a kedvencek betöltése. Ellenőrizd a kapcsolatot és próbáld újra.',
-			'liveTv.favoritesUpdateFailed' => 'Nem sikerült frissíteni a kedvenceket. Ellenőrizd a kapcsolatot, majd próbáld újra.',
-			'liveTv.joinSession' => 'Csatlakozás a folyamatban lévő adáshoz',
-			'liveTv.watchFromStart' => ({required Object minutes}) => 'Nézés az elejétől (${minutes} perce megy)',
-			'liveTv.watchLive' => 'Élő adás nézése',
-			'liveTv.goToLive' => 'Ugrás az élő adásra',
-			'liveTv.record' => 'Felvétel',
-			'liveTv.recordEpisode' => 'Epizód rögzítése',
-			'liveTv.recordSeries' => 'Sorozat rögzítése',
-			'liveTv.recordOptions' => 'Felvételi beállítások',
-			'liveTv.saveTo' => 'Mentés ide',
-			'liveTv.recordings' => 'Felvételek',
-			'liveTv.scheduledRecordings' => 'Ütemezve',
-			'liveTv.recordingRules' => 'Felvételi szabályok',
-			'liveTv.noScheduledRecordings' => 'Nincs semmi felvételre ütemezve',
-			'liveTv.manageRecording' => 'Felvétel kezelése',
-			'liveTv.cancelRecording' => 'Felvétel megszakítása',
-			'liveTv.cancelRecordingTitle' => 'Megszakítod ezt a felvételt?',
-			'liveTv.cancelRecordingMessage' => ({required Object title}) => 'A(z) ${title} nem kerül rögzítésre.',
-			'liveTv.deleteRule' => 'Szabály törlése',
-			'liveTv.deleteRuleTitle' => 'Törlöd a felvételi szabályt?',
-			'liveTv.deleteRuleMessage' => ({required Object title}) => 'A(z) ${title} jövőbeli epizódjai nem kerülnek rögzítésre.',
-			'liveTv.recordingScheduled' => 'Felvétel ütemezve',
-			'liveTv.alreadyScheduled' => 'Ez a műsor már ütemezve van',
-			'liveTv.dvrAdminRequired' => 'A DVR beállításokhoz adminisztrátori fiók szükséges',
-			'liveTv.recordingFailed' => 'Nem sikerült a felvétel ütemezése',
-			'liveTv.recordingTargetMissing' => 'Nem sikerült meghatározni a felvételi könyvtárat',
-			'liveTv.recordNotAvailable' => 'A felvétel nem érhető el ehhez a műsorhoz',
-			'liveTv.recordingCancelled' => 'Felvétel megszakítva',
-			'liveTv.recordingRuleDeleted' => 'Felvételi szabály törölve',
-			'liveTv.processRecordingRules' => 'Szabályok újraértékelése',
-			'liveTv.recordingInProgress' => 'Rögzítés folyamatban',
-			'liveTv.recordingsCount' => ({required Object count}) => '${count} ütemezve',
-			'liveTv.editRule' => 'Szabály szerkesztése',
-			'liveTv.editRuleAction' => 'Szerkesztés',
-			'liveTv.recordingRuleUpdated' => 'Felvételi szabály frissítve',
-			'liveTv.guideReloadRequested' => 'Műsorújság frissítése kérve',
-			'liveTv.guideReloadFailed' => 'Nem sikerült frissíteni a műsorújságot',
-			'liveTv.rulesProcessRequested' => 'Szabályok újraértékelése kérve',
-			'liveTv.rulesProcessFailed' => 'Nem sikerült újra kiértékelni a felvételi szabályokat',
-			'liveTv.recordShow' => 'Műsor rögzítése',
-			'liveTv.recordSettings.startEarly' => 'Korábbi kezdés (másodperc)',
-			'liveTv.recordSettings.endLate' => 'Későbbi befejezés (másodperc)',
-			'liveTv.recordSettings.newOnly' => 'Csak új epizódok',
-			'liveTv.recordSettings.anyChannel' => 'Felvétel bármelyik csatornáról',
-			'liveTv.recordSettings.anyTime' => 'Felvétel bármikor',
-			'liveTv.recordSettings.skipInLibrary' => 'A könyvtárban már meglévő epizódok kihagyása',
-			'liveTv.recordSettings.keepUpTo' => 'Megtartandó epizódok',
+			'liveTv.reorderFavorites' => 'Kedvencek rendezÃ©se',
+			'liveTv.noFavoriteChannels' => 'Nincsenek kedvenc csatornÃ¡k',
+			'liveTv.noFavoriteChannelsHint' => 'JelenÃ­tsd meg az Ã¶sszes csatornÃ¡t, majd hosszan nyomj meg egy csatornÃ¡t, hogy hozzÃ¡add a kedvenceidhez.',
+			'liveTv.showAllChannels' => 'Ã–sszes csatorna megjelenÃ­tÃ©se',
+			'liveTv.favoritesLoadFailed' => 'Nem sikerÃ¼lt a kedvencek betÃ¶ltÃ©se. EllenÅ‘rizd a kapcsolatot Ã©s prÃ³bÃ¡ld Ãºjra.',
+			'liveTv.favoritesUpdateFailed' => 'Nem sikerÃ¼lt frissÃ­teni a kedvenceket. EllenÅ‘rizd a kapcsolatot, majd prÃ³bÃ¡ld Ãºjra.',
+			'liveTv.joinSession' => 'CsatlakozÃ¡s a folyamatban lÃ©vÅ‘ adÃ¡shoz',
+			'liveTv.watchFromStart' => ({required Object minutes}) => 'NÃ©zÃ©s az elejÃ©tÅ‘l (${minutes} perce megy)',
+			'liveTv.watchLive' => 'Ã‰lÅ‘ adÃ¡s nÃ©zÃ©se',
+			'liveTv.goToLive' => 'UgrÃ¡s az Ã©lÅ‘ adÃ¡sra',
+			'liveTv.record' => 'FelvÃ©tel',
+			'liveTv.recordEpisode' => 'EpizÃ³d rÃ¶gzÃ­tÃ©se',
+			'liveTv.recordSeries' => 'Sorozat rÃ¶gzÃ­tÃ©se',
+			'liveTv.recordOptions' => 'FelvÃ©teli beÃ¡llÃ­tÃ¡sok',
+			'liveTv.saveTo' => 'MentÃ©s ide',
+			'liveTv.recordings' => 'FelvÃ©telek',
+			'liveTv.scheduledRecordings' => 'Ãœtemezve',
+			'liveTv.recordingRules' => 'FelvÃ©teli szabÃ¡lyok',
+			'liveTv.noScheduledRecordings' => 'Nincs semmi felvÃ©telre Ã¼temezve',
+			'liveTv.manageRecording' => 'FelvÃ©tel kezelÃ©se',
+			'liveTv.cancelRecording' => 'FelvÃ©tel megszakÃ­tÃ¡sa',
+			'liveTv.cancelRecordingTitle' => 'MegszakÃ­tod ezt a felvÃ©telt?',
+			'liveTv.cancelRecordingMessage' => ({required Object title}) => 'A(z) ${title} nem kerÃ¼l rÃ¶gzÃ­tÃ©sre.',
+			'liveTv.deleteRule' => 'SzabÃ¡ly tÃ¶rlÃ©se',
+			'liveTv.deleteRuleTitle' => 'TÃ¶rlÃ¶d a felvÃ©teli szabÃ¡lyt?',
+			'liveTv.deleteRuleMessage' => ({required Object title}) => 'A(z) ${title} jÃ¶vÅ‘beli epizÃ³djai nem kerÃ¼lnek rÃ¶gzÃ­tÃ©sre.',
+			'liveTv.recordingScheduled' => 'FelvÃ©tel Ã¼temezve',
+			'liveTv.alreadyScheduled' => 'Ez a mÅ±sor mÃ¡r Ã¼temezve van',
+			'liveTv.dvrAdminRequired' => 'A DVR beÃ¡llÃ­tÃ¡sokhoz adminisztrÃ¡tori fiÃ³k szÃ¼ksÃ©ges',
+			'liveTv.recordingFailed' => 'Nem sikerÃ¼lt a felvÃ©tel Ã¼temezÃ©se',
+			'liveTv.recordingTargetMissing' => 'Nem sikerÃ¼lt meghatÃ¡rozni a felvÃ©teli kÃ¶nyvtÃ¡rat',
+			'liveTv.recordNotAvailable' => 'A felvÃ©tel nem Ã©rhetÅ‘ el ehhez a mÅ±sorhoz',
+			'liveTv.recordingCancelled' => 'FelvÃ©tel megszakÃ­tva',
+			'liveTv.recordingRuleDeleted' => 'FelvÃ©teli szabÃ¡ly tÃ¶rÃ¶lve',
+			'liveTv.processRecordingRules' => 'SzabÃ¡lyok ÃºjraÃ©rtÃ©kelÃ©se',
+			'liveTv.recordingInProgress' => 'RÃ¶gzÃ­tÃ©s folyamatban',
+			'liveTv.recordingsCount' => ({required Object count}) => '${count} Ã¼temezve',
+			'liveTv.editRule' => 'SzabÃ¡ly szerkesztÃ©se',
+			'liveTv.editRuleAction' => 'SzerkesztÃ©s',
+			'liveTv.recordingRuleUpdated' => 'FelvÃ©teli szabÃ¡ly frissÃ­tve',
+			'liveTv.guideReloadRequested' => 'MÅ±sorÃºjsÃ¡g frissÃ­tÃ©se kÃ©rve',
+			'liveTv.guideReloadFailed' => 'Nem sikerÃ¼lt frissÃ­teni a mÅ±sorÃºjsÃ¡got',
+			'liveTv.rulesProcessRequested' => 'SzabÃ¡lyok ÃºjraÃ©rtÃ©kelÃ©se kÃ©rve',
+			'liveTv.rulesProcessFailed' => 'Nem sikerÃ¼lt Ãºjra kiÃ©rtÃ©kelni a felvÃ©teli szabÃ¡lyokat',
+			'liveTv.recordShow' => 'MÅ±sor rÃ¶gzÃ­tÃ©se',
+			'liveTv.recordSettings.startEarly' => 'KorÃ¡bbi kezdÃ©s (mÃ¡sodperc)',
+			'liveTv.recordSettings.endLate' => 'KÃ©sÅ‘bbi befejezÃ©s (mÃ¡sodperc)',
+			'liveTv.recordSettings.newOnly' => 'Csak Ãºj epizÃ³dok',
+			'liveTv.recordSettings.anyChannel' => 'FelvÃ©tel bÃ¡rmelyik csatornÃ¡rÃ³l',
+			'liveTv.recordSettings.anyTime' => 'FelvÃ©tel bÃ¡rmikor',
+			'liveTv.recordSettings.skipInLibrary' => 'A kÃ¶nyvtÃ¡rban mÃ¡r meglÃ©vÅ‘ epizÃ³dok kihagyÃ¡sa',
+			'liveTv.recordSettings.keepUpTo' => 'MegtartandÃ³ epizÃ³dok',
 			_ => null,
 		} ?? switch (path) {
-			'liveTv.recordSettings.keepUpToHint' => 'A 0 minden epizódot megtart',
-			'liveTv.startingInMinutes' => ({required Object minutes}) => '${minutes} perc múlva kezdődik',
+			'liveTv.recordSettings.keepUpToHint' => 'A 0 minden epizÃ³dot megtart',
+			'liveTv.startingInMinutes' => ({required Object minutes}) => '${minutes} perc mÃºlva kezdÅ‘dik',
 			'liveTv.dayAtTime' => ({required Object day, required Object time}) => '${day}, ${time}',
-			'liveTv.invalidPlaybackData' => ({required Object product}) => 'A(z) ${product} érvénytelen Élő TV-lejátszási adatokat adott vissza',
-			'liveTv.failedToStartChannel' => 'Nem sikerült elindítani az élő csatornát',
-			'liveTv.failedToBuildStreamUrl' => 'Nem sikerült összeállítani a stream URL-címét',
-			'liveTv.playbackStartFailed' => ({required Object reason}) => 'Nem sikerült elindítani a csatornát: ${reason}',
-			'liveTv.channelSwitchFailed' => ({required Object reason}) => 'Nem sikerült csatornát váltani: ${reason}',
-			'collections.title' => 'Gyűjtemények',
-			'collections.collection' => 'Gyűjtemény',
-			'collections.empty' => 'A gyűjtemény üres',
-			'collections.deleteCollection' => 'Gyűjtemény törlése',
-			'collections.deleteConfirm' => ({required Object title}) => 'Törlöd a következőt: "${title}"? Ez nem vonható vissza.',
-			'collections.deleted' => 'Gyűjtemény törölve',
-			'collections.deleteFailed' => 'Nem sikerült a gyűjtemény törlése',
-			'collections.deleteFailedWithError' => ({required Object error}) => 'Nem sikerült a gyűjtemény törlése: ${error}',
-			'collections.selectCollection' => 'Gyűjtemény kiválasztása',
-			'collections.collectionName' => 'Gyűjtemény neve',
-			'collections.enterCollectionName' => 'Add meg a gyűjtemény nevét',
-			'collections.addedToCollection' => 'Hozzáadva a gyűjteményhez',
-			'collections.errorAddingToCollection' => 'Nem sikerült a gyűjteményhez adni',
-			'collections.created' => 'Gyűjtemény létrehozva',
-			'collections.removeFromCollection' => 'Eltávolítás a gyűjteményből',
-			'collections.removeFromCollectionConfirm' => ({required Object title}) => 'Eltávolítod a következőt: "${title}" ebből a gyűjteményből?',
-			'collections.removedFromCollection' => 'Eltávolítva a gyűjteményből',
-			'collections.removeFromCollectionFailed' => 'Nem sikerült az eltávolítás a gyűjteményből',
-			'collections.removeFromCollectionError' => ({required Object error}) => 'Hiba a gyűjteményből való eltávolításkor: ${error}',
-			'collections.searchCollections' => 'Gyűjtemények keresése...',
-			'playlists.title' => 'Lejátszási listák',
-			'playlists.playlist' => 'Lejátszási lista',
-			'playlists.noPlaylists' => 'Nem találhatók lejátszási listák',
-			'playlists.create' => 'Lejátszási lista létrehozása',
-			'playlists.playlistName' => 'Lejátszási lista neve',
-			'playlists.enterPlaylistName' => 'Add meg a lejátszási lista nevét',
-			'playlists.delete' => 'Lejátszási lista törlése',
-			'playlists.removeItem' => 'Eltávolítás a lejátszási listáról',
-			'playlists.smartPlaylist' => 'Okos lejátszási lista',
+			'liveTv.invalidPlaybackData' => ({required Object product}) => 'A(z) ${product} Ã©rvÃ©nytelen Ã‰lÅ‘ TV-lejÃ¡tszÃ¡si adatokat adott vissza',
+			'liveTv.failedToStartChannel' => 'Nem sikerÃ¼lt elindÃ­tani az Ã©lÅ‘ csatornÃ¡t',
+			'liveTv.failedToBuildStreamUrl' => 'Nem sikerÃ¼lt Ã¶sszeÃ¡llÃ­tani a stream URL-cÃ­mÃ©t',
+			'liveTv.playbackStartFailed' => ({required Object reason}) => 'Nem sikerÃ¼lt elindÃ­tani a csatornÃ¡t: ${reason}',
+			'liveTv.channelSwitchFailed' => ({required Object reason}) => 'Nem sikerÃ¼lt csatornÃ¡t vÃ¡ltani: ${reason}',
+			'collections.title' => 'GyÅ±jtemÃ©nyek',
+			'collections.collection' => 'GyÅ±jtemÃ©ny',
+			'collections.empty' => 'A gyÅ±jtemÃ©ny Ã¼res',
+			'collections.deleteCollection' => 'GyÅ±jtemÃ©ny tÃ¶rlÃ©se',
+			'collections.deleteConfirm' => ({required Object title}) => 'TÃ¶rlÃ¶d a kÃ¶vetkezÅ‘t: "${title}"? Ez nem vonhatÃ³ vissza.',
+			'collections.deleted' => 'GyÅ±jtemÃ©ny tÃ¶rÃ¶lve',
+			'collections.deleteFailed' => 'Nem sikerÃ¼lt a gyÅ±jtemÃ©ny tÃ¶rlÃ©se',
+			'collections.deleteFailedWithError' => ({required Object error}) => 'Nem sikerÃ¼lt a gyÅ±jtemÃ©ny tÃ¶rlÃ©se: ${error}',
+			'collections.selectCollection' => 'GyÅ±jtemÃ©ny kivÃ¡lasztÃ¡sa',
+			'collections.collectionName' => 'GyÅ±jtemÃ©ny neve',
+			'collections.enterCollectionName' => 'Add meg a gyÅ±jtemÃ©ny nevÃ©t',
+			'collections.addedToCollection' => 'HozzÃ¡adva a gyÅ±jtemÃ©nyhez',
+			'collections.errorAddingToCollection' => 'Nem sikerÃ¼lt a gyÅ±jtemÃ©nyhez adni',
+			'collections.created' => 'GyÅ±jtemÃ©ny lÃ©trehozva',
+			'collections.removeFromCollection' => 'EltÃ¡volÃ­tÃ¡s a gyÅ±jtemÃ©nybÅ‘l',
+			'collections.removeFromCollectionConfirm' => ({required Object title}) => 'EltÃ¡volÃ­tod a kÃ¶vetkezÅ‘t: "${title}" ebbÅ‘l a gyÅ±jtemÃ©nybÅ‘l?',
+			'collections.removedFromCollection' => 'EltÃ¡volÃ­tva a gyÅ±jtemÃ©nybÅ‘l',
+			'collections.removeFromCollectionFailed' => 'Nem sikerÃ¼lt az eltÃ¡volÃ­tÃ¡s a gyÅ±jtemÃ©nybÅ‘l',
+			'collections.removeFromCollectionError' => ({required Object error}) => 'Hiba a gyÅ±jtemÃ©nybÅ‘l valÃ³ eltÃ¡volÃ­tÃ¡skor: ${error}',
+			'collections.searchCollections' => 'GyÅ±jtemÃ©nyek keresÃ©se...',
+			'playlists.title' => 'LejÃ¡tszÃ¡si listÃ¡k',
+			'playlists.playlist' => 'LejÃ¡tszÃ¡si lista',
+			'playlists.noPlaylists' => 'Nem talÃ¡lhatÃ³k lejÃ¡tszÃ¡si listÃ¡k',
+			'playlists.create' => 'LejÃ¡tszÃ¡si lista lÃ©trehozÃ¡sa',
+			'playlists.playlistName' => 'LejÃ¡tszÃ¡si lista neve',
+			'playlists.enterPlaylistName' => 'Add meg a lejÃ¡tszÃ¡si lista nevÃ©t',
+			'playlists.delete' => 'LejÃ¡tszÃ¡si lista tÃ¶rlÃ©se',
+			'playlists.removeItem' => 'EltÃ¡volÃ­tÃ¡s a lejÃ¡tszÃ¡si listÃ¡rÃ³l',
+			'playlists.smartPlaylist' => 'Okos lejÃ¡tszÃ¡si lista',
 			'playlists.itemCount' => ({required Object count}) => '${count} elem',
 			'playlists.oneItem' => '1 elem',
-			'playlists.emptyPlaylist' => 'Ez a lejátszási lista üres',
-			'playlists.deleteConfirm' => 'Törlöd a lejátszási listát?',
-			'playlists.deleteMessage' => ({required Object name}) => 'Biztosan törölni szeretnéd a következőt: "${name}"?',
-			'playlists.created' => 'Lejátszási lista létrehozva',
-			'playlists.deleted' => 'Lejátszási lista törölve',
-			'playlists.itemAdded' => 'Hozzáadva a lejátszási listához',
-			'playlists.itemRemoved' => 'Eltávolítva a lejátszási listáról',
-			'playlists.selectPlaylist' => 'Lejátszási lista kiválasztása',
-			'playlists.searchPlaylists' => 'Lejátszási listák keresése...',
-			'playlists.errorCreating' => 'Nem sikerült a lejátszási lista létrehozása',
-			'playlists.errorDeleting' => 'Nem sikerült a lejátszási lista törlése',
-			'playlists.errorLoading' => 'Nem sikerült a lejátszási listák betöltése',
-			'playlists.errorAdding' => 'Nem sikerült a lejátszási listához adni',
-			'playlists.errorReordering' => 'Nem sikerült átrendezni a lejátszási lista elemét',
-			'playlists.errorRemoving' => 'Nem sikerült az eltávolítás a lejátszási listáról',
-			'music.goToAlbum' => 'Ugrás az albumhoz',
-			'music.goToArtist' => 'Ugrás az előadóhoz',
-			'music.instantMix' => 'Azonnali keverés',
-			'music.playNext' => 'Következő lejátszása',
-			'music.addToQueue' => 'Hozzáadás a lejátszási sorhoz',
+			'playlists.emptyPlaylist' => 'Ez a lejÃ¡tszÃ¡si lista Ã¼res',
+			'playlists.deleteConfirm' => 'TÃ¶rlÃ¶d a lejÃ¡tszÃ¡si listÃ¡t?',
+			'playlists.deleteMessage' => ({required Object name}) => 'Biztosan tÃ¶rÃ¶lni szeretnÃ©d a kÃ¶vetkezÅ‘t: "${name}"?',
+			'playlists.created' => 'LejÃ¡tszÃ¡si lista lÃ©trehozva',
+			'playlists.deleted' => 'LejÃ¡tszÃ¡si lista tÃ¶rÃ¶lve',
+			'playlists.itemAdded' => 'HozzÃ¡adva a lejÃ¡tszÃ¡si listÃ¡hoz',
+			'playlists.itemRemoved' => 'EltÃ¡volÃ­tva a lejÃ¡tszÃ¡si listÃ¡rÃ³l',
+			'playlists.selectPlaylist' => 'LejÃ¡tszÃ¡si lista kivÃ¡lasztÃ¡sa',
+			'playlists.searchPlaylists' => 'LejÃ¡tszÃ¡si listÃ¡k keresÃ©se...',
+			'playlists.errorCreating' => 'Nem sikerÃ¼lt a lejÃ¡tszÃ¡si lista lÃ©trehozÃ¡sa',
+			'playlists.errorDeleting' => 'Nem sikerÃ¼lt a lejÃ¡tszÃ¡si lista tÃ¶rlÃ©se',
+			'playlists.errorLoading' => 'Nem sikerÃ¼lt a lejÃ¡tszÃ¡si listÃ¡k betÃ¶ltÃ©se',
+			'playlists.errorAdding' => 'Nem sikerÃ¼lt a lejÃ¡tszÃ¡si listÃ¡hoz adni',
+			'playlists.errorReordering' => 'Nem sikerÃ¼lt Ã¡trendezni a lejÃ¡tszÃ¡si lista elemÃ©t',
+			'playlists.errorRemoving' => 'Nem sikerÃ¼lt az eltÃ¡volÃ­tÃ¡s a lejÃ¡tszÃ¡si listÃ¡rÃ³l',
+			'music.goToAlbum' => 'UgrÃ¡s az albumhoz',
+			'music.goToArtist' => 'UgrÃ¡s az elÅ‘adÃ³hoz',
+			'music.instantMix' => 'Azonnali keverÃ©s',
+			'music.playNext' => 'KÃ¶vetkezÅ‘ lejÃ¡tszÃ¡sa',
+			'music.addToQueue' => 'HozzÃ¡adÃ¡s a lejÃ¡tszÃ¡si sorhoz',
 			'music.discNumber' => ({required Object n}) => '${n}. lemez',
-			'music.trackCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: '${n} zeneszám', other: '${n} zeneszám', ), 
-			'music.nowPlaying' => 'Most szól',
-			'music.playingFrom' => ({required Object title}) => 'Lejátszás innen: ${title}',
-			'music.queue' => 'Lejátszási sor',
-			'music.clearQueue' => 'Sor törlése',
-			'music.lyrics' => 'Dalszöveg',
-			'music.noLyrics' => 'Nincs elérhető dalszöveg',
-			'music.sleepTimer' => 'Elalvási időzítő',
-			'music.sleepTimerEndOfTrack' => 'Zeneszám vége',
+			'music.trackCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: '${n} zeneszÃ¡m', other: '${n} zeneszÃ¡m', ), 
+			'music.nowPlaying' => 'Most szÃ³l',
+			'music.playingFrom' => ({required Object title}) => 'LejÃ¡tszÃ¡s innen: ${title}',
+			'music.queue' => 'LejÃ¡tszÃ¡si sor',
+			'music.clearQueue' => 'Sor tÃ¶rlÃ©se',
+			'music.lyrics' => 'DalszÃ¶veg',
+			'music.noLyrics' => 'Nincs elÃ©rhetÅ‘ dalszÃ¶veg',
+			'music.sleepTimer' => 'ElalvÃ¡si idÅ‘zÃ­tÅ‘',
+			'music.sleepTimerEndOfTrack' => 'ZeneszÃ¡m vÃ©ge',
 			'music.sleepTimerMinutes' => ({required Object n}) => '${n} perc',
-			'music.stopPlayback' => 'Lejátszás leállítása',
-			'music.previousTrack' => 'Előző szám',
-			'music.nextTrack' => 'Következő szám',
-			'music.repeat' => 'Ismétlés',
-			'music.repeatAll' => 'Összes ismétlése',
-			'music.repeatOne' => 'Egy szám ismétlése',
-			'music.instantMixNoServer' => 'Nem érhető el szerver az azonnali mixhez',
-			'music.instantMixFailed' => 'Nem sikerült betölteni az azonnali mixet',
-			'music.instantMixEmpty' => 'Az azonnali mix nem adott vissza zeneszámokat',
-			'music.noAudioUrl' => ({required Object track}) => 'Nem érhető el hang-URL ehhez: ${track}',
-			'music.discography.singlesAndEps' => 'Kislemezek és EP-k',
-			'music.discography.live' => 'Élő',
-			'music.discography.compilations' => 'Válogatások',
-			'watchTogether.title' => 'Watch Together (Közös nézés)',
-			'watchTogether.description' => 'Nézz tartalmat szinkronban barátaiddal és családoddal',
-			'watchTogether.createRoom' => 'Szoba létrehozása',
-			'watchTogether.creatingRoom' => 'Szoba létrehozása...',
-			'watchTogether.joinRoom' => 'Csatlakozás szobához',
-			'watchTogether.joiningRoom' => 'Csatlakozás a szobához...',
-			'watchTogether.connecting' => 'Csatlakozás...',
-			'watchTogether.relayPublic' => 'A szobák a nyilvános Open Watch Party-reléket használják.',
-			'watchTogether.relayCustom' => ({required Object url}) => 'A szobák a saját relédet használják: ${url}.',
-			'watchTogether.recentRooms' => 'Legutóbbi szobák',
-			'watchTogether.roomActions' => 'Szobaműveletek',
-			'watchTogether.renameRoom' => 'Szoba átnevezése',
-			'watchTogether.removeRoom' => 'Eltávolítás',
-			'watchTogether.enterRoomCode' => 'Add meg a házigazdától kapott 6 karakteres kódot.',
-			'watchTogether.roomCode' => 'Szobakód',
-			'watchTogether.paste' => 'Beillesztés',
-			'watchTogether.noCodeInClipboard' => 'A vágólapon nincs szobakód',
-			'watchTogether.copyCode' => 'Kód másolása',
-			'watchTogether.codeCopied' => 'Szobakód másolva',
-			'watchTogether.shareInvite' => 'Meghívó megosztása',
-			'watchTogether.inviteCopied' => 'Meghívó másolva. Illeszd be egy üzenetbe.',
-			'watchTogether.inviteMessage' => ({required Object code}) => 'Csatlakozz a Watch Together-szobámhoz a Plezyben: nyisd meg a Watch Together (Közös nézés) menüt, válaszd a Csatlakozás szobához lehetőséget, és írd be ezt a kódot: ${code}.',
-			'watchTogether.openSessionControls' => 'Watch Together munkamenet-vezérlők megnyitása',
-			'watchTogether.reconnecting' => 'Újracsatlakozás...',
-			'watchTogether.reconnectingDescription' => 'Megszakadt a kapcsolat. Automatikusan visszacsatlakozol a szobához.',
+			'music.stopPlayback' => 'LejÃ¡tszÃ¡s leÃ¡llÃ­tÃ¡sa',
+			'music.previousTrack' => 'ElÅ‘zÅ‘ szÃ¡m',
+			'music.nextTrack' => 'KÃ¶vetkezÅ‘ szÃ¡m',
+			'music.repeat' => 'IsmÃ©tlÃ©s',
+			'music.repeatAll' => 'Ã–sszes ismÃ©tlÃ©se',
+			'music.repeatOne' => 'Egy szÃ¡m ismÃ©tlÃ©se',
+			'music.instantMixNoServer' => 'Nem Ã©rhetÅ‘ el szerver az azonnali mixhez',
+			'music.instantMixFailed' => 'Nem sikerÃ¼lt betÃ¶lteni az azonnali mixet',
+			'music.instantMixEmpty' => 'Az azonnali mix nem adott vissza zeneszÃ¡mokat',
+			'music.noAudioUrl' => ({required Object track}) => 'Nem Ã©rhetÅ‘ el hang-URL ehhez: ${track}',
+			'music.discography.singlesAndEps' => 'Kislemezek Ã©s EP-k',
+			'music.discography.live' => 'Ã‰lÅ‘',
+			'music.discography.compilations' => 'VÃ¡logatÃ¡sok',
+			'watchTogether.title' => 'Watch Together (KÃ¶zÃ¶s nÃ©zÃ©s)',
+			'watchTogether.description' => 'NÃ©zz tartalmat szinkronban barÃ¡taiddal Ã©s csalÃ¡doddal',
+			'watchTogether.createRoom' => 'Szoba lÃ©trehozÃ¡sa',
+			'watchTogether.creatingRoom' => 'Szoba lÃ©trehozÃ¡sa...',
+			'watchTogether.joinRoom' => 'CsatlakozÃ¡s szobÃ¡hoz',
+			'watchTogether.joiningRoom' => 'CsatlakozÃ¡s a szobÃ¡hoz...',
+			'watchTogether.connecting' => 'CsatlakozÃ¡s...',
+			'watchTogether.relayPublic' => 'A szobÃ¡k a nyilvÃ¡nos Open Watch Party-relÃ©ket hasznÃ¡ljÃ¡k.',
+			'watchTogether.relayCustom' => ({required Object url}) => 'A szobÃ¡k a sajÃ¡t relÃ©det hasznÃ¡ljÃ¡k: ${url}.',
+			'watchTogether.recentRooms' => 'LegutÃ³bbi szobÃ¡k',
+			'watchTogether.roomActions' => 'SzobamÅ±veletek',
+			'watchTogether.renameRoom' => 'Szoba Ã¡tnevezÃ©se',
+			'watchTogether.removeRoom' => 'EltÃ¡volÃ­tÃ¡s',
+			'watchTogether.enterRoomCode' => 'Add meg a hÃ¡zigazdÃ¡tÃ³l kapott 6 karakteres kÃ³dot.',
+			'watchTogether.roomCode' => 'SzobakÃ³d',
+			'watchTogether.paste' => 'BeillesztÃ©s',
+			'watchTogether.noCodeInClipboard' => 'A vÃ¡gÃ³lapon nincs szobakÃ³d',
+			'watchTogether.copyCode' => 'KÃ³d mÃ¡solÃ¡sa',
+			'watchTogether.codeCopied' => 'SzobakÃ³d mÃ¡solva',
+			'watchTogether.shareInvite' => 'MeghÃ­vÃ³ megosztÃ¡sa',
+			'watchTogether.inviteCopied' => 'MeghÃ­vÃ³ mÃ¡solva. Illeszd be egy Ã¼zenetbe.',
+			'watchTogether.inviteMessage' => ({required Object code}) => 'Csatlakozz a Watch Together-szobÃ¡mhoz a Plezyben: nyisd meg a Watch Together (KÃ¶zÃ¶s nÃ©zÃ©s) menÃ¼t, vÃ¡laszd a CsatlakozÃ¡s szobÃ¡hoz lehetÅ‘sÃ©get, Ã©s Ã­rd be ezt a kÃ³dot: ${code}.',
+			'watchTogether.openSessionControls' => 'Watch Together munkamenet-vezÃ©rlÅ‘k megnyitÃ¡sa',
+			'watchTogether.reconnecting' => 'ÃšjracsatlakozÃ¡s...',
+			'watchTogether.reconnectingDescription' => 'Megszakadt a kapcsolat. Automatikusan visszacsatlakozol a szobÃ¡hoz.',
 			'watchTogether.connected' => 'Csatlakozva',
 			'watchTogether.disconnected' => 'Kapcsolat bontva',
-			'watchTogether.youAreHost' => 'Te vagy a házigazda',
-			'watchTogether.hostedBy' => ({required Object name}) => 'Házigazda: ${name}',
-			'watchTogether.hostControlsPlayback' => 'A házigazda vezérli a lejátszást',
-			'watchTogether.anyoneCanControl' => 'Bárki vezérelheti a lejátszást',
-			'watchTogether.roomLocked' => 'Szoba zárolva',
+			'watchTogether.youAreHost' => 'Te vagy a hÃ¡zigazda',
+			'watchTogether.hostedBy' => ({required Object name}) => 'HÃ¡zigazda: ${name}',
+			'watchTogether.hostControlsPlayback' => 'A hÃ¡zigazda vezÃ©rli a lejÃ¡tszÃ¡st',
+			'watchTogether.anyoneCanControl' => 'BÃ¡rki vezÃ©relheti a lejÃ¡tszÃ¡st',
+			'watchTogether.roomLocked' => 'Szoba zÃ¡rolva',
 			'watchTogether.nowPlaying' => 'Most megy',
-			'watchTogether.nothingPlaying' => 'Nincs lejátszás',
-			'watchTogether.nothingPlayingHost' => 'Játssz le valamit bármelyik könyvtárból, hogy megoszd a szobával.',
-			'watchTogether.nothingPlayingGuest' => 'Amikor a házigazda lejátszik valamit, itt fog megnyílni.',
-			'watchTogether.notShareable' => 'Ehhez a videóhoz nincs katalógusbeli egyezés, ezért csak azok tudják lejátszani, akik hozzáférnek ugyanahhoz a szerverhez.',
-			'watchTogether.searching' => 'A videó keresése a könyvtáraidban...',
-			'watchTogether.yourCopy' => 'A saját példányod',
-			'watchTogether.sharingYourCopy' => 'A saját példányodat osztod meg',
-			'watchTogether.playingOtherLength' => ({required Object difference}) => 'Saját példányod lejátszása (${difference})',
-			'watchTogether.mismatchTitle' => 'A példányod hossza eltér',
-			'watchTogether.mismatchDescription' => ({required Object difference}) => 'A legközelebbi példányod ${difference}, mint a szoba videója. Lehet, hogy más vágás vagy változat.',
-			'watchTogether.playAnyway' => 'Lejátszás mégis',
-			'watchTogether.chooseAnotherCopy' => 'Másik példány választása',
-			'watchTogether.dontPlay' => 'Ne játszd le',
-			'watchTogether.unavailableTitle' => 'Ez a videó nincs meg neked',
-			'watchTogether.unavailableDescription' => 'A Plezy nem találta meg a könyvtáraidban. Válassz ki magad egy példányt, vagy keress újra.',
-			'watchTogether.chooseCopy' => 'Példány választása',
-			'watchTogether.searchAgain' => 'Keresés újra',
-			'watchTogether.noCandidates' => 'Nem található példány a könyvtáraidban.',
-			'watchTogether.choiceFailed' => 'Nem sikerült lejátszani ezt a példányt a szobának',
-			'watchTogether.lengthLonger' => ({required Object duration}) => '${duration} különbséggel hosszabb',
-			'watchTogether.lengthShorter' => ({required Object duration}) => '${duration} különbséggel rövidebb',
-			'watchTogether.lengthSame' => 'Azonos hosszúságú',
-			'watchTogether.lengthUnknown' => 'Ismeretlen hosszúságú',
-			'watchTogether.joinCurrentPlayback' => 'Csatlakozás a jelenlegi lejátszáshoz',
-			'watchTogether.joinCurrentPlaybackDescription' => 'Visszatérés ahhoz, amit a házigazda éppen néz',
-			'watchTogether.stopMedia' => 'Videó leállítása mindenkinél',
-			'watchTogether.syncOffset' => 'Szinkroneltolás',
-			'watchTogether.syncOffsetDescription' => 'Told el a videódat, ha a szobához képest előrébb jár vagy lemarad.',
-			'watchTogether.offsetHint' => ({required Object difference}) => 'A példányod ${difference}, mint a szoba videója.',
-			'watchTogether.applyDifference' => ({required Object offset}) => '${offset} alkalmazása',
+			'watchTogether.nothingPlaying' => 'Nincs lejÃ¡tszÃ¡s',
+			'watchTogether.nothingPlayingHost' => 'JÃ¡tssz le valamit bÃ¡rmelyik kÃ¶nyvtÃ¡rbÃ³l, hogy megoszd a szobÃ¡val.',
+			'watchTogether.nothingPlayingGuest' => 'Amikor a hÃ¡zigazda lejÃ¡tszik valamit, itt fog megnyÃ­lni.',
+			'watchTogether.notShareable' => 'Ehhez a videÃ³hoz nincs katalÃ³gusbeli egyezÃ©s, ezÃ©rt csak azok tudjÃ¡k lejÃ¡tszani, akik hozzÃ¡fÃ©rnek ugyanahhoz a szerverhez.',
+			'watchTogether.searching' => 'A videÃ³ keresÃ©se a kÃ¶nyvtÃ¡raidban...',
+			'watchTogether.yourCopy' => 'A sajÃ¡t pÃ©ldÃ¡nyod',
+			'watchTogether.sharingYourCopy' => 'A sajÃ¡t pÃ©ldÃ¡nyodat osztod meg',
+			'watchTogether.playingOtherLength' => ({required Object difference}) => 'SajÃ¡t pÃ©ldÃ¡nyod lejÃ¡tszÃ¡sa (${difference})',
+			'watchTogether.mismatchTitle' => 'A pÃ©ldÃ¡nyod hossza eltÃ©r',
+			'watchTogether.mismatchDescription' => ({required Object difference}) => 'A legkÃ¶zelebbi pÃ©ldÃ¡nyod ${difference}, mint a szoba videÃ³ja. Lehet, hogy mÃ¡s vÃ¡gÃ¡s vagy vÃ¡ltozat.',
+			'watchTogether.playAnyway' => 'LejÃ¡tszÃ¡s mÃ©gis',
+			'watchTogether.chooseAnotherCopy' => 'MÃ¡sik pÃ©ldÃ¡ny vÃ¡lasztÃ¡sa',
+			'watchTogether.dontPlay' => 'Ne jÃ¡tszd le',
+			'watchTogether.unavailableTitle' => 'Ez a videÃ³ nincs meg neked',
+			'watchTogether.unavailableDescription' => 'A Frenzy nem talÃ¡lta meg a kÃ¶nyvtÃ¡raidban. VÃ¡lassz ki magad egy pÃ©ldÃ¡nyt, vagy keress Ãºjra.',
+			'watchTogether.chooseCopy' => 'PÃ©ldÃ¡ny vÃ¡lasztÃ¡sa',
+			'watchTogether.searchAgain' => 'KeresÃ©s Ãºjra',
+			'watchTogether.noCandidates' => 'Nem talÃ¡lhatÃ³ pÃ©ldÃ¡ny a kÃ¶nyvtÃ¡raidban.',
+			'watchTogether.choiceFailed' => 'Nem sikerÃ¼lt lejÃ¡tszani ezt a pÃ©ldÃ¡nyt a szobÃ¡nak',
+			'watchTogether.lengthLonger' => ({required Object duration}) => '${duration} kÃ¼lÃ¶nbsÃ©ggel hosszabb',
+			'watchTogether.lengthShorter' => ({required Object duration}) => '${duration} kÃ¼lÃ¶nbsÃ©ggel rÃ¶videbb',
+			'watchTogether.lengthSame' => 'Azonos hosszÃºsÃ¡gÃº',
+			'watchTogether.lengthUnknown' => 'Ismeretlen hosszÃºsÃ¡gÃº',
+			'watchTogether.joinCurrentPlayback' => 'CsatlakozÃ¡s a jelenlegi lejÃ¡tszÃ¡shoz',
+			'watchTogether.joinCurrentPlaybackDescription' => 'VisszatÃ©rÃ©s ahhoz, amit a hÃ¡zigazda Ã©ppen nÃ©z',
+			'watchTogether.stopMedia' => 'VideÃ³ leÃ¡llÃ­tÃ¡sa mindenkinÃ©l',
+			'watchTogether.syncOffset' => 'SzinkroneltolÃ¡s',
+			'watchTogether.syncOffsetDescription' => 'Told el a videÃ³dat, ha a szobÃ¡hoz kÃ©pest elÅ‘rÃ©bb jÃ¡r vagy lemarad.',
+			'watchTogether.offsetHint' => ({required Object difference}) => 'A pÃ©ldÃ¡nyod ${difference}, mint a szoba videÃ³ja.',
+			'watchTogether.applyDifference' => ({required Object offset}) => '${offset} alkalmazÃ¡sa',
 			'watchTogether.offsetMinusSecond' => '-1 mp',
 			'watchTogether.offsetMinusTenth' => '-100 ms',
 			'watchTogether.offsetPlusTenth' => '+100 ms',
 			'watchTogether.offsetPlusSecond' => '+1 mp',
-			'watchTogether.participants' => 'Résztvevők',
-			'watchTogether.participantCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: '${n} résztvevő', other: '${n} résztvevő', ), 
-			'watchTogether.hostBadge' => 'HÁZIGAZDA',
+			'watchTogether.participants' => 'RÃ©sztvevÅ‘k',
+			'watchTogether.participantCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('hu'))(n, one: '${n} rÃ©sztvevÅ‘', other: '${n} rÃ©sztvevÅ‘', ), 
+			'watchTogether.hostBadge' => 'HÃZIGAZDA',
 			'watchTogether.nameYou' => ({required Object name}) => '${name} (te)',
-			'watchTogether.playerIdle' => 'Tétlen',
-			'watchTogether.playerLoading' => 'Betöltés',
-			'watchTogether.playerReady' => 'Kész',
-			'watchTogether.playerBuffering' => 'Pufferelés',
-			'watchTogether.matchSearching' => 'Keresés',
-			'watchTogether.matchMatched' => 'Megvan a videó',
-			'watchTogether.matchMismatched' => 'Eltérő hosszúságú',
-			'watchTogether.matchUnavailable' => 'Nincs meg a videó',
-			'watchTogether.participantOffset' => ({required Object offset}) => 'Eltolás: ${offset}',
-			'watchTogether.makeHost' => 'Házigazdává tétel',
-			'watchTogether.makeHostQuestion' => 'Átadod a házigazdaságot?',
-			'watchTogether.makeHostConfirm' => ({required Object name}) => '${name} vezérli majd a lejátszást és a munkamenetet mindenki számára.',
-			'watchTogether.transfer' => 'Átadás',
-			'watchTogether.removeParticipant' => 'Eltávolítás a szobából',
-			'watchTogether.removeParticipantQuestion' => ({required Object name}) => '${name} eltávolítása?',
-			'watchTogether.removeParticipantConfirm' => ({required Object name}) => '${name} kikerül a szobából. A kóddal újra csatlakozhat, hacsak nem zárolod a szobát.',
-			'watchTogether.remove' => 'Eltávolítás',
-			'watchTogether.roomSettings' => 'Szobabeállítások',
-			'watchTogether.letEveryoneControl' => 'Mindenki vezérelheti a lejátszást',
-			'watchTogether.lockRoom' => 'Szoba zárolása',
-			'watchTogether.lockRoomDescription' => 'Új résztvevők nem csatlakozhatnak',
-			'watchTogether.leaveRoom' => 'Kilépés a szobából',
-			'watchTogether.leaveRoomQuestion' => 'Kilépsz a szobából?',
-			'watchTogether.leaveRoomConfirm' => 'A szobakóddal újra csatlakozhatsz.',
-			'watchTogether.leave' => 'Kilépés',
-			'watchTogether.endRoom' => 'Szoba bezárása',
-			'watchTogether.endRoomQuestion' => 'Bezárod a szobát?',
-			'watchTogether.endRoomConfirm' => 'Ezzel mindenki számára bezárod a szobát.',
-			'watchTogether.end' => 'Befejezés',
-			'watchTogether.playBlockedTitle' => 'A lejátszás nem indult el',
-			'watchTogether.playBlockedDescription' => 'Nyomd meg a lejátszás gombot, hogy együtt nézhesd a szobával.',
-			'watchTogether.notices.pressedPlay' => ({required Object name}) => '${name} elindította a lejátszást',
-			'watchTogether.notices.playbackStarted' => 'A lejátszás elindult',
-			'watchTogether.notices.paused' => ({required Object name}) => '${name} szüneteltette a lejátszást',
-			'watchTogether.notices.playbackPaused' => 'A lejátszás szünetel',
+			'watchTogether.playerIdle' => 'TÃ©tlen',
+			'watchTogether.playerLoading' => 'BetÃ¶ltÃ©s',
+			'watchTogether.playerReady' => 'KÃ©sz',
+			'watchTogether.playerBuffering' => 'PufferelÃ©s',
+			'watchTogether.matchSearching' => 'KeresÃ©s',
+			'watchTogether.matchMatched' => 'Megvan a videÃ³',
+			'watchTogether.matchMismatched' => 'EltÃ©rÅ‘ hosszÃºsÃ¡gÃº',
+			'watchTogether.matchUnavailable' => 'Nincs meg a videÃ³',
+			'watchTogether.participantOffset' => ({required Object offset}) => 'EltolÃ¡s: ${offset}',
+			'watchTogether.makeHost' => 'HÃ¡zigazdÃ¡vÃ¡ tÃ©tel',
+			'watchTogether.makeHostQuestion' => 'Ãtadod a hÃ¡zigazdasÃ¡got?',
+			'watchTogether.makeHostConfirm' => ({required Object name}) => '${name} vezÃ©rli majd a lejÃ¡tszÃ¡st Ã©s a munkamenetet mindenki szÃ¡mÃ¡ra.',
+			'watchTogether.transfer' => 'ÃtadÃ¡s',
+			'watchTogether.removeParticipant' => 'EltÃ¡volÃ­tÃ¡s a szobÃ¡bÃ³l',
+			'watchTogether.removeParticipantQuestion' => ({required Object name}) => '${name} eltÃ¡volÃ­tÃ¡sa?',
+			'watchTogether.removeParticipantConfirm' => ({required Object name}) => '${name} kikerÃ¼l a szobÃ¡bÃ³l. A kÃ³ddal Ãºjra csatlakozhat, hacsak nem zÃ¡rolod a szobÃ¡t.',
+			'watchTogether.remove' => 'EltÃ¡volÃ­tÃ¡s',
+			'watchTogether.roomSettings' => 'SzobabeÃ¡llÃ­tÃ¡sok',
+			'watchTogether.letEveryoneControl' => 'Mindenki vezÃ©relheti a lejÃ¡tszÃ¡st',
+			'watchTogether.lockRoom' => 'Szoba zÃ¡rolÃ¡sa',
+			'watchTogether.lockRoomDescription' => 'Ãšj rÃ©sztvevÅ‘k nem csatlakozhatnak',
+			'watchTogether.leaveRoom' => 'KilÃ©pÃ©s a szobÃ¡bÃ³l',
+			'watchTogether.leaveRoomQuestion' => 'KilÃ©psz a szobÃ¡bÃ³l?',
+			'watchTogether.leaveRoomConfirm' => 'A szobakÃ³ddal Ãºjra csatlakozhatsz.',
+			'watchTogether.leave' => 'KilÃ©pÃ©s',
+			'watchTogether.endRoom' => 'Szoba bezÃ¡rÃ¡sa',
+			'watchTogether.endRoomQuestion' => 'BezÃ¡rod a szobÃ¡t?',
+			'watchTogether.endRoomConfirm' => 'Ezzel mindenki szÃ¡mÃ¡ra bezÃ¡rod a szobÃ¡t.',
+			'watchTogether.end' => 'BefejezÃ©s',
+			'watchTogether.playBlockedTitle' => 'A lejÃ¡tszÃ¡s nem indult el',
+			'watchTogether.playBlockedDescription' => 'Nyomd meg a lejÃ¡tszÃ¡s gombot, hogy egyÃ¼tt nÃ©zhesd a szobÃ¡val.',
+			'watchTogether.notices.pressedPlay' => ({required Object name}) => '${name} elindÃ­totta a lejÃ¡tszÃ¡st',
+			'watchTogether.notices.playbackStarted' => 'A lejÃ¡tszÃ¡s elindult',
+			'watchTogether.notices.paused' => ({required Object name}) => '${name} szÃ¼neteltette a lejÃ¡tszÃ¡st',
+			'watchTogether.notices.playbackPaused' => 'A lejÃ¡tszÃ¡s szÃ¼netel',
 			'watchTogether.notices.jumpedTo' => ({required Object name, required Object position}) => '${name} ide ugrott: ${position}',
-			'watchTogether.notices.roomJumpedTo' => ({required Object position}) => 'Ugrás ide: ${position}',
-			'watchTogether.notices.changedSpeed' => ({required Object name, required Object speed}) => '${name} a sebességet ${speed} értékre állította',
-			'watchTogether.notices.speedChanged' => ({required Object speed}) => 'Sebesség beállítva: ${speed}',
-			'watchTogether.notices.startedMedia' => ({required Object name, required Object title}) => '${name} elindította: ${title}',
+			'watchTogether.notices.roomJumpedTo' => ({required Object position}) => 'UgrÃ¡s ide: ${position}',
+			'watchTogether.notices.changedSpeed' => ({required Object name, required Object speed}) => '${name} a sebessÃ©get ${speed} Ã©rtÃ©kre Ã¡llÃ­totta',
+			'watchTogether.notices.speedChanged' => ({required Object speed}) => 'SebessÃ©g beÃ¡llÃ­tva: ${speed}',
+			'watchTogether.notices.startedMedia' => ({required Object name, required Object title}) => '${name} elindÃ­totta: ${title}',
 			'watchTogether.notices.mediaStarted' => ({required Object title}) => 'Most megy: ${title}',
-			'watchTogether.notices.stoppedMedia' => ({required Object name}) => '${name} leállította a videót',
-			'watchTogether.notices.mediaStopped' => 'A videó leállt',
-			'watchTogether.notices.waitingFor' => ({required Object name}) => 'Várakozás: ${name}...',
-			'watchTogether.notices.waitingForSomeone' => 'Várakozás a lemaradókra...',
-			'watchTogether.notices.finished' => 'Befejeződött',
-			'watchTogether.notices.hostChangedTo' => ({required Object name}) => '${name} lett a házigazda',
-			'watchTogether.notices.youAreNowHost' => 'Mostantól te vagy a házigazda',
+			'watchTogether.notices.stoppedMedia' => ({required Object name}) => '${name} leÃ¡llÃ­totta a videÃ³t',
+			'watchTogether.notices.mediaStopped' => 'A videÃ³ leÃ¡llt',
+			'watchTogether.notices.waitingFor' => ({required Object name}) => 'VÃ¡rakozÃ¡s: ${name}...',
+			'watchTogether.notices.waitingForSomeone' => 'VÃ¡rakozÃ¡s a lemaradÃ³kra...',
+			'watchTogether.notices.finished' => 'BefejezÅ‘dÃ¶tt',
+			'watchTogether.notices.hostChangedTo' => ({required Object name}) => '${name} lett a hÃ¡zigazda',
+			'watchTogether.notices.youAreNowHost' => 'MostantÃ³l te vagy a hÃ¡zigazda',
 			'watchTogether.notices.joined' => ({required Object name}) => '${name} csatlakozott',
-			'watchTogether.notices.left' => ({required Object name}) => '${name} kilépett',
-			'watchTogether.notices.controlRefused' => 'Csak a házigazda vezérelheti a lejátszást',
-			'watchTogether.notices.searchFailed' => 'Néhány szerveren nem sikerült megkeresni a szoba videóját',
-			'watchTogether.notices.playBlocked' => 'Az indításhoz nyomd meg a lejátszás gombot',
-			'watchTogether.notices.shareFailed' => 'Nem sikerült megosztani ezt a videót a szobával',
-			'watchTogether.notices.downloadNotShared' => 'A letöltések nem oszthatók meg a szobával, amíg a szerverük nem érhető el',
-			'watchTogether.notices.openFailed' => 'Nem sikerült megnyitni a szoba videóját',
-			'watchTogether.ended.ended' => 'A házigazda bezárta a szobát',
-			'watchTogether.ended.kicked' => 'Eltávolítottak a szobából',
-			'watchTogether.ended.expired' => 'A szoba lejárt',
-			'watchTogether.ended.replaced' => 'Egy másik eszközön csatlakoztál ehhez a szobához',
-			'watchTogether.ended.lost' => 'Megszakadt a kapcsolat a szobával',
-			'watchTogether.errors.invalidCode' => 'Ez nem szobakód. A kód 6 betűből és számjegyből áll, 0, 1, I, L és O nélkül.',
-			'watchTogether.errors.roomNotFound' => 'Nincs ilyen kódú szoba. Lehet, hogy már bezárták.',
+			'watchTogether.notices.left' => ({required Object name}) => '${name} kilÃ©pett',
+			'watchTogether.notices.controlRefused' => 'Csak a hÃ¡zigazda vezÃ©relheti a lejÃ¡tszÃ¡st',
+			'watchTogether.notices.searchFailed' => 'NÃ©hÃ¡ny szerveren nem sikerÃ¼lt megkeresni a szoba videÃ³jÃ¡t',
+			'watchTogether.notices.playBlocked' => 'Az indÃ­tÃ¡shoz nyomd meg a lejÃ¡tszÃ¡s gombot',
+			'watchTogether.notices.shareFailed' => 'Nem sikerÃ¼lt megosztani ezt a videÃ³t a szobÃ¡val',
+			'watchTogether.notices.downloadNotShared' => 'A letÃ¶ltÃ©sek nem oszthatÃ³k meg a szobÃ¡val, amÃ­g a szerverÃ¼k nem Ã©rhetÅ‘ el',
+			'watchTogether.notices.openFailed' => 'Nem sikerÃ¼lt megnyitni a szoba videÃ³jÃ¡t',
+			'watchTogether.ended.ended' => 'A hÃ¡zigazda bezÃ¡rta a szobÃ¡t',
+			'watchTogether.ended.kicked' => 'EltÃ¡volÃ­tottak a szobÃ¡bÃ³l',
+			'watchTogether.ended.expired' => 'A szoba lejÃ¡rt',
+			'watchTogether.ended.replaced' => 'Egy mÃ¡sik eszkÃ¶zÃ¶n csatlakoztÃ¡l ehhez a szobÃ¡hoz',
+			'watchTogether.ended.lost' => 'Megszakadt a kapcsolat a szobÃ¡val',
+			'watchTogether.errors.invalidCode' => 'Ez nem szobakÃ³d. A kÃ³d 6 betÅ±bÅ‘l Ã©s szÃ¡mjegybÅ‘l Ã¡ll, 0, 1, I, L Ã©s O nÃ©lkÃ¼l.',
+			'watchTogether.errors.roomNotFound' => 'Nincs ilyen kÃ³dÃº szoba. Lehet, hogy mÃ¡r bezÃ¡rtÃ¡k.',
 			'watchTogether.errors.roomFull' => 'Ez a szoba megtelt.',
-			'watchTogether.errors.roomLocked' => 'A házigazda zárolta ezt a szobát.',
-			'watchTogether.errors.relayFull' => 'A Watch Together jelenleg túlterhelt. Próbáld újra később.',
-			'watchTogether.errors.unreachable' => 'Nem sikerült elérni a Watch Together-relét. Ellenőrizd a kapcsolatot.',
-			'watchTogether.errors.rateLimited' => 'Túl sok próbálkozás. Várj egy kicsit, majd próbáld újra.',
-			'watchTogether.errors.clientBlocked' => 'A Plezy ezen verziója nem tudja használni a relét. Frissítsd az alkalmazást.',
-			'watchTogether.errors.forbidden' => 'Ezt csak a házigazda teheti meg.',
-			'watchTogether.errors.notInRoom' => 'Nem vagy szobában.',
-			'watchTogether.errors.alreadyInRoom' => 'Már egy szobában vagy.',
-			'watchTogether.errors.resumeFailed' => 'Nem sikerült visszacsatlakozni a szobához.',
-			'watchTogether.errors.unsupported' => 'A relé ezt nem támogatja.',
-			'watchTogether.errors.generic' => 'Hiba történt. Próbáld újra.',
-			'watchTogether.untitledEpisode' => ({required Object number}) => '${number}. epizód',
-			'downloads.title' => 'Letöltések',
-			'downloads.manage' => 'Kezelés',
+			'watchTogether.errors.roomLocked' => 'A hÃ¡zigazda zÃ¡rolta ezt a szobÃ¡t.',
+			'watchTogether.errors.relayFull' => 'A Watch Together jelenleg tÃºlterhelt. PrÃ³bÃ¡ld Ãºjra kÃ©sÅ‘bb.',
+			'watchTogether.errors.unreachable' => 'Nem sikerÃ¼lt elÃ©rni a Watch Together-relÃ©t. EllenÅ‘rizd a kapcsolatot.',
+			'watchTogether.errors.rateLimited' => 'TÃºl sok prÃ³bÃ¡lkozÃ¡s. VÃ¡rj egy kicsit, majd prÃ³bÃ¡ld Ãºjra.',
+			'watchTogether.errors.clientBlocked' => 'A Frenzy ezen verziÃ³ja nem tudja hasznÃ¡lni a relÃ©t. FrissÃ­tsd az alkalmazÃ¡st.',
+			'watchTogether.errors.forbidden' => 'Ezt csak a hÃ¡zigazda teheti meg.',
+			'watchTogether.errors.notInRoom' => 'Nem vagy szobÃ¡ban.',
+			'watchTogether.errors.alreadyInRoom' => 'MÃ¡r egy szobÃ¡ban vagy.',
+			'watchTogether.errors.resumeFailed' => 'Nem sikerÃ¼lt visszacsatlakozni a szobÃ¡hoz.',
+			'watchTogether.errors.unsupported' => 'A relÃ© ezt nem tÃ¡mogatja.',
+			'watchTogether.errors.generic' => 'Hiba tÃ¶rtÃ©nt. PrÃ³bÃ¡ld Ãºjra.',
+			'watchTogether.untitledEpisode' => ({required Object number}) => '${number}. epizÃ³d',
+			'downloads.title' => 'LetÃ¶ltÃ©sek',
+			'downloads.manage' => 'KezelÃ©s',
 			'downloads.tvShows' => 'TV-sorozatok',
 			'downloads.movies' => 'Filmek',
 			'downloads.music' => 'Zene',
-			'downloads.tracksQueued' => ({required Object count}) => '${count} zeneszám letöltésre sorba állítva',
-			'downloads.noDownloads' => 'Még nincsenek letöltések',
-			'downloads.noDownloadsDescription' => 'A letöltött tartalmak itt jelennek meg az offline megtekintéshez',
-			'downloads.downloadNow' => 'Letöltés',
-			'downloads.deleteDownload' => 'Letöltés törlése',
-			'downloads.retryDownload' => 'Letöltés újrapróbálása',
-			'downloads.downloadQueued' => 'Letöltés sorba állítva',
-			'downloads.downloadResumed' => 'Letöltés folytatva',
-			'downloads.serverErrorBitrate' => 'Szerverhiba: a fájl meghaladhatja a távoli bitrátakorlátot',
-			'downloads.storageFull' => 'A letöltések leálltak a szabad tárhely védelme érdekében. Szabadíts fel helyet, vagy válassz másik letöltési helyet, majd próbáld újra.',
-			'downloads.storageUnavailable' => 'A letöltések leálltak, mert a rendelkezésre álló tárhely nem ellenőrizhető. Ellenőrizd a letöltési helyet, majd próbáld újra.',
-			'downloads.episodesQueued' => ({required Object count}) => '${count} epizód letöltésre sorba állítva',
-			'downloads.downloadDeleted' => 'Letöltés törölve',
-			'downloads.deleteConfirm' => ({required Object title}) => 'Törlöd a következőt: "${title}" erről az eszközről?',
-			'downloads.deleteCollectionDownloads' => 'Letöltések törlése',
-			'downloads.deleteCollectionDownloadsConfirm' => ({required Object title}) => 'Törlöd a(z) "${title}" összes letöltését erről az eszközről?',
-			'downloads.collectionDownloadsDeleted' => 'Letöltések törölve',
-			'downloads.cancelledDownloadTitle' => 'Megszakított letöltés',
-			'downloads.cancelledDownloadMessage' => 'Ez a letöltés meg lett szakítva. Mit szeretnél tenni?',
-			'downloads.allEpisodesAlreadyDownloaded' => 'Minden epizód le van töltve',
-			'downloads.resumeDownload' => 'Letöltés folytatása',
-			'downloads.cancelledDownload' => 'Megszakított letöltés',
-			'downloads.syncingFile' => ({required Object file, required Object status}) => '${file} (${status} szinkronizálása)',
-			'downloads.downloadedFileClickToComplete' => ({required Object file}) => 'Letöltve: ${file} - Kattints a befejezéshez',
-			'downloads.partialDownloadClickToComplete' => 'Részben letöltve - Kattints a befejezéshez',
-			'downloads.deleting' => 'Törlés...',
-			'downloads.deletingWithProgress' => ({required Object title, required Object current, required Object total}) => '${title} törlése... (${current}/${total})',
-			'downloads.queuedTooltip' => 'Sorban áll',
-			'downloads.queuedFilesTooltip' => ({required Object files}) => 'Sorba állítva: ${files}',
-			'downloads.downloadingTooltip' => 'Letöltés...',
-			'downloads.downloadingFilesTooltip' => ({required Object files}) => 'Letöltés alatt: ${files}',
-			'downloads.noDownloadsTree' => 'Nincsenek letöltések',
-			'downloads.pauseAll' => 'Összes szüneteltetése',
-			'downloads.resumeAll' => 'Összes folytatása',
-			'downloads.retryAll' => 'Összes újrapróbálása',
-			'downloads.retryFailed' => 'Sikertelen letöltések újrapróbálása',
-			'downloads.deleteAll' => 'Összes törlése',
-			'downloads.selectVersion' => 'Verzió kiválasztása',
-			'downloads.allEpisodes' => 'Minden epizód',
-			'downloads.unwatchedOnly' => 'Csak a nem látottak',
-			'downloads.nextNUnwatched' => ({required Object count}) => 'A következő ${count} nem látott epizód',
-			'downloads.customAmount' => 'Egyéni mennyiség...',
-			'downloads.includeSpecials' => 'Különkiadások is',
-			'downloads.howManyEpisodes' => 'Hány epizód?',
-			'downloads.invalidEpisodeCount' => 'Adj meg egy érvényes epizódszámot.',
-			'downloads.keepSynced' => 'Szinkronban tartás',
-			'downloads.downloadOnce' => 'Egyszeri letöltés',
-			'downloads.keepNUnwatched' => ({required Object count}) => '${count} nem látott epizód megtartása',
-			'downloads.editSyncRule' => 'Szinkronizálási szabály szerkesztése',
-			'downloads.removeSyncRule' => 'Szinkronizálási szabály eltávolítása',
-			'downloads.removeSyncRuleConfirm' => ({required Object title}) => 'Leállítod a(z) "${title}" szinkronizálását? A letöltött epizódok megmaradnak.',
-			'downloads.removeListSyncRuleConfirm' => ({required Object title}) => 'Leállítjuk a(z) "${title}" szinkronizálását?',
-			'downloads.deleteSyncRuleDownloads' => 'A kapcsolódó letöltések törlése is',
-			'downloads.deleteSyncRuleDownloadsDescription' => 'A másik szinkronszabály vagy profil által használt letöltések megmaradnak.',
-			'downloads.syncRuleCreated' => ({required Object count}) => 'Szinkronizálási szabály létrehozva — ${count} nem látott epizód megtartása',
-			'downloads.syncRuleUpdated' => 'Szinkronizálási szabály frissítve',
-			'downloads.syncRuleRemoved' => 'Szinkronizálási szabály eltávolítva',
-			'downloads.syncRuleAndDownloadsRemoved' => 'A szinkronszabály és a kapcsolódó letöltések eltávolítva',
-			'downloads.syncRuleCleanupBusy' => 'A szinkronszabályok éppen frissülnek. Próbálja újra egy pillanat múlva.',
-			'downloads.syncRuleCleanupUnavailable' => 'A kapcsolódó letöltések nem azonosíthatók biztonságosan. Csatlakoztassa újra a szervert, és próbálja újra, vagy távolítsa el a szabályt a letöltések törlése nélkül.',
-			'downloads.syncedNewEpisodes' => ({required Object count, required Object title}) => '${count} új epizód szinkronizálva a következőhöz: ${title}',
-			'downloads.activeSyncRules' => 'Szinkronizálási szabályok',
-			'downloads.noSyncRules' => 'Nincsenek szinkronizálási szabályok',
-			'downloads.manageSyncRule' => 'Szinkronizálás kezelése',
-			'downloads.editEpisodeCount' => 'Epizódszám',
-			'downloads.editSyncFilter' => 'Szinkronizálási szűrő',
-			'downloads.syncAllItems' => 'Minden elem szinkronizálása',
-			'downloads.syncUnwatchedItems' => 'Nem látott elemek szinkronizálása',
-			'downloads.syncRuleServerContext' => ({required Object server, required Object status}) => 'Szerver: ${server} • ${status}',
-			'downloads.syncRuleAvailable' => 'Elérhető',
+			'downloads.tracksQueued' => ({required Object count}) => '${count} zeneszÃ¡m letÃ¶ltÃ©sre sorba Ã¡llÃ­tva',
+			'downloads.noDownloads' => 'MÃ©g nincsenek letÃ¶ltÃ©sek',
+			'downloads.noDownloadsDescription' => 'A letÃ¶ltÃ¶tt tartalmak itt jelennek meg az offline megtekintÃ©shez',
+			'downloads.downloadNow' => 'LetÃ¶ltÃ©s',
+			'downloads.deleteDownload' => 'LetÃ¶ltÃ©s tÃ¶rlÃ©se',
+			'downloads.retryDownload' => 'LetÃ¶ltÃ©s ÃºjraprÃ³bÃ¡lÃ¡sa',
+			'downloads.downloadQueued' => 'LetÃ¶ltÃ©s sorba Ã¡llÃ­tva',
+			'downloads.downloadResumed' => 'LetÃ¶ltÃ©s folytatva',
+			'downloads.serverErrorBitrate' => 'Szerverhiba: a fÃ¡jl meghaladhatja a tÃ¡voli bitrÃ¡takorlÃ¡tot',
+			'downloads.storageFull' => 'A letÃ¶ltÃ©sek leÃ¡lltak a szabad tÃ¡rhely vÃ©delme Ã©rdekÃ©ben. SzabadÃ­ts fel helyet, vagy vÃ¡lassz mÃ¡sik letÃ¶ltÃ©si helyet, majd prÃ³bÃ¡ld Ãºjra.',
+			'downloads.storageUnavailable' => 'A letÃ¶ltÃ©sek leÃ¡lltak, mert a rendelkezÃ©sre Ã¡llÃ³ tÃ¡rhely nem ellenÅ‘rizhetÅ‘. EllenÅ‘rizd a letÃ¶ltÃ©si helyet, majd prÃ³bÃ¡ld Ãºjra.',
+			'downloads.episodesQueued' => ({required Object count}) => '${count} epizÃ³d letÃ¶ltÃ©sre sorba Ã¡llÃ­tva',
+			'downloads.downloadDeleted' => 'LetÃ¶ltÃ©s tÃ¶rÃ¶lve',
+			'downloads.deleteConfirm' => ({required Object title}) => 'TÃ¶rlÃ¶d a kÃ¶vetkezÅ‘t: "${title}" errÅ‘l az eszkÃ¶zrÅ‘l?',
+			'downloads.deleteCollectionDownloads' => 'LetÃ¶ltÃ©sek tÃ¶rlÃ©se',
+			'downloads.deleteCollectionDownloadsConfirm' => ({required Object title}) => 'TÃ¶rlÃ¶d a(z) "${title}" Ã¶sszes letÃ¶ltÃ©sÃ©t errÅ‘l az eszkÃ¶zrÅ‘l?',
+			'downloads.collectionDownloadsDeleted' => 'LetÃ¶ltÃ©sek tÃ¶rÃ¶lve',
+			'downloads.cancelledDownloadTitle' => 'MegszakÃ­tott letÃ¶ltÃ©s',
+			'downloads.cancelledDownloadMessage' => 'Ez a letÃ¶ltÃ©s meg lett szakÃ­tva. Mit szeretnÃ©l tenni?',
+			'downloads.allEpisodesAlreadyDownloaded' => 'Minden epizÃ³d le van tÃ¶ltve',
+			'downloads.resumeDownload' => 'LetÃ¶ltÃ©s folytatÃ¡sa',
+			'downloads.cancelledDownload' => 'MegszakÃ­tott letÃ¶ltÃ©s',
+			'downloads.syncingFile' => ({required Object file, required Object status}) => '${file} (${status} szinkronizÃ¡lÃ¡sa)',
+			'downloads.downloadedFileClickToComplete' => ({required Object file}) => 'LetÃ¶ltve: ${file} - Kattints a befejezÃ©shez',
+			'downloads.partialDownloadClickToComplete' => 'RÃ©szben letÃ¶ltve - Kattints a befejezÃ©shez',
+			'downloads.deleting' => 'TÃ¶rlÃ©s...',
+			'downloads.deletingWithProgress' => ({required Object title, required Object current, required Object total}) => '${title} tÃ¶rlÃ©se... (${current}/${total})',
+			'downloads.queuedTooltip' => 'Sorban Ã¡ll',
+			'downloads.queuedFilesTooltip' => ({required Object files}) => 'Sorba Ã¡llÃ­tva: ${files}',
+			'downloads.downloadingTooltip' => 'LetÃ¶ltÃ©s...',
+			'downloads.downloadingFilesTooltip' => ({required Object files}) => 'LetÃ¶ltÃ©s alatt: ${files}',
+			'downloads.noDownloadsTree' => 'Nincsenek letÃ¶ltÃ©sek',
+			'downloads.pauseAll' => 'Ã–sszes szÃ¼neteltetÃ©se',
+			'downloads.resumeAll' => 'Ã–sszes folytatÃ¡sa',
+			'downloads.retryAll' => 'Ã–sszes ÃºjraprÃ³bÃ¡lÃ¡sa',
+			'downloads.retryFailed' => 'Sikertelen letÃ¶ltÃ©sek ÃºjraprÃ³bÃ¡lÃ¡sa',
+			'downloads.deleteAll' => 'Ã–sszes tÃ¶rlÃ©se',
+			'downloads.selectVersion' => 'VerziÃ³ kivÃ¡lasztÃ¡sa',
+			'downloads.allEpisodes' => 'Minden epizÃ³d',
+			'downloads.unwatchedOnly' => 'Csak a nem lÃ¡tottak',
+			'downloads.nextNUnwatched' => ({required Object count}) => 'A kÃ¶vetkezÅ‘ ${count} nem lÃ¡tott epizÃ³d',
+			'downloads.customAmount' => 'EgyÃ©ni mennyisÃ©g...',
+			'downloads.includeSpecials' => 'KÃ¼lÃ¶nkiadÃ¡sok is',
+			'downloads.howManyEpisodes' => 'HÃ¡ny epizÃ³d?',
+			'downloads.invalidEpisodeCount' => 'Adj meg egy Ã©rvÃ©nyes epizÃ³dszÃ¡mot.',
+			'downloads.keepSynced' => 'Szinkronban tartÃ¡s',
+			'downloads.downloadOnce' => 'Egyszeri letÃ¶ltÃ©s',
+			'downloads.keepNUnwatched' => ({required Object count}) => '${count} nem lÃ¡tott epizÃ³d megtartÃ¡sa',
+			'downloads.editSyncRule' => 'SzinkronizÃ¡lÃ¡si szabÃ¡ly szerkesztÃ©se',
+			'downloads.removeSyncRule' => 'SzinkronizÃ¡lÃ¡si szabÃ¡ly eltÃ¡volÃ­tÃ¡sa',
+			'downloads.removeSyncRuleConfirm' => ({required Object title}) => 'LeÃ¡llÃ­tod a(z) "${title}" szinkronizÃ¡lÃ¡sÃ¡t? A letÃ¶ltÃ¶tt epizÃ³dok megmaradnak.',
+			'downloads.removeListSyncRuleConfirm' => ({required Object title}) => 'LeÃ¡llÃ­tjuk a(z) "${title}" szinkronizÃ¡lÃ¡sÃ¡t?',
+			'downloads.deleteSyncRuleDownloads' => 'A kapcsolÃ³dÃ³ letÃ¶ltÃ©sek tÃ¶rlÃ©se is',
+			'downloads.deleteSyncRuleDownloadsDescription' => 'A mÃ¡sik szinkronszabÃ¡ly vagy profil Ã¡ltal hasznÃ¡lt letÃ¶ltÃ©sek megmaradnak.',
+			'downloads.syncRuleCreated' => ({required Object count}) => 'SzinkronizÃ¡lÃ¡si szabÃ¡ly lÃ©trehozva â€” ${count} nem lÃ¡tott epizÃ³d megtartÃ¡sa',
+			'downloads.syncRuleUpdated' => 'SzinkronizÃ¡lÃ¡si szabÃ¡ly frissÃ­tve',
+			'downloads.syncRuleRemoved' => 'SzinkronizÃ¡lÃ¡si szabÃ¡ly eltÃ¡volÃ­tva',
+			'downloads.syncRuleAndDownloadsRemoved' => 'A szinkronszabÃ¡ly Ã©s a kapcsolÃ³dÃ³ letÃ¶ltÃ©sek eltÃ¡volÃ­tva',
+			'downloads.syncRuleCleanupBusy' => 'A szinkronszabÃ¡lyok Ã©ppen frissÃ¼lnek. PrÃ³bÃ¡lja Ãºjra egy pillanat mÃºlva.',
+			'downloads.syncRuleCleanupUnavailable' => 'A kapcsolÃ³dÃ³ letÃ¶ltÃ©sek nem azonosÃ­thatÃ³k biztonsÃ¡gosan. Csatlakoztassa Ãºjra a szervert, Ã©s prÃ³bÃ¡lja Ãºjra, vagy tÃ¡volÃ­tsa el a szabÃ¡lyt a letÃ¶ltÃ©sek tÃ¶rlÃ©se nÃ©lkÃ¼l.',
+			'downloads.syncedNewEpisodes' => ({required Object count, required Object title}) => '${count} Ãºj epizÃ³d szinkronizÃ¡lva a kÃ¶vetkezÅ‘hÃ¶z: ${title}',
+			'downloads.activeSyncRules' => 'SzinkronizÃ¡lÃ¡si szabÃ¡lyok',
+			'downloads.noSyncRules' => 'Nincsenek szinkronizÃ¡lÃ¡si szabÃ¡lyok',
+			'downloads.manageSyncRule' => 'SzinkronizÃ¡lÃ¡s kezelÃ©se',
+			'downloads.editEpisodeCount' => 'EpizÃ³dszÃ¡m',
+			'downloads.editSyncFilter' => 'SzinkronizÃ¡lÃ¡si szÅ±rÅ‘',
+			'downloads.syncAllItems' => 'Minden elem szinkronizÃ¡lÃ¡sa',
+			'downloads.syncUnwatchedItems' => 'Nem lÃ¡tott elemek szinkronizÃ¡lÃ¡sa',
+			'downloads.syncRuleServerContext' => ({required Object server, required Object status}) => 'Szerver: ${server} â€¢ ${status}',
+			'downloads.syncRuleAvailable' => 'ElÃ©rhetÅ‘',
 			'downloads.syncRuleOffline' => 'Offline',
-			'downloads.syncRuleSignInRequired' => 'Bejelentkezés szükséges',
-			'downloads.syncRuleAccessDenied' => 'Hozzáférés megtagadva',
-			'downloads.syncRuleNotAvailableForProfile' => 'Nem érhető el a jelenlegi profilhoz',
+			'downloads.syncRuleSignInRequired' => 'BejelentkezÃ©s szÃ¼ksÃ©ges',
+			'downloads.syncRuleAccessDenied' => 'HozzÃ¡fÃ©rÃ©s megtagadva',
+			'downloads.syncRuleNotAvailableForProfile' => 'Nem Ã©rhetÅ‘ el a jelenlegi profilhoz',
 			'downloads.syncRuleUnknownServer' => 'Ismeretlen szerver',
-			'downloads.syncRuleListCreated' => 'Szinkronizálási szabály létrehozva',
-			'downloads.backgroundWarning.bannerBlocked' => 'A letöltések leállnak, ha kilépsz az alkalmazásból',
-			'downloads.backgroundWarning.bannerDegraded' => 'A háttérbeli letöltések korlátozottak lehetnek',
-			'downloads.backgroundWarning.bannerAction' => 'Részletek',
-			'downloads.backgroundWarning.sheetTitle' => 'A háttérbeli letöltések le vannak tiltva',
-			'downloads.backgroundWarning.sheetTitleDegraded' => 'A háttérbeli letöltések korlátozottak lehetnek',
-			'downloads.backgroundWarning.sheetIntro' => 'Az Android megakadályozza, hogy a Plezy megbízhatóan töltsön le a háttérben.',
-			'downloads.backgroundWarning.sheetIntroDegraded' => 'Az eszközöd korlátozza, hogy a Plezy mikor tölthet le a háttérben.',
-			'downloads.backgroundWarning.reasonBackgroundRestricted' => 'A Plezy háttérbeli használata korlátozva van. Állítsd az akkumulátor- vagy háttérhasználatát „Korlátlan” értékre.',
-			'downloads.backgroundWarning.reasonStandbyRestricted' => 'Az Android korlátozott készenléti állapotba helyezte a Plezyt. Állítsd az akkumulátorhasználatát „Korlátlan” értékre.',
-			'downloads.backgroundWarning.reasonDownloadChannelBlocked' => 'A letöltési értesítések ki vannak kapcsolva, ezért előfordulhat, hogy a folyamatjelzés és a vezérlők nem érhetők el.',
-			'downloads.backgroundWarning.reasonNotificationsDisabled' => 'Az értesítések ki vannak kapcsolva. Android 13 vagy újabb rendszeren szükségesek a hosszú háttérbeli letöltésekhez.',
-			'downloads.backgroundWarning.reasonDataSaver' => 'Az Adatforgalom-csökkentő be van kapcsolva, ezért mobiladat-kapcsolaton nem működnek a háttérbeli letöltések. Wi-Fi-n továbbra is működniük kell.',
-			'downloads.backgroundWarning.reasonOemUnknown' => 'A letöltések többször leálltak, miközben a Plezy a háttérben futott. Ellenőrizd a Plezy akkumulátor- vagy háttérhasználati beállításait.',
-			'downloads.backgroundWarning.openSettings' => 'Beállítások megnyitása',
-			'downloads.backgroundWarning.stillNotWorking' => 'Eszközspecifikus segítség',
-			'downloads.backgroundWarning.stillNotWorkingDescription' => 'Nézd meg az eszközödhöz tartozó lépéseket, vagy ha a probléma továbbra is fennáll, küldj naplót a Beállítások › Naplók megtekintése menüből.',
-			'downloads.backgroundWarning.dialogTitle' => 'A letöltések nem biztos, hogy befejeződnek',
-			'downloads.backgroundWarning.dialogDownloadAnyway' => 'Letöltés mégis',
-			'downloads.backgroundWarning.dialogFixFirst' => 'Előbb javítom',
-			'downloads.backgroundWarning.statusTile' => 'Háttérbeli letöltések',
-			'downloads.backgroundWarning.statusOk' => 'Futhat a háttérben',
-			'downloads.backgroundWarning.statusBlocked' => 'A rendszerbeállítások blokkolják',
-			'downloads.backgroundWarning.statusDegraded' => 'A rendszerbeállítások korlátozzák',
-			'downloads.backgroundWarning.statusUnknown' => 'Még nincs ellenőrizve',
-			'downloads.backgroundWarning.settingsUnavailable' => 'Ezen az eszközön nem sikerült megnyitni a rendszerbeállításokat',
-			'downloads.backgroundWarning.linkUnavailable' => 'Ezen az eszközön nem sikerült megnyitni a dontkillmyapp.com webhelyet',
-			'downloads.options' => 'Letöltések lehetőségei',
-			'downloads.groupings.library' => 'Könyvtár',
-			'downloads.groupings.collections' => 'Gyűjtemények',
-			'downloads.unknownLibrary' => 'Ismeretlen könyvtár',
+			'downloads.syncRuleListCreated' => 'SzinkronizÃ¡lÃ¡si szabÃ¡ly lÃ©trehozva',
+			'downloads.backgroundWarning.bannerBlocked' => 'A letÃ¶ltÃ©sek leÃ¡llnak, ha kilÃ©psz az alkalmazÃ¡sbÃ³l',
+			'downloads.backgroundWarning.bannerDegraded' => 'A hÃ¡ttÃ©rbeli letÃ¶ltÃ©sek korlÃ¡tozottak lehetnek',
+			'downloads.backgroundWarning.bannerAction' => 'RÃ©szletek',
+			'downloads.backgroundWarning.sheetTitle' => 'A hÃ¡ttÃ©rbeli letÃ¶ltÃ©sek le vannak tiltva',
+			'downloads.backgroundWarning.sheetTitleDegraded' => 'A hÃ¡ttÃ©rbeli letÃ¶ltÃ©sek korlÃ¡tozottak lehetnek',
+			'downloads.backgroundWarning.sheetIntro' => 'Az Android megakadÃ¡lyozza, hogy a Frenzy megbÃ­zhatÃ³an tÃ¶ltsÃ¶n le a hÃ¡ttÃ©rben.',
+			'downloads.backgroundWarning.sheetIntroDegraded' => 'Az eszkÃ¶zÃ¶d korlÃ¡tozza, hogy a Frenzy mikor tÃ¶lthet le a hÃ¡ttÃ©rben.',
+			'downloads.backgroundWarning.reasonBackgroundRestricted' => 'A Frenzy hÃ¡ttÃ©rbeli hasznÃ¡lata korlÃ¡tozva van. ÃllÃ­tsd az akkumulÃ¡tor- vagy hÃ¡ttÃ©rhasznÃ¡latÃ¡t â€žKorlÃ¡tlanâ€ Ã©rtÃ©kre.',
+			'downloads.backgroundWarning.reasonStandbyRestricted' => 'Az Android korlÃ¡tozott kÃ©szenlÃ©ti Ã¡llapotba helyezte a Plezyt. ÃllÃ­tsd az akkumulÃ¡torhasznÃ¡latÃ¡t â€žKorlÃ¡tlanâ€ Ã©rtÃ©kre.',
+			'downloads.backgroundWarning.reasonDownloadChannelBlocked' => 'A letÃ¶ltÃ©si Ã©rtesÃ­tÃ©sek ki vannak kapcsolva, ezÃ©rt elÅ‘fordulhat, hogy a folyamatjelzÃ©s Ã©s a vezÃ©rlÅ‘k nem Ã©rhetÅ‘k el.',
+			'downloads.backgroundWarning.reasonNotificationsDisabled' => 'Az Ã©rtesÃ­tÃ©sek ki vannak kapcsolva. Android 13 vagy Ãºjabb rendszeren szÃ¼ksÃ©gesek a hosszÃº hÃ¡ttÃ©rbeli letÃ¶ltÃ©sekhez.',
+			'downloads.backgroundWarning.reasonDataSaver' => 'Az Adatforgalom-csÃ¶kkentÅ‘ be van kapcsolva, ezÃ©rt mobiladat-kapcsolaton nem mÅ±kÃ¶dnek a hÃ¡ttÃ©rbeli letÃ¶ltÃ©sek. Wi-Fi-n tovÃ¡bbra is mÅ±kÃ¶dniÃ¼k kell.',
+			'downloads.backgroundWarning.reasonOemUnknown' => 'A letÃ¶ltÃ©sek tÃ¶bbszÃ¶r leÃ¡lltak, mikÃ¶zben a Frenzy a hÃ¡ttÃ©rben futott. EllenÅ‘rizd a Frenzy akkumulÃ¡tor- vagy hÃ¡ttÃ©rhasznÃ¡lati beÃ¡llÃ­tÃ¡sait.',
+			'downloads.backgroundWarning.openSettings' => 'BeÃ¡llÃ­tÃ¡sok megnyitÃ¡sa',
+			'downloads.backgroundWarning.stillNotWorking' => 'EszkÃ¶zspecifikus segÃ­tsÃ©g',
+			'downloads.backgroundWarning.stillNotWorkingDescription' => 'NÃ©zd meg az eszkÃ¶zÃ¶dhÃ¶z tartozÃ³ lÃ©pÃ©seket, vagy ha a problÃ©ma tovÃ¡bbra is fennÃ¡ll, kÃ¼ldj naplÃ³t a BeÃ¡llÃ­tÃ¡sok â€º NaplÃ³k megtekintÃ©se menÃ¼bÅ‘l.',
+			'downloads.backgroundWarning.dialogTitle' => 'A letÃ¶ltÃ©sek nem biztos, hogy befejezÅ‘dnek',
+			'downloads.backgroundWarning.dialogDownloadAnyway' => 'LetÃ¶ltÃ©s mÃ©gis',
+			'downloads.backgroundWarning.dialogFixFirst' => 'ElÅ‘bb javÃ­tom',
+			'downloads.backgroundWarning.statusTile' => 'HÃ¡ttÃ©rbeli letÃ¶ltÃ©sek',
+			'downloads.backgroundWarning.statusOk' => 'Futhat a hÃ¡ttÃ©rben',
+			'downloads.backgroundWarning.statusBlocked' => 'A rendszerbeÃ¡llÃ­tÃ¡sok blokkoljÃ¡k',
+			'downloads.backgroundWarning.statusDegraded' => 'A rendszerbeÃ¡llÃ­tÃ¡sok korlÃ¡tozzÃ¡k',
+			'downloads.backgroundWarning.statusUnknown' => 'MÃ©g nincs ellenÅ‘rizve',
+			'downloads.backgroundWarning.settingsUnavailable' => 'Ezen az eszkÃ¶zÃ¶n nem sikerÃ¼lt megnyitni a rendszerbeÃ¡llÃ­tÃ¡sokat',
+			'downloads.backgroundWarning.linkUnavailable' => 'Ezen az eszkÃ¶zÃ¶n nem sikerÃ¼lt megnyitni a dontkillmyapp.com webhelyet',
+			'downloads.options' => 'LetÃ¶ltÃ©sek lehetÅ‘sÃ©gei',
+			'downloads.groupings.library' => 'KÃ¶nyvtÃ¡r',
+			'downloads.groupings.collections' => 'GyÅ±jtemÃ©nyek',
+			'downloads.unknownLibrary' => 'Ismeretlen kÃ¶nyvtÃ¡r',
 			'downloads.unknownShow' => 'Ismeretlen sorozat',
-			'downloads.unknownSeason' => 'Ismeretlen évad',
+			'downloads.unknownSeason' => 'Ismeretlen Ã©vad',
 			'downloads.unknownAlbum' => 'Ismeretlen album',
-			'downloads.completedOfTotal' => ({required Object completed, required Object total}) => '${completed}/${total} kész',
-			'downloads.errorFileNotFound' => 'A fájl nem található (404)',
-			'downloads.errorDownloadNotAllowed' => 'A szerver nem engedélyezi a letöltést (403)',
-			'downloads.errorDownloadFailed' => 'A letöltés nem sikerült',
-			'downloads.errorDownloadFailedWithReason' => ({required Object reason}) => 'A letöltés nem sikerült: ${reason}',
-			'downloads.errorHttpStatus' => ({required Object status}) => 'A letöltés nem sikerült (HTTP ${status})',
-			'downloads.errorPostProcessing' => ({required Object reason}) => 'Az utófeldolgozás nem sikerült: ${reason}',
-			'downloads.reasonFileNotSaved' => 'a fájlt nem sikerült menteni erre az eszközre',
-			'downloads.reasonCannotResume' => 'a részleges letöltést nem sikerült folytatni',
-			'downloads.reasonDeviceStorageFull' => 'az eszközön elfogyott a tárhely',
-			'downloads.notificationDownloading' => 'Letöltés...',
-			'downloads.notificationComplete' => 'Letöltés kész',
-			'downloads.notificationPaused' => 'Letöltés szüneteltetve',
+			'downloads.completedOfTotal' => ({required Object completed, required Object total}) => '${completed}/${total} kÃ©sz',
+			'downloads.errorFileNotFound' => 'A fÃ¡jl nem talÃ¡lhatÃ³ (404)',
+			'downloads.errorDownloadNotAllowed' => 'A szerver nem engedÃ©lyezi a letÃ¶ltÃ©st (403)',
+			'downloads.errorDownloadFailed' => 'A letÃ¶ltÃ©s nem sikerÃ¼lt',
+			'downloads.errorDownloadFailedWithReason' => ({required Object reason}) => 'A letÃ¶ltÃ©s nem sikerÃ¼lt: ${reason}',
+			'downloads.errorHttpStatus' => ({required Object status}) => 'A letÃ¶ltÃ©s nem sikerÃ¼lt (HTTP ${status})',
+			'downloads.errorPostProcessing' => ({required Object reason}) => 'Az utÃ³feldolgozÃ¡s nem sikerÃ¼lt: ${reason}',
+			'downloads.reasonFileNotSaved' => 'a fÃ¡jlt nem sikerÃ¼lt menteni erre az eszkÃ¶zre',
+			'downloads.reasonCannotResume' => 'a rÃ©szleges letÃ¶ltÃ©st nem sikerÃ¼lt folytatni',
+			'downloads.reasonDeviceStorageFull' => 'az eszkÃ¶zÃ¶n elfogyott a tÃ¡rhely',
+			'downloads.notificationDownloading' => 'LetÃ¶ltÃ©s...',
+			'downloads.notificationComplete' => 'LetÃ¶ltÃ©s kÃ©sz',
+			'downloads.notificationPaused' => 'LetÃ¶ltÃ©s szÃ¼neteltetve',
 			'shaders.title' => 'Shaderek',
-			'shaders.noShaderDescription' => 'Nincs videójavítás',
-			'shaders.nvscalerDescription' => 'NVIDIA képskálázás az élesebb videóért',
+			'shaders.noShaderDescription' => 'Nincs videÃ³javÃ­tÃ¡s',
+			'shaders.nvscalerDescription' => 'NVIDIA kÃ©pskÃ¡lÃ¡zÃ¡s az Ã©lesebb videÃ³Ã©rt',
 			'shaders.artcnnVariantNeutral' => 'Semleges',
-			'shaders.artcnnVariantDenoise' => 'Zajcsökkentés',
-			'shaders.artcnnVariantDenoiseSharpen' => 'Zajcsökkentés + Élesítés',
+			'shaders.artcnnVariantDenoise' => 'ZajcsÃ¶kkentÃ©s',
+			'shaders.artcnnVariantDenoiseSharpen' => 'ZajcsÃ¶kkentÃ©s + Ã‰lesÃ­tÃ©s',
 			'shaders.qualityFast' => 'Gyors',
-			'shaders.qualityHQ' => 'Kiváló minőség',
-			'shaders.mode' => 'Mód',
-			'shaders.importShader' => 'Shader importálása',
-			'shaders.customShaderDescription' => 'Egyéni GLSL shader',
-			'shaders.shaderImported' => 'Shader importálva',
-			'shaders.shaderImportFailed' => 'Nem sikerült a shader importálása',
-			'shaders.deleteShader' => 'Shader törlése',
-			'shaders.deleteShaderConfirm' => ({required Object name}) => 'Törlöd a következőt: "${name}"?',
-			'companionRemote.title' => 'Kísérőtávirányító',
-			'companionRemote.connectedTo' => ({required Object name}) => 'Csatlakoztatva a következőhöz: ${name}',
-			'companionRemote.unknownDevice' => 'Ismeretlen eszköz',
-			'companionRemote.session.startingServer' => 'Távirányító-szerver indítása...',
-			'companionRemote.session.hostAddress' => 'Gazdagép címe',
+			'shaders.qualityHQ' => 'KivÃ¡lÃ³ minÅ‘sÃ©g',
+			'shaders.mode' => 'MÃ³d',
+			'shaders.importShader' => 'Shader importÃ¡lÃ¡sa',
+			'shaders.customShaderDescription' => 'EgyÃ©ni GLSL shader',
+			'shaders.shaderImported' => 'Shader importÃ¡lva',
+			'shaders.shaderImportFailed' => 'Nem sikerÃ¼lt a shader importÃ¡lÃ¡sa',
+			'shaders.deleteShader' => 'Shader tÃ¶rlÃ©se',
+			'shaders.deleteShaderConfirm' => ({required Object name}) => 'TÃ¶rlÃ¶d a kÃ¶vetkezÅ‘t: "${name}"?',
+			'companionRemote.title' => 'KÃ­sÃ©rÅ‘tÃ¡virÃ¡nyÃ­tÃ³',
+			'companionRemote.connectedTo' => ({required Object name}) => 'Csatlakoztatva a kÃ¶vetkezÅ‘hÃ¶z: ${name}',
+			'companionRemote.unknownDevice' => 'Ismeretlen eszkÃ¶z',
+			'companionRemote.session.startingServer' => 'TÃ¡virÃ¡nyÃ­tÃ³-szerver indÃ­tÃ¡sa...',
+			'companionRemote.session.hostAddress' => 'GazdagÃ©p cÃ­me',
 			'companionRemote.session.connected' => 'Csatlakoztatva',
-			'companionRemote.session.serverRunning' => 'A távirányító-szerver aktív',
-			'companionRemote.session.serverStopped' => 'A távirányító-szerver leállítva',
-			'companionRemote.session.serverRunningDescription' => 'A hálózaton lévő mobileszközök csatlakozhatnak ehhez az alkalmazáshoz',
-			'companionRemote.session.serverStoppedDescription' => 'Indítsd el a szervert, hogy a mobileszközök csatlakozhassanak',
-			'companionRemote.session.usePhoneToControl' => 'Használd a mobileszközödet az alkalmazás vezérléséhez',
-			'companionRemote.session.startServer' => 'Szerver indítása',
-			'companionRemote.session.stopServer' => 'Szerver leállítása',
-			'companionRemote.session.minimize' => 'Kis méret',
-			'companionRemote.session.manualAddressHint' => 'Kézi kapcsolódási cím:',
-			'companionRemote.pairing.discoveryDescription' => 'Az azonos Plex-fiókot használó Plezy-eszközök itt jelennek meg',
+			'companionRemote.session.serverRunning' => 'A tÃ¡virÃ¡nyÃ­tÃ³-szerver aktÃ­v',
+			'companionRemote.session.serverStopped' => 'A tÃ¡virÃ¡nyÃ­tÃ³-szerver leÃ¡llÃ­tva',
+			'companionRemote.session.serverRunningDescription' => 'A hÃ¡lÃ³zaton lÃ©vÅ‘ mobileszkÃ¶zÃ¶k csatlakozhatnak ehhez az alkalmazÃ¡shoz',
+			'companionRemote.session.serverStoppedDescription' => 'IndÃ­tsd el a szervert, hogy a mobileszkÃ¶zÃ¶k csatlakozhassanak',
+			'companionRemote.session.usePhoneToControl' => 'HasznÃ¡ld a mobileszkÃ¶zÃ¶det az alkalmazÃ¡s vezÃ©rlÃ©sÃ©hez',
+			'companionRemote.session.startServer' => 'Szerver indÃ­tÃ¡sa',
+			'companionRemote.session.stopServer' => 'Szerver leÃ¡llÃ­tÃ¡sa',
+			'companionRemote.session.minimize' => 'Kis mÃ©ret',
+			'companionRemote.session.manualAddressHint' => 'KÃ©zi kapcsolÃ³dÃ¡si cÃ­m:',
+			'companionRemote.pairing.discoveryDescription' => 'Az azonos Plex-fiÃ³kot hasznÃ¡lÃ³ Frenzy-eszkÃ¶zÃ¶k itt jelennek meg',
 			'companionRemote.pairing.hostAddressHint' => '192.168.1.100:48632',
-			'companionRemote.pairing.connecting' => 'Csatlakozás...',
-			'companionRemote.pairing.searchingForDevices' => 'Eszközök keresése...',
-			'companionRemote.pairing.noDevicesFound' => 'Nem találhatók eszközök a hálózaton',
-			'companionRemote.pairing.noDevicesHint' => 'Nyisd meg a Plezyt asztali gépen, és használd ugyanazt a Wi-Fi-hálózatot',
-			'companionRemote.pairing.availableDevices' => 'Elérhető eszközök',
-			'companionRemote.pairing.manualConnection' => 'Kézi csatlakozás',
-			'companionRemote.pairing.cryptoInitFailed' => 'Nem sikerült elindítani a biztonságos kapcsolatot. Először jelentkezz be a Plexbe.',
-			'companionRemote.pairing.validationHostRequired' => 'Add meg a gazdagép címét',
-			'companionRemote.pairing.validationHostFormat' => 'A formátumnak IP:port kell lennie (pl. 192.168.1.100:48632)',
-			'companionRemote.pairing.connectionTimedOut' => 'A csatlakozás túllépte az időkorlátot. Használd ugyanazt a hálózatot mindkét eszközön.',
-			'companionRemote.pairing.sessionNotFound' => 'Az eszköz nem található. Győződj meg arról, hogy a Plezy fut a gazdagépen.',
-			'companionRemote.pairing.authFailed' => 'A hitelesítés nem sikerült. Mindkét eszközön ugyanazt a Plex-fiókot kell használni.',
-			'companionRemote.pairing.failedToConnect' => ({required Object error}) => 'Nem sikerült a csatlakozás: ${error}',
-			'companionRemote.remote.disconnectConfirm' => 'Bontod a kapcsolatot a távoli munkamenettel?',
-			'companionRemote.remote.reconnecting' => 'Újracsatlakozás...',
-			'companionRemote.remote.attemptOf' => ({required Object current}) => '${current} / 5 próbálkozás',
-			'companionRemote.remote.retryNow' => 'Újrapróbálkozás most',
-			'companionRemote.remote.tabRemote' => 'Távirányító',
-			'companionRemote.remote.tabPlay' => 'Lejátszás',
+			'companionRemote.pairing.connecting' => 'CsatlakozÃ¡s...',
+			'companionRemote.pairing.searchingForDevices' => 'EszkÃ¶zÃ¶k keresÃ©se...',
+			'companionRemote.pairing.noDevicesFound' => 'Nem talÃ¡lhatÃ³k eszkÃ¶zÃ¶k a hÃ¡lÃ³zaton',
+			'companionRemote.pairing.noDevicesHint' => 'Nyisd meg a Plezyt asztali gÃ©pen, Ã©s hasznÃ¡ld ugyanazt a Wi-Fi-hÃ¡lÃ³zatot',
+			'companionRemote.pairing.availableDevices' => 'ElÃ©rhetÅ‘ eszkÃ¶zÃ¶k',
+			'companionRemote.pairing.manualConnection' => 'KÃ©zi csatlakozÃ¡s',
+			'companionRemote.pairing.cryptoInitFailed' => 'Nem sikerÃ¼lt elindÃ­tani a biztonsÃ¡gos kapcsolatot. ElÅ‘szÃ¶r jelentkezz be a Plexbe.',
+			'companionRemote.pairing.validationHostRequired' => 'Add meg a gazdagÃ©p cÃ­mÃ©t',
+			'companionRemote.pairing.validationHostFormat' => 'A formÃ¡tumnak IP:port kell lennie (pl. 192.168.1.100:48632)',
+			'companionRemote.pairing.connectionTimedOut' => 'A csatlakozÃ¡s tÃºllÃ©pte az idÅ‘korlÃ¡tot. HasznÃ¡ld ugyanazt a hÃ¡lÃ³zatot mindkÃ©t eszkÃ¶zÃ¶n.',
+			'companionRemote.pairing.sessionNotFound' => 'Az eszkÃ¶z nem talÃ¡lhatÃ³. GyÅ‘zÅ‘dj meg arrÃ³l, hogy a Frenzy fut a gazdagÃ©pen.',
+			'companionRemote.pairing.authFailed' => 'A hitelesÃ­tÃ©s nem sikerÃ¼lt. MindkÃ©t eszkÃ¶zÃ¶n ugyanazt a Plex-fiÃ³kot kell hasznÃ¡lni.',
+			'companionRemote.pairing.failedToConnect' => ({required Object error}) => 'Nem sikerÃ¼lt a csatlakozÃ¡s: ${error}',
+			'companionRemote.remote.disconnectConfirm' => 'Bontod a kapcsolatot a tÃ¡voli munkamenettel?',
+			'companionRemote.remote.reconnecting' => 'ÃšjracsatlakozÃ¡s...',
+			'companionRemote.remote.attemptOf' => ({required Object current}) => '${current} / 5 prÃ³bÃ¡lkozÃ¡s',
+			'companionRemote.remote.retryNow' => 'ÃšjraprÃ³bÃ¡lkozÃ¡s most',
+			'companionRemote.remote.tabRemote' => 'TÃ¡virÃ¡nyÃ­tÃ³',
+			'companionRemote.remote.tabPlay' => 'LejÃ¡tszÃ¡s',
 			'companionRemote.remote.tabMore' => 'Egyebek',
-			'companionRemote.remote.menu' => 'Menü',
-			'companionRemote.remote.tabNavigation' => 'Navigációs lap',
-			'companionRemote.remote.tabDiscover' => 'Felfedezés',
-			'companionRemote.remote.tabLibraries' => 'Könyvtárak',
-			'companionRemote.remote.tabSearch' => 'Keresés',
-			'companionRemote.remote.tabDownloads' => 'Letöltések',
-			'companionRemote.remote.tabSettings' => 'Beállítások',
-			'companionRemote.remote.previous' => 'Előző',
-			'companionRemote.remote.playPause' => 'Lejátszás/Szünet',
-			'companionRemote.remote.next' => 'Következő',
-			'companionRemote.remote.seekBack' => 'Visszatekerés',
-			'companionRemote.remote.stop' => 'Leállítás',
-			'companionRemote.remote.seekForward' => 'Előretekerés',
-			'companionRemote.remote.volume' => 'Hangerő',
-			'companionRemote.remote.volumeDown' => 'Hangerő le',
-			'companionRemote.remote.volumeUp' => 'Hangerő fel',
-			'companionRemote.remote.fullscreen' => 'Teljes képernyő',
+			'companionRemote.remote.menu' => 'MenÃ¼',
+			'companionRemote.remote.tabNavigation' => 'NavigÃ¡ciÃ³s lap',
+			'companionRemote.remote.tabDiscover' => 'FelfedezÃ©s',
+			'companionRemote.remote.tabLibraries' => 'KÃ¶nyvtÃ¡rak',
+			'companionRemote.remote.tabSearch' => 'KeresÃ©s',
+			'companionRemote.remote.tabDownloads' => 'LetÃ¶ltÃ©sek',
+			'companionRemote.remote.tabSettings' => 'BeÃ¡llÃ­tÃ¡sok',
+			'companionRemote.remote.previous' => 'ElÅ‘zÅ‘',
+			'companionRemote.remote.playPause' => 'LejÃ¡tszÃ¡s/SzÃ¼net',
+			'companionRemote.remote.next' => 'KÃ¶vetkezÅ‘',
+			'companionRemote.remote.seekBack' => 'VisszatekerÃ©s',
+			'companionRemote.remote.stop' => 'LeÃ¡llÃ­tÃ¡s',
+			'companionRemote.remote.seekForward' => 'ElÅ‘retekerÃ©s',
+			'companionRemote.remote.volume' => 'HangerÅ‘',
+			'companionRemote.remote.volumeDown' => 'HangerÅ‘ le',
+			'companionRemote.remote.volumeUp' => 'HangerÅ‘ fel',
+			'companionRemote.remote.fullscreen' => 'Teljes kÃ©pernyÅ‘',
 			'companionRemote.remote.subtitles' => 'Feliratok',
 			'companionRemote.remote.audio' => 'Hang',
-			'companionRemote.remote.searchHint' => 'Keresés az asztali gépen...',
-			'companionRemote.errors.noNetworkInterface' => 'Nem található hálózati csatoló',
-			'companionRemote.errors.authenticationFailed' => 'A hitelesítés nem sikerült',
-			'companionRemote.errors.serverStartFailed' => ({required Object error}) => 'Nem sikerült elindítani a távirányító-szervert: ${error}',
-			'companionRemote.errors.commandFailed' => ({required Object error}) => 'Nem sikerült elküldeni a távoli parancsot: ${error}',
-			'companionRemote.errors.joinTimedOut' => 'Időtúllépés a munkamenethez való csatlakozáskor',
-			'companionRemote.errors.failedToConnectAnyAddress' => 'Egyetlen címhez sem sikerült csatlakozni',
-			'companionRemote.errors.connectionLostAfterAttempts' => ({required Object attempts}) => 'A kapcsolat megszakadt ${attempts} próbálkozás után',
+			'companionRemote.remote.searchHint' => 'KeresÃ©s az asztali gÃ©pen...',
+			'companionRemote.errors.noNetworkInterface' => 'Nem talÃ¡lhatÃ³ hÃ¡lÃ³zati csatolÃ³',
+			'companionRemote.errors.authenticationFailed' => 'A hitelesÃ­tÃ©s nem sikerÃ¼lt',
+			'companionRemote.errors.serverStartFailed' => ({required Object error}) => 'Nem sikerÃ¼lt elindÃ­tani a tÃ¡virÃ¡nyÃ­tÃ³-szervert: ${error}',
+			'companionRemote.errors.commandFailed' => ({required Object error}) => 'Nem sikerÃ¼lt elkÃ¼ldeni a tÃ¡voli parancsot: ${error}',
+			'companionRemote.errors.joinTimedOut' => 'IdÅ‘tÃºllÃ©pÃ©s a munkamenethez valÃ³ csatlakozÃ¡skor',
+			'companionRemote.errors.failedToConnectAnyAddress' => 'Egyetlen cÃ­mhez sem sikerÃ¼lt csatlakozni',
+			'companionRemote.errors.connectionLostAfterAttempts' => ({required Object attempts}) => 'A kapcsolat megszakadt ${attempts} prÃ³bÃ¡lkozÃ¡s utÃ¡n',
 			'companionRemote.errors.connectionLost' => 'A kapcsolat megszakadt',
-			'companionRemote.closedBeforeAuth' => 'A kapcsolat a hitelesítés előtt megszakadt',
-			'videoSettings.playbackSpeed' => 'Lejátszási sebesség',
-			'videoSettings.normalSpeed' => 'Normál',
-			'videoSettings.sleepTimerActive' => ({required Object duration}) => 'Aktív (${duration})',
-			'videoSettings.zoom' => 'Nagyítás',
-			'videoSettings.sleepTimer' => 'Elalvási időzítő',
-			'videoSettings.audioSync' => 'Hang szinkronizálása',
-			'videoSettings.subtitleSync' => 'Felirat szinkronizálása',
+			'companionRemote.closedBeforeAuth' => 'A kapcsolat a hitelesÃ­tÃ©s elÅ‘tt megszakadt',
+			'videoSettings.playbackSpeed' => 'LejÃ¡tszÃ¡si sebessÃ©g',
+			'videoSettings.normalSpeed' => 'NormÃ¡l',
+			'videoSettings.sleepTimerActive' => ({required Object duration}) => 'AktÃ­v (${duration})',
+			'videoSettings.zoom' => 'NagyÃ­tÃ¡s',
+			'videoSettings.sleepTimer' => 'ElalvÃ¡si idÅ‘zÃ­tÅ‘',
+			'videoSettings.audioSync' => 'Hang szinkronizÃ¡lÃ¡sa',
+			'videoSettings.subtitleSync' => 'Felirat szinkronizÃ¡lÃ¡sa',
 			'videoSettings.hdr' => 'HDR',
-			'videoSettings.hdrUnsupported' => 'A HDR itt nem érhető el – ez az asztali kompozitor vagy videókimenet nem képes továbbítani.',
-			'videoSettings.hdrToneMapping' => 'HDR-tónusleképezés',
+			'videoSettings.hdrUnsupported' => 'A HDR itt nem Ã©rhetÅ‘ el â€“ ez az asztali kompozitor vagy videÃ³kimenet nem kÃ©pes tovÃ¡bbÃ­tani.',
+			'videoSettings.hdrToneMapping' => 'HDR-tÃ³nuslekÃ©pezÃ©s',
 			'videoSettings.hdrToneMappingCompositor' => 'Kompozitor',
-			'videoSettings.hdrToneMappingCompositorDescription' => 'Továbbítja a forrás HDR-metaadatait, és az asztali kompozitorra bízza a tónusleképezést.',
-			'videoSettings.hdrToneMappingPlayer' => 'Lejátszó',
-			'videoSettings.hdrToneMappingPlayerDescription' => 'A lejátszóban a kijelző maximális fényerejéhez igazítja a képet, majd közli az eredményt a kompozitorral.',
-			'videoSettings.hdrToneMappingFailed' => 'Nem sikerült módosítani a HDR-tónusleképezést – továbbra is az előző mód aktív.',
+			'videoSettings.hdrToneMappingCompositorDescription' => 'TovÃ¡bbÃ­tja a forrÃ¡s HDR-metaadatait, Ã©s az asztali kompozitorra bÃ­zza a tÃ³nuslekÃ©pezÃ©st.',
+			'videoSettings.hdrToneMappingPlayer' => 'LejÃ¡tszÃ³',
+			'videoSettings.hdrToneMappingPlayerDescription' => 'A lejÃ¡tszÃ³ban a kijelzÅ‘ maximÃ¡lis fÃ©nyerejÃ©hez igazÃ­tja a kÃ©pet, majd kÃ¶zli az eredmÃ©nyt a kompozitorral.',
+			'videoSettings.hdrToneMappingFailed' => 'Nem sikerÃ¼lt mÃ³dosÃ­tani a HDR-tÃ³nuslekÃ©pezÃ©st â€“ tovÃ¡bbra is az elÅ‘zÅ‘ mÃ³d aktÃ­v.',
 			'videoSettings.audioOutput' => 'Hangkimenet',
-			'videoSettings.performanceOverlay' => 'Teljesítményadatok',
+			'videoSettings.performanceOverlay' => 'TeljesÃ­tmÃ©nyadatok',
 			'videoSettings.audioOutputDolbyAtmos' => 'Dolby Atmos',
 			'videoSettings.audioOutputDolbyAudio' => 'Dolby Audio',
-			'videoSettings.audioOutputSurround' => 'Térhatású',
-			'videoSettings.audioOutputSpatial' => 'Térbeli hang',
-			'videoSettings.audioOutputStereo' => 'Sztereó',
-			'videoSettings.audioNormalization' => 'Hangerő normalizálása',
-			'videoSettings.audioNormalizationDisablesPassthrough' => 'PCM-mé dekódolja a hangot; a passthrough ki van kapcsolva, amíg ez be van kapcsolva',
-			'performanceOverlay.color' => 'Szín',
-			'performanceOverlay.performance' => 'Teljesítmény',
+			'videoSettings.audioOutputSurround' => 'TÃ©rhatÃ¡sÃº',
+			'videoSettings.audioOutputSpatial' => 'TÃ©rbeli hang',
+			'videoSettings.audioOutputStereo' => 'SztereÃ³',
+			'videoSettings.audioNormalization' => 'HangerÅ‘ normalizÃ¡lÃ¡sa',
+			'videoSettings.audioNormalizationDisablesPassthrough' => 'PCM-mÃ© dekÃ³dolja a hangot; a passthrough ki van kapcsolva, amÃ­g ez be van kapcsolva',
+			'performanceOverlay.color' => 'SzÃ­n',
+			'performanceOverlay.performance' => 'TeljesÃ­tmÃ©ny',
 			'performanceOverlay.buffer' => 'Puffer',
-			'performanceOverlay.app' => 'Alkalmazás',
-			'performanceOverlay.decoder' => 'Dekóder',
-			'performanceOverlay.rawDecoder' => 'Nyers dekóder',
-			'performanceOverlay.tunneling' => 'Alagutazás',
+			'performanceOverlay.app' => 'AlkalmazÃ¡s',
+			'performanceOverlay.decoder' => 'DekÃ³der',
+			'performanceOverlay.rawDecoder' => 'Nyers dekÃ³der',
+			'performanceOverlay.tunneling' => 'AlagutazÃ¡s',
 			'performanceOverlay.passthrough' => 'Passthrough',
-			'performanceOverlay.aspect' => 'Méretarány',
-			'performanceOverlay.rotation' => 'Forgatás',
-			'performanceOverlay.dvSource' => 'DV-forrás',
-			'performanceOverlay.dvPath' => 'DV-útvonal',
-			'performanceOverlay.dvRouteDecoder' => 'Dolby Vision-dekóder',
-			'performanceOverlay.dvRouteDecoderP81' => 'Dolby Vision-dekóder (P7→8.1)',
-			'performanceOverlay.dvRouteBaseLayer' => 'Alapréteg',
-			'performanceOverlay.dvRouteBaseLayerHdr10' => 'HDR10-alapréteg',
-			'performanceOverlay.dvRouteBaseLayerHlg' => 'HLG-alapréteg',
-			'performanceOverlay.dvRouteBaseLayerSdr' => 'SDR-alapréteg',
-			'performanceOverlay.dvRouteReshaped' => 'RPU-átformálás (gpu-next)',
-			'performanceOverlay.p7Conversion' => 'P7-átalakítás',
-			'performanceOverlay.sampleRate' => 'Mintavételezési frekvencia',
-			'performanceOverlay.pixelFormat' => 'Képpontformátum',
-			'performanceOverlay.hwFormat' => 'Hardverformátum',
-			'performanceOverlay.matrix' => 'Mátrix',
-			'performanceOverlay.primaries' => 'Elsődleges színek',
-			'performanceOverlay.transfer' => 'Átvitel',
-			'performanceOverlay.renderFps' => 'Renderelési FPS',
-			'performanceOverlay.displayFps' => 'Kijelző-FPS',
+			'performanceOverlay.aspect' => 'MÃ©retarÃ¡ny',
+			'performanceOverlay.rotation' => 'ForgatÃ¡s',
+			'performanceOverlay.dvSource' => 'DV-forrÃ¡s',
+			'performanceOverlay.dvPath' => 'DV-Ãºtvonal',
+			'performanceOverlay.dvRouteDecoder' => 'Dolby Vision-dekÃ³der',
+			'performanceOverlay.dvRouteDecoderP81' => 'Dolby Vision-dekÃ³der (P7â†’8.1)',
+			'performanceOverlay.dvRouteBaseLayer' => 'AlaprÃ©teg',
+			'performanceOverlay.dvRouteBaseLayerHdr10' => 'HDR10-alaprÃ©teg',
+			'performanceOverlay.dvRouteBaseLayerHlg' => 'HLG-alaprÃ©teg',
+			'performanceOverlay.dvRouteBaseLayerSdr' => 'SDR-alaprÃ©teg',
+			'performanceOverlay.dvRouteReshaped' => 'RPU-Ã¡tformÃ¡lÃ¡s (gpu-next)',
+			'performanceOverlay.p7Conversion' => 'P7-Ã¡talakÃ­tÃ¡s',
+			'performanceOverlay.sampleRate' => 'MintavÃ©telezÃ©si frekvencia',
+			'performanceOverlay.pixelFormat' => 'KÃ©ppontformÃ¡tum',
+			'performanceOverlay.hwFormat' => 'HardverformÃ¡tum',
+			'performanceOverlay.matrix' => 'MÃ¡trix',
+			'performanceOverlay.primaries' => 'ElsÅ‘dleges szÃ­nek',
+			'performanceOverlay.transfer' => 'Ãtvitel',
+			'performanceOverlay.renderFps' => 'RenderelÃ©si FPS',
+			'performanceOverlay.displayFps' => 'KijelzÅ‘-FPS',
 			'performanceOverlay.avSync' => 'A/V-szinkron',
 			'performanceOverlay.dropped' => 'Eldobva',
 			'performanceOverlay.dvRpus' => 'DV RPU-k',
-			'performanceOverlay.dvRpuAverage' => 'DV RPU-átlag',
-			'performanceOverlay.dvSampleAverage' => 'DV-mintaátlag',
-			'performanceOverlay.maxLuma' => 'Maximális luma',
-			'performanceOverlay.minLuma' => 'Minimális luma',
+			'performanceOverlay.dvRpuAverage' => 'DV RPU-Ã¡tlag',
+			'performanceOverlay.dvSampleAverage' => 'DV-mintaÃ¡tlag',
+			'performanceOverlay.maxLuma' => 'MaximÃ¡lis luma',
+			'performanceOverlay.minLuma' => 'MinimÃ¡lis luma',
 			'performanceOverlay.maxCll' => 'MaxCLL',
 			'performanceOverlay.maxFall' => 'MaxFALL',
-			'performanceOverlay.cacheUsed' => 'Használt gyorsítótár',
-			'performanceOverlay.cacheLimit' => 'Gyorsítótár korlátja',
-			'performanceOverlay.speed' => 'Sebesség',
-			'performanceOverlay.player' => 'Lejátszó',
-			'performanceOverlay.memory' => 'Memória',
-			'performanceOverlay.uiFps' => 'Felület-FPS',
+			'performanceOverlay.cacheUsed' => 'HasznÃ¡lt gyorsÃ­tÃ³tÃ¡r',
+			'performanceOverlay.cacheLimit' => 'GyorsÃ­tÃ³tÃ¡r korlÃ¡tja',
+			'performanceOverlay.speed' => 'SebessÃ©g',
+			'performanceOverlay.player' => 'LejÃ¡tszÃ³',
+			'performanceOverlay.memory' => 'MemÃ³ria',
+			'performanceOverlay.uiFps' => 'FelÃ¼let-FPS',
 			'performanceOverlay.fps' => 'FPS',
 			'performanceOverlay.decoderAndroidHw' => 'Android HW',
 			'performanceOverlay.decoderNvidiaHw' => 'NVIDIA HW',
@@ -5455,260 +5455,260 @@ extension on TranslationsHu {
 			_ => null,
 		} ?? switch (path) {
 			'performanceOverlay.decoderHardware' => 'Hardveres',
-			'performanceOverlay.tunnelingActive' => 'Aktív',
+			'performanceOverlay.tunnelingActive' => 'AktÃ­v',
 			'performanceOverlay.dvRpuFailed' => ({required Object converted, required Object failures}) => '${converted} (${failures} sikertelen)',
-			'externalPlayer.title' => 'Külső lejátszó',
-			'externalPlayer.useExternalPlayer' => 'Külső lejátszó használata',
-			'externalPlayer.useExternalPlayerDescription' => 'Videók megnyitása egy másik alkalmazásban',
-			'externalPlayer.selectPlayer' => 'Lejátszó kiválasztása',
-			'externalPlayer.customPlayers' => 'Egyéni lejátszók',
-			'externalPlayer.systemDefault' => 'Rendszer alapértelmezése',
-			'externalPlayer.addCustomPlayer' => 'Egyéni lejátszó hozzáadása',
-			'externalPlayer.playerName' => 'Lejátszó neve',
-			'externalPlayer.playerNameHint' => 'Saját lejátszó',
+			'externalPlayer.title' => 'KÃ¼lsÅ‘ lejÃ¡tszÃ³',
+			'externalPlayer.useExternalPlayer' => 'KÃ¼lsÅ‘ lejÃ¡tszÃ³ hasznÃ¡lata',
+			'externalPlayer.useExternalPlayerDescription' => 'VideÃ³k megnyitÃ¡sa egy mÃ¡sik alkalmazÃ¡sban',
+			'externalPlayer.selectPlayer' => 'LejÃ¡tszÃ³ kivÃ¡lasztÃ¡sa',
+			'externalPlayer.customPlayers' => 'EgyÃ©ni lejÃ¡tszÃ³k',
+			'externalPlayer.systemDefault' => 'Rendszer alapÃ©rtelmezÃ©se',
+			'externalPlayer.addCustomPlayer' => 'EgyÃ©ni lejÃ¡tszÃ³ hozzÃ¡adÃ¡sa',
+			'externalPlayer.playerName' => 'LejÃ¡tszÃ³ neve',
+			'externalPlayer.playerNameHint' => 'SajÃ¡t lejÃ¡tszÃ³',
 			'externalPlayer.playerCommand' => 'Parancs',
-			'externalPlayer.playerPackage' => 'Csomagnév',
-			'externalPlayer.playerUrlScheme' => 'URL-séma',
+			'externalPlayer.playerPackage' => 'CsomagnÃ©v',
+			'externalPlayer.playerUrlScheme' => 'URL-sÃ©ma',
 			'externalPlayer.off' => 'Ki',
-			'externalPlayer.launchFailed' => 'Nem sikerült megnyitni a külső lejátszót',
-			'externalPlayer.appNotInstalled' => ({required Object name}) => 'A(z) ${name} nincs telepítve',
-			'externalPlayer.playInExternalPlayer' => 'Lejátszás külső lejátszóban',
-			'metadataEdit.editMetadata' => 'Szerkesztés...',
-			'metadataEdit.screenTitle' => 'Metaadatok szerkesztése',
-			'metadataEdit.basicInfo' => 'Alapinformációk',
-			'metadataEdit.artwork' => 'Borítók és képek',
-			'metadataEdit.advancedSettings' => 'Haladó beállítások',
-			'metadataEdit.title' => 'Cím',
-			'metadataEdit.sortTitle' => 'Rendezési cím',
-			'metadataEdit.originalTitle' => 'Eredeti cím',
-			'metadataEdit.releaseDate' => 'Bemutató dátuma',
-			'metadataEdit.contentRating' => 'Korhatár-besorolás',
-			'metadataEdit.studio' => 'Stúdió',
+			'externalPlayer.launchFailed' => 'Nem sikerÃ¼lt megnyitni a kÃ¼lsÅ‘ lejÃ¡tszÃ³t',
+			'externalPlayer.appNotInstalled' => ({required Object name}) => 'A(z) ${name} nincs telepÃ­tve',
+			'externalPlayer.playInExternalPlayer' => 'LejÃ¡tszÃ¡s kÃ¼lsÅ‘ lejÃ¡tszÃ³ban',
+			'metadataEdit.editMetadata' => 'SzerkesztÃ©s...',
+			'metadataEdit.screenTitle' => 'Metaadatok szerkesztÃ©se',
+			'metadataEdit.basicInfo' => 'AlapinformÃ¡ciÃ³k',
+			'metadataEdit.artwork' => 'BorÃ­tÃ³k Ã©s kÃ©pek',
+			'metadataEdit.advancedSettings' => 'HaladÃ³ beÃ¡llÃ­tÃ¡sok',
+			'metadataEdit.title' => 'CÃ­m',
+			'metadataEdit.sortTitle' => 'RendezÃ©si cÃ­m',
+			'metadataEdit.originalTitle' => 'Eredeti cÃ­m',
+			'metadataEdit.releaseDate' => 'BemutatÃ³ dÃ¡tuma',
+			'metadataEdit.contentRating' => 'KorhatÃ¡r-besorolÃ¡s',
+			'metadataEdit.studio' => 'StÃºdiÃ³',
 			'metadataEdit.tagline' => 'Jelmondat',
-			'metadataEdit.summary' => 'Összefoglaló',
+			'metadataEdit.summary' => 'Ã–sszefoglalÃ³',
 			'metadataEdit.poster' => 'Poszter',
-			'metadataEdit.background' => 'Háttér',
-			'metadataEdit.logo' => 'Logó',
-			'metadataEdit.squareArt' => 'Négyzetes kép',
-			'metadataEdit.selectPoster' => 'Poszter kiválasztása',
-			'metadataEdit.selectBackground' => 'Háttér kiválasztása',
-			'metadataEdit.selectLogo' => 'Logó kiválasztása',
-			'metadataEdit.selectSquareArt' => 'Négyzetes kép kiválasztása',
-			'metadataEdit.fromUrl' => 'URL-ről',
-			'metadataEdit.uploadFile' => 'Fájl feltöltése',
-			'metadataEdit.enterImageUrl' => 'Add meg a kép URL-címét',
-			'metadataEdit.imageUrl' => 'Kép URL-címe',
-			'metadataEdit.metadataUpdated' => 'Metaadatok frissítve',
-			'metadataEdit.metadataUpdateFailed' => 'Nem sikerült a metaadatok frissítése',
-			'metadataEdit.artworkUpdated' => 'Képek frissítve',
-			'metadataEdit.artworkUpdateFailed' => 'Nem sikerült a képek frissítése',
-			'metadataEdit.noArtworkAvailable' => 'Nincsenek elérhető képek',
-			'metadataEdit.artworkOption' => ({required Object index}) => '${index}. képváltozat',
-			'metadataEdit.selectedArtworkOption' => ({required Object index}) => '${index}. képváltozat, kiválasztva',
-			'metadataEdit.notSet' => 'Nincs beállítva',
-			'metadataEdit.libraryDefault' => 'Könyvtári alapértelmezés',
-			'metadataEdit.accountDefault' => 'Fiók alapértelmezése',
-			'metadataEdit.seriesDefault' => 'Sorozat alapértelmezése',
-			'metadataEdit.episodeSorting' => 'Epizódok rendezése',
-			'metadataEdit.oldestFirst' => 'Legrégebbi elöl',
-			'metadataEdit.newestFirst' => 'Legújabb elöl',
-			'metadataEdit.keep' => 'Megtartás',
-			'metadataEdit.allEpisodes' => 'Minden epizód',
-			'metadataEdit.latestEpisodes' => ({required Object count}) => 'Legutóbbi ${count} epizód',
-			'metadataEdit.latestEpisode' => 'Legutóbbi epizód',
-			'metadataEdit.episodesAddedPastDays' => ({required Object count}) => 'Az elmúlt ${count} napban hozzáadott epizódok',
-			'metadataEdit.deleteAfterPlaying' => 'Epizódok törlése lejátszás után',
+			'metadataEdit.background' => 'HÃ¡ttÃ©r',
+			'metadataEdit.logo' => 'LogÃ³',
+			'metadataEdit.squareArt' => 'NÃ©gyzetes kÃ©p',
+			'metadataEdit.selectPoster' => 'Poszter kivÃ¡lasztÃ¡sa',
+			'metadataEdit.selectBackground' => 'HÃ¡ttÃ©r kivÃ¡lasztÃ¡sa',
+			'metadataEdit.selectLogo' => 'LogÃ³ kivÃ¡lasztÃ¡sa',
+			'metadataEdit.selectSquareArt' => 'NÃ©gyzetes kÃ©p kivÃ¡lasztÃ¡sa',
+			'metadataEdit.fromUrl' => 'URL-rÅ‘l',
+			'metadataEdit.uploadFile' => 'FÃ¡jl feltÃ¶ltÃ©se',
+			'metadataEdit.enterImageUrl' => 'Add meg a kÃ©p URL-cÃ­mÃ©t',
+			'metadataEdit.imageUrl' => 'KÃ©p URL-cÃ­me',
+			'metadataEdit.metadataUpdated' => 'Metaadatok frissÃ­tve',
+			'metadataEdit.metadataUpdateFailed' => 'Nem sikerÃ¼lt a metaadatok frissÃ­tÃ©se',
+			'metadataEdit.artworkUpdated' => 'KÃ©pek frissÃ­tve',
+			'metadataEdit.artworkUpdateFailed' => 'Nem sikerÃ¼lt a kÃ©pek frissÃ­tÃ©se',
+			'metadataEdit.noArtworkAvailable' => 'Nincsenek elÃ©rhetÅ‘ kÃ©pek',
+			'metadataEdit.artworkOption' => ({required Object index}) => '${index}. kÃ©pvÃ¡ltozat',
+			'metadataEdit.selectedArtworkOption' => ({required Object index}) => '${index}. kÃ©pvÃ¡ltozat, kivÃ¡lasztva',
+			'metadataEdit.notSet' => 'Nincs beÃ¡llÃ­tva',
+			'metadataEdit.libraryDefault' => 'KÃ¶nyvtÃ¡ri alapÃ©rtelmezÃ©s',
+			'metadataEdit.accountDefault' => 'FiÃ³k alapÃ©rtelmezÃ©se',
+			'metadataEdit.seriesDefault' => 'Sorozat alapÃ©rtelmezÃ©se',
+			'metadataEdit.episodeSorting' => 'EpizÃ³dok rendezÃ©se',
+			'metadataEdit.oldestFirst' => 'LegrÃ©gebbi elÃ¶l',
+			'metadataEdit.newestFirst' => 'LegÃºjabb elÃ¶l',
+			'metadataEdit.keep' => 'MegtartÃ¡s',
+			'metadataEdit.allEpisodes' => 'Minden epizÃ³d',
+			'metadataEdit.latestEpisodes' => ({required Object count}) => 'LegutÃ³bbi ${count} epizÃ³d',
+			'metadataEdit.latestEpisode' => 'LegutÃ³bbi epizÃ³d',
+			'metadataEdit.episodesAddedPastDays' => ({required Object count}) => 'Az elmÃºlt ${count} napban hozzÃ¡adott epizÃ³dok',
+			'metadataEdit.deleteAfterPlaying' => 'EpizÃ³dok tÃ¶rlÃ©se lejÃ¡tszÃ¡s utÃ¡n',
 			'metadataEdit.never' => 'Soha',
-			'metadataEdit.afterADay' => 'Egy nap után',
-			'metadataEdit.afterAWeek' => 'Egy hét után',
-			'metadataEdit.afterAMonth' => 'Egy hónap után',
-			'metadataEdit.onNextRefresh' => 'A következő frissítéskor',
-			'metadataEdit.seasons' => 'Évadok',
-			'metadataEdit.show' => 'Megjelenítés',
-			'metadataEdit.hide' => 'Elrejtés',
-			'metadataEdit.episodeOrdering' => 'Epizódok sorrendje',
-			'metadataEdit.tmdbAiring' => 'The Movie Database (sugárzási sorrend)',
-			'metadataEdit.tvdbAiring' => 'TheTVDB (sugárzási sorrend)',
-			'metadataEdit.tvdbAbsolute' => 'TheTVDB (abszolút sorrend)',
+			'metadataEdit.afterADay' => 'Egy nap utÃ¡n',
+			'metadataEdit.afterAWeek' => 'Egy hÃ©t utÃ¡n',
+			'metadataEdit.afterAMonth' => 'Egy hÃ³nap utÃ¡n',
+			'metadataEdit.onNextRefresh' => 'A kÃ¶vetkezÅ‘ frissÃ­tÃ©skor',
+			'metadataEdit.seasons' => 'Ã‰vadok',
+			'metadataEdit.show' => 'MegjelenÃ­tÃ©s',
+			'metadataEdit.hide' => 'ElrejtÃ©s',
+			'metadataEdit.episodeOrdering' => 'EpizÃ³dok sorrendje',
+			'metadataEdit.tmdbAiring' => 'The Movie Database (sugÃ¡rzÃ¡si sorrend)',
+			'metadataEdit.tvdbAiring' => 'TheTVDB (sugÃ¡rzÃ¡si sorrend)',
+			'metadataEdit.tvdbAbsolute' => 'TheTVDB (abszolÃºt sorrend)',
 			'metadataEdit.metadataLanguage' => 'Metaadatok nyelve',
-			'metadataEdit.useOriginalTitle' => 'Eredeti cím használata',
-			'metadataEdit.preferredAudioLanguage' => 'Elsődleges hangnyelv',
-			'metadataEdit.preferredSubtitleLanguage' => 'Elsődleges feliratnyelv',
-			'metadataEdit.subtitleMode' => 'Automatikus feliratválasztási mód',
-			'metadataEdit.manuallySelected' => 'Kézzel kiválasztva',
-			'metadataEdit.shownWithForeignAudio' => 'Idegen nyelvű hang esetén megjelenítve',
-			'metadataEdit.alwaysEnabled' => 'Mindig engedélyezve',
-			'metadataEdit.tags' => 'Címkék',
-			'metadataEdit.addTag' => 'Címke hozzáadása',
-			'metadataEdit.genre' => 'Műfaj',
-			'metadataEdit.director' => 'Rendező',
-			'metadataEdit.writer' => 'Író',
+			'metadataEdit.useOriginalTitle' => 'Eredeti cÃ­m hasznÃ¡lata',
+			'metadataEdit.preferredAudioLanguage' => 'ElsÅ‘dleges hangnyelv',
+			'metadataEdit.preferredSubtitleLanguage' => 'ElsÅ‘dleges feliratnyelv',
+			'metadataEdit.subtitleMode' => 'Automatikus feliratvÃ¡lasztÃ¡si mÃ³d',
+			'metadataEdit.manuallySelected' => 'KÃ©zzel kivÃ¡lasztva',
+			'metadataEdit.shownWithForeignAudio' => 'Idegen nyelvÅ± hang esetÃ©n megjelenÃ­tve',
+			'metadataEdit.alwaysEnabled' => 'Mindig engedÃ©lyezve',
+			'metadataEdit.tags' => 'CÃ­mkÃ©k',
+			'metadataEdit.addTag' => 'CÃ­mke hozzÃ¡adÃ¡sa',
+			'metadataEdit.genre' => 'MÅ±faj',
+			'metadataEdit.director' => 'RendezÅ‘',
+			'metadataEdit.writer' => 'ÃrÃ³',
 			'metadataEdit.producer' => 'Producer',
-			'metadataEdit.country' => 'Ország',
-			'metadataEdit.collection' => 'Gyűjtemény',
-			'metadataEdit.label' => 'Kiadó',
-			'metadataEdit.quickTag' => 'Gyors címke...',
-			'matchScreen.match' => 'Párosítás...',
-			'matchScreen.fixMatch' => 'Párosítás javítása...',
-			'matchScreen.unmatch' => 'Párosítás megszüntetése',
-			'matchScreen.unmatchConfirm' => 'Törlöd ezt a párosítást? A Plex párosítatlanként kezeli az újrapárosításig.',
-			'matchScreen.unmatchSuccess' => 'Párosítás megszüntetve',
-			'matchScreen.unmatchFailed' => 'Nem sikerült a párosítás megszüntetése',
-			'matchScreen.matchApplied' => 'Párosítás alkalmazva',
-			'matchScreen.matchFailed' => 'Nem sikerült a párosítás alkalmazása',
-			'matchScreen.titleHint' => 'Cím',
-			'matchScreen.yearHint' => 'Év',
-			'matchScreen.search' => 'Keresés',
-			'matchScreen.noMatchesFound' => 'Nincsenek egyezések',
+			'metadataEdit.country' => 'OrszÃ¡g',
+			'metadataEdit.collection' => 'GyÅ±jtemÃ©ny',
+			'metadataEdit.label' => 'KiadÃ³',
+			'metadataEdit.quickTag' => 'Gyors cÃ­mke...',
+			'matchScreen.match' => 'PÃ¡rosÃ­tÃ¡s...',
+			'matchScreen.fixMatch' => 'PÃ¡rosÃ­tÃ¡s javÃ­tÃ¡sa...',
+			'matchScreen.unmatch' => 'PÃ¡rosÃ­tÃ¡s megszÃ¼ntetÃ©se',
+			'matchScreen.unmatchConfirm' => 'TÃ¶rlÃ¶d ezt a pÃ¡rosÃ­tÃ¡st? A Plex pÃ¡rosÃ­tatlankÃ©nt kezeli az ÃºjrapÃ¡rosÃ­tÃ¡sig.',
+			'matchScreen.unmatchSuccess' => 'PÃ¡rosÃ­tÃ¡s megszÃ¼ntetve',
+			'matchScreen.unmatchFailed' => 'Nem sikerÃ¼lt a pÃ¡rosÃ­tÃ¡s megszÃ¼ntetÃ©se',
+			'matchScreen.matchApplied' => 'PÃ¡rosÃ­tÃ¡s alkalmazva',
+			'matchScreen.matchFailed' => 'Nem sikerÃ¼lt a pÃ¡rosÃ­tÃ¡s alkalmazÃ¡sa',
+			'matchScreen.titleHint' => 'CÃ­m',
+			'matchScreen.yearHint' => 'Ã‰v',
+			'matchScreen.search' => 'KeresÃ©s',
+			'matchScreen.noMatchesFound' => 'Nincsenek egyezÃ©sek',
 			'serverTasks.title' => 'Szerverfeladatok',
-			'serverTasks.failedToLoad' => 'Nem sikerült a feladatok betöltése',
-			'serverTasks.noTasks' => 'Nincsenek futó feladatok',
+			'serverTasks.failedToLoad' => 'Nem sikerÃ¼lt a feladatok betÃ¶ltÃ©se',
+			'serverTasks.noTasks' => 'Nincsenek futÃ³ feladatok',
 			'trakt.title' => 'Trakt',
 			'trakt.connected' => 'Csatlakoztatva',
-			'trakt.connectedAs' => ({required Object username}) => '@${username} néven csatlakoztatva',
-			'trakt.disconnectConfirm' => 'Leválasztod a Trakt-fiókot?',
-			'trakt.disconnectConfirmBody' => 'A Plezy nem küld több eseményt a Traktnak. Bármikor újracsatlakozhatsz.',
-			'trakt.scrobble' => 'Valós idejű scrobbling',
-			'trakt.scrobbleDescription' => 'Lejátszási, szüneteltetési és leállítási események küldése a Traktnak lejátszás közben.',
-			'trakt.watchedSync' => 'Megtekintési állapot szinkronizálása',
-			'trakt.watchedSyncDescription' => 'Ha egy elemet megtekintettként jelölsz meg a Plezyben, a Trakt is megtekintettként jelöli.',
+			'trakt.connectedAs' => ({required Object username}) => '@${username} nÃ©ven csatlakoztatva',
+			'trakt.disconnectConfirm' => 'LevÃ¡lasztod a Trakt-fiÃ³kot?',
+			'trakt.disconnectConfirmBody' => 'A Frenzy nem kÃ¼ld tÃ¶bb esemÃ©nyt a Traktnak. BÃ¡rmikor Ãºjracsatlakozhatsz.',
+			'trakt.scrobble' => 'ValÃ³s idejÅ± scrobbling',
+			'trakt.scrobbleDescription' => 'LejÃ¡tszÃ¡si, szÃ¼neteltetÃ©si Ã©s leÃ¡llÃ­tÃ¡si esemÃ©nyek kÃ¼ldÃ©se a Traktnak lejÃ¡tszÃ¡s kÃ¶zben.',
+			'trakt.watchedSync' => 'MegtekintÃ©si Ã¡llapot szinkronizÃ¡lÃ¡sa',
+			'trakt.watchedSyncDescription' => 'Ha egy elemet megtekintettkÃ©nt jelÃ¶lsz meg a Plezyben, a Trakt is megtekintettkÃ©nt jelÃ¶li.',
 			'seerr.title' => 'Seerr',
-			'seerr.connectTitle' => 'Seerr csatlakoztatása',
-			'seerr.serverUrl' => 'Szerver URL-címe',
-			'seerr.serverUrlHelper' => 'A Seerr példányod címe',
-			'seerr.checkServer' => 'Folytatás',
-			'seerr.signInWithJellyfin' => 'Bejelentkezés Jellyfinnel',
-			'seerr.signInWithEmby' => 'Bejelentkezés Emby-vel',
-			'seerr.signInWithLocal' => 'Helyi fiók használata',
+			'seerr.connectTitle' => 'Seerr csatlakoztatÃ¡sa',
+			'seerr.serverUrl' => 'Szerver URL-cÃ­me',
+			'seerr.serverUrlHelper' => 'A Seerr pÃ©ldÃ¡nyod cÃ­me',
+			'seerr.checkServer' => 'FolytatÃ¡s',
+			'seerr.signInWithJellyfin' => 'BejelentkezÃ©s Jellyfinnel',
+			'seerr.signInWithEmby' => 'BejelentkezÃ©s Emby-vel',
+			'seerr.signInWithLocal' => 'Helyi fiÃ³k hasznÃ¡lata',
 			'seerr.email' => 'E-mail',
-			'seerr.noSignInMethods' => 'Ez a Seerr példány nem kínál olyan bejelentkezési módot, amit a Plezy támogat.',
-			'seerr.instance' => 'Példány',
-			'seerr.disconnectConfirm' => 'Leválasztod a Seerr-kapcsolatot?',
-			'seerr.disconnectConfirmBody' => 'A Plezy elfelejti ezt a Seerr példányt. Bármikor újracsatlakozhatsz.',
-			'seerr.request' => 'Igénylés',
-			'seerr.request4k' => 'Igénylés 4K-ban',
-			'seerr.seasons' => 'Évadok',
-			'seerr.allSeasons' => 'Minden évad',
-			'seerr.advancedOptions' => 'Haladó',
-			'seerr.destinationServer' => 'Célszerver',
-			'seerr.qualityProfile' => 'Minőségi profil',
-			'seerr.rootFolder' => 'Gyökérmappa',
+			'seerr.noSignInMethods' => 'Ez a Seerr pÃ©ldÃ¡ny nem kÃ­nÃ¡l olyan bejelentkezÃ©si mÃ³dot, amit a Frenzy tÃ¡mogat.',
+			'seerr.instance' => 'PÃ©ldÃ¡ny',
+			'seerr.disconnectConfirm' => 'LevÃ¡lasztod a Seerr-kapcsolatot?',
+			'seerr.disconnectConfirmBody' => 'A Frenzy elfelejti ezt a Seerr pÃ©ldÃ¡nyt. BÃ¡rmikor Ãºjracsatlakozhatsz.',
+			'seerr.request' => 'IgÃ©nylÃ©s',
+			'seerr.request4k' => 'IgÃ©nylÃ©s 4K-ban',
+			'seerr.seasons' => 'Ã‰vadok',
+			'seerr.allSeasons' => 'Minden Ã©vad',
+			'seerr.advancedOptions' => 'HaladÃ³',
+			'seerr.destinationServer' => 'CÃ©lszerver',
+			'seerr.qualityProfile' => 'MinÅ‘sÃ©gi profil',
+			'seerr.rootFolder' => 'GyÃ¶kÃ©rmappa',
 			'seerr.languageProfile' => 'Nyelvi profil',
-			'seerr.tags' => 'Címkék',
-			'seerr.noTags' => 'Nincsenek címkék',
-			'seerr.defaultOption' => ({required Object name}) => '${name} (alapértelmezett)',
+			'seerr.tags' => 'CÃ­mkÃ©k',
+			'seerr.noTags' => 'Nincsenek cÃ­mkÃ©k',
+			'seerr.defaultOption' => ({required Object name}) => '${name} (alapÃ©rtelmezett)',
 			'seerr.animeNote' => 'Ez a sorozat anime.',
-			'seerr.requestSubmitted' => 'Igénylés elküldve',
-			'seerr.requestFailed' => ({required Object error}) => 'Az igénylés nem sikerült: ${error}',
-			'seerr.requestsLoadFailed' => 'Nem sikerült betölteni az igénylési opciókat',
-			'seerr.nothingToRequest' => 'Minden elem már elérhető vagy igényelve van.',
-			'seerr.statusAvailable' => 'Elérhető',
-			'seerr.statusPartiallyAvailable' => 'Részben elérhető',
-			'seerr.statusRequested' => 'Igényelve',
-			'seerr.statusProcessing' => 'Feldolgozás alatt',
-			'seerr.statusBlocklisted' => 'Tiltólistán',
-			'seerr.couldNotReach' => ({required Object url, required Object error}) => 'Nem sikerült elérni ezt: ${url}: ${error}',
-			'seerr.noInstanceAtUrl' => ({required Object url, required Object status}) => 'Nem található Seerr-példány ezen a címen: ${url} (HTTP ${status})',
-			'seerr.behindAuthProxy' => 'A Seerr helyett egy hitelesítő fordított proxy (SSO vagy HTTP-hitelesítés) válaszolt. A Plezy nem tud rajta bejelentkezni: engedd, hogy a Seerr /api/v1 útvonala megkerülje a proxyt ennél az alkalmazásnál, vagy használj olyan címet, amely közvetlenül eléri a Seerr-t.',
-			'seerr.invalidUrl' => 'Adj meg egy szervercímet, például: https://seerr.example.com',
-			'seerr.quickConnectUnsupported' => 'Ez a Seerr-példány nem támogatja a Quick Connectet. Seerr 3.4 vagy újabb verzió szükséges.',
-			'seerr.notInitialized' => 'Ennek a Seerr-példánynak a kezdeti beállítása még nem fejeződött be',
-			'seerr.noPlexTokenForReauth' => 'Nem áll rendelkezésre Plex-token az újbóli bejelentkezéshez',
-			'seerr.noStoredCredentials' => 'Nem állnak rendelkezésre mentett hitelesítő adatok az újbóli bejelentkezéshez',
-			'seerr.signInRejected' => 'A bejelentkezést elutasították',
-			'seerr.noSessionCookie' => 'A Seerr nem adott ki munkamenet-sütit',
-			'seerr.freshCookieRejected' => 'A Seerr elutasította az új munkamenet-sütit',
-			'seerr.noUserInformation' => 'A Seerr nem adott vissza felhasználói adatokat',
-			'seerr.sessionRejectedAfterReauth' => 'A munkamenetet az újbóli bejelentkezés után elutasították',
-			'seerr.permissionDenied' => 'A Seerr elutasította ezt a műveletet: a fiókod már nem rendelkezik a szükséges jogosultsággal',
-			'seerr.permissionRevoked' => 'Már nincs jogosultságod ennek az igényléséhez',
-			'services.title' => 'Szolgáltatások',
-			'services.hubSubtitle' => 'Megtekintési haladás szinkronizálása és új tartalmak igénylése.',
-			'services.integrations' => 'Integrációk',
+			'seerr.requestSubmitted' => 'IgÃ©nylÃ©s elkÃ¼ldve',
+			'seerr.requestFailed' => ({required Object error}) => 'Az igÃ©nylÃ©s nem sikerÃ¼lt: ${error}',
+			'seerr.requestsLoadFailed' => 'Nem sikerÃ¼lt betÃ¶lteni az igÃ©nylÃ©si opciÃ³kat',
+			'seerr.nothingToRequest' => 'Minden elem mÃ¡r elÃ©rhetÅ‘ vagy igÃ©nyelve van.',
+			'seerr.statusAvailable' => 'ElÃ©rhetÅ‘',
+			'seerr.statusPartiallyAvailable' => 'RÃ©szben elÃ©rhetÅ‘',
+			'seerr.statusRequested' => 'IgÃ©nyelve',
+			'seerr.statusProcessing' => 'FeldolgozÃ¡s alatt',
+			'seerr.statusBlocklisted' => 'TiltÃ³listÃ¡n',
+			'seerr.couldNotReach' => ({required Object url, required Object error}) => 'Nem sikerÃ¼lt elÃ©rni ezt: ${url}: ${error}',
+			'seerr.noInstanceAtUrl' => ({required Object url, required Object status}) => 'Nem talÃ¡lhatÃ³ Seerr-pÃ©ldÃ¡ny ezen a cÃ­men: ${url} (HTTP ${status})',
+			'seerr.behindAuthProxy' => 'A Seerr helyett egy hitelesÃ­tÅ‘ fordÃ­tott proxy (SSO vagy HTTP-hitelesÃ­tÃ©s) vÃ¡laszolt. A Frenzy nem tud rajta bejelentkezni: engedd, hogy a Seerr /api/v1 Ãºtvonala megkerÃ¼lje a proxyt ennÃ©l az alkalmazÃ¡snÃ¡l, vagy hasznÃ¡lj olyan cÃ­met, amely kÃ¶zvetlenÃ¼l elÃ©ri a Seerr-t.',
+			'seerr.invalidUrl' => 'Adj meg egy szervercÃ­met, pÃ©ldÃ¡ul: https://seerr.example.com',
+			'seerr.quickConnectUnsupported' => 'Ez a Seerr-pÃ©ldÃ¡ny nem tÃ¡mogatja a Quick Connectet. Seerr 3.4 vagy Ãºjabb verziÃ³ szÃ¼ksÃ©ges.',
+			'seerr.notInitialized' => 'Ennek a Seerr-pÃ©ldÃ¡nynak a kezdeti beÃ¡llÃ­tÃ¡sa mÃ©g nem fejezÅ‘dÃ¶tt be',
+			'seerr.noPlexTokenForReauth' => 'Nem Ã¡ll rendelkezÃ©sre Plex-token az ÃºjbÃ³li bejelentkezÃ©shez',
+			'seerr.noStoredCredentials' => 'Nem Ã¡llnak rendelkezÃ©sre mentett hitelesÃ­tÅ‘ adatok az ÃºjbÃ³li bejelentkezÃ©shez',
+			'seerr.signInRejected' => 'A bejelentkezÃ©st elutasÃ­tottÃ¡k',
+			'seerr.noSessionCookie' => 'A Seerr nem adott ki munkamenet-sÃ¼tit',
+			'seerr.freshCookieRejected' => 'A Seerr elutasÃ­totta az Ãºj munkamenet-sÃ¼tit',
+			'seerr.noUserInformation' => 'A Seerr nem adott vissza felhasznÃ¡lÃ³i adatokat',
+			'seerr.sessionRejectedAfterReauth' => 'A munkamenetet az ÃºjbÃ³li bejelentkezÃ©s utÃ¡n elutasÃ­tottÃ¡k',
+			'seerr.permissionDenied' => 'A Seerr elutasÃ­totta ezt a mÅ±veletet: a fiÃ³kod mÃ¡r nem rendelkezik a szÃ¼ksÃ©ges jogosultsÃ¡ggal',
+			'seerr.permissionRevoked' => 'MÃ¡r nincs jogosultsÃ¡god ennek az igÃ©nylÃ©sÃ©hez',
+			'services.title' => 'SzolgÃ¡ltatÃ¡sok',
+			'services.hubSubtitle' => 'MegtekintÃ©si haladÃ¡s szinkronizÃ¡lÃ¡sa Ã©s Ãºj tartalmak igÃ©nylÃ©se.',
+			'services.integrations' => 'IntegrÃ¡ciÃ³k',
 			'services.notConnected' => 'Nincs csatlakoztatva',
-			'services.connectedAs' => ({required Object username}) => '@${username} néven csatlakoztatva',
-			'services.scrobble' => 'Haladás automatikus követése',
-			'services.scrobbleDescription' => 'Lista frissítése, amikor befejezel egy epizódot vagy filmet.',
-			'services.disconnectConfirm' => ({required Object service}) => 'Leválasztod a(z) ${service} szolgáltatást?',
-			'services.disconnectConfirmBody' => ({required Object service}) => 'A Plezy nem frissíti többé a(z) ${service} adatait. Bármikor újracsatlakozhatsz.',
-			'services.connectFailed' => ({required Object service}) => 'Nem sikerült csatlakozni a következőhöz: ${service}. Próbáld újra.',
+			'services.connectedAs' => ({required Object username}) => '@${username} nÃ©ven csatlakoztatva',
+			'services.scrobble' => 'HaladÃ¡s automatikus kÃ¶vetÃ©se',
+			'services.scrobbleDescription' => 'Lista frissÃ­tÃ©se, amikor befejezel egy epizÃ³dot vagy filmet.',
+			'services.disconnectConfirm' => ({required Object service}) => 'LevÃ¡lasztod a(z) ${service} szolgÃ¡ltatÃ¡st?',
+			'services.disconnectConfirmBody' => ({required Object service}) => 'A Frenzy nem frissÃ­ti tÃ¶bbÃ© a(z) ${service} adatait. BÃ¡rmikor Ãºjracsatlakozhatsz.',
+			'services.connectFailed' => ({required Object service}) => 'Nem sikerÃ¼lt csatlakozni a kÃ¶vetkezÅ‘hÃ¶z: ${service}. PrÃ³bÃ¡ld Ãºjra.',
 			'services.names.mal' => 'MyAnimeList',
 			'services.names.anilist' => 'AniList',
 			'services.names.simkl' => 'Simkl',
 			'services.names.seerr' => 'Seerr',
 			'services.names.mdblist' => 'MDBList',
-			'services.simklReconnect.title' => 'Simkl újracsatlakoztatása',
-			'services.simklReconnect.subtitle' => 'A Simkl kivezeti a kapcsolat által használt bejelentkezési módot. Az újracsatlakozás megnyitja a simkl.com oldalt, ahol jóváhagyhatod a Plezyt — a Plezy sosem látja a jelszavadat. A megtekintési előzményeid a Simklen maradnak.',
-			'services.deviceCode.title' => ({required Object service}) => 'Plezy aktiválása a következőn: ${service}',
-			'services.deviceCode.instructions' => 'Olvasd be a QR-kódot, vagy nyisd meg az alábbi címet, és írd be ezt a kódot:',
-			'services.deviceCode.openToActivate' => ({required Object service}) => 'Nyisd meg a(z) ${service} oldalt az aktiváláshoz',
-			'services.deviceCode.copyCode' => 'Aktiválási kód másolása',
-			'services.deviceCode.waitingForAuthorization' => 'Várakozás az engedélyezésre…',
-			'services.deviceCode.codeCopied' => 'Kód másolva',
-			'services.oauthProxy.title' => ({required Object service}) => 'Bejelentkezés ide: ${service}',
-			'services.oauthProxy.body' => 'Olvasd be ezt a QR-kódot vagy nyisd meg az URL-t bármelyik eszközön.',
-			'services.oauthProxy.openToSignIn' => ({required Object service}) => 'Nyisd meg a(z) ${service} oldalt a bejelentkezéshez',
-			'services.pendingAuth.copyUrl' => 'Bejelentkezési URL másolása',
-			'services.pendingAuth.urlCopied' => 'URL másolva',
-			'services.libraryFilter.title' => 'Könyvtárszűrő',
-			'services.libraryFilter.subtitleAllSyncing' => 'Minden könyvtár szinkronizálása',
-			'services.libraryFilter.subtitleNoneSyncing' => 'Nincs szinkronizálás',
-			'services.libraryFilter.subtitleBlocked' => ({required Object count}) => '${count} kizárva',
-			'services.libraryFilter.subtitleAllowed' => ({required Object count}) => '${count} engedélyezve',
-			'services.libraryFilter.mode' => 'Szűrési mód',
-			'services.libraryFilter.modeBlacklist' => 'Tiltólista',
-			'services.libraryFilter.modeWhitelist' => 'Engedélyezőlista',
-			'services.libraryFilter.modeHintBlacklist' => 'Minden könyvtár szinkronizálása az alább bejelöltek kivételével.',
-			'services.libraryFilter.modeHintWhitelist' => 'Csak az alább bejelölt könyvtárak szinkronizálása.',
-			'services.libraryFilter.libraries' => 'Könyvtárak',
-			'services.libraryFilter.noLibraries' => 'Nincsenek elérhető könyvtárak',
-			'addServer.addMediaBrowserTitle' => ({required Object product}) => '${product} szerver hozzáadása',
-			'addServer.serverUrls' => 'Szerver URL-címei',
-			'addServer.serverUrlsHelper' => 'Több URL is megadható, vesszővel elválasztva.',
-			'addServer.findServer' => 'Szerver keresése',
-			'addServer.searchingLocalMediaBrowserServers' => ({required Object product}) => 'Helyi ${product} szerverek keresése...',
+			'services.simklReconnect.title' => 'Simkl ÃºjracsatlakoztatÃ¡sa',
+			'services.simklReconnect.subtitle' => 'A Simkl kivezeti a kapcsolat Ã¡ltal hasznÃ¡lt bejelentkezÃ©si mÃ³dot. Az ÃºjracsatlakozÃ¡s megnyitja a simkl.com oldalt, ahol jÃ³vÃ¡hagyhatod a Plezyt â€” a Frenzy sosem lÃ¡tja a jelszavadat. A megtekintÃ©si elÅ‘zmÃ©nyeid a Simklen maradnak.',
+			'services.deviceCode.title' => ({required Object service}) => 'Frenzy aktivÃ¡lÃ¡sa a kÃ¶vetkezÅ‘n: ${service}',
+			'services.deviceCode.instructions' => 'Olvasd be a QR-kÃ³dot, vagy nyisd meg az alÃ¡bbi cÃ­met, Ã©s Ã­rd be ezt a kÃ³dot:',
+			'services.deviceCode.openToActivate' => ({required Object service}) => 'Nyisd meg a(z) ${service} oldalt az aktivÃ¡lÃ¡shoz',
+			'services.deviceCode.copyCode' => 'AktivÃ¡lÃ¡si kÃ³d mÃ¡solÃ¡sa',
+			'services.deviceCode.waitingForAuthorization' => 'VÃ¡rakozÃ¡s az engedÃ©lyezÃ©sreâ€¦',
+			'services.deviceCode.codeCopied' => 'KÃ³d mÃ¡solva',
+			'services.oauthProxy.title' => ({required Object service}) => 'BejelentkezÃ©s ide: ${service}',
+			'services.oauthProxy.body' => 'Olvasd be ezt a QR-kÃ³dot vagy nyisd meg az URL-t bÃ¡rmelyik eszkÃ¶zÃ¶n.',
+			'services.oauthProxy.openToSignIn' => ({required Object service}) => 'Nyisd meg a(z) ${service} oldalt a bejelentkezÃ©shez',
+			'services.pendingAuth.copyUrl' => 'BejelentkezÃ©si URL mÃ¡solÃ¡sa',
+			'services.pendingAuth.urlCopied' => 'URL mÃ¡solva',
+			'services.libraryFilter.title' => 'KÃ¶nyvtÃ¡rszÅ±rÅ‘',
+			'services.libraryFilter.subtitleAllSyncing' => 'Minden kÃ¶nyvtÃ¡r szinkronizÃ¡lÃ¡sa',
+			'services.libraryFilter.subtitleNoneSyncing' => 'Nincs szinkronizÃ¡lÃ¡s',
+			'services.libraryFilter.subtitleBlocked' => ({required Object count}) => '${count} kizÃ¡rva',
+			'services.libraryFilter.subtitleAllowed' => ({required Object count}) => '${count} engedÃ©lyezve',
+			'services.libraryFilter.mode' => 'SzÅ±rÃ©si mÃ³d',
+			'services.libraryFilter.modeBlacklist' => 'TiltÃ³lista',
+			'services.libraryFilter.modeWhitelist' => 'EngedÃ©lyezÅ‘lista',
+			'services.libraryFilter.modeHintBlacklist' => 'Minden kÃ¶nyvtÃ¡r szinkronizÃ¡lÃ¡sa az alÃ¡bb bejelÃ¶ltek kivÃ©telÃ©vel.',
+			'services.libraryFilter.modeHintWhitelist' => 'Csak az alÃ¡bb bejelÃ¶lt kÃ¶nyvtÃ¡rak szinkronizÃ¡lÃ¡sa.',
+			'services.libraryFilter.libraries' => 'KÃ¶nyvtÃ¡rak',
+			'services.libraryFilter.noLibraries' => 'Nincsenek elÃ©rhetÅ‘ kÃ¶nyvtÃ¡rak',
+			'addServer.addMediaBrowserTitle' => ({required Object product}) => '${product} szerver hozzÃ¡adÃ¡sa',
+			'addServer.serverUrls' => 'Szerver URL-cÃ­mei',
+			'addServer.serverUrlsHelper' => 'TÃ¶bb URL is megadhatÃ³, vesszÅ‘vel elvÃ¡lasztva.',
+			'addServer.findServer' => 'Szerver keresÃ©se',
+			'addServer.searchingLocalMediaBrowserServers' => ({required Object product}) => 'Helyi ${product} szerverek keresÃ©se...',
 			'addServer.localMediaBrowserServers' => ({required Object product}) => 'Helyi ${product} szerverek',
-			'addServer.username' => 'Felhasználónév',
-			'addServer.password' => 'Jelszó',
-			'addServer.signIn' => 'Bejelentkezés',
-			'addServer.change' => 'Módosítás',
-			'addServer.required' => 'Kötelező',
-			'addServer.couldNotReachServer' => ({required Object error}) => 'Nem sikerült elérni a szervert: ${error}',
-			'addServer.signInFailed' => ({required Object error}) => 'A bejelentkezés nem sikerült: ${error}',
-			'addServer.quickConnectFailed' => ({required Object error}) => 'A Quick Connect használata nem sikerült: ${error}',
-			'addServer.addPlexTitle' => 'Bejelentkezés Plexszel',
-			'addServer.pinExpired' => 'A PIN-kód a bejelentkezés előtt lejárt. Próbáld újra.',
-			'addServer.failedToRegisterAccount' => ({required Object error}) => 'Nem sikerült a fiók regisztrálása: ${error}',
-			'addServer.enterMediaBrowserUrlError' => ({required Object product}) => 'Adja meg a(z) ${product} szerver URL-jét',
-			'addServer.addConnectionTitle' => 'Kapcsolat hozzáadása',
-			'addServer.addConnectionTitleScoped' => ({required Object name}) => 'Hozzáadás a következőhöz: ${name}',
-			'addServer.signInWithPlexCard' => 'Bejelentkezés Plexszel',
-			'addServer.signInWithPlexCardSubtitle' => 'Eszköz engedélyezése. A megosztott szerverek hozzáadásra kerülnek.',
-			'addServer.signInWithPlexCardSubtitleScoped' => 'Plex-fiók engedélyezése. A Plex Home-felhasználókból profilok lesznek.',
-			'addServer.connectToMediaBrowserCard' => ({required Object product}) => 'Csatlakozás a(z) ${product} szolgáltatáshoz',
-			'addServer.connectToMediaBrowserCardSubtitle' => 'Adja meg a szerver URL-jét, felhasználónevét és jelszavát.',
-			'addServer.connectToMediaBrowserCardSubtitleScoped' => ({required Object product, required Object name}) => 'Jelentkezzen be a(z) ${product} szerverére. A(z) ${name} szolgáltatáshoz kötődik.',
-			'addServer.borrowFromAnotherProfile' => 'Kapcsolat használata másik profilból',
-			'addServer.borrowFromAnotherProfileSubtitle' => 'Egy másik profil kapcsolatának használata. A PIN-kóddal védett profilokhoz PIN-kód szükséges.',
-			'addServer.invalidCredentials' => 'Érvénytelen felhasználónév vagy jelszó',
-			'addServer.authResponseNotJson' => 'A hitelesítési válasz nem érvényes JSON',
-			'addServer.authResponseIncomplete' => 'A szerver bejelentkezési válasza hiányos volt',
-			'addServer.quickConnectRejected' => 'A szerver elutasította a Quick Connect-kérést',
-			'addServer.quickConnectNotJson' => 'A Quick Connect válasza nem érvényes JSON',
-			'addServer.quickConnectMissingFields' => 'A Quick Connect válaszából hiányzik a kód vagy a titkos kulcs',
-			'addServer.quickConnectPollRejected' => 'A szerver elutasította a Quick Connect lekérdezését',
-			'addServer.serverTimedOut' => 'A szerver nem válaszolt időben',
-			'addServer.responseNotJson' => 'A szerver válasza nem érvényes JSON',
-			'addServer.responseMissingIdentity' => ({required Object product}) => 'A válaszból hiányzik az azonosító vagy a szerver neve – ez valóban ${product}-szerver?',
-			'addServer.probeFailed' => ({required Object error}) => 'Nem sikerült elérni a szervert: ${error}',
-			'addServer.enterAtLeastOneUrl' => ({required Object product}) => 'Adj meg legalább egy ${product}-szerverhez tartozó URL-t',
-			'addServer.noReachableServer' => ({required Object product}) => 'Nem található elérhető ${product}-szerver',
-			'addServer.urlsPointToDifferentServers' => ({required Object product}) => 'Ezek az URL-ek különböző ${product}-szerverekre mutatnak',
+			'addServer.username' => 'FelhasznÃ¡lÃ³nÃ©v',
+			'addServer.password' => 'JelszÃ³',
+			'addServer.signIn' => 'BejelentkezÃ©s',
+			'addServer.change' => 'MÃ³dosÃ­tÃ¡s',
+			'addServer.required' => 'KÃ¶telezÅ‘',
+			'addServer.couldNotReachServer' => ({required Object error}) => 'Nem sikerÃ¼lt elÃ©rni a szervert: ${error}',
+			'addServer.signInFailed' => ({required Object error}) => 'A bejelentkezÃ©s nem sikerÃ¼lt: ${error}',
+			'addServer.quickConnectFailed' => ({required Object error}) => 'A Quick Connect hasznÃ¡lata nem sikerÃ¼lt: ${error}',
+			'addServer.addPlexTitle' => 'BejelentkezÃ©s Plexszel',
+			'addServer.pinExpired' => 'A PIN-kÃ³d a bejelentkezÃ©s elÅ‘tt lejÃ¡rt. PrÃ³bÃ¡ld Ãºjra.',
+			'addServer.failedToRegisterAccount' => ({required Object error}) => 'Nem sikerÃ¼lt a fiÃ³k regisztrÃ¡lÃ¡sa: ${error}',
+			'addServer.enterMediaBrowserUrlError' => ({required Object product}) => 'Adja meg a(z) ${product} szerver URL-jÃ©t',
+			'addServer.addConnectionTitle' => 'Kapcsolat hozzÃ¡adÃ¡sa',
+			'addServer.addConnectionTitleScoped' => ({required Object name}) => 'HozzÃ¡adÃ¡s a kÃ¶vetkezÅ‘hÃ¶z: ${name}',
+			'addServer.signInWithPlexCard' => 'BejelentkezÃ©s Plexszel',
+			'addServer.signInWithPlexCardSubtitle' => 'EszkÃ¶z engedÃ©lyezÃ©se. A megosztott szerverek hozzÃ¡adÃ¡sra kerÃ¼lnek.',
+			'addServer.signInWithPlexCardSubtitleScoped' => 'Plex-fiÃ³k engedÃ©lyezÃ©se. A Plex Home-felhasznÃ¡lÃ³kbÃ³l profilok lesznek.',
+			'addServer.connectToMediaBrowserCard' => ({required Object product}) => 'CsatlakozÃ¡s a(z) ${product} szolgÃ¡ltatÃ¡shoz',
+			'addServer.connectToMediaBrowserCardSubtitle' => 'Adja meg a szerver URL-jÃ©t, felhasznÃ¡lÃ³nevÃ©t Ã©s jelszavÃ¡t.',
+			'addServer.connectToMediaBrowserCardSubtitleScoped' => ({required Object product, required Object name}) => 'Jelentkezzen be a(z) ${product} szerverÃ©re. A(z) ${name} szolgÃ¡ltatÃ¡shoz kÃ¶tÅ‘dik.',
+			'addServer.borrowFromAnotherProfile' => 'Kapcsolat hasznÃ¡lata mÃ¡sik profilbÃ³l',
+			'addServer.borrowFromAnotherProfileSubtitle' => 'Egy mÃ¡sik profil kapcsolatÃ¡nak hasznÃ¡lata. A PIN-kÃ³ddal vÃ©dett profilokhoz PIN-kÃ³d szÃ¼ksÃ©ges.',
+			'addServer.invalidCredentials' => 'Ã‰rvÃ©nytelen felhasznÃ¡lÃ³nÃ©v vagy jelszÃ³',
+			'addServer.authResponseNotJson' => 'A hitelesÃ­tÃ©si vÃ¡lasz nem Ã©rvÃ©nyes JSON',
+			'addServer.authResponseIncomplete' => 'A szerver bejelentkezÃ©si vÃ¡lasza hiÃ¡nyos volt',
+			'addServer.quickConnectRejected' => 'A szerver elutasÃ­totta a Quick Connect-kÃ©rÃ©st',
+			'addServer.quickConnectNotJson' => 'A Quick Connect vÃ¡lasza nem Ã©rvÃ©nyes JSON',
+			'addServer.quickConnectMissingFields' => 'A Quick Connect vÃ¡laszÃ¡bÃ³l hiÃ¡nyzik a kÃ³d vagy a titkos kulcs',
+			'addServer.quickConnectPollRejected' => 'A szerver elutasÃ­totta a Quick Connect lekÃ©rdezÃ©sÃ©t',
+			'addServer.serverTimedOut' => 'A szerver nem vÃ¡laszolt idÅ‘ben',
+			'addServer.responseNotJson' => 'A szerver vÃ¡lasza nem Ã©rvÃ©nyes JSON',
+			'addServer.responseMissingIdentity' => ({required Object product}) => 'A vÃ¡laszbÃ³l hiÃ¡nyzik az azonosÃ­tÃ³ vagy a szerver neve â€“ ez valÃ³ban ${product}-szerver?',
+			'addServer.probeFailed' => ({required Object error}) => 'Nem sikerÃ¼lt elÃ©rni a szervert: ${error}',
+			'addServer.enterAtLeastOneUrl' => ({required Object product}) => 'Adj meg legalÃ¡bb egy ${product}-szerverhez tartozÃ³ URL-t',
+			'addServer.noReachableServer' => ({required Object product}) => 'Nem talÃ¡lhatÃ³ elÃ©rhetÅ‘ ${product}-szerver',
+			'addServer.urlsPointToDifferentServers' => ({required Object product}) => 'Ezek az URL-ek kÃ¼lÃ¶nbÃ¶zÅ‘ ${product}-szerverekre mutatnak',
 			'addServer.urlDoesNotMatchServer' => ({required Object product}) => 'Ez az URL nem egyezik a(z) ${product}-szerverrel',
-			'addServer.redirectUnsupported' => 'A szerver nem támogatott URL-re irányított át',
-			'addServer.redirectDifferentHost' => ({required Object product}) => 'A szerver egy másik gazdagépre irányított át. Add meg közvetlenül a végleges ${product} URL-t.',
-			'addServer.redirectInsecure' => 'A szerver HTTPS-ről nem biztonságos URL-re irányított át',
-			'addServer.redirectUnsupportedEnterFinal' => ({required Object product}) => 'A szerver nem támogatott URL-re irányított át. Add meg közvetlenül a végleges ${product} URL-t.',
+			'addServer.redirectUnsupported' => 'A szerver nem tÃ¡mogatott URL-re irÃ¡nyÃ­tott Ã¡t',
+			'addServer.redirectDifferentHost' => ({required Object product}) => 'A szerver egy mÃ¡sik gazdagÃ©pre irÃ¡nyÃ­tott Ã¡t. Add meg kÃ¶zvetlenÃ¼l a vÃ©gleges ${product} URL-t.',
+			'addServer.redirectInsecure' => 'A szerver HTTPS-rÅ‘l nem biztonsÃ¡gos URL-re irÃ¡nyÃ­tott Ã¡t',
+			'addServer.redirectUnsupportedEnterFinal' => ({required Object product}) => 'A szerver nem tÃ¡mogatott URL-re irÃ¡nyÃ­tott Ã¡t. Add meg kÃ¶zvetlenÃ¼l a vÃ©gleges ${product} URL-t.',
 			_ => null,
 		};
 	}

@@ -151,6 +151,16 @@ void main() {
         MonoPalette.forest,
         MonoPalette.plum,
         MonoPalette.paper,
+        MonoPalette.neonNoir,
+        MonoPalette.darkCircuit,
+        MonoPalette.retroSunset,
+        MonoPalette.midnightDrive,
+        MonoPalette.forestGlow,
+        MonoPalette.deepTide,
+        MonoPalette.emberNight,
+        MonoPalette.warmEclipse,
+        MonoPalette.frostCore,
+        MonoPalette.midnightAurora,
       ]) {
         expect(PaletteContrastCheck.failing(palette), isEmpty, reason: '$palette');
       }

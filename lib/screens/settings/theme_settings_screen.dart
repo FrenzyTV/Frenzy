@@ -38,6 +38,14 @@ const _presets = [
   settings.ThemeMode.paper,
 ];
 
+const _aestheticGroups = <(String title, List<settings.ThemeMode> modes)>[
+  ('Cyberpunk', [settings.ThemeMode.cyberpunkNeonNoir, settings.ThemeMode.cyberpunkDarkCircuit]),
+  ('Synthwave', [settings.ThemeMode.synthwaveRetroSunset, settings.ThemeMode.synthwaveMidnightDrive]),
+  ('Emerald', [settings.ThemeMode.emeraldForestGlow, settings.ThemeMode.emeraldDeepTide]),
+  ('Solar', [settings.ThemeMode.solarEmberNight, settings.ThemeMode.solarWarmEclipse]),
+  ('Ice', [settings.ThemeMode.iceFrostCore, settings.ThemeMode.iceMidnightAurora]),
+];
+
 /// Whether this build carries the perk UI at all. Release builds without a
 /// Supporter mode compile the presets' tiles and the editor out. Debug and
 /// profile builds keep the code so tests can drive it; runtime availability
@@ -115,6 +123,8 @@ class ThemeSettingsScreen extends StatelessWidget {
             ],
           ),
         ],
+        for (final (groupTitle, modes) in _aestheticGroups)
+          SettingsGroup(title: groupTitle, children: [for (final mode in modes) option(mode)]),
         const SizedBox(height: 24),
       ],
     );

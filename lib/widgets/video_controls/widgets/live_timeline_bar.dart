@@ -5,6 +5,7 @@ import '../../../i18n/strings.g.dart';
 import '../../../models/livetv_capture_buffer.dart';
 import '../../../mpv/mpv.dart';
 import '../../../focus/card_focus_scope.dart';
+import '../../../focus/cyberpunk_focus_halo.dart';
 import '../../../focus/focusable_wrapper.dart';
 import '../../../utils/formatters.dart';
 import '../../clickable_cursor.dart';
@@ -48,8 +49,13 @@ class LiveTimelineBar extends StatefulWidget {
 }
 
 class _LiveTimelineBarState extends State<LiveTimelineBar> {
+  static const double _knobHaloRadius = playerFocusKnobRadius + 2.0;
+
   bool _isDragging = false;
   int _dragPositionEpoch = 0;
+  double? _hoverX;
+  BuildContext? _hoverHaloContext;
+  double _lastPositionFraction = 1.0;
 
   /// Position emits ~4x/sec but everything rendered is whole seconds, so
   /// rebuild only when the second changes (see ContentStrip's chapter index
@@ -66,6 +72,14 @@ class _LiveTimelineBarState extends State<LiveTimelineBar> {
   void didUpdateWidget(LiveTimelineBar oldWidget) {
     super.didUpdateWidget(oldWidget);
     if (!identical(oldWidget.player, widget.player)) _bindPositionStream();
+  }
+
+  @override
+  void dispose() {
+    if (_hoverHaloContext != null) {
+      FocusHaloController.instance.clearHovered(_hoverHaloContext!);
+    }
+    super.dispose();
   }
 
   void _bindPositionStream() {
@@ -179,8 +193,23 @@ class _LiveTimelineBarState extends State<LiveTimelineBar> {
     );
   }
 
+  Rect? _knobHaloRect(BuildContext targetContext, RenderBox? overlayBox) {
+    final renderObject = targetContext.findRenderObject();
+    if (renderObject is! RenderBox || !renderObject.hasSize || !renderObject.attached) return null;
+    if (overlayBox != null && !overlayBox.attached) return null;
+    final size = renderObject.size;
+    if (size.isEmpty) return null;
+    final localX = (_hoverX ?? (_lastPositionFraction * size.width)).clamp(0.0, size.width);
+    final localCenter = Offset(localX, size.height / 2);
+    final globalCenter = overlayBox != null
+        ? renderObject.localToGlobal(localCenter, ancestor: overlayBox)
+        : renderObject.localToGlobal(localCenter);
+    return Rect.fromCircle(center: globalCenter, radius: _knobHaloRadius);
+  }
+
   Widget _buildSlider(int displayPos) {
     final positionFraction = _epochToFraction(displayPos);
+    _lastPositionFraction = positionFraction;
     final normalizedDisplayPos = _normalizedEpoch(displayPos);
     final semanticsEnabled = widget.enabled && widget.onSeekEnd != null && _hasSeekableRange;
     final canIncrease = semanticsEnabled && normalizedDisplayPos < _rangeEnd;
@@ -190,54 +219,83 @@ class _LiveTimelineBarState extends State<LiveTimelineBar> {
       focusNode: widget.focusNode,
       onKeyEvent: widget.enabled ? widget.onKeyEvent : null,
       onFocusChange: widget.onFocusChange,
-      borderRadius: 8,
+      borderRadius: _knobHaloRadius,
       autoScroll: false,
       delegateFocusBorder: true,
+      keepDelegatedFocusScopeWhenHaloActive: true,
+      haloRectBuilder: _knobHaloRect,
       disableScale: true,
       child: Builder(
         builder: (context) {
-          return ClickableCursor(
-            enabled: widget.enabled,
-            // Eager claim: a touch that lands on the scrubber belongs to it
-            // from pointer-down, so ancestor recognizers can't steal the drag
-            // (#1302). A plain tap is onStart+onEnd, which seeks to the
-            // tapped position.
-            child: Semantics(
-              label: t.videoControls.timelineSlider,
-              slider: true,
-              value: _semanticEpochValue(normalizedDisplayPos, isCurrent: true),
-              increasedValue: canIncrease ? _semanticEpochValue(_semanticTarget(normalizedDisplayPos, 10)) : null,
-              decreasedValue: canDecrease ? _semanticEpochValue(_semanticTarget(normalizedDisplayPos, -10)) : null,
-              enabled: semanticsEnabled,
-              onIncrease: canIncrease ? () => _semanticSeekBy(normalizedDisplayPos, 10) : null,
-              onDecrease: canDecrease ? () => _semanticSeekBy(normalizedDisplayPos, -10) : null,
-              child: RawGestureDetector(
-                behavior: HitTestBehavior.opaque,
-                excludeFromSemantics: true,
-                gestures: widget.enabled
-                    ? <Type, GestureRecognizerFactory>{
-                        EagerHorizontalDragGestureRecognizer:
-                            GestureRecognizerFactoryWithHandlers<EagerHorizontalDragGestureRecognizer>(
-                              () =>
-                                  EagerHorizontalDragGestureRecognizer(debugOwner: this)
-                                    ..dragStartBehavior = DragStartBehavior.down,
-                              (instance) {
-                                instance.onStart = (details) => _onDragStart(details, renderBoxSizeOf(context).width);
-                                instance.onUpdate = (details) => _onDragUpdate(details, renderBoxSizeOf(context).width);
-                                instance.onEnd = (_) => _onDragEnd();
-                                instance.onCancel = _onDragEnd;
-                              },
-                            ),
-                      }
-                    : const <Type, GestureRecognizerFactory>{},
-                child: ExcludeSemantics(
-                  child: SizedBox(
-                    width: double.infinity,
-                    height: 24,
-                    child: CustomPaint(
-                      painter: _LiveTimelinePainter(
-                        positionFraction: positionFraction,
-                        showFocusKnob: CardFocusScope.maybeOf(context) ?? false,
+          return MouseRegion(
+            onEnter: (_) {
+              _hoverHaloContext = context;
+              FocusHaloController.instance.setHovered(
+                context,
+                borderRadius: _knobHaloRadius,
+                rectBuilder: _knobHaloRect,
+              );
+            },
+            onHover: (event) {
+              _hoverHaloContext = context;
+              if (_hoverX == null || (_hoverX! - event.localPosition.dx).abs() >= 0.5) {
+                setState(() => _hoverX = event.localPosition.dx);
+              }
+              FocusHaloController.instance.setHovered(
+                context,
+                borderRadius: _knobHaloRadius,
+                rectBuilder: _knobHaloRect,
+              );
+            },
+            onExit: (_) {
+              if (_hoverX != null) setState(() => _hoverX = null);
+              FocusHaloController.instance.clearHovered(context);
+              if (_hoverHaloContext == context) _hoverHaloContext = null;
+            },
+            child: ClickableCursor(
+              enabled: widget.enabled,
+              // Eager claim: a touch that lands on the scrubber belongs to it
+              // from pointer-down, so ancestor recognizers can't steal the drag
+              // (#1302). A plain tap is onStart+onEnd, which seeks to the
+              // tapped position.
+              child: Semantics(
+                label: t.videoControls.timelineSlider,
+                slider: true,
+                value: _semanticEpochValue(normalizedDisplayPos, isCurrent: true),
+                increasedValue: canIncrease ? _semanticEpochValue(_semanticTarget(normalizedDisplayPos, 10)) : null,
+                decreasedValue: canDecrease ? _semanticEpochValue(_semanticTarget(normalizedDisplayPos, -10)) : null,
+                enabled: semanticsEnabled,
+                onIncrease: canIncrease ? () => _semanticSeekBy(normalizedDisplayPos, 10) : null,
+                onDecrease: canDecrease ? () => _semanticSeekBy(normalizedDisplayPos, -10) : null,
+                child: RawGestureDetector(
+                  behavior: HitTestBehavior.opaque,
+                  excludeFromSemantics: true,
+                  gestures: widget.enabled
+                      ? <Type, GestureRecognizerFactory>{
+                          EagerHorizontalDragGestureRecognizer:
+                              GestureRecognizerFactoryWithHandlers<EagerHorizontalDragGestureRecognizer>(
+                                () =>
+                                    EagerHorizontalDragGestureRecognizer(debugOwner: this)
+                                      ..dragStartBehavior = DragStartBehavior.down,
+                                (instance) {
+                                  instance.onStart = (details) => _onDragStart(details, renderBoxSizeOf(context).width);
+                                  instance.onUpdate = (details) => _onDragUpdate(details, renderBoxSizeOf(context).width);
+                                  instance.onEnd = (_) => _onDragEnd();
+                                  instance.onCancel = _onDragEnd;
+                                },
+                              ),
+                        }
+                      : const <Type, GestureRecognizerFactory>{},
+                  child: ExcludeSemantics(
+                    child: SizedBox(
+                      width: double.infinity,
+                      height: 24,
+                      child: CustomPaint(
+                        painter: _LiveTimelinePainter(
+                          positionFraction: positionFraction,
+                          showFocusKnob: CardFocusScope.maybeOf(context) ?? false,
+                          hoverX: _hoverX,
+                        ),
                       ),
                     ),
                   ),
@@ -286,7 +344,10 @@ class _LiveTimelinePainter extends CustomPainter {
   /// D-pad focus: draw the shared focus knob instead of the handle (#2383).
   final bool showFocusKnob;
 
-  _LiveTimelinePainter({required this.positionFraction, required this.showFocusKnob});
+  /// Hover x-offset in logical pixels when pointing along the track.
+  final double? hoverX;
+
+  _LiveTimelinePainter({required this.positionFraction, required this.showFocusKnob, this.hoverX});
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -314,6 +375,11 @@ class _LiveTimelinePainter extends CustomPainter {
       );
     }
 
+    if (hoverX != null) {
+      paintPlayerFocusKnob(canvas, Offset(hoverX!.clamp(0.0, w), trackY));
+      return;
+    }
+
     if (showFocusKnob) {
       paintPlayerFocusKnob(canvas, Offset(posX, trackY));
       return;
@@ -333,5 +399,7 @@ class _LiveTimelinePainter extends CustomPainter {
 
   @override
   bool shouldRepaint(covariant _LiveTimelinePainter oldDelegate) =>
-      positionFraction != oldDelegate.positionFraction || showFocusKnob != oldDelegate.showFocusKnob;
+      positionFraction != oldDelegate.positionFraction ||
+      showFocusKnob != oldDelegate.showFocusKnob ||
+      hoverX != oldDelegate.hoverX;
 }

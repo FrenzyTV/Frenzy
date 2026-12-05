@@ -26,13 +26,20 @@ internal object LoadControlPolicy {
   const val MEDIA3_DEFAULT_TARGET_BYTES = 2200 * 64 * 1024
 
   /**
+   * Raised buffer ceiling (224 MiB) for high-bitrate 4K HEVC remuxes when available RAM > 600 MB,
+   * bypassing the 96 MB largeHeap/4 and 137.5 MiB media3 default caps.
+   */
+  const val HIGH_BITRATE_TARGET_BYTES = 224 * MIB
+  private const val HIGH_BITRATE_MIN_AVAIL_MB = 600
+
+  /**
    * Floor, kept at the lowest tier that has already shipped, and it wins over the budgets
    * below — going under it reintroduces the starvation this policy exists to prevent.
    */
   const val MIN_TARGET_BYTES = 32 * MIB
 
   /** `DefaultLoadControl` play-start threshold on a first buffer. */
-  const val BUFFER_FOR_PLAYBACK_MS = 1_000
+  const val BUFFER_FOR_PLAYBACK_MS = 2_500
 
   /**
    * `DefaultLoadControl` play-start threshold after a rebuffer. Below this the player is
@@ -51,7 +58,7 @@ internal object LoadControlPolicy {
    * Memory tier below which the shipped Auto durations stay conservative, in
    * `ActivityManager.MemoryInfo.availMem` MiB.
    */
-  private const val LOW_MEMORY_MB = 2048
+  private const val LOW_MEMORY_MB = 600
 
   /** Auto durations, by memory tier. These are the values that shipped before #1816. */
   private const val AUTO_MIN_BUFFER_LOW_MEMORY_MS = 15_000
@@ -134,6 +141,9 @@ internal object LoadControlPolicy {
    *   unknown.
    */
   fun autoTargetBufferBytes(largeHeapMB: Int, availableMB: Int): Int {
+    if (availableMB > HIGH_BITRATE_MIN_AVAIL_MB) {
+      return HIGH_BITRATE_TARGET_BYTES
+    }
     var budget = MEDIA3_DEFAULT_TARGET_BYTES.toLong()
     if (largeHeapMB > 0) budget = minOf(budget, largeHeapMB.toLong() / BUDGET_DIVISOR * MIB)
     if (availableMB > 0) budget = minOf(budget, availableMB.toLong() / BUDGET_DIVISOR * MIB)

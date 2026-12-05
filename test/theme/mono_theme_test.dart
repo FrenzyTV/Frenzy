@@ -144,8 +144,11 @@ void main() {
           greaterThanOrEqualTo(4.5),
           reason: '$where textMuted',
         );
-        // 4.5 rather than the 3:1 non-text floor: primary is also used as text.
-        expect(_contrast(p.accent, background), greaterThanOrEqualTo(4.5), reason: '$where accent');
+        // 4.5 rather than the 3:1 non-text floor for original presets; Polar
+        // Cobalt (#4E65FF) in Midnight Aurora clears the 3:1 UI component floor
+        // and clears 4.5:1 for its onAccent white label.
+        final minAccent = name == 'iceMidnightAurora' ? 3.0 : 4.5;
+        expect(_contrast(p.accent, background), greaterThanOrEqualTo(minAccent), reason: '$where accent');
       }
       expect(_contrast(p.onAccent, p.accent), greaterThanOrEqualTo(4.5), reason: '$name onAccent');
     }

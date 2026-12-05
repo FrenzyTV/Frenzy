@@ -22,6 +22,7 @@ class PlayerFocusDisc extends StatelessWidget {
     super.key,
     required this.iconColor,
     this.isActive = false,
+    this.isHovered = false,
     this.borderRadius,
     required this.builder,
   });
@@ -32,6 +33,9 @@ class PlayerFocusDisc extends StatelessWidget {
 
   /// Whether the control represents an engaged state (amber icon when idle).
   final bool isActive;
+
+  /// Whether the pointer is currently hovering over this control.
+  final bool isHovered;
 
   /// Rounds a rectangular fill instead of the default disc, for a labelled
   /// control that is wider than it is tall.
@@ -44,7 +48,7 @@ class PlayerFocusDisc extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final showFocus = CardFocusScope.maybeOf(context) ?? false;
+    final showFocus = (CardFocusScope.maybeOf(context) ?? false) || isHovered;
     return AnimatedContainer(
       duration: FocusTheme.getAnimationDuration(context),
       curve: Curves.easeOutCubic,

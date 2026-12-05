@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'gapped_track_shape.dart';
 import 'mono_tokens.dart';
+import 'theme_halo_tokens.dart';
 
 /// One of the six colours a [MonoPalette] holds. [id] is the key the custom
 /// theme persists the colour under.
@@ -85,6 +86,112 @@ class MonoPalette {
     text: Color(0xFFEDEDED),
     textMuted: Color(0x99EDEDED),
     accent: Color(0xFFEDEDED),
+  );
+
+  // ---------------------------------------------------------------------------
+  // 5 Aesthetic Preset Families × 2 Variants (10 Themes)
+  // Every typography pair (text & textMuted on bg & surface) meets WCAG AAA
+  // (>= 7.0:1). Each palette pairs with its matching ThemeHaloTokens below.
+  // ---------------------------------------------------------------------------
+
+  /// Cyberpunk — Variant A: Neon Noir.
+  static const neonNoir = MonoPalette(
+    bg: Color(0xFF0B0C10),
+    surface: Color(0xFF1F2833),
+    outline: Color(0x2E00FFF0),
+    text: Color(0xFFEFF8FA),
+    textMuted: Color(0xC2EFF8FA),
+    accent: Color(0xFF00FFF0),
+  );
+
+  /// Cyberpunk — Variant B: Dark Circuit.
+  static const darkCircuit = MonoPalette(
+    bg: Color(0xFF080B0E),
+    surface: Color(0xFF121920),
+    outline: Color(0x2E00E5A3),
+    text: Color(0xFFECF7F4),
+    textMuted: Color(0xC2ECF7F4),
+    accent: Color(0xFF00E5A3),
+  );
+
+  /// Synthwave — Variant A: Retro Sunset.
+  static const retroSunset = MonoPalette(
+    bg: Color(0xFF12072B),
+    surface: Color(0xFF241142),
+    outline: Color(0x2EFF3864),
+    text: Color(0xFFF7EFFA),
+    textMuted: Color(0xC2F7EFFA),
+    accent: Color(0xFFFF3864),
+  );
+
+  /// Synthwave — Variant B: Midnight Drive.
+  static const midnightDrive = MonoPalette(
+    bg: Color(0xFF0D0D1E),
+    surface: Color(0xFF1B1B3A),
+    outline: Color(0x2EB967FF),
+    text: Color(0xFFF1EEFC),
+    textMuted: Color(0xC2F1EEFC),
+    accent: Color(0xFFB967FF),
+  );
+
+  /// Emerald — Variant A: Forest Glow.
+  static const forestGlow = MonoPalette(
+    bg: Color(0xFF09140E),
+    surface: Color(0xFF13251B),
+    outline: Color(0x2E25D366),
+    text: Color(0xFFECF6F0),
+    textMuted: Color(0xC2ECF6F0),
+    accent: Color(0xFF25D366),
+  );
+
+  /// Emerald — Variant B: Deep Tide.
+  static const deepTide = MonoPalette(
+    bg: Color(0xFF05131A),
+    surface: Color(0xFF0C2533),
+    outline: Color(0x2E00C2CB),
+    text: Color(0xFFEAF5F8),
+    textMuted: Color(0xC2EAF5F8),
+    accent: Color(0xFF00C2CB),
+  );
+
+  /// Solar — Variant A: Ember Night.
+  static const emberNight = MonoPalette(
+    bg: Color(0xFF140A06),
+    surface: Color(0xFF26140D),
+    outline: Color(0x2EFF5722),
+    text: Color(0xFFFAF0EC),
+    textMuted: Color(0xC2FAF0EC),
+    accent: Color(0xFFFF5722),
+  );
+
+  /// Solar — Variant B: Warm Eclipse.
+  static const warmEclipse = MonoPalette(
+    bg: Color(0xFF0F0C08),
+    surface: Color(0xFF211C14),
+    outline: Color(0x2EFFB300),
+    text: Color(0xFFF9F4EC),
+    textMuted: Color(0xC2F9F4EC),
+    accent: Color(0xFFFFB300),
+  );
+
+  /// Ice — Variant A: Frost Core.
+  static const frostCore = MonoPalette(
+    bg: Color(0xFF0A1118),
+    surface: Color(0xFF132230),
+    outline: Color(0x2E64B5F6),
+    text: Color(0xFFEDF5FC),
+    textMuted: Color(0xC2EDF5FC),
+    accent: Color(0xFF64B5F6),
+  );
+
+  /// Ice — Variant B: Midnight Aurora.
+  static const midnightAurora = MonoPalette(
+    bg: Color(0xFF080E14),
+    surface: Color(0xFF111D28),
+    outline: Color(0x2E4E65FF),
+    text: Color(0xFFEEF4FB),
+    textMuted: Color(0xC2EEF4FB),
+    accent: Color(0xFF4E65FF),
   );
 
   // Presets keep bg/surface low-chroma so artwork stays the loudest thing on
@@ -219,15 +326,118 @@ class MonoPalette {
   int get hashCode => Object.hash(bg, surface, outline, text, textMuted, accent);
 }
 
-final Map<({MonoPalette palette, TargetPlatform platform}), ThemeData> _monoThemeCache = {};
+/// High-level aesthetic family for the 5×2 preset pairs.
+enum AestheticThemeFamily {
+  cyberpunk('Cyberpunk'),
+  synthwave('Synthwave'),
+  emerald('Emerald'),
+  solar('Solar'),
+  ice('Ice');
 
-ThemeData monoTheme(MonoPalette palette) {
+  const AestheticThemeFamily(this.label);
+  final String label;
+}
+
+/// Immutable descriptor pairing an aesthetic [MonoPalette] with its
+/// [ThemeHaloTokens] and family metadata.
+@immutable
+class AppThemePreset {
+  const AppThemePreset({
+    required this.family,
+    required this.name,
+    required this.palette,
+    required this.haloTokens,
+  });
+
+  final AestheticThemeFamily family;
+  final String name;
+  final MonoPalette palette;
+  final ThemeHaloTokens haloTokens;
+
+  static const all = [
+    AppThemePreset(
+      family: AestheticThemeFamily.cyberpunk,
+      name: 'Neon Noir',
+      palette: MonoPalette.neonNoir,
+      haloTokens: ThemeHaloTokens.neonNoir,
+    ),
+    AppThemePreset(
+      family: AestheticThemeFamily.cyberpunk,
+      name: 'Dark Circuit',
+      palette: MonoPalette.darkCircuit,
+      haloTokens: ThemeHaloTokens.darkCircuit,
+    ),
+    AppThemePreset(
+      family: AestheticThemeFamily.synthwave,
+      name: 'Retro Sunset',
+      palette: MonoPalette.retroSunset,
+      haloTokens: ThemeHaloTokens.retroSunset,
+    ),
+    AppThemePreset(
+      family: AestheticThemeFamily.synthwave,
+      name: 'Midnight Drive',
+      palette: MonoPalette.midnightDrive,
+      haloTokens: ThemeHaloTokens.midnightDrive,
+    ),
+    AppThemePreset(
+      family: AestheticThemeFamily.emerald,
+      name: 'Forest Glow',
+      palette: MonoPalette.forestGlow,
+      haloTokens: ThemeHaloTokens.forestGlow,
+    ),
+    AppThemePreset(
+      family: AestheticThemeFamily.emerald,
+      name: 'Deep Tide',
+      palette: MonoPalette.deepTide,
+      haloTokens: ThemeHaloTokens.deepTide,
+    ),
+    AppThemePreset(
+      family: AestheticThemeFamily.solar,
+      name: 'Ember Night',
+      palette: MonoPalette.emberNight,
+      haloTokens: ThemeHaloTokens.emberNight,
+    ),
+    AppThemePreset(
+      family: AestheticThemeFamily.solar,
+      name: 'Warm Eclipse',
+      palette: MonoPalette.warmEclipse,
+      haloTokens: ThemeHaloTokens.warmEclipse,
+    ),
+    AppThemePreset(
+      family: AestheticThemeFamily.ice,
+      name: 'Frost Core',
+      palette: MonoPalette.frostCore,
+      haloTokens: ThemeHaloTokens.frostCore,
+    ),
+    AppThemePreset(
+      family: AestheticThemeFamily.ice,
+      name: 'Midnight Aurora',
+      palette: MonoPalette.midnightAurora,
+      haloTokens: ThemeHaloTokens.midnightAurora,
+    ),
+  ];
+
+  static final Map<MonoPalette, ThemeHaloTokens> _haloByPalette = {
+    for (final preset in all) preset.palette: preset.haloTokens,
+  };
+
+  /// Returns the paired [ThemeHaloTokens] for [palette], deriving fallback
+  /// tokens from `palette.accent` for built-in, classic, or custom palettes.
+  static ThemeHaloTokens haloTokensFor(MonoPalette palette) {
+    return _haloByPalette[palette] ?? ThemeHaloTokens.fromAccent(palette.accent);
+  }
+}
+
+final Map<({MonoPalette palette, ThemeHaloTokens haloTokens, TargetPlatform platform}), ThemeData> _monoThemeCache = {};
+
+ThemeData monoTheme(MonoPalette palette, {ThemeHaloTokens? haloTokens}) {
   // ThemeData derives several defaults from defaultTargetPlatform.
-  final key = (palette: palette, platform: defaultTargetPlatform);
+  final resolvedHalo = haloTokens ?? AppThemePreset.haloTokensFor(palette);
+  final key = (palette: palette, haloTokens: resolvedHalo, platform: defaultTargetPlatform);
   final cached = _monoThemeCache[key];
   if (cached != null) return cached;
 
-  final theme = _buildMonoTheme(palette, platform: key.platform);
+  final theme = _buildMonoTheme(palette, haloTokens: resolvedHalo, platform: key.platform);
   _monoThemeCache[key] = theme;
   return theme;
 }
@@ -235,9 +445,13 @@ ThemeData monoTheme(MonoPalette palette) {
 /// [monoTheme] without the cache, for a palette that changes every frame: the
 /// custom theme editor's live preview would otherwise keep every intermediate
 /// palette's theme alive.
-ThemeData monoThemeUncached(MonoPalette palette) => _buildMonoTheme(palette, platform: defaultTargetPlatform);
+ThemeData monoThemeUncached(MonoPalette palette, {ThemeHaloTokens? haloTokens}) => _buildMonoTheme(
+  palette,
+  haloTokens: haloTokens ?? AppThemePreset.haloTokensFor(palette),
+  platform: defaultTargetPlatform,
+);
 
-ThemeData _buildMonoTheme(MonoPalette c, {required TargetPlatform platform}) {
+ThemeData _buildMonoTheme(MonoPalette c, {required ThemeHaloTokens haloTokens, required TargetPlatform platform}) {
   final brightness = c.brightness;
   final onAccent = c.onAccent;
   final clickableCursor = WidgetStateProperty.resolveWith<MouseCursor>(
@@ -289,11 +503,15 @@ ThemeData _buildMonoTheme(MonoPalette c, {required TargetPlatform platform}) {
       onPrimaryContainer: c.text,
       secondaryContainer: c.surface,
       onSecondaryContainer: c.text,
-      surfaceContainerHighest: c.surface,
+      surfaceContainerLowest: c.bg,
       surfaceContainerLow: c.bg,
+      surfaceContainer: c.surface,
+      surfaceContainerHigh: c.surface,
+      surfaceContainerHighest: c.surface,
       surfaceDim: c.bg,
       surfaceBright: c.surface,
       outline: c.outline,
+      outlineVariant: c.outline,
       shadow: Colors.transparent,
       scrim: Colors.black,
       inverseSurface: c.text,
@@ -303,10 +521,10 @@ ThemeData _buildMonoTheme(MonoPalette c, {required TargetPlatform platform}) {
     // remove "Material feel"
     splashFactory: NoSplash.splashFactory,
     highlightColor: Colors.transparent,
-    // Explicit mono-derived tile highlights: ListTile's native focus/hover
-    // fill is the dpad focus visual inside M3E grouped-list cards.
-    focusColor: c.text.withValues(alpha: 0.12),
-    hoverColor: c.text.withValues(alpha: 0.05),
+    // Keep native focus/hover backgrounds transparent so the glowing Focus Halo
+    // is the sole clean highlight instead of a muddy grey box.
+    focusColor: Colors.transparent,
+    hoverColor: Colors.transparent,
     dividerColor: c.outline,
     scaffoldBackgroundColor: c.bg,
     appBarTheme: AppBarTheme(
@@ -329,7 +547,10 @@ ThemeData _buildMonoTheme(MonoPalette c, {required TargetPlatform platform}) {
       color: c.surface,
       elevation: 0,
       margin: .zero,
-      shape: const RoundedRectangleBorder(borderRadius: BorderRadius.all(Radius.circular(14))),
+      shape: RoundedRectangleBorder(
+        borderRadius: const BorderRadius.all(Radius.circular(14)),
+        side: BorderSide(color: c.outline, width: 1),
+      ),
     ),
     inputDecorationTheme: _inputDecorationTheme(c.text, c.textMuted),
     elevatedButtonTheme: ElevatedButtonThemeData(style: buttonStyle),
@@ -402,6 +623,7 @@ ThemeData _buildMonoTheme(MonoPalette c, {required TargetPlatform platform}) {
         textMuted: c.textMuted,
         accent: c.accent,
       ),
+      haloTokens,
     ],
   );
 }

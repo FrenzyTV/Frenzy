@@ -30,6 +30,16 @@ String themeModeLabel(settings.ThemeMode mode) => switch (mode) {
   settings.ThemeMode.plum => t.settings.plumTheme,
   settings.ThemeMode.paper => t.settings.paperTheme,
   settings.ThemeMode.custom => t.themeEditor.custom,
+  settings.ThemeMode.cyberpunkNeonNoir => 'Cyberpunk: Neon Noir',
+  settings.ThemeMode.cyberpunkDarkCircuit => 'Cyberpunk: Dark Circuit',
+  settings.ThemeMode.synthwaveRetroSunset => 'Synthwave: Retro Sunset',
+  settings.ThemeMode.synthwaveMidnightDrive => 'Synthwave: Midnight Drive',
+  settings.ThemeMode.emeraldForestGlow => 'Emerald: Forest Glow',
+  settings.ThemeMode.emeraldDeepTide => 'Emerald: Deep Tide',
+  settings.ThemeMode.solarEmberNight => 'Solar: Ember Night',
+  settings.ThemeMode.solarWarmEclipse => 'Solar: Warm Eclipse',
+  settings.ThemeMode.iceFrostCore => 'Ice: Frost Core',
+  settings.ThemeMode.iceMidnightAurora => 'Ice: Midnight Aurora',
 };
 
 /// Model for option selection dialogs.

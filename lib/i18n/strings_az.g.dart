@@ -1,4 +1,4 @@
-///
+﻿///
 /// Generated file. Do not edit.
 ///
 // coverage:ignore-file
@@ -102,7 +102,7 @@ class _Translations$app$az extends Translations$app$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Plezy';
+	@override String get title => 'Frenzy';
 }
 
 // Path: appIcon
@@ -112,14 +112,14 @@ class _Translations$appIcon$az extends Translations$appIcon$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Tətbiq ikonu';
+	@override String get title => 'TÉ™tbiq ikonu';
 	@override String get defaultIcon => 'Defolt';
 	@override String get current => 'Cari ikon';
-	@override String get locked => 'Mövzu və ikon paketinə daxildir';
-	@override String get lockedHint => 'Alternativ ikonlar Mövzu və ikon paketinə daxildir.';
-	@override String get changeFailed => 'Tətbiq ikonu dəyişdirilə bilmədi';
-	@override String get launcherHint => 'Plezy-dən çıxdıqdan sonra yeni ikon ana ekranınızda görünəcək.';
-	@override String get tvLauncherHint => 'Plezy-dən çıxdıqdan sonra yeni banner görünəcək. Android TV televizor yenidən başladılana qədər köhnəsini göstərə bilər.';
+	@override String get locked => 'MÃ¶vzu vÉ™ ikon paketinÉ™ daxildir';
+	@override String get lockedHint => 'Alternativ ikonlar MÃ¶vzu vÉ™ ikon paketinÉ™ daxildir.';
+	@override String get changeFailed => 'TÉ™tbiq ikonu dÉ™yiÅŸdirilÉ™ bilmÉ™di';
+	@override String get launcherHint => 'Frenzy-dÉ™n Ã§Ä±xdÄ±qdan sonra yeni ikon ana ekranÄ±nÄ±zda gÃ¶rÃ¼nÉ™cÉ™k.';
+	@override String get tvLauncherHint => 'Frenzy-dÉ™n Ã§Ä±xdÄ±qdan sonra yeni banner gÃ¶rÃ¼nÉ™cÉ™k. Android TV televizor yenidÉ™n baÅŸladÄ±lana qÉ™dÉ™r kÃ¶hnÉ™sini gÃ¶stÉ™rÉ™ bilÉ™r.';
 	@override late final _Translations$appIcon$names$az names = _Translations$appIcon$names$az._(_root);
 }
 
@@ -130,23 +130,23 @@ class _Translations$auth$az extends Translations$auth$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get signInWithPlex => 'Plex ilə daxil ol';
-	@override String get showQRCode => 'QR kodu göstər';
-	@override String get authenticate => 'Təsdiqlə';
-	@override String get authenticationTimeout => 'Təsdiqləmə vaxtı bitdi. Lütfən təzədən cəhd edin.';
-	@override String get scanQRToSignIn => 'Daxil olmaq üçün bu QR kodu skan edin';
-	@override String get waitingForAuth => 'Təsdiqləmə gözlənilir...\nSəyahətçinizdən (brauzer) daxil olun.';
-	@override String get useBrowser => 'Səyahətçini istifadə et';
-	@override String get or => 'və ya';
-	@override String connectToMediaBrowser({required Object product}) => '${product}-a qoşul';
-	@override String get quickConnect => 'Sürətli Qoşulma';
-	@override String get useQuickConnect => 'Sürətli Qoşulmanı istifadə et';
-	@override String get quickConnectInstructions => 'Jellyfin-də Sürətli Qoşulmanı açın və bu kodu daxil edin.';
-	@override String get quickConnectWaiting => 'Təsdiq gözlənilir…';
-	@override String get quickConnectCancel => 'Ləğv et';
-	@override String get quickConnectExpired => 'Sürətli Qoşulmanın vaxtı bitdi. Təzədən cəhd edin.';
-	@override String get localDataRecoveryRequired => 'Plezy yerli daxil olma və gözləyən oxutma məlumatlarını təhlükəsiz bərpa edə bilmədi. Lütfən təzədən daxil olun.';
-	@override String get pinCheckRejected => 'Plex PIN yoxlaması rədd edildi';
+	@override String get signInWithPlex => 'Plex ilÉ™ daxil ol';
+	@override String get showQRCode => 'QR kodu gÃ¶stÉ™r';
+	@override String get authenticate => 'TÉ™sdiqlÉ™';
+	@override String get authenticationTimeout => 'TÉ™sdiqlÉ™mÉ™ vaxtÄ± bitdi. LÃ¼tfÉ™n tÉ™zÉ™dÉ™n cÉ™hd edin.';
+	@override String get scanQRToSignIn => 'Daxil olmaq Ã¼Ã§Ã¼n bu QR kodu skan edin';
+	@override String get waitingForAuth => 'TÉ™sdiqlÉ™mÉ™ gÃ¶zlÉ™nilir...\nSÉ™yahÉ™tÃ§inizdÉ™n (brauzer) daxil olun.';
+	@override String get useBrowser => 'SÉ™yahÉ™tÃ§ini istifadÉ™ et';
+	@override String get or => 'vÉ™ ya';
+	@override String connectToMediaBrowser({required Object product}) => '${product}-a qoÅŸul';
+	@override String get quickConnect => 'SÃ¼rÉ™tli QoÅŸulma';
+	@override String get useQuickConnect => 'SÃ¼rÉ™tli QoÅŸulmanÄ± istifadÉ™ et';
+	@override String get quickConnectInstructions => 'Jellyfin-dÉ™ SÃ¼rÉ™tli QoÅŸulmanÄ± aÃ§Ä±n vÉ™ bu kodu daxil edin.';
+	@override String get quickConnectWaiting => 'TÉ™sdiq gÃ¶zlÉ™nilirâ€¦';
+	@override String get quickConnectCancel => 'LÉ™ÄŸv et';
+	@override String get quickConnectExpired => 'SÃ¼rÉ™tli QoÅŸulmanÄ±n vaxtÄ± bitdi. TÉ™zÉ™dÉ™n cÉ™hd edin.';
+	@override String get localDataRecoveryRequired => 'Frenzy yerli daxil olma vÉ™ gÃ¶zlÉ™yÉ™n oxutma mÉ™lumatlarÄ±nÄ± tÉ™hlÃ¼kÉ™siz bÉ™rpa edÉ™ bilmÉ™di. LÃ¼tfÉ™n tÉ™zÉ™dÉ™n daxil olun.';
+	@override String get pinCheckRejected => 'Plex PIN yoxlamasÄ± rÉ™dd edildi';
 }
 
 // Path: common
@@ -156,52 +156,52 @@ class _Translations$common$az extends Translations$common$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get cancel => 'Ləğv et';
+	@override String get cancel => 'LÉ™ÄŸv et';
 	@override String get save => 'Yadda saxla';
-	@override String get close => 'Bağla';
-	@override String get clear => 'Təmizlə';
-	@override String get reset => 'Sıfırla';
+	@override String get close => 'BaÄŸla';
+	@override String get clear => 'TÉ™mizlÉ™';
+	@override String get reset => 'SÄ±fÄ±rla';
 	@override String get later => 'Sonra';
-	@override String get submit => 'Göndər';
-	@override String get confirm => 'Təsdiqlə';
-	@override String get retry => 'Təzədən cəhd et';
-	@override String get logout => 'Çıxış et';
-	@override String get unknown => 'Məlum deyil';
-	@override String get refresh => 'Yenilə';
-	@override String get yes => 'Bəli';
+	@override String get submit => 'GÃ¶ndÉ™r';
+	@override String get confirm => 'TÉ™sdiqlÉ™';
+	@override String get retry => 'TÉ™zÉ™dÉ™n cÉ™hd et';
+	@override String get logout => 'Ã‡Ä±xÄ±ÅŸ et';
+	@override String get unknown => 'MÉ™lum deyil';
+	@override String get refresh => 'YenilÉ™';
+	@override String get yes => 'BÉ™li';
 	@override String get no => 'Xeyr';
 	@override String get delete => 'Sil';
-	@override String get edit => 'Düzəliş et';
-	@override String get shuffle => 'Qarışdır';
-	@override String get addTo => 'Əlavə et...';
+	@override String get edit => 'DÃ¼zÉ™liÅŸ et';
+	@override String get shuffle => 'QarÄ±ÅŸdÄ±r';
+	@override String get addTo => 'ÆlavÉ™ et...';
 	@override String get createNew => 'Yenisini yarat';
-	@override String get connect => 'Qoşul';
-	@override String get disconnect => 'Əlaqəni kəs';
+	@override String get connect => 'QoÅŸul';
+	@override String get disconnect => 'ÆlaqÉ™ni kÉ™s';
 	@override String get play => 'Oynat';
-	@override String get pause => 'Fasilə';
+	@override String get pause => 'FasilÉ™';
 	@override String get resume => 'Davam et';
-	@override String get error => 'Xəta';
+	@override String get error => 'XÉ™ta';
 	@override String get search => 'Axtar';
-	@override String get home => 'Ana səhifə';
+	@override String get home => 'Ana sÉ™hifÉ™';
 	@override String get back => 'Geri';
-	@override String get settings => 'Tənzimləmələr';
-	@override String get mute => 'Səsi söndür';
+	@override String get settings => 'TÉ™nzimlÉ™mÉ™lÉ™r';
+	@override String get mute => 'SÉ™si sÃ¶ndÃ¼r';
 	@override String get ok => 'Oldu';
-	@override String get off => 'Söndürülüb';
-	@override String get options => 'Seçimlər';
-	@override String seasonNumber({required Object number}) => 'Mövsüm ${number}';
+	@override String get off => 'SÃ¶ndÃ¼rÃ¼lÃ¼b';
+	@override String get options => 'SeÃ§imlÉ™r';
+	@override String seasonNumber({required Object number}) => 'MÃ¶vsÃ¼m ${number}';
 	@override String episodeNumberTitle({required Object number, required Object title}) => 'Seriya ${number} - ${title}';
-	@override String chapterNumber({required Object number}) => 'Hissə ${number}';
-	@override String get reconnect => 'Yenidən qoşul';
-	@override String get viewAll => 'Hamısına bax';
-	@override String get checkingNetwork => 'Şəbəkə yoxlanılır...';
-	@override String get loadingServers => 'Serverlər yüklənir...';
-	@override String get connectingToServers => 'Serverlərə qoşulunur...';
-	@override String get startingOfflineMode => 'Oflayn rejim başladılır...';
-	@override String get loading => 'Yüklənir...';
+	@override String chapterNumber({required Object number}) => 'HissÉ™ ${number}';
+	@override String get reconnect => 'YenidÉ™n qoÅŸul';
+	@override String get viewAll => 'HamÄ±sÄ±na bax';
+	@override String get checkingNetwork => 'ÅžÉ™bÉ™kÉ™ yoxlanÄ±lÄ±r...';
+	@override String get loadingServers => 'ServerlÉ™r yÃ¼klÉ™nir...';
+	@override String get connectingToServers => 'ServerlÉ™rÉ™ qoÅŸulunur...';
+	@override String get startingOfflineMode => 'Oflayn rejim baÅŸladÄ±lÄ±r...';
+	@override String get loading => 'YÃ¼klÉ™nir...';
 	@override String get fullscreen => 'Tam ekran';
-	@override String get exitFullscreen => 'Tam ekrandan çıx';
-	@override String get pressBackAgainToExit => 'Çıxmaq üçün geri düyməsinə bir daha basın';
+	@override String get exitFullscreen => 'Tam ekrandan Ã§Ä±x';
+	@override String get pressBackAgainToExit => 'Ã‡Ä±xmaq Ã¼Ã§Ã¼n geri dÃ¼ymÉ™sinÉ™ bir daha basÄ±n';
 	@override late final _Translations$common$ratingSource$az ratingSource = _Translations$common$ratingSource$az._(_root);
 	@override String get notAvailable => 'Yoxdur';
 	@override String get url => 'URL';
@@ -217,8 +217,8 @@ class _Translations$screens$az extends Translations$screens$en {
 
 	// Translations
 	@override String get licenses => 'Lisenziyalar';
-	@override String get switchProfile => 'Profili dəyiş';
-	@override String get subtitleStyling => 'Altyazı tənzimləmələri';
+	@override String get switchProfile => 'Profili dÉ™yiÅŸ';
+	@override String get subtitleStyling => 'AltyazÄ± tÉ™nzimlÉ™mÉ™lÉ™ri';
 	@override String get mpvConfig => 'mpv.conf';
 	@override String get logs => 'Jurnallar';
 }
@@ -230,13 +230,13 @@ class _Translations$update$az extends Translations$update$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get available => 'Yenilənmə var';
-	@override String versionAvailable({required Object version}) => '${version} versiyası əlçatandır';
+	@override String get available => 'YenilÉ™nmÉ™ var';
+	@override String versionAvailable({required Object version}) => '${version} versiyasÄ± É™lÃ§atandÄ±r';
 	@override String currentVersion({required Object version}) => 'Cari: ${version}';
-	@override String get skipVersion => 'Bu versiyanı ötür';
-	@override String get viewRelease => 'Buraxılışa bax';
-	@override String get latestVersion => 'Siz ən son versiyadasınız';
-	@override String get checkFailed => 'Yenilənmələr yoxlanıla bilmədi';
+	@override String get skipVersion => 'Bu versiyanÄ± Ã¶tÃ¼r';
+	@override String get viewRelease => 'BuraxÄ±lÄ±ÅŸa bax';
+	@override String get latestVersion => 'Siz É™n son versiyadasÄ±nÄ±z';
+	@override String get checkFailed => 'YenilÉ™nmÉ™lÉ™r yoxlanÄ±la bilmÉ™di';
 }
 
 // Path: supporter
@@ -246,23 +246,23 @@ class _Translations$supporter$az extends Translations$supporter$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Mövzu və ikon paketi';
-	@override String get intro => 'Kosmetik əlavələr gətirən istəyə bağlı birdəfəlik alış:';
-	@override String get presetThemes => 'Hazır mövzular';
-	@override String get presetThemesDescription => 'Köz, Buzlaq, Meşə, Gavalı və Kağız';
-	@override String get customTheme => 'Xüsusi mövzu';
-	@override String get customThemeDescription => 'Bütün rəngləri özünüz seçin';
-	@override String get appIcons => 'Tətbiq ikonları';
-	@override String get appIconsDescription => 'Alternativ Plezy ikonu seçin';
-	@override String buy({required Object price}) => '${price} qiymətinə al';
-	@override String get loadingPrice => 'Qiymət yüklənir...';
-	@override String get restore => 'Alışları bərpa et';
-	@override String get pending => 'Alışınız ödəniş və ya təsdiq gözləyir. Mağaza onu tamamlayan kimi əlavələr açılacaq.';
-	@override String get thankYouTitle => 'Alışınız üçün təşəkkür edirik';
-	@override String get thankYouBody => 'Mövzu və ikon paketi açıldı.';
-	@override String get tileSubtitle => 'Mövzuları və tətbiq ikonlarını birdəfəlik alışla açın';
-	@override String get tileSubtitleThemesOnly => 'Mövzuları birdəfəlik alışla açın';
-	@override String get tileUnlocked => 'Açıldı — alışınız üçün təşəkkür edirik';
+	@override String get title => 'MÃ¶vzu vÉ™ ikon paketi';
+	@override String get intro => 'Kosmetik É™lavÉ™lÉ™r gÉ™tirÉ™n istÉ™yÉ™ baÄŸlÄ± birdÉ™fÉ™lik alÄ±ÅŸ:';
+	@override String get presetThemes => 'HazÄ±r mÃ¶vzular';
+	@override String get presetThemesDescription => 'KÃ¶z, Buzlaq, MeÅŸÉ™, GavalÄ± vÉ™ KaÄŸÄ±z';
+	@override String get customTheme => 'XÃ¼susi mÃ¶vzu';
+	@override String get customThemeDescription => 'BÃ¼tÃ¼n rÉ™nglÉ™ri Ã¶zÃ¼nÃ¼z seÃ§in';
+	@override String get appIcons => 'TÉ™tbiq ikonlarÄ±';
+	@override String get appIconsDescription => 'Alternativ Frenzy ikonu seÃ§in';
+	@override String buy({required Object price}) => '${price} qiymÉ™tinÉ™ al';
+	@override String get loadingPrice => 'QiymÉ™t yÃ¼klÉ™nir...';
+	@override String get restore => 'AlÄ±ÅŸlarÄ± bÉ™rpa et';
+	@override String get pending => 'AlÄ±ÅŸÄ±nÄ±z Ã¶dÉ™niÅŸ vÉ™ ya tÉ™sdiq gÃ¶zlÉ™yir. MaÄŸaza onu tamamlayan kimi É™lavÉ™lÉ™r aÃ§Ä±lacaq.';
+	@override String get thankYouTitle => 'AlÄ±ÅŸÄ±nÄ±z Ã¼Ã§Ã¼n tÉ™ÅŸÉ™kkÃ¼r edirik';
+	@override String get thankYouBody => 'MÃ¶vzu vÉ™ ikon paketi aÃ§Ä±ldÄ±.';
+	@override String get tileSubtitle => 'MÃ¶vzularÄ± vÉ™ tÉ™tbiq ikonlarÄ±nÄ± birdÉ™fÉ™lik alÄ±ÅŸla aÃ§Ä±n';
+	@override String get tileSubtitleThemesOnly => 'MÃ¶vzularÄ± birdÉ™fÉ™lik alÄ±ÅŸla aÃ§Ä±n';
+	@override String get tileUnlocked => 'AÃ§Ä±ldÄ± â€” alÄ±ÅŸÄ±nÄ±z Ã¼Ã§Ã¼n tÉ™ÅŸÉ™kkÃ¼r edirik';
 	@override late final _Translations$supporter$errors$az errors = _Translations$supporter$errors$az._(_root);
 }
 
@@ -273,342 +273,342 @@ class _Translations$settings$az extends Translations$settings$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Tənzimləmələr';
-	@override String get supportDeveloper => 'Plezy-yə dəstək ol';
-	@override String get supportDeveloperDescription => 'İnkişafı maliyyələşdirmək üçün Liberapay vasitəsilə iyanə edin';
+	@override String get title => 'TÉ™nzimlÉ™mÉ™lÉ™r';
+	@override String get supportDeveloper => 'Frenzy-yÉ™ dÉ™stÉ™k ol';
+	@override String get supportDeveloperDescription => 'Ä°nkiÅŸafÄ± maliyyÉ™lÉ™ÅŸdirmÉ™k Ã¼Ã§Ã¼n Liberapay vasitÉ™silÉ™ iyanÉ™ edin';
 	@override String get language => 'Dil';
-	@override String get theme => 'Mövzu';
-	@override String get appearance => 'Görünüş';
+	@override String get theme => 'MÃ¶vzu';
+	@override String get appearance => 'GÃ¶rÃ¼nÃ¼ÅŸ';
 	@override String get videoPlayback => 'Video oynatma';
-	@override String get videoPlaybackDescription => 'Oynatma davranışını tənzimləyin';
-	@override String get advanced => 'Təkmilləşdirilmiş';
+	@override String get videoPlaybackDescription => 'Oynatma davranÄ±ÅŸÄ±nÄ± tÉ™nzimlÉ™yin';
+	@override String get advanced => 'TÉ™kmillÉ™ÅŸdirilmiÅŸ';
 	@override String get episodePosterMode => 'Seriya poster stili';
 	@override String get seriesPoster => 'Serial posteri';
-	@override String get seasonPoster => 'Mövsüm posteri';
-	@override String get episodeThumbnail => 'Kadr önizləməsi';
-	@override String get showHeroSectionDescription => 'Ana səhifədə xüsusi məzmun karuselini göstər';
-	@override String get secondsLabel => 'Saniyə';
-	@override String get minutesLabel => 'Dəqiqə';
+	@override String get seasonPoster => 'MÃ¶vsÃ¼m posteri';
+	@override String get episodeThumbnail => 'Kadr Ã¶nizlÉ™mÉ™si';
+	@override String get showHeroSectionDescription => 'Ana sÉ™hifÉ™dÉ™ xÃ¼susi mÉ™zmun karuselini gÃ¶stÉ™r';
+	@override String get secondsLabel => 'SaniyÉ™';
+	@override String get minutesLabel => 'DÉ™qiqÉ™';
 	@override String get secondsShort => 'san';
-	@override String get minutesShort => 'dəq';
-	@override String durationHint({required Object min, required Object max}) => 'Müddəti daxil edin (${min}-${max})';
+	@override String get minutesShort => 'dÉ™q';
+	@override String durationHint({required Object min, required Object max}) => 'MÃ¼ddÉ™ti daxil edin (${min}-${max})';
 	@override String get systemTheme => 'Sistem';
-	@override String get lightTheme => 'Açıq';
-	@override String get darkTheme => 'Tünd';
+	@override String get lightTheme => 'AÃ§Ä±q';
+	@override String get darkTheme => 'TÃ¼nd';
 	@override String get oledTheme => 'OLED';
-	@override String get emberTheme => 'Köz';
+	@override String get emberTheme => 'KÃ¶z';
 	@override String get glacierTheme => 'Buzlaq';
-	@override String get forestTheme => 'Meşə';
-	@override String get plumTheme => 'Gavalı';
-	@override String get paperTheme => 'Kağız';
-	@override String get libraryDensity => 'Kitabxana sıxlığı';
-	@override String get displayScale => 'Ekran miqyası';
-	@override String get compact => 'Sıx';
-	@override String get comfortable => 'Rəhat';
-	@override String get gridSpacing => 'Tor aralığı';
-	@override String get gridSpacingTight => 'Sıx';
+	@override String get forestTheme => 'MeÅŸÉ™';
+	@override String get plumTheme => 'GavalÄ±';
+	@override String get paperTheme => 'KaÄŸÄ±z';
+	@override String get libraryDensity => 'Kitabxana sÄ±xlÄ±ÄŸÄ±';
+	@override String get displayScale => 'Ekran miqyasÄ±';
+	@override String get compact => 'SÄ±x';
+	@override String get comfortable => 'RÉ™hat';
+	@override String get gridSpacing => 'Tor aralÄ±ÄŸÄ±';
+	@override String get gridSpacingTight => 'SÄ±x';
 	@override String get gridSpacingNormal => 'Normal';
-	@override String get gridSpacingSpacious => 'Geniş';
-	@override String get tvCornerSpotlightBackdrop => 'Künc işıqlandırma fonu';
-	@override String get tvCornerSpotlightBackdropDescription => 'Arxa fonu ekranı örtmək əvəzinə sağ üst küncdə göstər';
-	@override String get viewMode => 'Baxış rejimi';
+	@override String get gridSpacingSpacious => 'GeniÅŸ';
+	@override String get tvCornerSpotlightBackdrop => 'KÃ¼nc iÅŸÄ±qlandÄ±rma fonu';
+	@override String get tvCornerSpotlightBackdropDescription => 'Arxa fonu ekranÄ± Ã¶rtmÉ™k É™vÉ™zinÉ™ saÄŸ Ã¼st kÃ¼ncdÉ™ gÃ¶stÉ™r';
+	@override String get viewMode => 'BaxÄ±ÅŸ rejimi';
 	@override String get gridView => 'Tor';
-	@override String get listView => 'Siyahı';
-	@override String get showHeroSection => 'Xüsusi bölməni göstər';
-	@override String get continueWatchingAction => 'İzləməyə davam et əməliyyatı';
+	@override String get listView => 'SiyahÄ±';
+	@override String get showHeroSection => 'XÃ¼susi bÃ¶lmÉ™ni gÃ¶stÉ™r';
+	@override String get continueWatchingAction => 'Ä°zlÉ™mÉ™yÉ™ davam et É™mÉ™liyyatÄ±';
 	@override String get continueWatchingPlay => 'Oynat';
-	@override String get continueWatchingDetails => 'Ətraflı aç';
-	@override String get episodeAction => 'Seriya əməliyyatı';
+	@override String get continueWatchingDetails => 'ÆtraflÄ± aÃ§';
+	@override String get episodeAction => 'Seriya É™mÉ™liyyatÄ±';
 	@override String get episodePlay => 'Oynat';
-	@override String get episodeDetails => 'Ətraflı aç';
-	@override String get useGlobalHubs => 'Ana səhifə quruluşunu istifadə et';
-	@override String get useGlobalHubsDescription => 'Birləşdirilmiş ana səhifə bölmələrini göstər. Əks halda kitabxana tövsiyələrini istifadə edir.';
-	@override String get showServerNameOnHubs => 'Bölmələrdə server adını göstər';
-	@override String get showServerNameOnHubsDescription => 'Bölmə başlıqlarında həmişə server adlarını göstər.';
-	@override String get groupLibrariesByServer => 'Kitabxanaları serverə görə qrupla';
-	@override String get groupLibrariesByServerDescription => 'Yan menyu kitabxanalarını hər media serverinin altında qruplaşdır.';
-	@override String get alwaysKeepSidebarOpen => 'Yan menyunu həmişə açıq saxla';
-	@override String get alwaysKeepSidebarOpenDescription => 'Yan menyu genişlənmiş qalır və məzmun sahəsi buna uyğunlaşır';
-	@override String get showUnwatchedCount => 'Baxılmamış sayını göstər';
-	@override String get showUnwatchedCountDescription => 'Seriallarda və mövsümlərdə baxılmamış seriya sayını göstər';
-	@override String get showWatchedIndicators => 'Baxılmış göstəriciləri göstər';
-	@override String get showWatchedIndicatorsDescription => 'Baxılmış kinolarda, seriallarda və seriyalarda quşçuq göstər';
-	@override String get showEpisodeNumberOnCards => 'Kartlarda seriya nömrəsini göstər';
-	@override String get showEpisodeNumberOnCardsDescription => 'Seriya kartlarında mövsüm və seriya nömrəsini göstər';
-	@override String get showSeasonPostersOnTabs => 'Mərhələlərdə mövsüm posterlərini göstər';
-	@override String get showSeasonPostersOnTabsDescription => 'Hər mövsümün posterini öz bölməsinin üstündə göstər';
-	@override String get tvFullCardLayout => 'Tam TV kartları';
-	@override String get tvFullCardLayoutDescription => 'Aktyor adları üstündə olan yalnız şəkil tərkibli TV kartları istifadə et';
-	@override String get focusGlow => 'Fokus parıltısı';
-	@override String get focusGlowDescription => 'Fokuslanmış kartın ətrafında yumşaq parıltı çək';
-	@override String get visualEffects => 'Vizual effektlər';
+	@override String get episodeDetails => 'ÆtraflÄ± aÃ§';
+	@override String get useGlobalHubs => 'Ana sÉ™hifÉ™ quruluÅŸunu istifadÉ™ et';
+	@override String get useGlobalHubsDescription => 'BirlÉ™ÅŸdirilmiÅŸ ana sÉ™hifÉ™ bÃ¶lmÉ™lÉ™rini gÃ¶stÉ™r. Æks halda kitabxana tÃ¶vsiyÉ™lÉ™rini istifadÉ™ edir.';
+	@override String get showServerNameOnHubs => 'BÃ¶lmÉ™lÉ™rdÉ™ server adÄ±nÄ± gÃ¶stÉ™r';
+	@override String get showServerNameOnHubsDescription => 'BÃ¶lmÉ™ baÅŸlÄ±qlarÄ±nda hÉ™miÅŸÉ™ server adlarÄ±nÄ± gÃ¶stÉ™r.';
+	@override String get groupLibrariesByServer => 'KitabxanalarÄ± serverÉ™ gÃ¶rÉ™ qrupla';
+	@override String get groupLibrariesByServerDescription => 'Yan menyu kitabxanalarÄ±nÄ± hÉ™r media serverinin altÄ±nda qruplaÅŸdÄ±r.';
+	@override String get alwaysKeepSidebarOpen => 'Yan menyunu hÉ™miÅŸÉ™ aÃ§Ä±q saxla';
+	@override String get alwaysKeepSidebarOpenDescription => 'Yan menyu geniÅŸlÉ™nmiÅŸ qalÄ±r vÉ™ mÉ™zmun sahÉ™si buna uyÄŸunlaÅŸÄ±r';
+	@override String get showUnwatchedCount => 'BaxÄ±lmamÄ±ÅŸ sayÄ±nÄ± gÃ¶stÉ™r';
+	@override String get showUnwatchedCountDescription => 'Seriallarda vÉ™ mÃ¶vsÃ¼mlÉ™rdÉ™ baxÄ±lmamÄ±ÅŸ seriya sayÄ±nÄ± gÃ¶stÉ™r';
+	@override String get showWatchedIndicators => 'BaxÄ±lmÄ±ÅŸ gÃ¶stÉ™ricilÉ™ri gÃ¶stÉ™r';
+	@override String get showWatchedIndicatorsDescription => 'BaxÄ±lmÄ±ÅŸ kinolarda, seriallarda vÉ™ seriyalarda quÅŸÃ§uq gÃ¶stÉ™r';
+	@override String get showEpisodeNumberOnCards => 'Kartlarda seriya nÃ¶mrÉ™sini gÃ¶stÉ™r';
+	@override String get showEpisodeNumberOnCardsDescription => 'Seriya kartlarÄ±nda mÃ¶vsÃ¼m vÉ™ seriya nÃ¶mrÉ™sini gÃ¶stÉ™r';
+	@override String get showSeasonPostersOnTabs => 'MÉ™rhÉ™lÉ™lÉ™rdÉ™ mÃ¶vsÃ¼m posterlÉ™rini gÃ¶stÉ™r';
+	@override String get showSeasonPostersOnTabsDescription => 'HÉ™r mÃ¶vsÃ¼mÃ¼n posterini Ã¶z bÃ¶lmÉ™sinin Ã¼stÃ¼ndÉ™ gÃ¶stÉ™r';
+	@override String get tvFullCardLayout => 'Tam TV kartlarÄ±';
+	@override String get tvFullCardLayoutDescription => 'Aktyor adlarÄ± Ã¼stÃ¼ndÉ™ olan yalnÄ±z ÅŸÉ™kil tÉ™rkibli TV kartlarÄ± istifadÉ™ et';
+	@override String get focusGlow => 'Fokus parÄ±ltÄ±sÄ±';
+	@override String get focusGlowDescription => 'FokuslanmÄ±ÅŸ kartÄ±n É™trafÄ±nda yumÅŸaq parÄ±ltÄ± Ã§É™k';
+	@override String get visualEffects => 'Vizual effektlÉ™r';
 	@override String get visualEffectsAuto => 'Avtomatik';
-	@override String get visualEffectsAutoDescription => 'Zəif cihazlarda effektləri avtomatik olaraq azalt';
+	@override String get visualEffectsAutoDescription => 'ZÉ™if cihazlarda effektlÉ™ri avtomatik olaraq azalt';
 	@override String get visualEffectsFull => 'Tam';
-	@override String get visualEffectsReduced => 'Azaldılmış';
-	@override String get visualEffectsReducedDescription => 'Daha az animasiya və daha aşağı keyfiyyətli şəkillər';
-	@override String get hideSpoilers => 'Baxılmamış seriyalar üçün spoylerləri gizlə';
-	@override String get hideSpoilersDescription => 'Baxılmamış seriyalar üçün miniatürləri və təsvirləri bulanıqlaşdır';
-	@override String get playerBackend => 'Oynadıcı infrastrukturu';
+	@override String get visualEffectsReduced => 'AzaldÄ±lmÄ±ÅŸ';
+	@override String get visualEffectsReducedDescription => 'Daha az animasiya vÉ™ daha aÅŸaÄŸÄ± keyfiyyÉ™tli ÅŸÉ™killÉ™r';
+	@override String get hideSpoilers => 'BaxÄ±lmamÄ±ÅŸ seriyalar Ã¼Ã§Ã¼n spoylerlÉ™ri gizlÉ™';
+	@override String get hideSpoilersDescription => 'BaxÄ±lmamÄ±ÅŸ seriyalar Ã¼Ã§Ã¼n miniatÃ¼rlÉ™ri vÉ™ tÉ™svirlÉ™ri bulanÄ±qlaÅŸdÄ±r';
+	@override String get playerBackend => 'OynadÄ±cÄ± infrastrukturu';
 	@override String get exoPlayer => 'ExoPlayer';
 	@override String get mpv => 'mpv';
-	@override String get hardwareDecoding => 'Avadanlıq kod açılması';
-	@override String get hardwareDecodingDescription => 'Mümkün olduqda avadanlıq sürətləndirməsini istifadə et';
+	@override String get hardwareDecoding => 'AvadanlÄ±q kod aÃ§Ä±lmasÄ±';
+	@override String get hardwareDecodingDescription => 'MÃ¼mkÃ¼n olduqda avadanlÄ±q sÃ¼rÉ™tlÉ™ndirmÉ™sini istifadÉ™ et';
 	@override String get playbackBuffer => 'Oxutma buferi';
-	@override String get playbackBufferAuto => 'Avtomatik (tövsiyə olunur)';
-	@override String get playbackBufferLarge => 'Böyük';
-	@override String get playbackBufferExtraLarge => 'Çox böyük';
-	@override String get playbackBufferDescription => 'Qeyri-sabit əlaqələrə qarşı daha çox buferləyir. Bufer ölçüsü ilə də məhdudlaşır.';
-	@override String get defaultQualityTitle => 'Defolt keyfiyyət';
-	@override String get cellularQualityTitle => 'Mobil şəbəkədə defolt keyfiyyət';
-	@override String get cellularQualitySameAsDefault => 'Defolt keyfiyyətlə eyni';
-	@override String get directPlayCoveredQuality => 'Kiçik videoları orijinal keyfiyyətdə oynat';
-	@override String get directPlayCoveredQualityDescription => 'Keyfiyyət limitinə uyğun gələn videoları yenidən kodlaşdırmaq əvəzinə birbaşa oynat';
-	@override String get videoCodecs => 'Video kodekləri';
-	@override String get videoCodecsDescription => 'İşarələnməmiş kodekləri server yenidən kodlaşdırır';
-	@override String get videoCodecsAlwaysAccepted => 'Həmişə qəbul edilir';
-	@override String get musicQualityTitle => 'Musiqi keyfiyyəti';
-	@override String get subtitleStyling => 'Altyazı tənzimləmələri';
-	@override String get subtitleStylingDescription => 'Altyazı görünüşünü özünüləşdirin';
-	@override String get smallSkipDuration => 'Kiçik ötürmə müddəti';
-	@override String get largeSkipDuration => 'Böyük ötürmə müddəti';
-	@override String get rewindOnResume => 'Davam edərkən geri sar';
-	@override String secondsUnit({required Object seconds}) => '${seconds} saniyə';
+	@override String get playbackBufferAuto => 'Avtomatik (tÃ¶vsiyÉ™ olunur)';
+	@override String get playbackBufferLarge => 'BÃ¶yÃ¼k';
+	@override String get playbackBufferExtraLarge => 'Ã‡ox bÃ¶yÃ¼k';
+	@override String get playbackBufferDescription => 'Qeyri-sabit É™laqÉ™lÉ™rÉ™ qarÅŸÄ± daha Ã§ox buferlÉ™yir. Bufer Ã¶lÃ§Ã¼sÃ¼ ilÉ™ dÉ™ mÉ™hdudlaÅŸÄ±r.';
+	@override String get defaultQualityTitle => 'Defolt keyfiyyÉ™t';
+	@override String get cellularQualityTitle => 'Mobil ÅŸÉ™bÉ™kÉ™dÉ™ defolt keyfiyyÉ™t';
+	@override String get cellularQualitySameAsDefault => 'Defolt keyfiyyÉ™tlÉ™ eyni';
+	@override String get directPlayCoveredQuality => 'KiÃ§ik videolarÄ± orijinal keyfiyyÉ™tdÉ™ oynat';
+	@override String get directPlayCoveredQualityDescription => 'KeyfiyyÉ™t limitinÉ™ uyÄŸun gÉ™lÉ™n videolarÄ± yenidÉ™n kodlaÅŸdÄ±rmaq É™vÉ™zinÉ™ birbaÅŸa oynat';
+	@override String get videoCodecs => 'Video kodeklÉ™ri';
+	@override String get videoCodecsDescription => 'Ä°ÅŸarÉ™lÉ™nmÉ™miÅŸ kodeklÉ™ri server yenidÉ™n kodlaÅŸdÄ±rÄ±r';
+	@override String get videoCodecsAlwaysAccepted => 'HÉ™miÅŸÉ™ qÉ™bul edilir';
+	@override String get musicQualityTitle => 'Musiqi keyfiyyÉ™ti';
+	@override String get subtitleStyling => 'AltyazÄ± tÉ™nzimlÉ™mÉ™lÉ™ri';
+	@override String get subtitleStylingDescription => 'AltyazÄ± gÃ¶rÃ¼nÃ¼ÅŸÃ¼nÃ¼ Ã¶zÃ¼nÃ¼lÉ™ÅŸdirin';
+	@override String get smallSkipDuration => 'KiÃ§ik Ã¶tÃ¼rmÉ™ mÃ¼ddÉ™ti';
+	@override String get largeSkipDuration => 'BÃ¶yÃ¼k Ã¶tÃ¼rmÉ™ mÃ¼ddÉ™ti';
+	@override String get rewindOnResume => 'Davam edÉ™rkÉ™n geri sar';
+	@override String secondsUnit({required Object seconds}) => '${seconds} saniyÉ™';
 	@override String get defaultSleepTimer => 'Defolt yuxu taymeri';
-	@override String minutesUnit({required Object minutes}) => '${minutes} dəqiqə';
-	@override String get rememberTrackSelections => 'Hər film/serial üçün səs/altyazı seçimlərini xatırla';
-	@override String get rememberTrackSelectionsDescription => 'Hər məzmun üçün səs və altyazı seçimlərini yadda saxla';
-	@override String get rememberTrackSelectionsBackendRule => 'Plex hər seçimi serverdə fayl üzrə saxlayır; Jellyfin həmçinin hesabın "Seçimləri xatırla" funksiyasını aktivləşdirir; Emby dəstəklənmir';
-	@override String get followServerTrackSelections => 'Hər epizod üçün serverin trek seçimlərini istifadə et';
-	@override String get followServerTrackSelectionsDescription => 'Epizod dəyişəndə cari seçimi köçürmək əvəzinə serverdə seçilmiş səs və altyazını tətbiq et';
-	@override String get resumeMusicOnLaunch => 'Musiqi sessiyasını yadda saxla';
-	@override String get resumeMusicOnLaunchDescription => 'Tətbiq açılanda son mahnını dayandırıldığı yerdə fasilədə aç';
-	@override String get showChapterMarkersOnTimeline => 'Zaman çubuğunda hissə işarələrini göstər';
-	@override String get showChapterMarkersOnTimelineDescription => 'Zaman çubuğunu hissə sərhədlərinə böl';
-	@override String get specialsOrdering => 'Xüsusi bölmələr epizod sırasına görə';
-	@override String get specialsOrderingDescription => 'Xüsusi bölmələrin serialın izləmə sırasındakı yeri';
-	@override String get specialsOrderingServer => 'Server sırasını izlə';
-	@override String get specialsOrderingAirDate => 'Yayım tarixinə görə qarışdır';
-	@override String get specialsOrderingLast => 'Adi mövsümlərdən sonra';
-	@override String get clickVideoTogglesPlayback => 'Oynat/fasilə üçün videoya toxun';
-	@override String get clickVideoTogglesPlaybackDescription => 'İdarəetməni göstərmək əvəzinə oynatmaq/fasilə etmək üçün videoya toxun.';
-	@override String get videoPlayerControls => 'Video oynadıcı idarəetmələri';
-	@override String get keyboardShortcuts => 'Klaviatura qısayolları';
-	@override String get keyboardShortcutsDescription => 'Klaviatura qısayollarını özünüləşdirin';
-	@override String get videoPlayerNavigation => 'Video oynadıcı naviqasiyası';
-	@override String get videoPlayerNavigationDescription => 'Oynadıcı idarəetmələrində hərəkət etmək üçün ox düymələrini istifadə edin';
-	@override String get watchTogetherRelay => 'Birlikdə İzlə relesi';
-	@override String get watchTogetherRelayDescription => 'Öz relenizi təyin etməsəniz, ictimai Open Watch Party releləri istifadə olunur';
+	@override String minutesUnit({required Object minutes}) => '${minutes} dÉ™qiqÉ™';
+	@override String get rememberTrackSelections => 'HÉ™r film/serial Ã¼Ã§Ã¼n sÉ™s/altyazÄ± seÃ§imlÉ™rini xatÄ±rla';
+	@override String get rememberTrackSelectionsDescription => 'HÉ™r mÉ™zmun Ã¼Ã§Ã¼n sÉ™s vÉ™ altyazÄ± seÃ§imlÉ™rini yadda saxla';
+	@override String get rememberTrackSelectionsBackendRule => 'Plex hÉ™r seÃ§imi serverdÉ™ fayl Ã¼zrÉ™ saxlayÄ±r; Jellyfin hÉ™mÃ§inin hesabÄ±n "SeÃ§imlÉ™ri xatÄ±rla" funksiyasÄ±nÄ± aktivlÉ™ÅŸdirir; Emby dÉ™stÉ™klÉ™nmir';
+	@override String get followServerTrackSelections => 'HÉ™r epizod Ã¼Ã§Ã¼n serverin trek seÃ§imlÉ™rini istifadÉ™ et';
+	@override String get followServerTrackSelectionsDescription => 'Epizod dÉ™yiÅŸÉ™ndÉ™ cari seÃ§imi kÃ¶Ã§Ã¼rmÉ™k É™vÉ™zinÉ™ serverdÉ™ seÃ§ilmiÅŸ sÉ™s vÉ™ altyazÄ±nÄ± tÉ™tbiq et';
+	@override String get resumeMusicOnLaunch => 'Musiqi sessiyasÄ±nÄ± yadda saxla';
+	@override String get resumeMusicOnLaunchDescription => 'TÉ™tbiq aÃ§Ä±landa son mahnÄ±nÄ± dayandÄ±rÄ±ldÄ±ÄŸÄ± yerdÉ™ fasilÉ™dÉ™ aÃ§';
+	@override String get showChapterMarkersOnTimeline => 'Zaman Ã§ubuÄŸunda hissÉ™ iÅŸarÉ™lÉ™rini gÃ¶stÉ™r';
+	@override String get showChapterMarkersOnTimelineDescription => 'Zaman Ã§ubuÄŸunu hissÉ™ sÉ™rhÉ™dlÉ™rinÉ™ bÃ¶l';
+	@override String get specialsOrdering => 'XÃ¼susi bÃ¶lmÉ™lÉ™r epizod sÄ±rasÄ±na gÃ¶rÉ™';
+	@override String get specialsOrderingDescription => 'XÃ¼susi bÃ¶lmÉ™lÉ™rin serialÄ±n izlÉ™mÉ™ sÄ±rasÄ±ndakÄ± yeri';
+	@override String get specialsOrderingServer => 'Server sÄ±rasÄ±nÄ± izlÉ™';
+	@override String get specialsOrderingAirDate => 'YayÄ±m tarixinÉ™ gÃ¶rÉ™ qarÄ±ÅŸdÄ±r';
+	@override String get specialsOrderingLast => 'Adi mÃ¶vsÃ¼mlÉ™rdÉ™n sonra';
+	@override String get clickVideoTogglesPlayback => 'Oynat/fasilÉ™ Ã¼Ã§Ã¼n videoya toxun';
+	@override String get clickVideoTogglesPlaybackDescription => 'Ä°darÉ™etmÉ™ni gÃ¶stÉ™rmÉ™k É™vÉ™zinÉ™ oynatmaq/fasilÉ™ etmÉ™k Ã¼Ã§Ã¼n videoya toxun.';
+	@override String get videoPlayerControls => 'Video oynadÄ±cÄ± idarÉ™etmÉ™lÉ™ri';
+	@override String get keyboardShortcuts => 'Klaviatura qÄ±sayollarÄ±';
+	@override String get keyboardShortcutsDescription => 'Klaviatura qÄ±sayollarÄ±nÄ± Ã¶zÃ¼nÃ¼lÉ™ÅŸdirin';
+	@override String get videoPlayerNavigation => 'Video oynadÄ±cÄ± naviqasiyasÄ±';
+	@override String get videoPlayerNavigationDescription => 'OynadÄ±cÄ± idarÉ™etmÉ™lÉ™rindÉ™ hÉ™rÉ™kÉ™t etmÉ™k Ã¼Ã§Ã¼n ox dÃ¼ymÉ™lÉ™rini istifadÉ™ edin';
+	@override String get watchTogetherRelay => 'BirlikdÉ™ Ä°zlÉ™ relesi';
+	@override String get watchTogetherRelayDescription => 'Ã–z relenizi tÉ™yin etmÉ™sÉ™niz, ictimai Open Watch Party relelÉ™ri istifadÉ™ olunur';
 	@override String get watchTogetherRelayHint => 'https://my-relay.example.com';
-	@override String get watchTogetherRelayInvalid => 'Düzgün HTTP və ya HTTPS rele ünvanı daxil edin.';
-	@override String get crashReporting => 'Xəta hesabatı';
-	@override String get crashReportingDescription => 'Tətbiqi təkmilləşdirməyə kömək etmək üçün xəta hesabatları göndərin';
-	@override String get debugLogging => 'Xəta saxlama jurnalı';
-	@override String get debugLoggingDescription => 'Problemləri həll etmək üçün ətraflı jurnal qeydiyyatını aktivləşdirin';
+	@override String get watchTogetherRelayInvalid => 'DÃ¼zgÃ¼n HTTP vÉ™ ya HTTPS rele Ã¼nvanÄ± daxil edin.';
+	@override String get crashReporting => 'XÉ™ta hesabatÄ±';
+	@override String get crashReportingDescription => 'TÉ™tbiqi tÉ™kmillÉ™ÅŸdirmÉ™yÉ™ kÃ¶mÉ™k etmÉ™k Ã¼Ã§Ã¼n xÉ™ta hesabatlarÄ± gÃ¶ndÉ™rin';
+	@override String get debugLogging => 'XÉ™ta saxlama jurnalÄ±';
+	@override String get debugLoggingDescription => 'ProblemlÉ™ri hÉ™ll etmÉ™k Ã¼Ã§Ã¼n É™traflÄ± jurnal qeydiyyatÄ±nÄ± aktivlÉ™ÅŸdirin';
 	@override String get viewLogs => 'Jurnallara bax';
-	@override String get viewLogsDescription => 'Tətbiq jurnallarına baxın';
-	@override String get clearImageCache => 'Şəkil keşini təmizlə';
-	@override String get clearImageCacheDescription => 'Keşlənmiş şəkilləri təmizləyir. Yenidən yüklənənədək şəkillər daha yavaş yüklənə bilər.';
-	@override String get clearImageCacheSuccess => 'Şəkil keşi uğurla təmizləndi';
-	@override String get resetSettings => 'Tənzimləmələri sıfırla';
-	@override String get resetSettingsDescription => 'Defolt tənzimləmələri bərpa edin. Bu əməliyyat geri qaytarıla bilməz.';
-	@override String get resetSettingsSuccess => 'Tənzimləmələr uğurla sıfırlandı';
-	@override String get backup => 'Ehtiyat nüsxə';
-	@override String get exportSettings => 'Tənzimləmələri ixrac et';
-	@override String get exportSettingsDescription => 'Seçimlərinizi fayla yadda saxlayın';
-	@override String get exportSettingsSuccess => 'Tənzimləmələr ixrac edildi';
-	@override String get importSettings => 'Tənzimləmələri idxal et';
-	@override String get importSettingsDescription => 'Seçimləri fayldan bərpa edin';
-	@override String get importSettingsConfirm => 'Bu cari tənzimləmələrinizin üzərinə yazacaq. Davam edilsin?';
-	@override String get importSettingsSuccess => 'Tənzimləmələr idxal edildi';
-	@override String get importSettingsInvalidFile => 'Bu fayl düzgün Plezy tənzimləmələr faylı deyil';
-	@override String get importSettingsNoUser => 'Tənzimləmələri idxal etməzdən əvvəl daxil olun';
-	@override String get shortcutsReset => 'Qısayollar defolt vəziyyətə sıfırlandı';
-	@override String get resetShortcutsConfirm => 'Bu, xüsusi qısayollarınızı defolt qısayollarla əvəz edəcək. Davam edilsin?';
-	@override String get about => 'Haqqında';
-	@override String get aboutDescription => 'Tətbiq məlumatı və lisenziyalar';
-	@override String get updates => 'Yenilənmələr';
-	@override String get updateAvailable => 'Yenilənmə var';
-	@override String get checkForUpdates => 'Yenilənmələri yoxla';
-	@override String get autoCheckUpdatesOnStartup => 'Açılışda yenilənmələri avtomatik yoxla';
-	@override String get autoCheckUpdatesOnStartupDescription => 'Açılışda yenilənmə olduqda xəbərdar et';
-	@override String get validationErrorEnterNumber => 'Lütfən düzgün rəqəm daxil edin';
-	@override String validationErrorDuration({required Object min, required Object max, required Object unit}) => 'Müddət ${min} və ${max} ${unit} arasında olmalıdır';
-	@override String shortcutAlreadyAssigned({required Object action}) => 'Qısayol artıq ${action} üçün təyin edilib';
-	@override String shortcutUpdated({required Object action}) => '${action} üçün qısayol yeniləndi';
-	@override String get saveFailed => 'Dəyişikliklər yadda saxlanıla bilmədi. Təzədən cəhd edin.';
-	@override String get autoPlayAndSkip => 'Avtomatik oynat və ötür';
-	@override String get autoPlayNextEpisode => 'Növbəti seriyanı avtomatik oynat';
-	@override String get autoPlayNextEpisodeDescription => 'Bir seriya bitdikdə növbətisini avtomatik başlat';
-	@override String get shuffleStartsFromBeginning => 'Qarışdırma əvvəldən başlayır';
-	@override String get shuffleStartsFromBeginningDescription => 'Qarışdırarkən hər seriyanı davam etdirmək əvəzinə əvvəldən başlat';
-	@override String get playNextCountdown => 'Növbəti seriya geri sayımı';
-	@override String get playNextCountdownImmediate => 'Dərhal oynat';
-	@override String get skipIntroMode => 'Girişi ötür';
-	@override String get skipIntroModeOffDescription => 'Girişləri ötürmə düyməsi olmadan normal oynat';
-	@override String get skipIntroModeButtonDescription => 'Giriş başlayanda ötürmə düyməsini göstər';
-	@override String get skipIntroModeAutoDescription => 'Girişləri aşağıdakı ləngimədən sonra avtomatik ötür';
-	@override String get skipCreditsMode => 'Titrləri ötür';
-	@override String get skipCreditsModeOffDescription => 'Titrləri ötürmə düyməsi olmadan normal oynat';
-	@override String get skipCreditsModeButtonDescription => 'Titrlər başlayanda ötürmə düyməsini göstər';
-	@override String get skipCreditsModeAutoDescription => 'Titrləri avtomatik ötür və növbəti seriyanı oynat';
-	@override String get skipMarkerModeOff => 'Söndürülüb';
-	@override String get skipMarkerModeButton => 'Düyməni göstər';
+	@override String get viewLogsDescription => 'TÉ™tbiq jurnallarÄ±na baxÄ±n';
+	@override String get clearImageCache => 'ÅžÉ™kil keÅŸini tÉ™mizlÉ™';
+	@override String get clearImageCacheDescription => 'KeÅŸlÉ™nmiÅŸ ÅŸÉ™killÉ™ri tÉ™mizlÉ™yir. YenidÉ™n yÃ¼klÉ™nÉ™nÉ™dÉ™k ÅŸÉ™killÉ™r daha yavaÅŸ yÃ¼klÉ™nÉ™ bilÉ™r.';
+	@override String get clearImageCacheSuccess => 'ÅžÉ™kil keÅŸi uÄŸurla tÉ™mizlÉ™ndi';
+	@override String get resetSettings => 'TÉ™nzimlÉ™mÉ™lÉ™ri sÄ±fÄ±rla';
+	@override String get resetSettingsDescription => 'Defolt tÉ™nzimlÉ™mÉ™lÉ™ri bÉ™rpa edin. Bu É™mÉ™liyyat geri qaytarÄ±la bilmÉ™z.';
+	@override String get resetSettingsSuccess => 'TÉ™nzimlÉ™mÉ™lÉ™r uÄŸurla sÄ±fÄ±rlandÄ±';
+	@override String get backup => 'Ehtiyat nÃ¼sxÉ™';
+	@override String get exportSettings => 'TÉ™nzimlÉ™mÉ™lÉ™ri ixrac et';
+	@override String get exportSettingsDescription => 'SeÃ§imlÉ™rinizi fayla yadda saxlayÄ±n';
+	@override String get exportSettingsSuccess => 'TÉ™nzimlÉ™mÉ™lÉ™r ixrac edildi';
+	@override String get importSettings => 'TÉ™nzimlÉ™mÉ™lÉ™ri idxal et';
+	@override String get importSettingsDescription => 'SeÃ§imlÉ™ri fayldan bÉ™rpa edin';
+	@override String get importSettingsConfirm => 'Bu cari tÉ™nzimlÉ™mÉ™lÉ™rinizin Ã¼zÉ™rinÉ™ yazacaq. Davam edilsin?';
+	@override String get importSettingsSuccess => 'TÉ™nzimlÉ™mÉ™lÉ™r idxal edildi';
+	@override String get importSettingsInvalidFile => 'Bu fayl dÃ¼zgÃ¼n Frenzy tÉ™nzimlÉ™mÉ™lÉ™r faylÄ± deyil';
+	@override String get importSettingsNoUser => 'TÉ™nzimlÉ™mÉ™lÉ™ri idxal etmÉ™zdÉ™n É™vvÉ™l daxil olun';
+	@override String get shortcutsReset => 'QÄ±sayollar defolt vÉ™ziyyÉ™tÉ™ sÄ±fÄ±rlandÄ±';
+	@override String get resetShortcutsConfirm => 'Bu, xÃ¼susi qÄ±sayollarÄ±nÄ±zÄ± defolt qÄ±sayollarla É™vÉ™z edÉ™cÉ™k. Davam edilsin?';
+	@override String get about => 'HaqqÄ±nda';
+	@override String get aboutDescription => 'TÉ™tbiq mÉ™lumatÄ± vÉ™ lisenziyalar';
+	@override String get updates => 'YenilÉ™nmÉ™lÉ™r';
+	@override String get updateAvailable => 'YenilÉ™nmÉ™ var';
+	@override String get checkForUpdates => 'YenilÉ™nmÉ™lÉ™ri yoxla';
+	@override String get autoCheckUpdatesOnStartup => 'AÃ§Ä±lÄ±ÅŸda yenilÉ™nmÉ™lÉ™ri avtomatik yoxla';
+	@override String get autoCheckUpdatesOnStartupDescription => 'AÃ§Ä±lÄ±ÅŸda yenilÉ™nmÉ™ olduqda xÉ™bÉ™rdar et';
+	@override String get validationErrorEnterNumber => 'LÃ¼tfÉ™n dÃ¼zgÃ¼n rÉ™qÉ™m daxil edin';
+	@override String validationErrorDuration({required Object min, required Object max, required Object unit}) => 'MÃ¼ddÉ™t ${min} vÉ™ ${max} ${unit} arasÄ±nda olmalÄ±dÄ±r';
+	@override String shortcutAlreadyAssigned({required Object action}) => 'QÄ±sayol artÄ±q ${action} Ã¼Ã§Ã¼n tÉ™yin edilib';
+	@override String shortcutUpdated({required Object action}) => '${action} Ã¼Ã§Ã¼n qÄ±sayol yenilÉ™ndi';
+	@override String get saveFailed => 'DÉ™yiÅŸikliklÉ™r yadda saxlanÄ±la bilmÉ™di. TÉ™zÉ™dÉ™n cÉ™hd edin.';
+	@override String get autoPlayAndSkip => 'Avtomatik oynat vÉ™ Ã¶tÃ¼r';
+	@override String get autoPlayNextEpisode => 'NÃ¶vbÉ™ti seriyanÄ± avtomatik oynat';
+	@override String get autoPlayNextEpisodeDescription => 'Bir seriya bitdikdÉ™ nÃ¶vbÉ™tisini avtomatik baÅŸlat';
+	@override String get shuffleStartsFromBeginning => 'QarÄ±ÅŸdÄ±rma É™vvÉ™ldÉ™n baÅŸlayÄ±r';
+	@override String get shuffleStartsFromBeginningDescription => 'QarÄ±ÅŸdÄ±rarkÉ™n hÉ™r seriyanÄ± davam etdirmÉ™k É™vÉ™zinÉ™ É™vvÉ™ldÉ™n baÅŸlat';
+	@override String get playNextCountdown => 'NÃ¶vbÉ™ti seriya geri sayÄ±mÄ±';
+	@override String get playNextCountdownImmediate => 'DÉ™rhal oynat';
+	@override String get skipIntroMode => 'GiriÅŸi Ã¶tÃ¼r';
+	@override String get skipIntroModeOffDescription => 'GiriÅŸlÉ™ri Ã¶tÃ¼rmÉ™ dÃ¼ymÉ™si olmadan normal oynat';
+	@override String get skipIntroModeButtonDescription => 'GiriÅŸ baÅŸlayanda Ã¶tÃ¼rmÉ™ dÃ¼ymÉ™sini gÃ¶stÉ™r';
+	@override String get skipIntroModeAutoDescription => 'GiriÅŸlÉ™ri aÅŸaÄŸÄ±dakÄ± lÉ™ngimÉ™dÉ™n sonra avtomatik Ã¶tÃ¼r';
+	@override String get skipCreditsMode => 'TitrlÉ™ri Ã¶tÃ¼r';
+	@override String get skipCreditsModeOffDescription => 'TitrlÉ™ri Ã¶tÃ¼rmÉ™ dÃ¼ymÉ™si olmadan normal oynat';
+	@override String get skipCreditsModeButtonDescription => 'TitrlÉ™r baÅŸlayanda Ã¶tÃ¼rmÉ™ dÃ¼ymÉ™sini gÃ¶stÉ™r';
+	@override String get skipCreditsModeAutoDescription => 'TitrlÉ™ri avtomatik Ã¶tÃ¼r vÉ™ nÃ¶vbÉ™ti seriyanÄ± oynat';
+	@override String get skipMarkerModeOff => 'SÃ¶ndÃ¼rÃ¼lÃ¼b';
+	@override String get skipMarkerModeButton => 'DÃ¼ymÉ™ni gÃ¶stÉ™r';
 	@override String get skipMarkerModeAuto => 'Avtomatik';
-	@override String get forceSkipMarkerFallback => 'Ehtiyat işarələri məcburi et';
-	@override String get forceSkipMarkerFallbackDescription => 'Plex işarələri olsa belə hissə başlığı şablonlarını istifadə et';
-	@override String get autoSkipDelay => 'Avtomatik ötürmə ləngiməsi';
-	@override String autoSkipDelayDescription({required Object seconds}) => 'Avtomatik ötürməzdən əvvəl ${seconds} saniyə gözlə';
-	@override String get introPattern => 'Giriş işarəsi şablonu';
-	@override String get introPatternDescription => 'Hissə başlıqlarında giriş işarələrini tapmaq üçün Regex şablonu';
-	@override String get creditsPattern => 'Titr işarəsi şablonu';
-	@override String get creditsPatternDescription => 'Hissə başlıqlarında titr işarələrini tapmaq üçün Regex şablonu';
-	@override String get invalidRegex => 'Səhv requlyar ifadə (Regex)';
-	@override String get regex => 'Requlyar ifadə (Regex)';
-	@override String get downloads => 'Yükləmələr';
-	@override String get downloadLocationDescription => 'Yüklənmiş məzmunun harada saxlanacağını seçin';
-	@override String get downloadLocationDefault => 'Defolt (Tətbiq yaddaşı)';
-	@override String get downloadLocationCustom => 'Xüsusi məkan';
-	@override String get selectFolder => 'Qovluq seç';
-	@override String get resetToDefault => 'Defolt vəziyyətə sıfırla';
+	@override String get forceSkipMarkerFallback => 'Ehtiyat iÅŸarÉ™lÉ™ri mÉ™cburi et';
+	@override String get forceSkipMarkerFallbackDescription => 'Plex iÅŸarÉ™lÉ™ri olsa belÉ™ hissÉ™ baÅŸlÄ±ÄŸÄ± ÅŸablonlarÄ±nÄ± istifadÉ™ et';
+	@override String get autoSkipDelay => 'Avtomatik Ã¶tÃ¼rmÉ™ lÉ™ngimÉ™si';
+	@override String autoSkipDelayDescription({required Object seconds}) => 'Avtomatik Ã¶tÃ¼rmÉ™zdÉ™n É™vvÉ™l ${seconds} saniyÉ™ gÃ¶zlÉ™';
+	@override String get introPattern => 'GiriÅŸ iÅŸarÉ™si ÅŸablonu';
+	@override String get introPatternDescription => 'HissÉ™ baÅŸlÄ±qlarÄ±nda giriÅŸ iÅŸarÉ™lÉ™rini tapmaq Ã¼Ã§Ã¼n Regex ÅŸablonu';
+	@override String get creditsPattern => 'Titr iÅŸarÉ™si ÅŸablonu';
+	@override String get creditsPatternDescription => 'HissÉ™ baÅŸlÄ±qlarÄ±nda titr iÅŸarÉ™lÉ™rini tapmaq Ã¼Ã§Ã¼n Regex ÅŸablonu';
+	@override String get invalidRegex => 'SÉ™hv requlyar ifadÉ™ (Regex)';
+	@override String get regex => 'Requlyar ifadÉ™ (Regex)';
+	@override String get downloads => 'YÃ¼klÉ™mÉ™lÉ™r';
+	@override String get downloadLocationDescription => 'YÃ¼klÉ™nmiÅŸ mÉ™zmunun harada saxlanacaÄŸÄ±nÄ± seÃ§in';
+	@override String get downloadLocationDefault => 'Defolt (TÉ™tbiq yaddaÅŸÄ±)';
+	@override String get downloadLocationCustom => 'XÃ¼susi mÉ™kan';
+	@override String get selectFolder => 'Qovluq seÃ§';
+	@override String get resetToDefault => 'Defolt vÉ™ziyyÉ™tÉ™ sÄ±fÄ±rla';
 	@override String currentPath({required Object path}) => 'Cari: ${path}';
-	@override String get downloadLocationChanged => 'Yükləmə məkanı dəyişdirildi';
-	@override String get downloadLocationReset => 'Yükləmə məkanı defolt vəziyyətə sıfırlandı';
-	@override String get downloadLocationInvalid => 'Seçilmiş qovluğa yazmaq olmur';
-	@override String get downloadLocationPickerUnavailable => 'Qovluq seçimi bu cihazda əlçatan deyil';
-	@override String get downloadOnWifiOnly => 'Yalnız Wi-Fi ilə yüklə';
-	@override String get downloadOnWifiOnlyDescription => 'Mobil məlumat istifadə edildikdə yükləmələri dayandır';
-	@override String get autoRemoveWatchedDownloads => 'Baxılmış yükləmələri avtomatik sil';
-	@override String get autoRemoveWatchedDownloadsDescription => 'Baxılmış yükləmələri avtomatik olaraq sil';
-	@override String get cellularDownloadBlocked => 'Mobil şəbəkədə yükləmələr bloklanıb. Wi-Fi istifadə edin və ya tənzimləməni dəyişin.';
-	@override String get maxVolume => 'Maksimal səs';
-	@override String get maxVolumeDescription => 'Sakit videolar üçün səsin 100%-dən yuxarı qalxmasına icazə ver';
+	@override String get downloadLocationChanged => 'YÃ¼klÉ™mÉ™ mÉ™kanÄ± dÉ™yiÅŸdirildi';
+	@override String get downloadLocationReset => 'YÃ¼klÉ™mÉ™ mÉ™kanÄ± defolt vÉ™ziyyÉ™tÉ™ sÄ±fÄ±rlandÄ±';
+	@override String get downloadLocationInvalid => 'SeÃ§ilmiÅŸ qovluÄŸa yazmaq olmur';
+	@override String get downloadLocationPickerUnavailable => 'Qovluq seÃ§imi bu cihazda É™lÃ§atan deyil';
+	@override String get downloadOnWifiOnly => 'YalnÄ±z Wi-Fi ilÉ™ yÃ¼klÉ™';
+	@override String get downloadOnWifiOnlyDescription => 'Mobil mÉ™lumat istifadÉ™ edildikdÉ™ yÃ¼klÉ™mÉ™lÉ™ri dayandÄ±r';
+	@override String get autoRemoveWatchedDownloads => 'BaxÄ±lmÄ±ÅŸ yÃ¼klÉ™mÉ™lÉ™ri avtomatik sil';
+	@override String get autoRemoveWatchedDownloadsDescription => 'BaxÄ±lmÄ±ÅŸ yÃ¼klÉ™mÉ™lÉ™ri avtomatik olaraq sil';
+	@override String get cellularDownloadBlocked => 'Mobil ÅŸÉ™bÉ™kÉ™dÉ™ yÃ¼klÉ™mÉ™lÉ™r bloklanÄ±b. Wi-Fi istifadÉ™ edin vÉ™ ya tÉ™nzimlÉ™mÉ™ni dÉ™yiÅŸin.';
+	@override String get maxVolume => 'Maksimal sÉ™s';
+	@override String get maxVolumeDescription => 'Sakit videolar Ã¼Ã§Ã¼n sÉ™sin 100%-dÉ™n yuxarÄ± qalxmasÄ±na icazÉ™ ver';
 	@override String maxVolumePercent({required Object percent}) => '%${percent}';
 	@override String get discordRichPresence => 'Discord Rich Presence';
-	@override String get discordRichPresenceDescription => 'Discord-da nəyə baxdığınızı göstərin';
-	@override String get services => 'Xidmətlər';
-	@override String get servicesDescription => 'Trakt, MyAnimeList, Seerr və daha çoxunu qoşun';
-	@override String get manageLibrariesDescription => 'Kitabxanaları yenidən sıralayın və gizlədin';
-	@override String get companionRemoteServer => 'Köməkçi pult serveri';
-	@override String get companionRemoteServerDescription => 'Şəbəkənizdəki mobil cihazların bu tətbiqi idarə etməsinə icazə verin';
-	@override String get companionRemoteServerStartFailed => 'Köməkçi pult serveri başladıla bilmədi';
-	@override String get companionRemoteServerStopFailed => 'Köməkçi pult serveri dayandırıla bilmədi';
-	@override String get autoPip => 'Avtomatik Pəncərə daxilində Pəncərə (PiP)';
-	@override String get autoPipDescription => 'Oynatma zamanı tətbiqdən çıxdıqda avtomatik PiP rejiminə keç';
-	@override String get matchContentFrameRate => 'Kadr tezliyini uyğunlaşdır';
-	@override String get matchContentFrameRateDescription => 'Ekran yenilənmə tezliyini video məzmununa uyğunlaşdır';
-	@override String get matchContentResolution => 'Məzmunun görüntü keyfiyyətinə uyğunlaş';
-	@override String get matchContentResolutionDescription => 'Ekranı videonun öz görüntü keyfiyyətinə keçirir ki, miqyaslandırmanı televizorunuz etsin. Oxutma zamanı menyular və altyazılar da miqyaslandırılır';
-	@override String get matchRefreshRate => 'Yenilənmə tezliyini uyğunlaşdır';
-	@override String get matchRefreshRateDescription => 'Tam ekranda ekran yenilənmə tezliyini uyğunlaşdır';
-	@override String get matchDynamicRange => 'Dinamik diapazonu uyğunlaşdır';
-	@override String get matchDynamicRangeDescription => 'HDR məzmun üçün HDR-ı açın, sonra SDR-a qayıdın';
-	@override String get displaySwitchDelay => 'Ekran dəyişmə ləngiməsi';
-	@override String get tunneledPlayback => 'Tünellənmiş oynatma';
-	@override String get tunneledPlaybackDescription => 'Video tünelləməni istifadə et. HDR oynatmada qara ekran görünürsə və ya hərəkət takılırsa söndürün.';
-	@override String get audioPassthrough => 'Səsin birbaşa ötürülməsi (Passthrough)';
-	@override String get audioPassthroughDescription => 'Dolby/DTS səslərini yenidən kodlamadan TV və ya resiverə göndərir. Səs gəlmirsə söndürün.';
-	@override String get audioPassthroughDescriptionApple => 'Atmos daxil olmaqla Dolby Digital Plus üçün Apple-ın daxili dekoderini istifadə edin. DTS və TrueHD yenə də çoxkanallı PCM kimi oynadılır. Səs gəlmirsə söndürün.';
-	@override String get audioPassthroughDescriptionAppleSpatial => 'Atmos daxil olmaqla Dolby Digital Plus üçün Apple-ın daxili Dolby dekoderini istifadə edin. iOS, iPadOS və tvOS 26 və ya daha yeni versiyalarda TrueHD Atmos və DTS:X məkan səsi kimi oynadılır. Digər DTS və TrueHD trekləri çoxkanallı PCM kimi oynadılır. Səs gəlmirsə söndürün.';
-	@override String get audioPassthroughOverriddenByNormalization => 'Səsin gurluğunu normallaşdırma aktivkən söndürülüb';
-	@override String get audioChannelLimit => 'Səs kanalları';
-	@override String get audioChannelLimitDescription => 'Bütün kanalları oynada bilməyən dinamiklər, qulaqlıqlar və ya HDMI qurğuları üçün dekodlanmış səsi daha az kanala endir';
+	@override String get discordRichPresenceDescription => 'Discord-da nÉ™yÉ™ baxdÄ±ÄŸÄ±nÄ±zÄ± gÃ¶stÉ™rin';
+	@override String get services => 'XidmÉ™tlÉ™r';
+	@override String get servicesDescription => 'Trakt, MyAnimeList, Seerr vÉ™ daha Ã§oxunu qoÅŸun';
+	@override String get manageLibrariesDescription => 'KitabxanalarÄ± yenidÉ™n sÄ±ralayÄ±n vÉ™ gizlÉ™din';
+	@override String get companionRemoteServer => 'KÃ¶mÉ™kÃ§i pult serveri';
+	@override String get companionRemoteServerDescription => 'ÅžÉ™bÉ™kÉ™nizdÉ™ki mobil cihazlarÄ±n bu tÉ™tbiqi idarÉ™ etmÉ™sinÉ™ icazÉ™ verin';
+	@override String get companionRemoteServerStartFailed => 'KÃ¶mÉ™kÃ§i pult serveri baÅŸladÄ±la bilmÉ™di';
+	@override String get companionRemoteServerStopFailed => 'KÃ¶mÉ™kÃ§i pult serveri dayandÄ±rÄ±la bilmÉ™di';
+	@override String get autoPip => 'Avtomatik PÉ™ncÉ™rÉ™ daxilindÉ™ PÉ™ncÉ™rÉ™ (PiP)';
+	@override String get autoPipDescription => 'Oynatma zamanÄ± tÉ™tbiqdÉ™n Ã§Ä±xdÄ±qda avtomatik PiP rejiminÉ™ keÃ§';
+	@override String get matchContentFrameRate => 'Kadr tezliyini uyÄŸunlaÅŸdÄ±r';
+	@override String get matchContentFrameRateDescription => 'Ekran yenilÉ™nmÉ™ tezliyini video mÉ™zmununa uyÄŸunlaÅŸdÄ±r';
+	@override String get matchContentResolution => 'MÉ™zmunun gÃ¶rÃ¼ntÃ¼ keyfiyyÉ™tinÉ™ uyÄŸunlaÅŸ';
+	@override String get matchContentResolutionDescription => 'EkranÄ± videonun Ã¶z gÃ¶rÃ¼ntÃ¼ keyfiyyÉ™tinÉ™ keÃ§irir ki, miqyaslandÄ±rmanÄ± televizorunuz etsin. Oxutma zamanÄ± menyular vÉ™ altyazÄ±lar da miqyaslandÄ±rÄ±lÄ±r';
+	@override String get matchRefreshRate => 'YenilÉ™nmÉ™ tezliyini uyÄŸunlaÅŸdÄ±r';
+	@override String get matchRefreshRateDescription => 'Tam ekranda ekran yenilÉ™nmÉ™ tezliyini uyÄŸunlaÅŸdÄ±r';
+	@override String get matchDynamicRange => 'Dinamik diapazonu uyÄŸunlaÅŸdÄ±r';
+	@override String get matchDynamicRangeDescription => 'HDR mÉ™zmun Ã¼Ã§Ã¼n HDR-Ä± aÃ§Ä±n, sonra SDR-a qayÄ±dÄ±n';
+	@override String get displaySwitchDelay => 'Ekran dÉ™yiÅŸmÉ™ lÉ™ngimÉ™si';
+	@override String get tunneledPlayback => 'TÃ¼nellÉ™nmiÅŸ oynatma';
+	@override String get tunneledPlaybackDescription => 'Video tÃ¼nellÉ™mÉ™ni istifadÉ™ et. HDR oynatmada qara ekran gÃ¶rÃ¼nÃ¼rsÉ™ vÉ™ ya hÉ™rÉ™kÉ™t takÄ±lÄ±rsa sÃ¶ndÃ¼rÃ¼n.';
+	@override String get audioPassthrough => 'SÉ™sin birbaÅŸa Ã¶tÃ¼rÃ¼lmÉ™si (Passthrough)';
+	@override String get audioPassthroughDescription => 'Dolby/DTS sÉ™slÉ™rini yenidÉ™n kodlamadan TV vÉ™ ya resiverÉ™ gÃ¶ndÉ™rir. SÉ™s gÉ™lmirsÉ™ sÃ¶ndÃ¼rÃ¼n.';
+	@override String get audioPassthroughDescriptionApple => 'Atmos daxil olmaqla Dolby Digital Plus Ã¼Ã§Ã¼n Apple-Ä±n daxili dekoderini istifadÉ™ edin. DTS vÉ™ TrueHD yenÉ™ dÉ™ Ã§oxkanallÄ± PCM kimi oynadÄ±lÄ±r. SÉ™s gÉ™lmirsÉ™ sÃ¶ndÃ¼rÃ¼n.';
+	@override String get audioPassthroughDescriptionAppleSpatial => 'Atmos daxil olmaqla Dolby Digital Plus Ã¼Ã§Ã¼n Apple-Ä±n daxili Dolby dekoderini istifadÉ™ edin. iOS, iPadOS vÉ™ tvOS 26 vÉ™ ya daha yeni versiyalarda TrueHD Atmos vÉ™ DTS:X mÉ™kan sÉ™si kimi oynadÄ±lÄ±r. DigÉ™r DTS vÉ™ TrueHD treklÉ™ri Ã§oxkanallÄ± PCM kimi oynadÄ±lÄ±r. SÉ™s gÉ™lmirsÉ™ sÃ¶ndÃ¼rÃ¼n.';
+	@override String get audioPassthroughOverriddenByNormalization => 'SÉ™sin gurluÄŸunu normallaÅŸdÄ±rma aktivkÉ™n sÃ¶ndÃ¼rÃ¼lÃ¼b';
+	@override String get audioChannelLimit => 'SÉ™s kanallarÄ±';
+	@override String get audioChannelLimitDescription => 'BÃ¼tÃ¼n kanallarÄ± oynada bilmÉ™yÉ™n dinamiklÉ™r, qulaqlÄ±qlar vÉ™ ya HDMI qurÄŸularÄ± Ã¼Ã§Ã¼n dekodlanmÄ±ÅŸ sÉ™si daha az kanala endir';
 	@override String get audioChannelLimitOriginal => 'Orijinal';
-	@override String get audioChannelLimitOriginalDescription => 'Trekdəki bütün kanalları oynat';
-	@override String get audioChannelLimitSurround51 => '5.1-ə qədər';
-	@override String get audioChannelLimitSurround51Description => 'Yalnız 5.1 PCM qəbul edən televizorlar və resiverlər üçün 7.1-i 5.1-ə endir. Birbaşa ötürməyə təsir etmir.';
+	@override String get audioChannelLimitOriginalDescription => 'TrekdÉ™ki bÃ¼tÃ¼n kanallarÄ± oynat';
+	@override String get audioChannelLimitSurround51 => '5.1-É™ qÉ™dÉ™r';
+	@override String get audioChannelLimitSurround51Description => 'YalnÄ±z 5.1 PCM qÉ™bul edÉ™n televizorlar vÉ™ resiverlÉ™r Ã¼Ã§Ã¼n 7.1-i 5.1-É™ endir. BirbaÅŸa Ã¶tÃ¼rmÉ™yÉ™ tÉ™sir etmir.';
 	@override String get audioChannelLimitStereo => 'Stereo';
-	@override String get audioChannelLimitStereoDescription => 'Stereo dinamiklər və ya qulaqlıqlar üçün iki kanala endir. Birbaşa ötürməni söndürür.';
-	@override String get downmixCenterBoost => 'Mərkəz kanal gücləndirilməsi';
+	@override String get audioChannelLimitStereoDescription => 'Stereo dinamiklÉ™r vÉ™ ya qulaqlÄ±qlar Ã¼Ã§Ã¼n iki kanala endir. BirbaÅŸa Ã¶tÃ¼rmÉ™ni sÃ¶ndÃ¼rÃ¼r.';
+	@override String get downmixCenterBoost => 'MÉ™rkÉ™z kanal gÃ¼clÉ™ndirilmÉ™si';
 	@override String downmixCenterBoostValue({required Object db}) => '${db} dB';
-	@override String get downmixCenterBoostLabel => 'Gücləndirmə (dB)';
+	@override String get downmixCenterBoostLabel => 'GÃ¼clÉ™ndirmÉ™ (dB)';
 	@override String get downmixCenterBoostShort => 'dB';
-	@override String get audioDownmixNormalize => 'Çevirmədə səsi normallaşdır';
-	@override String get audioDownmixNormalizeDescription => 'Səs kəsilmələrinin qarşısını almaq üçün səviyyəni endirin. Orijinal səs səviyyəsini saxlamaq üçün söndürün (yüksək səsli səhnələr təhrif oluna bilər).';
-	@override String get dvConversionMode => 'Dolby Vision çevrilməsi';
-	@override String get dvConversionModeDescription => 'Dolby Vision Profile 7 fayllarının necə emal ediləcəyini seçin.';
+	@override String get audioDownmixNormalize => 'Ã‡evirmÉ™dÉ™ sÉ™si normallaÅŸdÄ±r';
+	@override String get audioDownmixNormalizeDescription => 'SÉ™s kÉ™silmÉ™lÉ™rinin qarÅŸÄ±sÄ±nÄ± almaq Ã¼Ã§Ã¼n sÉ™viyyÉ™ni endirin. Orijinal sÉ™s sÉ™viyyÉ™sini saxlamaq Ã¼Ã§Ã¼n sÃ¶ndÃ¼rÃ¼n (yÃ¼ksÉ™k sÉ™sli sÉ™hnÉ™lÉ™r tÉ™hrif oluna bilÉ™r).';
+	@override String get dvConversionMode => 'Dolby Vision Ã§evrilmÉ™si';
+	@override String get dvConversionModeDescription => 'Dolby Vision Profile 7 fayllarÄ±nÄ±n necÉ™ emal edilÉ™cÉ™yini seÃ§in.';
 	@override String get dvConversionAuto => 'Avtomatik';
-	@override String get dvConversionNative => 'Daxili / Söndürülüb';
-	@override String get dvConversionDv81 => 'P7 → P8.1';
-	@override String get dvConversionHevcStrip => 'P7 → HEVC';
-	@override String get dvConversionAutoDescription => 'Cihaz imkanlarının təyini və normal davranışdan istifadə et';
-	@override String get dvConversionNativeDescription => 'Daxili DV7-ni məcburi et';
-	@override String get dvConversionDv81Description => 'Dolby Vision profile 8.1-ə çevrilməni məcburi et';
-	@override String get dvConversionHevcStripDescription => 'Dolby Vision təbəqələrini sil və sadə HEVC kimi təqdim et';
-	@override String get disableDolbyVision => 'Dolby Vision-u söndür';
-	@override String get disableDolbyVisionDescription => 'Faylda varsa, Dolby Vision əvəzinə HDR10 və ya HLG təbəqəsini oynat';
-	@override String get hdrSdrConversion => 'HDR-dən SDR-ə çevirmə';
-	@override String get hdrSdrConversionDescription => 'Ekran HDR göstərə bilmədikdə HDR videonu nəyin çevirəcəyini seçin.';
+	@override String get dvConversionNative => 'Daxili / SÃ¶ndÃ¼rÃ¼lÃ¼b';
+	@override String get dvConversionDv81 => 'P7 â†’ P8.1';
+	@override String get dvConversionHevcStrip => 'P7 â†’ HEVC';
+	@override String get dvConversionAutoDescription => 'Cihaz imkanlarÄ±nÄ±n tÉ™yini vÉ™ normal davranÄ±ÅŸdan istifadÉ™ et';
+	@override String get dvConversionNativeDescription => 'Daxili DV7-ni mÉ™cburi et';
+	@override String get dvConversionDv81Description => 'Dolby Vision profile 8.1-É™ Ã§evrilmÉ™ni mÉ™cburi et';
+	@override String get dvConversionHevcStripDescription => 'Dolby Vision tÉ™bÉ™qÉ™lÉ™rini sil vÉ™ sadÉ™ HEVC kimi tÉ™qdim et';
+	@override String get disableDolbyVision => 'Dolby Vision-u sÃ¶ndÃ¼r';
+	@override String get disableDolbyVisionDescription => 'Faylda varsa, Dolby Vision É™vÉ™zinÉ™ HDR10 vÉ™ ya HLG tÉ™bÉ™qÉ™sini oynat';
+	@override String get hdrSdrConversion => 'HDR-dÉ™n SDR-É™ Ã§evirmÉ™';
+	@override String get hdrSdrConversionDescription => 'Ekran HDR gÃ¶stÉ™rÉ™ bilmÉ™dikdÉ™ HDR videonu nÉ™yin Ã§evirÉ™cÉ™yini seÃ§in.';
 	@override String get hdrSdrConversionAuto => 'Avtomatik';
-	@override String get hdrSdrConversionAutoDescription => 'Android 9 və sonrakı versiyalarda cihaz, köhnə versiyalarda oynadıcı';
+	@override String get hdrSdrConversionAutoDescription => 'Android 9 vÉ™ sonrakÄ± versiyalarda cihaz, kÃ¶hnÉ™ versiyalarda oynadÄ±cÄ±';
 	@override String get hdrSdrConversionDevice => 'Cihaz';
-	@override String get hdrSdrConversionDeviceDescription => 'Çevirməni cihazın video avadanlığı edir. Ən sürətlisi, lakin rənglər cihazdan asılıdır';
-	@override String get hdrSdrConversionPlayer => 'Oynadıcı';
-	@override String get hdrSdrConversionPlayerDescription => 'Çevirməni oynadıcı edir. Sabit rənglər, lakin zəif TV qutularında 4K ilişə bilər';
+	@override String get hdrSdrConversionDeviceDescription => 'Ã‡evirmÉ™ni cihazÄ±n video avadanlÄ±ÄŸÄ± edir. Æn sÃ¼rÉ™tlisi, lakin rÉ™nglÉ™r cihazdan asÄ±lÄ±dÄ±r';
+	@override String get hdrSdrConversionPlayer => 'OynadÄ±cÄ±';
+	@override String get hdrSdrConversionPlayerDescription => 'Ã‡evirmÉ™ni oynadÄ±cÄ± edir. Sabit rÉ™nglÉ™r, lakin zÉ™if TV qutularÄ±nda 4K iliÅŸÉ™ bilÉ™r';
 	@override String get deinterlace => 'Deinterleysinq';
-	@override String get deinterlaceDescription => 'Sətirlərarası videodakı darama artefaktlarını aradan qaldır (yalnız mpv oynadıcısı)';
-	@override String get deinterlaceOff => 'Söndürülüb';
-	@override String get deinterlaceOffDescription => 'Sətirlərarası videonu dekodlandığı kimi göstər';
+	@override String get deinterlaceDescription => 'SÉ™tirlÉ™rarasÄ± videodakÄ± darama artefaktlarÄ±nÄ± aradan qaldÄ±r (yalnÄ±z mpv oynadÄ±cÄ±sÄ±)';
+	@override String get deinterlaceOff => 'SÃ¶ndÃ¼rÃ¼lÃ¼b';
+	@override String get deinterlaceOffDescription => 'SÉ™tirlÉ™rarasÄ± videonu dekodlandÄ±ÄŸÄ± kimi gÃ¶stÉ™r';
 	@override String get deinterlaceVideo => 'Video';
-	@override String get deinterlaceVideoDescription => 'Hər yarımkadrı tam kadra çevir. İdman, xəbər və konsert kimi TV üçün çəkilmiş videolar üçün';
+	@override String get deinterlaceVideoDescription => 'HÉ™r yarÄ±mkadrÄ± tam kadra Ã§evir. Ä°dman, xÉ™bÉ™r vÉ™ konsert kimi TV Ã¼Ã§Ã¼n Ã§É™kilmiÅŸ videolar Ã¼Ã§Ã¼n';
 	@override String get deinterlaceFilm => 'Film';
-	@override String get deinterlaceFilmDescription => '29.97 fps-ə telesine edilmiş film və animasiyaların orijinal kadrlarını bərpa et (NTSC DVD-lərdə geniş yayılıb). TV üçün çəkilmiş video ilişir. Canlı TV Video rejimindən istifadə edir';
-	@override String get requireProfileSelectionOnOpen => 'Açılışda profil soruş';
-	@override String get requireProfileSelectionOnOpenDescription => 'Tətbiq hər dəfə açıldıqda profil seçimini göstər';
-	@override String get forceTvMode => 'TV rejimini məcburi et';
-	@override String get forceTvModeDescription => 'TV interfeysini məcburi et. Avtomatik təyin etməyən cihazlar üçündür. Yenidən başlatma tələb olunur.';
-	@override String get startInFullscreen => 'Tam ekranda başlat';
-	@override String get startInFullscreenDescription => 'Plezy-ni açılışda tam ekran rejimində aç';
-	@override String get exitFullscreenOnPlayerClose => 'Oynadıcı bağlandıqda tam ekrandan çıx';
-	@override String get exitFullscreenOnPlayerCloseDescription => 'Video oynadıcını bağlayarkən avtomatik tam ekrandan çıx';
-	@override String get autoHidePerformanceOverlay => 'Məhsuldarlıq paneli avtomatik gizlənsin';
-	@override String get autoHidePerformanceOverlayDescription => 'Məhsuldarlıq panelini oynatıcı idarəetmələri ilə birlikdə gizlət';
-	@override String get showNavBarLabels => 'Naviqasiya paneli yazılarını göstər';
-	@override String get showNavBarLabelsDescription => 'Naviqasiya paneli ikonlarının altında mətni göstər';
-	@override String get startupSection => 'Başlanğıc bölməsi';
-	@override String get showExploreTab => 'Kəşf et nişanını göstər';
-	@override String get showExploreTabDescription => 'Plex Discover və qoşulmuş izləmə xidmətlərindəki məzmunla Kəşf et nişanını göstər';
-	@override String get liveTvDefaultFavorites => 'Canlı TV-də sevimli kanalları defolt et';
-	@override String get liveTvDefaultFavoritesDescription => 'Canlı TV açıldıqda yalnız sevimli kanalları göstər';
-	@override String get general => 'Ümumi';
-	@override String get generalDescription => 'Dil, başlanğıc və pəncərə davranışı';
-	@override String get languageAndRegion => 'Dil və Region';
-	@override String get startup => 'Başlanğıc';
+	@override String get deinterlaceFilmDescription => '29.97 fps-É™ telesine edilmiÅŸ film vÉ™ animasiyalarÄ±n orijinal kadrlarÄ±nÄ± bÉ™rpa et (NTSC DVD-lÉ™rdÉ™ geniÅŸ yayÄ±lÄ±b). TV Ã¼Ã§Ã¼n Ã§É™kilmiÅŸ video iliÅŸir. CanlÄ± TV Video rejimindÉ™n istifadÉ™ edir';
+	@override String get requireProfileSelectionOnOpen => 'AÃ§Ä±lÄ±ÅŸda profil soruÅŸ';
+	@override String get requireProfileSelectionOnOpenDescription => 'TÉ™tbiq hÉ™r dÉ™fÉ™ aÃ§Ä±ldÄ±qda profil seÃ§imini gÃ¶stÉ™r';
+	@override String get forceTvMode => 'TV rejimini mÉ™cburi et';
+	@override String get forceTvModeDescription => 'TV interfeysini mÉ™cburi et. Avtomatik tÉ™yin etmÉ™yÉ™n cihazlar Ã¼Ã§Ã¼ndÃ¼r. YenidÉ™n baÅŸlatma tÉ™lÉ™b olunur.';
+	@override String get startInFullscreen => 'Tam ekranda baÅŸlat';
+	@override String get startInFullscreenDescription => 'Frenzy-ni aÃ§Ä±lÄ±ÅŸda tam ekran rejimindÉ™ aÃ§';
+	@override String get exitFullscreenOnPlayerClose => 'OynadÄ±cÄ± baÄŸlandÄ±qda tam ekrandan Ã§Ä±x';
+	@override String get exitFullscreenOnPlayerCloseDescription => 'Video oynadÄ±cÄ±nÄ± baÄŸlayarkÉ™n avtomatik tam ekrandan Ã§Ä±x';
+	@override String get autoHidePerformanceOverlay => 'MÉ™hsuldarlÄ±q paneli avtomatik gizlÉ™nsin';
+	@override String get autoHidePerformanceOverlayDescription => 'MÉ™hsuldarlÄ±q panelini oynatÄ±cÄ± idarÉ™etmÉ™lÉ™ri ilÉ™ birlikdÉ™ gizlÉ™t';
+	@override String get showNavBarLabels => 'Naviqasiya paneli yazÄ±larÄ±nÄ± gÃ¶stÉ™r';
+	@override String get showNavBarLabelsDescription => 'Naviqasiya paneli ikonlarÄ±nÄ±n altÄ±nda mÉ™tni gÃ¶stÉ™r';
+	@override String get startupSection => 'BaÅŸlanÄŸÄ±c bÃ¶lmÉ™si';
+	@override String get showExploreTab => 'KÉ™ÅŸf et niÅŸanÄ±nÄ± gÃ¶stÉ™r';
+	@override String get showExploreTabDescription => 'Plex Discover vÉ™ qoÅŸulmuÅŸ izlÉ™mÉ™ xidmÉ™tlÉ™rindÉ™ki mÉ™zmunla KÉ™ÅŸf et niÅŸanÄ±nÄ± gÃ¶stÉ™r';
+	@override String get liveTvDefaultFavorites => 'CanlÄ± TV-dÉ™ sevimli kanallarÄ± defolt et';
+	@override String get liveTvDefaultFavoritesDescription => 'CanlÄ± TV aÃ§Ä±ldÄ±qda yalnÄ±z sevimli kanallarÄ± gÃ¶stÉ™r';
+	@override String get general => 'Ãœmumi';
+	@override String get generalDescription => 'Dil, baÅŸlanÄŸÄ±c vÉ™ pÉ™ncÉ™rÉ™ davranÄ±ÅŸÄ±';
+	@override String get languageAndRegion => 'Dil vÉ™ Region';
+	@override String get startup => 'BaÅŸlanÄŸÄ±c';
 	@override String get display => 'Ekran';
-	@override String get libraryAndCards => 'Kitabxana və kartlar';
+	@override String get libraryAndCards => 'Kitabxana vÉ™ kartlar';
 	@override String get homeScreen => 'Ana ekran';
 	@override String get navigation => 'Naviqasiya';
-	@override String get window => 'Pəncərə';
-	@override String get liveTv => 'Canlı TV';
-	@override String get player => 'Oynadıcı';
-	@override String get videoAndDisplay => 'Video və Ekran';
-	@override String get audio => 'Səs';
-	@override String get quality => 'Keyfiyyət';
-	@override String get subtitles => 'Altyazılar';
-	@override String get seekAndTiming => 'Sarğı və vaxt tənzimləməsi';
-	@override String get behavior => 'Davranış';
-	@override String get gestures => 'Jestlər';
-	@override String get gestureBrightnessSwipe => 'Parlaqlıq sürüşdürməsi';
-	@override String get gestureBrightnessSwipeDescription => 'Parlaqlığı tənzimləmək üçün sol kənarda yuxarı və ya aşağı sürüşdürün';
-	@override String get gestureVolumeSwipe => 'Səs sürüşdürməsi';
-	@override String get gestureVolumeSwipeDescription => 'Səsi tənzimləmək üçün sağ kənarda yuxarı və ya aşağı sürüşdürün';
-	@override String get gesturePinchToZoom => 'Çimdiklə yaxınlaşdır';
-	@override String get gesturePinchToZoomDescription => 'Yaxınlaşdırmaq və ya uzaqlaşdırmaq üçün videoda çimdik hərəkəti edin';
-	@override String get rememberBrightnessLevel => 'Parlaqlıq səviyyəsini xatırla';
-	@override String get rememberBrightnessLevelDescription => 'Oxutmanı son sürüşdürmə ilə təyin edilmiş parlaqlıqda başlat';
-	@override String get controls => 'İdarəetmələr';
-	@override String get rememberPlayerChanges => 'Pleyer dəyişikliklərini yadda saxla';
-	@override String get rememberPlayerChangesDescription => 'Oxutma zamanı edilən dəyişikliklərin harada saxlanacağı və yenidən tətbiq ediləcəyi';
-	@override String get scopePlaybackSpeed => 'Oxutma sürəti';
-	@override String get scopeShaderPreset => 'Şader ön ayarı';
-	@override String get scopeAspectRatio => 'Tərəf nisbəti';
+	@override String get window => 'PÉ™ncÉ™rÉ™';
+	@override String get liveTv => 'CanlÄ± TV';
+	@override String get player => 'OynadÄ±cÄ±';
+	@override String get videoAndDisplay => 'Video vÉ™ Ekran';
+	@override String get audio => 'SÉ™s';
+	@override String get quality => 'KeyfiyyÉ™t';
+	@override String get subtitles => 'AltyazÄ±lar';
+	@override String get seekAndTiming => 'SarÄŸÄ± vÉ™ vaxt tÉ™nzimlÉ™mÉ™si';
+	@override String get behavior => 'DavranÄ±ÅŸ';
+	@override String get gestures => 'JestlÉ™r';
+	@override String get gestureBrightnessSwipe => 'ParlaqlÄ±q sÃ¼rÃ¼ÅŸdÃ¼rmÉ™si';
+	@override String get gestureBrightnessSwipeDescription => 'ParlaqlÄ±ÄŸÄ± tÉ™nzimlÉ™mÉ™k Ã¼Ã§Ã¼n sol kÉ™narda yuxarÄ± vÉ™ ya aÅŸaÄŸÄ± sÃ¼rÃ¼ÅŸdÃ¼rÃ¼n';
+	@override String get gestureVolumeSwipe => 'SÉ™s sÃ¼rÃ¼ÅŸdÃ¼rmÉ™si';
+	@override String get gestureVolumeSwipeDescription => 'SÉ™si tÉ™nzimlÉ™mÉ™k Ã¼Ã§Ã¼n saÄŸ kÉ™narda yuxarÄ± vÉ™ ya aÅŸaÄŸÄ± sÃ¼rÃ¼ÅŸdÃ¼rÃ¼n';
+	@override String get gesturePinchToZoom => 'Ã‡imdiklÉ™ yaxÄ±nlaÅŸdÄ±r';
+	@override String get gesturePinchToZoomDescription => 'YaxÄ±nlaÅŸdÄ±rmaq vÉ™ ya uzaqlaÅŸdÄ±rmaq Ã¼Ã§Ã¼n videoda Ã§imdik hÉ™rÉ™kÉ™ti edin';
+	@override String get rememberBrightnessLevel => 'ParlaqlÄ±q sÉ™viyyÉ™sini xatÄ±rla';
+	@override String get rememberBrightnessLevelDescription => 'OxutmanÄ± son sÃ¼rÃ¼ÅŸdÃ¼rmÉ™ ilÉ™ tÉ™yin edilmiÅŸ parlaqlÄ±qda baÅŸlat';
+	@override String get controls => 'Ä°darÉ™etmÉ™lÉ™r';
+	@override String get rememberPlayerChanges => 'Pleyer dÉ™yiÅŸikliklÉ™rini yadda saxla';
+	@override String get rememberPlayerChangesDescription => 'Oxutma zamanÄ± edilÉ™n dÉ™yiÅŸikliklÉ™rin harada saxlanacaÄŸÄ± vÉ™ yenidÉ™n tÉ™tbiq edilÉ™cÉ™yi';
+	@override String get scopePlaybackSpeed => 'Oxutma sÃ¼rÉ™ti';
+	@override String get scopeShaderPreset => 'Åžader Ã¶n ayarÄ±';
+	@override String get scopeAspectRatio => 'TÉ™rÉ™f nisbÉ™ti';
 	@override String get scopeZoom => 'Miqyas';
-	@override String get scopeSyncOffsets => 'Audio və subtitr sinxronizasiyası';
+	@override String get scopeSyncOffsets => 'Audio vÉ™ subtitr sinxronizasiyasÄ±';
 	@override String get playerScopeOff => 'Saxlama';
-	@override String get playerScopeGlobal => 'Hər yerdə';
-	@override String get playerScopeLibrary => 'Kitabxana üzrə';
-	@override String get playerScopeTitle => 'Serial və ya film üzrə';
-	@override String get exportDialogTitle => 'Plezy tənzimləmələrini ixrac et';
+	@override String get playerScopeGlobal => 'HÉ™r yerdÉ™';
+	@override String get playerScopeLibrary => 'Kitabxana Ã¼zrÉ™';
+	@override String get playerScopeTitle => 'Serial vÉ™ ya film Ã¼zrÉ™';
+	@override String get exportDialogTitle => 'Frenzy tÉ™nzimlÉ™mÉ™lÉ™rini ixrac et';
 }
 
 // Path: themeEditor
@@ -619,32 +619,32 @@ class _Translations$themeEditor$az extends Translations$themeEditor$en {
 
 	// Translations
 	@override String get builtIn => 'Daxili';
-	@override String get presets => 'Hazır mövzular';
-	@override String get custom => 'Xüsusi';
-	@override String get customEmpty => 'Hələ yaradılmayıb';
-	@override String get editCustom => 'Xüsusi mövzuya düzəliş et';
-	@override String get editCustomDescription => 'Bütün rəngləri özünüz seçin';
-	@override String get locked => 'Mövzu və ikon paketi ilə açın';
-	@override String get savedLocked => 'Yadda saxlanılıb — Mövzu və ikon paketi ilə açılır';
-	@override String get title => 'Xüsusi mövzu';
-	@override String get startFrom => 'Başlanğıc mövzu';
-	@override String get startFromDescription => 'Bütün rəngləri başqa mövzudan kopyala';
-	@override String get colors => 'Rənglər';
-	@override String get preview => 'Önizləmə';
+	@override String get presets => 'HazÄ±r mÃ¶vzular';
+	@override String get custom => 'XÃ¼susi';
+	@override String get customEmpty => 'HÉ™lÉ™ yaradÄ±lmayÄ±b';
+	@override String get editCustom => 'XÃ¼susi mÃ¶vzuya dÃ¼zÉ™liÅŸ et';
+	@override String get editCustomDescription => 'BÃ¼tÃ¼n rÉ™nglÉ™ri Ã¶zÃ¼nÃ¼z seÃ§in';
+	@override String get locked => 'MÃ¶vzu vÉ™ ikon paketi ilÉ™ aÃ§Ä±n';
+	@override String get savedLocked => 'Yadda saxlanÄ±lÄ±b â€” MÃ¶vzu vÉ™ ikon paketi ilÉ™ aÃ§Ä±lÄ±r';
+	@override String get title => 'XÃ¼susi mÃ¶vzu';
+	@override String get startFrom => 'BaÅŸlanÄŸÄ±c mÃ¶vzu';
+	@override String get startFromDescription => 'BÃ¼tÃ¼n rÉ™nglÉ™ri baÅŸqa mÃ¶vzudan kopyala';
+	@override String get colors => 'RÉ™nglÉ™r';
+	@override String get preview => 'Ã–nizlÉ™mÉ™';
 	@override late final _Translations$themeEditor$slots$az slots = _Translations$themeEditor$slots$az._(_root);
-	@override String get opacity => 'Şəffaflıq';
-	@override String get hexHint => '#RRGGBB və ya #AARRGGBB';
-	@override String get fromOtherThemes => 'Digər mövzulardan';
+	@override String get opacity => 'ÅžÉ™ffaflÄ±q';
+	@override String get hexHint => '#RRGGBB vÉ™ ya #AARRGGBB';
+	@override String get fromOtherThemes => 'DigÉ™r mÃ¶vzulardan';
 	@override String swatchLabel({required Object theme, required Object color}) => '${theme}: ${color}';
 	@override late final _Translations$themeEditor$contrast$az contrast = _Translations$themeEditor$contrast$az._(_root);
-	@override String lowContrast({required Object pair, required Object ratio, required Object minimum}) => '${pair}: ${ratio}:1, tövsiyə olunan ${minimum}:1-dən aşağı';
-	@override String get discardTitle => 'Dəyişikliklərdən imtina edilsin?';
-	@override String get discardMessage => 'Yadda saxlanmamış rəng dəyişiklikləriniz itəcək.';
-	@override String get discard => 'İmtina et';
+	@override String lowContrast({required Object pair, required Object ratio, required Object minimum}) => '${pair}: ${ratio}:1, tÃ¶vsiyÉ™ olunan ${minimum}:1-dÉ™n aÅŸaÄŸÄ±';
+	@override String get discardTitle => 'DÉ™yiÅŸikliklÉ™rdÉ™n imtina edilsin?';
+	@override String get discardMessage => 'Yadda saxlanmamÄ±ÅŸ rÉ™ng dÉ™yiÅŸikliklÉ™riniz itÉ™cÉ™k.';
+	@override String get discard => 'Ä°mtina et';
 	@override String previewCardTitle({required Object number}) => 'Seriya ${number}';
-	@override String previewCardSubtitle({required Object minutes}) => '${minutes} dəq qaldı';
+	@override String previewCardSubtitle({required Object minutes}) => '${minutes} dÉ™q qaldÄ±';
 	@override String get previewSwitch => 'Avtomatik oynatma';
-	@override String get previewMutedText => 'Köməkçi mətn belə görünür';
+	@override String get previewMutedText => 'KÃ¶mÉ™kÃ§i mÉ™tn belÉ™ gÃ¶rÃ¼nÃ¼r';
 }
 
 // Path: search
@@ -655,10 +655,10 @@ class _Translations$search$az extends Translations$search$en {
 
 	// Translations
 	@override String get hint => 'Kino, serial, musiqi axtar...';
-	@override String get tryDifferentTerm => 'Fərqli axtarış sözü cəhd edin';
-	@override String get searchYourMedia => 'Mediyanızda axtarın';
-	@override String get enterTitleActorOrKeyword => 'Ad, aktyor və ya açar söz daxil edin';
-	@override String get people => 'Şəxslər';
+	@override String get tryDifferentTerm => 'FÉ™rqli axtarÄ±ÅŸ sÃ¶zÃ¼ cÉ™hd edin';
+	@override String get searchYourMedia => 'MediyanÄ±zda axtarÄ±n';
+	@override String get enterTitleActorOrKeyword => 'Ad, aktyor vÉ™ ya aÃ§ar sÃ¶z daxil edin';
+	@override String get people => 'ÅžÉ™xslÉ™r';
 }
 
 // Path: hotkeys
@@ -668,12 +668,12 @@ class _Translations$hotkeys$az extends Translations$hotkeys$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String setShortcutFor({required Object actionName}) => '${actionName} üçün qısayol təyin et';
-	@override String get clearShortcut => 'Qısayolu təmizlə';
-	@override String get noShortcutSet => 'Qısayol təyin edilməyib';
-	@override String get currentShortcut => 'Cari qısayol:';
-	@override String get pressToRecord => 'Qısayol yazmaq üçün seçin';
-	@override String get recordingShortcut => 'İndi qısayol düymələrinə basın';
+	@override String setShortcutFor({required Object actionName}) => '${actionName} Ã¼Ã§Ã¼n qÄ±sayol tÉ™yin et';
+	@override String get clearShortcut => 'QÄ±sayolu tÉ™mizlÉ™';
+	@override String get noShortcutSet => 'QÄ±sayol tÉ™yin edilmÉ™yib';
+	@override String get currentShortcut => 'Cari qÄ±sayol:';
+	@override String get pressToRecord => 'QÄ±sayol yazmaq Ã¼Ã§Ã¼n seÃ§in';
+	@override String get recordingShortcut => 'Ä°ndi qÄ±sayol dÃ¼ymÉ™lÉ™rinÉ™ basÄ±n';
 	@override late final _Translations$hotkeys$actions$az actions = _Translations$hotkeys$actions$az._(_root);
 }
 
@@ -684,117 +684,117 @@ class _Translations$fileInfo$az extends Translations$fileInfo$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Fayl məlumatı';
-	@override String get overview => 'Ümumi baxış';
+	@override String get title => 'Fayl mÉ™lumatÄ±';
+	@override String get overview => 'Ãœmumi baxÄ±ÅŸ';
 	@override String get video => 'Video';
-	@override String get audio => 'Səs';
-	@override String get subtitles => 'Altyazılar';
-	@override String get images => 'Daxili şəkillər';
-	@override String get dataStreams => 'Məlumat axınları';
-	@override String get lyrics => 'Mahnı sözləri';
+	@override String get audio => 'SÉ™s';
+	@override String get subtitles => 'AltyazÄ±lar';
+	@override String get images => 'Daxili ÅŸÉ™killÉ™r';
+	@override String get dataStreams => 'MÉ™lumat axÄ±nlarÄ±';
+	@override String get lyrics => 'MahnÄ± sÃ¶zlÉ™ri';
 	@override String get file => 'Fayl';
-	@override String get attachments => 'Əlavələr';
-	@override String get delivery => 'Çatdırılma';
-	@override String versionCounter({required Object count, required Object index}) => '${count}-dən ${index} versiya';
-	@override String fileCounter({required Object count, required Object index}) => '${count}-dən ${index} fayl';
-	@override String get noStreams => 'Server bu fayl üçün heç bir axın bildirmədi.';
+	@override String get attachments => 'ÆlavÉ™lÉ™r';
+	@override String get delivery => 'Ã‡atdÄ±rÄ±lma';
+	@override String versionCounter({required Object count, required Object index}) => '${count}-dÉ™n ${index} versiya';
+	@override String fileCounter({required Object count, required Object index}) => '${count}-dÉ™n ${index} fayl';
+	@override String get noStreams => 'Server bu fayl Ã¼Ã§Ã¼n heÃ§ bir axÄ±n bildirmÉ™di.';
 	@override String get copyPath => 'Yolu kopyala';
-	@override String get pathCopied => 'Fayl yolu kopyalandı';
+	@override String get pathCopied => 'Fayl yolu kopyalandÄ±';
 	@override String get codec => 'Kodek';
 	@override String get codecTag => 'Kodek teqi';
-	@override String get resolution => 'Ayırdetmə';
-	@override String get codedResolution => 'Kodlanmış rezolyusiya';
-	@override String get bitrate => 'Bit sürəti (Bitrate)';
+	@override String get resolution => 'AyÄ±rdetmÉ™';
+	@override String get codedResolution => 'KodlanmÄ±ÅŸ rezolyusiya';
+	@override String get bitrate => 'Bit sÃ¼rÉ™ti (Bitrate)';
 	@override String get frameRate => 'Kadr tezliyi';
-	@override String get rotation => 'Dönmə';
-	@override String get comment => 'Şərh';
-	@override String get audioDescription => 'Səs təsviri';
-	@override String get headerCompression => 'Başlıq sıxışdırması';
-	@override String get sidecarFile => 'Sidecar faylı';
-	@override String get transportTimestamp => 'Transport vaxt damğası';
+	@override String get rotation => 'DÃ¶nmÉ™';
+	@override String get comment => 'ÅžÉ™rh';
+	@override String get audioDescription => 'SÉ™s tÉ™sviri';
+	@override String get headerCompression => 'BaÅŸlÄ±q sÄ±xÄ±ÅŸdÄ±rmasÄ±';
+	@override String get sidecarFile => 'Sidecar faylÄ±';
+	@override String get transportTimestamp => 'Transport vaxt damÄŸasÄ±';
 	@override String get displayOffset => 'Ekran ofseti';
-	@override String get previewFailureCode => 'Önizləmə xəta kodu';
-	@override String get previewRetries => 'Önizləmə cəhdləri';
-	@override String get aspectRatio => 'Tərəf nisbəti';
-	@override String get pixelAspectRatio => 'Piksel aspekt nisbəti';
+	@override String get previewFailureCode => 'Ã–nizlÉ™mÉ™ xÉ™ta kodu';
+	@override String get previewRetries => 'Ã–nizlÉ™mÉ™ cÉ™hdlÉ™ri';
+	@override String get aspectRatio => 'TÉ™rÉ™f nisbÉ™ti';
+	@override String get pixelAspectRatio => 'Piksel aspekt nisbÉ™ti';
 	@override String get profile => 'Profil';
-	@override String get level => 'Səviyyə';
-	@override String get bitDepth => 'Bit dərinliyi';
-	@override String get pixelFormat => 'Piksel formatı';
-	@override String get colorSpace => 'Rəng sahəsi';
-	@override String get colorRange => 'Rəng diapazonu';
-	@override String get colorPrimaries => 'Əsas rənglər';
-	@override String get colorTransfer => 'Rəng ötürməsi';
-	@override String get chromaSubsampling => 'Rəng alt-diskretləşdirməsi';
-	@override String get chromaLocation => 'Chroma mövqeyi';
-	@override String get scanType => 'Tarama növü';
-	@override String get interlaced => 'Sətirlərarası';
+	@override String get level => 'SÉ™viyyÉ™';
+	@override String get bitDepth => 'Bit dÉ™rinliyi';
+	@override String get pixelFormat => 'Piksel formatÄ±';
+	@override String get colorSpace => 'RÉ™ng sahÉ™si';
+	@override String get colorRange => 'RÉ™ng diapazonu';
+	@override String get colorPrimaries => 'Æsas rÉ™nglÉ™r';
+	@override String get colorTransfer => 'RÉ™ng Ã¶tÃ¼rmÉ™si';
+	@override String get chromaSubsampling => 'RÉ™ng alt-diskretlÉ™ÅŸdirmÉ™si';
+	@override String get chromaLocation => 'Chroma mÃ¶vqeyi';
+	@override String get scanType => 'Tarama nÃ¶vÃ¼';
+	@override String get interlaced => 'SÉ™tirlÉ™rarasÄ±';
 	@override String get anamorphic => 'Anamorfik';
-	@override String get referenceFrames => 'İstinad kadrları';
+	@override String get referenceFrames => 'Ä°stinad kadrlarÄ±';
 	@override String get dynamicRange => 'Dinamik diapazon';
 	@override String get dolbyVision => 'Dolby Vision';
-	@override String get dolbyVisionLevel => 'Dolby Vision səviyyəsi';
-	@override String get dolbyVisionVersion => 'Dolby Vision versiyası';
-	@override String get dolbyVisionLayers => 'Dolby Vision təbəqələri';
-	@override String get baseLayerCompatibility => 'Baza təbəqə uyğunluğu';
-	@override String get avcBitstream => 'AVC bit axını';
-	@override String get nalLengthSize => 'NAL uzunluq ölçüsü';
-	@override String get scalingMatrix => 'Xüsusi miqyaslama matrisi';
-	@override String get streamIdentifier => 'Axın identifikatoru';
-	@override String get streamIndex => 'Axın indeksi';
-	@override String get streamId => 'Axın ID-si';
+	@override String get dolbyVisionLevel => 'Dolby Vision sÉ™viyyÉ™si';
+	@override String get dolbyVisionVersion => 'Dolby Vision versiyasÄ±';
+	@override String get dolbyVisionLayers => 'Dolby Vision tÉ™bÉ™qÉ™lÉ™ri';
+	@override String get baseLayerCompatibility => 'Baza tÉ™bÉ™qÉ™ uyÄŸunluÄŸu';
+	@override String get avcBitstream => 'AVC bit axÄ±nÄ±';
+	@override String get nalLengthSize => 'NAL uzunluq Ã¶lÃ§Ã¼sÃ¼';
+	@override String get scalingMatrix => 'XÃ¼susi miqyaslama matrisi';
+	@override String get streamIdentifier => 'AxÄ±n identifikatoru';
+	@override String get streamIndex => 'AxÄ±n indeksi';
+	@override String get streamId => 'AxÄ±n ID-si';
 	@override String get language => 'Dil';
 	@override String get languageCode => 'Dil kodu';
-	@override String get streamTitle => 'Trek başlığı';
+	@override String get streamTitle => 'Trek baÅŸlÄ±ÄŸÄ±';
 	@override String get channels => 'Kanallar';
-	@override String get sampleRate => 'Diskretləşdirmə tezliyi';
-	@override String get spatialAudio => 'Məkan səsi';
-	@override String get textBased => 'Mətn əsaslı';
-	@override String get subtitleFormat => 'Sidecar formatı';
+	@override String get sampleRate => 'DiskretlÉ™ÅŸdirmÉ™ tezliyi';
+	@override String get spatialAudio => 'MÉ™kan sÉ™si';
+	@override String get textBased => 'MÉ™tn É™saslÄ±';
+	@override String get subtitleFormat => 'Sidecar formatÄ±';
 	@override String get provider => 'Provayder';
-	@override String get matchScore => 'Uyğunluq balı';
-	@override String get externalDelivery => 'Ayrıca ötürülə bilər';
+	@override String get matchScore => 'UyÄŸunluq balÄ±';
+	@override String get externalDelivery => 'AyrÄ±ca Ã¶tÃ¼rÃ¼lÉ™ bilÉ™r';
 	@override String get sidecarPath => 'Sidecar yolu';
-	@override String get sourceStream => 'Kopyalanan mənbə';
-	@override String get temporary => 'Müvəqqəti';
-	@override String get timeBase => 'Vaxt bazası';
-	@override String get overallBitrate => 'Ümumi bit sürəti';
+	@override String get sourceStream => 'Kopyalanan mÉ™nbÉ™';
+	@override String get temporary => 'MÃ¼vÉ™qqÉ™ti';
+	@override String get timeBase => 'Vaxt bazasÄ±';
+	@override String get overallBitrate => 'Ãœmumi bit sÃ¼rÉ™ti';
 	@override String get path => 'Yol';
-	@override String get fileName => 'Fayl adı';
-	@override String get size => 'Həcm';
-	@override String get totalSize => 'Ümumi ölçü';
+	@override String get fileName => 'Fayl adÄ±';
+	@override String get size => 'HÉ™cm';
+	@override String get totalSize => 'Ãœmumi Ã¶lÃ§Ã¼';
 	@override String get container => 'Konteyner';
-	@override String get duration => 'Müddət';
-	@override String get previewThumbnails => 'Önizləmə miniatürləri';
-	@override String get previewIndex => 'Önizləmə indeksi';
-	@override String get packetLength => 'Paket uzunluğu';
-	@override String get filePresent => 'Fayl mövcuddur';
-	@override String get fileReadable => 'Server tərəfindən oxuna bilir';
-	@override String get streamPath => 'Axın yolu';
-	@override String get optimizedForStreaming => 'Yayım üçün optimallaşdırılıb';
-	@override String get has64bitOffsets => '64-bit ofsetlər';
+	@override String get duration => 'MÃ¼ddÉ™t';
+	@override String get previewThumbnails => 'Ã–nizlÉ™mÉ™ miniatÃ¼rlÉ™ri';
+	@override String get previewIndex => 'Ã–nizlÉ™mÉ™ indeksi';
+	@override String get packetLength => 'Paket uzunluÄŸu';
+	@override String get filePresent => 'Fayl mÃ¶vcuddur';
+	@override String get fileReadable => 'Server tÉ™rÉ™findÉ™n oxuna bilir';
+	@override String get streamPath => 'AxÄ±n yolu';
+	@override String get optimizedForStreaming => 'YayÄ±m Ã¼Ã§Ã¼n optimallaÅŸdÄ±rÄ±lÄ±b';
+	@override String get has64bitOffsets => '64-bit ofsetlÉ™r';
 	@override String get protocol => 'Protokol';
-	@override String get mediaType => 'Media növü';
-	@override String get sourceKind => 'Mənbə növü';
-	@override String get optimizedVersion => 'Optimallaşdırılmış versiya';
-	@override String get optimizationTarget => 'Optimallaşdırma hədəfi';
+	@override String get mediaType => 'Media nÃ¶vÃ¼';
+	@override String get sourceKind => 'MÉ™nbÉ™ nÃ¶vÃ¼';
+	@override String get optimizedVersion => 'OptimallaÅŸdÄ±rÄ±lmÄ±ÅŸ versiya';
+	@override String get optimizationTarget => 'OptimallaÅŸdÄ±rma hÉ™dÉ™fi';
 	@override String get deletedAt => 'Silinib';
-	@override String get remoteSource => 'Uzaq mənbə';
-	@override String get infiniteStream => 'Sonsuz axın';
-	@override String get directPlay => 'Birbaşa oynatma';
-	@override String get directStream => 'Birbaşa axın';
-	@override String get transcoding => 'Yenidən kodlaşdırma';
+	@override String get remoteSource => 'Uzaq mÉ™nbÉ™';
+	@override String get infiniteStream => 'Sonsuz axÄ±n';
+	@override String get directPlay => 'BirbaÅŸa oynatma';
+	@override String get directStream => 'BirbaÅŸa axÄ±n';
+	@override String get transcoding => 'YenidÉ™n kodlaÅŸdÄ±rma';
 	@override String get etag => 'ETag';
 	@override String get versionId => 'Versiya ID-si';
 	@override String get fileId => 'Fayl ID-si';
-	@override String get defaultAudioTrack => 'Defolt səs treki';
-	@override String get defaultSubtitleTrack => 'Defolt altyazı treki';
-	@override String get subtitlesOff => 'Söndürülüb';
+	@override String get defaultAudioTrack => 'Defolt sÉ™s treki';
+	@override String get defaultSubtitleTrack => 'Defolt altyazÄ± treki';
+	@override String get subtitlesOff => 'SÃ¶ndÃ¼rÃ¼lÃ¼b';
 	@override String get flagDefault => 'Defolt';
-	@override String get flagForced => 'Məcburi';
-	@override String get flagSelected => 'Seçilib';
+	@override String get flagForced => 'MÉ™cburi';
+	@override String get flagSelected => 'SeÃ§ilib';
 	@override String get flagExternal => 'Xarici';
-	@override String get flagHearingImpaired => 'Eşitmə qüsurlu üçün';
+	@override String get flagHearingImpaired => 'EÅŸitmÉ™ qÃ¼surlu Ã¼Ã§Ã¼n';
 	@override String get flagDub => 'Dublyaj';
 	@override String get flagOriginal => 'Orijinal';
 	@override String get channelsMono => 'Mono';
@@ -808,48 +808,48 @@ class _Translations$mediaMenu$az extends Translations$mediaMenu$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get markAsWatched => 'Baxıldı olaraq işarələ';
-	@override String get markAsUnwatched => 'Baxılmadı olaraq işarələ';
-	@override String get removeFromContinueWatching => 'İzləməyə davam et-dən sil';
-	@override String get viewDetails => 'Ətraflı bax';
-	@override String get goToSeries => 'Seriala keç';
-	@override String get shufflePlay => 'Qarışıq oynat';
-	@override String get shuffleNotAvailableOffline => 'Qarışıq oynatma oflayn rejimdə əlçatan deyil';
-	@override String get fileInfo => 'Fayl məlumatı';
-	@override String get deleteEpisodeFromServer => 'Seriyanı serverdən sil';
-	@override String get deleteSeasonFromServer => 'Mövsümü serverdən sil';
-	@override String get deleteShowFromServer => 'Serialı serverdən sil';
-	@override String get deleteMovieFromServer => 'Kinonu serverdən sil';
+	@override String get markAsWatched => 'BaxÄ±ldÄ± olaraq iÅŸarÉ™lÉ™';
+	@override String get markAsUnwatched => 'BaxÄ±lmadÄ± olaraq iÅŸarÉ™lÉ™';
+	@override String get removeFromContinueWatching => 'Ä°zlÉ™mÉ™yÉ™ davam et-dÉ™n sil';
+	@override String get viewDetails => 'ÆtraflÄ± bax';
+	@override String get goToSeries => 'Seriala keÃ§';
+	@override String get shufflePlay => 'QarÄ±ÅŸÄ±q oynat';
+	@override String get shuffleNotAvailableOffline => 'QarÄ±ÅŸÄ±q oynatma oflayn rejimdÉ™ É™lÃ§atan deyil';
+	@override String get fileInfo => 'Fayl mÉ™lumatÄ±';
+	@override String get deleteEpisodeFromServer => 'SeriyanÄ± serverdÉ™n sil';
+	@override String get deleteSeasonFromServer => 'MÃ¶vsÃ¼mÃ¼ serverdÉ™n sil';
+	@override String get deleteShowFromServer => 'SerialÄ± serverdÉ™n sil';
+	@override String get deleteMovieFromServer => 'Kinonu serverdÉ™n sil';
 	@override String get deleteEpisodeTitle => 'Bu seriya silinsin?';
-	@override String get deleteSeasonTitle => 'Bu mövsüm silinsin?';
+	@override String get deleteSeasonTitle => 'Bu mÃ¶vsÃ¼m silinsin?';
 	@override String get deleteShowTitle => 'Bu serial silinsin?';
 	@override String get deleteMovieTitle => 'Bu kino silinsin?';
-	@override String get deleteEpisodeConfirm => 'Seriyanı sil';
-	@override String get deleteSeasonConfirm => 'Mövsümü sil';
-	@override String get deleteShowConfirm => 'Serialı sil';
+	@override String get deleteEpisodeConfirm => 'SeriyanÄ± sil';
+	@override String get deleteSeasonConfirm => 'MÃ¶vsÃ¼mÃ¼ sil';
+	@override String get deleteShowConfirm => 'SerialÄ± sil';
 	@override String get deleteMovieConfirm => 'Kinonu sil';
-	@override String get deleteAnyway => 'Yenə də sil';
-	@override String confirmDeleteTarget({required Object title}) => '${title} serverinizdən birdəfəlik silinsin?';
-	@override String get deleteMultipleWarning => 'Bu bütün seriyaları və faylları əhatə edir.';
+	@override String get deleteAnyway => 'YenÉ™ dÉ™ sil';
+	@override String confirmDeleteTarget({required Object title}) => '${title} serverinizdÉ™n birdÉ™fÉ™lik silinsin?';
+	@override String get deleteMultipleWarning => 'Bu bÃ¼tÃ¼n seriyalarÄ± vÉ™ fayllarÄ± É™hatÉ™ edir.';
 	@override String deleteEpisodeCountWarning({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n,
-		one: 'Bu, içindəki ${n} seriyanı və onun faylını siləcək.',
-		other: 'Bu, içindəki ${n} seriyanı və onların fayllarını siləcək.',
+		one: 'Bu, iÃ§indÉ™ki ${n} seriyanÄ± vÉ™ onun faylÄ±nÄ± silÉ™cÉ™k.',
+		other: 'Bu, iÃ§indÉ™ki ${n} seriyanÄ± vÉ™ onlarÄ±n fayllarÄ±nÄ± silÉ™cÉ™k.',
 	);
 	@override String deleteMultiPartWarning({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n,
-		one: 'Bu element ${n} fayl kimi saxlanılır və o silinəcək.',
-		other: 'Bu element ${n} faylda saxlanılır və hamısı silinəcək.',
+		one: 'Bu element ${n} fayl kimi saxlanÄ±lÄ±r vÉ™ o silinÉ™cÉ™k.',
+		other: 'Bu element ${n} faylda saxlanÄ±lÄ±r vÉ™ hamÄ±sÄ± silinÉ™cÉ™k.',
 	);
 	@override String deleteSharedFileHeading({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n,
-		one: 'Eyni faylda saxlanılan ${n} başqa seriya da silinəcək:',
-		other: 'Eyni faylda saxlanılan ${n} başqa seriya da silinəcək:',
+		one: 'Eyni faylda saxlanÄ±lan ${n} baÅŸqa seriya da silinÉ™cÉ™k:',
+		other: 'Eyni faylda saxlanÄ±lan ${n} baÅŸqa seriya da silinÉ™cÉ™k:',
 	);
-	@override String get deleteScopeUnverifiedProbeFailed => 'Plezy bunun hansı faylları siləcəyini yoxlaya bilmədi, ona görə də yuxarıda adı çəkilən elementdən daha çoxunu silə bilər. Ləğv edib təzədən cəhd edin və ya yenə də silin.';
-	@override String get deleteScopeUnverifiedNoFileInfo => 'Serveriniz bu element üçün fayl təfərrüatlarını təqdim etmədi, ona görə Plezy bunun hansı faylları siləcəyini yoxlaya bilmir. Yuxarıda adı çəkilən elementdən daha çoxunu silə bilər.';
-	@override String get mediaDeletedSuccessfully => 'Media elementi uğurla silindi';
-	@override String get mediaFailedToDelete => 'Media elementi silinə bilmədi';
-	@override String get rate => 'Qiymətləndir';
-	@override String get playFromBeginning => 'Əvvəldən oynat';
-	@override String get playVersion => 'Versiyanı oynat...';
+	@override String get deleteScopeUnverifiedProbeFailed => 'Frenzy bunun hansÄ± fayllarÄ± silÉ™cÉ™yini yoxlaya bilmÉ™di, ona gÃ¶rÉ™ dÉ™ yuxarÄ±da adÄ± Ã§É™kilÉ™n elementdÉ™n daha Ã§oxunu silÉ™ bilÉ™r. LÉ™ÄŸv edib tÉ™zÉ™dÉ™n cÉ™hd edin vÉ™ ya yenÉ™ dÉ™ silin.';
+	@override String get deleteScopeUnverifiedNoFileInfo => 'Serveriniz bu element Ã¼Ã§Ã¼n fayl tÉ™fÉ™rrÃ¼atlarÄ±nÄ± tÉ™qdim etmÉ™di, ona gÃ¶rÉ™ Frenzy bunun hansÄ± fayllarÄ± silÉ™cÉ™yini yoxlaya bilmir. YuxarÄ±da adÄ± Ã§É™kilÉ™n elementdÉ™n daha Ã§oxunu silÉ™ bilÉ™r.';
+	@override String get mediaDeletedSuccessfully => 'Media elementi uÄŸurla silindi';
+	@override String get mediaFailedToDelete => 'Media elementi silinÉ™ bilmÉ™di';
+	@override String get rate => 'QiymÉ™tlÉ™ndir';
+	@override String get playFromBeginning => 'ÆvvÉ™ldÉ™n oynat';
+	@override String get playVersion => 'VersiyanÄ± oynat...';
 }
 
 // Path: rateSheet
@@ -859,13 +859,13 @@ class _Translations$rateSheet$az extends Translations$rateSheet$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Qiymətləndir';
+	@override String get title => 'QiymÉ™tlÉ™ndir';
 	@override String get server => 'Server';
 	@override String get favorite => 'Sevimli';
-	@override String get favorited => 'Sevimlilərə əlavə edildi';
-	@override String get saved => 'Yadda saxlanıldı';
-	@override String get notAvailable => 'Uyğunluq tapılmadı';
-	@override String get noConnectedServices => 'Orada qiymətləndirmək üçün Tənzimləmələrdən xidmət qoşun.';
+	@override String get favorited => 'SevimlilÉ™rÉ™ É™lavÉ™ edildi';
+	@override String get saved => 'Yadda saxlanÄ±ldÄ±';
+	@override String get notAvailable => 'UyÄŸunluq tapÄ±lmadÄ±';
+	@override String get noConnectedServices => 'Orada qiymÉ™tlÉ™ndirmÉ™k Ã¼Ã§Ã¼n TÉ™nzimlÉ™mÉ™lÉ™rdÉ™n xidmÉ™t qoÅŸun.';
 }
 
 // Path: accessibility
@@ -876,29 +876,29 @@ class _Translations$accessibility$az extends Translations$accessibility$en {
 
 	// Translations
 	@override String mediaCardMovie({required Object title}) => '${title}, kino';
-	@override String mediaCardShow({required Object title}) => '${title}, TV şou';
+	@override String mediaCardShow({required Object title}) => '${title}, TV ÅŸou';
 	@override String mediaCardEpisode({required Object title, required Object episodeInfo}) => '${title}, ${episodeInfo}';
 	@override String mediaCardSeason({required Object title, required Object seasonInfo}) => '${title}, ${seasonInfo}';
-	@override String get mediaCardWatched => 'baxılıb';
-	@override String mediaCardPartiallyWatched({required Object percent}) => '%${percent} baxılıb';
-	@override String get mediaCardUnwatched => 'baxılmayıb';
-	@override String get tapToPlay => 'Oynatmaq üçün toxunun';
+	@override String get mediaCardWatched => 'baxÄ±lÄ±b';
+	@override String mediaCardPartiallyWatched({required Object percent}) => '%${percent} baxÄ±lÄ±b';
+	@override String get mediaCardUnwatched => 'baxÄ±lmayÄ±b';
+	@override String get tapToPlay => 'Oynatmaq Ã¼Ã§Ã¼n toxunun';
 	@override String get decrease => 'Azalt';
-	@override String get increase => 'Artır';
-	@override String decreaseValue({required Object label}) => '${label} dəyərini azalt';
-	@override String increaseValue({required Object label}) => '${label} dəyərini artır';
-	@override String get hue => 'Rəng çaları';
-	@override String get saturation => 'Doyğunluq';
-	@override String get brightness => 'Parlaqlıq';
-	@override String get hexColor => 'Hex rəngi';
-	@override String get expandText => 'Mətni genişləndir';
-	@override String get collapseText => 'Mətni yığ';
-	@override String get alphabetNavigation => 'Əlifba naviqasiyası';
-	@override String get alphabetScrollHint => 'Hərflərə görə keçmək üçün yuxarı və ya aşağı sürüşdürün';
-	@override String rowColumnPosition({required Object row, required Object rowCount, required Object column, required Object columnCount}) => 'Sətir ${row} / ${rowCount}, sütun ${column} / ${columnCount}';
-	@override String rowPosition({required Object row, required Object rowCount}) => 'Sətir ${row} / ${rowCount}';
-	@override String get autoScrollPlay => 'Avtomatik sürüşdürməni başlat';
-	@override String get autoScrollPause => 'Avtomatik sürüşdürməyə fasilə ver';
+	@override String get increase => 'ArtÄ±r';
+	@override String decreaseValue({required Object label}) => '${label} dÉ™yÉ™rini azalt';
+	@override String increaseValue({required Object label}) => '${label} dÉ™yÉ™rini artÄ±r';
+	@override String get hue => 'RÉ™ng Ã§alarÄ±';
+	@override String get saturation => 'DoyÄŸunluq';
+	@override String get brightness => 'ParlaqlÄ±q';
+	@override String get hexColor => 'Hex rÉ™ngi';
+	@override String get expandText => 'MÉ™tni geniÅŸlÉ™ndir';
+	@override String get collapseText => 'MÉ™tni yÄ±ÄŸ';
+	@override String get alphabetNavigation => 'Ælifba naviqasiyasÄ±';
+	@override String get alphabetScrollHint => 'HÉ™rflÉ™rÉ™ gÃ¶rÉ™ keÃ§mÉ™k Ã¼Ã§Ã¼n yuxarÄ± vÉ™ ya aÅŸaÄŸÄ± sÃ¼rÃ¼ÅŸdÃ¼rÃ¼n';
+	@override String rowColumnPosition({required Object row, required Object rowCount, required Object column, required Object columnCount}) => 'SÉ™tir ${row} / ${rowCount}, sÃ¼tun ${column} / ${columnCount}';
+	@override String rowPosition({required Object row, required Object rowCount}) => 'SÉ™tir ${row} / ${rowCount}';
+	@override String get autoScrollPlay => 'Avtomatik sÃ¼rÃ¼ÅŸdÃ¼rmÉ™ni baÅŸlat';
+	@override String get autoScrollPause => 'Avtomatik sÃ¼rÃ¼ÅŸdÃ¼rmÉ™yÉ™ fasilÉ™ ver';
 	@override String get hueShort => 'H';
 	@override String get saturationShort => 'S';
 	@override String get valueShort => 'V';
@@ -911,10 +911,10 @@ class _Translations$tooltips$az extends Translations$tooltips$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get shufflePlay => 'Qarışıq oynat';
+	@override String get shufflePlay => 'QarÄ±ÅŸÄ±q oynat';
 	@override String get playTrailer => 'Treyleri oynat';
-	@override String get markAsWatched => 'Baxıldı olaraq işarələ';
-	@override String get markAsUnwatched => 'Baxılmadı olaraq işarələ';
+	@override String get markAsWatched => 'BaxÄ±ldÄ± olaraq iÅŸarÉ™lÉ™';
+	@override String get markAsUnwatched => 'BaxÄ±lmadÄ± olaraq iÅŸarÉ™lÉ™';
 }
 
 // Path: audioTracks
@@ -924,7 +924,7 @@ class _Translations$audioTracks$az extends Translations$audioTracks$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String track({required Object n}) => 'Səs zolağı ${n}';
+	@override String track({required Object n}) => 'SÉ™s zolaÄŸÄ± ${n}';
 }
 
 // Path: videoControls
@@ -934,91 +934,91 @@ class _Translations$videoControls$az extends Translations$videoControls$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get audioLabel => 'Səs';
-	@override String get subtitlesLabel => 'Altyazı';
+	@override String get audioLabel => 'SÉ™s';
+	@override String get subtitlesLabel => 'AltyazÄ±';
 	@override String addTime({required Object amount, required Object unit}) => '+${amount}${unit}';
-	@override String get letterbox => 'Geniş ekran (Letterbox)';
+	@override String get letterbox => 'GeniÅŸ ekran (Letterbox)';
 	@override String get fillScreen => 'Ekrana doldur';
-	@override String get stretch => 'Gərmək';
-	@override String get lockRotation => 'Dönməni kilidlə';
-	@override String get unlockRotation => 'Dönmə kilidini aç';
+	@override String get stretch => 'GÉ™rmÉ™k';
+	@override String get lockRotation => 'DÃ¶nmÉ™ni kilidlÉ™';
+	@override String get unlockRotation => 'DÃ¶nmÉ™ kilidini aÃ§';
 	@override String get timerActive => 'Taymer aktivdir';
-	@override String playbackWillPauseIn({required Object duration}) => 'Oynatma ${duration} sonra fasilə olunacaq';
+	@override String playbackWillPauseIn({required Object duration}) => 'Oynatma ${duration} sonra fasilÉ™ olunacaq';
 	@override String get sleepTimerEndOfVideo => 'Cari videonun sonu';
-	@override String get sleepTimerStopAtHeader => 'Dayanma vaxtı';
+	@override String get sleepTimerStopAtHeader => 'Dayanma vaxtÄ±';
 	@override String get sleepTimerDurationHeader => 'Taymer';
-	@override String get playbackWillPauseAtEnd => 'Oynatma bu videonun sonunda fasilə olunacaq';
-	@override String get stillWatching => 'Hələ də baxırsınız?';
-	@override String pausingIn({required Object seconds}) => '${seconds}san sonra fasilə edilir';
+	@override String get playbackWillPauseAtEnd => 'Oynatma bu videonun sonunda fasilÉ™ olunacaq';
+	@override String get stillWatching => 'HÉ™lÉ™ dÉ™ baxÄ±rsÄ±nÄ±z?';
+	@override String pausingIn({required Object seconds}) => '${seconds}san sonra fasilÉ™ edilir';
 	@override String get continueWatching => 'Davam et';
-	@override String get autoPlayNext => 'Növbətini avtomatik oynat';
-	@override String get playNext => 'Növbətini oynat';
+	@override String get autoPlayNext => 'NÃ¶vbÉ™tini avtomatik oynat';
+	@override String get playNext => 'NÃ¶vbÉ™tini oynat';
 	@override String get playButton => 'Oynat';
-	@override String get pauseButton => 'Fasilə';
-	@override String get playbackPaused => 'Fasilədə';
-	@override String get playbackResumed => 'Oynadılır';
-	@override String get loadingVideo => 'Video yüklənir';
-	@override String get showPlaybackControls => 'Oynatma idarəetmələrini göstər';
-	@override String get hidePlaybackControls => 'Oynatma idarəetmələrini gizlət';
-	@override String seekBackwardButton({required Object seconds}) => '${seconds} saniyə geri sar';
-	@override String seekForwardButton({required Object seconds}) => '${seconds} saniyə irəli sar';
-	@override String get previousButton => 'Əvvəlki seriya';
-	@override String get nextButton => 'Növbəti seriya';
-	@override String get previousChapterButton => 'Əvvəlki hissə';
-	@override String get nextChapterButton => 'Növbəti hissə';
-	@override String get muteButton => 'Səsi söndür';
-	@override String get unmuteButton => 'Səsi aç';
-	@override String get settingsButton => 'Oynatma tənzimləmələri';
-	@override String get tracksButton => 'Səs və Altyazılar';
-	@override String get chaptersButton => 'Hissələr';
-	@override String get versionQualityButton => 'Versiya və Keyfiyyət';
+	@override String get pauseButton => 'FasilÉ™';
+	@override String get playbackPaused => 'FasilÉ™dÉ™';
+	@override String get playbackResumed => 'OynadÄ±lÄ±r';
+	@override String get loadingVideo => 'Video yÃ¼klÉ™nir';
+	@override String get showPlaybackControls => 'Oynatma idarÉ™etmÉ™lÉ™rini gÃ¶stÉ™r';
+	@override String get hidePlaybackControls => 'Oynatma idarÉ™etmÉ™lÉ™rini gizlÉ™t';
+	@override String seekBackwardButton({required Object seconds}) => '${seconds} saniyÉ™ geri sar';
+	@override String seekForwardButton({required Object seconds}) => '${seconds} saniyÉ™ irÉ™li sar';
+	@override String get previousButton => 'ÆvvÉ™lki seriya';
+	@override String get nextButton => 'NÃ¶vbÉ™ti seriya';
+	@override String get previousChapterButton => 'ÆvvÉ™lki hissÉ™';
+	@override String get nextChapterButton => 'NÃ¶vbÉ™ti hissÉ™';
+	@override String get muteButton => 'SÉ™si sÃ¶ndÃ¼r';
+	@override String get unmuteButton => 'SÉ™si aÃ§';
+	@override String get settingsButton => 'Oynatma tÉ™nzimlÉ™mÉ™lÉ™ri';
+	@override String get tracksButton => 'SÉ™s vÉ™ AltyazÄ±lar';
+	@override String get chaptersButton => 'HissÉ™lÉ™r';
+	@override String get versionQualityButton => 'Versiya vÉ™ KeyfiyyÉ™t';
 	@override String get versionColumnHeader => 'Versiya';
-	@override String get qualityColumnHeader => 'Keyfiyyət';
+	@override String get qualityColumnHeader => 'KeyfiyyÉ™t';
 	@override String get qualityOriginal => 'Orijinal';
 	@override String qualityPresetLabel({required Object resolution, required Object bitrate}) => '${resolution}p ${bitrate} Mbps';
-	@override String get transcodeUnavailableFallback => 'Kod dəyişmə əlçatan deyil — orijinal keyfiyyətdə oynadılır';
-	@override String get subtitleUnavailableFallback => 'Seçilmiş altyazı yüklənə bilmədi — altyazısız davam edilir';
-	@override String get pipButton => 'Pəncərə daxilində pəncərə rejimi';
-	@override String get aspectRatioButton => 'Tərəf nisbəti';
-	@override String get ambientLighting => 'Ətraf işıqlandırması';
-	@override String get fullscreenButton => 'Tam ekrana keç';
-	@override String get exitFullscreenButton => 'Tam ekrandan çıx';
-	@override String get alwaysOnTopButton => 'Həmişə üstə';
-	@override String get rotationLockButton => 'Dönmə kilidi';
-	@override String get lockScreen => 'Ekranı kilidlə';
+	@override String get transcodeUnavailableFallback => 'Kod dÉ™yiÅŸmÉ™ É™lÃ§atan deyil â€” orijinal keyfiyyÉ™tdÉ™ oynadÄ±lÄ±r';
+	@override String get subtitleUnavailableFallback => 'SeÃ§ilmiÅŸ altyazÄ± yÃ¼klÉ™nÉ™ bilmÉ™di â€” altyazÄ±sÄ±z davam edilir';
+	@override String get pipButton => 'PÉ™ncÉ™rÉ™ daxilindÉ™ pÉ™ncÉ™rÉ™ rejimi';
+	@override String get aspectRatioButton => 'TÉ™rÉ™f nisbÉ™ti';
+	@override String get ambientLighting => 'Ætraf iÅŸÄ±qlandÄ±rmasÄ±';
+	@override String get fullscreenButton => 'Tam ekrana keÃ§';
+	@override String get exitFullscreenButton => 'Tam ekrandan Ã§Ä±x';
+	@override String get alwaysOnTopButton => 'HÉ™miÅŸÉ™ Ã¼stÉ™';
+	@override String get rotationLockButton => 'DÃ¶nmÉ™ kilidi';
+	@override String get lockScreen => 'EkranÄ± kilidlÉ™';
 	@override String get screenLockButton => 'Ekran kilidi';
-	@override String get timelineSlider => 'Video zaman çubuğu';
-	@override String get volumeSlider => 'Səs səviyyəsi';
-	@override String endsAt({required Object time}) => 'Bitiş vaxtı: ${time}';
-	@override String get pipActive => 'Pəncərə daxilində pəncərə rejimində oynadılır';
-	@override String get pipFailed => 'PiP rejimi başladılarkən xəta';
-	@override String get screenshotSaved => 'Ekran şəkli yadda saxlanıldı';
-	@override String get screenshotFailed => 'Ekran şəkli çəkilə bilmədi';
+	@override String get timelineSlider => 'Video zaman Ã§ubuÄŸu';
+	@override String get volumeSlider => 'SÉ™s sÉ™viyyÉ™si';
+	@override String endsAt({required Object time}) => 'BitiÅŸ vaxtÄ±: ${time}';
+	@override String get pipActive => 'PÉ™ncÉ™rÉ™ daxilindÉ™ pÉ™ncÉ™rÉ™ rejimindÉ™ oynadÄ±lÄ±r';
+	@override String get pipFailed => 'PiP rejimi baÅŸladÄ±larkÉ™n xÉ™ta';
+	@override String get screenshotSaved => 'Ekran ÅŸÉ™kli yadda saxlanÄ±ldÄ±';
+	@override String get screenshotFailed => 'Ekran ÅŸÉ™kli Ã§É™kilÉ™ bilmÉ™di';
 	@override String zoomPercent({required Object percent}) => 'Miqyas %${percent}';
-	@override String volumePercent({required Object percent}) => 'Səs ${percent}%';
+	@override String volumePercent({required Object percent}) => 'SÉ™s ${percent}%';
 	@override late final _Translations$videoControls$pipErrors$az pipErrors = _Translations$videoControls$pipErrors$az._(_root);
-	@override String get chapters => 'Hissələr';
-	@override String get noChaptersAvailable => 'Hissələr əlçatan deyil';
-	@override String get queue => 'Növbə';
-	@override String get noQueueItems => 'Növbədə element yoxdur';
-	@override String get noAudioDevicesAvailable => 'Səs cihazları əlçatan deyil';
-	@override String get searchSubtitles => 'Altyazı axtar';
+	@override String get chapters => 'HissÉ™lÉ™r';
+	@override String get noChaptersAvailable => 'HissÉ™lÉ™r É™lÃ§atan deyil';
+	@override String get queue => 'NÃ¶vbÉ™';
+	@override String get noQueueItems => 'NÃ¶vbÉ™dÉ™ element yoxdur';
+	@override String get noAudioDevicesAvailable => 'SÉ™s cihazlarÄ± É™lÃ§atan deyil';
+	@override String get searchSubtitles => 'AltyazÄ± axtar';
 	@override String get language => 'Dil';
-	@override String get noSubtitlesFound => 'Altyazı tapılmadı';
-	@override String get subtitleDownloaded => 'Altyazı yükləndi';
-	@override String get subtitleDownloadedNotApplied => 'Altyazı yükləndi, lakin seçilə bilmədi';
-	@override String get subtitleDownloadFailed => 'Altyazı yüklənə bilmədi';
-	@override String get subtitleDownloadTimedOut => 'Altyazı vaxtında görünmədi. Yükləmə uğursuz olmuş ola bilər';
-	@override String get searchLanguages => 'Dillərdə axtar...';
-	@override String get skipIntro => 'Girişi keç';
-	@override String get skipCredits => 'Titrləri keç';
-	@override String get nextEpisode => 'Növbəti seriya';
+	@override String get noSubtitlesFound => 'AltyazÄ± tapÄ±lmadÄ±';
+	@override String get subtitleDownloaded => 'AltyazÄ± yÃ¼klÉ™ndi';
+	@override String get subtitleDownloadedNotApplied => 'AltyazÄ± yÃ¼klÉ™ndi, lakin seÃ§ilÉ™ bilmÉ™di';
+	@override String get subtitleDownloadFailed => 'AltyazÄ± yÃ¼klÉ™nÉ™ bilmÉ™di';
+	@override String get subtitleDownloadTimedOut => 'AltyazÄ± vaxtÄ±nda gÃ¶rÃ¼nmÉ™di. YÃ¼klÉ™mÉ™ uÄŸursuz olmuÅŸ ola bilÉ™r';
+	@override String get searchLanguages => 'DillÉ™rdÉ™ axtar...';
+	@override String get skipIntro => 'GiriÅŸi keÃ§';
+	@override String get skipCredits => 'TitrlÉ™ri keÃ§';
+	@override String get nextEpisode => 'NÃ¶vbÉ™ti seriya';
 	@override String subtitleTrack({required Object n}) => 'Zolaq ${n}';
-	@override String subtitleFile({required Object name}) => 'Altyazı ${name}';
-	@override String forcedTrack({required Object label}) => '${label} (Məcburi)';
-	@override String get osdSubtitlesOff => 'Altyazı: Söndürülüb';
-	@override String osdSubtitles({required Object track}) => 'Altyazı: ${track}';
-	@override String osdAudio({required Object track}) => 'Səs: ${track}';
+	@override String subtitleFile({required Object name}) => 'AltyazÄ± ${name}';
+	@override String forcedTrack({required Object label}) => '${label} (MÉ™cburi)';
+	@override String get osdSubtitlesOff => 'AltyazÄ±: SÃ¶ndÃ¼rÃ¼lÃ¼b';
+	@override String osdSubtitles({required Object track}) => 'AltyazÄ±: ${track}';
+	@override String osdAudio({required Object track}) => 'SÉ™s: ${track}';
 }
 
 // Path: messages
@@ -1028,76 +1028,76 @@ class _Translations$messages$az extends Translations$messages$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get markedAsWatched => 'Baxıldı olaraq işarələndi';
-	@override String get markedAsUnwatched => 'Baxılmadı olaraq işarələndi';
-	@override String get markedAsWatchedOffline => 'Baxıldı olaraq işarələndi (onlayn olduqda eyniləşdiriləcək)';
-	@override String get markedAsUnwatchedOffline => 'Baxılmadı olaraq işarələndi (onlayn olduqda eyniləşdiriləcək)';
+	@override String get markedAsWatched => 'BaxÄ±ldÄ± olaraq iÅŸarÉ™lÉ™ndi';
+	@override String get markedAsUnwatched => 'BaxÄ±lmadÄ± olaraq iÅŸarÉ™lÉ™ndi';
+	@override String get markedAsWatchedOffline => 'BaxÄ±ldÄ± olaraq iÅŸarÉ™lÉ™ndi (onlayn olduqda eynilÉ™ÅŸdirilÉ™cÉ™k)';
+	@override String get markedAsUnwatchedOffline => 'BaxÄ±lmadÄ± olaraq iÅŸarÉ™lÉ™ndi (onlayn olduqda eynilÉ™ÅŸdirilÉ™cÉ™k)';
 	@override String autoRemovedWatchedDownload({required Object title}) => 'Avtomatik silindi: ${title}';
 	@override String autoRemovedWatchedDownloads({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n,
-		one: 'Baxılmış ${n} yükləmə avtomatik silindi',
-		other: 'Baxılmış ${n} yükləmə avtomatik silindi',
+		one: 'BaxÄ±lmÄ±ÅŸ ${n} yÃ¼klÉ™mÉ™ avtomatik silindi',
+		other: 'BaxÄ±lmÄ±ÅŸ ${n} yÃ¼klÉ™mÉ™ avtomatik silindi',
 	);
-	@override String get removedFromContinueWatching => 'İzləməyə davam et-dən silindi';
-	@override String errorLoading({required Object error}) => 'Xəta: ${error}';
-	@override String get searchPartialResults => 'Bəzi media serverlərində axtarış aparıla bilmədi. Mövcud nəticələr göstərilir.';
-	@override String get streamInterrupted => 'Yayım kəsildi. Yenidən cəhd etmək üçün oynat düyməsinə basın və ya irəli-geri çəkin.';
-	@override String get liveStreamInterrupted => 'Canlı yayım kəsildi. Təzədən cəhd etmək üçün oynat düyməsinə basın.';
-	@override String get fileInfoNotAvailable => 'Fayl məlumatı əlçatan deyil';
-	@override String get playbackAuthenticationRequired => 'Bu elementi oynatmaq üçün media serverinə yenidən daxil olun.';
-	@override String get playbackServerUnavailable => 'Media serveri əlçatan deyil. Sonra təzədən cəhd edin.';
-	@override String get playbackDataInvalid => 'Server yanlış oynatma məlumatı qaytardı.';
-	@override String get playbackCancelled => 'Oynatma ləğv edildi.';
-	@override String get playbackFailed => 'Oynatma başladılarkən xəta.';
-	@override String playbackFailedDetail({required Object error}) => 'Oynatma başladıla bilmədi: ${error}';
-	@override String get audioOutputFailed => 'Səs çıxışı cavab verməyi dayandırdı. TV və ya resiverin səs bağlantısını yoxlayın; başqa tətbiqlərdə də səs yoxdursa, cihazı yenidən başladın.';
-	@override String get mediaUnavailable => 'Bu məzmun artıq əlçatan deyil.';
-	@override String errorLoadingFileInfo({required Object error}) => 'Fayl məlumatı yüklənərkən xəta: ${error}';
-	@override String get errorLoadingSeries => 'Serial yüklənərkən xəta';
-	@override String get musicNotSupported => 'Musiqi oynatması hələ dəstəklənmir';
-	@override String get noDescriptionAvailable => 'Təsvir əlçatan deyil';
+	@override String get removedFromContinueWatching => 'Ä°zlÉ™mÉ™yÉ™ davam et-dÉ™n silindi';
+	@override String errorLoading({required Object error}) => 'XÉ™ta: ${error}';
+	@override String get searchPartialResults => 'BÉ™zi media serverlÉ™rindÉ™ axtarÄ±ÅŸ aparÄ±la bilmÉ™di. MÃ¶vcud nÉ™ticÉ™lÉ™r gÃ¶stÉ™rilir.';
+	@override String get streamInterrupted => 'YayÄ±m kÉ™sildi. YenidÉ™n cÉ™hd etmÉ™k Ã¼Ã§Ã¼n oynat dÃ¼ymÉ™sinÉ™ basÄ±n vÉ™ ya irÉ™li-geri Ã§É™kin.';
+	@override String get liveStreamInterrupted => 'CanlÄ± yayÄ±m kÉ™sildi. TÉ™zÉ™dÉ™n cÉ™hd etmÉ™k Ã¼Ã§Ã¼n oynat dÃ¼ymÉ™sinÉ™ basÄ±n.';
+	@override String get fileInfoNotAvailable => 'Fayl mÉ™lumatÄ± É™lÃ§atan deyil';
+	@override String get playbackAuthenticationRequired => 'Bu elementi oynatmaq Ã¼Ã§Ã¼n media serverinÉ™ yenidÉ™n daxil olun.';
+	@override String get playbackServerUnavailable => 'Media serveri É™lÃ§atan deyil. Sonra tÉ™zÉ™dÉ™n cÉ™hd edin.';
+	@override String get playbackDataInvalid => 'Server yanlÄ±ÅŸ oynatma mÉ™lumatÄ± qaytardÄ±.';
+	@override String get playbackCancelled => 'Oynatma lÉ™ÄŸv edildi.';
+	@override String get playbackFailed => 'Oynatma baÅŸladÄ±larkÉ™n xÉ™ta.';
+	@override String playbackFailedDetail({required Object error}) => 'Oynatma baÅŸladÄ±la bilmÉ™di: ${error}';
+	@override String get audioOutputFailed => 'SÉ™s Ã§Ä±xÄ±ÅŸÄ± cavab vermÉ™yi dayandÄ±rdÄ±. TV vÉ™ ya resiverin sÉ™s baÄŸlantÄ±sÄ±nÄ± yoxlayÄ±n; baÅŸqa tÉ™tbiqlÉ™rdÉ™ dÉ™ sÉ™s yoxdursa, cihazÄ± yenidÉ™n baÅŸladÄ±n.';
+	@override String get mediaUnavailable => 'Bu mÉ™zmun artÄ±q É™lÃ§atan deyil.';
+	@override String errorLoadingFileInfo({required Object error}) => 'Fayl mÉ™lumatÄ± yÃ¼klÉ™nÉ™rkÉ™n xÉ™ta: ${error}';
+	@override String get errorLoadingSeries => 'Serial yÃ¼klÉ™nÉ™rkÉ™n xÉ™ta';
+	@override String get musicNotSupported => 'Musiqi oynatmasÄ± hÉ™lÉ™ dÉ™stÉ™klÉ™nmir';
+	@override String get noDescriptionAvailable => 'TÉ™svir É™lÃ§atan deyil';
 	@override String get noProfilesAvailable => 'Profil yoxdur';
-	@override String get contactAdminForProfiles => 'Profil əlavə etmək üçün server inzibatçınızla əlaqə saxlayın';
-	@override String get unableToDetermineLibrarySection => 'Bu element üçün kitabxana bölməsi müəyyən edilə bilmədi';
-	@override String get logsCleared => 'Jurnallar təmizləndi';
-	@override String get logsCopied => 'Jurnallar buferə kopyalandı';
+	@override String get contactAdminForProfiles => 'Profil É™lavÉ™ etmÉ™k Ã¼Ã§Ã¼n server inzibatÃ§Ä±nÄ±zla É™laqÉ™ saxlayÄ±n';
+	@override String get unableToDetermineLibrarySection => 'Bu element Ã¼Ã§Ã¼n kitabxana bÃ¶lmÉ™si mÃ¼É™yyÉ™n edilÉ™ bilmÉ™di';
+	@override String get logsCleared => 'Jurnallar tÉ™mizlÉ™ndi';
+	@override String get logsCopied => 'Jurnallar buferÉ™ kopyalandÄ±';
 	@override String get noLogsAvailable => 'Jurnal yoxdur';
 	@override String libraryScanning({required Object title}) => '"${title}" skan edilir...';
-	@override String libraryScanStarted({required Object title}) => '"${title}" üçün skan başladı';
-	@override String libraryScanFailed({required Object error}) => 'Kitabxana skan edilə bilmədi: ${error}';
-	@override String metadataRefreshing({required Object title}) => '"${title}" üçün meta-məlumatlar yenilənir...';
-	@override String metadataRefreshStarted({required Object title}) => '"${title}" üçün meta-məlumat yenilənməsi başladı';
-	@override String metadataRefreshFailed({required Object error}) => 'Meta-məlumatlar yenilənə bilmədi: ${error}';
-	@override String get logoutConfirm => 'Çıxış etmək istədiyinizdən əminsiniz?';
-	@override String get noSeasonsFound => 'Mövsüm tapılmadı';
-	@override String get seasonsLoadFailed => 'Mövsümlər yüklənə bilmədi';
-	@override String get noEpisodesFound => 'Birinci mövsümdə seriya tapılmadı';
-	@override String get noEpisodesFoundGeneral => 'Seriya tapılmadı';
-	@override String get episodesLoadFailed => 'Seriyalar yüklənə bilmədi';
-	@override String get noResultsFound => 'Nəticə tapılmadı';
-	@override String sleepTimerSet({required Object label}) => 'Yuxu taymeri ${label} üçün təyin edildi';
+	@override String libraryScanStarted({required Object title}) => '"${title}" Ã¼Ã§Ã¼n skan baÅŸladÄ±';
+	@override String libraryScanFailed({required Object error}) => 'Kitabxana skan edilÉ™ bilmÉ™di: ${error}';
+	@override String metadataRefreshing({required Object title}) => '"${title}" Ã¼Ã§Ã¼n meta-mÉ™lumatlar yenilÉ™nir...';
+	@override String metadataRefreshStarted({required Object title}) => '"${title}" Ã¼Ã§Ã¼n meta-mÉ™lumat yenilÉ™nmÉ™si baÅŸladÄ±';
+	@override String metadataRefreshFailed({required Object error}) => 'Meta-mÉ™lumatlar yenilÉ™nÉ™ bilmÉ™di: ${error}';
+	@override String get logoutConfirm => 'Ã‡Ä±xÄ±ÅŸ etmÉ™k istÉ™diyinizdÉ™n É™minsiniz?';
+	@override String get noSeasonsFound => 'MÃ¶vsÃ¼m tapÄ±lmadÄ±';
+	@override String get seasonsLoadFailed => 'MÃ¶vsÃ¼mlÉ™r yÃ¼klÉ™nÉ™ bilmÉ™di';
+	@override String get noEpisodesFound => 'Birinci mÃ¶vsÃ¼mdÉ™ seriya tapÄ±lmadÄ±';
+	@override String get noEpisodesFoundGeneral => 'Seriya tapÄ±lmadÄ±';
+	@override String get episodesLoadFailed => 'Seriyalar yÃ¼klÉ™nÉ™ bilmÉ™di';
+	@override String get noResultsFound => 'NÉ™ticÉ™ tapÄ±lmadÄ±';
+	@override String sleepTimerSet({required Object label}) => 'Yuxu taymeri ${label} Ã¼Ã§Ã¼n tÉ™yin edildi';
 	@override String get noItemsAvailable => 'Element yoxdur';
-	@override String get failedToCreatePlayQueueNoItems => 'Oynatma növbəsi yaradıla bilmədi — element yoxdur';
-	@override String failedPlayback({required Object action, required Object error}) => '${action} uğursuz oldu: ${error}';
-	@override String get switchingToCompatiblePlayer => 'Uyğun oynadıcıya keçilir...';
-	@override String get serverLimitTitle => 'Oynatma uğursuz oldu';
-	@override String get serverLimitBody => 'Server xətası (HTTP 500). Məhdudiyyət bu seansı rədd etdi.';
-	@override String get mediaUnreadableTitle => 'Fayl əlçatan deyil';
-	@override String get mediaUnreadableBody => 'Server bu elementi tapdı, lakin onun faylını oxuya bilmədi (HTTP 404). Fayl yəqin ki, köçürülüb, silinib və ya onun saxlanma yeri oflayndır. Server sahibindən faylı yoxlamasını və kitabxananı yenidən skan etməsini xahiş edin.';
-	@override String get serverBusyTitle => 'Yayım əlçatan deyil';
-	@override String get serverBusyBody => 'Server bu faylı yayımlamaqdan dəfələrlə imtina etdi (HTTP 503). Server yenidən başladılır və ya məşğul ola bilər, yaxud faylın yerləşdiyi yaddaş oflayn ola bilər. Bir az sonra təzədən cəhd edin — problem davam edərsə, server sahibindən serveri və faylın yerləşdiyi yaddaşı yoxlamasını istəyin.';
-	@override String get playbackNotAllowedTitle => 'Oynatmaya icazə verilmir';
-	@override String get playbackNotAllowedBody => 'Server bu elementi yayımlamaqdan imtina etdi (HTTP 403). Hesabınızın onu oynatmaq icazəsi olmaya bilər, yaxud server oynatmaya yalnız öz yerli şəbəkəsində icazə verə bilər.';
-	@override String get logsUploaded => 'Jurnallar yükləndi';
-	@override String get logsUploadFailed => 'Jurnallar yüklənə bilmədi';
+	@override String get failedToCreatePlayQueueNoItems => 'Oynatma nÃ¶vbÉ™si yaradÄ±la bilmÉ™di â€” element yoxdur';
+	@override String failedPlayback({required Object action, required Object error}) => '${action} uÄŸursuz oldu: ${error}';
+	@override String get switchingToCompatiblePlayer => 'UyÄŸun oynadÄ±cÄ±ya keÃ§ilir...';
+	@override String get serverLimitTitle => 'Oynatma uÄŸursuz oldu';
+	@override String get serverLimitBody => 'Server xÉ™tasÄ± (HTTP 500). MÉ™hdudiyyÉ™t bu seansÄ± rÉ™dd etdi.';
+	@override String get mediaUnreadableTitle => 'Fayl É™lÃ§atan deyil';
+	@override String get mediaUnreadableBody => 'Server bu elementi tapdÄ±, lakin onun faylÄ±nÄ± oxuya bilmÉ™di (HTTP 404). Fayl yÉ™qin ki, kÃ¶Ã§Ã¼rÃ¼lÃ¼b, silinib vÉ™ ya onun saxlanma yeri oflayndÄ±r. Server sahibindÉ™n faylÄ± yoxlamasÄ±nÄ± vÉ™ kitabxananÄ± yenidÉ™n skan etmÉ™sini xahiÅŸ edin.';
+	@override String get serverBusyTitle => 'YayÄ±m É™lÃ§atan deyil';
+	@override String get serverBusyBody => 'Server bu faylÄ± yayÄ±mlamaqdan dÉ™fÉ™lÉ™rlÉ™ imtina etdi (HTTP 503). Server yenidÉ™n baÅŸladÄ±lÄ±r vÉ™ ya mÉ™ÅŸÄŸul ola bilÉ™r, yaxud faylÄ±n yerlÉ™ÅŸdiyi yaddaÅŸ oflayn ola bilÉ™r. Bir az sonra tÉ™zÉ™dÉ™n cÉ™hd edin â€” problem davam edÉ™rsÉ™, server sahibindÉ™n serveri vÉ™ faylÄ±n yerlÉ™ÅŸdiyi yaddaÅŸÄ± yoxlamasÄ±nÄ± istÉ™yin.';
+	@override String get playbackNotAllowedTitle => 'Oynatmaya icazÉ™ verilmir';
+	@override String get playbackNotAllowedBody => 'Server bu elementi yayÄ±mlamaqdan imtina etdi (HTTP 403). HesabÄ±nÄ±zÄ±n onu oynatmaq icazÉ™si olmaya bilÉ™r, yaxud server oynatmaya yalnÄ±z Ã¶z yerli ÅŸÉ™bÉ™kÉ™sindÉ™ icazÉ™ verÉ™ bilÉ™r.';
+	@override String get logsUploaded => 'Jurnallar yÃ¼klÉ™ndi';
+	@override String get logsUploadFailed => 'Jurnallar yÃ¼klÉ™nÉ™ bilmÉ™di';
 	@override String get logId => 'Jurnal ID-si';
-	@override String get burnedSubtitlesUseMenu => 'Altyazılar bu yayıma həkk edilib. Onları altyazı menyusundan dəyişin.';
-	@override String get noVideoUrl => 'Video URL-i mövcud deyil';
-	@override String get playbackNoMediaSources => 'Server oynadıla bilən media mənbəyi qaytarmadı';
-	@override String get playbackDataNotPrepared => 'Məlumatları hazır olmadan oynatma başladıldı';
-	@override String get streamSelectionUnavailable => 'Bu mənbə üçün yayım seçimi mövcud deyil';
-	@override String get streamSelectionFailed => 'Seçilmiş yayımları tətbiq etmək olmadı';
-	@override String get trackSelectionNotRemembered => 'Bu trek seçimi yalnız cari oynatmaya tətbiq olunur.';
-	@override String get serverUnavailableForProfile => 'Aktiv profil üçün heç bir server mövcud deyil';
+	@override String get burnedSubtitlesUseMenu => 'AltyazÄ±lar bu yayÄ±ma hÉ™kk edilib. OnlarÄ± altyazÄ± menyusundan dÉ™yiÅŸin.';
+	@override String get noVideoUrl => 'Video URL-i mÃ¶vcud deyil';
+	@override String get playbackNoMediaSources => 'Server oynadÄ±la bilÉ™n media mÉ™nbÉ™yi qaytarmadÄ±';
+	@override String get playbackDataNotPrepared => 'MÉ™lumatlarÄ± hazÄ±r olmadan oynatma baÅŸladÄ±ldÄ±';
+	@override String get streamSelectionUnavailable => 'Bu mÉ™nbÉ™ Ã¼Ã§Ã¼n yayÄ±m seÃ§imi mÃ¶vcud deyil';
+	@override String get streamSelectionFailed => 'SeÃ§ilmiÅŸ yayÄ±mlarÄ± tÉ™tbiq etmÉ™k olmadÄ±';
+	@override String get trackSelectionNotRemembered => 'Bu trek seÃ§imi yalnÄ±z cari oynatmaya tÉ™tbiq olunur.';
+	@override String get serverUnavailableForProfile => 'Aktiv profil Ã¼Ã§Ã¼n heÃ§ bir server mÃ¶vcud deyil';
 }
 
 // Path: subtitlingStyling
@@ -1107,31 +1107,31 @@ class _Translations$subtitlingStyling$az extends Translations$subtitlingStyling$
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get text => 'Mətn';
-	@override String get border => 'Haşiyə';
+	@override String get text => 'MÉ™tn';
+	@override String get border => 'HaÅŸiyÉ™';
 	@override String get background => 'Arxa fon';
-	@override String get fontSize => 'Şrift ölçüsü';
-	@override String get textColor => 'Mətn rəngi';
-	@override String get borderSize => 'Haşiyə ölçüsü';
-	@override String get borderColor => 'Haşiyə rəngi';
-	@override String get backgroundOpacity => 'Arxa fon şəffaflığı';
-	@override String get backgroundColor => 'Arxa fon rəngi';
-	@override String get position => 'Mövqe';
-	@override String get assOverride => 'ASS ləğvi';
+	@override String get fontSize => 'Åžrift Ã¶lÃ§Ã¼sÃ¼';
+	@override String get textColor => 'MÉ™tn rÉ™ngi';
+	@override String get borderSize => 'HaÅŸiyÉ™ Ã¶lÃ§Ã¼sÃ¼';
+	@override String get borderColor => 'HaÅŸiyÉ™ rÉ™ngi';
+	@override String get backgroundOpacity => 'Arxa fon ÅŸÉ™ffaflÄ±ÄŸÄ±';
+	@override String get backgroundColor => 'Arxa fon rÉ™ngi';
+	@override String get position => 'MÃ¶vqe';
+	@override String get assOverride => 'ASS lÉ™ÄŸvi';
 	@override String get overrideScale => 'Miqyasla';
-	@override String get overrideForce => 'Məcburi et';
-	@override String get overrideStrip => 'Formatlaşdırmanı sil';
-	@override String get positionTop => 'Yuxarı';
-	@override String get positionBottom => 'Aşağı';
-	@override String get useMargins => 'Kənar boşluqlardan istifadə et';
-	@override String get useMarginsDescription => 'Mətn altyazılarına videodan kənar sahədə icazə ver. Üslublu altyazılar öz orijinal yerləşməsini saxlaya bilər.';
-	@override String get anchorToScreen => 'Ekrana bərkit';
-	@override String get anchorToScreenDescription => 'Mətn altyazılarını geniş ekranlı videonun altındakı qara zolaqlarda göstər';
-	@override String get bold => 'Qalın';
+	@override String get overrideForce => 'MÉ™cburi et';
+	@override String get overrideStrip => 'FormatlaÅŸdÄ±rmanÄ± sil';
+	@override String get positionTop => 'YuxarÄ±';
+	@override String get positionBottom => 'AÅŸaÄŸÄ±';
+	@override String get useMargins => 'KÉ™nar boÅŸluqlardan istifadÉ™ et';
+	@override String get useMarginsDescription => 'MÉ™tn altyazÄ±larÄ±na videodan kÉ™nar sahÉ™dÉ™ icazÉ™ ver. Ãœslublu altyazÄ±lar Ã¶z orijinal yerlÉ™ÅŸmÉ™sini saxlaya bilÉ™r.';
+	@override String get anchorToScreen => 'Ekrana bÉ™rkit';
+	@override String get anchorToScreenDescription => 'MÉ™tn altyazÄ±larÄ±nÄ± geniÅŸ ekranlÄ± videonun altÄ±ndakÄ± qara zolaqlarda gÃ¶stÉ™r';
+	@override String get bold => 'QalÄ±n';
 	@override String get italic => 'Kursiv';
-	@override String get renderResolution => 'Emal imkanı (Resolution)';
-	@override String get renderResolutionScreen => 'Ekran imkanı';
-	@override String get renderResolutionVideo => 'Video imkanı';
+	@override String get renderResolution => 'Emal imkanÄ± (Resolution)';
+	@override String get renderResolutionScreen => 'Ekran imkanÄ±';
+	@override String get renderResolutionVideo => 'Video imkanÄ±';
 }
 
 // Path: mpvConfig
@@ -1142,23 +1142,23 @@ class _Translations$mpvConfig$az extends Translations$mpvConfig$en {
 
 	// Translations
 	@override String get title => 'mpv.conf';
-	@override String get description => 'Təkmilləşdirilmiş video oynatıcı tənzimləmələri';
-	@override String get presets => 'Ön ayarlar';
-	@override String get noPresets => 'Yadda saxlanılmış ön ayar yoxdur';
-	@override String get saveAsPreset => 'Ön ayar kimi yadda saxla...';
-	@override String get presetName => 'Ön ayar adı';
-	@override String get presetNameHint => 'Bu ön ayar üçün ad daxil edin';
-	@override String get loadPreset => 'Yüklə';
+	@override String get description => 'TÉ™kmillÉ™ÅŸdirilmiÅŸ video oynatÄ±cÄ± tÉ™nzimlÉ™mÉ™lÉ™ri';
+	@override String get presets => 'Ã–n ayarlar';
+	@override String get noPresets => 'Yadda saxlanÄ±lmÄ±ÅŸ Ã¶n ayar yoxdur';
+	@override String get saveAsPreset => 'Ã–n ayar kimi yadda saxla...';
+	@override String get presetName => 'Ã–n ayar adÄ±';
+	@override String get presetNameHint => 'Bu Ã¶n ayar Ã¼Ã§Ã¼n ad daxil edin';
+	@override String get loadPreset => 'YÃ¼klÉ™';
 	@override String get deletePreset => 'Sil';
-	@override String get presetSaved => 'Ön ayar yadda saxlanıldı';
-	@override String get presetLoaded => 'Ön ayar yükləndi';
-	@override String get presetDeleted => 'Ön ayar silindi';
-	@override String get confirmDeletePreset => 'Bu ön ayarı silmək istədiyinizə əminsiniz?';
-	@override String get configPlaceholder => 'gpu-api=vulkan\nhwdec=auto\n# şərh';
+	@override String get presetSaved => 'Ã–n ayar yadda saxlanÄ±ldÄ±';
+	@override String get presetLoaded => 'Ã–n ayar yÃ¼klÉ™ndi';
+	@override String get presetDeleted => 'Ã–n ayar silindi';
+	@override String get confirmDeletePreset => 'Bu Ã¶n ayarÄ± silmÉ™k istÉ™diyinizÉ™ É™minsiniz?';
+	@override String get configPlaceholder => 'gpu-api=vulkan\nhwdec=auto\n# ÅŸÉ™rh';
 	@override String get lineHint => 'option=value';
-	@override String get addLine => 'Sətir əlavə et';
-	@override String get removeLine => 'Sətiri sil';
-	@override String get embeddedVoHint => 'vo, gpu-context və gpu-api Linux-da nəzərə alınmır: daxili video həmişə video müstəvisində vo=libmpv vasitəsilə göstərilir və gpu-next (ArtCNN kimi hesablama şeyderlərinə lazımdır) daxili işləyə bilməz.';
+	@override String get addLine => 'SÉ™tir É™lavÉ™ et';
+	@override String get removeLine => 'SÉ™tiri sil';
+	@override String get embeddedVoHint => 'vo, gpu-context vÉ™ gpu-api Linux-da nÉ™zÉ™rÉ™ alÄ±nmÄ±r: daxili video hÉ™miÅŸÉ™ video mÃ¼stÉ™visindÉ™ vo=libmpv vasitÉ™silÉ™ gÃ¶stÉ™rilir vÉ™ gpu-next (ArtCNN kimi hesablama ÅŸeyderlÉ™rinÉ™ lazÄ±mdÄ±r) daxili iÅŸlÉ™yÉ™ bilmÉ™z.';
 }
 
 // Path: dialog
@@ -1168,7 +1168,7 @@ class _Translations$dialog$az extends Translations$dialog$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get confirmAction => 'Əməliyyatı təsdiqlə';
+	@override String get confirmAction => 'ÆmÉ™liyyatÄ± tÉ™sdiqlÉ™';
 }
 
 // Path: profiles
@@ -1178,71 +1178,71 @@ class _Translations$profiles$az extends Translations$profiles$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get addPlezyProfile => 'Plezy profili əlavə et';
-	@override String get switchingProfile => 'Profil dəyişdirilir…';
+	@override String get addPlezyProfile => 'Frenzy profili É™lavÉ™ et';
+	@override String get switchingProfile => 'Profil dÉ™yiÅŸdirilirâ€¦';
 	@override String get deleteThisProfileTitle => 'Bu profil silinsin?';
-	@override String deleteThisProfileMessage({required Object displayName}) => '${displayName} silinəcək. Qoşulmalar təsirlənmir.';
+	@override String deleteThisProfileMessage({required Object displayName}) => '${displayName} silinÉ™cÉ™k. QoÅŸulmalar tÉ™sirlÉ™nmir.';
 	@override String get active => 'Aktiv';
-	@override String get manage => 'İdarə et';
+	@override String get manage => 'Ä°darÉ™ et';
 	@override String get delete => 'Sil';
-	@override String get signOut => 'Çıxış et';
-	@override String get signOutPlexTitle => 'Plex-dən çıxılsın?';
-	@override String signOutPlexMessage({required Object displayName}) => '${displayName} və bütün Plex Home istifadəçiləri silinsin? İstənilən vaxt yenidən daxil ola bilərsiniz.';
-	@override String get signOutPlexDeleteDownloads => 'Yükləmələri də sil';
-	@override String get signOutPlexDeleteDownloadsDescription => 'Əks halda onlar bu cihazda qalır və bu hesaba yenidən daxil olduqda geri qayıdır.';
-	@override String get signedOutPlex => 'Plex-dən çıxıldı.';
-	@override String get signOutFailed => 'Çıxış uğursuz oldu.';
-	@override String get sectionTitle => 'Profillər';
-	@override String get summarySingle => 'İdarə olunan istifadəçiləri və yerli kimlikləri qarışdırmaq üçün profillər əlavə edin';
-	@override String summaryMultipleWithActive({required Object count, required Object activeName}) => '${count} profil · aktiv: ${activeName}';
+	@override String get signOut => 'Ã‡Ä±xÄ±ÅŸ et';
+	@override String get signOutPlexTitle => 'Plex-dÉ™n Ã§Ä±xÄ±lsÄ±n?';
+	@override String signOutPlexMessage({required Object displayName}) => '${displayName} vÉ™ bÃ¼tÃ¼n Plex Home istifadÉ™Ã§ilÉ™ri silinsin? Ä°stÉ™nilÉ™n vaxt yenidÉ™n daxil ola bilÉ™rsiniz.';
+	@override String get signOutPlexDeleteDownloads => 'YÃ¼klÉ™mÉ™lÉ™ri dÉ™ sil';
+	@override String get signOutPlexDeleteDownloadsDescription => 'Æks halda onlar bu cihazda qalÄ±r vÉ™ bu hesaba yenidÉ™n daxil olduqda geri qayÄ±dÄ±r.';
+	@override String get signedOutPlex => 'Plex-dÉ™n Ã§Ä±xÄ±ldÄ±.';
+	@override String get signOutFailed => 'Ã‡Ä±xÄ±ÅŸ uÄŸursuz oldu.';
+	@override String get sectionTitle => 'ProfillÉ™r';
+	@override String get summarySingle => 'Ä°darÉ™ olunan istifadÉ™Ã§ilÉ™ri vÉ™ yerli kimliklÉ™ri qarÄ±ÅŸdÄ±rmaq Ã¼Ã§Ã¼n profillÉ™r É™lavÉ™ edin';
+	@override String summaryMultipleWithActive({required Object count, required Object activeName}) => '${count} profil Â· aktiv: ${activeName}';
 	@override String summaryMultiple({required Object count}) => '${count} profil';
-	@override String get removeConnectionTitle => 'Qoşulma silinsin?';
-	@override String removeConnectionMessage({required Object displayName, required Object connectionLabel}) => '${displayName} istifadəçisinin ${connectionLabel} giriş hüququ silinəcək. Digər profillərdə qalacaq.';
+	@override String get removeConnectionTitle => 'QoÅŸulma silinsin?';
+	@override String removeConnectionMessage({required Object displayName, required Object connectionLabel}) => '${displayName} istifadÉ™Ã§isinin ${connectionLabel} giriÅŸ hÃ¼ququ silinÉ™cÉ™k. DigÉ™r profillÉ™rdÉ™ qalacaq.';
 	@override String get deleteProfileTitle => 'Profil silinsin?';
-	@override String deleteProfileMessage({required Object displayName}) => '${displayName} və onun qoşulmaları silinəcək. Serverlər əlçatan qalır.';
-	@override String get profileNameLabel => 'Profil adı';
-	@override String get pinProtectionLabel => 'PIN mühafizəsi';
-	@override String get pinManagedByPlex => 'PIN Plex tərəfindən idarə olunur. plex.tv-də düzəliş edin.';
-	@override String get noPinSetEditOnPlex => 'PIN təyin edilməyib. Tələb etmək üçün plex.tv-də düzəliş edin.';
-	@override String get setPin => 'PIN təyin et';
-	@override String get setPinTitle => 'PIN təyin et';
-	@override String get confirmPinTitle => 'PIN-i təsdiqlə';
-	@override String get pinSet => 'PIN təyin edildi';
-	@override String get changePin => 'Dəyişdir';
+	@override String deleteProfileMessage({required Object displayName}) => '${displayName} vÉ™ onun qoÅŸulmalarÄ± silinÉ™cÉ™k. ServerlÉ™r É™lÃ§atan qalÄ±r.';
+	@override String get profileNameLabel => 'Profil adÄ±';
+	@override String get pinProtectionLabel => 'PIN mÃ¼hafizÉ™si';
+	@override String get pinManagedByPlex => 'PIN Plex tÉ™rÉ™findÉ™n idarÉ™ olunur. plex.tv-dÉ™ dÃ¼zÉ™liÅŸ edin.';
+	@override String get noPinSetEditOnPlex => 'PIN tÉ™yin edilmÉ™yib. TÉ™lÉ™b etmÉ™k Ã¼Ã§Ã¼n plex.tv-dÉ™ dÃ¼zÉ™liÅŸ edin.';
+	@override String get setPin => 'PIN tÉ™yin et';
+	@override String get setPinTitle => 'PIN tÉ™yin et';
+	@override String get confirmPinTitle => 'PIN-i tÉ™sdiqlÉ™';
+	@override String get pinSet => 'PIN tÉ™yin edildi';
+	@override String get changePin => 'DÉ™yiÅŸdir';
 	@override String get removePin => 'Sil';
-	@override String get connectionsLabel => 'Qoşulmalar';
-	@override String get add => 'Əlavə et';
+	@override String get connectionsLabel => 'QoÅŸulmalar';
+	@override String get add => 'ÆlavÉ™ et';
 	@override String get deleteProfileButton => 'Profili sil';
-	@override String get noConnectionsHint => 'Qoşulma yoxdur — bu profili istifadə etmək üçün birini əlavə edin.';
-	@override String get noConnections => 'Qoşulma yoxdur';
-	@override String get plexHomeAccount => 'Plex Ev hesabı';
-	@override String plexAccountChip({required Object account}) => 'Plex hesabı: ${account}';
-	@override String plexAccountUserChip({required Object account, required Object user}) => '${account} hesabı vasitəsilə ${user}';
+	@override String get noConnectionsHint => 'QoÅŸulma yoxdur â€” bu profili istifadÉ™ etmÉ™k Ã¼Ã§Ã¼n birini É™lavÉ™ edin.';
+	@override String get noConnections => 'QoÅŸulma yoxdur';
+	@override String get plexHomeAccount => 'Plex Ev hesabÄ±';
+	@override String plexAccountChip({required Object account}) => 'Plex hesabÄ±: ${account}';
+	@override String plexAccountUserChip({required Object account, required Object user}) => '${account} hesabÄ± vasitÉ™silÉ™ ${user}';
 	@override String get connectionDefault => 'Defolt';
 	@override String connectionAs({required Object displayName}) => '${displayName} olaraq';
 	@override String get makeDefault => 'Defolt et';
 	@override String get removeConnection => 'Sil';
-	@override String get profileRenamed => 'Profil adı dəyişdirildi.';
-	@override String borrowAddTo({required Object displayName}) => '${displayName} profilinə əlavə et';
-	@override String get borrowExplain => 'Başqa profilin qoşulmasını istifadə edin. PIN ilə qorunan profillər PIN tələb edir.';
-	@override String get borrowEmpty => 'Hələ istifadə ediləcək bir şey yoxdur.';
-	@override String get borrowEmptySubtitle => 'Əvvəlcə başqa bir profile Plex, Jellyfin və ya Emby qoşun.';
-	@override String get borrowLoadFailed => 'Əlçatan qoşulmalar yüklənə bilmədi. Təzədən cəhd edin.';
-	@override String borrowFromProfile({required Object displayName}) => '${displayName} profilindən';
-	@override String get borrowConnectionBorrowed => 'Qoşulma istifadə edildi.';
-	@override String get borrowFailed => 'Qoşulma istifadə edilə bilmədi.';
-	@override String get incorrectPin => 'Səhv PIN.';
-	@override String get incorrectPinTryAgain => 'Səhv PIN. Lütfən təzədən cəhd edin.';
-	@override String get sourceProfileMissingParentAccount => 'Mənbə profilin əsas hesabı yoxdur.';
-	@override String get failedToLoadHomeUsers => 'Plex Home istifadəçiləriniz yüklənə bilmədi. Bağlantınızı yoxlayın və yenidən cəhd edin.';
-	@override String get failedToVerifyPin => 'PIN təsdiqlənə bilmədi.';
+	@override String get profileRenamed => 'Profil adÄ± dÉ™yiÅŸdirildi.';
+	@override String borrowAddTo({required Object displayName}) => '${displayName} profilinÉ™ É™lavÉ™ et';
+	@override String get borrowExplain => 'BaÅŸqa profilin qoÅŸulmasÄ±nÄ± istifadÉ™ edin. PIN ilÉ™ qorunan profillÉ™r PIN tÉ™lÉ™b edir.';
+	@override String get borrowEmpty => 'HÉ™lÉ™ istifadÉ™ edilÉ™cÉ™k bir ÅŸey yoxdur.';
+	@override String get borrowEmptySubtitle => 'ÆvvÉ™lcÉ™ baÅŸqa bir profile Plex, Jellyfin vÉ™ ya Emby qoÅŸun.';
+	@override String get borrowLoadFailed => 'ÆlÃ§atan qoÅŸulmalar yÃ¼klÉ™nÉ™ bilmÉ™di. TÉ™zÉ™dÉ™n cÉ™hd edin.';
+	@override String borrowFromProfile({required Object displayName}) => '${displayName} profilindÉ™n';
+	@override String get borrowConnectionBorrowed => 'QoÅŸulma istifadÉ™ edildi.';
+	@override String get borrowFailed => 'QoÅŸulma istifadÉ™ edilÉ™ bilmÉ™di.';
+	@override String get incorrectPin => 'SÉ™hv PIN.';
+	@override String get incorrectPinTryAgain => 'SÉ™hv PIN. LÃ¼tfÉ™n tÉ™zÉ™dÉ™n cÉ™hd edin.';
+	@override String get sourceProfileMissingParentAccount => 'MÉ™nbÉ™ profilin É™sas hesabÄ± yoxdur.';
+	@override String get failedToLoadHomeUsers => 'Plex Home istifadÉ™Ã§ilÉ™riniz yÃ¼klÉ™nÉ™ bilmÉ™di. BaÄŸlantÄ±nÄ±zÄ± yoxlayÄ±n vÉ™ yenidÉ™n cÉ™hd edin.';
+	@override String get failedToVerifyPin => 'PIN tÉ™sdiqlÉ™nÉ™ bilmÉ™di.';
 	@override String get newProfile => 'Yeni profil';
-	@override String get profileNameHint => 'məs. Qonaqlar, Uşaqlar, Qonaq otağı';
-	@override String get pinProtectionOptional => 'PIN mühafizəsi (istəyə bağlı)';
-	@override String get pinExplain => 'Profillər arası keçid üçün 4 rəqəmli PIN tələb olunur.';
+	@override String get profileNameHint => 'mÉ™s. Qonaqlar, UÅŸaqlar, Qonaq otaÄŸÄ±';
+	@override String get pinProtectionOptional => 'PIN mÃ¼hafizÉ™si (istÉ™yÉ™ baÄŸlÄ±)';
+	@override String get pinExplain => 'ProfillÉ™r arasÄ± keÃ§id Ã¼Ã§Ã¼n 4 rÉ™qÉ™mli PIN tÉ™lÉ™b olunur.';
 	@override String get continueButton => 'Davam et';
-	@override String get pinsDontMatch => 'PIN-lər uyğun gəlmir';
-	@override String get tokenIdentityMismatch => 'Plex profil tokeni gözlənilməyən serveri müəyyən etdi';
+	@override String get pinsDontMatch => 'PIN-lÉ™r uyÄŸun gÉ™lmir';
+	@override String get tokenIdentityMismatch => 'Plex profil tokeni gÃ¶zlÉ™nilmÉ™yÉ™n serveri mÃ¼É™yyÉ™n etdi';
 }
 
 // Path: connections
@@ -1252,17 +1252,17 @@ class _Translations$connections$az extends Translations$connections$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get sectionTitle => 'Qoşulmalar';
-	@override String get addConnection => 'Qoşulma əlavə et';
-	@override String get addConnectionSubtitleNoProfile => 'Plex ilə daxil olun və ya Jellyfin yaxud Emby serverinə qoşulun';
-	@override String addConnectionSubtitleScoped({required Object displayName}) => '${displayName} profilinə əlavə et: Plex, Jellyfin, Emby və ya başqa profil qoşulması';
-	@override String sessionExpiredOne({required Object name}) => '${name} üçün seansın vaxtı bitdi';
-	@override String sessionExpiredMany({required Object count}) => '${count} server üçün seansın vaxtı bitdi';
-	@override String accessDeniedOne({required Object name}) => '${name} bu hesaba girişi rədd etdi';
-	@override String accessDeniedMany({required Object count}) => '${count} server bu hesaba girişi rədd etdi';
-	@override String get signInAgain => 'Yenidən daxil ol';
-	@override String editMediaBrowserTitle({required Object product}) => '${product} qoşulmasını düzəliş et';
-	@override String editMediaBrowserIntro({required Object serverName}) => '${serverName} üçün URL-lər əlavə edin və ya silin. Plezy əlçatan olan ən aşağı gecikməli URL-i istifadə edəcək.';
+	@override String get sectionTitle => 'QoÅŸulmalar';
+	@override String get addConnection => 'QoÅŸulma É™lavÉ™ et';
+	@override String get addConnectionSubtitleNoProfile => 'Plex ilÉ™ daxil olun vÉ™ ya Jellyfin yaxud Emby serverinÉ™ qoÅŸulun';
+	@override String addConnectionSubtitleScoped({required Object displayName}) => '${displayName} profilinÉ™ É™lavÉ™ et: Plex, Jellyfin, Emby vÉ™ ya baÅŸqa profil qoÅŸulmasÄ±';
+	@override String sessionExpiredOne({required Object name}) => '${name} Ã¼Ã§Ã¼n seansÄ±n vaxtÄ± bitdi';
+	@override String sessionExpiredMany({required Object count}) => '${count} server Ã¼Ã§Ã¼n seansÄ±n vaxtÄ± bitdi';
+	@override String accessDeniedOne({required Object name}) => '${name} bu hesaba giriÅŸi rÉ™dd etdi';
+	@override String accessDeniedMany({required Object count}) => '${count} server bu hesaba giriÅŸi rÉ™dd etdi';
+	@override String get signInAgain => 'YenidÉ™n daxil ol';
+	@override String editMediaBrowserTitle({required Object product}) => '${product} qoÅŸulmasÄ±nÄ± dÃ¼zÉ™liÅŸ et';
+	@override String editMediaBrowserIntro({required Object serverName}) => '${serverName} Ã¼Ã§Ã¼n URL-lÉ™r É™lavÉ™ edin vÉ™ ya silin. Frenzy É™lÃ§atan olan É™n aÅŸaÄŸÄ± gecikmÉ™li URL-i istifadÉ™ edÉ™cÉ™k.';
 }
 
 // Path: accountPreferences
@@ -1272,39 +1272,39 @@ class _Translations$accountPreferences$az extends Translations$accountPreference
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get sectionTitle => 'Hesab tərcihləri';
-	@override String hubSubtitleSingle({required Object account}) => '${account} hesabında saxlanılan səs, altyazı və kitabxana seçimləri';
-	@override String hubSubtitleMultiple({required Object count}) => '${count} hesabda saxlanılan səs, altyazı və kitabxana seçimləri';
-	@override String get pickAccount => 'Hər hesab öz tərcihlərini saxlayır. Düzəliş etmək üçün birini seçin.';
-	@override String get storedOnAccount => 'Bu seçimlər hesabın özündə saxlanılır, ona görə də ona daxil olan hər tətbiq onlardan istifadə edir — digər cihazlarınızdakı Plezy də daxil olmaqla.';
-	@override String get noAccounts => 'Konfiqurasiya ediləcək hesab yoxdur';
-	@override String get noAccountsHint => 'Plex-ə daxil olun və ya Jellyfin və ya Emby serverinə qoşulun; o hesabda saxlanılan tərcihlər burada görünəcək.';
-	@override String get unavailable => 'Bu hesaba çatmaq olmur';
-	@override String get loadFailed => 'Bu tərcihlər yüklənə bilmədi';
-	@override String get noPreference => 'Tərcih yoxdur';
-	@override String get notSet => 'Təyin edilməyib';
+	@override String get sectionTitle => 'Hesab tÉ™rcihlÉ™ri';
+	@override String hubSubtitleSingle({required Object account}) => '${account} hesabÄ±nda saxlanÄ±lan sÉ™s, altyazÄ± vÉ™ kitabxana seÃ§imlÉ™ri';
+	@override String hubSubtitleMultiple({required Object count}) => '${count} hesabda saxlanÄ±lan sÉ™s, altyazÄ± vÉ™ kitabxana seÃ§imlÉ™ri';
+	@override String get pickAccount => 'HÉ™r hesab Ã¶z tÉ™rcihlÉ™rini saxlayÄ±r. DÃ¼zÉ™liÅŸ etmÉ™k Ã¼Ã§Ã¼n birini seÃ§in.';
+	@override String get storedOnAccount => 'Bu seÃ§imlÉ™r hesabÄ±n Ã¶zÃ¼ndÉ™ saxlanÄ±lÄ±r, ona gÃ¶rÉ™ dÉ™ ona daxil olan hÉ™r tÉ™tbiq onlardan istifadÉ™ edir â€” digÉ™r cihazlarÄ±nÄ±zdakÄ± Frenzy dÉ™ daxil olmaqla.';
+	@override String get noAccounts => 'Konfiqurasiya edilÉ™cÉ™k hesab yoxdur';
+	@override String get noAccountsHint => 'Plex-É™ daxil olun vÉ™ ya Jellyfin vÉ™ ya Emby serverinÉ™ qoÅŸulun; o hesabda saxlanÄ±lan tÉ™rcihlÉ™r burada gÃ¶rÃ¼nÉ™cÉ™k.';
+	@override String get unavailable => 'Bu hesaba Ã§atmaq olmur';
+	@override String get loadFailed => 'Bu tÉ™rcihlÉ™r yÃ¼klÉ™nÉ™ bilmÉ™di';
+	@override String get noPreference => 'TÉ™rcih yoxdur';
+	@override String get notSet => 'TÉ™yin edilmÉ™yib';
 	@override late final _Translations$accountPreferences$groups$az groups = _Translations$accountPreferences$groups$az._(_root);
-	@override String get preferredAudioLanguage => 'Üstünlük verilən səs dili';
-	@override String get autoSelectAudio => 'Səsi dilə görə seç';
-	@override String get autoSelectAudioDescription => 'Söndürüldükdə faylın defolt olaraq işarələdiyi səs treki istifadə olunur.';
-	@override String get preferredSubtitleLanguage => 'Üstünlük verilən altyazı dili';
-	@override String get subtitleMode => 'Altyazıları aç';
+	@override String get preferredAudioLanguage => 'ÃœstÃ¼nlÃ¼k verilÉ™n sÉ™s dili';
+	@override String get autoSelectAudio => 'SÉ™si dilÉ™ gÃ¶rÉ™ seÃ§';
+	@override String get autoSelectAudioDescription => 'SÃ¶ndÃ¼rÃ¼ldÃ¼kdÉ™ faylÄ±n defolt olaraq iÅŸarÉ™lÉ™diyi sÉ™s treki istifadÉ™ olunur.';
+	@override String get preferredSubtitleLanguage => 'ÃœstÃ¼nlÃ¼k verilÉ™n altyazÄ± dili';
+	@override String get subtitleMode => 'AltyazÄ±larÄ± aÃ§';
 	@override late final _Translations$accountPreferences$subtitleModes$az subtitleModes = _Translations$accountPreferences$subtitleModes$az._(_root);
-	@override String get subtitleAccessibility => 'SDH altyazıları';
+	@override String get subtitleAccessibility => 'SDH altyazÄ±larÄ±';
 	@override late final _Translations$accountPreferences$subtitleAccessibilityOptions$az subtitleAccessibilityOptions = _Translations$accountPreferences$subtitleAccessibilityOptions$az._(_root);
-	@override String get forcedSubtitles => 'Məcburi altyazılar';
+	@override String get forcedSubtitles => 'MÉ™cburi altyazÄ±lar';
 	@override late final _Translations$accountPreferences$forcedSubtitleOptions$az forcedSubtitleOptions = _Translations$accountPreferences$forcedSubtitleOptions$az._(_root);
-	@override String get displayMissingEpisodes => 'Çatışmayan seriyaları göstər';
-	@override String get displayMissingEpisodesDescription => 'Serverin bildiyi, lakin faylı olmayan seriyaları siyahıya al.';
-	@override String get hidePlayedInLatest => 'Baxılmış elementləri Son əlavə olunanlarda gizlət';
-	@override String get hidePlayedInLatestDescription => 'Artıq baxdığınız elementləri serverin Son əlavə olunanlar sətirlərində göstərmə.';
-	@override String get displayCollectionsView => 'Kolleksiyalar görünüşünü göstər';
-	@override String get displayCollectionsViewDescription => 'Kitabxanalarınızla yanaşı serverin Kolleksiyalar görünüşünü də təklif et.';
-	@override String get rewatchingInNextUp => 'Təkrar baxılan serialları Sırada saxla';
-	@override String get rewatchingInNextUpDescription => 'Bir serialı bitirdikdən sonra yenidən başlasanız, Sırada serialı atmaq əvəzinə təkrar baxışı izləyir.';
-	@override String get watchedIndicator => 'Baxıldı göstəriciləri';
+	@override String get displayMissingEpisodes => 'Ã‡atÄ±ÅŸmayan seriyalarÄ± gÃ¶stÉ™r';
+	@override String get displayMissingEpisodesDescription => 'Serverin bildiyi, lakin faylÄ± olmayan seriyalarÄ± siyahÄ±ya al.';
+	@override String get hidePlayedInLatest => 'BaxÄ±lmÄ±ÅŸ elementlÉ™ri Son É™lavÉ™ olunanlarda gizlÉ™t';
+	@override String get hidePlayedInLatestDescription => 'ArtÄ±q baxdÄ±ÄŸÄ±nÄ±z elementlÉ™ri serverin Son É™lavÉ™ olunanlar sÉ™tirlÉ™rindÉ™ gÃ¶stÉ™rmÉ™.';
+	@override String get displayCollectionsView => 'Kolleksiyalar gÃ¶rÃ¼nÃ¼ÅŸÃ¼nÃ¼ gÃ¶stÉ™r';
+	@override String get displayCollectionsViewDescription => 'KitabxanalarÄ±nÄ±zla yanaÅŸÄ± serverin Kolleksiyalar gÃ¶rÃ¼nÃ¼ÅŸÃ¼nÃ¼ dÉ™ tÉ™klif et.';
+	@override String get rewatchingInNextUp => 'TÉ™krar baxÄ±lan seriallarÄ± SÄ±rada saxla';
+	@override String get rewatchingInNextUpDescription => 'Bir serialÄ± bitirdikdÉ™n sonra yenidÉ™n baÅŸlasanÄ±z, SÄ±rada serialÄ± atmaq É™vÉ™zinÉ™ tÉ™krar baxÄ±ÅŸÄ± izlÉ™yir.';
+	@override String get watchedIndicator => 'BaxÄ±ldÄ± gÃ¶stÉ™ricilÉ™ri';
 	@override late final _Translations$accountPreferences$watchedIndicatorOptions$az watchedIndicatorOptions = _Translations$accountPreferences$watchedIndicatorOptions$az._(_root);
-	@override String get mediaReviewsVisibility => 'Reytinq və rəylər';
+	@override String get mediaReviewsVisibility => 'Reytinq vÉ™ rÉ™ylÉ™r';
 	@override late final _Translations$accountPreferences$mediaReviewsOptions$az mediaReviewsOptions = _Translations$accountPreferences$mediaReviewsOptions$az._(_root);
 }
 
@@ -1315,33 +1315,33 @@ class _Translations$discover$az extends Translations$discover$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Kəşf et';
-	@override String get noContentAvailable => 'Məzmun əlçatan deyil';
-	@override String get addMediaToLibraries => 'Kitabxanalarınıza bir az media əlavə edin';
-	@override String get continueWatching => 'İzləməyə davam et';
-	@override String continueWatchingIn({required Object library}) => '${library} daxilində İzləməyə davam et';
-	@override String get nextUp => 'Sırada';
-	@override String nextUpIn({required Object library}) => '${library} daxilində Sırada';
-	@override String get recentlyAdded => 'Son əlavə olunanlar';
-	@override String recentlyAddedIn({required Object library}) => '${library} daxilində Son əlavə olunanlar';
-	@override String latestAlbumsIn({required Object library}) => '${library} daxilində Son albomlar';
-	@override String recentlyPlayedIn({required Object library}) => '${library} daxilində Son oynadılanlar';
-	@override String mostPlayedIn({required Object library}) => '${library} daxilində Ən çox oynadılanlar';
+	@override String get title => 'KÉ™ÅŸf et';
+	@override String get noContentAvailable => 'MÉ™zmun É™lÃ§atan deyil';
+	@override String get addMediaToLibraries => 'KitabxanalarÄ±nÄ±za bir az media É™lavÉ™ edin';
+	@override String get continueWatching => 'Ä°zlÉ™mÉ™yÉ™ davam et';
+	@override String continueWatchingIn({required Object library}) => '${library} daxilindÉ™ Ä°zlÉ™mÉ™yÉ™ davam et';
+	@override String get nextUp => 'SÄ±rada';
+	@override String nextUpIn({required Object library}) => '${library} daxilindÉ™ SÄ±rada';
+	@override String get recentlyAdded => 'Son É™lavÉ™ olunanlar';
+	@override String recentlyAddedIn({required Object library}) => '${library} daxilindÉ™ Son É™lavÉ™ olunanlar';
+	@override String latestAlbumsIn({required Object library}) => '${library} daxilindÉ™ Son albomlar';
+	@override String recentlyPlayedIn({required Object library}) => '${library} daxilindÉ™ Son oynadÄ±lanlar';
+	@override String mostPlayedIn({required Object library}) => '${library} daxilindÉ™ Æn Ã§ox oynadÄ±lanlar';
 	@override String playEpisode({required Object season, required Object episode}) => 'M${season}S${episode}';
-	@override String get overview => 'İcmal';
+	@override String get overview => 'Ä°cmal';
 	@override String get cast => 'Aktyorlar';
-	@override String get extras => 'Treylerlər və Əlavələr';
+	@override String get extras => 'TreylerlÉ™r vÉ™ ÆlavÉ™lÉ™r';
 	@override String get studio => 'Studiya';
 	@override String get rating => 'Reytinq';
 	@override String get director => 'Rejissor';
 	@override String get directors => 'Rejissorlar';
 	@override String get movie => 'Kino';
-	@override String get tvShow => 'TV Şou';
-	@override String minutesLeft({required Object minutes}) => '${minutes} dəq qaldı';
-	@override String get moreLikeThis => 'Buna bənzərlər';
+	@override String get tvShow => 'TV Åžou';
+	@override String minutesLeft({required Object minutes}) => '${minutes} dÉ™q qaldÄ±';
+	@override String get moreLikeThis => 'Buna bÉ™nzÉ™rlÉ™r';
 	@override String titleCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n,
-		one: '${n} başlıq',
-		other: '${n} başlıq',
+		one: '${n} baÅŸlÄ±q',
+		other: '${n} baÅŸlÄ±q',
 	);
 	@override late final _Translations$discover$person$az person = _Translations$discover$person$az._(_root);
 }
@@ -1353,25 +1353,25 @@ class _Translations$errors$az extends Translations$errors$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String searchFailed({required Object error}) => 'Axtarış uğursuz oldu: ${error}';
-	@override String get searchUnavailable => 'Axtarış heç bir media serverinə çata bilmədi.';
-	@override String connectionTimeout({required Object context}) => '${context} yüklənərkən vaxt bitdi';
-	@override String get connectionFailed => 'Media serverinə qoşulmaq olmur';
-	@override String unableToLoad({required Object context}) => '${context} yüklənə bilmədi. Lütfən təzədən cəhd edin.';
-	@override String get noClientAvailable => 'Əlçatan klient yoxdur';
-	@override String get pleaseEnterToken => 'Lütfən token daxil edin';
-	@override String get invalidToken => 'Yanlış token';
-	@override String failedToVerifyToken({required Object error}) => 'Token təsdiqlənə bilmədi: ${error}';
-	@override String failedToSwitchProfile({required Object displayName}) => '${displayName} profilinə keçilə bilmədi';
-	@override String failedToDeleteProfile({required Object displayName}) => '${displayName} profili silinə bilmədi';
-	@override String get failedToRate => 'Reytinq yenilənə bilmədi';
-	@override String get reasonTimedOut => 'bağlantının vaxtı bitdi';
-	@override String get reasonUnreachable => 'serverə çatmaq mümkün olmadı';
-	@override String get reasonRefused => 'server sorğunu rədd etdi';
-	@override String get reasonNotFound => 'element artıq serverdə yoxdur';
-	@override String get reasonServerError => 'server xəta bildirdi';
-	@override String get reasonCancelled => 'sorğu ləğv edildi';
-	@override String get reasonUnexpected => 'gözlənilməz xəta baş verdi';
+	@override String searchFailed({required Object error}) => 'AxtarÄ±ÅŸ uÄŸursuz oldu: ${error}';
+	@override String get searchUnavailable => 'AxtarÄ±ÅŸ heÃ§ bir media serverinÉ™ Ã§ata bilmÉ™di.';
+	@override String connectionTimeout({required Object context}) => '${context} yÃ¼klÉ™nÉ™rkÉ™n vaxt bitdi';
+	@override String get connectionFailed => 'Media serverinÉ™ qoÅŸulmaq olmur';
+	@override String unableToLoad({required Object context}) => '${context} yÃ¼klÉ™nÉ™ bilmÉ™di. LÃ¼tfÉ™n tÉ™zÉ™dÉ™n cÉ™hd edin.';
+	@override String get noClientAvailable => 'ÆlÃ§atan klient yoxdur';
+	@override String get pleaseEnterToken => 'LÃ¼tfÉ™n token daxil edin';
+	@override String get invalidToken => 'YanlÄ±ÅŸ token';
+	@override String failedToVerifyToken({required Object error}) => 'Token tÉ™sdiqlÉ™nÉ™ bilmÉ™di: ${error}';
+	@override String failedToSwitchProfile({required Object displayName}) => '${displayName} profilinÉ™ keÃ§ilÉ™ bilmÉ™di';
+	@override String failedToDeleteProfile({required Object displayName}) => '${displayName} profili silinÉ™ bilmÉ™di';
+	@override String get failedToRate => 'Reytinq yenilÉ™nÉ™ bilmÉ™di';
+	@override String get reasonTimedOut => 'baÄŸlantÄ±nÄ±n vaxtÄ± bitdi';
+	@override String get reasonUnreachable => 'serverÉ™ Ã§atmaq mÃ¼mkÃ¼n olmadÄ±';
+	@override String get reasonRefused => 'server sorÄŸunu rÉ™dd etdi';
+	@override String get reasonNotFound => 'element artÄ±q serverdÉ™ yoxdur';
+	@override String get reasonServerError => 'server xÉ™ta bildirdi';
+	@override String get reasonCancelled => 'sorÄŸu lÉ™ÄŸv edildi';
+	@override String get reasonUnexpected => 'gÃ¶zlÉ™nilmÉ™z xÉ™ta baÅŸ verdi';
 }
 
 // Path: libraries
@@ -1383,44 +1383,44 @@ class _Translations$libraries$az extends Translations$libraries$en {
 	// Translations
 	@override String get title => 'Kitabxanalar';
 	@override String get fallbackTitle => 'Kitabxana';
-	@override String get scanLibraryFiles => 'Kitabxana fayllarını skan et';
-	@override String get scanLibrary => 'Kitabxananı skan et';
+	@override String get scanLibraryFiles => 'Kitabxana fayllarÄ±nÄ± skan et';
+	@override String get scanLibrary => 'KitabxananÄ± skan et';
 	@override String get analyze => 'Analiz et';
-	@override String get analyzeLibrary => 'Kitabxananı analiz et';
-	@override String get refreshMetadata => 'Meta-məlumatları yenilə';
-	@override String get emptyTrash => 'Zibil qutusunu təmizlə';
-	@override String emptyingTrash({required Object title}) => '"${title}" üçün zibil qutusu təmizlənir...';
-	@override String trashEmptied({required Object title}) => '"${title}" üçün zibil qutusu təmizləndi';
-	@override String failedToEmptyTrash({required Object error}) => 'Zibil qutusu təmizlənə bilmədi: ${error}';
+	@override String get analyzeLibrary => 'KitabxananÄ± analiz et';
+	@override String get refreshMetadata => 'Meta-mÉ™lumatlarÄ± yenilÉ™';
+	@override String get emptyTrash => 'Zibil qutusunu tÉ™mizlÉ™';
+	@override String emptyingTrash({required Object title}) => '"${title}" Ã¼Ã§Ã¼n zibil qutusu tÉ™mizlÉ™nir...';
+	@override String trashEmptied({required Object title}) => '"${title}" Ã¼Ã§Ã¼n zibil qutusu tÉ™mizlÉ™ndi';
+	@override String failedToEmptyTrash({required Object error}) => 'Zibil qutusu tÉ™mizlÉ™nÉ™ bilmÉ™di: ${error}';
 	@override String analyzing({required Object title}) => '"${title}" analiz edilir...';
-	@override String analysisStarted({required Object title}) => '"${title}" üçün analiz başladı';
-	@override String failedToAnalyze({required Object error}) => 'Kitabxana analiz edilə bilmədi: ${error}';
-	@override String get noLibrariesFound => 'Kitabxana tapılmadı';
-	@override String get allLibrariesHidden => 'Bütün kitabxanalar gizlədilib';
+	@override String analysisStarted({required Object title}) => '"${title}" Ã¼Ã§Ã¼n analiz baÅŸladÄ±';
+	@override String failedToAnalyze({required Object error}) => 'Kitabxana analiz edilÉ™ bilmÉ™di: ${error}';
+	@override String get noLibrariesFound => 'Kitabxana tapÄ±lmadÄ±';
+	@override String get allLibrariesHidden => 'BÃ¼tÃ¼n kitabxanalar gizlÉ™dilib';
 	@override String hiddenLibrariesCount({required Object count}) => 'Gizli kitabxanalar (${count})';
-	@override String get thisLibraryIsEmpty => 'Bu kitabxana boşdur';
-	@override String get noItemsMatchFilters => 'Filtrlərə uyğun element tapılmadı';
-	@override String get resetFilters => 'Filtrləri sıfırla';
-	@override String get all => 'Hamısı';
-	@override String get clearAll => 'Hamısını təmizlə';
-	@override String scanLibraryConfirm({required Object title}) => '"${title}" kitabxanasını skan etmək istədiyinizdən əminsiniz?';
-	@override String analyzeLibraryConfirm({required Object title}) => '"${title}" kitabxanasını analiz etmək istədiyinizdən əminsiniz?';
-	@override String refreshMetadataConfirm({required Object title}) => '"${title}" üçün meta-məlumatları yeniləmək istədiyinizdən əminsiniz?';
-	@override String emptyTrashConfirm({required Object title}) => '"${title}" üçün zibil qutusunu təmizləmək istədiyinizdən əminsiniz?';
-	@override String get manageLibraries => 'Kitabxanaları idarə et';
-	@override String get sort => 'Sırala';
-	@override String get sortBy => 'Sıralama meyarı';
-	@override String get filters => 'Filtrlər';
-	@override String get confirmActionMessage => 'Bu əməliyyatı yerinə yetirmək istədiyinizdən əminsiniz?';
-	@override String get showLibrary => 'Kitabxananı göstər';
-	@override String get hideLibrary => 'Kitabxananı gizlət';
-	@override String get libraryOptions => 'Kitabxana seçimləri';
-	@override String get content => 'kitabxana məzmunu';
-	@override String get selectLibrary => 'Kitabxana seç';
-	@override String filtersWithCount({required Object count}) => 'Filtrlər (${count})';
-	@override String get noRecommendations => 'Tövsiyə yoxdur';
+	@override String get thisLibraryIsEmpty => 'Bu kitabxana boÅŸdur';
+	@override String get noItemsMatchFilters => 'FiltrlÉ™rÉ™ uyÄŸun element tapÄ±lmadÄ±';
+	@override String get resetFilters => 'FiltrlÉ™ri sÄ±fÄ±rla';
+	@override String get all => 'HamÄ±sÄ±';
+	@override String get clearAll => 'HamÄ±sÄ±nÄ± tÉ™mizlÉ™';
+	@override String scanLibraryConfirm({required Object title}) => '"${title}" kitabxanasÄ±nÄ± skan etmÉ™k istÉ™diyinizdÉ™n É™minsiniz?';
+	@override String analyzeLibraryConfirm({required Object title}) => '"${title}" kitabxanasÄ±nÄ± analiz etmÉ™k istÉ™diyinizdÉ™n É™minsiniz?';
+	@override String refreshMetadataConfirm({required Object title}) => '"${title}" Ã¼Ã§Ã¼n meta-mÉ™lumatlarÄ± yenilÉ™mÉ™k istÉ™diyinizdÉ™n É™minsiniz?';
+	@override String emptyTrashConfirm({required Object title}) => '"${title}" Ã¼Ã§Ã¼n zibil qutusunu tÉ™mizlÉ™mÉ™k istÉ™diyinizdÉ™n É™minsiniz?';
+	@override String get manageLibraries => 'KitabxanalarÄ± idarÉ™ et';
+	@override String get sort => 'SÄ±rala';
+	@override String get sortBy => 'SÄ±ralama meyarÄ±';
+	@override String get filters => 'FiltrlÉ™r';
+	@override String get confirmActionMessage => 'Bu É™mÉ™liyyatÄ± yerinÉ™ yetirmÉ™k istÉ™diyinizdÉ™n É™minsiniz?';
+	@override String get showLibrary => 'KitabxananÄ± gÃ¶stÉ™r';
+	@override String get hideLibrary => 'KitabxananÄ± gizlÉ™t';
+	@override String get libraryOptions => 'Kitabxana seÃ§imlÉ™ri';
+	@override String get content => 'kitabxana mÉ™zmunu';
+	@override String get selectLibrary => 'Kitabxana seÃ§';
+	@override String filtersWithCount({required Object count}) => 'FiltrlÉ™r (${count})';
+	@override String get noRecommendations => 'TÃ¶vsiyÉ™ yoxdur';
 	@override String get noCollections => 'Bu kitabxanada kolleksiya yoxdur';
-	@override String get noFoldersFound => 'Qovluq tapılmadı';
+	@override String get noFoldersFound => 'Qovluq tapÄ±lmadÄ±';
 	@override String get folders => 'qovluqlar';
 	@override late final _Translations$libraries$tabs$az tabs = _Translations$libraries$tabs$az._(_root);
 	@override late final _Translations$libraries$groupings$az groupings = _Translations$libraries$groupings$az._(_root);
@@ -1436,11 +1436,11 @@ class _Translations$about$az extends Translations$about$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Haqqında';
-	@override String get openSourceLicenses => 'Açıq mənbə lisenziyaları';
+	@override String get title => 'HaqqÄ±nda';
+	@override String get openSourceLicenses => 'AÃ§Ä±q mÉ™nbÉ™ lisenziyalarÄ±';
 	@override String versionLabel({required Object version}) => 'Versiya ${version}';
-	@override String get appDescription => 'Flutter üçün gözəl bir Plex, Jellyfin və Emby klienti';
-	@override String get viewLicensesDescription => 'Üçüncü tərəf kitabxanalarının lisenziyalarına baxın';
+	@override String get appDescription => 'Flutter Ã¼Ã§Ã¼n gÃ¶zÉ™l bir Plex, Jellyfin vÉ™ Emby klienti';
+	@override String get viewLicensesDescription => 'ÃœÃ§Ã¼ncÃ¼ tÉ™rÉ™f kitabxanalarÄ±nÄ±n lisenziyalarÄ±na baxÄ±n';
 }
 
 // Path: serverSelection
@@ -1450,9 +1450,9 @@ class _Translations$serverSelection$az extends Translations$serverSelection$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String noServersFoundForAccount({required Object username, required Object email}) => '${username} (${email}) üçün server tapılmadı';
-	@override String failedToLoadServers({required Object error}) => 'Serverlər yüklənə bilmədi: ${error}';
-	@override String get noValidServers => 'Bu hesabda istifadəyə yararlı server tapılmadı';
+	@override String noServersFoundForAccount({required Object username, required Object email}) => '${username} (${email}) Ã¼Ã§Ã¼n server tapÄ±lmadÄ±';
+	@override String failedToLoadServers({required Object error}) => 'ServerlÉ™r yÃ¼klÉ™nÉ™ bilmÉ™di: ${error}';
+	@override String get noValidServers => 'Bu hesabda istifadÉ™yÉ™ yararlÄ± server tapÄ±lmadÄ±';
 }
 
 // Path: hubDetail
@@ -1462,11 +1462,11 @@ class _Translations$hubDetail$az extends Translations$hubDetail$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Başlıq';
-	@override String get releaseYear => 'Buraxılış ili';
-	@override String get dateAdded => 'Əlavə olunma tarixi';
+	@override String get title => 'BaÅŸlÄ±q';
+	@override String get releaseYear => 'BuraxÄ±lÄ±ÅŸ ili';
+	@override String get dateAdded => 'ÆlavÉ™ olunma tarixi';
 	@override String get rating => 'Reytinq';
-	@override String get noItemsFound => 'Element tapılmadı';
+	@override String get noItemsFound => 'Element tapÄ±lmadÄ±';
 }
 
 // Path: logs
@@ -1476,9 +1476,9 @@ class _Translations$logs$az extends Translations$logs$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get clearLogs => 'Jurnalları təmizlə';
-	@override String get copyLogs => 'Jurnalları kopyala';
-	@override String get uploadLogs => 'Jurnalları yüklə';
+	@override String get clearLogs => 'JurnallarÄ± tÉ™mizlÉ™';
+	@override String get copyLogs => 'JurnallarÄ± kopyala';
+	@override String get uploadLogs => 'JurnallarÄ± yÃ¼klÉ™';
 }
 
 // Path: startup
@@ -1488,36 +1488,36 @@ class _Translations$startup$az extends Translations$startup$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get failedTitle => 'Plezy başlaya bilmədi';
-	@override String get failedBody => 'Başlatma zamanı nəsə səhv getdi. Aşağıdakı təfərrüatlar nəyin uğursuz olduğunu göstərir.';
-	@override String get failedBodyRepairable => 'Plezy-nin saxlanmış tənzimləmə faylı zədələnib və Plezy başlamazdan əvvəl yenidən qurulmalıdır. Təzədən cəhd etmək kömək etməyəcək — Yaddaşı təmir et seçin.';
-	@override String get phaseLabel => 'Addım';
-	@override String get showDetails => 'Təfərrüatları göstər';
-	@override String get hideDetails => 'Təfərrüatları gizlət';
-	@override String get copyDetails => 'Təfərrüatları kopyala';
-	@override String get detailsCopied => 'Təfərrüatlar buferə kopyalandı';
-	@override String get uploadDetails => 'Təfərrüatları yüklə';
-	@override String get repairStorage => 'Yaddaşı təmir et';
-	@override String get repairTitle => 'Saxlanmış məlumatlar təmir edilsin?';
-	@override String get repairBodyCommon => 'Plezy-nin tənzimləmə faylı zədələnib və oxuna bilmir. Təmir bütün tənzimləmələri defolt vəziyyətinə sıfırlayır.';
-	@override String get repairBodyOneCredential => 'Bir saxlanmış daxil olma məlumatı zədələnib və oxuna bilmir. Təmir yalnız onu silir; digər tənzimləmələrinizə toxunulmur.';
-	@override String get repairBodySignInsKept => 'Serverləriniz və profilləriniz daxil olmuş vəziyyətdə qalmalıdır.';
-	@override String get repairBodySignInsLost => 'Saxlanmış daxil olmalarınızı qoruyan açar bu fayldan bərpa edilə bilmir, ona görə də hər serverə və profilə yenidən daxil olmalı olacaqsınız. Media serverinizdə heç nəyə təsir olunmur.';
-	@override String get repairBodySessionsUncertain => 'İzləyicilər (MAL, AniList, Simkl, Trakt) və Seerr ayrıca saxlanılır və qalıb-qalmayacaqları bəlli deyil. Plezy sizə nəyi saxladığını dəqiq bildirəcək.';
-	@override String get repairConfirm => 'Təmir et';
-	@override String get repairSucceeded => 'Yaddaş təmir edildi';
-	@override String get repairNeedsRestart => 'Yaddaş təmir edildi — yenidən başlatma tələb olunur';
-	@override String get restartRequiredBody => 'Məlumatlarınız təmir edildi, lakin Plezy ondan istifadə etmək üçün yenidən başlamalıdır. Plezy-ni bağlayın və yenidən açın.';
-	@override String get quitPlezy => 'Plezy-dən çıx';
-	@override String get repairFailed => 'Təmir uğursuz oldu';
-	@override String get repairKeptSignIns => 'Serverləriniz və profilləriniz hələ də daxil olub.';
-	@override String get repairLostSignIns => 'Saxlanmış daxil olmalarınızı qoruyan açar bərpa edilə bilmədi. Hər serverə və profilə yenidən daxil olmalı olacaqsınız.';
-	@override String get repairLostSessions => 'Ən azı bir izləyici və ya Seerr əlaqəsi itirildi və yenidən qoşulmalıdır.';
-	@override String get backupTitle => 'Zədələnmiş faylın nüsxəsi saxlanıldı';
-	@override String get backupWarning => 'O, daxil olma məlumatlarınızı ehtiva edir. Onu yükləməyin və ya paylaşmayın.';
-	@override String get deleteBackup => 'Nüsxəni sil';
-	@override String get backupDeleted => 'Nüsxə silindi.';
-	@override String get previousFailureTitle => 'Plezy son dəfə başlaya bilmədi';
+	@override String get failedTitle => 'Frenzy baÅŸlaya bilmÉ™di';
+	@override String get failedBody => 'BaÅŸlatma zamanÄ± nÉ™sÉ™ sÉ™hv getdi. AÅŸaÄŸÄ±dakÄ± tÉ™fÉ™rrÃ¼atlar nÉ™yin uÄŸursuz olduÄŸunu gÃ¶stÉ™rir.';
+	@override String get failedBodyRepairable => 'Frenzy-nin saxlanmÄ±ÅŸ tÉ™nzimlÉ™mÉ™ faylÄ± zÉ™dÉ™lÉ™nib vÉ™ Frenzy baÅŸlamazdan É™vvÉ™l yenidÉ™n qurulmalÄ±dÄ±r. TÉ™zÉ™dÉ™n cÉ™hd etmÉ™k kÃ¶mÉ™k etmÉ™yÉ™cÉ™k â€” YaddaÅŸÄ± tÉ™mir et seÃ§in.';
+	@override String get phaseLabel => 'AddÄ±m';
+	@override String get showDetails => 'TÉ™fÉ™rrÃ¼atlarÄ± gÃ¶stÉ™r';
+	@override String get hideDetails => 'TÉ™fÉ™rrÃ¼atlarÄ± gizlÉ™t';
+	@override String get copyDetails => 'TÉ™fÉ™rrÃ¼atlarÄ± kopyala';
+	@override String get detailsCopied => 'TÉ™fÉ™rrÃ¼atlar buferÉ™ kopyalandÄ±';
+	@override String get uploadDetails => 'TÉ™fÉ™rrÃ¼atlarÄ± yÃ¼klÉ™';
+	@override String get repairStorage => 'YaddaÅŸÄ± tÉ™mir et';
+	@override String get repairTitle => 'SaxlanmÄ±ÅŸ mÉ™lumatlar tÉ™mir edilsin?';
+	@override String get repairBodyCommon => 'Frenzy-nin tÉ™nzimlÉ™mÉ™ faylÄ± zÉ™dÉ™lÉ™nib vÉ™ oxuna bilmir. TÉ™mir bÃ¼tÃ¼n tÉ™nzimlÉ™mÉ™lÉ™ri defolt vÉ™ziyyÉ™tinÉ™ sÄ±fÄ±rlayÄ±r.';
+	@override String get repairBodyOneCredential => 'Bir saxlanmÄ±ÅŸ daxil olma mÉ™lumatÄ± zÉ™dÉ™lÉ™nib vÉ™ oxuna bilmir. TÉ™mir yalnÄ±z onu silir; digÉ™r tÉ™nzimlÉ™mÉ™lÉ™rinizÉ™ toxunulmur.';
+	@override String get repairBodySignInsKept => 'ServerlÉ™riniz vÉ™ profillÉ™riniz daxil olmuÅŸ vÉ™ziyyÉ™tdÉ™ qalmalÄ±dÄ±r.';
+	@override String get repairBodySignInsLost => 'SaxlanmÄ±ÅŸ daxil olmalarÄ±nÄ±zÄ± qoruyan aÃ§ar bu fayldan bÉ™rpa edilÉ™ bilmir, ona gÃ¶rÉ™ dÉ™ hÉ™r serverÉ™ vÉ™ profilÉ™ yenidÉ™n daxil olmalÄ± olacaqsÄ±nÄ±z. Media serverinizdÉ™ heÃ§ nÉ™yÉ™ tÉ™sir olunmur.';
+	@override String get repairBodySessionsUncertain => 'Ä°zlÉ™yicilÉ™r (MAL, AniList, Simkl, Trakt) vÉ™ Seerr ayrÄ±ca saxlanÄ±lÄ±r vÉ™ qalÄ±b-qalmayacaqlarÄ± bÉ™lli deyil. Frenzy sizÉ™ nÉ™yi saxladÄ±ÄŸÄ±nÄ± dÉ™qiq bildirÉ™cÉ™k.';
+	@override String get repairConfirm => 'TÉ™mir et';
+	@override String get repairSucceeded => 'YaddaÅŸ tÉ™mir edildi';
+	@override String get repairNeedsRestart => 'YaddaÅŸ tÉ™mir edildi â€” yenidÉ™n baÅŸlatma tÉ™lÉ™b olunur';
+	@override String get restartRequiredBody => 'MÉ™lumatlarÄ±nÄ±z tÉ™mir edildi, lakin Frenzy ondan istifadÉ™ etmÉ™k Ã¼Ã§Ã¼n yenidÉ™n baÅŸlamalÄ±dÄ±r. Frenzy-ni baÄŸlayÄ±n vÉ™ yenidÉ™n aÃ§Ä±n.';
+	@override String get quitPlezy => 'Frenzy-dÉ™n Ã§Ä±x';
+	@override String get repairFailed => 'TÉ™mir uÄŸursuz oldu';
+	@override String get repairKeptSignIns => 'ServerlÉ™riniz vÉ™ profillÉ™riniz hÉ™lÉ™ dÉ™ daxil olub.';
+	@override String get repairLostSignIns => 'SaxlanmÄ±ÅŸ daxil olmalarÄ±nÄ±zÄ± qoruyan aÃ§ar bÉ™rpa edilÉ™ bilmÉ™di. HÉ™r serverÉ™ vÉ™ profilÉ™ yenidÉ™n daxil olmalÄ± olacaqsÄ±nÄ±z.';
+	@override String get repairLostSessions => 'Æn azÄ± bir izlÉ™yici vÉ™ ya Seerr É™laqÉ™si itirildi vÉ™ yenidÉ™n qoÅŸulmalÄ±dÄ±r.';
+	@override String get backupTitle => 'ZÉ™dÉ™lÉ™nmiÅŸ faylÄ±n nÃ¼sxÉ™si saxlanÄ±ldÄ±';
+	@override String get backupWarning => 'O, daxil olma mÉ™lumatlarÄ±nÄ±zÄ± ehtiva edir. Onu yÃ¼klÉ™mÉ™yin vÉ™ ya paylaÅŸmayÄ±n.';
+	@override String get deleteBackup => 'NÃ¼sxÉ™ni sil';
+	@override String get backupDeleted => 'NÃ¼sxÉ™ silindi.';
+	@override String get previousFailureTitle => 'Frenzy son dÉ™fÉ™ baÅŸlaya bilmÉ™di';
 }
 
 // Path: licenses
@@ -1527,7 +1527,7 @@ class _Translations$licenses$az extends Translations$licenses$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get relatedPackages => 'Əlaqəli paketlər';
+	@override String get relatedPackages => 'ÆlaqÉ™li paketlÉ™r';
 	@override String get license => 'Lisenziya';
 	@override String licenseNumber({required Object number}) => 'Lisenziya ${number}';
 	@override String licensesCount({required Object count}) => '${count} lisenziya';
@@ -1541,9 +1541,9 @@ class _Translations$navigation$az extends Translations$navigation$en {
 
 	// Translations
 	@override String get libraries => 'Kitabxanalar';
-	@override String get downloads => 'Yükləmələr';
-	@override String get liveTv => 'Canlı TV';
-	@override String get explore => 'Kəşf et';
+	@override String get downloads => 'YÃ¼klÉ™mÉ™lÉ™r';
+	@override String get liveTv => 'CanlÄ± TV';
+	@override String get explore => 'KÉ™ÅŸf et';
 }
 
 // Path: explore
@@ -1553,8 +1553,8 @@ class _Translations$explore$az extends Translations$explore$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Kəşf et';
-	@override String get selectSource => 'Mənbə seçin';
+	@override String get title => 'KÉ™ÅŸf et';
+	@override String get selectSource => 'MÉ™nbÉ™ seÃ§in';
 	@override late final _Translations$explore$rows$az rows = _Translations$explore$rows$az._(_root);
 	@override late final _Translations$explore$status$az status = _Translations$explore$status$az._(_root);
 	@override String episodeCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n,
@@ -1563,25 +1563,25 @@ class _Translations$explore$az extends Translations$explore$en {
 	);
 	@override String get cast => 'Aktyorlar';
 	@override String get characters => 'Personajlar';
-	@override String get addToWatchlist => 'İzləmə siyahısına əlavə et';
-	@override String get removeFromWatchlist => 'İzləmə siyahısından sil';
-	@override String get addedToWatchlist => 'Baxış siyahısına əlavə edildi';
-	@override String get removedFromWatchlist => 'Baxış siyahısından silindi';
-	@override String get watchlistUpdateFailed => 'İzləmə siyahısı yenilənə bilmədi';
-	@override String get watchlistNoMatch => 'Bu elementi heç bir baxış siyahısı ilə uyğunlaşdırmaq olmadı';
-	@override String get notInLibrary => 'Kitabxananızda yoxdur';
+	@override String get addToWatchlist => 'Ä°zlÉ™mÉ™ siyahÄ±sÄ±na É™lavÉ™ et';
+	@override String get removeFromWatchlist => 'Ä°zlÉ™mÉ™ siyahÄ±sÄ±ndan sil';
+	@override String get addedToWatchlist => 'BaxÄ±ÅŸ siyahÄ±sÄ±na É™lavÉ™ edildi';
+	@override String get removedFromWatchlist => 'BaxÄ±ÅŸ siyahÄ±sÄ±ndan silindi';
+	@override String get watchlistUpdateFailed => 'Ä°zlÉ™mÉ™ siyahÄ±sÄ± yenilÉ™nÉ™ bilmÉ™di';
+	@override String get watchlistNoMatch => 'Bu elementi heÃ§ bir baxÄ±ÅŸ siyahÄ±sÄ± ilÉ™ uyÄŸunlaÅŸdÄ±rmaq olmadÄ±';
+	@override String get notInLibrary => 'KitabxananÄ±zda yoxdur';
 	@override String get inTheseLibraries => 'Bu kitabxanalarda var';
-	@override String get checkingLibrary => 'Kitabxananız yoxlanılır...';
+	@override String get checkingLibrary => 'KitabxananÄ±z yoxlanÄ±lÄ±r...';
 	@override String libraryCheckFailed({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n,
-		one: '${n} serveri yoxlamaq olmadı',
-		other: '${n} serveri yoxlamaq olmadı',
+		one: '${n} serveri yoxlamaq olmadÄ±',
+		other: '${n} serveri yoxlamaq olmadÄ±',
 	);
-	@override String get emptyTitle => 'Hələlik burada heç nə yoxdur';
-	@override String emptyMessage({required Object source}) => '${source} mənbəsindən olan sətirlər burada görünəcək.';
-	@override String searchHint({required Object source}) => '${source} daxilində axtar';
-	@override String searchEmpty({required Object query}) => '"${query}" üçün nəticə tapılmadı';
-	@override String searchPrompt({required Object source}) => '${source} vasitəsilə kino və seriallar axtarın.';
-	@override String get searchFailed => 'Axtarış uğursuz oldu. Bağlantınızı yoxlayın və yenidən cəhd edin.';
+	@override String get emptyTitle => 'HÉ™lÉ™lik burada heÃ§ nÉ™ yoxdur';
+	@override String emptyMessage({required Object source}) => '${source} mÉ™nbÉ™sindÉ™n olan sÉ™tirlÉ™r burada gÃ¶rÃ¼nÉ™cÉ™k.';
+	@override String searchHint({required Object source}) => '${source} daxilindÉ™ axtar';
+	@override String searchEmpty({required Object query}) => '"${query}" Ã¼Ã§Ã¼n nÉ™ticÉ™ tapÄ±lmadÄ±';
+	@override String searchPrompt({required Object source}) => '${source} vasitÉ™silÉ™ kino vÉ™ seriallar axtarÄ±n.';
+	@override String get searchFailed => 'AxtarÄ±ÅŸ uÄŸursuz oldu. BaÄŸlantÄ±nÄ±zÄ± yoxlayÄ±n vÉ™ yenidÉ™n cÉ™hd edin.';
 	@override late final _Translations$explore$badge$az badge = _Translations$explore$badge$az._(_root);
 	@override late final _Translations$explore$stats$az stats = _Translations$explore$stats$az._(_root);
 	@override late final _Translations$explore$season$az season = _Translations$explore$season$az._(_root);
@@ -1589,12 +1589,12 @@ class _Translations$explore$az extends Translations$explore$en {
 	@override late final _Translations$explore$sourceMaterial$az sourceMaterial = _Translations$explore$sourceMaterial$az._(_root);
 	@override late final _Translations$explore$creditRole$az creditRole = _Translations$explore$creditRole$az._(_root);
 	@override late final _Translations$explore$relation$az relation = _Translations$explore$relation$az._(_root);
-	@override String broadcast({required Object day, required Object time}) => '${day} saat ${time}-da yayımlanır';
-	@override String broadcastWithZone({required Object day, required Object time, required Object timezone}) => '${day} saat ${time} (${timezone}) yayımlanır';
+	@override String broadcast({required Object day, required Object time}) => '${day} saat ${time}-da yayÄ±mlanÄ±r';
+	@override String broadcastWithZone({required Object day, required Object time, required Object timezone}) => '${day} saat ${time} (${timezone}) yayÄ±mlanÄ±r';
 	@override late final _Translations$explore$detail$az detail = _Translations$explore$detail$az._(_root);
 	@override String totalResults({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n,
-		one: '${n} nəticə',
-		other: '${n} nəticə',
+		one: '${n} nÉ™ticÉ™',
+		other: '${n} nÉ™ticÉ™',
 	);
 }
 
@@ -1605,91 +1605,91 @@ class _Translations$liveTv$az extends Translations$liveTv$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Canlı TV';
-	@override String get guide => 'Bələdçi';
-	@override String get noChannels => 'Əlçatan kanal yoxdur';
-	@override String get noDvr => 'Serverdə DVR tənzimlənməyib';
-	@override String get serverUnavailable => 'Canlı TV serveri əlçatan deyil.';
-	@override String get serverNotConnected => 'Canlı TV serverinə qoşulmayıb.';
-	@override String get noPrograms => 'Proqram məlumatı yoxdur';
-	@override String get liveStreamFailed => 'Canlı yayım uğursuz oldu';
-	@override String get unknownProgram => 'Bilinməyən proqram';
-	@override String get unknownHub => 'Məlum deyil';
-	@override String get unknownError => 'Bilinməyən xəta';
+	@override String get title => 'CanlÄ± TV';
+	@override String get guide => 'BÉ™lÉ™dÃ§i';
+	@override String get noChannels => 'ÆlÃ§atan kanal yoxdur';
+	@override String get noDvr => 'ServerdÉ™ DVR tÉ™nzimlÉ™nmÉ™yib';
+	@override String get serverUnavailable => 'CanlÄ± TV serveri É™lÃ§atan deyil.';
+	@override String get serverNotConnected => 'CanlÄ± TV serverinÉ™ qoÅŸulmayÄ±b.';
+	@override String get noPrograms => 'Proqram mÉ™lumatÄ± yoxdur';
+	@override String get liveStreamFailed => 'CanlÄ± yayÄ±m uÄŸursuz oldu';
+	@override String get unknownProgram => 'BilinmÉ™yÉ™n proqram';
+	@override String get unknownHub => 'MÉ™lum deyil';
+	@override String get unknownError => 'BilinmÉ™yÉ™n xÉ™ta';
 	@override String channelNumber({required Object number}) => 'Kanal ${number}';
-	@override String get unknownChannel => 'Bilinməyən kanal';
+	@override String get unknownChannel => 'BilinmÉ™yÉ™n kanal';
 	@override String get live => 'CANLI';
-	@override String get reloadGuide => 'Bələdçini yenilə';
-	@override String get searchGuide => 'Bələdçidə axtar';
-	@override String get searchHint => 'Kanal və proqram axtar';
-	@override String searchNoResults({required Object query}) => '"${query}" üçün uyğunluq tapılmadı';
+	@override String get reloadGuide => 'BÉ™lÉ™dÃ§ini yenilÉ™';
+	@override String get searchGuide => 'BÉ™lÉ™dÃ§idÉ™ axtar';
+	@override String get searchHint => 'Kanal vÉ™ proqram axtar';
+	@override String searchNoResults({required Object query}) => '"${query}" Ã¼Ã§Ã¼n uyÄŸunluq tapÄ±lmadÄ±';
 	@override String get channelsSection => 'Kanallar';
 	@override String get programsSection => 'Proqramlar';
-	@override String get now => 'İndi';
-	@override String get today => 'Bu gün';
+	@override String get now => 'Ä°ndi';
+	@override String get today => 'Bu gÃ¼n';
 	@override String get tomorrow => 'Sabah';
-	@override String get midnight => 'Gecə yarısı';
-	@override String get overnight => 'Gecə boyu';
-	@override String get morning => 'Səhər';
-	@override String get daytime => 'Gündüz';
-	@override String get evening => 'Axşam';
-	@override String get lateNight => 'Gecə vaxtı';
-	@override String get whatsOn => 'İndi nə var?';
+	@override String get midnight => 'GecÉ™ yarÄ±sÄ±';
+	@override String get overnight => 'GecÉ™ boyu';
+	@override String get morning => 'SÉ™hÉ™r';
+	@override String get daytime => 'GÃ¼ndÃ¼z';
+	@override String get evening => 'AxÅŸam';
+	@override String get lateNight => 'GecÉ™ vaxtÄ±';
+	@override String get whatsOn => 'Ä°ndi nÉ™ var?';
 	@override String get watchChannel => 'Kanala bax';
-	@override String get favorites => 'Sevimlilər';
-	@override String get reorderFavorites => 'Sevimliləri yenidən sırala';
+	@override String get favorites => 'SevimlilÉ™r';
+	@override String get reorderFavorites => 'SevimlilÉ™ri yenidÉ™n sÄ±rala';
 	@override String get noFavoriteChannels => 'Sevimli kanal yoxdur';
-	@override String get noFavoriteChannelsHint => 'Bütün kanalları göstərin, sonra kanalı sevimlilərə əlavə etmək üçün üzərinə uzun basın.';
-	@override String get showAllChannels => 'Bütün kanalları göstər';
-	@override String get favoritesLoadFailed => 'Sevimlilər yüklənə bilmədi. Bağlantınızı yoxlayın və yenidən cəhd edin.';
-	@override String get favoritesUpdateFailed => 'Sevimlilər yenilənə bilmədi.';
-	@override String get joinSession => 'Davam edən seansa qoşul';
-	@override String watchFromStart({required Object minutes}) => 'Əvvəldən bax (${minutes} dəq əvvəl)';
-	@override String get watchLive => 'Canlı bax';
-	@override String get goToLive => 'Canlı yayıma keç';
+	@override String get noFavoriteChannelsHint => 'BÃ¼tÃ¼n kanallarÄ± gÃ¶stÉ™rin, sonra kanalÄ± sevimlilÉ™rÉ™ É™lavÉ™ etmÉ™k Ã¼Ã§Ã¼n Ã¼zÉ™rinÉ™ uzun basÄ±n.';
+	@override String get showAllChannels => 'BÃ¼tÃ¼n kanallarÄ± gÃ¶stÉ™r';
+	@override String get favoritesLoadFailed => 'SevimlilÉ™r yÃ¼klÉ™nÉ™ bilmÉ™di. BaÄŸlantÄ±nÄ±zÄ± yoxlayÄ±n vÉ™ yenidÉ™n cÉ™hd edin.';
+	@override String get favoritesUpdateFailed => 'SevimlilÉ™r yenilÉ™nÉ™ bilmÉ™di.';
+	@override String get joinSession => 'Davam edÉ™n seansa qoÅŸul';
+	@override String watchFromStart({required Object minutes}) => 'ÆvvÉ™ldÉ™n bax (${minutes} dÉ™q É™vvÉ™l)';
+	@override String get watchLive => 'CanlÄ± bax';
+	@override String get goToLive => 'CanlÄ± yayÄ±ma keÃ§';
 	@override String get record => 'Yaz';
-	@override String get recordEpisode => 'Seriyanı yaz';
-	@override String get recordSeries => 'Serialı yaz';
-	@override String get recordOptions => 'Yazma seçimləri';
+	@override String get recordEpisode => 'SeriyanÄ± yaz';
+	@override String get recordSeries => 'SerialÄ± yaz';
+	@override String get recordOptions => 'Yazma seÃ§imlÉ™ri';
 	@override String get saveTo => 'Buraya saxla';
-	@override String get recordings => 'Yazılmışlar';
-	@override String get scheduledRecordings => 'Planlaşdırılmışlar';
-	@override String get recordingRules => 'Yazma qaydaları';
-	@override String get noScheduledRecordings => 'Yazılacaq heç nə planlaşdırılmayıb';
-	@override String get manageRecording => 'Yazmanı idarə et';
-	@override String get cancelRecording => 'Yazmanı ləğv et';
-	@override String get cancelRecordingTitle => 'Bu yazma ləğv edilsin?';
-	@override String cancelRecordingMessage({required Object title}) => '${title} artıq yazılmayacaq.';
-	@override String get deleteRule => 'Qaydanı sil';
-	@override String get deleteRuleTitle => 'Yazma qaydası silinsin?';
-	@override String deleteRuleMessage({required Object title}) => '${title} serialının gələcək seriyaları yazılmayacaq.';
-	@override String get recordingScheduled => 'Yazma planlaşdırıldı';
-	@override String get alreadyScheduled => 'Bu proqram artıq planlaşdırılıb';
-	@override String get dvrAdminRequired => 'DVR tənzimləmələri inzibatçı hesabı tələb edir';
-	@override String get recordingFailed => 'Yazma planlaşdırıla bilmədi';
-	@override String get recordingTargetMissing => 'Yazma kitabxanası müəyyən edilə bilmədi';
-	@override String get recordNotAvailable => 'Bu proqram üçün yazma əlçatan deyil';
-	@override String get recordingCancelled => 'Yazma ləğv edildi';
-	@override String get recordingRuleDeleted => 'Yazma qaydası silindi';
-	@override String get processRecordingRules => 'Qaydaları yenidən qiymətləndir';
-	@override String get recordingInProgress => 'İndi yazılır';
-	@override String recordingsCount({required Object count}) => '${count} planlaşdırılıb';
-	@override String get editRule => 'Qaydanı dəyişdir';
-	@override String get editRuleAction => 'Düzəliş et';
-	@override String get recordingRuleUpdated => 'Yazma qaydası yeniləndi';
-	@override String get guideReloadRequested => 'Bələdçi yenilənməsi tələb olundu';
-	@override String get guideReloadFailed => 'Bələdçi yenilənmədi';
-	@override String get rulesProcessRequested => 'Qaydaların yenidən qiymətləndirilməsi tələb olundu';
-	@override String get rulesProcessFailed => 'Yazı qaydaları yenidən qiymətləndirilmədi';
-	@override String get recordShow => 'Şounu yaz';
+	@override String get recordings => 'YazÄ±lmÄ±ÅŸlar';
+	@override String get scheduledRecordings => 'PlanlaÅŸdÄ±rÄ±lmÄ±ÅŸlar';
+	@override String get recordingRules => 'Yazma qaydalarÄ±';
+	@override String get noScheduledRecordings => 'YazÄ±lacaq heÃ§ nÉ™ planlaÅŸdÄ±rÄ±lmayÄ±b';
+	@override String get manageRecording => 'YazmanÄ± idarÉ™ et';
+	@override String get cancelRecording => 'YazmanÄ± lÉ™ÄŸv et';
+	@override String get cancelRecordingTitle => 'Bu yazma lÉ™ÄŸv edilsin?';
+	@override String cancelRecordingMessage({required Object title}) => '${title} artÄ±q yazÄ±lmayacaq.';
+	@override String get deleteRule => 'QaydanÄ± sil';
+	@override String get deleteRuleTitle => 'Yazma qaydasÄ± silinsin?';
+	@override String deleteRuleMessage({required Object title}) => '${title} serialÄ±nÄ±n gÉ™lÉ™cÉ™k seriyalarÄ± yazÄ±lmayacaq.';
+	@override String get recordingScheduled => 'Yazma planlaÅŸdÄ±rÄ±ldÄ±';
+	@override String get alreadyScheduled => 'Bu proqram artÄ±q planlaÅŸdÄ±rÄ±lÄ±b';
+	@override String get dvrAdminRequired => 'DVR tÉ™nzimlÉ™mÉ™lÉ™ri inzibatÃ§Ä± hesabÄ± tÉ™lÉ™b edir';
+	@override String get recordingFailed => 'Yazma planlaÅŸdÄ±rÄ±la bilmÉ™di';
+	@override String get recordingTargetMissing => 'Yazma kitabxanasÄ± mÃ¼É™yyÉ™n edilÉ™ bilmÉ™di';
+	@override String get recordNotAvailable => 'Bu proqram Ã¼Ã§Ã¼n yazma É™lÃ§atan deyil';
+	@override String get recordingCancelled => 'Yazma lÉ™ÄŸv edildi';
+	@override String get recordingRuleDeleted => 'Yazma qaydasÄ± silindi';
+	@override String get processRecordingRules => 'QaydalarÄ± yenidÉ™n qiymÉ™tlÉ™ndir';
+	@override String get recordingInProgress => 'Ä°ndi yazÄ±lÄ±r';
+	@override String recordingsCount({required Object count}) => '${count} planlaÅŸdÄ±rÄ±lÄ±b';
+	@override String get editRule => 'QaydanÄ± dÉ™yiÅŸdir';
+	@override String get editRuleAction => 'DÃ¼zÉ™liÅŸ et';
+	@override String get recordingRuleUpdated => 'Yazma qaydasÄ± yenilÉ™ndi';
+	@override String get guideReloadRequested => 'BÉ™lÉ™dÃ§i yenilÉ™nmÉ™si tÉ™lÉ™b olundu';
+	@override String get guideReloadFailed => 'BÉ™lÉ™dÃ§i yenilÉ™nmÉ™di';
+	@override String get rulesProcessRequested => 'QaydalarÄ±n yenidÉ™n qiymÉ™tlÉ™ndirilmÉ™si tÉ™lÉ™b olundu';
+	@override String get rulesProcessFailed => 'YazÄ± qaydalarÄ± yenidÉ™n qiymÉ™tlÉ™ndirilmÉ™di';
+	@override String get recordShow => 'Åžounu yaz';
 	@override late final _Translations$liveTv$recordSettings$az recordSettings = _Translations$liveTv$recordSettings$az._(_root);
-	@override String startingInMinutes({required Object minutes}) => '${minutes} dəq sonra başlayır';
+	@override String startingInMinutes({required Object minutes}) => '${minutes} dÉ™q sonra baÅŸlayÄ±r';
 	@override String dayAtTime({required Object day, required Object time}) => '${day}, saat ${time}';
-	@override String invalidPlaybackData({required Object product}) => '${product} etibarsız Canlı TV oynatma məlumatı qaytardı';
-	@override String get failedToStartChannel => 'Canlı kanalı başlatmaq olmadı';
-	@override String get failedToBuildStreamUrl => 'Yayım URL-i yaratmaq olmadı';
-	@override String playbackStartFailed({required Object reason}) => 'Kanal başladıla bilmədi: ${reason}';
-	@override String channelSwitchFailed({required Object reason}) => 'Kanal dəyişdirilə bilmədi: ${reason}';
+	@override String invalidPlaybackData({required Object product}) => '${product} etibarsÄ±z CanlÄ± TV oynatma mÉ™lumatÄ± qaytardÄ±';
+	@override String get failedToStartChannel => 'CanlÄ± kanalÄ± baÅŸlatmaq olmadÄ±';
+	@override String get failedToBuildStreamUrl => 'YayÄ±m URL-i yaratmaq olmadÄ±';
+	@override String playbackStartFailed({required Object reason}) => 'Kanal baÅŸladÄ±la bilmÉ™di: ${reason}';
+	@override String channelSwitchFailed({required Object reason}) => 'Kanal dÉ™yiÅŸdirilÉ™ bilmÉ™di: ${reason}';
 }
 
 // Path: collections
@@ -1701,23 +1701,23 @@ class _Translations$collections$az extends Translations$collections$en {
 	// Translations
 	@override String get title => 'Kolleksiyalar';
 	@override String get collection => 'Kolleksiya';
-	@override String get empty => 'Kolleksiya boşdur';
-	@override String get deleteCollection => 'Kolleksiyanı sil';
-	@override String deleteConfirm({required Object title}) => '"${title}" silinsin? Bu əməliyyat geri qaytarıla bilməz.';
+	@override String get empty => 'Kolleksiya boÅŸdur';
+	@override String get deleteCollection => 'KolleksiyanÄ± sil';
+	@override String deleteConfirm({required Object title}) => '"${title}" silinsin? Bu É™mÉ™liyyat geri qaytarÄ±la bilmÉ™z.';
 	@override String get deleted => 'Kolleksiya silindi';
-	@override String get deleteFailed => 'Kolleksiya silinə bilmədi';
-	@override String deleteFailedWithError({required Object error}) => 'Kolleksiya silinə bilmədi: ${error}';
-	@override String get selectCollection => 'Kolleksiya seç';
-	@override String get collectionName => 'Kolleksiya adı';
-	@override String get enterCollectionName => 'Kolleksiya adını daxil edin';
-	@override String get addedToCollection => 'Kolleksiyaya əlavə edildi';
-	@override String get errorAddingToCollection => 'Kolleksiyaya əlavə edilə bilmədi';
-	@override String get created => 'Kolleksiya yaradıldı';
+	@override String get deleteFailed => 'Kolleksiya silinÉ™ bilmÉ™di';
+	@override String deleteFailedWithError({required Object error}) => 'Kolleksiya silinÉ™ bilmÉ™di: ${error}';
+	@override String get selectCollection => 'Kolleksiya seÃ§';
+	@override String get collectionName => 'Kolleksiya adÄ±';
+	@override String get enterCollectionName => 'Kolleksiya adÄ±nÄ± daxil edin';
+	@override String get addedToCollection => 'Kolleksiyaya É™lavÉ™ edildi';
+	@override String get errorAddingToCollection => 'Kolleksiyaya É™lavÉ™ edilÉ™ bilmÉ™di';
+	@override String get created => 'Kolleksiya yaradÄ±ldÄ±';
 	@override String get removeFromCollection => 'Kolleksiyadan sil';
 	@override String removeFromCollectionConfirm({required Object title}) => '"${title}" bu kolleksiyadan silinsin?';
 	@override String get removedFromCollection => 'Kolleksiyadan silindi';
-	@override String get removeFromCollectionFailed => 'Kolleksiyadan silinə bilmədi';
-	@override String removeFromCollectionError({required Object error}) => 'Kolleksiyadan silinərkən xəta: ${error}';
+	@override String get removeFromCollectionFailed => 'Kolleksiyadan silinÉ™ bilmÉ™di';
+	@override String removeFromCollectionError({required Object error}) => 'Kolleksiyadan silinÉ™rkÉ™n xÉ™ta: ${error}';
 	@override String get searchCollections => 'Kolleksiyalarda axtar...';
 }
 
@@ -1728,32 +1728,32 @@ class _Translations$playlists$az extends Translations$playlists$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Oynatma siyahıları';
-	@override String get playlist => 'Oynatma siyahısı';
-	@override String get noPlaylists => 'Oynatma siyahısı tapılmadı';
-	@override String get create => 'Oynatma siyahısı yarat';
-	@override String get playlistName => 'Oynatma siyahısı adı';
-	@override String get enterPlaylistName => 'Oynatma siyahısı adını daxil edin';
-	@override String get delete => 'Oynatma siyahısını sil';
-	@override String get removeItem => 'Oynatma siyahısından sil';
-	@override String get smartPlaylist => 'Ağıllı oynatma siyahısı';
+	@override String get title => 'Oynatma siyahÄ±larÄ±';
+	@override String get playlist => 'Oynatma siyahÄ±sÄ±';
+	@override String get noPlaylists => 'Oynatma siyahÄ±sÄ± tapÄ±lmadÄ±';
+	@override String get create => 'Oynatma siyahÄ±sÄ± yarat';
+	@override String get playlistName => 'Oynatma siyahÄ±sÄ± adÄ±';
+	@override String get enterPlaylistName => 'Oynatma siyahÄ±sÄ± adÄ±nÄ± daxil edin';
+	@override String get delete => 'Oynatma siyahÄ±sÄ±nÄ± sil';
+	@override String get removeItem => 'Oynatma siyahÄ±sÄ±ndan sil';
+	@override String get smartPlaylist => 'AÄŸÄ±llÄ± oynatma siyahÄ±sÄ±';
 	@override String itemCount({required Object count}) => '${count} element';
 	@override String get oneItem => '1 element';
-	@override String get emptyPlaylist => 'Bu oynatma siyahısı boşdur';
-	@override String get deleteConfirm => 'Oynatma siyahısı silinsin?';
-	@override String deleteMessage({required Object name}) => '"${name}" siyahısını silmək istədiyinizdən əminsiniz?';
-	@override String get created => 'Oynatma siyahısı yaradıldı';
-	@override String get deleted => 'Oynatma siyahısı silindi';
-	@override String get itemAdded => 'Oynatma siyahısına əlavə edildi';
-	@override String get itemRemoved => 'Oynatma siyahısından silindi';
-	@override String get selectPlaylist => 'Oynatma siyahısı seç';
-	@override String get searchPlaylists => 'Oynatma siyahılarında axtar...';
-	@override String get errorCreating => 'Oynatma siyahısı yaradıla bilmədi';
-	@override String get errorDeleting => 'Oynatma siyahısı silinə bilmədi';
-	@override String get errorLoading => 'Oynatma siyahıları yüklənə bilmədi';
-	@override String get errorAdding => 'Oynatma siyahısına əlavə edilə bilmədi';
-	@override String get errorReordering => 'Element yenidən sıralana bilmədi';
-	@override String get errorRemoving => 'Oynatma siyahısından silinə bilmədi';
+	@override String get emptyPlaylist => 'Bu oynatma siyahÄ±sÄ± boÅŸdur';
+	@override String get deleteConfirm => 'Oynatma siyahÄ±sÄ± silinsin?';
+	@override String deleteMessage({required Object name}) => '"${name}" siyahÄ±sÄ±nÄ± silmÉ™k istÉ™diyinizdÉ™n É™minsiniz?';
+	@override String get created => 'Oynatma siyahÄ±sÄ± yaradÄ±ldÄ±';
+	@override String get deleted => 'Oynatma siyahÄ±sÄ± silindi';
+	@override String get itemAdded => 'Oynatma siyahÄ±sÄ±na É™lavÉ™ edildi';
+	@override String get itemRemoved => 'Oynatma siyahÄ±sÄ±ndan silindi';
+	@override String get selectPlaylist => 'Oynatma siyahÄ±sÄ± seÃ§';
+	@override String get searchPlaylists => 'Oynatma siyahÄ±larÄ±nda axtar...';
+	@override String get errorCreating => 'Oynatma siyahÄ±sÄ± yaradÄ±la bilmÉ™di';
+	@override String get errorDeleting => 'Oynatma siyahÄ±sÄ± silinÉ™ bilmÉ™di';
+	@override String get errorLoading => 'Oynatma siyahÄ±larÄ± yÃ¼klÉ™nÉ™ bilmÉ™di';
+	@override String get errorAdding => 'Oynatma siyahÄ±sÄ±na É™lavÉ™ edilÉ™ bilmÉ™di';
+	@override String get errorReordering => 'Element yenidÉ™n sÄ±ralana bilmÉ™di';
+	@override String get errorRemoving => 'Oynatma siyahÄ±sÄ±ndan silinÉ™ bilmÉ™di';
 }
 
 // Path: music
@@ -1763,35 +1763,35 @@ class _Translations$music$az extends Translations$music$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get goToAlbum => 'Alboma keç';
-	@override String get goToArtist => 'İfaçıya keç';
-	@override String get instantMix => 'Anında qarışıq';
-	@override String get playNext => 'Növbətini oynat';
-	@override String get addToQueue => 'Növbəyə əlavə et';
+	@override String get goToAlbum => 'Alboma keÃ§';
+	@override String get goToArtist => 'Ä°faÃ§Ä±ya keÃ§';
+	@override String get instantMix => 'AnÄ±nda qarÄ±ÅŸÄ±q';
+	@override String get playNext => 'NÃ¶vbÉ™tini oynat';
+	@override String get addToQueue => 'NÃ¶vbÉ™yÉ™ É™lavÉ™ et';
 	@override String discNumber({required Object n}) => 'Disk ${n}';
 	@override String trackCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n,
-		one: '${n} mahnı',
-		other: '${n} mahnı',
+		one: '${n} mahnÄ±',
+		other: '${n} mahnÄ±',
 	);
-	@override String get nowPlaying => 'İndi oynadılır';
-	@override String playingFrom({required Object title}) => '${title} mənbəsindən oynadılır';
-	@override String get queue => 'Növbə';
-	@override String get clearQueue => 'Növbəni təmizlə';
-	@override String get lyrics => 'Mahnı sözləri';
-	@override String get noLyrics => 'Mahnı sözləri yoxdur';
+	@override String get nowPlaying => 'Ä°ndi oynadÄ±lÄ±r';
+	@override String playingFrom({required Object title}) => '${title} mÉ™nbÉ™sindÉ™n oynadÄ±lÄ±r';
+	@override String get queue => 'NÃ¶vbÉ™';
+	@override String get clearQueue => 'NÃ¶vbÉ™ni tÉ™mizlÉ™';
+	@override String get lyrics => 'MahnÄ± sÃ¶zlÉ™ri';
+	@override String get noLyrics => 'MahnÄ± sÃ¶zlÉ™ri yoxdur';
 	@override String get sleepTimer => 'Yuxu taymeri';
-	@override String get sleepTimerEndOfTrack => 'Mahnının sonu';
-	@override String sleepTimerMinutes({required Object n}) => '${n} dəqiqə';
-	@override String get stopPlayback => 'Oynatmanı saxla';
-	@override String get previousTrack => 'Əvvəlki mahnı';
-	@override String get nextTrack => 'Növbəti mahnı';
-	@override String get repeat => 'Təkrarla';
-	@override String get repeatAll => 'Hamısını təkrarla';
-	@override String get repeatOne => 'Birini təkrarla';
-	@override String get instantMixNoServer => 'Ani miks üçün heç bir server mövcud deyil';
-	@override String get instantMixFailed => 'Anında qarışıq yüklənə bilmədi';
-	@override String get instantMixEmpty => 'Anında qarışıq heç bir mahnı qaytarmadı';
-	@override String noAudioUrl({required Object track}) => '${track} üçün səs URL-i mövcud deyil';
+	@override String get sleepTimerEndOfTrack => 'MahnÄ±nÄ±n sonu';
+	@override String sleepTimerMinutes({required Object n}) => '${n} dÉ™qiqÉ™';
+	@override String get stopPlayback => 'OynatmanÄ± saxla';
+	@override String get previousTrack => 'ÆvvÉ™lki mahnÄ±';
+	@override String get nextTrack => 'NÃ¶vbÉ™ti mahnÄ±';
+	@override String get repeat => 'TÉ™krarla';
+	@override String get repeatAll => 'HamÄ±sÄ±nÄ± tÉ™krarla';
+	@override String get repeatOne => 'Birini tÉ™krarla';
+	@override String get instantMixNoServer => 'Ani miks Ã¼Ã§Ã¼n heÃ§ bir server mÃ¶vcud deyil';
+	@override String get instantMixFailed => 'AnÄ±nda qarÄ±ÅŸÄ±q yÃ¼klÉ™nÉ™ bilmÉ™di';
+	@override String get instantMixEmpty => 'AnÄ±nda qarÄ±ÅŸÄ±q heÃ§ bir mahnÄ± qaytarmadÄ±';
+	@override String noAudioUrl({required Object track}) => '${track} Ã¼Ã§Ã¼n sÉ™s URL-i mÃ¶vcud deyil';
 	@override late final _Translations$music$discography$az discography = _Translations$music$discography$az._(_root);
 }
 
@@ -1802,111 +1802,111 @@ class _Translations$watchTogether$az extends Translations$watchTogether$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Birlikdə İzlə';
-	@override String get description => 'Dostlarınız və ailənizlə eyni vaxtda baxın';
+	@override String get title => 'BirlikdÉ™ Ä°zlÉ™';
+	@override String get description => 'DostlarÄ±nÄ±z vÉ™ ailÉ™nizlÉ™ eyni vaxtda baxÄ±n';
 	@override String get createRoom => 'Otaq yarat';
-	@override String get creatingRoom => 'Otaq yaradılır...';
-	@override String get joinRoom => 'Otağa qoşul';
-	@override String get joiningRoom => 'Otağa qoşulunur...';
-	@override String get connecting => 'Qoşulunur...';
-	@override String get relayPublic => 'Otaqlar ictimai Open Watch Party relelərindən istifadə edir.';
-	@override String relayCustom({required Object url}) => 'Otaqlar ${url} ünvanındakı relenizdən istifadə edir.';
+	@override String get creatingRoom => 'Otaq yaradÄ±lÄ±r...';
+	@override String get joinRoom => 'OtaÄŸa qoÅŸul';
+	@override String get joiningRoom => 'OtaÄŸa qoÅŸulunur...';
+	@override String get connecting => 'QoÅŸulunur...';
+	@override String get relayPublic => 'Otaqlar ictimai Open Watch Party relelÉ™rindÉ™n istifadÉ™ edir.';
+	@override String relayCustom({required Object url}) => 'Otaqlar ${url} Ã¼nvanÄ±ndakÄ± relenizdÉ™n istifadÉ™ edir.';
 	@override String get recentRooms => 'Son otaqlar';
-	@override String get roomActions => 'Otaq əməliyyatları';
-	@override String get renameRoom => 'Otağın adını dəyişdir';
+	@override String get roomActions => 'Otaq É™mÉ™liyyatlarÄ±';
+	@override String get renameRoom => 'OtaÄŸÄ±n adÄ±nÄ± dÉ™yiÅŸdir';
 	@override String get removeRoom => 'Sil';
-	@override String get enterRoomCode => 'Təşkilatçının verdiyi 6 simvollu kodu daxil edin.';
+	@override String get enterRoomCode => 'TÉ™ÅŸkilatÃ§Ä±nÄ±n verdiyi 6 simvollu kodu daxil edin.';
 	@override String get roomCode => 'Otaq kodu';
-	@override String get paste => 'Yapışdır';
-	@override String get noCodeInClipboard => 'Buferdə otaq kodu yoxdur';
+	@override String get paste => 'YapÄ±ÅŸdÄ±r';
+	@override String get noCodeInClipboard => 'BuferdÉ™ otaq kodu yoxdur';
 	@override String get copyCode => 'Kodu kopyala';
-	@override String get codeCopied => 'Otaq kodu kopyalandı';
-	@override String get shareInvite => 'Dəvəti paylaş';
-	@override String get inviteCopied => 'Dəvət kopyalandı. Onu mesaja yapışdırın.';
-	@override String inviteMessage({required Object code}) => 'Plezy-də Birlikdə İzlə otağıma qoşul: Birlikdə İzlə bölməsini aç, "Otağa qoşul" düyməsinə bas və ${code} kodunu daxil et.';
-	@override String get openSessionControls => 'Birlikdə İzlə seans idarəetmələrini aç';
-	@override String get reconnecting => 'Yenidən qoşulunur...';
-	@override String get reconnectingDescription => 'Əlaqə kəsildi. Otağa avtomatik olaraq yenidən qoşulacaqsınız.';
-	@override String get connected => 'Qoşulub';
-	@override String get disconnected => 'Əlaqə kəsilib';
-	@override String get youAreHost => 'Təşkilatçı sizsiniz';
-	@override String hostedBy({required Object name}) => 'Təşkilatçı: ${name}';
-	@override String get hostControlsPlayback => 'Oynatmanı təşkilatçı idarə edir';
-	@override String get anyoneCanControl => 'Oynatmanı hər kəs idarə edə bilər';
-	@override String get roomLocked => 'Otaq kilidlənib';
-	@override String get nowPlaying => 'İndi oynadılır';
-	@override String get nothingPlaying => 'Heç nə oynadılmır';
-	@override String get nothingPlayingHost => 'Otaqla paylaşmaq üçün istənilən kitabxanadan nəsə oynadın.';
-	@override String get nothingPlayingGuest => 'Təşkilatçı nəsə oynatdıqda, burada açılacaq.';
-	@override String get notShareable => 'Bu videonun kataloqda uyğunluğu yoxdur, ona görə də onu yalnız eyni serverə çıxışı olanlar oynada bilər.';
-	@override String get searching => 'Bu video kitabxanalarınızda axtarılır...';
-	@override String get yourCopy => 'Sizin nüsxəniz';
-	@override String get sharingYourCopy => 'Nüsxənizi paylaşırsınız';
-	@override String playingOtherLength({required Object difference}) => 'Nüsxəniz oynadılır (${difference})';
-	@override String get mismatchTitle => 'Nüsxənizin uzunluğu fərqlidir';
-	@override String mismatchDescription({required Object difference}) => 'Ən yaxın nüsxəniz otaqdakı videodan ${difference}. Bu, başqa montaj və ya versiya ola bilər.';
-	@override String get playAnyway => 'Yenə də oynat';
-	@override String get chooseAnotherCopy => 'Başqa nüsxə seç';
+	@override String get codeCopied => 'Otaq kodu kopyalandÄ±';
+	@override String get shareInvite => 'DÉ™vÉ™ti paylaÅŸ';
+	@override String get inviteCopied => 'DÉ™vÉ™t kopyalandÄ±. Onu mesaja yapÄ±ÅŸdÄ±rÄ±n.';
+	@override String inviteMessage({required Object code}) => 'Frenzy-dÉ™ BirlikdÉ™ Ä°zlÉ™ otaÄŸÄ±ma qoÅŸul: BirlikdÉ™ Ä°zlÉ™ bÃ¶lmÉ™sini aÃ§, "OtaÄŸa qoÅŸul" dÃ¼ymÉ™sinÉ™ bas vÉ™ ${code} kodunu daxil et.';
+	@override String get openSessionControls => 'BirlikdÉ™ Ä°zlÉ™ seans idarÉ™etmÉ™lÉ™rini aÃ§';
+	@override String get reconnecting => 'YenidÉ™n qoÅŸulunur...';
+	@override String get reconnectingDescription => 'ÆlaqÉ™ kÉ™sildi. OtaÄŸa avtomatik olaraq yenidÉ™n qoÅŸulacaqsÄ±nÄ±z.';
+	@override String get connected => 'QoÅŸulub';
+	@override String get disconnected => 'ÆlaqÉ™ kÉ™silib';
+	@override String get youAreHost => 'TÉ™ÅŸkilatÃ§Ä± sizsiniz';
+	@override String hostedBy({required Object name}) => 'TÉ™ÅŸkilatÃ§Ä±: ${name}';
+	@override String get hostControlsPlayback => 'OynatmanÄ± tÉ™ÅŸkilatÃ§Ä± idarÉ™ edir';
+	@override String get anyoneCanControl => 'OynatmanÄ± hÉ™r kÉ™s idarÉ™ edÉ™ bilÉ™r';
+	@override String get roomLocked => 'Otaq kilidlÉ™nib';
+	@override String get nowPlaying => 'Ä°ndi oynadÄ±lÄ±r';
+	@override String get nothingPlaying => 'HeÃ§ nÉ™ oynadÄ±lmÄ±r';
+	@override String get nothingPlayingHost => 'Otaqla paylaÅŸmaq Ã¼Ã§Ã¼n istÉ™nilÉ™n kitabxanadan nÉ™sÉ™ oynadÄ±n.';
+	@override String get nothingPlayingGuest => 'TÉ™ÅŸkilatÃ§Ä± nÉ™sÉ™ oynatdÄ±qda, burada aÃ§Ä±lacaq.';
+	@override String get notShareable => 'Bu videonun kataloqda uyÄŸunluÄŸu yoxdur, ona gÃ¶rÉ™ dÉ™ onu yalnÄ±z eyni serverÉ™ Ã§Ä±xÄ±ÅŸÄ± olanlar oynada bilÉ™r.';
+	@override String get searching => 'Bu video kitabxanalarÄ±nÄ±zda axtarÄ±lÄ±r...';
+	@override String get yourCopy => 'Sizin nÃ¼sxÉ™niz';
+	@override String get sharingYourCopy => 'NÃ¼sxÉ™nizi paylaÅŸÄ±rsÄ±nÄ±z';
+	@override String playingOtherLength({required Object difference}) => 'NÃ¼sxÉ™niz oynadÄ±lÄ±r (${difference})';
+	@override String get mismatchTitle => 'NÃ¼sxÉ™nizin uzunluÄŸu fÉ™rqlidir';
+	@override String mismatchDescription({required Object difference}) => 'Æn yaxÄ±n nÃ¼sxÉ™niz otaqdakÄ± videodan ${difference}. Bu, baÅŸqa montaj vÉ™ ya versiya ola bilÉ™r.';
+	@override String get playAnyway => 'YenÉ™ dÉ™ oynat';
+	@override String get chooseAnotherCopy => 'BaÅŸqa nÃ¼sxÉ™ seÃ§';
 	@override String get dontPlay => 'Oynatma';
-	@override String get unavailableTitle => 'Bu video sizdə yoxdur';
-	@override String get unavailableDescription => 'Plezy onu kitabxanalarınızda tapa bilmədi. Nüsxəni özünüz seçin və ya yenidən axtarın.';
-	@override String get chooseCopy => 'Nüsxə seç';
-	@override String get searchAgain => 'Yenidən axtar';
-	@override String get noCandidates => 'Kitabxanalarınızda nüsxə tapılmadı.';
-	@override String get choiceFailed => 'Bu nüsxəni otaq üçün oynatmaq mümkün olmadı';
+	@override String get unavailableTitle => 'Bu video sizdÉ™ yoxdur';
+	@override String get unavailableDescription => 'Frenzy onu kitabxanalarÄ±nÄ±zda tapa bilmÉ™di. NÃ¼sxÉ™ni Ã¶zÃ¼nÃ¼z seÃ§in vÉ™ ya yenidÉ™n axtarÄ±n.';
+	@override String get chooseCopy => 'NÃ¼sxÉ™ seÃ§';
+	@override String get searchAgain => 'YenidÉ™n axtar';
+	@override String get noCandidates => 'KitabxanalarÄ±nÄ±zda nÃ¼sxÉ™ tapÄ±lmadÄ±.';
+	@override String get choiceFailed => 'Bu nÃ¼sxÉ™ni otaq Ã¼Ã§Ã¼n oynatmaq mÃ¼mkÃ¼n olmadÄ±';
 	@override String lengthLonger({required Object duration}) => '${duration} daha uzun';
-	@override String lengthShorter({required Object duration}) => '${duration} daha qısa';
+	@override String lengthShorter({required Object duration}) => '${duration} daha qÄ±sa';
 	@override String get lengthSame => 'Eyni uzunluq';
-	@override String get lengthUnknown => 'Uzunluq məlum deyil';
-	@override String get joinCurrentPlayback => 'Cari oynatmaya qoşul';
-	@override String get joinCurrentPlaybackDescription => 'Təşkilatçının indi baxdığı hissəyə keçin';
-	@override String get stopMedia => 'Videonu hamı üçün dayandır';
+	@override String get lengthUnknown => 'Uzunluq mÉ™lum deyil';
+	@override String get joinCurrentPlayback => 'Cari oynatmaya qoÅŸul';
+	@override String get joinCurrentPlaybackDescription => 'TÉ™ÅŸkilatÃ§Ä±nÄ±n indi baxdÄ±ÄŸÄ± hissÉ™yÉ™ keÃ§in';
+	@override String get stopMedia => 'Videonu hamÄ± Ã¼Ã§Ã¼n dayandÄ±r';
 	@override String get syncOffset => 'Sinxronizasiya ofseti';
-	@override String get syncOffsetDescription => 'Videonuz otaqdan qabaqda və ya geridə qalırsa, onu sürüşdürün.';
-	@override String offsetHint({required Object difference}) => 'Nüsxəniz otaqdakı videodan ${difference}.';
-	@override String applyDifference({required Object offset}) => '${offset} tətbiq et';
+	@override String get syncOffsetDescription => 'Videonuz otaqdan qabaqda vÉ™ ya geridÉ™ qalÄ±rsa, onu sÃ¼rÃ¼ÅŸdÃ¼rÃ¼n.';
+	@override String offsetHint({required Object difference}) => 'NÃ¼sxÉ™niz otaqdakÄ± videodan ${difference}.';
+	@override String applyDifference({required Object offset}) => '${offset} tÉ™tbiq et';
 	@override String get offsetMinusSecond => '-1 san';
 	@override String get offsetMinusTenth => '-100 ms';
 	@override String get offsetPlusTenth => '+100 ms';
 	@override String get offsetPlusSecond => '+1 san';
-	@override String get participants => 'İştirakçılar';
+	@override String get participants => 'Ä°ÅŸtirakÃ§Ä±lar';
 	@override String participantCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n,
-		one: '${n} iştirakçı',
-		other: '${n} iştirakçı',
+		one: '${n} iÅŸtirakÃ§Ä±',
+		other: '${n} iÅŸtirakÃ§Ä±',
 	);
-	@override String get hostBadge => 'TƏŞKİLATÇI';
+	@override String get hostBadge => 'TÆÅžKÄ°LATÃ‡I';
 	@override String nameYou({required Object name}) => '${name} (Siz)';
-	@override String get playerIdle => 'Gözləmədə';
-	@override String get playerLoading => 'Yüklənir';
-	@override String get playerReady => 'Hazırdır';
-	@override String get playerBuffering => 'Buferlənir';
-	@override String get matchSearching => 'Axtarır';
+	@override String get playerIdle => 'GÃ¶zlÉ™mÉ™dÉ™';
+	@override String get playerLoading => 'YÃ¼klÉ™nir';
+	@override String get playerReady => 'HazÄ±rdÄ±r';
+	@override String get playerBuffering => 'BuferlÉ™nir';
+	@override String get matchSearching => 'AxtarÄ±r';
 	@override String get matchMatched => 'Video var';
-	@override String get matchMismatched => 'Fərqli uzunluq';
+	@override String get matchMismatched => 'FÉ™rqli uzunluq';
 	@override String get matchUnavailable => 'Video yoxdur';
 	@override String participantOffset({required Object offset}) => 'Ofset ${offset}';
-	@override String get makeHost => 'Təşkilatçı təyin et';
-	@override String get makeHostQuestion => 'Təşkilatçı köçürülsün?';
-	@override String makeHostConfirm({required Object name}) => '${name} oynatmanı idarə edəcək və seansı hər kəs üçün aparacaq.';
-	@override String get transfer => 'Köçür';
-	@override String get removeParticipant => 'Otaqdan çıxar';
-	@override String removeParticipantQuestion({required Object name}) => '${name} çıxarılsın?';
-	@override String removeParticipantConfirm({required Object name}) => '${name} otağı tərk edəcək. Otağı kilidləməsəniz, kodla yenidən qoşula bilər.';
-	@override String get remove => 'Çıxar';
-	@override String get roomSettings => 'Otaq tənzimləmələri';
-	@override String get letEveryoneControl => 'Hamıya oynatmanı idarə etməyə icazə ver';
-	@override String get lockRoom => 'Otağı kilidlə';
-	@override String get lockRoomDescription => 'Heç kim yeni qoşula bilməz';
-	@override String get leaveRoom => 'Otağı tərk et';
-	@override String get leaveRoomQuestion => 'Otaq tərk edilsin?';
-	@override String get leaveRoomConfirm => 'Otaq kodu ilə yenidən qoşula bilərsiniz.';
-	@override String get leave => 'Çıx';
-	@override String get endRoom => 'Otağı bağla';
-	@override String get endRoomQuestion => 'Otaq bağlansın?';
-	@override String get endRoomConfirm => 'Bu, otağı hamı üçün bağlayır.';
+	@override String get makeHost => 'TÉ™ÅŸkilatÃ§Ä± tÉ™yin et';
+	@override String get makeHostQuestion => 'TÉ™ÅŸkilatÃ§Ä± kÃ¶Ã§Ã¼rÃ¼lsÃ¼n?';
+	@override String makeHostConfirm({required Object name}) => '${name} oynatmanÄ± idarÉ™ edÉ™cÉ™k vÉ™ seansÄ± hÉ™r kÉ™s Ã¼Ã§Ã¼n aparacaq.';
+	@override String get transfer => 'KÃ¶Ã§Ã¼r';
+	@override String get removeParticipant => 'Otaqdan Ã§Ä±xar';
+	@override String removeParticipantQuestion({required Object name}) => '${name} Ã§Ä±xarÄ±lsÄ±n?';
+	@override String removeParticipantConfirm({required Object name}) => '${name} otaÄŸÄ± tÉ™rk edÉ™cÉ™k. OtaÄŸÄ± kilidlÉ™mÉ™sÉ™niz, kodla yenidÉ™n qoÅŸula bilÉ™r.';
+	@override String get remove => 'Ã‡Ä±xar';
+	@override String get roomSettings => 'Otaq tÉ™nzimlÉ™mÉ™lÉ™ri';
+	@override String get letEveryoneControl => 'HamÄ±ya oynatmanÄ± idarÉ™ etmÉ™yÉ™ icazÉ™ ver';
+	@override String get lockRoom => 'OtaÄŸÄ± kilidlÉ™';
+	@override String get lockRoomDescription => 'HeÃ§ kim yeni qoÅŸula bilmÉ™z';
+	@override String get leaveRoom => 'OtaÄŸÄ± tÉ™rk et';
+	@override String get leaveRoomQuestion => 'Otaq tÉ™rk edilsin?';
+	@override String get leaveRoomConfirm => 'Otaq kodu ilÉ™ yenidÉ™n qoÅŸula bilÉ™rsiniz.';
+	@override String get leave => 'Ã‡Ä±x';
+	@override String get endRoom => 'OtaÄŸÄ± baÄŸla';
+	@override String get endRoomQuestion => 'Otaq baÄŸlansÄ±n?';
+	@override String get endRoomConfirm => 'Bu, otaÄŸÄ± hamÄ± Ã¼Ã§Ã¼n baÄŸlayÄ±r.';
 	@override String get end => 'Bitir';
-	@override String get playBlockedTitle => 'Oynatma başlamadı';
-	@override String get playBlockedDescription => 'Otaqla birlikdə baxmağa başlamaq üçün oynat düyməsinə basın.';
+	@override String get playBlockedTitle => 'Oynatma baÅŸlamadÄ±';
+	@override String get playBlockedDescription => 'Otaqla birlikdÉ™ baxmaÄŸa baÅŸlamaq Ã¼Ã§Ã¼n oynat dÃ¼ymÉ™sinÉ™ basÄ±n.';
 	@override late final _Translations$watchTogether$notices$az notices = _Translations$watchTogether$notices$az._(_root);
 	@override late final _Translations$watchTogether$ended$az ended = _Translations$watchTogether$ended$az._(_root);
 	@override late final _Translations$watchTogether$errors$az errors = _Translations$watchTogether$errors$az._(_root);
@@ -1920,107 +1920,107 @@ class _Translations$downloads$az extends Translations$downloads$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Yükləmələr';
-	@override String get manage => 'İdarə et';
-	@override String get tvShows => 'TV Şoular';
+	@override String get title => 'YÃ¼klÉ™mÉ™lÉ™r';
+	@override String get manage => 'Ä°darÉ™ et';
+	@override String get tvShows => 'TV Åžoular';
 	@override String get movies => 'Kinolar';
 	@override String get music => 'Musiqi';
-	@override String tracksQueued({required Object count}) => 'Yükləmə üçün ${count} mahnı növbəyə alındı';
-	@override String get noDownloads => 'Hələlik yükləmə yoxdur';
-	@override String get noDownloadsDescription => 'Yüklənmiş məzmun oflayn baxış üçün burada görünəcək';
-	@override String get downloadNow => 'Yüklə';
-	@override String get deleteDownload => 'Yükləməni sil';
-	@override String get retryDownload => 'Yükləməni təzədən cəhd et';
-	@override String get downloadQueued => 'Yükləmə növbəyə alındı';
-	@override String get downloadResumed => 'Yükləmə davam etdirildi';
-	@override String get serverErrorBitrate => 'Server xətası: fayl sürət limitini aşa bilər';
-	@override String get storageFull => 'Boş yaddaşı qorumaq üçün yükləmələr dayandırıldı. Yer boşaldın və ya başqa yükləmə yeri seçin, sonra yenidən cəhd edin.';
-	@override String get storageUnavailable => 'Boş yaddaşı yoxlamaq mümkün olmadığı üçün yükləmələr dayandırıldı. Yükləmə yerini yoxlayın, sonra təzədən cəhd edin.';
-	@override String episodesQueued({required Object count}) => 'Yükləmə üçün ${count} seriya növbəyə alındı';
-	@override String get downloadDeleted => 'Yükləmə silindi';
+	@override String tracksQueued({required Object count}) => 'YÃ¼klÉ™mÉ™ Ã¼Ã§Ã¼n ${count} mahnÄ± nÃ¶vbÉ™yÉ™ alÄ±ndÄ±';
+	@override String get noDownloads => 'HÉ™lÉ™lik yÃ¼klÉ™mÉ™ yoxdur';
+	@override String get noDownloadsDescription => 'YÃ¼klÉ™nmiÅŸ mÉ™zmun oflayn baxÄ±ÅŸ Ã¼Ã§Ã¼n burada gÃ¶rÃ¼nÉ™cÉ™k';
+	@override String get downloadNow => 'YÃ¼klÉ™';
+	@override String get deleteDownload => 'YÃ¼klÉ™mÉ™ni sil';
+	@override String get retryDownload => 'YÃ¼klÉ™mÉ™ni tÉ™zÉ™dÉ™n cÉ™hd et';
+	@override String get downloadQueued => 'YÃ¼klÉ™mÉ™ nÃ¶vbÉ™yÉ™ alÄ±ndÄ±';
+	@override String get downloadResumed => 'YÃ¼klÉ™mÉ™ davam etdirildi';
+	@override String get serverErrorBitrate => 'Server xÉ™tasÄ±: fayl sÃ¼rÉ™t limitini aÅŸa bilÉ™r';
+	@override String get storageFull => 'BoÅŸ yaddaÅŸÄ± qorumaq Ã¼Ã§Ã¼n yÃ¼klÉ™mÉ™lÉ™r dayandÄ±rÄ±ldÄ±. Yer boÅŸaldÄ±n vÉ™ ya baÅŸqa yÃ¼klÉ™mÉ™ yeri seÃ§in, sonra yenidÉ™n cÉ™hd edin.';
+	@override String get storageUnavailable => 'BoÅŸ yaddaÅŸÄ± yoxlamaq mÃ¼mkÃ¼n olmadÄ±ÄŸÄ± Ã¼Ã§Ã¼n yÃ¼klÉ™mÉ™lÉ™r dayandÄ±rÄ±ldÄ±. YÃ¼klÉ™mÉ™ yerini yoxlayÄ±n, sonra tÉ™zÉ™dÉ™n cÉ™hd edin.';
+	@override String episodesQueued({required Object count}) => 'YÃ¼klÉ™mÉ™ Ã¼Ã§Ã¼n ${count} seriya nÃ¶vbÉ™yÉ™ alÄ±ndÄ±';
+	@override String get downloadDeleted => 'YÃ¼klÉ™mÉ™ silindi';
 	@override String deleteConfirm({required Object title}) => '"${title}" bu cihazdan silinsin?';
-	@override String get deleteCollectionDownloads => 'Yükləmələri sil';
-	@override String deleteCollectionDownloadsConfirm({required Object title}) => '"${title}" daxilindəki bütün yükləmələr bu cihazdan silinsin?';
-	@override String get collectionDownloadsDeleted => 'Yükləmələr silindi';
-	@override String get cancelledDownloadTitle => 'Ləğv edilmiş yükləmə';
-	@override String get cancelledDownloadMessage => 'Bu yükləmə ləğv edildi. Nə etmək istərdiniz?';
-	@override String get allEpisodesAlreadyDownloaded => 'Bütün seriyalar artıq yüklənib';
-	@override String get resumeDownload => 'Yükləməni davam etdir';
-	@override String get cancelledDownload => 'Ləğv edilmiş yükləmə';
-	@override String syncingFile({required Object file, required Object status}) => '${file} (${status} eyniləşdirilir)';
-	@override String downloadedFileClickToComplete({required Object file}) => 'Yükləndi ${file} - Tamamlamaq üçün toxunun';
-	@override String get partialDownloadClickToComplete => 'Hissəvi yükləndi - Tamamlamaq üçün toxunun';
+	@override String get deleteCollectionDownloads => 'YÃ¼klÉ™mÉ™lÉ™ri sil';
+	@override String deleteCollectionDownloadsConfirm({required Object title}) => '"${title}" daxilindÉ™ki bÃ¼tÃ¼n yÃ¼klÉ™mÉ™lÉ™r bu cihazdan silinsin?';
+	@override String get collectionDownloadsDeleted => 'YÃ¼klÉ™mÉ™lÉ™r silindi';
+	@override String get cancelledDownloadTitle => 'LÉ™ÄŸv edilmiÅŸ yÃ¼klÉ™mÉ™';
+	@override String get cancelledDownloadMessage => 'Bu yÃ¼klÉ™mÉ™ lÉ™ÄŸv edildi. NÉ™ etmÉ™k istÉ™rdiniz?';
+	@override String get allEpisodesAlreadyDownloaded => 'BÃ¼tÃ¼n seriyalar artÄ±q yÃ¼klÉ™nib';
+	@override String get resumeDownload => 'YÃ¼klÉ™mÉ™ni davam etdir';
+	@override String get cancelledDownload => 'LÉ™ÄŸv edilmiÅŸ yÃ¼klÉ™mÉ™';
+	@override String syncingFile({required Object file, required Object status}) => '${file} (${status} eynilÉ™ÅŸdirilir)';
+	@override String downloadedFileClickToComplete({required Object file}) => 'YÃ¼klÉ™ndi ${file} - Tamamlamaq Ã¼Ã§Ã¼n toxunun';
+	@override String get partialDownloadClickToComplete => 'HissÉ™vi yÃ¼klÉ™ndi - Tamamlamaq Ã¼Ã§Ã¼n toxunun';
 	@override String get deleting => 'Silinir...';
 	@override String deletingWithProgress({required Object title, required Object current, required Object total}) => '${title} silinir... (${current} / ${total})';
-	@override String get queuedTooltip => 'Növbədədir';
-	@override String queuedFilesTooltip({required Object files}) => 'Növbəyə alınan fayllar: ${files}';
-	@override String get downloadingTooltip => 'Yüklənir...';
-	@override String downloadingFilesTooltip({required Object files}) => 'Yüklənən fayllar: ${files}';
-	@override String get noDownloadsTree => 'Yükləmə yoxdur';
-	@override String get pauseAll => 'Hamısını fasilə et';
-	@override String get resumeAll => 'Hamısını davam etdir';
-	@override String get retryAll => 'Hamısını təzədən cəhd et';
-	@override String get retryFailed => 'Uğursuz yükləmələri təzədən cəhd et';
-	@override String get deleteAll => 'Hamısını sil';
-	@override String get selectVersion => 'Versiya seç';
-	@override String get allEpisodes => 'Bütün seriyalar';
-	@override String get unwatchedOnly => 'Yalnız baxılmayanlar';
-	@override String nextNUnwatched({required Object count}) => 'Növbəti ${count} baxılmayan';
-	@override String get customAmount => 'Xüsusi miqdar...';
-	@override String get includeSpecials => 'Xüsusi seriyaları daxil et';
-	@override String get howManyEpisodes => 'Neçə seriya?';
-	@override String get invalidEpisodeCount => 'Düzgün seriya sayı daxil edin.';
-	@override String get keepSynced => 'Eyniləşdirilmiş saxla';
-	@override String get downloadOnce => 'Bir dəfə yüklə';
-	@override String keepNUnwatched({required Object count}) => '${count} baxılmayan seriyanı saxla';
-	@override String get editSyncRule => 'Eyniləşdirmə qaydasını dəyişdir';
-	@override String get removeSyncRule => 'Eyniləşdirmə qaydasını sil';
-	@override String removeSyncRuleConfirm({required Object title}) => '"${title}" eyniləşdirməsi dayandırılsın? Yüklənmiş seriyalar saxlanılacaq.';
-	@override String removeListSyncRuleConfirm({required Object title}) => '"${title}" eyniləşdirməsi dayandırılsın?';
-	@override String get deleteSyncRuleDownloads => 'Əlaqəli yükləmələri də sil';
-	@override String get deleteSyncRuleDownloadsDescription => 'Başqa eyniləşdirmə qaydası və ya profil tərəfindən istifadə olunan yükləmələr saxlanılacaq.';
-	@override String syncRuleCreated({required Object count}) => 'Eyniləşdirmə qaydası yaradıldı — ${count} baxılmayan seriya saxlanılır';
-	@override String get syncRuleUpdated => 'Eyniləşdirmə qaydası yeniləndi';
-	@override String get syncRuleRemoved => 'Eyniləşdirmə qaydası silindi';
-	@override String get syncRuleAndDownloadsRemoved => 'Eyniləşdirmə qaydası və əlaqəli yükləmələr silindi';
-	@override String get syncRuleCleanupBusy => 'Eyniləşdirmə qaydaları hazırda yenilənir. Bir azdan təzədən cəhd edin.';
-	@override String get syncRuleCleanupUnavailable => 'Əlaqəli yükləmələr təhlükəsiz şəkildə müəyyən edilə bilmədi. Serverə yenidən qoşulub cəhd edin və ya qaydanı yükləmələri silmədən silin.';
-	@override String syncedNewEpisodes({required Object title, required Object count}) => '${title} üçün ${count} yeni seriya eyniləşdirildi';
-	@override String get activeSyncRules => 'Eyniləşdirmə qaydaları';
-	@override String get noSyncRules => 'Eyniləşdirmə qaydası yoxdur';
-	@override String get manageSyncRule => 'Eyniləşdirməni idarə et';
-	@override String get editEpisodeCount => 'Seriya sayı';
-	@override String get editSyncFilter => 'Eyniləşdirmə filtri';
-	@override String get syncAllItems => 'Bütün elementlər eyniləşdirilir';
-	@override String get syncUnwatchedItems => 'Baxılmayan elementlər eyniləşdirilir';
-	@override String syncRuleServerContext({required Object server, required Object status}) => 'Server: ${server} • ${status}';
-	@override String get syncRuleAvailable => 'Əlçatandır';
+	@override String get queuedTooltip => 'NÃ¶vbÉ™dÉ™dir';
+	@override String queuedFilesTooltip({required Object files}) => 'NÃ¶vbÉ™yÉ™ alÄ±nan fayllar: ${files}';
+	@override String get downloadingTooltip => 'YÃ¼klÉ™nir...';
+	@override String downloadingFilesTooltip({required Object files}) => 'YÃ¼klÉ™nÉ™n fayllar: ${files}';
+	@override String get noDownloadsTree => 'YÃ¼klÉ™mÉ™ yoxdur';
+	@override String get pauseAll => 'HamÄ±sÄ±nÄ± fasilÉ™ et';
+	@override String get resumeAll => 'HamÄ±sÄ±nÄ± davam etdir';
+	@override String get retryAll => 'HamÄ±sÄ±nÄ± tÉ™zÉ™dÉ™n cÉ™hd et';
+	@override String get retryFailed => 'UÄŸursuz yÃ¼klÉ™mÉ™lÉ™ri tÉ™zÉ™dÉ™n cÉ™hd et';
+	@override String get deleteAll => 'HamÄ±sÄ±nÄ± sil';
+	@override String get selectVersion => 'Versiya seÃ§';
+	@override String get allEpisodes => 'BÃ¼tÃ¼n seriyalar';
+	@override String get unwatchedOnly => 'YalnÄ±z baxÄ±lmayanlar';
+	@override String nextNUnwatched({required Object count}) => 'NÃ¶vbÉ™ti ${count} baxÄ±lmayan';
+	@override String get customAmount => 'XÃ¼susi miqdar...';
+	@override String get includeSpecials => 'XÃ¼susi seriyalarÄ± daxil et';
+	@override String get howManyEpisodes => 'NeÃ§É™ seriya?';
+	@override String get invalidEpisodeCount => 'DÃ¼zgÃ¼n seriya sayÄ± daxil edin.';
+	@override String get keepSynced => 'EynilÉ™ÅŸdirilmiÅŸ saxla';
+	@override String get downloadOnce => 'Bir dÉ™fÉ™ yÃ¼klÉ™';
+	@override String keepNUnwatched({required Object count}) => '${count} baxÄ±lmayan seriyanÄ± saxla';
+	@override String get editSyncRule => 'EynilÉ™ÅŸdirmÉ™ qaydasÄ±nÄ± dÉ™yiÅŸdir';
+	@override String get removeSyncRule => 'EynilÉ™ÅŸdirmÉ™ qaydasÄ±nÄ± sil';
+	@override String removeSyncRuleConfirm({required Object title}) => '"${title}" eynilÉ™ÅŸdirmÉ™si dayandÄ±rÄ±lsÄ±n? YÃ¼klÉ™nmiÅŸ seriyalar saxlanÄ±lacaq.';
+	@override String removeListSyncRuleConfirm({required Object title}) => '"${title}" eynilÉ™ÅŸdirmÉ™si dayandÄ±rÄ±lsÄ±n?';
+	@override String get deleteSyncRuleDownloads => 'ÆlaqÉ™li yÃ¼klÉ™mÉ™lÉ™ri dÉ™ sil';
+	@override String get deleteSyncRuleDownloadsDescription => 'BaÅŸqa eynilÉ™ÅŸdirmÉ™ qaydasÄ± vÉ™ ya profil tÉ™rÉ™findÉ™n istifadÉ™ olunan yÃ¼klÉ™mÉ™lÉ™r saxlanÄ±lacaq.';
+	@override String syncRuleCreated({required Object count}) => 'EynilÉ™ÅŸdirmÉ™ qaydasÄ± yaradÄ±ldÄ± â€” ${count} baxÄ±lmayan seriya saxlanÄ±lÄ±r';
+	@override String get syncRuleUpdated => 'EynilÉ™ÅŸdirmÉ™ qaydasÄ± yenilÉ™ndi';
+	@override String get syncRuleRemoved => 'EynilÉ™ÅŸdirmÉ™ qaydasÄ± silindi';
+	@override String get syncRuleAndDownloadsRemoved => 'EynilÉ™ÅŸdirmÉ™ qaydasÄ± vÉ™ É™laqÉ™li yÃ¼klÉ™mÉ™lÉ™r silindi';
+	@override String get syncRuleCleanupBusy => 'EynilÉ™ÅŸdirmÉ™ qaydalarÄ± hazÄ±rda yenilÉ™nir. Bir azdan tÉ™zÉ™dÉ™n cÉ™hd edin.';
+	@override String get syncRuleCleanupUnavailable => 'ÆlaqÉ™li yÃ¼klÉ™mÉ™lÉ™r tÉ™hlÃ¼kÉ™siz ÅŸÉ™kildÉ™ mÃ¼É™yyÉ™n edilÉ™ bilmÉ™di. ServerÉ™ yenidÉ™n qoÅŸulub cÉ™hd edin vÉ™ ya qaydanÄ± yÃ¼klÉ™mÉ™lÉ™ri silmÉ™dÉ™n silin.';
+	@override String syncedNewEpisodes({required Object title, required Object count}) => '${title} Ã¼Ã§Ã¼n ${count} yeni seriya eynilÉ™ÅŸdirildi';
+	@override String get activeSyncRules => 'EynilÉ™ÅŸdirmÉ™ qaydalarÄ±';
+	@override String get noSyncRules => 'EynilÉ™ÅŸdirmÉ™ qaydasÄ± yoxdur';
+	@override String get manageSyncRule => 'EynilÉ™ÅŸdirmÉ™ni idarÉ™ et';
+	@override String get editEpisodeCount => 'Seriya sayÄ±';
+	@override String get editSyncFilter => 'EynilÉ™ÅŸdirmÉ™ filtri';
+	@override String get syncAllItems => 'BÃ¼tÃ¼n elementlÉ™r eynilÉ™ÅŸdirilir';
+	@override String get syncUnwatchedItems => 'BaxÄ±lmayan elementlÉ™r eynilÉ™ÅŸdirilir';
+	@override String syncRuleServerContext({required Object server, required Object status}) => 'Server: ${server} â€¢ ${status}';
+	@override String get syncRuleAvailable => 'ÆlÃ§atandÄ±r';
 	@override String get syncRuleOffline => 'Oflayn';
-	@override String get syncRuleSignInRequired => 'Daxil olmaq tələb olunur';
-	@override String get syncRuleAccessDenied => 'Giriş rədd edildi';
-	@override String get syncRuleNotAvailableForProfile => 'Cari profil üçün əlçatan deyil';
-	@override String get syncRuleUnknownServer => 'Bilinməyən server';
-	@override String get syncRuleListCreated => 'Eyniləşdirmə qaydası yaradıldı';
+	@override String get syncRuleSignInRequired => 'Daxil olmaq tÉ™lÉ™b olunur';
+	@override String get syncRuleAccessDenied => 'GiriÅŸ rÉ™dd edildi';
+	@override String get syncRuleNotAvailableForProfile => 'Cari profil Ã¼Ã§Ã¼n É™lÃ§atan deyil';
+	@override String get syncRuleUnknownServer => 'BilinmÉ™yÉ™n server';
+	@override String get syncRuleListCreated => 'EynilÉ™ÅŸdirmÉ™ qaydasÄ± yaradÄ±ldÄ±';
 	@override late final _Translations$downloads$backgroundWarning$az backgroundWarning = _Translations$downloads$backgroundWarning$az._(_root);
-	@override String get options => 'Yükləmə seçimləri';
+	@override String get options => 'YÃ¼klÉ™mÉ™ seÃ§imlÉ™ri';
 	@override late final _Translations$downloads$groupings$az groupings = _Translations$downloads$groupings$az._(_root);
-	@override String get unknownLibrary => 'Məlum olmayan kitabxana';
-	@override String get unknownShow => 'Məlum olmayan serial';
-	@override String get unknownSeason => 'Məlum olmayan mövsüm';
-	@override String get unknownAlbum => 'Məlum olmayan albom';
-	@override String completedOfTotal({required Object completed, required Object total}) => '${completed}/${total} tamamlandı';
-	@override String get errorFileNotFound => 'Fayl tapılmadı (404)';
-	@override String get errorDownloadNotAllowed => 'Server yükləməyə icazə vermir (403)';
-	@override String get errorDownloadFailed => 'Yükləmə uğursuz oldu';
-	@override String errorDownloadFailedWithReason({required Object reason}) => 'Yükləmə uğursuz oldu: ${reason}';
-	@override String errorHttpStatus({required Object status}) => 'Yükləmə uğursuz oldu (HTTP ${status})';
-	@override String errorPostProcessing({required Object reason}) => 'Sonrakı emal uğursuz oldu: ${reason}';
-	@override String get reasonFileNotSaved => 'fayl bu cihazda saxlanıla bilmədi';
-	@override String get reasonCannotResume => 'yarımçıq yükləməni davam etdirmək mümkün olmadı';
-	@override String get reasonDeviceStorageFull => 'bu cihazda yer qalmayıb';
-	@override String get notificationDownloading => 'Yüklənir...';
-	@override String get notificationComplete => 'Yükləmə tamamlandı';
-	@override String get notificationPaused => 'Yükləmə dayandırıldı';
+	@override String get unknownLibrary => 'MÉ™lum olmayan kitabxana';
+	@override String get unknownShow => 'MÉ™lum olmayan serial';
+	@override String get unknownSeason => 'MÉ™lum olmayan mÃ¶vsÃ¼m';
+	@override String get unknownAlbum => 'MÉ™lum olmayan albom';
+	@override String completedOfTotal({required Object completed, required Object total}) => '${completed}/${total} tamamlandÄ±';
+	@override String get errorFileNotFound => 'Fayl tapÄ±lmadÄ± (404)';
+	@override String get errorDownloadNotAllowed => 'Server yÃ¼klÉ™mÉ™yÉ™ icazÉ™ vermir (403)';
+	@override String get errorDownloadFailed => 'YÃ¼klÉ™mÉ™ uÄŸursuz oldu';
+	@override String errorDownloadFailedWithReason({required Object reason}) => 'YÃ¼klÉ™mÉ™ uÄŸursuz oldu: ${reason}';
+	@override String errorHttpStatus({required Object status}) => 'YÃ¼klÉ™mÉ™ uÄŸursuz oldu (HTTP ${status})';
+	@override String errorPostProcessing({required Object reason}) => 'SonrakÄ± emal uÄŸursuz oldu: ${reason}';
+	@override String get reasonFileNotSaved => 'fayl bu cihazda saxlanÄ±la bilmÉ™di';
+	@override String get reasonCannotResume => 'yarÄ±mÃ§Ä±q yÃ¼klÉ™mÉ™ni davam etdirmÉ™k mÃ¼mkÃ¼n olmadÄ±';
+	@override String get reasonDeviceStorageFull => 'bu cihazda yer qalmayÄ±b';
+	@override String get notificationDownloading => 'YÃ¼klÉ™nir...';
+	@override String get notificationComplete => 'YÃ¼klÉ™mÉ™ tamamlandÄ±';
+	@override String get notificationPaused => 'YÃ¼klÉ™mÉ™ dayandÄ±rÄ±ldÄ±';
 }
 
 // Path: shaders
@@ -2030,20 +2030,20 @@ class _Translations$shaders$az extends Translations$shaders$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Şeyderlər';
-	@override String get noShaderDescription => 'Video təkmilləşdirməsi yoxdur';
-	@override String get nvscalerDescription => 'Daha kəskin video üçün NVIDIA miqyaslaması';
+	@override String get title => 'ÅžeyderlÉ™r';
+	@override String get noShaderDescription => 'Video tÉ™kmillÉ™ÅŸdirmÉ™si yoxdur';
+	@override String get nvscalerDescription => 'Daha kÉ™skin video Ã¼Ã§Ã¼n NVIDIA miqyaslamasÄ±';
 	@override String get artcnnVariantNeutral => 'Neytral';
-	@override String get artcnnVariantDenoise => 'Küyün aradan qaldırılması';
-	@override String get artcnnVariantDenoiseSharpen => 'Küyün aradan qaldırılması + Kəskinləşdirmə';
-	@override String get qualityFast => 'Sürətli';
-	@override String get qualityHQ => 'Yüksək keyfiyyət';
+	@override String get artcnnVariantDenoise => 'KÃ¼yÃ¼n aradan qaldÄ±rÄ±lmasÄ±';
+	@override String get artcnnVariantDenoiseSharpen => 'KÃ¼yÃ¼n aradan qaldÄ±rÄ±lmasÄ± + KÉ™skinlÉ™ÅŸdirmÉ™';
+	@override String get qualityFast => 'SÃ¼rÉ™tli';
+	@override String get qualityHQ => 'YÃ¼ksÉ™k keyfiyyÉ™t';
 	@override String get mode => 'Rejim';
-	@override String get importShader => 'Şeyder idxal et';
-	@override String get customShaderDescription => 'Xüsusi GLSL şeyderi';
-	@override String get shaderImported => 'Şeyder idxal edildi';
-	@override String get shaderImportFailed => 'Şeyder idxal edilə bilmədi';
-	@override String get deleteShader => 'Şeyderi sil';
+	@override String get importShader => 'Åžeyder idxal et';
+	@override String get customShaderDescription => 'XÃ¼susi GLSL ÅŸeyderi';
+	@override String get shaderImported => 'Åžeyder idxal edildi';
+	@override String get shaderImportFailed => 'Åžeyder idxal edilÉ™ bilmÉ™di';
+	@override String get deleteShader => 'Åžeyderi sil';
 	@override String deleteShaderConfirm({required Object name}) => '"${name}" silinsin?';
 }
 
@@ -2054,14 +2054,14 @@ class _Translations$companionRemote$az extends Translations$companionRemote$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Köməkçi pult';
-	@override String connectedTo({required Object name}) => '${name} cihazına qoşuldu';
-	@override String get unknownDevice => 'Bilinməyən cihaz';
+	@override String get title => 'KÃ¶mÉ™kÃ§i pult';
+	@override String connectedTo({required Object name}) => '${name} cihazÄ±na qoÅŸuldu';
+	@override String get unknownDevice => 'BilinmÉ™yÉ™n cihaz';
 	@override late final _Translations$companionRemote$session$az session = _Translations$companionRemote$session$az._(_root);
 	@override late final _Translations$companionRemote$pairing$az pairing = _Translations$companionRemote$pairing$az._(_root);
 	@override late final _Translations$companionRemote$remote$az remote = _Translations$companionRemote$remote$az._(_root);
 	@override late final _Translations$companionRemote$errors$az errors = _Translations$companionRemote$errors$az._(_root);
-	@override String get closedBeforeAuth => 'Bağlantı autentifikasiyadan əvvəl bağlandı';
+	@override String get closedBeforeAuth => 'BaÄŸlantÄ± autentifikasiyadan É™vvÉ™l baÄŸlandÄ±';
 }
 
 // Path: videoSettings
@@ -2071,30 +2071,30 @@ class _Translations$videoSettings$az extends Translations$videoSettings$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get playbackSpeed => 'Oynatma sürəti';
+	@override String get playbackSpeed => 'Oynatma sÃ¼rÉ™ti';
 	@override String get normalSpeed => 'Normal';
 	@override String sleepTimerActive({required Object duration}) => 'Aktivdir (${duration})';
 	@override String get zoom => 'Miqyas';
 	@override String get sleepTimer => 'Yuxu taymeri';
-	@override String get audioSync => 'Səs sinxronizasiyası';
-	@override String get subtitleSync => 'Altyazı sinxronizasiyası';
+	@override String get audioSync => 'SÉ™s sinxronizasiyasÄ±';
+	@override String get subtitleSync => 'AltyazÄ± sinxronizasiyasÄ±';
 	@override String get hdr => 'HDR';
-	@override String get hdrUnsupported => 'HDR burada əlçatan deyil — bu masaüstü kompozitoru və ya video çıxışı onu ötürə bilmir.';
-	@override String get hdrToneMapping => 'HDR ton uyğunlaşdırması';
+	@override String get hdrUnsupported => 'HDR burada É™lÃ§atan deyil â€” bu masaÃ¼stÃ¼ kompozitoru vÉ™ ya video Ã§Ä±xÄ±ÅŸÄ± onu Ã¶tÃ¼rÉ™ bilmir.';
+	@override String get hdrToneMapping => 'HDR ton uyÄŸunlaÅŸdÄ±rmasÄ±';
 	@override String get hdrToneMappingCompositor => 'Kompozitor';
-	@override String get hdrToneMappingCompositorDescription => 'Mənbənin HDR metaməlumatlarını dəyişmədən ötür və ton uyğunlaşdırmasını masaüstü kompozitoruna həvalə et.';
-	@override String get hdrToneMappingPlayer => 'Oynadıcı';
-	@override String get hdrToneMappingPlayerDescription => 'Oynadıcıda tonları ekranın pik parlaqlığına uyğunlaşdır, sonra nəticəni kompozitora bildir.';
-	@override String get hdrToneMappingFailed => 'HDR ton uyğunlaşdırmasını dəyişmək olmadı — əvvəlki rejim hələ də aktivdir.';
-	@override String get audioOutput => 'Səs çıxışı';
-	@override String get performanceOverlay => 'Məhsuldarlıq paneli';
+	@override String get hdrToneMappingCompositorDescription => 'MÉ™nbÉ™nin HDR metamÉ™lumatlarÄ±nÄ± dÉ™yiÅŸmÉ™dÉ™n Ã¶tÃ¼r vÉ™ ton uyÄŸunlaÅŸdÄ±rmasÄ±nÄ± masaÃ¼stÃ¼ kompozitoruna hÉ™valÉ™ et.';
+	@override String get hdrToneMappingPlayer => 'OynadÄ±cÄ±';
+	@override String get hdrToneMappingPlayerDescription => 'OynadÄ±cÄ±da tonlarÄ± ekranÄ±n pik parlaqlÄ±ÄŸÄ±na uyÄŸunlaÅŸdÄ±r, sonra nÉ™ticÉ™ni kompozitora bildir.';
+	@override String get hdrToneMappingFailed => 'HDR ton uyÄŸunlaÅŸdÄ±rmasÄ±nÄ± dÉ™yiÅŸmÉ™k olmadÄ± â€” É™vvÉ™lki rejim hÉ™lÉ™ dÉ™ aktivdir.';
+	@override String get audioOutput => 'SÉ™s Ã§Ä±xÄ±ÅŸÄ±';
+	@override String get performanceOverlay => 'MÉ™hsuldarlÄ±q paneli';
 	@override String get audioOutputDolbyAtmos => 'Dolby Atmos';
 	@override String get audioOutputDolbyAudio => 'Dolby Audio';
-	@override String get audioOutputSurround => 'Əhatəli səs';
-	@override String get audioOutputSpatial => 'Məkan səsi';
+	@override String get audioOutputSurround => 'ÆhatÉ™li sÉ™s';
+	@override String get audioOutputSpatial => 'MÉ™kan sÉ™si';
 	@override String get audioOutputStereo => 'Stereo';
-	@override String get audioNormalization => 'Səsin gurluğunu normallaşdır';
-	@override String get audioNormalizationDisablesPassthrough => 'Səsi PCM-ə dekodlayır; bu aktivkən birbaşa ötürmə söndürülür';
+	@override String get audioNormalization => 'SÉ™sin gurluÄŸunu normallaÅŸdÄ±r';
+	@override String get audioNormalizationDisablesPassthrough => 'SÉ™si PCM-É™ dekodlayÄ±r; bu aktivkÉ™n birbaÅŸa Ã¶tÃ¼rmÉ™ sÃ¶ndÃ¼rÃ¼lÃ¼r';
 }
 
 // Path: performanceOverlay
@@ -2104,59 +2104,59 @@ class _Translations$performanceOverlay$az extends Translations$performanceOverla
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get color => 'Rəng';
-	@override String get performance => 'Məhsuldarlıq';
+	@override String get color => 'RÉ™ng';
+	@override String get performance => 'MÉ™hsuldarlÄ±q';
 	@override String get buffer => 'Bufer';
-	@override String get app => 'Tətbiq';
-	@override String get decoder => 'Çözücü';
-	@override String get rawDecoder => 'Xam çözücü';
-	@override String get tunneling => 'Tünelləmə';
-	@override String get passthrough => 'Birbaşa ötürmə';
-	@override String get aspect => 'Nisbət';
-	@override String get rotation => 'Dönmə';
-	@override String get dvSource => 'DV mənbəyi';
+	@override String get app => 'TÉ™tbiq';
+	@override String get decoder => 'Ã‡Ã¶zÃ¼cÃ¼';
+	@override String get rawDecoder => 'Xam Ã§Ã¶zÃ¼cÃ¼';
+	@override String get tunneling => 'TÃ¼nellÉ™mÉ™';
+	@override String get passthrough => 'BirbaÅŸa Ã¶tÃ¼rmÉ™';
+	@override String get aspect => 'NisbÉ™t';
+	@override String get rotation => 'DÃ¶nmÉ™';
+	@override String get dvSource => 'DV mÉ™nbÉ™yi';
 	@override String get dvPath => 'DV yolu';
-	@override String get dvRouteDecoder => 'Dolby Vision çözücüsü';
-	@override String get dvRouteDecoderP81 => 'Dolby Vision çözücüsü (P7→8.1)';
-	@override String get dvRouteBaseLayer => 'Baza təbəqə';
-	@override String get dvRouteBaseLayerHdr10 => 'HDR10 baza təbəqə';
-	@override String get dvRouteBaseLayerHlg => 'HLG baza təbəqə';
-	@override String get dvRouteBaseLayerSdr => 'SDR baza təbəqə';
-	@override String get dvRouteReshaped => 'RPU ilə yenidən formalaşdırılıb (gpu-next)';
-	@override String get p7Conversion => 'P7 çevrilməsi';
-	@override String get sampleRate => 'Diskretləşdirmə tezliyi';
-	@override String get pixelFormat => 'Piksel formatı';
-	@override String get hwFormat => 'HW formatı';
+	@override String get dvRouteDecoder => 'Dolby Vision Ã§Ã¶zÃ¼cÃ¼sÃ¼';
+	@override String get dvRouteDecoderP81 => 'Dolby Vision Ã§Ã¶zÃ¼cÃ¼sÃ¼ (P7â†’8.1)';
+	@override String get dvRouteBaseLayer => 'Baza tÉ™bÉ™qÉ™';
+	@override String get dvRouteBaseLayerHdr10 => 'HDR10 baza tÉ™bÉ™qÉ™';
+	@override String get dvRouteBaseLayerHlg => 'HLG baza tÉ™bÉ™qÉ™';
+	@override String get dvRouteBaseLayerSdr => 'SDR baza tÉ™bÉ™qÉ™';
+	@override String get dvRouteReshaped => 'RPU ilÉ™ yenidÉ™n formalaÅŸdÄ±rÄ±lÄ±b (gpu-next)';
+	@override String get p7Conversion => 'P7 Ã§evrilmÉ™si';
+	@override String get sampleRate => 'DiskretlÉ™ÅŸdirmÉ™ tezliyi';
+	@override String get pixelFormat => 'Piksel formatÄ±';
+	@override String get hwFormat => 'HW formatÄ±';
 	@override String get matrix => 'Matrisa';
-	@override String get primaries => 'Əsas rənglər';
-	@override String get transfer => 'Ötürmə';
+	@override String get primaries => 'Æsas rÉ™nglÉ™r';
+	@override String get transfer => 'Ã–tÃ¼rmÉ™';
 	@override String get renderFps => 'Emal FPS-i';
 	@override String get displayFps => 'Ekran FPS-i';
-	@override String get avSync => 'A/V Eyniləşdirilməsi';
-	@override String get dropped => 'İtirilmiş kadrlar';
-	@override String get dvRpus => 'DV RPU-ları';
+	@override String get avSync => 'A/V EynilÉ™ÅŸdirilmÉ™si';
+	@override String get dropped => 'Ä°tirilmiÅŸ kadrlar';
+	@override String get dvRpus => 'DV RPU-larÄ±';
 	@override String get dvRpuAverage => 'DV RPU Ort.';
-	@override String get dvSampleAverage => 'DV Nümunə Ort.';
+	@override String get dvSampleAverage => 'DV NÃ¼munÉ™ Ort.';
 	@override String get maxLuma => 'Maks Luma';
 	@override String get minLuma => 'Min Luma';
 	@override String get maxCll => 'MaxCLL';
 	@override String get maxFall => 'MaxFALL';
-	@override String get cacheUsed => 'İstifadə olunan keş';
-	@override String get cacheLimit => 'Keş limiti';
-	@override String get speed => 'Sürət';
-	@override String get player => 'Oynadıcı';
-	@override String get memory => 'Yaddaş';
-	@override String get uiFps => 'Arayüz (UI) FPS-i';
+	@override String get cacheUsed => 'Ä°stifadÉ™ olunan keÅŸ';
+	@override String get cacheLimit => 'KeÅŸ limiti';
+	@override String get speed => 'SÃ¼rÉ™t';
+	@override String get player => 'OynadÄ±cÄ±';
+	@override String get memory => 'YaddaÅŸ';
+	@override String get uiFps => 'ArayÃ¼z (UI) FPS-i';
 	@override String get fps => 'FPS';
 	@override String get decoderAndroidHw => 'Android HW';
 	@override String get decoderNvidiaHw => 'NVIDIA HW';
 	@override String get decoderQualcommHw => 'Qualcomm HW';
 	@override String get decoderMediatekHw => 'MediaTek HW';
 	@override String get decoderExynosHw => 'Exynos HW';
-	@override String get decoderSoftware => 'Proqram təminatı';
-	@override String get decoderHardware => 'Aparat təminatı';
+	@override String get decoderSoftware => 'Proqram tÉ™minatÄ±';
+	@override String get decoderHardware => 'Aparat tÉ™minatÄ±';
 	@override String get tunnelingActive => 'Aktiv';
-	@override String dvRpuFailed({required Object converted, required Object failures}) => '${converted} (${failures} uğursuz)';
+	@override String dvRpuFailed({required Object converted, required Object failures}) => '${converted} (${failures} uÄŸursuz)';
 }
 
 // Path: externalPlayer
@@ -2166,22 +2166,22 @@ class _Translations$externalPlayer$az extends Translations$externalPlayer$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Xarici oynadıcı';
-	@override String get useExternalPlayer => 'Xarici oynadıcı istifadə et';
-	@override String get useExternalPlayerDescription => 'Videoları başqa tətbiqdə açın';
-	@override String get selectPlayer => 'Oynadıcı seç';
-	@override String get customPlayers => 'Xüsusi oynadıcılar';
+	@override String get title => 'Xarici oynadÄ±cÄ±';
+	@override String get useExternalPlayer => 'Xarici oynadÄ±cÄ± istifadÉ™ et';
+	@override String get useExternalPlayerDescription => 'VideolarÄ± baÅŸqa tÉ™tbiqdÉ™ aÃ§Ä±n';
+	@override String get selectPlayer => 'OynadÄ±cÄ± seÃ§';
+	@override String get customPlayers => 'XÃ¼susi oynadÄ±cÄ±lar';
 	@override String get systemDefault => 'Sistem defoltu';
-	@override String get addCustomPlayer => 'Xüsusi oynadıcı əlavə et';
-	@override String get playerName => 'Oynadıcı adı';
-	@override String get playerNameHint => 'Mənim oynadıcım';
-	@override String get playerCommand => 'Əmr';
-	@override String get playerPackage => 'Paket adı';
+	@override String get addCustomPlayer => 'XÃ¼susi oynadÄ±cÄ± É™lavÉ™ et';
+	@override String get playerName => 'OynadÄ±cÄ± adÄ±';
+	@override String get playerNameHint => 'MÉ™nim oynadÄ±cÄ±m';
+	@override String get playerCommand => 'Æmr';
+	@override String get playerPackage => 'Paket adÄ±';
 	@override String get playerUrlScheme => 'URL sxemi';
-	@override String get off => 'Söndürülüb';
-	@override String get launchFailed => 'Xarici oynadıcı açıla bilmədi';
-	@override String appNotInstalled({required Object name}) => '${name} quraşdırılmayıb';
-	@override String get playInExternalPlayer => 'Xarici oynadıcıda oynat';
+	@override String get off => 'SÃ¶ndÃ¼rÃ¼lÃ¼b';
+	@override String get launchFailed => 'Xarici oynadÄ±cÄ± aÃ§Ä±la bilmÉ™di';
+	@override String appNotInstalled({required Object name}) => '${name} quraÅŸdÄ±rÄ±lmayÄ±b';
+	@override String get playInExternalPlayer => 'Xarici oynadÄ±cÄ±da oynat';
 }
 
 // Path: metadataEdit
@@ -2191,81 +2191,81 @@ class _Translations$metadataEdit$az extends Translations$metadataEdit$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get editMetadata => 'Düzəliş et...';
-	@override String get screenTitle => 'Meta-məlumatlara düzəliş et';
-	@override String get basicInfo => 'Əsas məlumatlar';
-	@override String get artwork => 'Şəkillər/Posterlər';
-	@override String get advancedSettings => 'Təkmilləşdirilmiş tənzimləmələr';
-	@override String get title => 'Başlıq';
-	@override String get sortTitle => 'Sıralama başlığı';
-	@override String get originalTitle => 'Orijinal başlıq';
-	@override String get releaseDate => 'Buraxılış tarixi';
-	@override String get contentRating => 'Məzmun reytinqi';
+	@override String get editMetadata => 'DÃ¼zÉ™liÅŸ et...';
+	@override String get screenTitle => 'Meta-mÉ™lumatlara dÃ¼zÉ™liÅŸ et';
+	@override String get basicInfo => 'Æsas mÉ™lumatlar';
+	@override String get artwork => 'ÅžÉ™killÉ™r/PosterlÉ™r';
+	@override String get advancedSettings => 'TÉ™kmillÉ™ÅŸdirilmiÅŸ tÉ™nzimlÉ™mÉ™lÉ™r';
+	@override String get title => 'BaÅŸlÄ±q';
+	@override String get sortTitle => 'SÄ±ralama baÅŸlÄ±ÄŸÄ±';
+	@override String get originalTitle => 'Orijinal baÅŸlÄ±q';
+	@override String get releaseDate => 'BuraxÄ±lÄ±ÅŸ tarixi';
+	@override String get contentRating => 'MÉ™zmun reytinqi';
 	@override String get studio => 'Studiya';
 	@override String get tagline => 'Deviz/Slogan';
-	@override String get summary => 'Məzmun/Xülasə';
+	@override String get summary => 'MÉ™zmun/XÃ¼lasÉ™';
 	@override String get poster => 'Poster';
 	@override String get background => 'Arxa fon';
 	@override String get logo => 'Loqo';
-	@override String get squareArt => 'Kvadrat şəkil';
-	@override String get selectPoster => 'Poster seç';
-	@override String get selectBackground => 'Arxa fon seç';
-	@override String get selectLogo => 'Loqo seç';
-	@override String get selectSquareArt => 'Kvadrat şəkil seç';
-	@override String get fromUrl => 'URL-dən';
-	@override String get uploadFile => 'Fayl yüklə';
-	@override String get enterImageUrl => 'Şəkil URL-i daxil edin';
-	@override String get imageUrl => 'Şəkil URL-i';
-	@override String get metadataUpdated => 'Meta-məlumatlar yeniləndi';
-	@override String get metadataUpdateFailed => 'Meta-məlumatlar yenilənə bilmədi';
-	@override String get artworkUpdated => 'Şəkillər yeniləndi';
-	@override String get artworkUpdateFailed => 'Şəkillər yenilənə bilmədi';
-	@override String get noArtworkAvailable => 'Şəkil əlçatan deyil';
-	@override String artworkOption({required Object index}) => 'Şəkil seçimi ${index}';
-	@override String selectedArtworkOption({required Object index}) => 'Şəkil seçimi ${index}, seçildi';
-	@override String get notSet => 'Təyin edilməyib';
+	@override String get squareArt => 'Kvadrat ÅŸÉ™kil';
+	@override String get selectPoster => 'Poster seÃ§';
+	@override String get selectBackground => 'Arxa fon seÃ§';
+	@override String get selectLogo => 'Loqo seÃ§';
+	@override String get selectSquareArt => 'Kvadrat ÅŸÉ™kil seÃ§';
+	@override String get fromUrl => 'URL-dÉ™n';
+	@override String get uploadFile => 'Fayl yÃ¼klÉ™';
+	@override String get enterImageUrl => 'ÅžÉ™kil URL-i daxil edin';
+	@override String get imageUrl => 'ÅžÉ™kil URL-i';
+	@override String get metadataUpdated => 'Meta-mÉ™lumatlar yenilÉ™ndi';
+	@override String get metadataUpdateFailed => 'Meta-mÉ™lumatlar yenilÉ™nÉ™ bilmÉ™di';
+	@override String get artworkUpdated => 'ÅžÉ™killÉ™r yenilÉ™ndi';
+	@override String get artworkUpdateFailed => 'ÅžÉ™killÉ™r yenilÉ™nÉ™ bilmÉ™di';
+	@override String get noArtworkAvailable => 'ÅžÉ™kil É™lÃ§atan deyil';
+	@override String artworkOption({required Object index}) => 'ÅžÉ™kil seÃ§imi ${index}';
+	@override String selectedArtworkOption({required Object index}) => 'ÅžÉ™kil seÃ§imi ${index}, seÃ§ildi';
+	@override String get notSet => 'TÉ™yin edilmÉ™yib';
 	@override String get libraryDefault => 'Kitabxana defoltu';
 	@override String get accountDefault => 'Hesab defoltu';
 	@override String get seriesDefault => 'Serial defoltu';
-	@override String get episodeSorting => 'Seriya sıralaması';
-	@override String get oldestFirst => 'Əvvəlcə ən köhnə';
-	@override String get newestFirst => 'Əvvəlcə ən yeni';
+	@override String get episodeSorting => 'Seriya sÄ±ralamasÄ±';
+	@override String get oldestFirst => 'ÆvvÉ™lcÉ™ É™n kÃ¶hnÉ™';
+	@override String get newestFirst => 'ÆvvÉ™lcÉ™ É™n yeni';
 	@override String get keep => 'Saxla';
-	@override String get allEpisodes => 'Bütün seriyalar';
-	@override String latestEpisodes({required Object count}) => 'Ən son ${count} seriya';
-	@override String get latestEpisode => 'Ən son seriya';
-	@override String episodesAddedPastDays({required Object count}) => 'Son ${count} gündə əlavə olunan seriyalar';
-	@override String get deleteAfterPlaying => 'Oynatdıqdan sonra seriyaları sil';
-	@override String get never => 'Heç vaxt';
-	@override String get afterADay => 'Bir gün sonra';
-	@override String get afterAWeek => 'Bir həftə sonra';
+	@override String get allEpisodes => 'BÃ¼tÃ¼n seriyalar';
+	@override String latestEpisodes({required Object count}) => 'Æn son ${count} seriya';
+	@override String get latestEpisode => 'Æn son seriya';
+	@override String episodesAddedPastDays({required Object count}) => 'Son ${count} gÃ¼ndÉ™ É™lavÉ™ olunan seriyalar';
+	@override String get deleteAfterPlaying => 'OynatdÄ±qdan sonra seriyalarÄ± sil';
+	@override String get never => 'HeÃ§ vaxt';
+	@override String get afterADay => 'Bir gÃ¼n sonra';
+	@override String get afterAWeek => 'Bir hÉ™ftÉ™ sonra';
 	@override String get afterAMonth => 'Bir ay sonra';
-	@override String get onNextRefresh => 'Növbəti yenilənmədə';
-	@override String get seasons => 'Mövsümlər';
-	@override String get show => 'Göstər';
-	@override String get hide => 'Gizlət';
-	@override String get episodeOrdering => 'Seriya ardıcıllığı';
-	@override String get tmdbAiring => 'The Movie Database (Yayımlanma)';
-	@override String get tvdbAiring => 'TheTVDB (Yayımlanma)';
-	@override String get tvdbAbsolute => 'TheTVDB (Mütləq)';
-	@override String get metadataLanguage => 'Meta-məlumat dili';
-	@override String get useOriginalTitle => 'Orijinal başlığı istifadə et';
-	@override String get preferredAudioLanguage => 'Üstünlük verilən səs dili';
-	@override String get preferredSubtitleLanguage => 'Üstünlük verilən altyazı dili';
-	@override String get subtitleMode => 'Avtomatik altyazı seçim rejimi';
-	@override String get manuallySelected => 'Əl ilə seçilmiş';
-	@override String get shownWithForeignAudio => 'Xarici səs olduqda göstərilən';
-	@override String get alwaysEnabled => 'Həmişə aktivdir';
-	@override String get tags => 'Teqlər';
-	@override String get addTag => 'Teq əlavə et';
+	@override String get onNextRefresh => 'NÃ¶vbÉ™ti yenilÉ™nmÉ™dÉ™';
+	@override String get seasons => 'MÃ¶vsÃ¼mlÉ™r';
+	@override String get show => 'GÃ¶stÉ™r';
+	@override String get hide => 'GizlÉ™t';
+	@override String get episodeOrdering => 'Seriya ardÄ±cÄ±llÄ±ÄŸÄ±';
+	@override String get tmdbAiring => 'The Movie Database (YayÄ±mlanma)';
+	@override String get tvdbAiring => 'TheTVDB (YayÄ±mlanma)';
+	@override String get tvdbAbsolute => 'TheTVDB (MÃ¼tlÉ™q)';
+	@override String get metadataLanguage => 'Meta-mÉ™lumat dili';
+	@override String get useOriginalTitle => 'Orijinal baÅŸlÄ±ÄŸÄ± istifadÉ™ et';
+	@override String get preferredAudioLanguage => 'ÃœstÃ¼nlÃ¼k verilÉ™n sÉ™s dili';
+	@override String get preferredSubtitleLanguage => 'ÃœstÃ¼nlÃ¼k verilÉ™n altyazÄ± dili';
+	@override String get subtitleMode => 'Avtomatik altyazÄ± seÃ§im rejimi';
+	@override String get manuallySelected => 'Æl ilÉ™ seÃ§ilmiÅŸ';
+	@override String get shownWithForeignAudio => 'Xarici sÉ™s olduqda gÃ¶stÉ™rilÉ™n';
+	@override String get alwaysEnabled => 'HÉ™miÅŸÉ™ aktivdir';
+	@override String get tags => 'TeqlÉ™r';
+	@override String get addTag => 'Teq É™lavÉ™ et';
 	@override String get genre => 'Janr';
 	@override String get director => 'Rejissor';
 	@override String get writer => 'Ssenarist';
-	@override String get producer => 'Prodüser';
-	@override String get country => 'Ölkə';
+	@override String get producer => 'ProdÃ¼ser';
+	@override String get country => 'Ã–lkÉ™';
 	@override String get collection => 'Kolleksiya';
 	@override String get label => 'Etiket';
-	@override String get quickTag => 'Sürətli etiket...';
+	@override String get quickTag => 'SÃ¼rÉ™tli etiket...';
 }
 
 // Path: matchScreen
@@ -2275,18 +2275,18 @@ class _Translations$matchScreen$az extends Translations$matchScreen$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get match => 'Uyğunlaşdır...';
-	@override String get fixMatch => 'Uyğunluğu düzəlt...';
-	@override String get unmatch => 'Uyğunluğu ləğv et';
-	@override String get unmatchConfirm => 'Bu uyğunluq təmizlənsin? Yenidən uyğunlaşdırılana qədər Plex onu uyğunlaşdırılmamış sayacaq.';
-	@override String get unmatchSuccess => 'Element uyğunluğu ləğv edildi';
-	@override String get unmatchFailed => 'Uyğunluq ləğv edilə bilmədi';
-	@override String get matchApplied => 'Uyğunluq tətbiq edildi';
-	@override String get matchFailed => 'Uyğunluq tətbiq edilə bilmədi';
+	@override String get match => 'UyÄŸunlaÅŸdÄ±r...';
+	@override String get fixMatch => 'UyÄŸunluÄŸu dÃ¼zÉ™lt...';
+	@override String get unmatch => 'UyÄŸunluÄŸu lÉ™ÄŸv et';
+	@override String get unmatchConfirm => 'Bu uyÄŸunluq tÉ™mizlÉ™nsin? YenidÉ™n uyÄŸunlaÅŸdÄ±rÄ±lana qÉ™dÉ™r Plex onu uyÄŸunlaÅŸdÄ±rÄ±lmamÄ±ÅŸ sayacaq.';
+	@override String get unmatchSuccess => 'Element uyÄŸunluÄŸu lÉ™ÄŸv edildi';
+	@override String get unmatchFailed => 'UyÄŸunluq lÉ™ÄŸv edilÉ™ bilmÉ™di';
+	@override String get matchApplied => 'UyÄŸunluq tÉ™tbiq edildi';
+	@override String get matchFailed => 'UyÄŸunluq tÉ™tbiq edilÉ™ bilmÉ™di';
 	@override String get titleHint => 'Ad';
-	@override String get yearHint => 'İl';
+	@override String get yearHint => 'Ä°l';
 	@override String get search => 'Axtar';
-	@override String get noMatchesFound => 'Uyğunluq tapılmadı';
+	@override String get noMatchesFound => 'UyÄŸunluq tapÄ±lmadÄ±';
 }
 
 // Path: serverTasks
@@ -2296,9 +2296,9 @@ class _Translations$serverTasks$az extends Translations$serverTasks$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Server tapşırıqları';
-	@override String get failedToLoad => 'Tapşırıqlar yüklənə bilmədi';
-	@override String get noTasks => 'İcra olunan tapşırıq yoxdur';
+	@override String get title => 'Server tapÅŸÄ±rÄ±qlarÄ±';
+	@override String get failedToLoad => 'TapÅŸÄ±rÄ±qlar yÃ¼klÉ™nÉ™ bilmÉ™di';
+	@override String get noTasks => 'Ä°cra olunan tapÅŸÄ±rÄ±q yoxdur';
 }
 
 // Path: trakt
@@ -2309,14 +2309,14 @@ class _Translations$trakt$az extends Translations$trakt$en {
 
 	// Translations
 	@override String get title => 'Trakt';
-	@override String get connected => 'Qoşuldu';
-	@override String connectedAs({required Object username}) => '@${username} olaraq qoşuldu';
-	@override String get disconnectConfirm => 'Trakt hesabı ayırılsın?';
-	@override String get disconnectConfirmBody => 'Plezy Trakt-a məlumat göndərməyi dayandıracaq.';
-	@override String get scrobble => 'Real vaxt rejimində izləmə';
-	@override String get scrobbleDescription => 'Oynatma zamanı Trakt-a məlumat göndər.';
-	@override String get watchedSync => 'Baxış statusunu eyniləşdir';
-	@override String get watchedSyncDescription => 'Plezy-də baxıldı işarələdikdə Trakt-da da işarələnsin.';
+	@override String get connected => 'QoÅŸuldu';
+	@override String connectedAs({required Object username}) => '@${username} olaraq qoÅŸuldu';
+	@override String get disconnectConfirm => 'Trakt hesabÄ± ayÄ±rÄ±lsÄ±n?';
+	@override String get disconnectConfirmBody => 'Frenzy Trakt-a mÉ™lumat gÃ¶ndÉ™rmÉ™yi dayandÄ±racaq.';
+	@override String get scrobble => 'Real vaxt rejimindÉ™ izlÉ™mÉ™';
+	@override String get scrobbleDescription => 'Oynatma zamanÄ± Trakt-a mÉ™lumat gÃ¶ndÉ™r.';
+	@override String get watchedSync => 'BaxÄ±ÅŸ statusunu eynilÉ™ÅŸdir';
+	@override String get watchedSyncDescription => 'Frenzy-dÉ™ baxÄ±ldÄ± iÅŸarÉ™lÉ™dikdÉ™ Trakt-da da iÅŸarÉ™lÉ™nsin.';
 }
 
 // Path: seerr
@@ -2327,55 +2327,55 @@ class _Translations$seerr$az extends Translations$seerr$en {
 
 	// Translations
 	@override String get title => 'Seerr';
-	@override String get connectTitle => 'Seerr qoş';
+	@override String get connectTitle => 'Seerr qoÅŸ';
 	@override String get serverUrl => 'Server URL-i';
-	@override String get serverUrlHelper => 'Seerr ünvanınız';
+	@override String get serverUrlHelper => 'Seerr Ã¼nvanÄ±nÄ±z';
 	@override String get checkServer => 'Davam et';
-	@override String get signInWithJellyfin => 'Jellyfin ilə daxil ol';
-	@override String get signInWithEmby => 'Emby ilə daxil ol';
-	@override String get signInWithLocal => 'Yerli hesab istifadə et';
-	@override String get email => 'E-poçt';
-	@override String get noSignInMethods => 'Bu Seerr dəstəklənən daxil olma üsulu təklif etmir.';
-	@override String get instance => 'Nüsxə';
-	@override String get disconnectConfirm => 'Seerr ayırılsın?';
-	@override String get disconnectConfirmBody => 'Plezy bu Seerr serverini unudacaq. İstənilən vaxt yenidən qoşula bilərsiniz.';
-	@override String get request => 'Sorğu göndər';
-	@override String get request4k => '4K sorğu göndər';
-	@override String get seasons => 'Mövsümlər';
-	@override String get allSeasons => 'Bütün mövsümlər';
-	@override String get advancedOptions => 'Təkmilləşdirilmiş';
-	@override String get destinationServer => 'Hədəf server';
-	@override String get qualityProfile => 'Keyfiyyət profili';
-	@override String get rootFolder => 'Kök qovluq';
+	@override String get signInWithJellyfin => 'Jellyfin ilÉ™ daxil ol';
+	@override String get signInWithEmby => 'Emby ilÉ™ daxil ol';
+	@override String get signInWithLocal => 'Yerli hesab istifadÉ™ et';
+	@override String get email => 'E-poÃ§t';
+	@override String get noSignInMethods => 'Bu Seerr dÉ™stÉ™klÉ™nÉ™n daxil olma Ã¼sulu tÉ™klif etmir.';
+	@override String get instance => 'NÃ¼sxÉ™';
+	@override String get disconnectConfirm => 'Seerr ayÄ±rÄ±lsÄ±n?';
+	@override String get disconnectConfirmBody => 'Frenzy bu Seerr serverini unudacaq. Ä°stÉ™nilÉ™n vaxt yenidÉ™n qoÅŸula bilÉ™rsiniz.';
+	@override String get request => 'SorÄŸu gÃ¶ndÉ™r';
+	@override String get request4k => '4K sorÄŸu gÃ¶ndÉ™r';
+	@override String get seasons => 'MÃ¶vsÃ¼mlÉ™r';
+	@override String get allSeasons => 'BÃ¼tÃ¼n mÃ¶vsÃ¼mlÉ™r';
+	@override String get advancedOptions => 'TÉ™kmillÉ™ÅŸdirilmiÅŸ';
+	@override String get destinationServer => 'HÉ™dÉ™f server';
+	@override String get qualityProfile => 'KeyfiyyÉ™t profili';
+	@override String get rootFolder => 'KÃ¶k qovluq';
 	@override String get languageProfile => 'Dil profili';
-	@override String get tags => 'Teqlər';
+	@override String get tags => 'TeqlÉ™r';
 	@override String get noTags => 'Teq yoxdur';
 	@override String defaultOption({required Object name}) => '${name} (Defolt)';
 	@override String get animeNote => 'Bu serial animedir.';
-	@override String get requestSubmitted => 'Sorğu göndərildi';
-	@override String requestFailed({required Object error}) => 'Sorğu uğursuz oldu: ${error}';
-	@override String get requestsLoadFailed => 'Seçimlər yüklənə bilmədi';
-	@override String get nothingToRequest => 'Hər şey artıq var və ya sorğu göndərilib.';
-	@override String get statusAvailable => 'Əlçatandır';
-	@override String get statusPartiallyAvailable => 'Hissəvi əlçatandır';
-	@override String get statusRequested => 'Sorğu göndərildi';
+	@override String get requestSubmitted => 'SorÄŸu gÃ¶ndÉ™rildi';
+	@override String requestFailed({required Object error}) => 'SorÄŸu uÄŸursuz oldu: ${error}';
+	@override String get requestsLoadFailed => 'SeÃ§imlÉ™r yÃ¼klÉ™nÉ™ bilmÉ™di';
+	@override String get nothingToRequest => 'HÉ™r ÅŸey artÄ±q var vÉ™ ya sorÄŸu gÃ¶ndÉ™rilib.';
+	@override String get statusAvailable => 'ÆlÃ§atandÄ±r';
+	@override String get statusPartiallyAvailable => 'HissÉ™vi É™lÃ§atandÄ±r';
+	@override String get statusRequested => 'SorÄŸu gÃ¶ndÉ™rildi';
 	@override String get statusProcessing => 'Emal edilir';
-	@override String get statusBlocklisted => 'Bloklanmış';
-	@override String couldNotReach({required Object url, required Object error}) => '${url} ünvanına çatmaq olmadı: ${error}';
-	@override String noInstanceAtUrl({required Object url, required Object status}) => '${url} ünvanında Seerr instansiyası yoxdur (HTTP ${status})';
-	@override String get behindAuthProxy => 'Seerr əvəzinə autentifikasiya edən tərs proksi (SSO və ya HTTP auth) cavab verdi. Plezy onun vasitəsilə daxil ola bilmir: bu tətbiq üçün Seerr-in /api/v1 yolunun proksini yan keçməsinə icazə verin və ya Seerr-ə birbaşa çatan ünvan istifadə edin.';
-	@override String get invalidUrl => 'https://seerr.example.com kimi server ünvanı daxil edin';
-	@override String get quickConnectUnsupported => 'Bu Seerr nüsxəsi Sürətli Qoşulmanı dəstəkləmir. Seerr 3.4 və ya daha yeni versiya tələb olunur.';
-	@override String get notInitialized => 'Bu Seerr instansiyasının ilkin quraşdırılması tamamlanmayıb';
-	@override String get noPlexTokenForReauth => 'Yenidən daxil olmaq üçün Plex tokeni mövcud deyil';
-	@override String get noStoredCredentials => 'Yenidən daxil olmaq üçün yadda saxlanmış giriş məlumatları mövcud deyil';
-	@override String get signInRejected => 'Daxil olma rədd edildi';
-	@override String get noSessionCookie => 'Seerr sessiya kukisi yaratmadı';
-	@override String get freshCookieRejected => 'Seerr yeni sessiya kukisini rədd etdi';
-	@override String get noUserInformation => 'Seerr istifadəçi məlumatlarını qaytarmadı';
-	@override String get sessionRejectedAfterReauth => 'Yenidən daxil olduqdan sonra sessiya rədd edildi';
-	@override String get permissionDenied => 'Seerr bu əməliyyatı rədd etdi: hesabınızda artıq tələb olunan icazə yoxdur';
-	@override String get permissionRevoked => 'Bunu sorğulamaq üçün artıq icazəniz yoxdur';
+	@override String get statusBlocklisted => 'BloklanmÄ±ÅŸ';
+	@override String couldNotReach({required Object url, required Object error}) => '${url} Ã¼nvanÄ±na Ã§atmaq olmadÄ±: ${error}';
+	@override String noInstanceAtUrl({required Object url, required Object status}) => '${url} Ã¼nvanÄ±nda Seerr instansiyasÄ± yoxdur (HTTP ${status})';
+	@override String get behindAuthProxy => 'Seerr É™vÉ™zinÉ™ autentifikasiya edÉ™n tÉ™rs proksi (SSO vÉ™ ya HTTP auth) cavab verdi. Frenzy onun vasitÉ™silÉ™ daxil ola bilmir: bu tÉ™tbiq Ã¼Ã§Ã¼n Seerr-in /api/v1 yolunun proksini yan keÃ§mÉ™sinÉ™ icazÉ™ verin vÉ™ ya Seerr-É™ birbaÅŸa Ã§atan Ã¼nvan istifadÉ™ edin.';
+	@override String get invalidUrl => 'https://seerr.example.com kimi server Ã¼nvanÄ± daxil edin';
+	@override String get quickConnectUnsupported => 'Bu Seerr nÃ¼sxÉ™si SÃ¼rÉ™tli QoÅŸulmanÄ± dÉ™stÉ™klÉ™mir. Seerr 3.4 vÉ™ ya daha yeni versiya tÉ™lÉ™b olunur.';
+	@override String get notInitialized => 'Bu Seerr instansiyasÄ±nÄ±n ilkin quraÅŸdÄ±rÄ±lmasÄ± tamamlanmayÄ±b';
+	@override String get noPlexTokenForReauth => 'YenidÉ™n daxil olmaq Ã¼Ã§Ã¼n Plex tokeni mÃ¶vcud deyil';
+	@override String get noStoredCredentials => 'YenidÉ™n daxil olmaq Ã¼Ã§Ã¼n yadda saxlanmÄ±ÅŸ giriÅŸ mÉ™lumatlarÄ± mÃ¶vcud deyil';
+	@override String get signInRejected => 'Daxil olma rÉ™dd edildi';
+	@override String get noSessionCookie => 'Seerr sessiya kukisi yaratmadÄ±';
+	@override String get freshCookieRejected => 'Seerr yeni sessiya kukisini rÉ™dd etdi';
+	@override String get noUserInformation => 'Seerr istifadÉ™Ã§i mÉ™lumatlarÄ±nÄ± qaytarmadÄ±';
+	@override String get sessionRejectedAfterReauth => 'YenidÉ™n daxil olduqdan sonra sessiya rÉ™dd edildi';
+	@override String get permissionDenied => 'Seerr bu É™mÉ™liyyatÄ± rÉ™dd etdi: hesabÄ±nÄ±zda artÄ±q tÉ™lÉ™b olunan icazÉ™ yoxdur';
+	@override String get permissionRevoked => 'Bunu sorÄŸulamaq Ã¼Ã§Ã¼n artÄ±q icazÉ™niz yoxdur';
 }
 
 // Path: services
@@ -2385,16 +2385,16 @@ class _Translations$services$az extends Translations$services$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Xidmətlər';
-	@override String get hubSubtitle => 'İzləmə tərəqqisini eyniləşdirin və yeni başlıqlar sorğulayın.';
-	@override String get integrations => 'İnteqrasiyalar';
-	@override String get notConnected => 'Qoşulmayıb';
-	@override String connectedAs({required Object username}) => '@${username} olaraq qoşuldu';
-	@override String get scrobble => 'Tərəqqini avtomatik izlə';
-	@override String get scrobbleDescription => 'Bir epizodu və ya filmi bitirdikdə siyahınızı yeniləyin.';
-	@override String disconnectConfirm({required Object service}) => '${service} ayırılsın?';
-	@override String disconnectConfirmBody({required Object service}) => 'Plezy ${service} yeniləməyi dayandıracaq. İstənilən vaxt yenidən qoşula bilərsiniz.';
-	@override String connectFailed({required Object service}) => '${service} qoşula bilmədi. Təzədən cəhd edin.';
+	@override String get title => 'XidmÉ™tlÉ™r';
+	@override String get hubSubtitle => 'Ä°zlÉ™mÉ™ tÉ™rÉ™qqisini eynilÉ™ÅŸdirin vÉ™ yeni baÅŸlÄ±qlar sorÄŸulayÄ±n.';
+	@override String get integrations => 'Ä°nteqrasiyalar';
+	@override String get notConnected => 'QoÅŸulmayÄ±b';
+	@override String connectedAs({required Object username}) => '@${username} olaraq qoÅŸuldu';
+	@override String get scrobble => 'TÉ™rÉ™qqini avtomatik izlÉ™';
+	@override String get scrobbleDescription => 'Bir epizodu vÉ™ ya filmi bitirdikdÉ™ siyahÄ±nÄ±zÄ± yenilÉ™yin.';
+	@override String disconnectConfirm({required Object service}) => '${service} ayÄ±rÄ±lsÄ±n?';
+	@override String disconnectConfirmBody({required Object service}) => 'Frenzy ${service} yenilÉ™mÉ™yi dayandÄ±racaq. Ä°stÉ™nilÉ™n vaxt yenidÉ™n qoÅŸula bilÉ™rsiniz.';
+	@override String connectFailed({required Object service}) => '${service} qoÅŸula bilmÉ™di. TÉ™zÉ™dÉ™n cÉ™hd edin.';
 	@override late final _Translations$services$names$az names = _Translations$services$names$az._(_root);
 	@override late final _Translations$services$simklReconnect$az simklReconnect = _Translations$services$simklReconnect$az._(_root);
 	@override late final _Translations$services$deviceCode$az deviceCode = _Translations$services$deviceCode$az._(_root);
@@ -2410,53 +2410,53 @@ class _Translations$addServer$az extends Translations$addServer$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String addMediaBrowserTitle({required Object product}) => '${product} serveri əlavə et';
-	@override String get serverUrls => 'Server URL-ləri';
-	@override String get serverUrlsHelper => 'Vergüllə ayrılmış bir neçə URL-ə icazə verilir.';
+	@override String addMediaBrowserTitle({required Object product}) => '${product} serveri É™lavÉ™ et';
+	@override String get serverUrls => 'Server URL-lÉ™ri';
+	@override String get serverUrlsHelper => 'VergÃ¼llÉ™ ayrÄ±lmÄ±ÅŸ bir neÃ§É™ URL-É™ icazÉ™ verilir.';
 	@override String get findServer => 'Server tap';
-	@override String searchingLocalMediaBrowserServers({required Object product}) => 'Yerli ${product} serverləri axtarılır...';
-	@override String localMediaBrowserServers({required Object product}) => 'Yerli ${product} serverləri';
-	@override String get username => 'İstifadəçi adı';
-	@override String get password => 'Şifrə';
+	@override String searchingLocalMediaBrowserServers({required Object product}) => 'Yerli ${product} serverlÉ™ri axtarÄ±lÄ±r...';
+	@override String localMediaBrowserServers({required Object product}) => 'Yerli ${product} serverlÉ™ri';
+	@override String get username => 'Ä°stifadÉ™Ã§i adÄ±';
+	@override String get password => 'ÅžifrÉ™';
 	@override String get signIn => 'Daxil ol';
-	@override String get change => 'Dəyişdir';
-	@override String get required => 'Tələb olunur';
-	@override String couldNotReachServer({required Object error}) => 'Serverə çatmaq olmadı: ${error}';
-	@override String signInFailed({required Object error}) => 'Daxil olma uğursuz oldu: ${error}';
-	@override String quickConnectFailed({required Object error}) => 'Sürətli Qoşulma uğursuz oldu: ${error}';
-	@override String get addPlexTitle => 'Plex ilə daxil ol';
-	@override String get pinExpired => 'PIN-in vaxtı bitdi. Lütfən təzədən cəhd edin.';
-	@override String failedToRegisterAccount({required Object error}) => 'Hesab qeydiyyatı uğursuz oldu: ${error}';
+	@override String get change => 'DÉ™yiÅŸdir';
+	@override String get required => 'TÉ™lÉ™b olunur';
+	@override String couldNotReachServer({required Object error}) => 'ServerÉ™ Ã§atmaq olmadÄ±: ${error}';
+	@override String signInFailed({required Object error}) => 'Daxil olma uÄŸursuz oldu: ${error}';
+	@override String quickConnectFailed({required Object error}) => 'SÃ¼rÉ™tli QoÅŸulma uÄŸursuz oldu: ${error}';
+	@override String get addPlexTitle => 'Plex ilÉ™ daxil ol';
+	@override String get pinExpired => 'PIN-in vaxtÄ± bitdi. LÃ¼tfÉ™n tÉ™zÉ™dÉ™n cÉ™hd edin.';
+	@override String failedToRegisterAccount({required Object error}) => 'Hesab qeydiyyatÄ± uÄŸursuz oldu: ${error}';
 	@override String enterMediaBrowserUrlError({required Object product}) => '${product} server URL-inizi daxil edin';
-	@override String get addConnectionTitle => 'Qoşulma əlavə et';
-	@override String addConnectionTitleScoped({required Object name}) => '${name} profilinə əlavə et';
-	@override String get signInWithPlexCard => 'Plex ilə daxil ol';
-	@override String get signInWithPlexCardSubtitle => 'Bu cihazı səlahiyyətləndirin. Paylaşılan serverlər əlavə olunur.';
-	@override String get signInWithPlexCardSubtitleScoped => 'Plex hesabını səlahiyyətləndirin. Home istifadəçiləri profillərə çevrilir.';
-	@override String connectToMediaBrowserCard({required Object product}) => '${product}-a qoşul';
-	@override String get connectToMediaBrowserCardSubtitle => 'Server URL-inizi, istifadəçi adınızı və şifrənizi daxil edin.';
-	@override String connectToMediaBrowserCardSubtitleScoped({required Object product, required Object name}) => '${product} serverinizə daxil olun. ${name} ilə əlaqələndirilir.';
-	@override String get borrowFromAnotherProfile => 'Başqa profildən götür';
-	@override String get borrowFromAnotherProfileSubtitle => 'Başqa profilin qoşulmasını yenidən istifadə edin. PIN ilə qorunan profillər PIN tələb edir.';
-	@override String get invalidCredentials => 'İstifadəçi adı və ya şifrə yanlışdır';
-	@override String get authResponseNotJson => 'Autentifikasiya cavabı etibarlı JSON deyildi';
-	@override String get authResponseIncomplete => 'Serverin giriş cavabı natamam idi';
-	@override String get quickConnectRejected => 'Quick Connect server tərəfindən rədd edildi';
-	@override String get quickConnectNotJson => 'Quick Connect cavabı etibarlı JSON deyildi';
-	@override String get quickConnectMissingFields => 'Quick Connect cavabında kod və ya məxfi açar yoxdur';
-	@override String get quickConnectPollRejected => 'Quick Connect sorğulaması server tərəfindən rədd edildi';
-	@override String get serverTimedOut => 'Server vaxtında cavab vermədi';
-	@override String get responseNotJson => 'Server cavabı etibarlı JSON deyildi';
-	@override String responseMissingIdentity({required Object product}) => 'Cavabda ID və ya server adı yoxdur — bu, ${product} serveridir?';
-	@override String probeFailed({required Object error}) => 'Serverə çatmaq olmadı: ${error}';
-	@override String enterAtLeastOneUrl({required Object product}) => 'Ən azı bir ${product} server URL-i daxil edin';
-	@override String noReachableServer({required Object product}) => 'Əlçatan ${product} serveri tapılmadı';
-	@override String urlsPointToDifferentServers({required Object product}) => 'Bu URL-lər fərqli ${product} serverlərinə aiddir';
-	@override String urlDoesNotMatchServer({required Object product}) => 'Bu URL ${product} serverinə uyğun gəlmir';
-	@override String get redirectUnsupported => 'Server dəstəklənməyən URL-ə yönləndirdi';
-	@override String redirectDifferentHost({required Object product}) => 'Server başqa hosta yönləndirdi. Son ${product} URL-ni birbaşa daxil edin.';
-	@override String get redirectInsecure => 'Server HTTPS-dən təhlükəsiz olmayan URL-ə yönləndirdi';
-	@override String redirectUnsupportedEnterFinal({required Object product}) => 'Server dəstəklənməyən URL-ə yönləndirdi. Son ${product} URL-ni birbaşa daxil edin.';
+	@override String get addConnectionTitle => 'QoÅŸulma É™lavÉ™ et';
+	@override String addConnectionTitleScoped({required Object name}) => '${name} profilinÉ™ É™lavÉ™ et';
+	@override String get signInWithPlexCard => 'Plex ilÉ™ daxil ol';
+	@override String get signInWithPlexCardSubtitle => 'Bu cihazÄ± sÉ™lahiyyÉ™tlÉ™ndirin. PaylaÅŸÄ±lan serverlÉ™r É™lavÉ™ olunur.';
+	@override String get signInWithPlexCardSubtitleScoped => 'Plex hesabÄ±nÄ± sÉ™lahiyyÉ™tlÉ™ndirin. Home istifadÉ™Ã§ilÉ™ri profillÉ™rÉ™ Ã§evrilir.';
+	@override String connectToMediaBrowserCard({required Object product}) => '${product}-a qoÅŸul';
+	@override String get connectToMediaBrowserCardSubtitle => 'Server URL-inizi, istifadÉ™Ã§i adÄ±nÄ±zÄ± vÉ™ ÅŸifrÉ™nizi daxil edin.';
+	@override String connectToMediaBrowserCardSubtitleScoped({required Object product, required Object name}) => '${product} serverinizÉ™ daxil olun. ${name} ilÉ™ É™laqÉ™lÉ™ndirilir.';
+	@override String get borrowFromAnotherProfile => 'BaÅŸqa profildÉ™n gÃ¶tÃ¼r';
+	@override String get borrowFromAnotherProfileSubtitle => 'BaÅŸqa profilin qoÅŸulmasÄ±nÄ± yenidÉ™n istifadÉ™ edin. PIN ilÉ™ qorunan profillÉ™r PIN tÉ™lÉ™b edir.';
+	@override String get invalidCredentials => 'Ä°stifadÉ™Ã§i adÄ± vÉ™ ya ÅŸifrÉ™ yanlÄ±ÅŸdÄ±r';
+	@override String get authResponseNotJson => 'Autentifikasiya cavabÄ± etibarlÄ± JSON deyildi';
+	@override String get authResponseIncomplete => 'Serverin giriÅŸ cavabÄ± natamam idi';
+	@override String get quickConnectRejected => 'Quick Connect server tÉ™rÉ™findÉ™n rÉ™dd edildi';
+	@override String get quickConnectNotJson => 'Quick Connect cavabÄ± etibarlÄ± JSON deyildi';
+	@override String get quickConnectMissingFields => 'Quick Connect cavabÄ±nda kod vÉ™ ya mÉ™xfi aÃ§ar yoxdur';
+	@override String get quickConnectPollRejected => 'Quick Connect sorÄŸulamasÄ± server tÉ™rÉ™findÉ™n rÉ™dd edildi';
+	@override String get serverTimedOut => 'Server vaxtÄ±nda cavab vermÉ™di';
+	@override String get responseNotJson => 'Server cavabÄ± etibarlÄ± JSON deyildi';
+	@override String responseMissingIdentity({required Object product}) => 'Cavabda ID vÉ™ ya server adÄ± yoxdur â€” bu, ${product} serveridir?';
+	@override String probeFailed({required Object error}) => 'ServerÉ™ Ã§atmaq olmadÄ±: ${error}';
+	@override String enterAtLeastOneUrl({required Object product}) => 'Æn azÄ± bir ${product} server URL-i daxil edin';
+	@override String noReachableServer({required Object product}) => 'ÆlÃ§atan ${product} serveri tapÄ±lmadÄ±';
+	@override String urlsPointToDifferentServers({required Object product}) => 'Bu URL-lÉ™r fÉ™rqli ${product} serverlÉ™rinÉ™ aiddir';
+	@override String urlDoesNotMatchServer({required Object product}) => 'Bu URL ${product} serverinÉ™ uyÄŸun gÉ™lmir';
+	@override String get redirectUnsupported => 'Server dÉ™stÉ™klÉ™nmÉ™yÉ™n URL-É™ yÃ¶nlÉ™ndirdi';
+	@override String redirectDifferentHost({required Object product}) => 'Server baÅŸqa hosta yÃ¶nlÉ™ndirdi. Son ${product} URL-ni birbaÅŸa daxil edin.';
+	@override String get redirectInsecure => 'Server HTTPS-dÉ™n tÉ™hlÃ¼kÉ™siz olmayan URL-É™ yÃ¶nlÉ™ndirdi';
+	@override String redirectUnsupportedEnterFinal({required Object product}) => 'Server dÉ™stÉ™klÉ™nmÉ™yÉ™n URL-É™ yÃ¶nlÉ™ndirdi. Son ${product} URL-ni birbaÅŸa daxil edin.';
 }
 
 // Path: appIcon.names
@@ -2466,18 +2466,18 @@ class _Translations$appIcon$names$az extends Translations$appIcon$names$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get midnight => 'Gecəyarısı';
-	@override String get ember => 'Köz';
-	@override String get paper => 'Kağız';
+	@override String get midnight => 'GecÉ™yarÄ±sÄ±';
+	@override String get ember => 'KÃ¶z';
+	@override String get paper => 'KaÄŸÄ±z';
 	@override String get oled => 'OLED';
-	@override String get line => 'Xətt';
+	@override String get line => 'XÉ™tt';
 	@override String get ocean => 'Okean';
-	@override String get ultraviolet => 'Ultrabənövşəyi';
-	@override String get matcha => 'Matça';
-	@override String get sunset => 'Gün batımı';
-	@override String get gold => 'Qızıl';
+	@override String get ultraviolet => 'UltrabÉ™nÃ¶vÅŸÉ™yi';
+	@override String get matcha => 'MatÃ§a';
+	@override String get sunset => 'GÃ¼n batÄ±mÄ±';
+	@override String get gold => 'QÄ±zÄ±l';
 	@override String get titanium => 'Titan';
-	@override String get glass => 'Şüşə';
+	@override String get glass => 'ÅžÃ¼ÅŸÉ™';
 	@override String get crt => 'CRT';
 	@override String get vhs => 'VHS';
 	@override String get synthwave => 'Synthwave';
@@ -2498,8 +2498,8 @@ class _Translations$common$ratingSource$az extends Translations$common$ratingSou
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get critic => 'Tənqidçilər';
-	@override String get audience => 'Tamaşaçılar';
+	@override String get critic => 'TÉ™nqidÃ§ilÉ™r';
+	@override String get audience => 'TamaÅŸaÃ§Ä±lar';
 	@override String get imdb => 'IMDb';
 	@override String get tmdb => 'TMDB';
 	@override String get rottenTomatoes => 'Rotten Tomatoes';
@@ -2507,8 +2507,8 @@ class _Translations$common$ratingSource$az extends Translations$common$ratingSou
 	@override String get mal => 'MyAnimeList';
 	@override String get anilist => 'AniList';
 	@override String get trakt => 'Trakt';
-	@override String get rottenTomatoesCritic => 'Rotten Tomatoes tənqidçiləri';
-	@override String get rottenTomatoesAudience => 'Rotten Tomatoes tamaşaçıları';
+	@override String get rottenTomatoesCritic => 'Rotten Tomatoes tÉ™nqidÃ§ilÉ™ri';
+	@override String get rottenTomatoesAudience => 'Rotten Tomatoes tamaÅŸaÃ§Ä±larÄ±';
 	@override String get metacritic => 'Metacritic';
 	@override String get letterboxd => 'Letterboxd';
 }
@@ -2524,13 +2524,13 @@ class _Translations$common$mediaKind$az extends Translations$common$mediaKind$en
 	@override String get show => 'Serial';
 	@override String get season => 'Sezon';
 	@override String get episode => 'Epizod';
-	@override String get artist => 'İfaçı';
+	@override String get artist => 'Ä°faÃ§Ä±';
 	@override String get album => 'Albom';
-	@override String get track => 'Mahnı';
+	@override String get track => 'MahnÄ±';
 	@override String get collection => 'Kolleksiya';
 	@override String get playlist => 'Pleylist';
 	@override String get clip => 'Klip';
-	@override String get photo => 'Şəkil';
+	@override String get photo => 'ÅžÉ™kil';
 	@override String get folder => 'Qovluq';
 }
 
@@ -2541,12 +2541,12 @@ class _Translations$supporter$errors$az extends Translations$supporter$errors$en
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get storeUnavailable => 'Alışlar əlçatan deyil. Mağazaya daxil olduğunuzu və bu cihazda alışlara icazə verildiyini yoxlayın.';
-	@override String get productNotFound => 'Mövzu və ikon paketi hazırda mağazanızda əlçatan deyil.';
-	@override String get productQueryFailed => 'Qiymət yüklənə bilmədi. Bağlantınızı yoxlayın və yenidən cəhd edin.';
-	@override String get purchaseFailed => 'Alış baş tutmadı. Yenidən cəhd edin.';
-	@override String get restoreFailed => 'Alışınızı bərpa etmək üçün mağazaya qoşulmaq mümkün olmadı. Yenidən cəhd edin.';
-	@override String get nothingToRestore => 'Bu mağaza hesabı üçün Mövzu və ikon paketi alışı tapılmadı.';
+	@override String get storeUnavailable => 'AlÄ±ÅŸlar É™lÃ§atan deyil. MaÄŸazaya daxil olduÄŸunuzu vÉ™ bu cihazda alÄ±ÅŸlara icazÉ™ verildiyini yoxlayÄ±n.';
+	@override String get productNotFound => 'MÃ¶vzu vÉ™ ikon paketi hazÄ±rda maÄŸazanÄ±zda É™lÃ§atan deyil.';
+	@override String get productQueryFailed => 'QiymÉ™t yÃ¼klÉ™nÉ™ bilmÉ™di. BaÄŸlantÄ±nÄ±zÄ± yoxlayÄ±n vÉ™ yenidÉ™n cÉ™hd edin.';
+	@override String get purchaseFailed => 'AlÄ±ÅŸ baÅŸ tutmadÄ±. YenidÉ™n cÉ™hd edin.';
+	@override String get restoreFailed => 'AlÄ±ÅŸÄ±nÄ±zÄ± bÉ™rpa etmÉ™k Ã¼Ã§Ã¼n maÄŸazaya qoÅŸulmaq mÃ¼mkÃ¼n olmadÄ±. YenidÉ™n cÉ™hd edin.';
+	@override String get nothingToRestore => 'Bu maÄŸaza hesabÄ± Ã¼Ã§Ã¼n MÃ¶vzu vÉ™ ikon paketi alÄ±ÅŸÄ± tapÄ±lmadÄ±.';
 }
 
 // Path: themeEditor.slots
@@ -2557,11 +2557,11 @@ class _Translations$themeEditor$slots$az extends Translations$themeEditor$slots$
 
 	// Translations
 	@override String get bg => 'Arxa fon';
-	@override String get surface => 'Səth';
+	@override String get surface => 'SÉ™th';
 	@override String get outline => 'Kontur';
-	@override String get text => 'Mətn';
-	@override String get textMuted => 'Köməkçi mətn';
-	@override String get accent => 'Vurğu';
+	@override String get text => 'MÉ™tn';
+	@override String get textMuted => 'KÃ¶mÉ™kÃ§i mÉ™tn';
+	@override String get accent => 'VurÄŸu';
 }
 
 // Path: themeEditor.contrast
@@ -2571,13 +2571,13 @@ class _Translations$themeEditor$contrast$az extends Translations$themeEditor$con
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get textOnBg => 'Arxa fonda mətn';
-	@override String get textOnSurface => 'Səthdə mətn';
-	@override String get textMutedOnBg => 'Arxa fonda köməkçi mətn';
-	@override String get textMutedOnSurface => 'Səthdə köməkçi mətn';
-	@override String get accentOnBg => 'Arxa fonda vurğu';
-	@override String get accentOnSurface => 'Səthdə vurğu';
-	@override String get labelOnAccent => 'Vurğu üzərində düymə mətni';
+	@override String get textOnBg => 'Arxa fonda mÉ™tn';
+	@override String get textOnSurface => 'SÉ™thdÉ™ mÉ™tn';
+	@override String get textMutedOnBg => 'Arxa fonda kÃ¶mÉ™kÃ§i mÉ™tn';
+	@override String get textMutedOnSurface => 'SÉ™thdÉ™ kÃ¶mÉ™kÃ§i mÉ™tn';
+	@override String get accentOnBg => 'Arxa fonda vurÄŸu';
+	@override String get accentOnSurface => 'SÉ™thdÉ™ vurÄŸu';
+	@override String get labelOnAccent => 'VurÄŸu Ã¼zÉ™rindÉ™ dÃ¼ymÉ™ mÉ™tni';
 }
 
 // Path: hotkeys.actions
@@ -2587,31 +2587,31 @@ class _Translations$hotkeys$actions$az extends Translations$hotkeys$actions$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get playPause => 'Oynat/Fasilə';
-	@override String get volumeUp => 'Səsi artır';
-	@override String get volumeDown => 'Səsi azalt';
-	@override String seekForward({required Object seconds}) => 'İrəli sar (${seconds}san)';
+	@override String get playPause => 'Oynat/FasilÉ™';
+	@override String get volumeUp => 'SÉ™si artÄ±r';
+	@override String get volumeDown => 'SÉ™si azalt';
+	@override String seekForward({required Object seconds}) => 'Ä°rÉ™li sar (${seconds}san)';
 	@override String seekBackward({required Object seconds}) => 'Geri sar (${seconds}san)';
-	@override String get fullscreenToggle => 'Tam ekranı dəyişdir';
-	@override String get muteToggle => 'Səsi aç/bağla';
-	@override String get subtitleToggle => 'Altyazını aç/bağla';
-	@override String get audioTrackNext => 'Növbəti səs zolağı';
-	@override String get subtitleTrackNext => 'Növbəti altyazı zolağı';
-	@override String get chapterNext => 'Növbəti hissə';
-	@override String get chapterPrevious => 'Əvvəlki hissə';
-	@override String get episodeNext => 'Növbəti seriya';
-	@override String get episodePrevious => 'Əvvəlki seriya';
-	@override String get speedIncrease => 'Sürəti artır';
-	@override String get speedDecrease => 'Sürəti azalt';
-	@override String get speedReset => 'Sürəti sıfırla';
-	@override String get zoomIn => 'Yaxınlaşdır';
-	@override String get zoomOut => 'Uzaqlaşdır';
-	@override String get zoomReset => 'Miqyası sıfırla';
-	@override String get subSeekNext => 'Növbəti altyazıya sar';
-	@override String get subSeekPrev => 'Əvvəlki altyazıya sar';
-	@override String get shaderToggle => 'Şeyderləri aç/bağla';
-	@override String get skipMarker => 'Girişi/Titrləri ötür';
-	@override String get screenshot => 'Ekran şəkli çək';
+	@override String get fullscreenToggle => 'Tam ekranÄ± dÉ™yiÅŸdir';
+	@override String get muteToggle => 'SÉ™si aÃ§/baÄŸla';
+	@override String get subtitleToggle => 'AltyazÄ±nÄ± aÃ§/baÄŸla';
+	@override String get audioTrackNext => 'NÃ¶vbÉ™ti sÉ™s zolaÄŸÄ±';
+	@override String get subtitleTrackNext => 'NÃ¶vbÉ™ti altyazÄ± zolaÄŸÄ±';
+	@override String get chapterNext => 'NÃ¶vbÉ™ti hissÉ™';
+	@override String get chapterPrevious => 'ÆvvÉ™lki hissÉ™';
+	@override String get episodeNext => 'NÃ¶vbÉ™ti seriya';
+	@override String get episodePrevious => 'ÆvvÉ™lki seriya';
+	@override String get speedIncrease => 'SÃ¼rÉ™ti artÄ±r';
+	@override String get speedDecrease => 'SÃ¼rÉ™ti azalt';
+	@override String get speedReset => 'SÃ¼rÉ™ti sÄ±fÄ±rla';
+	@override String get zoomIn => 'YaxÄ±nlaÅŸdÄ±r';
+	@override String get zoomOut => 'UzaqlaÅŸdÄ±r';
+	@override String get zoomReset => 'MiqyasÄ± sÄ±fÄ±rla';
+	@override String get subSeekNext => 'NÃ¶vbÉ™ti altyazÄ±ya sar';
+	@override String get subSeekPrev => 'ÆvvÉ™lki altyazÄ±ya sar';
+	@override String get shaderToggle => 'ÅžeyderlÉ™ri aÃ§/baÄŸla';
+	@override String get skipMarker => 'GiriÅŸi/TitrlÉ™ri Ã¶tÃ¼r';
+	@override String get screenshot => 'Ekran ÅŸÉ™kli Ã§É™k';
 }
 
 // Path: videoControls.pipErrors
@@ -2621,14 +2621,14 @@ class _Translations$videoControls$pipErrors$az extends Translations$videoControl
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get androidVersion => 'Android 8.0 və ya daha yenisini tələb edir';
-	@override String get iosVersion => 'iOS 15.0 və ya daha yenisini tələb edir';
-	@override String get permissionDisabled => 'PiP rejimi söndürülüb. Sistem tənzimləmələrindən aktivləşdirin.';
-	@override String get notSupported => 'Cihaz PiP rejimini dəstəkləmir';
-	@override String get voSwitchFailed => 'PiP üçün video çıxışı dəyişdirilə bilmədi';
-	@override String get failed => 'PiP rejimi başladılarkən xəta';
-	@override String get prepareFailed => 'PiP rejimi hazırlana bilmədi';
-	@override String unknown({required Object error}) => 'Xəta baş verdi: ${error}';
+	@override String get androidVersion => 'Android 8.0 vÉ™ ya daha yenisini tÉ™lÉ™b edir';
+	@override String get iosVersion => 'iOS 15.0 vÉ™ ya daha yenisini tÉ™lÉ™b edir';
+	@override String get permissionDisabled => 'PiP rejimi sÃ¶ndÃ¼rÃ¼lÃ¼b. Sistem tÉ™nzimlÉ™mÉ™lÉ™rindÉ™n aktivlÉ™ÅŸdirin.';
+	@override String get notSupported => 'Cihaz PiP rejimini dÉ™stÉ™klÉ™mir';
+	@override String get voSwitchFailed => 'PiP Ã¼Ã§Ã¼n video Ã§Ä±xÄ±ÅŸÄ± dÉ™yiÅŸdirilÉ™ bilmÉ™di';
+	@override String get failed => 'PiP rejimi baÅŸladÄ±larkÉ™n xÉ™ta';
+	@override String get prepareFailed => 'PiP rejimi hazÄ±rlana bilmÉ™di';
+	@override String unknown({required Object error}) => 'XÉ™ta baÅŸ verdi: ${error}';
 }
 
 // Path: accountPreferences.groups
@@ -2638,9 +2638,9 @@ class _Translations$accountPreferences$groups$az extends Translations$accountPre
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get audioAndSubtitles => 'Səs və altyazılar';
+	@override String get audioAndSubtitles => 'SÉ™s vÉ™ altyazÄ±lar';
 	@override String get libraryDisplay => 'Kitabxana';
-	@override String get personalMedia => 'Şəxsi media';
+	@override String get personalMedia => 'ÅžÉ™xsi media';
 }
 
 // Path: accountPreferences.subtitleModes
@@ -2650,16 +2650,16 @@ class _Translations$accountPreferences$subtitleModes$az extends Translations$acc
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get none => 'Əl ilə seçilmiş';
-	@override String get noneDescription => 'Altyazıları heç vaxt özbaşına açma.';
-	@override String get defaultMode => 'Trek bayraqlarına əməl et';
-	@override String get defaultModeDescription => 'Hər altyazı trekində saxlanılan defolt və məcburi bayraqları istifadə et.';
-	@override String get always => 'Həmişə aktivdir';
-	@override String get alwaysDescription => 'Üstünlük verilən dildə altyazı treki mövcuddursa, onu aç.';
-	@override String get onlyForced => 'Yalnız məcburi altyazılar';
-	@override String get onlyForcedDescription => 'Yalnız məcburi işarələnmiş trekləri yüklə.';
-	@override String get smart => 'Xarici səs olduqda göstərilən';
-	@override String get smartDescription => 'Altyazıları yalnız səs başqa dildə olduqda aç.';
+	@override String get none => 'Æl ilÉ™ seÃ§ilmiÅŸ';
+	@override String get noneDescription => 'AltyazÄ±larÄ± heÃ§ vaxt Ã¶zbaÅŸÄ±na aÃ§ma.';
+	@override String get defaultMode => 'Trek bayraqlarÄ±na É™mÉ™l et';
+	@override String get defaultModeDescription => 'HÉ™r altyazÄ± trekindÉ™ saxlanÄ±lan defolt vÉ™ mÉ™cburi bayraqlarÄ± istifadÉ™ et.';
+	@override String get always => 'HÉ™miÅŸÉ™ aktivdir';
+	@override String get alwaysDescription => 'ÃœstÃ¼nlÃ¼k verilÉ™n dildÉ™ altyazÄ± treki mÃ¶vcuddursa, onu aÃ§.';
+	@override String get onlyForced => 'YalnÄ±z mÉ™cburi altyazÄ±lar';
+	@override String get onlyForcedDescription => 'YalnÄ±z mÉ™cburi iÅŸarÉ™lÉ™nmiÅŸ treklÉ™ri yÃ¼klÉ™.';
+	@override String get smart => 'Xarici sÉ™s olduqda gÃ¶stÉ™rilÉ™n';
+	@override String get smartDescription => 'AltyazÄ±larÄ± yalnÄ±z sÉ™s baÅŸqa dildÉ™ olduqda aÃ§.';
 }
 
 // Path: accountPreferences.subtitleAccessibilityOptions
@@ -2669,10 +2669,10 @@ class _Translations$accountPreferences$subtitleAccessibilityOptions$az extends T
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get preferNonSdh => 'SDH olmayan altyazılara üstünlük ver';
-	@override String get preferSdh => 'SDH altyazılarına üstünlük ver';
-	@override String get onlySdh => 'Yalnız SDH altyazıları';
-	@override String get onlyNonSdh => 'Yalnız SDH olmayan altyazılar';
+	@override String get preferNonSdh => 'SDH olmayan altyazÄ±lara Ã¼stÃ¼nlÃ¼k ver';
+	@override String get preferSdh => 'SDH altyazÄ±larÄ±na Ã¼stÃ¼nlÃ¼k ver';
+	@override String get onlySdh => 'YalnÄ±z SDH altyazÄ±larÄ±';
+	@override String get onlyNonSdh => 'YalnÄ±z SDH olmayan altyazÄ±lar';
 }
 
 // Path: accountPreferences.forcedSubtitleOptions
@@ -2682,10 +2682,10 @@ class _Translations$accountPreferences$forcedSubtitleOptions$az extends Translat
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get preferNonForced => 'Məcburi olmayan altyazılara üstünlük ver';
-	@override String get preferForced => 'Məcburi altyazılara üstünlük ver';
-	@override String get onlyForced => 'Yalnız məcburi altyazılar';
-	@override String get onlyNonForced => 'Yalnız məcburi olmayan altyazılar';
+	@override String get preferNonForced => 'MÉ™cburi olmayan altyazÄ±lara Ã¼stÃ¼nlÃ¼k ver';
+	@override String get preferForced => 'MÉ™cburi altyazÄ±lara Ã¼stÃ¼nlÃ¼k ver';
+	@override String get onlyForced => 'YalnÄ±z mÉ™cburi altyazÄ±lar';
+	@override String get onlyNonForced => 'YalnÄ±z mÉ™cburi olmayan altyazÄ±lar';
 }
 
 // Path: accountPreferences.watchedIndicatorOptions
@@ -2695,10 +2695,10 @@ class _Translations$accountPreferences$watchedIndicatorOptions$az extends Transl
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get none => 'Heç vaxt';
-	@override String get moviesAndShows => 'Kinolar və TV şoular';
-	@override String get movies => 'Yalnız kinolar';
-	@override String get shows => 'Yalnız TV şoular';
+	@override String get none => 'HeÃ§ vaxt';
+	@override String get moviesAndShows => 'Kinolar vÉ™ TV ÅŸoular';
+	@override String get movies => 'YalnÄ±z kinolar';
+	@override String get shows => 'YalnÄ±z TV ÅŸoular';
 }
 
 // Path: accountPreferences.mediaReviewsOptions
@@ -2708,10 +2708,10 @@ class _Translations$accountPreferences$mediaReviewsOptions$az extends Translatio
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get usersAndCritics => 'İstifadəçilər və tənqidçilər';
-	@override String get usersOnly => 'Yalnız istifadəçilər';
-	@override String get criticsOnly => 'Yalnız tənqidçilər';
-	@override String get nobody => 'Gizlədilib';
+	@override String get usersAndCritics => 'Ä°stifadÉ™Ã§ilÉ™r vÉ™ tÉ™nqidÃ§ilÉ™r';
+	@override String get usersOnly => 'YalnÄ±z istifadÉ™Ã§ilÉ™r';
+	@override String get criticsOnly => 'YalnÄ±z tÉ™nqidÃ§ilÉ™r';
+	@override String get nobody => 'GizlÉ™dilib';
 }
 
 // Path: discover.person
@@ -2721,11 +2721,11 @@ class _Translations$discover$person$az extends Translations$discover$person$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get born => 'Doğum tarixi';
-	@override String get died => 'Vəfat tarixi';
-	@override String get birthplace => 'Doğum yeri';
-	@override String dateWithAge({required Object date, required Object age}) => '${date} (${age} yaş)';
-	@override String dateWithAgeAtDeath({required Object date, required Object age}) => '${date} (${age} yaşında)';
+	@override String get born => 'DoÄŸum tarixi';
+	@override String get died => 'VÉ™fat tarixi';
+	@override String get birthplace => 'DoÄŸum yeri';
+	@override String dateWithAge({required Object date, required Object age}) => '${date} (${age} yaÅŸ)';
+	@override String dateWithAgeAtDeath({required Object date, required Object age}) => '${date} (${age} yaÅŸÄ±nda)';
 }
 
 // Path: libraries.tabs
@@ -2735,10 +2735,10 @@ class _Translations$libraries$tabs$az extends Translations$libraries$tabs$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get recommended => 'Tövsiyə olunanlar';
-	@override String get browse => 'Baxış';
+	@override String get recommended => 'TÃ¶vsiyÉ™ olunanlar';
+	@override String get browse => 'BaxÄ±ÅŸ';
 	@override String get collections => 'Kolleksiyalar';
-	@override String get playlists => 'Oynatma siyahıları';
+	@override String get playlists => 'Oynatma siyahÄ±larÄ±';
 }
 
 // Path: libraries.groupings
@@ -2748,15 +2748,15 @@ class _Translations$libraries$groupings$az extends Translations$libraries$groupi
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Qruplaşdırma';
-	@override String get all => 'Hamısı';
+	@override String get title => 'QruplaÅŸdÄ±rma';
+	@override String get all => 'HamÄ±sÄ±';
 	@override String get movies => 'Kinolar';
-	@override String get shows => 'TV Şoular';
-	@override String get seasons => 'Mövsümlər';
+	@override String get shows => 'TV Åžoular';
+	@override String get seasons => 'MÃ¶vsÃ¼mlÉ™r';
 	@override String get episodes => 'Seriyalar';
-	@override String get artists => 'Müğənnilər/Müəlliflər';
+	@override String get artists => 'MÃ¼ÄŸÉ™nnilÉ™r/MÃ¼É™lliflÉ™r';
 	@override String get albums => 'Albomlar';
-	@override String get tracks => 'Mahnılar';
+	@override String get tracks => 'MahnÄ±lar';
 	@override String get folders => 'Qovluqlar';
 }
 
@@ -2768,12 +2768,12 @@ class _Translations$libraries$filterCategories$az extends Translations$libraries
 
 	// Translations
 	@override String get genre => 'Janr';
-	@override String get year => 'İl';
-	@override String get contentRating => 'Məzmun reytinqi';
+	@override String get year => 'Ä°l';
+	@override String get contentRating => 'MÉ™zmun reytinqi';
 	@override String get tag => 'Teq';
-	@override String get unwatched => 'Baxılmayıb';
-	@override String get unplayed => 'Oynadılmayıb';
-	@override String get favorites => 'Sevimlilər';
+	@override String get unwatched => 'BaxÄ±lmayÄ±b';
+	@override String get unplayed => 'OynadÄ±lmayÄ±b';
+	@override String get favorites => 'SevimlilÉ™r';
 	@override String get filePath => 'Fayl yolu';
 }
 
@@ -2785,27 +2785,27 @@ class _Translations$libraries$sortLabels$az extends Translations$libraries$sortL
 
 	// Translations
 	@override String get title => 'Ad';
-	@override String get dateAdded => 'Əlavə olunma tarixi';
-	@override String get releaseDate => 'Buraxılış tarixi';
+	@override String get dateAdded => 'ÆlavÉ™ olunma tarixi';
+	@override String get releaseDate => 'BuraxÄ±lÄ±ÅŸ tarixi';
 	@override String get rating => 'Reytinq';
-	@override String get communityRating => 'İcma reytinqi';
-	@override String get criticRating => 'Tənqidçi reytinqi';
-	@override String get userRating => 'İstifadəçi reytinqi';
-	@override String get datePlayed => 'Oynadılma tarixi';
-	@override String get playCount => 'Oynadılma sayı';
-	@override String get productionYear => 'İstehsal ili';
-	@override String get runtime => 'Müddət';
-	@override String get officialRating => 'Rəsmi reytinq';
+	@override String get communityRating => 'Ä°cma reytinqi';
+	@override String get criticRating => 'TÉ™nqidÃ§i reytinqi';
+	@override String get userRating => 'Ä°stifadÉ™Ã§i reytinqi';
+	@override String get datePlayed => 'OynadÄ±lma tarixi';
+	@override String get playCount => 'OynadÄ±lma sayÄ±';
+	@override String get productionYear => 'Ä°stehsal ili';
+	@override String get runtime => 'MÃ¼ddÉ™t';
+	@override String get officialRating => 'RÉ™smi reytinq';
 	@override String get premiereDate => 'Premyera tarixi';
-	@override String get startDate => 'Başlanğıc tarixi';
-	@override String get airTime => 'Yayımlanma vaxtı';
+	@override String get startDate => 'BaÅŸlanÄŸÄ±c tarixi';
+	@override String get airTime => 'YayÄ±mlanma vaxtÄ±';
 	@override String get studio => 'Studiya';
-	@override String get random => 'Təsadüfi';
-	@override String get dateShared => 'Paylaşılma tarixi';
-	@override String get latestEpisodeAirDate => 'Son seriya yayın tarixi';
-	@override String get lastEpisodeDateAdded => 'Əlavə olunan son seriya tarixi';
-	@override String get dateDownloaded => 'Yüklənmə tarixi';
-	@override String get size => 'Həcm';
+	@override String get random => 'TÉ™sadÃ¼fi';
+	@override String get dateShared => 'PaylaÅŸÄ±lma tarixi';
+	@override String get latestEpisodeAirDate => 'Son seriya yayÄ±n tarixi';
+	@override String get lastEpisodeDateAdded => 'ÆlavÉ™ olunan son seriya tarixi';
+	@override String get dateDownloaded => 'YÃ¼klÉ™nmÉ™ tarixi';
+	@override String get size => 'HÉ™cm';
 	@override String get library => 'Kitabxana';
 }
 
@@ -2818,30 +2818,30 @@ class _Translations$libraries$advancedFilters$az extends Translations$libraries$
 	// Translations
 	@override String get include => 'Daxil et';
 	@override String get exclude => 'Xaric et';
-	@override String get any => 'İstənilən';
-	@override String get yes => 'Bəli';
+	@override String get any => 'Ä°stÉ™nilÉ™n';
+	@override String get yes => 'BÉ™li';
 	@override String get no => 'Xeyr';
 	@override String not({required Object value}) => '${value} deyil';
-	@override String valueCount({required Object count}) => '${count} seçilib';
+	@override String valueCount({required Object count}) => '${count} seÃ§ilib';
 	@override String valueCountExcluded({required Object count}) => '${count} xaric edilib';
-	@override String get searchValues => 'Dəyərlərdə axtar';
-	@override String get noValues => 'Dəyər yoxdur';
+	@override String get searchValues => 'DÉ™yÉ™rlÉ™rdÉ™ axtar';
+	@override String get noValues => 'DÉ™yÉ™r yoxdur';
 	@override String get matchContains => 'Ehtiva edir';
 	@override String get matchNotContains => 'Ehtiva etmir';
-	@override String get matchIs => 'Bərabərdir';
-	@override String get matchIsNot => 'Bərabər deyil';
-	@override String get matchBeginsWith => 'İlə başlayır';
-	@override String get matchEndsWith => 'İlə bitir';
-	@override String get textHint => 'Uyğunluq üçün yazın';
-	@override String get from => 'Başlanğıc';
+	@override String get matchIs => 'BÉ™rabÉ™rdir';
+	@override String get matchIsNot => 'BÉ™rabÉ™r deyil';
+	@override String get matchBeginsWith => 'Ä°lÉ™ baÅŸlayÄ±r';
+	@override String get matchEndsWith => 'Ä°lÉ™ bitir';
+	@override String get textHint => 'UyÄŸunluq Ã¼Ã§Ã¼n yazÄ±n';
+	@override String get from => 'BaÅŸlanÄŸÄ±c';
 	@override String get to => 'Son';
-	@override String range({required Object from, required Object to}) => '${from} – ${to}';
-	@override String atLeast({required Object value}) => '${value} və yuxarı';
-	@override String atMost({required Object value}) => '${value} və aşağı';
-	@override String dateLastDays({required Object count}) => 'Son ${count} gün';
+	@override String range({required Object from, required Object to}) => '${from} â€“ ${to}';
+	@override String atLeast({required Object value}) => '${value} vÉ™ yuxarÄ±';
+	@override String atMost({required Object value}) => '${value} vÉ™ aÅŸaÄŸÄ±';
+	@override String dateLastDays({required Object count}) => 'Son ${count} gÃ¼n';
 	@override String get dateLastYear => 'Son bir il';
-	@override String dateOlderThanDays({required Object count}) => '${count} gündən köhnə';
-	@override String get dateOlderThanYear => 'Bir ildən köhnə';
+	@override String dateOlderThanDays({required Object count}) => '${count} gÃ¼ndÉ™n kÃ¶hnÉ™';
+	@override String get dateOlderThanYear => 'Bir ildÉ™n kÃ¶hnÉ™';
 }
 
 // Path: explore.rows
@@ -2851,20 +2851,20 @@ class _Translations$explore$rows$az extends Translations$explore$rows$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get watchlist => 'İzləmə siyahısı';
-	@override String get recommendedMovies => 'Tövsiyə olunan kinolar';
-	@override String get recommendedShows => 'Tövsiyə olunan seriallar';
+	@override String get watchlist => 'Ä°zlÉ™mÉ™ siyahÄ±sÄ±';
+	@override String get recommendedMovies => 'TÃ¶vsiyÉ™ olunan kinolar';
+	@override String get recommendedShows => 'TÃ¶vsiyÉ™ olunan seriallar';
 	@override String get trendingMovies => 'Trend kinolar';
 	@override String get trendingShows => 'Trend seriallar';
-	@override String get popularMovies => 'Məşhur kinolar';
-	@override String get popularShows => 'Məşhur seriallar';
-	@override String get trendingAnime => 'Trend animelər';
-	@override String get suggestedAnime => 'Tövsiyə olunan animelər';
-	@override String get airingAnime => 'Ən yaxşı yayımlanan animelər';
-	@override String get popularAnime => 'Ən məşhur animelər';
-	@override String get trending => 'Trendlər';
-	@override String get upcomingMovies => 'Gələcək kinolar';
-	@override String get upcomingShows => 'Gələcək seriallar';
+	@override String get popularMovies => 'MÉ™ÅŸhur kinolar';
+	@override String get popularShows => 'MÉ™ÅŸhur seriallar';
+	@override String get trendingAnime => 'Trend animelÉ™r';
+	@override String get suggestedAnime => 'TÃ¶vsiyÉ™ olunan animelÉ™r';
+	@override String get airingAnime => 'Æn yaxÅŸÄ± yayÄ±mlanan animelÉ™r';
+	@override String get popularAnime => 'Æn mÉ™ÅŸhur animelÉ™r';
+	@override String get trending => 'TrendlÉ™r';
+	@override String get upcomingMovies => 'GÉ™lÉ™cÉ™k kinolar';
+	@override String get upcomingShows => 'GÉ™lÉ™cÉ™k seriallar';
 }
 
 // Path: explore.status
@@ -2874,10 +2874,10 @@ class _Translations$explore$status$az extends Translations$explore$status$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get airing => 'Yayımlanır';
+	@override String get airing => 'YayÄ±mlanÄ±r';
 	@override String get ended => 'Bitdi';
-	@override String get canceled => 'Ləğv edildi';
-	@override String get upcoming => 'Gələcək';
+	@override String get canceled => 'LÉ™ÄŸv edildi';
+	@override String get upcoming => 'GÉ™lÉ™cÉ™k';
 }
 
 // Path: explore.badge
@@ -2888,25 +2888,25 @@ class _Translations$explore$badge$az extends Translations$explore$badge$en {
 
 	// Translations
 	@override String rankPopular({required Object n}) => '#${n} populyar';
-	@override String rankAiring({required Object n}) => '#${n} yayımlanır';
-	@override String rankRated({required Object n}) => '#${n} qiymətləndirilib';
-	@override String rankTrending({required Object n}) => '#${n} trenddə';
-	@override String rankSeasonal({required Object season, required Object n}) => '${season} üçün #${n}';
-	@override String watchingNow({required Object n}) => '${n} izləyir';
-	@override String get available => 'Əlçatandır';
-	@override String get partiallyAvailable => 'Hissəvi əlçatandır';
-	@override String get availableIn4k => '4K əlçatandır';
-	@override String get requested => 'Sorğu göndərildi';
-	@override String get pendingApproval => 'Təsdiq gözlənilir';
+	@override String rankAiring({required Object n}) => '#${n} yayÄ±mlanÄ±r';
+	@override String rankRated({required Object n}) => '#${n} qiymÉ™tlÉ™ndirilib';
+	@override String rankTrending({required Object n}) => '#${n} trenddÉ™';
+	@override String rankSeasonal({required Object season, required Object n}) => '${season} Ã¼Ã§Ã¼n #${n}';
+	@override String watchingNow({required Object n}) => '${n} izlÉ™yir';
+	@override String get available => 'ÆlÃ§atandÄ±r';
+	@override String get partiallyAvailable => 'HissÉ™vi É™lÃ§atandÄ±r';
+	@override String get availableIn4k => '4K É™lÃ§atandÄ±r';
+	@override String get requested => 'SorÄŸu gÃ¶ndÉ™rildi';
+	@override String get pendingApproval => 'TÉ™sdiq gÃ¶zlÉ™nilir';
 	@override String get processing => 'Emal edilir';
-	@override String get declined => 'Rədd edildi';
-	@override String get requestFailed => 'Sorğu uğursuz oldu';
-	@override String get requested4k => '4K sorğu göndərildi';
-	@override String seasonsAvailable({required Object available, required Object total}) => '${available}/${total} mövsüm';
+	@override String get declined => 'RÉ™dd edildi';
+	@override String get requestFailed => 'SorÄŸu uÄŸursuz oldu';
+	@override String get requested4k => '4K sorÄŸu gÃ¶ndÉ™rildi';
+	@override String seasonsAvailable({required Object available, required Object total}) => '${available}/${total} mÃ¶vsÃ¼m';
 	@override String nextEpisodeIn({required Object episode, required Object duration}) => 'Ep ${episode} ${duration} sonra';
-	@override String nextAiringIn({required Object duration}) => 'Növbəti ${duration} sonra';
+	@override String nextAiringIn({required Object duration}) => 'NÃ¶vbÉ™ti ${duration} sonra';
 	@override String episodesShort({required Object n}) => '${n} ep';
-	@override String minutesPerEpisode({required Object n}) => '${n} dəq/ep';
+	@override String minutesPerEpisode({required Object n}) => '${n} dÉ™q/ep';
 	@override String get adult => '18+';
 }
 
@@ -2917,24 +2917,24 @@ class _Translations$explore$stats$az extends Translations$explore$stats$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String listed({required Object n}) => '${n} siyahıya alınıb';
-	@override String viewersDay({required Object n}) => 'Bu gün ${n} izlədi';
-	@override String viewersWeek({required Object n}) => 'Bu həftə ${n} izlədi';
-	@override String viewersMonth({required Object n}) => 'Bu ay ${n} izlədi';
-	@override String viewersYear({required Object n}) => 'Bu il ${n} izlədi';
-	@override String viewersAllTime({required Object n}) => '${n} izləyici';
-	@override String planning({required Object n}) => '${n} izləməyi planlaşdırır';
+	@override String listed({required Object n}) => '${n} siyahÄ±ya alÄ±nÄ±b';
+	@override String viewersDay({required Object n}) => 'Bu gÃ¼n ${n} izlÉ™di';
+	@override String viewersWeek({required Object n}) => 'Bu hÉ™ftÉ™ ${n} izlÉ™di';
+	@override String viewersMonth({required Object n}) => 'Bu ay ${n} izlÉ™di';
+	@override String viewersYear({required Object n}) => 'Bu il ${n} izlÉ™di';
+	@override String viewersAllTime({required Object n}) => '${n} izlÉ™yici';
+	@override String planning({required Object n}) => '${n} izlÉ™mÉ™yi planlaÅŸdÄ±rÄ±r';
 	@override String favorited({required Object n}) => '${n} favorit';
-	@override String dropRate({required Object percent}) => '${percent} izləməyi dayandırdı';
+	@override String dropRate({required Object percent}) => '${percent} izlÉ™mÉ™yi dayandÄ±rdÄ±';
 	@override String comments({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n,
-		one: '${n} şərh',
-		other: '${n} şərh',
+		one: '${n} ÅŸÉ™rh',
+		other: '${n} ÅŸÉ™rh',
 	);
-	@override String votes({required Object n}) => '${n} səs';
-	@override String watching({required Object n}) => '${n} izləyir';
-	@override String completed({required Object n}) => '${n} tamamladı';
-	@override String onHold({required Object n}) => '${n} fasilədə';
-	@override String dropped({required Object n}) => '${n} izləməyi dayandırdı';
+	@override String votes({required Object n}) => '${n} sÉ™s';
+	@override String watching({required Object n}) => '${n} izlÉ™yir';
+	@override String completed({required Object n}) => '${n} tamamladÄ±';
+	@override String onHold({required Object n}) => '${n} fasilÉ™dÉ™';
+	@override String dropped({required Object n}) => '${n} izlÉ™mÉ™yi dayandÄ±rdÄ±';
 }
 
 // Path: explore.season
@@ -2944,10 +2944,10 @@ class _Translations$explore$season$az extends Translations$explore$season$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get winter => 'Qış';
+	@override String get winter => 'QÄ±ÅŸ';
 	@override String get spring => 'Yaz';
 	@override String get summer => 'Yay';
-	@override String get fall => 'Payız';
+	@override String get fall => 'PayÄ±z';
 	@override String withYear({required Object season, required Object year}) => '${season} ${year}';
 }
 
@@ -2959,13 +2959,13 @@ class _Translations$explore$format$az extends Translations$explore$format$en {
 
 	// Translations
 	@override String get tv => 'TV';
-	@override String get tvShort => 'Qısa TV';
+	@override String get tvShort => 'QÄ±sa TV';
 	@override String get movie => 'Kino';
-	@override String get special => 'Xüsusi buraxılış';
+	@override String get special => 'XÃ¼susi buraxÄ±lÄ±ÅŸ';
 	@override String get ova => 'OVA';
 	@override String get ona => 'ONA';
 	@override String get music => 'Musiqi';
-	@override String get other => 'Digər';
+	@override String get other => 'DigÉ™r';
 }
 
 // Path: explore.sourceMaterial
@@ -2983,7 +2983,7 @@ class _Translations$explore$sourceMaterial$az extends Translations$explore$sourc
 	@override String get game => 'Oyun';
 	@override String get webComic => 'Veb komiks';
 	@override String get musicRelease => 'Musiqi';
-	@override String get otherMedia => 'Digər';
+	@override String get otherMedia => 'DigÉ™r';
 }
 
 // Path: explore.creditRole
@@ -2996,9 +2996,9 @@ class _Translations$explore$creditRole$az extends Translations$explore$creditRol
 	@override String get actor => 'Aktyor';
 	@override String get director => 'Rejissor';
 	@override String get writer => 'Ssenarist';
-	@override String get producer => 'Prodüser';
-	@override String get creator => 'Yaradıcı';
-	@override String get composer => 'Bəstəkar';
+	@override String get producer => 'ProdÃ¼ser';
+	@override String get creator => 'YaradÄ±cÄ±';
+	@override String get composer => 'BÉ™stÉ™kar';
 }
 
 // Path: explore.relation
@@ -3010,13 +3010,13 @@ class _Translations$explore$relation$az extends Translations$explore$relation$en
 	// Translations
 	@override String get prequel => 'Prikvel';
 	@override String get sequel => 'Sikvel';
-	@override String get sideStory => 'Yan hekayə';
+	@override String get sideStory => 'Yan hekayÉ™';
 	@override String get spinOff => 'Spin-off';
 	@override String get alternativeVersion => 'Alternativ versiya';
-	@override String get summary => 'Xülasə';
-	@override String get parentStory => 'Əsas hekayə';
+	@override String get summary => 'XÃ¼lasÉ™';
+	@override String get parentStory => 'Æsas hekayÉ™';
 	@override String get adaptation => 'Adaptasiya';
-	@override String get other => 'Əlaqəli';
+	@override String get other => 'ÆlaqÉ™li';
 }
 
 // Path: explore.detail
@@ -3026,39 +3026,39 @@ class _Translations$explore$detail$az extends Translations$explore$detail$en {
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get originalTitle => 'Orijinal başlıq';
-	@override String get alsoKnownAs => 'Digər adları';
+	@override String get originalTitle => 'Orijinal baÅŸlÄ±q';
+	@override String get alsoKnownAs => 'DigÉ™r adlarÄ±';
 	@override String get studios => 'Studiyalar';
-	@override String get country => 'Ölkə';
+	@override String get country => 'Ã–lkÉ™';
 	@override String get language => 'Dil';
-	@override String get released => 'Buraxılıb';
-	@override String get physicalRelease => 'Diskdə';
+	@override String get released => 'BuraxÄ±lÄ±b';
+	@override String get physicalRelease => 'DiskdÉ™';
 	@override String get ended => 'Bitib';
-	@override String addedOn({required Object date}) => '${date} əlavə edildi';
-	@override String get yourRating => 'Sizin qiymətləndirməniz';
-	@override String get budget => 'Büdcə';
-	@override String get revenue => 'Kassa gəliri';
-	@override String get contentAdvisory => 'Yaş tövsiyəsi';
-	@override String get tags => 'Teqlər';
-	@override String get revealSpoilerTags => 'Spoyler teqlərini göstər';
-	@override String get links => 'Keçidlər';
-	@override String get watchOn => 'İzlə';
-	@override String get watchTrailer => 'Treyleri izlə';
-	@override String openOn({required Object site}) => '${site} saytında aç';
-	@override String get trailerUnavailable => 'Bu cihazda treyler açıla bilmədi';
-	@override String get linkUnavailable => 'Bu cihazda bu keçid açıla bilmədi';
-	@override String get crew => 'Heyət';
+	@override String addedOn({required Object date}) => '${date} É™lavÉ™ edildi';
+	@override String get yourRating => 'Sizin qiymÉ™tlÉ™ndirmÉ™niz';
+	@override String get budget => 'BÃ¼dcÉ™';
+	@override String get revenue => 'Kassa gÉ™liri';
+	@override String get contentAdvisory => 'YaÅŸ tÃ¶vsiyÉ™si';
+	@override String get tags => 'TeqlÉ™r';
+	@override String get revealSpoilerTags => 'Spoyler teqlÉ™rini gÃ¶stÉ™r';
+	@override String get links => 'KeÃ§idlÉ™r';
+	@override String get watchOn => 'Ä°zlÉ™';
+	@override String get watchTrailer => 'Treyleri izlÉ™';
+	@override String openOn({required Object site}) => '${site} saytÄ±nda aÃ§';
+	@override String get trailerUnavailable => 'Bu cihazda treyler aÃ§Ä±la bilmÉ™di';
+	@override String get linkUnavailable => 'Bu cihazda bu keÃ§id aÃ§Ä±la bilmÉ™di';
+	@override String get crew => 'HeyÉ™t';
 	@override String get ratings => 'Reytinq';
-	@override String get schedule => 'Cədvəl';
+	@override String get schedule => 'CÉ™dvÉ™l';
 	@override String recommendedByUsers({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n,
-		one: '${n} istifadəçi tövsiyə edir',
-		other: '${n} istifadəçi tövsiyə edir',
+		one: '${n} istifadÉ™Ã§i tÃ¶vsiyÉ™ edir',
+		other: '${n} istifadÉ™Ã§i tÃ¶vsiyÉ™ edir',
 	);
-	@override String recommendedBy({required Object who}) => '${who} tövsiyə edir';
+	@override String recommendedBy({required Object who}) => '${who} tÃ¶vsiyÉ™ edir';
 	@override String favoritedBy({required Object who}) => '${who} favorit edib';
-	@override String unairedEpisodes({required Object n}) => '${n} hələ yayımlanmayıb';
-	@override String recommendedByPercent({required Object percent}) => 'İzləyicilərin ${percent}-i tövsiyə edir';
-	@override String get relatedTitles => 'Əlaqəli başlıqlar';
+	@override String unairedEpisodes({required Object n}) => '${n} hÉ™lÉ™ yayÄ±mlanmayÄ±b';
+	@override String recommendedByPercent({required Object percent}) => 'Ä°zlÉ™yicilÉ™rin ${percent}-i tÃ¶vsiyÉ™ edir';
+	@override String get relatedTitles => 'ÆlaqÉ™li baÅŸlÄ±qlar';
 	@override String get background => 'Arxa fon';
 }
 
@@ -3069,14 +3069,14 @@ class _Translations$liveTv$recordSettings$az extends Translations$liveTv$recordS
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get startEarly => 'Erkən başla (saniyə)';
-	@override String get endLate => 'Gec bitir (saniyə)';
-	@override String get newOnly => 'Yalnız yeni epizodlar';
-	@override String get anyChannel => 'İstənilən kanalda yaz';
-	@override String get anyTime => 'İstənilən vaxt yaz';
-	@override String get skipInLibrary => 'Kitabxanada artıq olan epizodları ötür';
-	@override String get keepUpTo => 'Saxlanılacaq epizodlar';
-	@override String get keepUpToHint => '0 bütün epizodları saxlayır';
+	@override String get startEarly => 'ErkÉ™n baÅŸla (saniyÉ™)';
+	@override String get endLate => 'Gec bitir (saniyÉ™)';
+	@override String get newOnly => 'YalnÄ±z yeni epizodlar';
+	@override String get anyChannel => 'Ä°stÉ™nilÉ™n kanalda yaz';
+	@override String get anyTime => 'Ä°stÉ™nilÉ™n vaxt yaz';
+	@override String get skipInLibrary => 'Kitabxanada artÄ±q olan epizodlarÄ± Ã¶tÃ¼r';
+	@override String get keepUpTo => 'SaxlanÄ±lacaq epizodlar';
+	@override String get keepUpToHint => '0 bÃ¼tÃ¼n epizodlarÄ± saxlayÄ±r';
 }
 
 // Path: music.discography
@@ -3086,8 +3086,8 @@ class _Translations$music$discography$az extends Translations$music$discography$
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get singlesAndEps => 'Single-lar və EP-lər';
-	@override String get live => 'Canlı';
+	@override String get singlesAndEps => 'Single-lar vÉ™ EP-lÉ™r';
+	@override String get live => 'CanlÄ±';
 	@override String get compilations => 'Kompilyasiyalar';
 }
 
@@ -3098,31 +3098,31 @@ class _Translations$watchTogether$notices$az extends Translations$watchTogether$
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String pressedPlay({required Object name}) => '${name} oynat düyməsinə basdı';
-	@override String get playbackStarted => 'Oynatma başladı';
-	@override String paused({required Object name}) => '${name} fasilə etdi';
-	@override String get playbackPaused => 'Oynatma fasilə edildi';
-	@override String jumpedTo({required Object name, required Object position}) => '${name} ${position} anına keçdi';
-	@override String roomJumpedTo({required Object position}) => '${position} anına keçildi';
-	@override String changedSpeed({required Object name, required Object speed}) => '${name} sürəti ${speed} olaraq təyin etdi';
-	@override String speedChanged({required Object speed}) => 'Sürət ${speed} olaraq təyin edildi';
-	@override String startedMedia({required Object name, required Object title}) => '${name} oynatmağa başladı: ${title}';
-	@override String mediaStarted({required Object title}) => 'İndi oynadılır: ${title}';
-	@override String stoppedMedia({required Object name}) => '${name} videonu dayandırdı';
-	@override String get mediaStopped => 'Video dayandı';
-	@override String waitingFor({required Object name}) => '${name} gözlənilir...';
-	@override String get waitingForSomeone => 'Kiminsə yetişməsi gözlənilir...';
+	@override String pressedPlay({required Object name}) => '${name} oynat dÃ¼ymÉ™sinÉ™ basdÄ±';
+	@override String get playbackStarted => 'Oynatma baÅŸladÄ±';
+	@override String paused({required Object name}) => '${name} fasilÉ™ etdi';
+	@override String get playbackPaused => 'Oynatma fasilÉ™ edildi';
+	@override String jumpedTo({required Object name, required Object position}) => '${name} ${position} anÄ±na keÃ§di';
+	@override String roomJumpedTo({required Object position}) => '${position} anÄ±na keÃ§ildi';
+	@override String changedSpeed({required Object name, required Object speed}) => '${name} sÃ¼rÉ™ti ${speed} olaraq tÉ™yin etdi';
+	@override String speedChanged({required Object speed}) => 'SÃ¼rÉ™t ${speed} olaraq tÉ™yin edildi';
+	@override String startedMedia({required Object name, required Object title}) => '${name} oynatmaÄŸa baÅŸladÄ±: ${title}';
+	@override String mediaStarted({required Object title}) => 'Ä°ndi oynadÄ±lÄ±r: ${title}';
+	@override String stoppedMedia({required Object name}) => '${name} videonu dayandÄ±rdÄ±';
+	@override String get mediaStopped => 'Video dayandÄ±';
+	@override String waitingFor({required Object name}) => '${name} gÃ¶zlÉ™nilir...';
+	@override String get waitingForSomeone => 'KiminsÉ™ yetiÅŸmÉ™si gÃ¶zlÉ™nilir...';
 	@override String get finished => 'Bitdi';
-	@override String hostChangedTo({required Object name}) => '${name} indi təşkilatçıdır';
-	@override String get youAreNowHost => 'İndi təşkilatçı sizsiniz';
-	@override String joined({required Object name}) => '${name} qoşuldu';
-	@override String left({required Object name}) => '${name} ayrıldı';
-	@override String get controlRefused => 'Oynatmanı yalnız təşkilatçı idarə edə bilər';
-	@override String get searchFailed => 'Bəzi serverlərdə otağın videosunu axtarmaq mümkün olmadı';
-	@override String get playBlocked => 'Başlamaq üçün oynat düyməsinə basın';
-	@override String get shareFailed => 'Bu videonu otaqla paylaşmaq mümkün olmadı';
-	@override String get downloadNotShared => 'Serverləri oflayn olduğu müddətdə yükləmələr otaqla paylaşılmır';
-	@override String get openFailed => 'Otağın videosunu açmaq mümkün olmadı';
+	@override String hostChangedTo({required Object name}) => '${name} indi tÉ™ÅŸkilatÃ§Ä±dÄ±r';
+	@override String get youAreNowHost => 'Ä°ndi tÉ™ÅŸkilatÃ§Ä± sizsiniz';
+	@override String joined({required Object name}) => '${name} qoÅŸuldu';
+	@override String left({required Object name}) => '${name} ayrÄ±ldÄ±';
+	@override String get controlRefused => 'OynatmanÄ± yalnÄ±z tÉ™ÅŸkilatÃ§Ä± idarÉ™ edÉ™ bilÉ™r';
+	@override String get searchFailed => 'BÉ™zi serverlÉ™rdÉ™ otaÄŸÄ±n videosunu axtarmaq mÃ¼mkÃ¼n olmadÄ±';
+	@override String get playBlocked => 'BaÅŸlamaq Ã¼Ã§Ã¼n oynat dÃ¼ymÉ™sinÉ™ basÄ±n';
+	@override String get shareFailed => 'Bu videonu otaqla paylaÅŸmaq mÃ¼mkÃ¼n olmadÄ±';
+	@override String get downloadNotShared => 'ServerlÉ™ri oflayn olduÄŸu mÃ¼ddÉ™tdÉ™ yÃ¼klÉ™mÉ™lÉ™r otaqla paylaÅŸÄ±lmÄ±r';
+	@override String get openFailed => 'OtaÄŸÄ±n videosunu aÃ§maq mÃ¼mkÃ¼n olmadÄ±';
 }
 
 // Path: watchTogether.ended
@@ -3132,11 +3132,11 @@ class _Translations$watchTogether$ended$az extends Translations$watchTogether$en
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get ended => 'Təşkilatçı otağı bağladı';
-	@override String get kicked => 'Siz otaqdan çıxarıldınız';
-	@override String get expired => 'Otağın vaxtı bitdi';
-	@override String get replaced => 'Bu otağa başqa cihazda qoşuldunuz';
-	@override String get lost => 'Otaqla əlaqə kəsildi';
+	@override String get ended => 'TÉ™ÅŸkilatÃ§Ä± otaÄŸÄ± baÄŸladÄ±';
+	@override String get kicked => 'Siz otaqdan Ã§Ä±xarÄ±ldÄ±nÄ±z';
+	@override String get expired => 'OtaÄŸÄ±n vaxtÄ± bitdi';
+	@override String get replaced => 'Bu otaÄŸa baÅŸqa cihazda qoÅŸuldunuz';
+	@override String get lost => 'Otaqla É™laqÉ™ kÉ™sildi';
 }
 
 // Path: watchTogether.errors
@@ -3146,20 +3146,20 @@ class _Translations$watchTogether$errors$az extends Translations$watchTogether$e
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get invalidCode => 'Bu, otaq kodu deyil. Kodlar 0, 1, I, L və ya O olmadan 6 hərf və rəqəmdən ibarətdir.';
-	@override String get roomNotFound => 'Bu kodla otaq yoxdur. O, bağlanmış ola bilər.';
+	@override String get invalidCode => 'Bu, otaq kodu deyil. Kodlar 0, 1, I, L vÉ™ ya O olmadan 6 hÉ™rf vÉ™ rÉ™qÉ™mdÉ™n ibarÉ™tdir.';
+	@override String get roomNotFound => 'Bu kodla otaq yoxdur. O, baÄŸlanmÄ±ÅŸ ola bilÉ™r.';
 	@override String get roomFull => 'Bu otaq doludur.';
-	@override String get roomLocked => 'Təşkilatçı bu otağı kilidləyib.';
-	@override String get relayFull => 'Birlikdə İzlə hazırda məşğuldur. Sonra yenidən cəhd edin.';
-	@override String get unreachable => 'Birlikdə İzlə relesinə qoşulmaq mümkün olmadı. Bağlantınızı yoxlayın.';
-	@override String get rateLimited => 'Həddindən çox cəhd. Bir az gözləyib yenidən cəhd edin.';
-	@override String get clientBlocked => 'Plezy-nin bu versiyası releni istifadə edə bilmir. Tətbiqi yeniləyin.';
-	@override String get forbidden => 'Bunu yalnız təşkilatçı edə bilər.';
+	@override String get roomLocked => 'TÉ™ÅŸkilatÃ§Ä± bu otaÄŸÄ± kilidlÉ™yib.';
+	@override String get relayFull => 'BirlikdÉ™ Ä°zlÉ™ hazÄ±rda mÉ™ÅŸÄŸuldur. Sonra yenidÉ™n cÉ™hd edin.';
+	@override String get unreachable => 'BirlikdÉ™ Ä°zlÉ™ relesinÉ™ qoÅŸulmaq mÃ¼mkÃ¼n olmadÄ±. BaÄŸlantÄ±nÄ±zÄ± yoxlayÄ±n.';
+	@override String get rateLimited => 'HÉ™ddindÉ™n Ã§ox cÉ™hd. Bir az gÃ¶zlÉ™yib yenidÉ™n cÉ™hd edin.';
+	@override String get clientBlocked => 'Frenzy-nin bu versiyasÄ± releni istifadÉ™ edÉ™ bilmir. TÉ™tbiqi yenilÉ™yin.';
+	@override String get forbidden => 'Bunu yalnÄ±z tÉ™ÅŸkilatÃ§Ä± edÉ™ bilÉ™r.';
 	@override String get notInRoom => 'Siz otaqda deyilsiniz.';
-	@override String get alreadyInRoom => 'Siz artıq otaqdasınız.';
-	@override String get resumeFailed => 'Otağa yenidən qoşulmaq mümkün olmadı.';
-	@override String get unsupported => 'Rele bunu dəstəkləmir.';
-	@override String get generic => 'Nəsə səhv getdi. Yenidən cəhd edin.';
+	@override String get alreadyInRoom => 'Siz artÄ±q otaqdasÄ±nÄ±z.';
+	@override String get resumeFailed => 'OtaÄŸa yenidÉ™n qoÅŸulmaq mÃ¼mkÃ¼n olmadÄ±.';
+	@override String get unsupported => 'Rele bunu dÉ™stÉ™klÉ™mir.';
+	@override String get generic => 'NÉ™sÉ™ sÉ™hv getdi. YenidÉ™n cÉ™hd edin.';
 }
 
 // Path: downloads.backgroundWarning
@@ -3169,32 +3169,32 @@ class _Translations$downloads$backgroundWarning$az extends Translations$download
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get bannerBlocked => 'Tətbiqdən çıxdıqda yükləmələr dayanacaq';
-	@override String get bannerDegraded => 'Arxa fonda yükləmələr məhdudlaşdırıla bilər';
-	@override String get bannerAction => 'Ətraflı';
-	@override String get sheetTitle => 'Arxa fonda yükləmələr bloklanıb';
-	@override String get sheetTitleDegraded => 'Arxa fonda yükləmələr məhdudlaşdırıla bilər';
-	@override String get sheetIntro => 'Android Plezy-nin arxa fonda etibarlı şəkildə yükləməsinə mane olur.';
-	@override String get sheetIntroDegraded => 'Cihazınız Plezy-nin arxa fonda nə vaxt yükləyə biləcəyini məhdudlaşdırır.';
-	@override String get reasonBackgroundRestricted => 'Plezy-nin arxa fon istifadəsi məhdudlaşdırılıb. Batareya və ya arxa fon istifadəsini "Məhdudiyyətsiz" edin.';
-	@override String get reasonStandbyRestricted => 'Android Plezy-ni məhdud gözləmə rejiminə salıb. Batareya istifadəsini "Məhdudiyyətsiz" edin.';
-	@override String get reasonDownloadChannelBlocked => 'Yükləmə bildirişləri söndürülüb, ona görə gedişat və idarəetmələr əlçatan olmaya bilər.';
-	@override String get reasonNotificationsDisabled => 'Bildirişlər söndürülüb. Android 13 və daha yeni versiyalarda uzun arxa fon yükləmələri üçün onlar tələb olunur.';
-	@override String get reasonDataSaver => 'Data Saver aktivdir və bu, mobil internetdə arxa fon yükləmələrini bloklayır. Wi-Fi ilə yükləmələr işləməlidir.';
-	@override String get reasonOemUnknown => 'Plezy arxa fonda olarkən yükləmələr dəfələrlə dayandı. Plezy-nin batareya və ya arxa fon istifadəsi tənzimləmələrini yoxlayın.';
-	@override String get openSettings => 'Tənzimləmələri aç';
-	@override String get stillNotWorking => 'Cihaza özəl kömək';
-	@override String get stillNotWorkingDescription => 'Cihazınız üçün addımlara baxın və ya problem davam edərsə Tənzimləmələr › Jurnallara bax bölməsindən jurnal göndərin.';
-	@override String get dialogTitle => 'Yükləmələr tamamlanmaya bilər';
-	@override String get dialogDownloadAnyway => 'Yenə də yüklə';
-	@override String get dialogFixFirst => 'Əvvəlcə bunu düzəlt';
-	@override String get statusTile => 'Arxa fonda yükləmələr';
-	@override String get statusOk => 'Arxa fonda işləməyə icazə verilir';
-	@override String get statusBlocked => 'Sistem tənzimləmələri ilə bloklanıb';
-	@override String get statusDegraded => 'Sistem tənzimləmələri ilə məhdudlaşdırılıb';
-	@override String get statusUnknown => 'Hələ yoxlanılmayıb';
-	@override String get settingsUnavailable => 'Bu cihazda sistem tənzimləmələri açıla bilmədi';
-	@override String get linkUnavailable => 'Bu cihazda dontkillmyapp.com açıla bilmədi';
+	@override String get bannerBlocked => 'TÉ™tbiqdÉ™n Ã§Ä±xdÄ±qda yÃ¼klÉ™mÉ™lÉ™r dayanacaq';
+	@override String get bannerDegraded => 'Arxa fonda yÃ¼klÉ™mÉ™lÉ™r mÉ™hdudlaÅŸdÄ±rÄ±la bilÉ™r';
+	@override String get bannerAction => 'ÆtraflÄ±';
+	@override String get sheetTitle => 'Arxa fonda yÃ¼klÉ™mÉ™lÉ™r bloklanÄ±b';
+	@override String get sheetTitleDegraded => 'Arxa fonda yÃ¼klÉ™mÉ™lÉ™r mÉ™hdudlaÅŸdÄ±rÄ±la bilÉ™r';
+	@override String get sheetIntro => 'Android Frenzy-nin arxa fonda etibarlÄ± ÅŸÉ™kildÉ™ yÃ¼klÉ™mÉ™sinÉ™ mane olur.';
+	@override String get sheetIntroDegraded => 'CihazÄ±nÄ±z Frenzy-nin arxa fonda nÉ™ vaxt yÃ¼klÉ™yÉ™ bilÉ™cÉ™yini mÉ™hdudlaÅŸdÄ±rÄ±r.';
+	@override String get reasonBackgroundRestricted => 'Frenzy-nin arxa fon istifadÉ™si mÉ™hdudlaÅŸdÄ±rÄ±lÄ±b. Batareya vÉ™ ya arxa fon istifadÉ™sini "MÉ™hdudiyyÉ™tsiz" edin.';
+	@override String get reasonStandbyRestricted => 'Android Frenzy-ni mÉ™hdud gÃ¶zlÉ™mÉ™ rejiminÉ™ salÄ±b. Batareya istifadÉ™sini "MÉ™hdudiyyÉ™tsiz" edin.';
+	@override String get reasonDownloadChannelBlocked => 'YÃ¼klÉ™mÉ™ bildiriÅŸlÉ™ri sÃ¶ndÃ¼rÃ¼lÃ¼b, ona gÃ¶rÉ™ gediÅŸat vÉ™ idarÉ™etmÉ™lÉ™r É™lÃ§atan olmaya bilÉ™r.';
+	@override String get reasonNotificationsDisabled => 'BildiriÅŸlÉ™r sÃ¶ndÃ¼rÃ¼lÃ¼b. Android 13 vÉ™ daha yeni versiyalarda uzun arxa fon yÃ¼klÉ™mÉ™lÉ™ri Ã¼Ã§Ã¼n onlar tÉ™lÉ™b olunur.';
+	@override String get reasonDataSaver => 'Data Saver aktivdir vÉ™ bu, mobil internetdÉ™ arxa fon yÃ¼klÉ™mÉ™lÉ™rini bloklayÄ±r. Wi-Fi ilÉ™ yÃ¼klÉ™mÉ™lÉ™r iÅŸlÉ™mÉ™lidir.';
+	@override String get reasonOemUnknown => 'Frenzy arxa fonda olarkÉ™n yÃ¼klÉ™mÉ™lÉ™r dÉ™fÉ™lÉ™rlÉ™ dayandÄ±. Frenzy-nin batareya vÉ™ ya arxa fon istifadÉ™si tÉ™nzimlÉ™mÉ™lÉ™rini yoxlayÄ±n.';
+	@override String get openSettings => 'TÉ™nzimlÉ™mÉ™lÉ™ri aÃ§';
+	@override String get stillNotWorking => 'Cihaza Ã¶zÉ™l kÃ¶mÉ™k';
+	@override String get stillNotWorkingDescription => 'CihazÄ±nÄ±z Ã¼Ã§Ã¼n addÄ±mlara baxÄ±n vÉ™ ya problem davam edÉ™rsÉ™ TÉ™nzimlÉ™mÉ™lÉ™r â€º Jurnallara bax bÃ¶lmÉ™sindÉ™n jurnal gÃ¶ndÉ™rin.';
+	@override String get dialogTitle => 'YÃ¼klÉ™mÉ™lÉ™r tamamlanmaya bilÉ™r';
+	@override String get dialogDownloadAnyway => 'YenÉ™ dÉ™ yÃ¼klÉ™';
+	@override String get dialogFixFirst => 'ÆvvÉ™lcÉ™ bunu dÃ¼zÉ™lt';
+	@override String get statusTile => 'Arxa fonda yÃ¼klÉ™mÉ™lÉ™r';
+	@override String get statusOk => 'Arxa fonda iÅŸlÉ™mÉ™yÉ™ icazÉ™ verilir';
+	@override String get statusBlocked => 'Sistem tÉ™nzimlÉ™mÉ™lÉ™ri ilÉ™ bloklanÄ±b';
+	@override String get statusDegraded => 'Sistem tÉ™nzimlÉ™mÉ™lÉ™ri ilÉ™ mÉ™hdudlaÅŸdÄ±rÄ±lÄ±b';
+	@override String get statusUnknown => 'HÉ™lÉ™ yoxlanÄ±lmayÄ±b';
+	@override String get settingsUnavailable => 'Bu cihazda sistem tÉ™nzimlÉ™mÉ™lÉ™ri aÃ§Ä±la bilmÉ™di';
+	@override String get linkUnavailable => 'Bu cihazda dontkillmyapp.com aÃ§Ä±la bilmÉ™di';
 }
 
 // Path: downloads.groupings
@@ -3215,18 +3215,18 @@ class _Translations$companionRemote$session$az extends Translations$companionRem
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get startingServer => 'Pult serveri başladılır...';
-	@override String get hostAddress => 'Əsas cihaz ünvanı';
-	@override String get connected => 'Qoşuldu';
+	@override String get startingServer => 'Pult serveri baÅŸladÄ±lÄ±r...';
+	@override String get hostAddress => 'Æsas cihaz Ã¼nvanÄ±';
+	@override String get connected => 'QoÅŸuldu';
 	@override String get serverRunning => 'Pult serveri aktivdir';
-	@override String get serverStopped => 'Pult serveri dayandırıldı';
-	@override String get serverRunningDescription => 'Şəbəkənizdəki mobil cihazlar qoşula bilər';
-	@override String get serverStoppedDescription => 'Mobil cihazların qoşulmasına icazə vermək üçün serveri başladın';
-	@override String get usePhoneToControl => 'Bu tətbiqi idarə etmək üçün mobil cihazınızı istifadə edin';
-	@override String get startServer => 'Serveri başlat';
-	@override String get stopServer => 'Serveri dayandır';
-	@override String get minimize => 'Yığ';
-	@override String get manualAddressHint => 'Əl ilə bağlantı ünvanı:';
+	@override String get serverStopped => 'Pult serveri dayandÄ±rÄ±ldÄ±';
+	@override String get serverRunningDescription => 'ÅžÉ™bÉ™kÉ™nizdÉ™ki mobil cihazlar qoÅŸula bilÉ™r';
+	@override String get serverStoppedDescription => 'Mobil cihazlarÄ±n qoÅŸulmasÄ±na icazÉ™ vermÉ™k Ã¼Ã§Ã¼n serveri baÅŸladÄ±n';
+	@override String get usePhoneToControl => 'Bu tÉ™tbiqi idarÉ™ etmÉ™k Ã¼Ã§Ã¼n mobil cihazÄ±nÄ±zÄ± istifadÉ™ edin';
+	@override String get startServer => 'Serveri baÅŸlat';
+	@override String get stopServer => 'Serveri dayandÄ±r';
+	@override String get minimize => 'YÄ±ÄŸ';
+	@override String get manualAddressHint => 'Æl ilÉ™ baÄŸlantÄ± Ã¼nvanÄ±:';
 }
 
 // Path: companionRemote.pairing
@@ -3236,21 +3236,21 @@ class _Translations$companionRemote$pairing$az extends Translations$companionRem
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get discoveryDescription => 'Eyni Plex hesabına sahib Plezy cihazları burada görünür';
+	@override String get discoveryDescription => 'Eyni Plex hesabÄ±na sahib Frenzy cihazlarÄ± burada gÃ¶rÃ¼nÃ¼r';
 	@override String get hostAddressHint => '192.168.1.100:48632';
-	@override String get connecting => 'Qoşulunur...';
-	@override String get searchingForDevices => 'Cihazlar axtarılır...';
-	@override String get noDevicesFound => 'Şəbəkənizdə cihaz tapılmadı';
-	@override String get noDevicesHint => 'Masaüstündə Plezy-ni açın və eyni Wi-Fi-dan istifadə edin';
-	@override String get availableDevices => 'Əlçatan cihazlar';
-	@override String get manualConnection => 'Əl ilə qoşulma';
-	@override String get cryptoInitFailed => 'Təhlükəsiz qoşulma başladılarkən xəta. Əvvəlcə Plex-ə daxil olun.';
-	@override String get validationHostRequired => 'Lütfən əsas cihaz ünvanını daxil edin';
-	@override String get validationHostFormat => 'Format IP:port şəklində olmalıdır';
-	@override String get connectionTimedOut => 'Qoşulma vaxtı bitdi. Hər iki cihazda eyni şəbəkədən istifadə edin.';
-	@override String get sessionNotFound => 'Cihaz tapılmadı.';
-	@override String get authFailed => 'Kimlik doğrulanması uğursuz oldu.';
-	@override String failedToConnect({required Object error}) => 'Qoşulma uğursuz oldu: ${error}';
+	@override String get connecting => 'QoÅŸulunur...';
+	@override String get searchingForDevices => 'Cihazlar axtarÄ±lÄ±r...';
+	@override String get noDevicesFound => 'ÅžÉ™bÉ™kÉ™nizdÉ™ cihaz tapÄ±lmadÄ±';
+	@override String get noDevicesHint => 'MasaÃ¼stÃ¼ndÉ™ Frenzy-ni aÃ§Ä±n vÉ™ eyni Wi-Fi-dan istifadÉ™ edin';
+	@override String get availableDevices => 'ÆlÃ§atan cihazlar';
+	@override String get manualConnection => 'Æl ilÉ™ qoÅŸulma';
+	@override String get cryptoInitFailed => 'TÉ™hlÃ¼kÉ™siz qoÅŸulma baÅŸladÄ±larkÉ™n xÉ™ta. ÆvvÉ™lcÉ™ Plex-É™ daxil olun.';
+	@override String get validationHostRequired => 'LÃ¼tfÉ™n É™sas cihaz Ã¼nvanÄ±nÄ± daxil edin';
+	@override String get validationHostFormat => 'Format IP:port ÅŸÉ™klindÉ™ olmalÄ±dÄ±r';
+	@override String get connectionTimedOut => 'QoÅŸulma vaxtÄ± bitdi. HÉ™r iki cihazda eyni ÅŸÉ™bÉ™kÉ™dÉ™n istifadÉ™ edin.';
+	@override String get sessionNotFound => 'Cihaz tapÄ±lmadÄ±.';
+	@override String get authFailed => 'Kimlik doÄŸrulanmasÄ± uÄŸursuz oldu.';
+	@override String failedToConnect({required Object error}) => 'QoÅŸulma uÄŸursuz oldu: ${error}';
 }
 
 // Path: companionRemote.remote
@@ -3260,33 +3260,33 @@ class _Translations$companionRemote$remote$az extends Translations$companionRemo
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get disconnectConfirm => 'Pult seansından ayrılmaq istəyirsiniz?';
-	@override String get reconnecting => 'Yenidən qoşulunur...';
-	@override String attemptOf({required Object current}) => 'Cəhd ${current} / 5';
-	@override String get retryNow => 'İndi təzədən cəhd et';
+	@override String get disconnectConfirm => 'Pult seansÄ±ndan ayrÄ±lmaq istÉ™yirsiniz?';
+	@override String get reconnecting => 'YenidÉ™n qoÅŸulunur...';
+	@override String attemptOf({required Object current}) => 'CÉ™hd ${current} / 5';
+	@override String get retryNow => 'Ä°ndi tÉ™zÉ™dÉ™n cÉ™hd et';
 	@override String get tabRemote => 'Pult';
 	@override String get tabPlay => 'Oynat';
-	@override String get tabMore => 'Daha çox';
+	@override String get tabMore => 'Daha Ã§ox';
 	@override String get menu => 'Menyu';
 	@override String get tabNavigation => 'Naviqasiya';
-	@override String get tabDiscover => 'Kəşf et';
+	@override String get tabDiscover => 'KÉ™ÅŸf et';
 	@override String get tabLibraries => 'Kitabxanalar';
 	@override String get tabSearch => 'Axtar';
-	@override String get tabDownloads => 'Yükləmələr';
-	@override String get tabSettings => 'Tənzimləmələr';
-	@override String get previous => 'Əvvəlki';
-	@override String get playPause => 'Oynat/Fasilə';
-	@override String get next => 'Növbəti';
+	@override String get tabDownloads => 'YÃ¼klÉ™mÉ™lÉ™r';
+	@override String get tabSettings => 'TÉ™nzimlÉ™mÉ™lÉ™r';
+	@override String get previous => 'ÆvvÉ™lki';
+	@override String get playPause => 'Oynat/FasilÉ™';
+	@override String get next => 'NÃ¶vbÉ™ti';
 	@override String get seekBack => 'Geri sar';
 	@override String get stop => 'Saxla';
-	@override String get seekForward => 'İrəli sar';
-	@override String get volume => 'Səs';
+	@override String get seekForward => 'Ä°rÉ™li sar';
+	@override String get volume => 'SÉ™s';
 	@override String get volumeDown => 'Azalt';
-	@override String get volumeUp => 'Artır';
+	@override String get volumeUp => 'ArtÄ±r';
 	@override String get fullscreen => 'Tam ekran';
-	@override String get subtitles => 'Altyazılar';
-	@override String get audio => 'Səs';
-	@override String get searchHint => 'Masaüstündə axtar...';
+	@override String get subtitles => 'AltyazÄ±lar';
+	@override String get audio => 'SÉ™s';
+	@override String get searchHint => 'MasaÃ¼stÃ¼ndÉ™ axtar...';
 }
 
 // Path: companionRemote.errors
@@ -3296,14 +3296,14 @@ class _Translations$companionRemote$errors$az extends Translations$companionRemo
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get noNetworkInterface => 'Şəbəkə interfeysi tapılmadı';
-	@override String get authenticationFailed => 'Kimlik doğrulanması uğursuz oldu';
-	@override String serverStartFailed({required Object error}) => 'Pult serveri başladıla bilmədi: ${error}';
-	@override String commandFailed({required Object error}) => 'Pult əmri göndərilə bilmədi: ${error}';
-	@override String get joinTimedOut => 'Seansa qoşulma vaxtı bitdi';
-	@override String get failedToConnectAnyAddress => 'Heç bir ünvana qoşuluna bilmədi';
-	@override String connectionLostAfterAttempts({required Object attempts}) => '${attempts} cəhddən sonra əlaqə kəsildi';
-	@override String get connectionLost => 'Əlaqə kəsildi';
+	@override String get noNetworkInterface => 'ÅžÉ™bÉ™kÉ™ interfeysi tapÄ±lmadÄ±';
+	@override String get authenticationFailed => 'Kimlik doÄŸrulanmasÄ± uÄŸursuz oldu';
+	@override String serverStartFailed({required Object error}) => 'Pult serveri baÅŸladÄ±la bilmÉ™di: ${error}';
+	@override String commandFailed({required Object error}) => 'Pult É™mri gÃ¶ndÉ™rilÉ™ bilmÉ™di: ${error}';
+	@override String get joinTimedOut => 'Seansa qoÅŸulma vaxtÄ± bitdi';
+	@override String get failedToConnectAnyAddress => 'HeÃ§ bir Ã¼nvana qoÅŸuluna bilmÉ™di';
+	@override String connectionLostAfterAttempts({required Object attempts}) => '${attempts} cÉ™hddÉ™n sonra É™laqÉ™ kÉ™sildi';
+	@override String get connectionLost => 'ÆlaqÉ™ kÉ™sildi';
 }
 
 // Path: services.names
@@ -3327,8 +3327,8 @@ class _Translations$services$simklReconnect$az extends Translations$services$sim
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Simkl-ə yenidən qoşul';
-	@override String get subtitle => 'Simkl bu bağlantının istifadə etdiyi daxil olma üsulunu ləğv edir. Yenidən qoşulduqda Plezy-ni təsdiqləmək üçün simkl.com açılır — Plezy parolunuzu heç vaxt görmür. Baxış tarixçəniz Simkl-də qalır.';
+	@override String get title => 'Simkl-É™ yenidÉ™n qoÅŸul';
+	@override String get subtitle => 'Simkl bu baÄŸlantÄ±nÄ±n istifadÉ™ etdiyi daxil olma Ã¼sulunu lÉ™ÄŸv edir. YenidÉ™n qoÅŸulduqda Frenzy-ni tÉ™sdiqlÉ™mÉ™k Ã¼Ã§Ã¼n simkl.com aÃ§Ä±lÄ±r â€” Frenzy parolunuzu heÃ§ vaxt gÃ¶rmÃ¼r. BaxÄ±ÅŸ tarixÃ§É™niz Simkl-dÉ™ qalÄ±r.';
 }
 
 // Path: services.deviceCode
@@ -3338,12 +3338,12 @@ class _Translations$services$deviceCode$az extends Translations$services$deviceC
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String title({required Object service}) => 'Plezy-ni ${service} üzərində aktivləşdirin';
-	@override String get instructions => 'QR kodunu skan edin və ya aşağıdakı ünvana keçib bu kodu daxil edin:';
-	@override String openToActivate({required Object service}) => 'Aktivləşdirmək üçün ${service} açın';
-	@override String get copyCode => 'Aktivləşdirmə kodunu kopyala';
-	@override String get waitingForAuthorization => 'Səlahiyyət gözlənilir…';
-	@override String get codeCopied => 'Kod kopyalandı';
+	@override String title({required Object service}) => 'Frenzy-ni ${service} Ã¼zÉ™rindÉ™ aktivlÉ™ÅŸdirin';
+	@override String get instructions => 'QR kodunu skan edin vÉ™ ya aÅŸaÄŸÄ±dakÄ± Ã¼nvana keÃ§ib bu kodu daxil edin:';
+	@override String openToActivate({required Object service}) => 'AktivlÉ™ÅŸdirmÉ™k Ã¼Ã§Ã¼n ${service} aÃ§Ä±n';
+	@override String get copyCode => 'AktivlÉ™ÅŸdirmÉ™ kodunu kopyala';
+	@override String get waitingForAuthorization => 'SÉ™lahiyyÉ™t gÃ¶zlÉ™nilirâ€¦';
+	@override String get codeCopied => 'Kod kopyalandÄ±';
 }
 
 // Path: services.oauthProxy
@@ -3353,9 +3353,9 @@ class _Translations$services$oauthProxy$az extends Translations$services$oauthPr
 	final TranslationsAz _root; // ignore: unused_field
 
 	// Translations
-	@override String title({required Object service}) => '${service} xidmətinə daxil olun';
-	@override String get body => 'Bu QR kodu skan edin və ya URL-i açın.';
-	@override String openToSignIn({required Object service}) => 'Daxil olmaq üçün ${service} açın';
+	@override String title({required Object service}) => '${service} xidmÉ™tinÉ™ daxil olun';
+	@override String get body => 'Bu QR kodu skan edin vÉ™ ya URL-i aÃ§Ä±n.';
+	@override String openToSignIn({required Object service}) => 'Daxil olmaq Ã¼Ã§Ã¼n ${service} aÃ§Ä±n';
 }
 
 // Path: services.pendingAuth
@@ -3366,7 +3366,7 @@ class _Translations$services$pendingAuth$az extends Translations$services$pendin
 
 	// Translations
 	@override String get copyUrl => 'Daxil olma URL-ini kopyala';
-	@override String get urlCopied => 'URL kopyalandı';
+	@override String get urlCopied => 'URL kopyalandÄ±';
 }
 
 // Path: services.libraryFilter
@@ -3377,15 +3377,15 @@ class _Translations$services$libraryFilter$az extends Translations$services$libr
 
 	// Translations
 	@override String get title => 'Kitabxana filtri';
-	@override String get subtitleAllSyncing => 'Bütün kitabxanalar eyniləşdirilir';
-	@override String get subtitleNoneSyncing => 'Heç nə eyniləşdirilmir';
-	@override String subtitleBlocked({required Object count}) => '${count} bloklandı';
-	@override String subtitleAllowed({required Object count}) => '${count} icazə verildi';
+	@override String get subtitleAllSyncing => 'BÃ¼tÃ¼n kitabxanalar eynilÉ™ÅŸdirilir';
+	@override String get subtitleNoneSyncing => 'HeÃ§ nÉ™ eynilÉ™ÅŸdirilmir';
+	@override String subtitleBlocked({required Object count}) => '${count} bloklandÄ±';
+	@override String subtitleAllowed({required Object count}) => '${count} icazÉ™ verildi';
 	@override String get mode => 'Filtr rejimi';
-	@override String get modeBlacklist => 'Qara siyahı';
-	@override String get modeWhitelist => 'Ağ siyahı';
-	@override String get modeHintBlacklist => 'Aşağıda seçilənlərdən başqa bütün kitabxanaları eyniləşdir.';
-	@override String get modeHintWhitelist => 'Yalnız aşağıda seçilən kitabxanaları eyniləşdir.';
+	@override String get modeBlacklist => 'Qara siyahÄ±';
+	@override String get modeWhitelist => 'AÄŸ siyahÄ±';
+	@override String get modeHintBlacklist => 'AÅŸaÄŸÄ±da seÃ§ilÉ™nlÉ™rdÉ™n baÅŸqa bÃ¼tÃ¼n kitabxanalarÄ± eynilÉ™ÅŸdir.';
+	@override String get modeHintWhitelist => 'YalnÄ±z aÅŸaÄŸÄ±da seÃ§ilÉ™n kitabxanalarÄ± eynilÉ™ÅŸdir.';
 	@override String get libraries => 'Kitabxanalar';
 	@override String get noLibraries => 'Kitabxana yoxdur';
 }
@@ -3398,27 +3398,27 @@ class _Translations$services$libraryFilter$az extends Translations$services$libr
 extension on TranslationsAz {
 	dynamic _flatMapFunction(String path) {
 		return switch (path) {
-			'app.title' => 'Plezy',
-			'appIcon.title' => 'Tətbiq ikonu',
+			'app.title' => 'Frenzy',
+			'appIcon.title' => 'TÉ™tbiq ikonu',
 			'appIcon.defaultIcon' => 'Defolt',
 			'appIcon.current' => 'Cari ikon',
-			'appIcon.locked' => 'Mövzu və ikon paketinə daxildir',
-			'appIcon.lockedHint' => 'Alternativ ikonlar Mövzu və ikon paketinə daxildir.',
-			'appIcon.changeFailed' => 'Tətbiq ikonu dəyişdirilə bilmədi',
-			'appIcon.launcherHint' => 'Plezy-dən çıxdıqdan sonra yeni ikon ana ekranınızda görünəcək.',
-			'appIcon.tvLauncherHint' => 'Plezy-dən çıxdıqdan sonra yeni banner görünəcək. Android TV televizor yenidən başladılana qədər köhnəsini göstərə bilər.',
-			'appIcon.names.midnight' => 'Gecəyarısı',
-			'appIcon.names.ember' => 'Köz',
-			'appIcon.names.paper' => 'Kağız',
+			'appIcon.locked' => 'MÃ¶vzu vÉ™ ikon paketinÉ™ daxildir',
+			'appIcon.lockedHint' => 'Alternativ ikonlar MÃ¶vzu vÉ™ ikon paketinÉ™ daxildir.',
+			'appIcon.changeFailed' => 'TÉ™tbiq ikonu dÉ™yiÅŸdirilÉ™ bilmÉ™di',
+			'appIcon.launcherHint' => 'Frenzy-dÉ™n Ã§Ä±xdÄ±qdan sonra yeni ikon ana ekranÄ±nÄ±zda gÃ¶rÃ¼nÉ™cÉ™k.',
+			'appIcon.tvLauncherHint' => 'Frenzy-dÉ™n Ã§Ä±xdÄ±qdan sonra yeni banner gÃ¶rÃ¼nÉ™cÉ™k. Android TV televizor yenidÉ™n baÅŸladÄ±lana qÉ™dÉ™r kÃ¶hnÉ™sini gÃ¶stÉ™rÉ™ bilÉ™r.',
+			'appIcon.names.midnight' => 'GecÉ™yarÄ±sÄ±',
+			'appIcon.names.ember' => 'KÃ¶z',
+			'appIcon.names.paper' => 'KaÄŸÄ±z',
 			'appIcon.names.oled' => 'OLED',
-			'appIcon.names.line' => 'Xətt',
+			'appIcon.names.line' => 'XÉ™tt',
 			'appIcon.names.ocean' => 'Okean',
-			'appIcon.names.ultraviolet' => 'Ultrabənövşəyi',
-			'appIcon.names.matcha' => 'Matça',
-			'appIcon.names.sunset' => 'Gün batımı',
-			'appIcon.names.gold' => 'Qızıl',
+			'appIcon.names.ultraviolet' => 'UltrabÉ™nÃ¶vÅŸÉ™yi',
+			'appIcon.names.matcha' => 'MatÃ§a',
+			'appIcon.names.sunset' => 'GÃ¼n batÄ±mÄ±',
+			'appIcon.names.gold' => 'QÄ±zÄ±l',
 			'appIcon.names.titanium' => 'Titan',
-			'appIcon.names.glass' => 'Şüşə',
+			'appIcon.names.glass' => 'ÅžÃ¼ÅŸÉ™',
 			'appIcon.names.crt' => 'CRT',
 			'appIcon.names.vhs' => 'VHS',
 			'appIcon.names.synthwave' => 'Synthwave',
@@ -3430,71 +3430,71 @@ extension on TranslationsAz {
 			'appIcon.names.strata' => 'Laylar',
 			'appIcon.names.facet' => 'Faset',
 			'appIcon.names.tilde' => 'Tilda',
-			'auth.signInWithPlex' => 'Plex ilə daxil ol',
-			'auth.showQRCode' => 'QR kodu göstər',
-			'auth.authenticate' => 'Təsdiqlə',
-			'auth.authenticationTimeout' => 'Təsdiqləmə vaxtı bitdi. Lütfən təzədən cəhd edin.',
-			'auth.scanQRToSignIn' => 'Daxil olmaq üçün bu QR kodu skan edin',
-			'auth.waitingForAuth' => 'Təsdiqləmə gözlənilir...\nSəyahətçinizdən (brauzer) daxil olun.',
-			'auth.useBrowser' => 'Səyahətçini istifadə et',
-			'auth.or' => 'və ya',
-			'auth.connectToMediaBrowser' => ({required Object product}) => '${product}-a qoşul',
-			'auth.quickConnect' => 'Sürətli Qoşulma',
-			'auth.useQuickConnect' => 'Sürətli Qoşulmanı istifadə et',
-			'auth.quickConnectInstructions' => 'Jellyfin-də Sürətli Qoşulmanı açın və bu kodu daxil edin.',
-			'auth.quickConnectWaiting' => 'Təsdiq gözlənilir…',
-			'auth.quickConnectCancel' => 'Ləğv et',
-			'auth.quickConnectExpired' => 'Sürətli Qoşulmanın vaxtı bitdi. Təzədən cəhd edin.',
-			'auth.localDataRecoveryRequired' => 'Plezy yerli daxil olma və gözləyən oxutma məlumatlarını təhlükəsiz bərpa edə bilmədi. Lütfən təzədən daxil olun.',
-			'auth.pinCheckRejected' => 'Plex PIN yoxlaması rədd edildi',
-			'common.cancel' => 'Ləğv et',
+			'auth.signInWithPlex' => 'Plex ilÉ™ daxil ol',
+			'auth.showQRCode' => 'QR kodu gÃ¶stÉ™r',
+			'auth.authenticate' => 'TÉ™sdiqlÉ™',
+			'auth.authenticationTimeout' => 'TÉ™sdiqlÉ™mÉ™ vaxtÄ± bitdi. LÃ¼tfÉ™n tÉ™zÉ™dÉ™n cÉ™hd edin.',
+			'auth.scanQRToSignIn' => 'Daxil olmaq Ã¼Ã§Ã¼n bu QR kodu skan edin',
+			'auth.waitingForAuth' => 'TÉ™sdiqlÉ™mÉ™ gÃ¶zlÉ™nilir...\nSÉ™yahÉ™tÃ§inizdÉ™n (brauzer) daxil olun.',
+			'auth.useBrowser' => 'SÉ™yahÉ™tÃ§ini istifadÉ™ et',
+			'auth.or' => 'vÉ™ ya',
+			'auth.connectToMediaBrowser' => ({required Object product}) => '${product}-a qoÅŸul',
+			'auth.quickConnect' => 'SÃ¼rÉ™tli QoÅŸulma',
+			'auth.useQuickConnect' => 'SÃ¼rÉ™tli QoÅŸulmanÄ± istifadÉ™ et',
+			'auth.quickConnectInstructions' => 'Jellyfin-dÉ™ SÃ¼rÉ™tli QoÅŸulmanÄ± aÃ§Ä±n vÉ™ bu kodu daxil edin.',
+			'auth.quickConnectWaiting' => 'TÉ™sdiq gÃ¶zlÉ™nilirâ€¦',
+			'auth.quickConnectCancel' => 'LÉ™ÄŸv et',
+			'auth.quickConnectExpired' => 'SÃ¼rÉ™tli QoÅŸulmanÄ±n vaxtÄ± bitdi. TÉ™zÉ™dÉ™n cÉ™hd edin.',
+			'auth.localDataRecoveryRequired' => 'Frenzy yerli daxil olma vÉ™ gÃ¶zlÉ™yÉ™n oxutma mÉ™lumatlarÄ±nÄ± tÉ™hlÃ¼kÉ™siz bÉ™rpa edÉ™ bilmÉ™di. LÃ¼tfÉ™n tÉ™zÉ™dÉ™n daxil olun.',
+			'auth.pinCheckRejected' => 'Plex PIN yoxlamasÄ± rÉ™dd edildi',
+			'common.cancel' => 'LÉ™ÄŸv et',
 			'common.save' => 'Yadda saxla',
-			'common.close' => 'Bağla',
-			'common.clear' => 'Təmizlə',
-			'common.reset' => 'Sıfırla',
+			'common.close' => 'BaÄŸla',
+			'common.clear' => 'TÉ™mizlÉ™',
+			'common.reset' => 'SÄ±fÄ±rla',
 			'common.later' => 'Sonra',
-			'common.submit' => 'Göndər',
-			'common.confirm' => 'Təsdiqlə',
-			'common.retry' => 'Təzədən cəhd et',
-			'common.logout' => 'Çıxış et',
-			'common.unknown' => 'Məlum deyil',
-			'common.refresh' => 'Yenilə',
-			'common.yes' => 'Bəli',
+			'common.submit' => 'GÃ¶ndÉ™r',
+			'common.confirm' => 'TÉ™sdiqlÉ™',
+			'common.retry' => 'TÉ™zÉ™dÉ™n cÉ™hd et',
+			'common.logout' => 'Ã‡Ä±xÄ±ÅŸ et',
+			'common.unknown' => 'MÉ™lum deyil',
+			'common.refresh' => 'YenilÉ™',
+			'common.yes' => 'BÉ™li',
 			'common.no' => 'Xeyr',
 			'common.delete' => 'Sil',
-			'common.edit' => 'Düzəliş et',
-			'common.shuffle' => 'Qarışdır',
-			'common.addTo' => 'Əlavə et...',
+			'common.edit' => 'DÃ¼zÉ™liÅŸ et',
+			'common.shuffle' => 'QarÄ±ÅŸdÄ±r',
+			'common.addTo' => 'ÆlavÉ™ et...',
 			'common.createNew' => 'Yenisini yarat',
-			'common.connect' => 'Qoşul',
-			'common.disconnect' => 'Əlaqəni kəs',
+			'common.connect' => 'QoÅŸul',
+			'common.disconnect' => 'ÆlaqÉ™ni kÉ™s',
 			'common.play' => 'Oynat',
-			'common.pause' => 'Fasilə',
+			'common.pause' => 'FasilÉ™',
 			'common.resume' => 'Davam et',
-			'common.error' => 'Xəta',
+			'common.error' => 'XÉ™ta',
 			'common.search' => 'Axtar',
-			'common.home' => 'Ana səhifə',
+			'common.home' => 'Ana sÉ™hifÉ™',
 			'common.back' => 'Geri',
-			'common.settings' => 'Tənzimləmələr',
-			'common.mute' => 'Səsi söndür',
+			'common.settings' => 'TÉ™nzimlÉ™mÉ™lÉ™r',
+			'common.mute' => 'SÉ™si sÃ¶ndÃ¼r',
 			'common.ok' => 'Oldu',
-			'common.off' => 'Söndürülüb',
-			'common.options' => 'Seçimlər',
-			'common.seasonNumber' => ({required Object number}) => 'Mövsüm ${number}',
+			'common.off' => 'SÃ¶ndÃ¼rÃ¼lÃ¼b',
+			'common.options' => 'SeÃ§imlÉ™r',
+			'common.seasonNumber' => ({required Object number}) => 'MÃ¶vsÃ¼m ${number}',
 			'common.episodeNumberTitle' => ({required Object number, required Object title}) => 'Seriya ${number} - ${title}',
-			'common.chapterNumber' => ({required Object number}) => 'Hissə ${number}',
-			'common.reconnect' => 'Yenidən qoşul',
-			'common.viewAll' => 'Hamısına bax',
-			'common.checkingNetwork' => 'Şəbəkə yoxlanılır...',
-			'common.loadingServers' => 'Serverlər yüklənir...',
-			'common.connectingToServers' => 'Serverlərə qoşulunur...',
-			'common.startingOfflineMode' => 'Oflayn rejim başladılır...',
-			'common.loading' => 'Yüklənir...',
+			'common.chapterNumber' => ({required Object number}) => 'HissÉ™ ${number}',
+			'common.reconnect' => 'YenidÉ™n qoÅŸul',
+			'common.viewAll' => 'HamÄ±sÄ±na bax',
+			'common.checkingNetwork' => 'ÅžÉ™bÉ™kÉ™ yoxlanÄ±lÄ±r...',
+			'common.loadingServers' => 'ServerlÉ™r yÃ¼klÉ™nir...',
+			'common.connectingToServers' => 'ServerlÉ™rÉ™ qoÅŸulunur...',
+			'common.startingOfflineMode' => 'Oflayn rejim baÅŸladÄ±lÄ±r...',
+			'common.loading' => 'YÃ¼klÉ™nir...',
 			'common.fullscreen' => 'Tam ekran',
-			'common.exitFullscreen' => 'Tam ekrandan çıx',
-			'common.pressBackAgainToExit' => 'Çıxmaq üçün geri düyməsinə bir daha basın',
-			'common.ratingSource.critic' => 'Tənqidçilər',
-			'common.ratingSource.audience' => 'Tamaşaçılar',
+			'common.exitFullscreen' => 'Tam ekrandan Ã§Ä±x',
+			'common.pressBackAgainToExit' => 'Ã‡Ä±xmaq Ã¼Ã§Ã¼n geri dÃ¼ymÉ™sinÉ™ bir daha basÄ±n',
+			'common.ratingSource.critic' => 'TÉ™nqidÃ§ilÉ™r',
+			'common.ratingSource.audience' => 'TamaÅŸaÃ§Ä±lar',
 			'common.ratingSource.imdb' => 'IMDb',
 			'common.ratingSource.tmdb' => 'TMDB',
 			'common.ratingSource.rottenTomatoes' => 'Rotten Tomatoes',
@@ -3502,8 +3502,8 @@ extension on TranslationsAz {
 			'common.ratingSource.mal' => 'MyAnimeList',
 			'common.ratingSource.anilist' => 'AniList',
 			'common.ratingSource.trakt' => 'Trakt',
-			'common.ratingSource.rottenTomatoesCritic' => 'Rotten Tomatoes tənqidçiləri',
-			'common.ratingSource.rottenTomatoesAudience' => 'Rotten Tomatoes tamaşaçıları',
+			'common.ratingSource.rottenTomatoesCritic' => 'Rotten Tomatoes tÉ™nqidÃ§ilÉ™ri',
+			'common.ratingSource.rottenTomatoesAudience' => 'Rotten Tomatoes tamaÅŸaÃ§Ä±larÄ±',
 			'common.ratingSource.metacritic' => 'Metacritic',
 			'common.ratingSource.letterboxd' => 'Letterboxd',
 			'common.notAvailable' => 'Yoxdur',
@@ -3513,1289 +3513,1289 @@ extension on TranslationsAz {
 			'common.mediaKind.show' => 'Serial',
 			'common.mediaKind.season' => 'Sezon',
 			'common.mediaKind.episode' => 'Epizod',
-			'common.mediaKind.artist' => 'İfaçı',
+			'common.mediaKind.artist' => 'Ä°faÃ§Ä±',
 			'common.mediaKind.album' => 'Albom',
-			'common.mediaKind.track' => 'Mahnı',
+			'common.mediaKind.track' => 'MahnÄ±',
 			'common.mediaKind.collection' => 'Kolleksiya',
 			'common.mediaKind.playlist' => 'Pleylist',
 			'common.mediaKind.clip' => 'Klip',
-			'common.mediaKind.photo' => 'Şəkil',
+			'common.mediaKind.photo' => 'ÅžÉ™kil',
 			'common.mediaKind.folder' => 'Qovluq',
 			'screens.licenses' => 'Lisenziyalar',
-			'screens.switchProfile' => 'Profili dəyiş',
-			'screens.subtitleStyling' => 'Altyazı tənzimləmələri',
+			'screens.switchProfile' => 'Profili dÉ™yiÅŸ',
+			'screens.subtitleStyling' => 'AltyazÄ± tÉ™nzimlÉ™mÉ™lÉ™ri',
 			'screens.mpvConfig' => 'mpv.conf',
 			'screens.logs' => 'Jurnallar',
-			'update.available' => 'Yenilənmə var',
-			'update.versionAvailable' => ({required Object version}) => '${version} versiyası əlçatandır',
+			'update.available' => 'YenilÉ™nmÉ™ var',
+			'update.versionAvailable' => ({required Object version}) => '${version} versiyasÄ± É™lÃ§atandÄ±r',
 			'update.currentVersion' => ({required Object version}) => 'Cari: ${version}',
-			'update.skipVersion' => 'Bu versiyanı ötür',
-			'update.viewRelease' => 'Buraxılışa bax',
-			'update.latestVersion' => 'Siz ən son versiyadasınız',
-			'update.checkFailed' => 'Yenilənmələr yoxlanıla bilmədi',
-			'supporter.title' => 'Mövzu və ikon paketi',
-			'supporter.intro' => 'Kosmetik əlavələr gətirən istəyə bağlı birdəfəlik alış:',
-			'supporter.presetThemes' => 'Hazır mövzular',
-			'supporter.presetThemesDescription' => 'Köz, Buzlaq, Meşə, Gavalı və Kağız',
-			'supporter.customTheme' => 'Xüsusi mövzu',
-			'supporter.customThemeDescription' => 'Bütün rəngləri özünüz seçin',
-			'supporter.appIcons' => 'Tətbiq ikonları',
-			'supporter.appIconsDescription' => 'Alternativ Plezy ikonu seçin',
-			'supporter.buy' => ({required Object price}) => '${price} qiymətinə al',
-			'supporter.loadingPrice' => 'Qiymət yüklənir...',
-			'supporter.restore' => 'Alışları bərpa et',
-			'supporter.pending' => 'Alışınız ödəniş və ya təsdiq gözləyir. Mağaza onu tamamlayan kimi əlavələr açılacaq.',
-			'supporter.thankYouTitle' => 'Alışınız üçün təşəkkür edirik',
-			'supporter.thankYouBody' => 'Mövzu və ikon paketi açıldı.',
-			'supporter.tileSubtitle' => 'Mövzuları və tətbiq ikonlarını birdəfəlik alışla açın',
-			'supporter.tileSubtitleThemesOnly' => 'Mövzuları birdəfəlik alışla açın',
-			'supporter.tileUnlocked' => 'Açıldı — alışınız üçün təşəkkür edirik',
-			'supporter.errors.storeUnavailable' => 'Alışlar əlçatan deyil. Mağazaya daxil olduğunuzu və bu cihazda alışlara icazə verildiyini yoxlayın.',
-			'supporter.errors.productNotFound' => 'Mövzu və ikon paketi hazırda mağazanızda əlçatan deyil.',
-			'supporter.errors.productQueryFailed' => 'Qiymət yüklənə bilmədi. Bağlantınızı yoxlayın və yenidən cəhd edin.',
-			'supporter.errors.purchaseFailed' => 'Alış baş tutmadı. Yenidən cəhd edin.',
-			'supporter.errors.restoreFailed' => 'Alışınızı bərpa etmək üçün mağazaya qoşulmaq mümkün olmadı. Yenidən cəhd edin.',
-			'supporter.errors.nothingToRestore' => 'Bu mağaza hesabı üçün Mövzu və ikon paketi alışı tapılmadı.',
-			'settings.title' => 'Tənzimləmələr',
-			'settings.supportDeveloper' => 'Plezy-yə dəstək ol',
-			'settings.supportDeveloperDescription' => 'İnkişafı maliyyələşdirmək üçün Liberapay vasitəsilə iyanə edin',
+			'update.skipVersion' => 'Bu versiyanÄ± Ã¶tÃ¼r',
+			'update.viewRelease' => 'BuraxÄ±lÄ±ÅŸa bax',
+			'update.latestVersion' => 'Siz É™n son versiyadasÄ±nÄ±z',
+			'update.checkFailed' => 'YenilÉ™nmÉ™lÉ™r yoxlanÄ±la bilmÉ™di',
+			'supporter.title' => 'MÃ¶vzu vÉ™ ikon paketi',
+			'supporter.intro' => 'Kosmetik É™lavÉ™lÉ™r gÉ™tirÉ™n istÉ™yÉ™ baÄŸlÄ± birdÉ™fÉ™lik alÄ±ÅŸ:',
+			'supporter.presetThemes' => 'HazÄ±r mÃ¶vzular',
+			'supporter.presetThemesDescription' => 'KÃ¶z, Buzlaq, MeÅŸÉ™, GavalÄ± vÉ™ KaÄŸÄ±z',
+			'supporter.customTheme' => 'XÃ¼susi mÃ¶vzu',
+			'supporter.customThemeDescription' => 'BÃ¼tÃ¼n rÉ™nglÉ™ri Ã¶zÃ¼nÃ¼z seÃ§in',
+			'supporter.appIcons' => 'TÉ™tbiq ikonlarÄ±',
+			'supporter.appIconsDescription' => 'Alternativ Frenzy ikonu seÃ§in',
+			'supporter.buy' => ({required Object price}) => '${price} qiymÉ™tinÉ™ al',
+			'supporter.loadingPrice' => 'QiymÉ™t yÃ¼klÉ™nir...',
+			'supporter.restore' => 'AlÄ±ÅŸlarÄ± bÉ™rpa et',
+			'supporter.pending' => 'AlÄ±ÅŸÄ±nÄ±z Ã¶dÉ™niÅŸ vÉ™ ya tÉ™sdiq gÃ¶zlÉ™yir. MaÄŸaza onu tamamlayan kimi É™lavÉ™lÉ™r aÃ§Ä±lacaq.',
+			'supporter.thankYouTitle' => 'AlÄ±ÅŸÄ±nÄ±z Ã¼Ã§Ã¼n tÉ™ÅŸÉ™kkÃ¼r edirik',
+			'supporter.thankYouBody' => 'MÃ¶vzu vÉ™ ikon paketi aÃ§Ä±ldÄ±.',
+			'supporter.tileSubtitle' => 'MÃ¶vzularÄ± vÉ™ tÉ™tbiq ikonlarÄ±nÄ± birdÉ™fÉ™lik alÄ±ÅŸla aÃ§Ä±n',
+			'supporter.tileSubtitleThemesOnly' => 'MÃ¶vzularÄ± birdÉ™fÉ™lik alÄ±ÅŸla aÃ§Ä±n',
+			'supporter.tileUnlocked' => 'AÃ§Ä±ldÄ± â€” alÄ±ÅŸÄ±nÄ±z Ã¼Ã§Ã¼n tÉ™ÅŸÉ™kkÃ¼r edirik',
+			'supporter.errors.storeUnavailable' => 'AlÄ±ÅŸlar É™lÃ§atan deyil. MaÄŸazaya daxil olduÄŸunuzu vÉ™ bu cihazda alÄ±ÅŸlara icazÉ™ verildiyini yoxlayÄ±n.',
+			'supporter.errors.productNotFound' => 'MÃ¶vzu vÉ™ ikon paketi hazÄ±rda maÄŸazanÄ±zda É™lÃ§atan deyil.',
+			'supporter.errors.productQueryFailed' => 'QiymÉ™t yÃ¼klÉ™nÉ™ bilmÉ™di. BaÄŸlantÄ±nÄ±zÄ± yoxlayÄ±n vÉ™ yenidÉ™n cÉ™hd edin.',
+			'supporter.errors.purchaseFailed' => 'AlÄ±ÅŸ baÅŸ tutmadÄ±. YenidÉ™n cÉ™hd edin.',
+			'supporter.errors.restoreFailed' => 'AlÄ±ÅŸÄ±nÄ±zÄ± bÉ™rpa etmÉ™k Ã¼Ã§Ã¼n maÄŸazaya qoÅŸulmaq mÃ¼mkÃ¼n olmadÄ±. YenidÉ™n cÉ™hd edin.',
+			'supporter.errors.nothingToRestore' => 'Bu maÄŸaza hesabÄ± Ã¼Ã§Ã¼n MÃ¶vzu vÉ™ ikon paketi alÄ±ÅŸÄ± tapÄ±lmadÄ±.',
+			'settings.title' => 'TÉ™nzimlÉ™mÉ™lÉ™r',
+			'settings.supportDeveloper' => 'Frenzy-yÉ™ dÉ™stÉ™k ol',
+			'settings.supportDeveloperDescription' => 'Ä°nkiÅŸafÄ± maliyyÉ™lÉ™ÅŸdirmÉ™k Ã¼Ã§Ã¼n Liberapay vasitÉ™silÉ™ iyanÉ™ edin',
 			'settings.language' => 'Dil',
-			'settings.theme' => 'Mövzu',
-			'settings.appearance' => 'Görünüş',
+			'settings.theme' => 'MÃ¶vzu',
+			'settings.appearance' => 'GÃ¶rÃ¼nÃ¼ÅŸ',
 			'settings.videoPlayback' => 'Video oynatma',
-			'settings.videoPlaybackDescription' => 'Oynatma davranışını tənzimləyin',
-			'settings.advanced' => 'Təkmilləşdirilmiş',
+			'settings.videoPlaybackDescription' => 'Oynatma davranÄ±ÅŸÄ±nÄ± tÉ™nzimlÉ™yin',
+			'settings.advanced' => 'TÉ™kmillÉ™ÅŸdirilmiÅŸ',
 			'settings.episodePosterMode' => 'Seriya poster stili',
 			'settings.seriesPoster' => 'Serial posteri',
-			'settings.seasonPoster' => 'Mövsüm posteri',
-			'settings.episodeThumbnail' => 'Kadr önizləməsi',
-			'settings.showHeroSectionDescription' => 'Ana səhifədə xüsusi məzmun karuselini göstər',
-			'settings.secondsLabel' => 'Saniyə',
-			'settings.minutesLabel' => 'Dəqiqə',
+			'settings.seasonPoster' => 'MÃ¶vsÃ¼m posteri',
+			'settings.episodeThumbnail' => 'Kadr Ã¶nizlÉ™mÉ™si',
+			'settings.showHeroSectionDescription' => 'Ana sÉ™hifÉ™dÉ™ xÃ¼susi mÉ™zmun karuselini gÃ¶stÉ™r',
+			'settings.secondsLabel' => 'SaniyÉ™',
+			'settings.minutesLabel' => 'DÉ™qiqÉ™',
 			'settings.secondsShort' => 'san',
-			'settings.minutesShort' => 'dəq',
-			'settings.durationHint' => ({required Object min, required Object max}) => 'Müddəti daxil edin (${min}-${max})',
+			'settings.minutesShort' => 'dÉ™q',
+			'settings.durationHint' => ({required Object min, required Object max}) => 'MÃ¼ddÉ™ti daxil edin (${min}-${max})',
 			'settings.systemTheme' => 'Sistem',
-			'settings.lightTheme' => 'Açıq',
-			'settings.darkTheme' => 'Tünd',
+			'settings.lightTheme' => 'AÃ§Ä±q',
+			'settings.darkTheme' => 'TÃ¼nd',
 			'settings.oledTheme' => 'OLED',
-			'settings.emberTheme' => 'Köz',
+			'settings.emberTheme' => 'KÃ¶z',
 			'settings.glacierTheme' => 'Buzlaq',
-			'settings.forestTheme' => 'Meşə',
-			'settings.plumTheme' => 'Gavalı',
-			'settings.paperTheme' => 'Kağız',
-			'settings.libraryDensity' => 'Kitabxana sıxlığı',
-			'settings.displayScale' => 'Ekran miqyası',
-			'settings.compact' => 'Sıx',
-			'settings.comfortable' => 'Rəhat',
-			'settings.gridSpacing' => 'Tor aralığı',
-			'settings.gridSpacingTight' => 'Sıx',
+			'settings.forestTheme' => 'MeÅŸÉ™',
+			'settings.plumTheme' => 'GavalÄ±',
+			'settings.paperTheme' => 'KaÄŸÄ±z',
+			'settings.libraryDensity' => 'Kitabxana sÄ±xlÄ±ÄŸÄ±',
+			'settings.displayScale' => 'Ekran miqyasÄ±',
+			'settings.compact' => 'SÄ±x',
+			'settings.comfortable' => 'RÉ™hat',
+			'settings.gridSpacing' => 'Tor aralÄ±ÄŸÄ±',
+			'settings.gridSpacingTight' => 'SÄ±x',
 			'settings.gridSpacingNormal' => 'Normal',
-			'settings.gridSpacingSpacious' => 'Geniş',
-			'settings.tvCornerSpotlightBackdrop' => 'Künc işıqlandırma fonu',
-			'settings.tvCornerSpotlightBackdropDescription' => 'Arxa fonu ekranı örtmək əvəzinə sağ üst küncdə göstər',
-			'settings.viewMode' => 'Baxış rejimi',
+			'settings.gridSpacingSpacious' => 'GeniÅŸ',
+			'settings.tvCornerSpotlightBackdrop' => 'KÃ¼nc iÅŸÄ±qlandÄ±rma fonu',
+			'settings.tvCornerSpotlightBackdropDescription' => 'Arxa fonu ekranÄ± Ã¶rtmÉ™k É™vÉ™zinÉ™ saÄŸ Ã¼st kÃ¼ncdÉ™ gÃ¶stÉ™r',
+			'settings.viewMode' => 'BaxÄ±ÅŸ rejimi',
 			'settings.gridView' => 'Tor',
-			'settings.listView' => 'Siyahı',
-			'settings.showHeroSection' => 'Xüsusi bölməni göstər',
-			'settings.continueWatchingAction' => 'İzləməyə davam et əməliyyatı',
+			'settings.listView' => 'SiyahÄ±',
+			'settings.showHeroSection' => 'XÃ¼susi bÃ¶lmÉ™ni gÃ¶stÉ™r',
+			'settings.continueWatchingAction' => 'Ä°zlÉ™mÉ™yÉ™ davam et É™mÉ™liyyatÄ±',
 			'settings.continueWatchingPlay' => 'Oynat',
-			'settings.continueWatchingDetails' => 'Ətraflı aç',
-			'settings.episodeAction' => 'Seriya əməliyyatı',
+			'settings.continueWatchingDetails' => 'ÆtraflÄ± aÃ§',
+			'settings.episodeAction' => 'Seriya É™mÉ™liyyatÄ±',
 			'settings.episodePlay' => 'Oynat',
-			'settings.episodeDetails' => 'Ətraflı aç',
-			'settings.useGlobalHubs' => 'Ana səhifə quruluşunu istifadə et',
-			'settings.useGlobalHubsDescription' => 'Birləşdirilmiş ana səhifə bölmələrini göstər. Əks halda kitabxana tövsiyələrini istifadə edir.',
-			'settings.showServerNameOnHubs' => 'Bölmələrdə server adını göstər',
-			'settings.showServerNameOnHubsDescription' => 'Bölmə başlıqlarında həmişə server adlarını göstər.',
-			'settings.groupLibrariesByServer' => 'Kitabxanaları serverə görə qrupla',
-			'settings.groupLibrariesByServerDescription' => 'Yan menyu kitabxanalarını hər media serverinin altında qruplaşdır.',
-			'settings.alwaysKeepSidebarOpen' => 'Yan menyunu həmişə açıq saxla',
-			'settings.alwaysKeepSidebarOpenDescription' => 'Yan menyu genişlənmiş qalır və məzmun sahəsi buna uyğunlaşır',
-			'settings.showUnwatchedCount' => 'Baxılmamış sayını göstər',
-			'settings.showUnwatchedCountDescription' => 'Seriallarda və mövsümlərdə baxılmamış seriya sayını göstər',
-			'settings.showWatchedIndicators' => 'Baxılmış göstəriciləri göstər',
-			'settings.showWatchedIndicatorsDescription' => 'Baxılmış kinolarda, seriallarda və seriyalarda quşçuq göstər',
-			'settings.showEpisodeNumberOnCards' => 'Kartlarda seriya nömrəsini göstər',
-			'settings.showEpisodeNumberOnCardsDescription' => 'Seriya kartlarında mövsüm və seriya nömrəsini göstər',
-			'settings.showSeasonPostersOnTabs' => 'Mərhələlərdə mövsüm posterlərini göstər',
-			'settings.showSeasonPostersOnTabsDescription' => 'Hər mövsümün posterini öz bölməsinin üstündə göstər',
-			'settings.tvFullCardLayout' => 'Tam TV kartları',
-			'settings.tvFullCardLayoutDescription' => 'Aktyor adları üstündə olan yalnız şəkil tərkibli TV kartları istifadə et',
-			'settings.focusGlow' => 'Fokus parıltısı',
-			'settings.focusGlowDescription' => 'Fokuslanmış kartın ətrafında yumşaq parıltı çək',
-			'settings.visualEffects' => 'Vizual effektlər',
+			'settings.episodeDetails' => 'ÆtraflÄ± aÃ§',
+			'settings.useGlobalHubs' => 'Ana sÉ™hifÉ™ quruluÅŸunu istifadÉ™ et',
+			'settings.useGlobalHubsDescription' => 'BirlÉ™ÅŸdirilmiÅŸ ana sÉ™hifÉ™ bÃ¶lmÉ™lÉ™rini gÃ¶stÉ™r. Æks halda kitabxana tÃ¶vsiyÉ™lÉ™rini istifadÉ™ edir.',
+			'settings.showServerNameOnHubs' => 'BÃ¶lmÉ™lÉ™rdÉ™ server adÄ±nÄ± gÃ¶stÉ™r',
+			'settings.showServerNameOnHubsDescription' => 'BÃ¶lmÉ™ baÅŸlÄ±qlarÄ±nda hÉ™miÅŸÉ™ server adlarÄ±nÄ± gÃ¶stÉ™r.',
+			'settings.groupLibrariesByServer' => 'KitabxanalarÄ± serverÉ™ gÃ¶rÉ™ qrupla',
+			'settings.groupLibrariesByServerDescription' => 'Yan menyu kitabxanalarÄ±nÄ± hÉ™r media serverinin altÄ±nda qruplaÅŸdÄ±r.',
+			'settings.alwaysKeepSidebarOpen' => 'Yan menyunu hÉ™miÅŸÉ™ aÃ§Ä±q saxla',
+			'settings.alwaysKeepSidebarOpenDescription' => 'Yan menyu geniÅŸlÉ™nmiÅŸ qalÄ±r vÉ™ mÉ™zmun sahÉ™si buna uyÄŸunlaÅŸÄ±r',
+			'settings.showUnwatchedCount' => 'BaxÄ±lmamÄ±ÅŸ sayÄ±nÄ± gÃ¶stÉ™r',
+			'settings.showUnwatchedCountDescription' => 'Seriallarda vÉ™ mÃ¶vsÃ¼mlÉ™rdÉ™ baxÄ±lmamÄ±ÅŸ seriya sayÄ±nÄ± gÃ¶stÉ™r',
+			'settings.showWatchedIndicators' => 'BaxÄ±lmÄ±ÅŸ gÃ¶stÉ™ricilÉ™ri gÃ¶stÉ™r',
+			'settings.showWatchedIndicatorsDescription' => 'BaxÄ±lmÄ±ÅŸ kinolarda, seriallarda vÉ™ seriyalarda quÅŸÃ§uq gÃ¶stÉ™r',
+			'settings.showEpisodeNumberOnCards' => 'Kartlarda seriya nÃ¶mrÉ™sini gÃ¶stÉ™r',
+			'settings.showEpisodeNumberOnCardsDescription' => 'Seriya kartlarÄ±nda mÃ¶vsÃ¼m vÉ™ seriya nÃ¶mrÉ™sini gÃ¶stÉ™r',
+			'settings.showSeasonPostersOnTabs' => 'MÉ™rhÉ™lÉ™lÉ™rdÉ™ mÃ¶vsÃ¼m posterlÉ™rini gÃ¶stÉ™r',
+			'settings.showSeasonPostersOnTabsDescription' => 'HÉ™r mÃ¶vsÃ¼mÃ¼n posterini Ã¶z bÃ¶lmÉ™sinin Ã¼stÃ¼ndÉ™ gÃ¶stÉ™r',
+			'settings.tvFullCardLayout' => 'Tam TV kartlarÄ±',
+			'settings.tvFullCardLayoutDescription' => 'Aktyor adlarÄ± Ã¼stÃ¼ndÉ™ olan yalnÄ±z ÅŸÉ™kil tÉ™rkibli TV kartlarÄ± istifadÉ™ et',
+			'settings.focusGlow' => 'Fokus parÄ±ltÄ±sÄ±',
+			'settings.focusGlowDescription' => 'FokuslanmÄ±ÅŸ kartÄ±n É™trafÄ±nda yumÅŸaq parÄ±ltÄ± Ã§É™k',
+			'settings.visualEffects' => 'Vizual effektlÉ™r',
 			'settings.visualEffectsAuto' => 'Avtomatik',
-			'settings.visualEffectsAutoDescription' => 'Zəif cihazlarda effektləri avtomatik olaraq azalt',
+			'settings.visualEffectsAutoDescription' => 'ZÉ™if cihazlarda effektlÉ™ri avtomatik olaraq azalt',
 			'settings.visualEffectsFull' => 'Tam',
-			'settings.visualEffectsReduced' => 'Azaldılmış',
-			'settings.visualEffectsReducedDescription' => 'Daha az animasiya və daha aşağı keyfiyyətli şəkillər',
-			'settings.hideSpoilers' => 'Baxılmamış seriyalar üçün spoylerləri gizlə',
-			'settings.hideSpoilersDescription' => 'Baxılmamış seriyalar üçün miniatürləri və təsvirləri bulanıqlaşdır',
-			'settings.playerBackend' => 'Oynadıcı infrastrukturu',
+			'settings.visualEffectsReduced' => 'AzaldÄ±lmÄ±ÅŸ',
+			'settings.visualEffectsReducedDescription' => 'Daha az animasiya vÉ™ daha aÅŸaÄŸÄ± keyfiyyÉ™tli ÅŸÉ™killÉ™r',
+			'settings.hideSpoilers' => 'BaxÄ±lmamÄ±ÅŸ seriyalar Ã¼Ã§Ã¼n spoylerlÉ™ri gizlÉ™',
+			'settings.hideSpoilersDescription' => 'BaxÄ±lmamÄ±ÅŸ seriyalar Ã¼Ã§Ã¼n miniatÃ¼rlÉ™ri vÉ™ tÉ™svirlÉ™ri bulanÄ±qlaÅŸdÄ±r',
+			'settings.playerBackend' => 'OynadÄ±cÄ± infrastrukturu',
 			'settings.exoPlayer' => 'ExoPlayer',
 			'settings.mpv' => 'mpv',
-			'settings.hardwareDecoding' => 'Avadanlıq kod açılması',
-			'settings.hardwareDecodingDescription' => 'Mümkün olduqda avadanlıq sürətləndirməsini istifadə et',
+			'settings.hardwareDecoding' => 'AvadanlÄ±q kod aÃ§Ä±lmasÄ±',
+			'settings.hardwareDecodingDescription' => 'MÃ¼mkÃ¼n olduqda avadanlÄ±q sÃ¼rÉ™tlÉ™ndirmÉ™sini istifadÉ™ et',
 			'settings.playbackBuffer' => 'Oxutma buferi',
-			'settings.playbackBufferAuto' => 'Avtomatik (tövsiyə olunur)',
-			'settings.playbackBufferLarge' => 'Böyük',
-			'settings.playbackBufferExtraLarge' => 'Çox böyük',
-			'settings.playbackBufferDescription' => 'Qeyri-sabit əlaqələrə qarşı daha çox buferləyir. Bufer ölçüsü ilə də məhdudlaşır.',
-			'settings.defaultQualityTitle' => 'Defolt keyfiyyət',
-			'settings.cellularQualityTitle' => 'Mobil şəbəkədə defolt keyfiyyət',
-			'settings.cellularQualitySameAsDefault' => 'Defolt keyfiyyətlə eyni',
-			'settings.directPlayCoveredQuality' => 'Kiçik videoları orijinal keyfiyyətdə oynat',
-			'settings.directPlayCoveredQualityDescription' => 'Keyfiyyət limitinə uyğun gələn videoları yenidən kodlaşdırmaq əvəzinə birbaşa oynat',
-			'settings.videoCodecs' => 'Video kodekləri',
-			'settings.videoCodecsDescription' => 'İşarələnməmiş kodekləri server yenidən kodlaşdırır',
-			'settings.videoCodecsAlwaysAccepted' => 'Həmişə qəbul edilir',
-			'settings.musicQualityTitle' => 'Musiqi keyfiyyəti',
-			'settings.subtitleStyling' => 'Altyazı tənzimləmələri',
-			'settings.subtitleStylingDescription' => 'Altyazı görünüşünü özünüləşdirin',
-			'settings.smallSkipDuration' => 'Kiçik ötürmə müddəti',
-			'settings.largeSkipDuration' => 'Böyük ötürmə müddəti',
-			'settings.rewindOnResume' => 'Davam edərkən geri sar',
-			'settings.secondsUnit' => ({required Object seconds}) => '${seconds} saniyə',
+			'settings.playbackBufferAuto' => 'Avtomatik (tÃ¶vsiyÉ™ olunur)',
+			'settings.playbackBufferLarge' => 'BÃ¶yÃ¼k',
+			'settings.playbackBufferExtraLarge' => 'Ã‡ox bÃ¶yÃ¼k',
+			'settings.playbackBufferDescription' => 'Qeyri-sabit É™laqÉ™lÉ™rÉ™ qarÅŸÄ± daha Ã§ox buferlÉ™yir. Bufer Ã¶lÃ§Ã¼sÃ¼ ilÉ™ dÉ™ mÉ™hdudlaÅŸÄ±r.',
+			'settings.defaultQualityTitle' => 'Defolt keyfiyyÉ™t',
+			'settings.cellularQualityTitle' => 'Mobil ÅŸÉ™bÉ™kÉ™dÉ™ defolt keyfiyyÉ™t',
+			'settings.cellularQualitySameAsDefault' => 'Defolt keyfiyyÉ™tlÉ™ eyni',
+			'settings.directPlayCoveredQuality' => 'KiÃ§ik videolarÄ± orijinal keyfiyyÉ™tdÉ™ oynat',
+			'settings.directPlayCoveredQualityDescription' => 'KeyfiyyÉ™t limitinÉ™ uyÄŸun gÉ™lÉ™n videolarÄ± yenidÉ™n kodlaÅŸdÄ±rmaq É™vÉ™zinÉ™ birbaÅŸa oynat',
+			'settings.videoCodecs' => 'Video kodeklÉ™ri',
+			'settings.videoCodecsDescription' => 'Ä°ÅŸarÉ™lÉ™nmÉ™miÅŸ kodeklÉ™ri server yenidÉ™n kodlaÅŸdÄ±rÄ±r',
+			'settings.videoCodecsAlwaysAccepted' => 'HÉ™miÅŸÉ™ qÉ™bul edilir',
+			'settings.musicQualityTitle' => 'Musiqi keyfiyyÉ™ti',
+			'settings.subtitleStyling' => 'AltyazÄ± tÉ™nzimlÉ™mÉ™lÉ™ri',
+			'settings.subtitleStylingDescription' => 'AltyazÄ± gÃ¶rÃ¼nÃ¼ÅŸÃ¼nÃ¼ Ã¶zÃ¼nÃ¼lÉ™ÅŸdirin',
+			'settings.smallSkipDuration' => 'KiÃ§ik Ã¶tÃ¼rmÉ™ mÃ¼ddÉ™ti',
+			'settings.largeSkipDuration' => 'BÃ¶yÃ¼k Ã¶tÃ¼rmÉ™ mÃ¼ddÉ™ti',
+			'settings.rewindOnResume' => 'Davam edÉ™rkÉ™n geri sar',
+			'settings.secondsUnit' => ({required Object seconds}) => '${seconds} saniyÉ™',
 			'settings.defaultSleepTimer' => 'Defolt yuxu taymeri',
-			'settings.minutesUnit' => ({required Object minutes}) => '${minutes} dəqiqə',
-			'settings.rememberTrackSelections' => 'Hər film/serial üçün səs/altyazı seçimlərini xatırla',
-			'settings.rememberTrackSelectionsDescription' => 'Hər məzmun üçün səs və altyazı seçimlərini yadda saxla',
-			'settings.rememberTrackSelectionsBackendRule' => 'Plex hər seçimi serverdə fayl üzrə saxlayır; Jellyfin həmçinin hesabın "Seçimləri xatırla" funksiyasını aktivləşdirir; Emby dəstəklənmir',
-			'settings.followServerTrackSelections' => 'Hər epizod üçün serverin trek seçimlərini istifadə et',
-			'settings.followServerTrackSelectionsDescription' => 'Epizod dəyişəndə cari seçimi köçürmək əvəzinə serverdə seçilmiş səs və altyazını tətbiq et',
-			'settings.resumeMusicOnLaunch' => 'Musiqi sessiyasını yadda saxla',
-			'settings.resumeMusicOnLaunchDescription' => 'Tətbiq açılanda son mahnını dayandırıldığı yerdə fasilədə aç',
-			'settings.showChapterMarkersOnTimeline' => 'Zaman çubuğunda hissə işarələrini göstər',
-			'settings.showChapterMarkersOnTimelineDescription' => 'Zaman çubuğunu hissə sərhədlərinə böl',
-			'settings.specialsOrdering' => 'Xüsusi bölmələr epizod sırasına görə',
-			'settings.specialsOrderingDescription' => 'Xüsusi bölmələrin serialın izləmə sırasındakı yeri',
-			'settings.specialsOrderingServer' => 'Server sırasını izlə',
-			'settings.specialsOrderingAirDate' => 'Yayım tarixinə görə qarışdır',
-			'settings.specialsOrderingLast' => 'Adi mövsümlərdən sonra',
-			'settings.clickVideoTogglesPlayback' => 'Oynat/fasilə üçün videoya toxun',
-			'settings.clickVideoTogglesPlaybackDescription' => 'İdarəetməni göstərmək əvəzinə oynatmaq/fasilə etmək üçün videoya toxun.',
-			'settings.videoPlayerControls' => 'Video oynadıcı idarəetmələri',
-			'settings.keyboardShortcuts' => 'Klaviatura qısayolları',
-			'settings.keyboardShortcutsDescription' => 'Klaviatura qısayollarını özünüləşdirin',
-			'settings.videoPlayerNavigation' => 'Video oynadıcı naviqasiyası',
-			'settings.videoPlayerNavigationDescription' => 'Oynadıcı idarəetmələrində hərəkət etmək üçün ox düymələrini istifadə edin',
-			'settings.watchTogetherRelay' => 'Birlikdə İzlə relesi',
-			'settings.watchTogetherRelayDescription' => 'Öz relenizi təyin etməsəniz, ictimai Open Watch Party releləri istifadə olunur',
+			'settings.minutesUnit' => ({required Object minutes}) => '${minutes} dÉ™qiqÉ™',
+			'settings.rememberTrackSelections' => 'HÉ™r film/serial Ã¼Ã§Ã¼n sÉ™s/altyazÄ± seÃ§imlÉ™rini xatÄ±rla',
+			'settings.rememberTrackSelectionsDescription' => 'HÉ™r mÉ™zmun Ã¼Ã§Ã¼n sÉ™s vÉ™ altyazÄ± seÃ§imlÉ™rini yadda saxla',
+			'settings.rememberTrackSelectionsBackendRule' => 'Plex hÉ™r seÃ§imi serverdÉ™ fayl Ã¼zrÉ™ saxlayÄ±r; Jellyfin hÉ™mÃ§inin hesabÄ±n "SeÃ§imlÉ™ri xatÄ±rla" funksiyasÄ±nÄ± aktivlÉ™ÅŸdirir; Emby dÉ™stÉ™klÉ™nmir',
+			'settings.followServerTrackSelections' => 'HÉ™r epizod Ã¼Ã§Ã¼n serverin trek seÃ§imlÉ™rini istifadÉ™ et',
+			'settings.followServerTrackSelectionsDescription' => 'Epizod dÉ™yiÅŸÉ™ndÉ™ cari seÃ§imi kÃ¶Ã§Ã¼rmÉ™k É™vÉ™zinÉ™ serverdÉ™ seÃ§ilmiÅŸ sÉ™s vÉ™ altyazÄ±nÄ± tÉ™tbiq et',
+			'settings.resumeMusicOnLaunch' => 'Musiqi sessiyasÄ±nÄ± yadda saxla',
+			'settings.resumeMusicOnLaunchDescription' => 'TÉ™tbiq aÃ§Ä±landa son mahnÄ±nÄ± dayandÄ±rÄ±ldÄ±ÄŸÄ± yerdÉ™ fasilÉ™dÉ™ aÃ§',
+			'settings.showChapterMarkersOnTimeline' => 'Zaman Ã§ubuÄŸunda hissÉ™ iÅŸarÉ™lÉ™rini gÃ¶stÉ™r',
+			'settings.showChapterMarkersOnTimelineDescription' => 'Zaman Ã§ubuÄŸunu hissÉ™ sÉ™rhÉ™dlÉ™rinÉ™ bÃ¶l',
+			'settings.specialsOrdering' => 'XÃ¼susi bÃ¶lmÉ™lÉ™r epizod sÄ±rasÄ±na gÃ¶rÉ™',
+			'settings.specialsOrderingDescription' => 'XÃ¼susi bÃ¶lmÉ™lÉ™rin serialÄ±n izlÉ™mÉ™ sÄ±rasÄ±ndakÄ± yeri',
+			'settings.specialsOrderingServer' => 'Server sÄ±rasÄ±nÄ± izlÉ™',
+			'settings.specialsOrderingAirDate' => 'YayÄ±m tarixinÉ™ gÃ¶rÉ™ qarÄ±ÅŸdÄ±r',
+			'settings.specialsOrderingLast' => 'Adi mÃ¶vsÃ¼mlÉ™rdÉ™n sonra',
+			'settings.clickVideoTogglesPlayback' => 'Oynat/fasilÉ™ Ã¼Ã§Ã¼n videoya toxun',
+			'settings.clickVideoTogglesPlaybackDescription' => 'Ä°darÉ™etmÉ™ni gÃ¶stÉ™rmÉ™k É™vÉ™zinÉ™ oynatmaq/fasilÉ™ etmÉ™k Ã¼Ã§Ã¼n videoya toxun.',
+			'settings.videoPlayerControls' => 'Video oynadÄ±cÄ± idarÉ™etmÉ™lÉ™ri',
+			'settings.keyboardShortcuts' => 'Klaviatura qÄ±sayollarÄ±',
+			'settings.keyboardShortcutsDescription' => 'Klaviatura qÄ±sayollarÄ±nÄ± Ã¶zÃ¼nÃ¼lÉ™ÅŸdirin',
+			'settings.videoPlayerNavigation' => 'Video oynadÄ±cÄ± naviqasiyasÄ±',
+			'settings.videoPlayerNavigationDescription' => 'OynadÄ±cÄ± idarÉ™etmÉ™lÉ™rindÉ™ hÉ™rÉ™kÉ™t etmÉ™k Ã¼Ã§Ã¼n ox dÃ¼ymÉ™lÉ™rini istifadÉ™ edin',
+			'settings.watchTogetherRelay' => 'BirlikdÉ™ Ä°zlÉ™ relesi',
+			'settings.watchTogetherRelayDescription' => 'Ã–z relenizi tÉ™yin etmÉ™sÉ™niz, ictimai Open Watch Party relelÉ™ri istifadÉ™ olunur',
 			'settings.watchTogetherRelayHint' => 'https://my-relay.example.com',
-			'settings.watchTogetherRelayInvalid' => 'Düzgün HTTP və ya HTTPS rele ünvanı daxil edin.',
-			'settings.crashReporting' => 'Xəta hesabatı',
-			'settings.crashReportingDescription' => 'Tətbiqi təkmilləşdirməyə kömək etmək üçün xəta hesabatları göndərin',
-			'settings.debugLogging' => 'Xəta saxlama jurnalı',
-			'settings.debugLoggingDescription' => 'Problemləri həll etmək üçün ətraflı jurnal qeydiyyatını aktivləşdirin',
+			'settings.watchTogetherRelayInvalid' => 'DÃ¼zgÃ¼n HTTP vÉ™ ya HTTPS rele Ã¼nvanÄ± daxil edin.',
+			'settings.crashReporting' => 'XÉ™ta hesabatÄ±',
+			'settings.crashReportingDescription' => 'TÉ™tbiqi tÉ™kmillÉ™ÅŸdirmÉ™yÉ™ kÃ¶mÉ™k etmÉ™k Ã¼Ã§Ã¼n xÉ™ta hesabatlarÄ± gÃ¶ndÉ™rin',
+			'settings.debugLogging' => 'XÉ™ta saxlama jurnalÄ±',
+			'settings.debugLoggingDescription' => 'ProblemlÉ™ri hÉ™ll etmÉ™k Ã¼Ã§Ã¼n É™traflÄ± jurnal qeydiyyatÄ±nÄ± aktivlÉ™ÅŸdirin',
 			'settings.viewLogs' => 'Jurnallara bax',
-			'settings.viewLogsDescription' => 'Tətbiq jurnallarına baxın',
-			'settings.clearImageCache' => 'Şəkil keşini təmizlə',
-			'settings.clearImageCacheDescription' => 'Keşlənmiş şəkilləri təmizləyir. Yenidən yüklənənədək şəkillər daha yavaş yüklənə bilər.',
-			'settings.clearImageCacheSuccess' => 'Şəkil keşi uğurla təmizləndi',
-			'settings.resetSettings' => 'Tənzimləmələri sıfırla',
-			'settings.resetSettingsDescription' => 'Defolt tənzimləmələri bərpa edin. Bu əməliyyat geri qaytarıla bilməz.',
-			'settings.resetSettingsSuccess' => 'Tənzimləmələr uğurla sıfırlandı',
-			'settings.backup' => 'Ehtiyat nüsxə',
-			'settings.exportSettings' => 'Tənzimləmələri ixrac et',
-			'settings.exportSettingsDescription' => 'Seçimlərinizi fayla yadda saxlayın',
-			'settings.exportSettingsSuccess' => 'Tənzimləmələr ixrac edildi',
-			'settings.importSettings' => 'Tənzimləmələri idxal et',
-			'settings.importSettingsDescription' => 'Seçimləri fayldan bərpa edin',
-			'settings.importSettingsConfirm' => 'Bu cari tənzimləmələrinizin üzərinə yazacaq. Davam edilsin?',
-			'settings.importSettingsSuccess' => 'Tənzimləmələr idxal edildi',
-			'settings.importSettingsInvalidFile' => 'Bu fayl düzgün Plezy tənzimləmələr faylı deyil',
-			'settings.importSettingsNoUser' => 'Tənzimləmələri idxal etməzdən əvvəl daxil olun',
-			'settings.shortcutsReset' => 'Qısayollar defolt vəziyyətə sıfırlandı',
-			'settings.resetShortcutsConfirm' => 'Bu, xüsusi qısayollarınızı defolt qısayollarla əvəz edəcək. Davam edilsin?',
-			'settings.about' => 'Haqqında',
-			'settings.aboutDescription' => 'Tətbiq məlumatı və lisenziyalar',
-			'settings.updates' => 'Yenilənmələr',
-			'settings.updateAvailable' => 'Yenilənmə var',
-			'settings.checkForUpdates' => 'Yenilənmələri yoxla',
-			'settings.autoCheckUpdatesOnStartup' => 'Açılışda yenilənmələri avtomatik yoxla',
-			'settings.autoCheckUpdatesOnStartupDescription' => 'Açılışda yenilənmə olduqda xəbərdar et',
-			'settings.validationErrorEnterNumber' => 'Lütfən düzgün rəqəm daxil edin',
-			'settings.validationErrorDuration' => ({required Object min, required Object max, required Object unit}) => 'Müddət ${min} və ${max} ${unit} arasında olmalıdır',
-			'settings.shortcutAlreadyAssigned' => ({required Object action}) => 'Qısayol artıq ${action} üçün təyin edilib',
-			'settings.shortcutUpdated' => ({required Object action}) => '${action} üçün qısayol yeniləndi',
-			'settings.saveFailed' => 'Dəyişikliklər yadda saxlanıla bilmədi. Təzədən cəhd edin.',
-			'settings.autoPlayAndSkip' => 'Avtomatik oynat və ötür',
-			'settings.autoPlayNextEpisode' => 'Növbəti seriyanı avtomatik oynat',
-			'settings.autoPlayNextEpisodeDescription' => 'Bir seriya bitdikdə növbətisini avtomatik başlat',
-			'settings.shuffleStartsFromBeginning' => 'Qarışdırma əvvəldən başlayır',
-			'settings.shuffleStartsFromBeginningDescription' => 'Qarışdırarkən hər seriyanı davam etdirmək əvəzinə əvvəldən başlat',
-			'settings.playNextCountdown' => 'Növbəti seriya geri sayımı',
-			'settings.playNextCountdownImmediate' => 'Dərhal oynat',
-			'settings.skipIntroMode' => 'Girişi ötür',
-			'settings.skipIntroModeOffDescription' => 'Girişləri ötürmə düyməsi olmadan normal oynat',
-			'settings.skipIntroModeButtonDescription' => 'Giriş başlayanda ötürmə düyməsini göstər',
-			'settings.skipIntroModeAutoDescription' => 'Girişləri aşağıdakı ləngimədən sonra avtomatik ötür',
-			'settings.skipCreditsMode' => 'Titrləri ötür',
-			'settings.skipCreditsModeOffDescription' => 'Titrləri ötürmə düyməsi olmadan normal oynat',
-			'settings.skipCreditsModeButtonDescription' => 'Titrlər başlayanda ötürmə düyməsini göstər',
-			'settings.skipCreditsModeAutoDescription' => 'Titrləri avtomatik ötür və növbəti seriyanı oynat',
-			'settings.skipMarkerModeOff' => 'Söndürülüb',
-			'settings.skipMarkerModeButton' => 'Düyməni göstər',
+			'settings.viewLogsDescription' => 'TÉ™tbiq jurnallarÄ±na baxÄ±n',
+			'settings.clearImageCache' => 'ÅžÉ™kil keÅŸini tÉ™mizlÉ™',
+			'settings.clearImageCacheDescription' => 'KeÅŸlÉ™nmiÅŸ ÅŸÉ™killÉ™ri tÉ™mizlÉ™yir. YenidÉ™n yÃ¼klÉ™nÉ™nÉ™dÉ™k ÅŸÉ™killÉ™r daha yavaÅŸ yÃ¼klÉ™nÉ™ bilÉ™r.',
+			'settings.clearImageCacheSuccess' => 'ÅžÉ™kil keÅŸi uÄŸurla tÉ™mizlÉ™ndi',
+			'settings.resetSettings' => 'TÉ™nzimlÉ™mÉ™lÉ™ri sÄ±fÄ±rla',
+			'settings.resetSettingsDescription' => 'Defolt tÉ™nzimlÉ™mÉ™lÉ™ri bÉ™rpa edin. Bu É™mÉ™liyyat geri qaytarÄ±la bilmÉ™z.',
+			'settings.resetSettingsSuccess' => 'TÉ™nzimlÉ™mÉ™lÉ™r uÄŸurla sÄ±fÄ±rlandÄ±',
+			'settings.backup' => 'Ehtiyat nÃ¼sxÉ™',
+			'settings.exportSettings' => 'TÉ™nzimlÉ™mÉ™lÉ™ri ixrac et',
+			'settings.exportSettingsDescription' => 'SeÃ§imlÉ™rinizi fayla yadda saxlayÄ±n',
+			'settings.exportSettingsSuccess' => 'TÉ™nzimlÉ™mÉ™lÉ™r ixrac edildi',
+			'settings.importSettings' => 'TÉ™nzimlÉ™mÉ™lÉ™ri idxal et',
+			'settings.importSettingsDescription' => 'SeÃ§imlÉ™ri fayldan bÉ™rpa edin',
+			'settings.importSettingsConfirm' => 'Bu cari tÉ™nzimlÉ™mÉ™lÉ™rinizin Ã¼zÉ™rinÉ™ yazacaq. Davam edilsin?',
+			'settings.importSettingsSuccess' => 'TÉ™nzimlÉ™mÉ™lÉ™r idxal edildi',
+			'settings.importSettingsInvalidFile' => 'Bu fayl dÃ¼zgÃ¼n Frenzy tÉ™nzimlÉ™mÉ™lÉ™r faylÄ± deyil',
+			'settings.importSettingsNoUser' => 'TÉ™nzimlÉ™mÉ™lÉ™ri idxal etmÉ™zdÉ™n É™vvÉ™l daxil olun',
+			'settings.shortcutsReset' => 'QÄ±sayollar defolt vÉ™ziyyÉ™tÉ™ sÄ±fÄ±rlandÄ±',
+			'settings.resetShortcutsConfirm' => 'Bu, xÃ¼susi qÄ±sayollarÄ±nÄ±zÄ± defolt qÄ±sayollarla É™vÉ™z edÉ™cÉ™k. Davam edilsin?',
+			'settings.about' => 'HaqqÄ±nda',
+			'settings.aboutDescription' => 'TÉ™tbiq mÉ™lumatÄ± vÉ™ lisenziyalar',
+			'settings.updates' => 'YenilÉ™nmÉ™lÉ™r',
+			'settings.updateAvailable' => 'YenilÉ™nmÉ™ var',
+			'settings.checkForUpdates' => 'YenilÉ™nmÉ™lÉ™ri yoxla',
+			'settings.autoCheckUpdatesOnStartup' => 'AÃ§Ä±lÄ±ÅŸda yenilÉ™nmÉ™lÉ™ri avtomatik yoxla',
+			'settings.autoCheckUpdatesOnStartupDescription' => 'AÃ§Ä±lÄ±ÅŸda yenilÉ™nmÉ™ olduqda xÉ™bÉ™rdar et',
+			'settings.validationErrorEnterNumber' => 'LÃ¼tfÉ™n dÃ¼zgÃ¼n rÉ™qÉ™m daxil edin',
+			'settings.validationErrorDuration' => ({required Object min, required Object max, required Object unit}) => 'MÃ¼ddÉ™t ${min} vÉ™ ${max} ${unit} arasÄ±nda olmalÄ±dÄ±r',
+			'settings.shortcutAlreadyAssigned' => ({required Object action}) => 'QÄ±sayol artÄ±q ${action} Ã¼Ã§Ã¼n tÉ™yin edilib',
+			'settings.shortcutUpdated' => ({required Object action}) => '${action} Ã¼Ã§Ã¼n qÄ±sayol yenilÉ™ndi',
+			'settings.saveFailed' => 'DÉ™yiÅŸikliklÉ™r yadda saxlanÄ±la bilmÉ™di. TÉ™zÉ™dÉ™n cÉ™hd edin.',
+			'settings.autoPlayAndSkip' => 'Avtomatik oynat vÉ™ Ã¶tÃ¼r',
+			'settings.autoPlayNextEpisode' => 'NÃ¶vbÉ™ti seriyanÄ± avtomatik oynat',
+			'settings.autoPlayNextEpisodeDescription' => 'Bir seriya bitdikdÉ™ nÃ¶vbÉ™tisini avtomatik baÅŸlat',
+			'settings.shuffleStartsFromBeginning' => 'QarÄ±ÅŸdÄ±rma É™vvÉ™ldÉ™n baÅŸlayÄ±r',
+			'settings.shuffleStartsFromBeginningDescription' => 'QarÄ±ÅŸdÄ±rarkÉ™n hÉ™r seriyanÄ± davam etdirmÉ™k É™vÉ™zinÉ™ É™vvÉ™ldÉ™n baÅŸlat',
+			'settings.playNextCountdown' => 'NÃ¶vbÉ™ti seriya geri sayÄ±mÄ±',
+			'settings.playNextCountdownImmediate' => 'DÉ™rhal oynat',
+			'settings.skipIntroMode' => 'GiriÅŸi Ã¶tÃ¼r',
+			'settings.skipIntroModeOffDescription' => 'GiriÅŸlÉ™ri Ã¶tÃ¼rmÉ™ dÃ¼ymÉ™si olmadan normal oynat',
+			'settings.skipIntroModeButtonDescription' => 'GiriÅŸ baÅŸlayanda Ã¶tÃ¼rmÉ™ dÃ¼ymÉ™sini gÃ¶stÉ™r',
+			'settings.skipIntroModeAutoDescription' => 'GiriÅŸlÉ™ri aÅŸaÄŸÄ±dakÄ± lÉ™ngimÉ™dÉ™n sonra avtomatik Ã¶tÃ¼r',
+			'settings.skipCreditsMode' => 'TitrlÉ™ri Ã¶tÃ¼r',
+			'settings.skipCreditsModeOffDescription' => 'TitrlÉ™ri Ã¶tÃ¼rmÉ™ dÃ¼ymÉ™si olmadan normal oynat',
+			'settings.skipCreditsModeButtonDescription' => 'TitrlÉ™r baÅŸlayanda Ã¶tÃ¼rmÉ™ dÃ¼ymÉ™sini gÃ¶stÉ™r',
+			'settings.skipCreditsModeAutoDescription' => 'TitrlÉ™ri avtomatik Ã¶tÃ¼r vÉ™ nÃ¶vbÉ™ti seriyanÄ± oynat',
+			'settings.skipMarkerModeOff' => 'SÃ¶ndÃ¼rÃ¼lÃ¼b',
+			'settings.skipMarkerModeButton' => 'DÃ¼ymÉ™ni gÃ¶stÉ™r',
 			'settings.skipMarkerModeAuto' => 'Avtomatik',
-			'settings.forceSkipMarkerFallback' => 'Ehtiyat işarələri məcburi et',
-			'settings.forceSkipMarkerFallbackDescription' => 'Plex işarələri olsa belə hissə başlığı şablonlarını istifadə et',
-			'settings.autoSkipDelay' => 'Avtomatik ötürmə ləngiməsi',
-			'settings.autoSkipDelayDescription' => ({required Object seconds}) => 'Avtomatik ötürməzdən əvvəl ${seconds} saniyə gözlə',
-			'settings.introPattern' => 'Giriş işarəsi şablonu',
-			'settings.introPatternDescription' => 'Hissə başlıqlarında giriş işarələrini tapmaq üçün Regex şablonu',
-			'settings.creditsPattern' => 'Titr işarəsi şablonu',
-			'settings.creditsPatternDescription' => 'Hissə başlıqlarında titr işarələrini tapmaq üçün Regex şablonu',
-			'settings.invalidRegex' => 'Səhv requlyar ifadə (Regex)',
-			'settings.regex' => 'Requlyar ifadə (Regex)',
-			'settings.downloads' => 'Yükləmələr',
-			'settings.downloadLocationDescription' => 'Yüklənmiş məzmunun harada saxlanacağını seçin',
-			'settings.downloadLocationDefault' => 'Defolt (Tətbiq yaddaşı)',
-			'settings.downloadLocationCustom' => 'Xüsusi məkan',
-			'settings.selectFolder' => 'Qovluq seç',
-			'settings.resetToDefault' => 'Defolt vəziyyətə sıfırla',
+			'settings.forceSkipMarkerFallback' => 'Ehtiyat iÅŸarÉ™lÉ™ri mÉ™cburi et',
+			'settings.forceSkipMarkerFallbackDescription' => 'Plex iÅŸarÉ™lÉ™ri olsa belÉ™ hissÉ™ baÅŸlÄ±ÄŸÄ± ÅŸablonlarÄ±nÄ± istifadÉ™ et',
+			'settings.autoSkipDelay' => 'Avtomatik Ã¶tÃ¼rmÉ™ lÉ™ngimÉ™si',
+			'settings.autoSkipDelayDescription' => ({required Object seconds}) => 'Avtomatik Ã¶tÃ¼rmÉ™zdÉ™n É™vvÉ™l ${seconds} saniyÉ™ gÃ¶zlÉ™',
+			'settings.introPattern' => 'GiriÅŸ iÅŸarÉ™si ÅŸablonu',
+			'settings.introPatternDescription' => 'HissÉ™ baÅŸlÄ±qlarÄ±nda giriÅŸ iÅŸarÉ™lÉ™rini tapmaq Ã¼Ã§Ã¼n Regex ÅŸablonu',
+			'settings.creditsPattern' => 'Titr iÅŸarÉ™si ÅŸablonu',
+			'settings.creditsPatternDescription' => 'HissÉ™ baÅŸlÄ±qlarÄ±nda titr iÅŸarÉ™lÉ™rini tapmaq Ã¼Ã§Ã¼n Regex ÅŸablonu',
+			'settings.invalidRegex' => 'SÉ™hv requlyar ifadÉ™ (Regex)',
+			'settings.regex' => 'Requlyar ifadÉ™ (Regex)',
+			'settings.downloads' => 'YÃ¼klÉ™mÉ™lÉ™r',
+			'settings.downloadLocationDescription' => 'YÃ¼klÉ™nmiÅŸ mÉ™zmunun harada saxlanacaÄŸÄ±nÄ± seÃ§in',
+			'settings.downloadLocationDefault' => 'Defolt (TÉ™tbiq yaddaÅŸÄ±)',
+			'settings.downloadLocationCustom' => 'XÃ¼susi mÉ™kan',
+			'settings.selectFolder' => 'Qovluq seÃ§',
+			'settings.resetToDefault' => 'Defolt vÉ™ziyyÉ™tÉ™ sÄ±fÄ±rla',
 			'settings.currentPath' => ({required Object path}) => 'Cari: ${path}',
-			'settings.downloadLocationChanged' => 'Yükləmə məkanı dəyişdirildi',
-			'settings.downloadLocationReset' => 'Yükləmə məkanı defolt vəziyyətə sıfırlandı',
-			'settings.downloadLocationInvalid' => 'Seçilmiş qovluğa yazmaq olmur',
-			'settings.downloadLocationPickerUnavailable' => 'Qovluq seçimi bu cihazda əlçatan deyil',
-			'settings.downloadOnWifiOnly' => 'Yalnız Wi-Fi ilə yüklə',
-			'settings.downloadOnWifiOnlyDescription' => 'Mobil məlumat istifadə edildikdə yükləmələri dayandır',
-			'settings.autoRemoveWatchedDownloads' => 'Baxılmış yükləmələri avtomatik sil',
-			'settings.autoRemoveWatchedDownloadsDescription' => 'Baxılmış yükləmələri avtomatik olaraq sil',
-			'settings.cellularDownloadBlocked' => 'Mobil şəbəkədə yükləmələr bloklanıb. Wi-Fi istifadə edin və ya tənzimləməni dəyişin.',
-			'settings.maxVolume' => 'Maksimal səs',
-			'settings.maxVolumeDescription' => 'Sakit videolar üçün səsin 100%-dən yuxarı qalxmasına icazə ver',
+			'settings.downloadLocationChanged' => 'YÃ¼klÉ™mÉ™ mÉ™kanÄ± dÉ™yiÅŸdirildi',
+			'settings.downloadLocationReset' => 'YÃ¼klÉ™mÉ™ mÉ™kanÄ± defolt vÉ™ziyyÉ™tÉ™ sÄ±fÄ±rlandÄ±',
+			'settings.downloadLocationInvalid' => 'SeÃ§ilmiÅŸ qovluÄŸa yazmaq olmur',
+			'settings.downloadLocationPickerUnavailable' => 'Qovluq seÃ§imi bu cihazda É™lÃ§atan deyil',
+			'settings.downloadOnWifiOnly' => 'YalnÄ±z Wi-Fi ilÉ™ yÃ¼klÉ™',
+			'settings.downloadOnWifiOnlyDescription' => 'Mobil mÉ™lumat istifadÉ™ edildikdÉ™ yÃ¼klÉ™mÉ™lÉ™ri dayandÄ±r',
+			'settings.autoRemoveWatchedDownloads' => 'BaxÄ±lmÄ±ÅŸ yÃ¼klÉ™mÉ™lÉ™ri avtomatik sil',
+			'settings.autoRemoveWatchedDownloadsDescription' => 'BaxÄ±lmÄ±ÅŸ yÃ¼klÉ™mÉ™lÉ™ri avtomatik olaraq sil',
+			'settings.cellularDownloadBlocked' => 'Mobil ÅŸÉ™bÉ™kÉ™dÉ™ yÃ¼klÉ™mÉ™lÉ™r bloklanÄ±b. Wi-Fi istifadÉ™ edin vÉ™ ya tÉ™nzimlÉ™mÉ™ni dÉ™yiÅŸin.',
+			'settings.maxVolume' => 'Maksimal sÉ™s',
+			'settings.maxVolumeDescription' => 'Sakit videolar Ã¼Ã§Ã¼n sÉ™sin 100%-dÉ™n yuxarÄ± qalxmasÄ±na icazÉ™ ver',
 			'settings.maxVolumePercent' => ({required Object percent}) => '%${percent}',
 			'settings.discordRichPresence' => 'Discord Rich Presence',
-			'settings.discordRichPresenceDescription' => 'Discord-da nəyə baxdığınızı göstərin',
-			'settings.services' => 'Xidmətlər',
-			'settings.servicesDescription' => 'Trakt, MyAnimeList, Seerr və daha çoxunu qoşun',
-			'settings.manageLibrariesDescription' => 'Kitabxanaları yenidən sıralayın və gizlədin',
-			'settings.companionRemoteServer' => 'Köməkçi pult serveri',
-			'settings.companionRemoteServerDescription' => 'Şəbəkənizdəki mobil cihazların bu tətbiqi idarə etməsinə icazə verin',
-			'settings.companionRemoteServerStartFailed' => 'Köməkçi pult serveri başladıla bilmədi',
-			'settings.companionRemoteServerStopFailed' => 'Köməkçi pult serveri dayandırıla bilmədi',
-			'settings.autoPip' => 'Avtomatik Pəncərə daxilində Pəncərə (PiP)',
-			'settings.autoPipDescription' => 'Oynatma zamanı tətbiqdən çıxdıqda avtomatik PiP rejiminə keç',
-			'settings.matchContentFrameRate' => 'Kadr tezliyini uyğunlaşdır',
-			'settings.matchContentFrameRateDescription' => 'Ekran yenilənmə tezliyini video məzmununa uyğunlaşdır',
-			'settings.matchContentResolution' => 'Məzmunun görüntü keyfiyyətinə uyğunlaş',
-			'settings.matchContentResolutionDescription' => 'Ekranı videonun öz görüntü keyfiyyətinə keçirir ki, miqyaslandırmanı televizorunuz etsin. Oxutma zamanı menyular və altyazılar da miqyaslandırılır',
-			'settings.matchRefreshRate' => 'Yenilənmə tezliyini uyğunlaşdır',
-			'settings.matchRefreshRateDescription' => 'Tam ekranda ekran yenilənmə tezliyini uyğunlaşdır',
-			'settings.matchDynamicRange' => 'Dinamik diapazonu uyğunlaşdır',
-			'settings.matchDynamicRangeDescription' => 'HDR məzmun üçün HDR-ı açın, sonra SDR-a qayıdın',
-			'settings.displaySwitchDelay' => 'Ekran dəyişmə ləngiməsi',
-			'settings.tunneledPlayback' => 'Tünellənmiş oynatma',
-			'settings.tunneledPlaybackDescription' => 'Video tünelləməni istifadə et. HDR oynatmada qara ekran görünürsə və ya hərəkət takılırsa söndürün.',
-			'settings.audioPassthrough' => 'Səsin birbaşa ötürülməsi (Passthrough)',
-			'settings.audioPassthroughDescription' => 'Dolby/DTS səslərini yenidən kodlamadan TV və ya resiverə göndərir. Səs gəlmirsə söndürün.',
-			'settings.audioPassthroughDescriptionApple' => 'Atmos daxil olmaqla Dolby Digital Plus üçün Apple-ın daxili dekoderini istifadə edin. DTS və TrueHD yenə də çoxkanallı PCM kimi oynadılır. Səs gəlmirsə söndürün.',
-			'settings.audioPassthroughDescriptionAppleSpatial' => 'Atmos daxil olmaqla Dolby Digital Plus üçün Apple-ın daxili Dolby dekoderini istifadə edin. iOS, iPadOS və tvOS 26 və ya daha yeni versiyalarda TrueHD Atmos və DTS:X məkan səsi kimi oynadılır. Digər DTS və TrueHD trekləri çoxkanallı PCM kimi oynadılır. Səs gəlmirsə söndürün.',
-			'settings.audioPassthroughOverriddenByNormalization' => 'Səsin gurluğunu normallaşdırma aktivkən söndürülüb',
-			'settings.audioChannelLimit' => 'Səs kanalları',
-			'settings.audioChannelLimitDescription' => 'Bütün kanalları oynada bilməyən dinamiklər, qulaqlıqlar və ya HDMI qurğuları üçün dekodlanmış səsi daha az kanala endir',
+			'settings.discordRichPresenceDescription' => 'Discord-da nÉ™yÉ™ baxdÄ±ÄŸÄ±nÄ±zÄ± gÃ¶stÉ™rin',
+			'settings.services' => 'XidmÉ™tlÉ™r',
+			'settings.servicesDescription' => 'Trakt, MyAnimeList, Seerr vÉ™ daha Ã§oxunu qoÅŸun',
+			'settings.manageLibrariesDescription' => 'KitabxanalarÄ± yenidÉ™n sÄ±ralayÄ±n vÉ™ gizlÉ™din',
+			'settings.companionRemoteServer' => 'KÃ¶mÉ™kÃ§i pult serveri',
+			'settings.companionRemoteServerDescription' => 'ÅžÉ™bÉ™kÉ™nizdÉ™ki mobil cihazlarÄ±n bu tÉ™tbiqi idarÉ™ etmÉ™sinÉ™ icazÉ™ verin',
+			'settings.companionRemoteServerStartFailed' => 'KÃ¶mÉ™kÃ§i pult serveri baÅŸladÄ±la bilmÉ™di',
+			'settings.companionRemoteServerStopFailed' => 'KÃ¶mÉ™kÃ§i pult serveri dayandÄ±rÄ±la bilmÉ™di',
+			'settings.autoPip' => 'Avtomatik PÉ™ncÉ™rÉ™ daxilindÉ™ PÉ™ncÉ™rÉ™ (PiP)',
+			'settings.autoPipDescription' => 'Oynatma zamanÄ± tÉ™tbiqdÉ™n Ã§Ä±xdÄ±qda avtomatik PiP rejiminÉ™ keÃ§',
+			'settings.matchContentFrameRate' => 'Kadr tezliyini uyÄŸunlaÅŸdÄ±r',
+			'settings.matchContentFrameRateDescription' => 'Ekran yenilÉ™nmÉ™ tezliyini video mÉ™zmununa uyÄŸunlaÅŸdÄ±r',
+			'settings.matchContentResolution' => 'MÉ™zmunun gÃ¶rÃ¼ntÃ¼ keyfiyyÉ™tinÉ™ uyÄŸunlaÅŸ',
+			'settings.matchContentResolutionDescription' => 'EkranÄ± videonun Ã¶z gÃ¶rÃ¼ntÃ¼ keyfiyyÉ™tinÉ™ keÃ§irir ki, miqyaslandÄ±rmanÄ± televizorunuz etsin. Oxutma zamanÄ± menyular vÉ™ altyazÄ±lar da miqyaslandÄ±rÄ±lÄ±r',
+			'settings.matchRefreshRate' => 'YenilÉ™nmÉ™ tezliyini uyÄŸunlaÅŸdÄ±r',
+			'settings.matchRefreshRateDescription' => 'Tam ekranda ekran yenilÉ™nmÉ™ tezliyini uyÄŸunlaÅŸdÄ±r',
+			'settings.matchDynamicRange' => 'Dinamik diapazonu uyÄŸunlaÅŸdÄ±r',
+			'settings.matchDynamicRangeDescription' => 'HDR mÉ™zmun Ã¼Ã§Ã¼n HDR-Ä± aÃ§Ä±n, sonra SDR-a qayÄ±dÄ±n',
+			'settings.displaySwitchDelay' => 'Ekran dÉ™yiÅŸmÉ™ lÉ™ngimÉ™si',
+			'settings.tunneledPlayback' => 'TÃ¼nellÉ™nmiÅŸ oynatma',
+			'settings.tunneledPlaybackDescription' => 'Video tÃ¼nellÉ™mÉ™ni istifadÉ™ et. HDR oynatmada qara ekran gÃ¶rÃ¼nÃ¼rsÉ™ vÉ™ ya hÉ™rÉ™kÉ™t takÄ±lÄ±rsa sÃ¶ndÃ¼rÃ¼n.',
+			'settings.audioPassthrough' => 'SÉ™sin birbaÅŸa Ã¶tÃ¼rÃ¼lmÉ™si (Passthrough)',
+			'settings.audioPassthroughDescription' => 'Dolby/DTS sÉ™slÉ™rini yenidÉ™n kodlamadan TV vÉ™ ya resiverÉ™ gÃ¶ndÉ™rir. SÉ™s gÉ™lmirsÉ™ sÃ¶ndÃ¼rÃ¼n.',
+			'settings.audioPassthroughDescriptionApple' => 'Atmos daxil olmaqla Dolby Digital Plus Ã¼Ã§Ã¼n Apple-Ä±n daxili dekoderini istifadÉ™ edin. DTS vÉ™ TrueHD yenÉ™ dÉ™ Ã§oxkanallÄ± PCM kimi oynadÄ±lÄ±r. SÉ™s gÉ™lmirsÉ™ sÃ¶ndÃ¼rÃ¼n.',
+			'settings.audioPassthroughDescriptionAppleSpatial' => 'Atmos daxil olmaqla Dolby Digital Plus Ã¼Ã§Ã¼n Apple-Ä±n daxili Dolby dekoderini istifadÉ™ edin. iOS, iPadOS vÉ™ tvOS 26 vÉ™ ya daha yeni versiyalarda TrueHD Atmos vÉ™ DTS:X mÉ™kan sÉ™si kimi oynadÄ±lÄ±r. DigÉ™r DTS vÉ™ TrueHD treklÉ™ri Ã§oxkanallÄ± PCM kimi oynadÄ±lÄ±r. SÉ™s gÉ™lmirsÉ™ sÃ¶ndÃ¼rÃ¼n.',
+			'settings.audioPassthroughOverriddenByNormalization' => 'SÉ™sin gurluÄŸunu normallaÅŸdÄ±rma aktivkÉ™n sÃ¶ndÃ¼rÃ¼lÃ¼b',
+			'settings.audioChannelLimit' => 'SÉ™s kanallarÄ±',
+			'settings.audioChannelLimitDescription' => 'BÃ¼tÃ¼n kanallarÄ± oynada bilmÉ™yÉ™n dinamiklÉ™r, qulaqlÄ±qlar vÉ™ ya HDMI qurÄŸularÄ± Ã¼Ã§Ã¼n dekodlanmÄ±ÅŸ sÉ™si daha az kanala endir',
 			'settings.audioChannelLimitOriginal' => 'Orijinal',
-			'settings.audioChannelLimitOriginalDescription' => 'Trekdəki bütün kanalları oynat',
-			'settings.audioChannelLimitSurround51' => '5.1-ə qədər',
-			'settings.audioChannelLimitSurround51Description' => 'Yalnız 5.1 PCM qəbul edən televizorlar və resiverlər üçün 7.1-i 5.1-ə endir. Birbaşa ötürməyə təsir etmir.',
+			'settings.audioChannelLimitOriginalDescription' => 'TrekdÉ™ki bÃ¼tÃ¼n kanallarÄ± oynat',
+			'settings.audioChannelLimitSurround51' => '5.1-É™ qÉ™dÉ™r',
+			'settings.audioChannelLimitSurround51Description' => 'YalnÄ±z 5.1 PCM qÉ™bul edÉ™n televizorlar vÉ™ resiverlÉ™r Ã¼Ã§Ã¼n 7.1-i 5.1-É™ endir. BirbaÅŸa Ã¶tÃ¼rmÉ™yÉ™ tÉ™sir etmir.',
 			'settings.audioChannelLimitStereo' => 'Stereo',
-			'settings.audioChannelLimitStereoDescription' => 'Stereo dinamiklər və ya qulaqlıqlar üçün iki kanala endir. Birbaşa ötürməni söndürür.',
-			'settings.downmixCenterBoost' => 'Mərkəz kanal gücləndirilməsi',
+			'settings.audioChannelLimitStereoDescription' => 'Stereo dinamiklÉ™r vÉ™ ya qulaqlÄ±qlar Ã¼Ã§Ã¼n iki kanala endir. BirbaÅŸa Ã¶tÃ¼rmÉ™ni sÃ¶ndÃ¼rÃ¼r.',
+			'settings.downmixCenterBoost' => 'MÉ™rkÉ™z kanal gÃ¼clÉ™ndirilmÉ™si',
 			'settings.downmixCenterBoostValue' => ({required Object db}) => '${db} dB',
-			'settings.downmixCenterBoostLabel' => 'Gücləndirmə (dB)',
+			'settings.downmixCenterBoostLabel' => 'GÃ¼clÉ™ndirmÉ™ (dB)',
 			'settings.downmixCenterBoostShort' => 'dB',
-			'settings.audioDownmixNormalize' => 'Çevirmədə səsi normallaşdır',
-			'settings.audioDownmixNormalizeDescription' => 'Səs kəsilmələrinin qarşısını almaq üçün səviyyəni endirin. Orijinal səs səviyyəsini saxlamaq üçün söndürün (yüksək səsli səhnələr təhrif oluna bilər).',
-			'settings.dvConversionMode' => 'Dolby Vision çevrilməsi',
-			'settings.dvConversionModeDescription' => 'Dolby Vision Profile 7 fayllarının necə emal ediləcəyini seçin.',
+			'settings.audioDownmixNormalize' => 'Ã‡evirmÉ™dÉ™ sÉ™si normallaÅŸdÄ±r',
+			'settings.audioDownmixNormalizeDescription' => 'SÉ™s kÉ™silmÉ™lÉ™rinin qarÅŸÄ±sÄ±nÄ± almaq Ã¼Ã§Ã¼n sÉ™viyyÉ™ni endirin. Orijinal sÉ™s sÉ™viyyÉ™sini saxlamaq Ã¼Ã§Ã¼n sÃ¶ndÃ¼rÃ¼n (yÃ¼ksÉ™k sÉ™sli sÉ™hnÉ™lÉ™r tÉ™hrif oluna bilÉ™r).',
+			'settings.dvConversionMode' => 'Dolby Vision Ã§evrilmÉ™si',
+			'settings.dvConversionModeDescription' => 'Dolby Vision Profile 7 fayllarÄ±nÄ±n necÉ™ emal edilÉ™cÉ™yini seÃ§in.',
 			'settings.dvConversionAuto' => 'Avtomatik',
-			'settings.dvConversionNative' => 'Daxili / Söndürülüb',
-			'settings.dvConversionDv81' => 'P7 → P8.1',
-			'settings.dvConversionHevcStrip' => 'P7 → HEVC',
-			'settings.dvConversionAutoDescription' => 'Cihaz imkanlarının təyini və normal davranışdan istifadə et',
-			'settings.dvConversionNativeDescription' => 'Daxili DV7-ni məcburi et',
-			'settings.dvConversionDv81Description' => 'Dolby Vision profile 8.1-ə çevrilməni məcburi et',
-			'settings.dvConversionHevcStripDescription' => 'Dolby Vision təbəqələrini sil və sadə HEVC kimi təqdim et',
-			'settings.disableDolbyVision' => 'Dolby Vision-u söndür',
-			'settings.disableDolbyVisionDescription' => 'Faylda varsa, Dolby Vision əvəzinə HDR10 və ya HLG təbəqəsini oynat',
-			'settings.hdrSdrConversion' => 'HDR-dən SDR-ə çevirmə',
-			'settings.hdrSdrConversionDescription' => 'Ekran HDR göstərə bilmədikdə HDR videonu nəyin çevirəcəyini seçin.',
+			'settings.dvConversionNative' => 'Daxili / SÃ¶ndÃ¼rÃ¼lÃ¼b',
+			'settings.dvConversionDv81' => 'P7 â†’ P8.1',
+			'settings.dvConversionHevcStrip' => 'P7 â†’ HEVC',
+			'settings.dvConversionAutoDescription' => 'Cihaz imkanlarÄ±nÄ±n tÉ™yini vÉ™ normal davranÄ±ÅŸdan istifadÉ™ et',
+			'settings.dvConversionNativeDescription' => 'Daxili DV7-ni mÉ™cburi et',
+			'settings.dvConversionDv81Description' => 'Dolby Vision profile 8.1-É™ Ã§evrilmÉ™ni mÉ™cburi et',
+			'settings.dvConversionHevcStripDescription' => 'Dolby Vision tÉ™bÉ™qÉ™lÉ™rini sil vÉ™ sadÉ™ HEVC kimi tÉ™qdim et',
+			'settings.disableDolbyVision' => 'Dolby Vision-u sÃ¶ndÃ¼r',
+			'settings.disableDolbyVisionDescription' => 'Faylda varsa, Dolby Vision É™vÉ™zinÉ™ HDR10 vÉ™ ya HLG tÉ™bÉ™qÉ™sini oynat',
+			'settings.hdrSdrConversion' => 'HDR-dÉ™n SDR-É™ Ã§evirmÉ™',
+			'settings.hdrSdrConversionDescription' => 'Ekran HDR gÃ¶stÉ™rÉ™ bilmÉ™dikdÉ™ HDR videonu nÉ™yin Ã§evirÉ™cÉ™yini seÃ§in.',
 			'settings.hdrSdrConversionAuto' => 'Avtomatik',
-			'settings.hdrSdrConversionAutoDescription' => 'Android 9 və sonrakı versiyalarda cihaz, köhnə versiyalarda oynadıcı',
+			'settings.hdrSdrConversionAutoDescription' => 'Android 9 vÉ™ sonrakÄ± versiyalarda cihaz, kÃ¶hnÉ™ versiyalarda oynadÄ±cÄ±',
 			'settings.hdrSdrConversionDevice' => 'Cihaz',
-			'settings.hdrSdrConversionDeviceDescription' => 'Çevirməni cihazın video avadanlığı edir. Ən sürətlisi, lakin rənglər cihazdan asılıdır',
-			'settings.hdrSdrConversionPlayer' => 'Oynadıcı',
-			'settings.hdrSdrConversionPlayerDescription' => 'Çevirməni oynadıcı edir. Sabit rənglər, lakin zəif TV qutularında 4K ilişə bilər',
+			'settings.hdrSdrConversionDeviceDescription' => 'Ã‡evirmÉ™ni cihazÄ±n video avadanlÄ±ÄŸÄ± edir. Æn sÃ¼rÉ™tlisi, lakin rÉ™nglÉ™r cihazdan asÄ±lÄ±dÄ±r',
+			'settings.hdrSdrConversionPlayer' => 'OynadÄ±cÄ±',
+			'settings.hdrSdrConversionPlayerDescription' => 'Ã‡evirmÉ™ni oynadÄ±cÄ± edir. Sabit rÉ™nglÉ™r, lakin zÉ™if TV qutularÄ±nda 4K iliÅŸÉ™ bilÉ™r',
 			'settings.deinterlace' => 'Deinterleysinq',
-			'settings.deinterlaceDescription' => 'Sətirlərarası videodakı darama artefaktlarını aradan qaldır (yalnız mpv oynadıcısı)',
-			'settings.deinterlaceOff' => 'Söndürülüb',
-			'settings.deinterlaceOffDescription' => 'Sətirlərarası videonu dekodlandığı kimi göstər',
+			'settings.deinterlaceDescription' => 'SÉ™tirlÉ™rarasÄ± videodakÄ± darama artefaktlarÄ±nÄ± aradan qaldÄ±r (yalnÄ±z mpv oynadÄ±cÄ±sÄ±)',
+			'settings.deinterlaceOff' => 'SÃ¶ndÃ¼rÃ¼lÃ¼b',
+			'settings.deinterlaceOffDescription' => 'SÉ™tirlÉ™rarasÄ± videonu dekodlandÄ±ÄŸÄ± kimi gÃ¶stÉ™r',
 			'settings.deinterlaceVideo' => 'Video',
-			'settings.deinterlaceVideoDescription' => 'Hər yarımkadrı tam kadra çevir. İdman, xəbər və konsert kimi TV üçün çəkilmiş videolar üçün',
+			'settings.deinterlaceVideoDescription' => 'HÉ™r yarÄ±mkadrÄ± tam kadra Ã§evir. Ä°dman, xÉ™bÉ™r vÉ™ konsert kimi TV Ã¼Ã§Ã¼n Ã§É™kilmiÅŸ videolar Ã¼Ã§Ã¼n',
 			'settings.deinterlaceFilm' => 'Film',
-			'settings.deinterlaceFilmDescription' => '29.97 fps-ə telesine edilmiş film və animasiyaların orijinal kadrlarını bərpa et (NTSC DVD-lərdə geniş yayılıb). TV üçün çəkilmiş video ilişir. Canlı TV Video rejimindən istifadə edir',
-			'settings.requireProfileSelectionOnOpen' => 'Açılışda profil soruş',
-			'settings.requireProfileSelectionOnOpenDescription' => 'Tətbiq hər dəfə açıldıqda profil seçimini göstər',
-			'settings.forceTvMode' => 'TV rejimini məcburi et',
-			'settings.forceTvModeDescription' => 'TV interfeysini məcburi et. Avtomatik təyin etməyən cihazlar üçündür. Yenidən başlatma tələb olunur.',
-			'settings.startInFullscreen' => 'Tam ekranda başlat',
-			'settings.startInFullscreenDescription' => 'Plezy-ni açılışda tam ekran rejimində aç',
-			'settings.exitFullscreenOnPlayerClose' => 'Oynadıcı bağlandıqda tam ekrandan çıx',
-			'settings.exitFullscreenOnPlayerCloseDescription' => 'Video oynadıcını bağlayarkən avtomatik tam ekrandan çıx',
-			'settings.autoHidePerformanceOverlay' => 'Məhsuldarlıq paneli avtomatik gizlənsin',
-			'settings.autoHidePerformanceOverlayDescription' => 'Məhsuldarlıq panelini oynatıcı idarəetmələri ilə birlikdə gizlət',
-			'settings.showNavBarLabels' => 'Naviqasiya paneli yazılarını göstər',
-			'settings.showNavBarLabelsDescription' => 'Naviqasiya paneli ikonlarının altında mətni göstər',
-			'settings.startupSection' => 'Başlanğıc bölməsi',
-			'settings.showExploreTab' => 'Kəşf et nişanını göstər',
-			'settings.showExploreTabDescription' => 'Plex Discover və qoşulmuş izləmə xidmətlərindəki məzmunla Kəşf et nişanını göstər',
-			'settings.liveTvDefaultFavorites' => 'Canlı TV-də sevimli kanalları defolt et',
-			'settings.liveTvDefaultFavoritesDescription' => 'Canlı TV açıldıqda yalnız sevimli kanalları göstər',
-			'settings.general' => 'Ümumi',
-			'settings.generalDescription' => 'Dil, başlanğıc və pəncərə davranışı',
-			'settings.languageAndRegion' => 'Dil və Region',
-			'settings.startup' => 'Başlanğıc',
+			'settings.deinterlaceFilmDescription' => '29.97 fps-É™ telesine edilmiÅŸ film vÉ™ animasiyalarÄ±n orijinal kadrlarÄ±nÄ± bÉ™rpa et (NTSC DVD-lÉ™rdÉ™ geniÅŸ yayÄ±lÄ±b). TV Ã¼Ã§Ã¼n Ã§É™kilmiÅŸ video iliÅŸir. CanlÄ± TV Video rejimindÉ™n istifadÉ™ edir',
+			'settings.requireProfileSelectionOnOpen' => 'AÃ§Ä±lÄ±ÅŸda profil soruÅŸ',
+			'settings.requireProfileSelectionOnOpenDescription' => 'TÉ™tbiq hÉ™r dÉ™fÉ™ aÃ§Ä±ldÄ±qda profil seÃ§imini gÃ¶stÉ™r',
+			'settings.forceTvMode' => 'TV rejimini mÉ™cburi et',
+			'settings.forceTvModeDescription' => 'TV interfeysini mÉ™cburi et. Avtomatik tÉ™yin etmÉ™yÉ™n cihazlar Ã¼Ã§Ã¼ndÃ¼r. YenidÉ™n baÅŸlatma tÉ™lÉ™b olunur.',
+			'settings.startInFullscreen' => 'Tam ekranda baÅŸlat',
+			'settings.startInFullscreenDescription' => 'Frenzy-ni aÃ§Ä±lÄ±ÅŸda tam ekran rejimindÉ™ aÃ§',
+			'settings.exitFullscreenOnPlayerClose' => 'OynadÄ±cÄ± baÄŸlandÄ±qda tam ekrandan Ã§Ä±x',
+			'settings.exitFullscreenOnPlayerCloseDescription' => 'Video oynadÄ±cÄ±nÄ± baÄŸlayarkÉ™n avtomatik tam ekrandan Ã§Ä±x',
+			'settings.autoHidePerformanceOverlay' => 'MÉ™hsuldarlÄ±q paneli avtomatik gizlÉ™nsin',
+			'settings.autoHidePerformanceOverlayDescription' => 'MÉ™hsuldarlÄ±q panelini oynatÄ±cÄ± idarÉ™etmÉ™lÉ™ri ilÉ™ birlikdÉ™ gizlÉ™t',
+			'settings.showNavBarLabels' => 'Naviqasiya paneli yazÄ±larÄ±nÄ± gÃ¶stÉ™r',
+			'settings.showNavBarLabelsDescription' => 'Naviqasiya paneli ikonlarÄ±nÄ±n altÄ±nda mÉ™tni gÃ¶stÉ™r',
+			'settings.startupSection' => 'BaÅŸlanÄŸÄ±c bÃ¶lmÉ™si',
+			'settings.showExploreTab' => 'KÉ™ÅŸf et niÅŸanÄ±nÄ± gÃ¶stÉ™r',
+			'settings.showExploreTabDescription' => 'Plex Discover vÉ™ qoÅŸulmuÅŸ izlÉ™mÉ™ xidmÉ™tlÉ™rindÉ™ki mÉ™zmunla KÉ™ÅŸf et niÅŸanÄ±nÄ± gÃ¶stÉ™r',
+			'settings.liveTvDefaultFavorites' => 'CanlÄ± TV-dÉ™ sevimli kanallarÄ± defolt et',
+			'settings.liveTvDefaultFavoritesDescription' => 'CanlÄ± TV aÃ§Ä±ldÄ±qda yalnÄ±z sevimli kanallarÄ± gÃ¶stÉ™r',
+			'settings.general' => 'Ãœmumi',
+			'settings.generalDescription' => 'Dil, baÅŸlanÄŸÄ±c vÉ™ pÉ™ncÉ™rÉ™ davranÄ±ÅŸÄ±',
+			'settings.languageAndRegion' => 'Dil vÉ™ Region',
+			'settings.startup' => 'BaÅŸlanÄŸÄ±c',
 			'settings.display' => 'Ekran',
-			'settings.libraryAndCards' => 'Kitabxana və kartlar',
+			'settings.libraryAndCards' => 'Kitabxana vÉ™ kartlar',
 			'settings.homeScreen' => 'Ana ekran',
 			'settings.navigation' => 'Naviqasiya',
-			'settings.window' => 'Pəncərə',
-			'settings.liveTv' => 'Canlı TV',
-			'settings.player' => 'Oynadıcı',
-			'settings.videoAndDisplay' => 'Video və Ekran',
-			'settings.audio' => 'Səs',
-			'settings.quality' => 'Keyfiyyət',
-			'settings.subtitles' => 'Altyazılar',
-			'settings.seekAndTiming' => 'Sarğı və vaxt tənzimləməsi',
-			'settings.behavior' => 'Davranış',
-			'settings.gestures' => 'Jestlər',
-			'settings.gestureBrightnessSwipe' => 'Parlaqlıq sürüşdürməsi',
-			'settings.gestureBrightnessSwipeDescription' => 'Parlaqlığı tənzimləmək üçün sol kənarda yuxarı və ya aşağı sürüşdürün',
-			'settings.gestureVolumeSwipe' => 'Səs sürüşdürməsi',
-			'settings.gestureVolumeSwipeDescription' => 'Səsi tənzimləmək üçün sağ kənarda yuxarı və ya aşağı sürüşdürün',
-			'settings.gesturePinchToZoom' => 'Çimdiklə yaxınlaşdır',
-			'settings.gesturePinchToZoomDescription' => 'Yaxınlaşdırmaq və ya uzaqlaşdırmaq üçün videoda çimdik hərəkəti edin',
-			'settings.rememberBrightnessLevel' => 'Parlaqlıq səviyyəsini xatırla',
-			'settings.rememberBrightnessLevelDescription' => 'Oxutmanı son sürüşdürmə ilə təyin edilmiş parlaqlıqda başlat',
-			'settings.controls' => 'İdarəetmələr',
-			'settings.rememberPlayerChanges' => 'Pleyer dəyişikliklərini yadda saxla',
-			'settings.rememberPlayerChangesDescription' => 'Oxutma zamanı edilən dəyişikliklərin harada saxlanacağı və yenidən tətbiq ediləcəyi',
-			'settings.scopePlaybackSpeed' => 'Oxutma sürəti',
-			'settings.scopeShaderPreset' => 'Şader ön ayarı',
-			'settings.scopeAspectRatio' => 'Tərəf nisbəti',
+			'settings.window' => 'PÉ™ncÉ™rÉ™',
+			'settings.liveTv' => 'CanlÄ± TV',
+			'settings.player' => 'OynadÄ±cÄ±',
+			'settings.videoAndDisplay' => 'Video vÉ™ Ekran',
+			'settings.audio' => 'SÉ™s',
+			'settings.quality' => 'KeyfiyyÉ™t',
+			'settings.subtitles' => 'AltyazÄ±lar',
+			'settings.seekAndTiming' => 'SarÄŸÄ± vÉ™ vaxt tÉ™nzimlÉ™mÉ™si',
+			'settings.behavior' => 'DavranÄ±ÅŸ',
+			'settings.gestures' => 'JestlÉ™r',
+			'settings.gestureBrightnessSwipe' => 'ParlaqlÄ±q sÃ¼rÃ¼ÅŸdÃ¼rmÉ™si',
+			'settings.gestureBrightnessSwipeDescription' => 'ParlaqlÄ±ÄŸÄ± tÉ™nzimlÉ™mÉ™k Ã¼Ã§Ã¼n sol kÉ™narda yuxarÄ± vÉ™ ya aÅŸaÄŸÄ± sÃ¼rÃ¼ÅŸdÃ¼rÃ¼n',
+			'settings.gestureVolumeSwipe' => 'SÉ™s sÃ¼rÃ¼ÅŸdÃ¼rmÉ™si',
+			'settings.gestureVolumeSwipeDescription' => 'SÉ™si tÉ™nzimlÉ™mÉ™k Ã¼Ã§Ã¼n saÄŸ kÉ™narda yuxarÄ± vÉ™ ya aÅŸaÄŸÄ± sÃ¼rÃ¼ÅŸdÃ¼rÃ¼n',
+			'settings.gesturePinchToZoom' => 'Ã‡imdiklÉ™ yaxÄ±nlaÅŸdÄ±r',
+			'settings.gesturePinchToZoomDescription' => 'YaxÄ±nlaÅŸdÄ±rmaq vÉ™ ya uzaqlaÅŸdÄ±rmaq Ã¼Ã§Ã¼n videoda Ã§imdik hÉ™rÉ™kÉ™ti edin',
+			'settings.rememberBrightnessLevel' => 'ParlaqlÄ±q sÉ™viyyÉ™sini xatÄ±rla',
+			'settings.rememberBrightnessLevelDescription' => 'OxutmanÄ± son sÃ¼rÃ¼ÅŸdÃ¼rmÉ™ ilÉ™ tÉ™yin edilmiÅŸ parlaqlÄ±qda baÅŸlat',
+			'settings.controls' => 'Ä°darÉ™etmÉ™lÉ™r',
+			'settings.rememberPlayerChanges' => 'Pleyer dÉ™yiÅŸikliklÉ™rini yadda saxla',
+			'settings.rememberPlayerChangesDescription' => 'Oxutma zamanÄ± edilÉ™n dÉ™yiÅŸikliklÉ™rin harada saxlanacaÄŸÄ± vÉ™ yenidÉ™n tÉ™tbiq edilÉ™cÉ™yi',
+			'settings.scopePlaybackSpeed' => 'Oxutma sÃ¼rÉ™ti',
+			'settings.scopeShaderPreset' => 'Åžader Ã¶n ayarÄ±',
+			'settings.scopeAspectRatio' => 'TÉ™rÉ™f nisbÉ™ti',
 			'settings.scopeZoom' => 'Miqyas',
-			'settings.scopeSyncOffsets' => 'Audio və subtitr sinxronizasiyası',
+			'settings.scopeSyncOffsets' => 'Audio vÉ™ subtitr sinxronizasiyasÄ±',
 			'settings.playerScopeOff' => 'Saxlama',
-			'settings.playerScopeGlobal' => 'Hər yerdə',
-			'settings.playerScopeLibrary' => 'Kitabxana üzrə',
-			'settings.playerScopeTitle' => 'Serial və ya film üzrə',
-			'settings.exportDialogTitle' => 'Plezy tənzimləmələrini ixrac et',
+			'settings.playerScopeGlobal' => 'HÉ™r yerdÉ™',
+			'settings.playerScopeLibrary' => 'Kitabxana Ã¼zrÉ™',
+			'settings.playerScopeTitle' => 'Serial vÉ™ ya film Ã¼zrÉ™',
+			'settings.exportDialogTitle' => 'Frenzy tÉ™nzimlÉ™mÉ™lÉ™rini ixrac et',
 			'themeEditor.builtIn' => 'Daxili',
-			'themeEditor.presets' => 'Hazır mövzular',
-			'themeEditor.custom' => 'Xüsusi',
-			'themeEditor.customEmpty' => 'Hələ yaradılmayıb',
-			'themeEditor.editCustom' => 'Xüsusi mövzuya düzəliş et',
-			'themeEditor.editCustomDescription' => 'Bütün rəngləri özünüz seçin',
-			'themeEditor.locked' => 'Mövzu və ikon paketi ilə açın',
-			'themeEditor.savedLocked' => 'Yadda saxlanılıb — Mövzu və ikon paketi ilə açılır',
-			'themeEditor.title' => 'Xüsusi mövzu',
-			'themeEditor.startFrom' => 'Başlanğıc mövzu',
-			'themeEditor.startFromDescription' => 'Bütün rəngləri başqa mövzudan kopyala',
-			'themeEditor.colors' => 'Rənglər',
-			'themeEditor.preview' => 'Önizləmə',
+			'themeEditor.presets' => 'HazÄ±r mÃ¶vzular',
+			'themeEditor.custom' => 'XÃ¼susi',
+			'themeEditor.customEmpty' => 'HÉ™lÉ™ yaradÄ±lmayÄ±b',
+			'themeEditor.editCustom' => 'XÃ¼susi mÃ¶vzuya dÃ¼zÉ™liÅŸ et',
+			'themeEditor.editCustomDescription' => 'BÃ¼tÃ¼n rÉ™nglÉ™ri Ã¶zÃ¼nÃ¼z seÃ§in',
+			'themeEditor.locked' => 'MÃ¶vzu vÉ™ ikon paketi ilÉ™ aÃ§Ä±n',
+			'themeEditor.savedLocked' => 'Yadda saxlanÄ±lÄ±b â€” MÃ¶vzu vÉ™ ikon paketi ilÉ™ aÃ§Ä±lÄ±r',
+			'themeEditor.title' => 'XÃ¼susi mÃ¶vzu',
+			'themeEditor.startFrom' => 'BaÅŸlanÄŸÄ±c mÃ¶vzu',
+			'themeEditor.startFromDescription' => 'BÃ¼tÃ¼n rÉ™nglÉ™ri baÅŸqa mÃ¶vzudan kopyala',
+			'themeEditor.colors' => 'RÉ™nglÉ™r',
+			'themeEditor.preview' => 'Ã–nizlÉ™mÉ™',
 			'themeEditor.slots.bg' => 'Arxa fon',
-			'themeEditor.slots.surface' => 'Səth',
+			'themeEditor.slots.surface' => 'SÉ™th',
 			'themeEditor.slots.outline' => 'Kontur',
-			'themeEditor.slots.text' => 'Mətn',
-			'themeEditor.slots.textMuted' => 'Köməkçi mətn',
+			'themeEditor.slots.text' => 'MÉ™tn',
+			'themeEditor.slots.textMuted' => 'KÃ¶mÉ™kÃ§i mÉ™tn',
 			_ => null,
 		} ?? switch (path) {
-			'themeEditor.slots.accent' => 'Vurğu',
-			'themeEditor.opacity' => 'Şəffaflıq',
-			'themeEditor.hexHint' => '#RRGGBB və ya #AARRGGBB',
-			'themeEditor.fromOtherThemes' => 'Digər mövzulardan',
+			'themeEditor.slots.accent' => 'VurÄŸu',
+			'themeEditor.opacity' => 'ÅžÉ™ffaflÄ±q',
+			'themeEditor.hexHint' => '#RRGGBB vÉ™ ya #AARRGGBB',
+			'themeEditor.fromOtherThemes' => 'DigÉ™r mÃ¶vzulardan',
 			'themeEditor.swatchLabel' => ({required Object theme, required Object color}) => '${theme}: ${color}',
-			'themeEditor.contrast.textOnBg' => 'Arxa fonda mətn',
-			'themeEditor.contrast.textOnSurface' => 'Səthdə mətn',
-			'themeEditor.contrast.textMutedOnBg' => 'Arxa fonda köməkçi mətn',
-			'themeEditor.contrast.textMutedOnSurface' => 'Səthdə köməkçi mətn',
-			'themeEditor.contrast.accentOnBg' => 'Arxa fonda vurğu',
-			'themeEditor.contrast.accentOnSurface' => 'Səthdə vurğu',
-			'themeEditor.contrast.labelOnAccent' => 'Vurğu üzərində düymə mətni',
-			'themeEditor.lowContrast' => ({required Object pair, required Object ratio, required Object minimum}) => '${pair}: ${ratio}:1, tövsiyə olunan ${minimum}:1-dən aşağı',
-			'themeEditor.discardTitle' => 'Dəyişikliklərdən imtina edilsin?',
-			'themeEditor.discardMessage' => 'Yadda saxlanmamış rəng dəyişiklikləriniz itəcək.',
-			'themeEditor.discard' => 'İmtina et',
+			'themeEditor.contrast.textOnBg' => 'Arxa fonda mÉ™tn',
+			'themeEditor.contrast.textOnSurface' => 'SÉ™thdÉ™ mÉ™tn',
+			'themeEditor.contrast.textMutedOnBg' => 'Arxa fonda kÃ¶mÉ™kÃ§i mÉ™tn',
+			'themeEditor.contrast.textMutedOnSurface' => 'SÉ™thdÉ™ kÃ¶mÉ™kÃ§i mÉ™tn',
+			'themeEditor.contrast.accentOnBg' => 'Arxa fonda vurÄŸu',
+			'themeEditor.contrast.accentOnSurface' => 'SÉ™thdÉ™ vurÄŸu',
+			'themeEditor.contrast.labelOnAccent' => 'VurÄŸu Ã¼zÉ™rindÉ™ dÃ¼ymÉ™ mÉ™tni',
+			'themeEditor.lowContrast' => ({required Object pair, required Object ratio, required Object minimum}) => '${pair}: ${ratio}:1, tÃ¶vsiyÉ™ olunan ${minimum}:1-dÉ™n aÅŸaÄŸÄ±',
+			'themeEditor.discardTitle' => 'DÉ™yiÅŸikliklÉ™rdÉ™n imtina edilsin?',
+			'themeEditor.discardMessage' => 'Yadda saxlanmamÄ±ÅŸ rÉ™ng dÉ™yiÅŸikliklÉ™riniz itÉ™cÉ™k.',
+			'themeEditor.discard' => 'Ä°mtina et',
 			'themeEditor.previewCardTitle' => ({required Object number}) => 'Seriya ${number}',
-			'themeEditor.previewCardSubtitle' => ({required Object minutes}) => '${minutes} dəq qaldı',
+			'themeEditor.previewCardSubtitle' => ({required Object minutes}) => '${minutes} dÉ™q qaldÄ±',
 			'themeEditor.previewSwitch' => 'Avtomatik oynatma',
-			'themeEditor.previewMutedText' => 'Köməkçi mətn belə görünür',
+			'themeEditor.previewMutedText' => 'KÃ¶mÉ™kÃ§i mÉ™tn belÉ™ gÃ¶rÃ¼nÃ¼r',
 			'search.hint' => 'Kino, serial, musiqi axtar...',
-			'search.tryDifferentTerm' => 'Fərqli axtarış sözü cəhd edin',
-			'search.searchYourMedia' => 'Mediyanızda axtarın',
-			'search.enterTitleActorOrKeyword' => 'Ad, aktyor və ya açar söz daxil edin',
-			'search.people' => 'Şəxslər',
-			'hotkeys.setShortcutFor' => ({required Object actionName}) => '${actionName} üçün qısayol təyin et',
-			'hotkeys.clearShortcut' => 'Qısayolu təmizlə',
-			'hotkeys.noShortcutSet' => 'Qısayol təyin edilməyib',
-			'hotkeys.currentShortcut' => 'Cari qısayol:',
-			'hotkeys.pressToRecord' => 'Qısayol yazmaq üçün seçin',
-			'hotkeys.recordingShortcut' => 'İndi qısayol düymələrinə basın',
-			'hotkeys.actions.playPause' => 'Oynat/Fasilə',
-			'hotkeys.actions.volumeUp' => 'Səsi artır',
-			'hotkeys.actions.volumeDown' => 'Səsi azalt',
-			'hotkeys.actions.seekForward' => ({required Object seconds}) => 'İrəli sar (${seconds}san)',
+			'search.tryDifferentTerm' => 'FÉ™rqli axtarÄ±ÅŸ sÃ¶zÃ¼ cÉ™hd edin',
+			'search.searchYourMedia' => 'MediyanÄ±zda axtarÄ±n',
+			'search.enterTitleActorOrKeyword' => 'Ad, aktyor vÉ™ ya aÃ§ar sÃ¶z daxil edin',
+			'search.people' => 'ÅžÉ™xslÉ™r',
+			'hotkeys.setShortcutFor' => ({required Object actionName}) => '${actionName} Ã¼Ã§Ã¼n qÄ±sayol tÉ™yin et',
+			'hotkeys.clearShortcut' => 'QÄ±sayolu tÉ™mizlÉ™',
+			'hotkeys.noShortcutSet' => 'QÄ±sayol tÉ™yin edilmÉ™yib',
+			'hotkeys.currentShortcut' => 'Cari qÄ±sayol:',
+			'hotkeys.pressToRecord' => 'QÄ±sayol yazmaq Ã¼Ã§Ã¼n seÃ§in',
+			'hotkeys.recordingShortcut' => 'Ä°ndi qÄ±sayol dÃ¼ymÉ™lÉ™rinÉ™ basÄ±n',
+			'hotkeys.actions.playPause' => 'Oynat/FasilÉ™',
+			'hotkeys.actions.volumeUp' => 'SÉ™si artÄ±r',
+			'hotkeys.actions.volumeDown' => 'SÉ™si azalt',
+			'hotkeys.actions.seekForward' => ({required Object seconds}) => 'Ä°rÉ™li sar (${seconds}san)',
 			'hotkeys.actions.seekBackward' => ({required Object seconds}) => 'Geri sar (${seconds}san)',
-			'hotkeys.actions.fullscreenToggle' => 'Tam ekranı dəyişdir',
-			'hotkeys.actions.muteToggle' => 'Səsi aç/bağla',
-			'hotkeys.actions.subtitleToggle' => 'Altyazını aç/bağla',
-			'hotkeys.actions.audioTrackNext' => 'Növbəti səs zolağı',
-			'hotkeys.actions.subtitleTrackNext' => 'Növbəti altyazı zolağı',
-			'hotkeys.actions.chapterNext' => 'Növbəti hissə',
-			'hotkeys.actions.chapterPrevious' => 'Əvvəlki hissə',
-			'hotkeys.actions.episodeNext' => 'Növbəti seriya',
-			'hotkeys.actions.episodePrevious' => 'Əvvəlki seriya',
-			'hotkeys.actions.speedIncrease' => 'Sürəti artır',
-			'hotkeys.actions.speedDecrease' => 'Sürəti azalt',
-			'hotkeys.actions.speedReset' => 'Sürəti sıfırla',
-			'hotkeys.actions.zoomIn' => 'Yaxınlaşdır',
-			'hotkeys.actions.zoomOut' => 'Uzaqlaşdır',
-			'hotkeys.actions.zoomReset' => 'Miqyası sıfırla',
-			'hotkeys.actions.subSeekNext' => 'Növbəti altyazıya sar',
-			'hotkeys.actions.subSeekPrev' => 'Əvvəlki altyazıya sar',
-			'hotkeys.actions.shaderToggle' => 'Şeyderləri aç/bağla',
-			'hotkeys.actions.skipMarker' => 'Girişi/Titrləri ötür',
-			'hotkeys.actions.screenshot' => 'Ekran şəkli çək',
-			'fileInfo.title' => 'Fayl məlumatı',
-			'fileInfo.overview' => 'Ümumi baxış',
+			'hotkeys.actions.fullscreenToggle' => 'Tam ekranÄ± dÉ™yiÅŸdir',
+			'hotkeys.actions.muteToggle' => 'SÉ™si aÃ§/baÄŸla',
+			'hotkeys.actions.subtitleToggle' => 'AltyazÄ±nÄ± aÃ§/baÄŸla',
+			'hotkeys.actions.audioTrackNext' => 'NÃ¶vbÉ™ti sÉ™s zolaÄŸÄ±',
+			'hotkeys.actions.subtitleTrackNext' => 'NÃ¶vbÉ™ti altyazÄ± zolaÄŸÄ±',
+			'hotkeys.actions.chapterNext' => 'NÃ¶vbÉ™ti hissÉ™',
+			'hotkeys.actions.chapterPrevious' => 'ÆvvÉ™lki hissÉ™',
+			'hotkeys.actions.episodeNext' => 'NÃ¶vbÉ™ti seriya',
+			'hotkeys.actions.episodePrevious' => 'ÆvvÉ™lki seriya',
+			'hotkeys.actions.speedIncrease' => 'SÃ¼rÉ™ti artÄ±r',
+			'hotkeys.actions.speedDecrease' => 'SÃ¼rÉ™ti azalt',
+			'hotkeys.actions.speedReset' => 'SÃ¼rÉ™ti sÄ±fÄ±rla',
+			'hotkeys.actions.zoomIn' => 'YaxÄ±nlaÅŸdÄ±r',
+			'hotkeys.actions.zoomOut' => 'UzaqlaÅŸdÄ±r',
+			'hotkeys.actions.zoomReset' => 'MiqyasÄ± sÄ±fÄ±rla',
+			'hotkeys.actions.subSeekNext' => 'NÃ¶vbÉ™ti altyazÄ±ya sar',
+			'hotkeys.actions.subSeekPrev' => 'ÆvvÉ™lki altyazÄ±ya sar',
+			'hotkeys.actions.shaderToggle' => 'ÅžeyderlÉ™ri aÃ§/baÄŸla',
+			'hotkeys.actions.skipMarker' => 'GiriÅŸi/TitrlÉ™ri Ã¶tÃ¼r',
+			'hotkeys.actions.screenshot' => 'Ekran ÅŸÉ™kli Ã§É™k',
+			'fileInfo.title' => 'Fayl mÉ™lumatÄ±',
+			'fileInfo.overview' => 'Ãœmumi baxÄ±ÅŸ',
 			'fileInfo.video' => 'Video',
-			'fileInfo.audio' => 'Səs',
-			'fileInfo.subtitles' => 'Altyazılar',
-			'fileInfo.images' => 'Daxili şəkillər',
-			'fileInfo.dataStreams' => 'Məlumat axınları',
-			'fileInfo.lyrics' => 'Mahnı sözləri',
+			'fileInfo.audio' => 'SÉ™s',
+			'fileInfo.subtitles' => 'AltyazÄ±lar',
+			'fileInfo.images' => 'Daxili ÅŸÉ™killÉ™r',
+			'fileInfo.dataStreams' => 'MÉ™lumat axÄ±nlarÄ±',
+			'fileInfo.lyrics' => 'MahnÄ± sÃ¶zlÉ™ri',
 			'fileInfo.file' => 'Fayl',
-			'fileInfo.attachments' => 'Əlavələr',
-			'fileInfo.delivery' => 'Çatdırılma',
-			'fileInfo.versionCounter' => ({required Object count, required Object index}) => '${count}-dən ${index} versiya',
-			'fileInfo.fileCounter' => ({required Object count, required Object index}) => '${count}-dən ${index} fayl',
-			'fileInfo.noStreams' => 'Server bu fayl üçün heç bir axın bildirmədi.',
+			'fileInfo.attachments' => 'ÆlavÉ™lÉ™r',
+			'fileInfo.delivery' => 'Ã‡atdÄ±rÄ±lma',
+			'fileInfo.versionCounter' => ({required Object count, required Object index}) => '${count}-dÉ™n ${index} versiya',
+			'fileInfo.fileCounter' => ({required Object count, required Object index}) => '${count}-dÉ™n ${index} fayl',
+			'fileInfo.noStreams' => 'Server bu fayl Ã¼Ã§Ã¼n heÃ§ bir axÄ±n bildirmÉ™di.',
 			'fileInfo.copyPath' => 'Yolu kopyala',
-			'fileInfo.pathCopied' => 'Fayl yolu kopyalandı',
+			'fileInfo.pathCopied' => 'Fayl yolu kopyalandÄ±',
 			'fileInfo.codec' => 'Kodek',
 			'fileInfo.codecTag' => 'Kodek teqi',
-			'fileInfo.resolution' => 'Ayırdetmə',
-			'fileInfo.codedResolution' => 'Kodlanmış rezolyusiya',
-			'fileInfo.bitrate' => 'Bit sürəti (Bitrate)',
+			'fileInfo.resolution' => 'AyÄ±rdetmÉ™',
+			'fileInfo.codedResolution' => 'KodlanmÄ±ÅŸ rezolyusiya',
+			'fileInfo.bitrate' => 'Bit sÃ¼rÉ™ti (Bitrate)',
 			'fileInfo.frameRate' => 'Kadr tezliyi',
-			'fileInfo.rotation' => 'Dönmə',
-			'fileInfo.comment' => 'Şərh',
-			'fileInfo.audioDescription' => 'Səs təsviri',
-			'fileInfo.headerCompression' => 'Başlıq sıxışdırması',
-			'fileInfo.sidecarFile' => 'Sidecar faylı',
-			'fileInfo.transportTimestamp' => 'Transport vaxt damğası',
+			'fileInfo.rotation' => 'DÃ¶nmÉ™',
+			'fileInfo.comment' => 'ÅžÉ™rh',
+			'fileInfo.audioDescription' => 'SÉ™s tÉ™sviri',
+			'fileInfo.headerCompression' => 'BaÅŸlÄ±q sÄ±xÄ±ÅŸdÄ±rmasÄ±',
+			'fileInfo.sidecarFile' => 'Sidecar faylÄ±',
+			'fileInfo.transportTimestamp' => 'Transport vaxt damÄŸasÄ±',
 			'fileInfo.displayOffset' => 'Ekran ofseti',
-			'fileInfo.previewFailureCode' => 'Önizləmə xəta kodu',
-			'fileInfo.previewRetries' => 'Önizləmə cəhdləri',
-			'fileInfo.aspectRatio' => 'Tərəf nisbəti',
-			'fileInfo.pixelAspectRatio' => 'Piksel aspekt nisbəti',
+			'fileInfo.previewFailureCode' => 'Ã–nizlÉ™mÉ™ xÉ™ta kodu',
+			'fileInfo.previewRetries' => 'Ã–nizlÉ™mÉ™ cÉ™hdlÉ™ri',
+			'fileInfo.aspectRatio' => 'TÉ™rÉ™f nisbÉ™ti',
+			'fileInfo.pixelAspectRatio' => 'Piksel aspekt nisbÉ™ti',
 			'fileInfo.profile' => 'Profil',
-			'fileInfo.level' => 'Səviyyə',
-			'fileInfo.bitDepth' => 'Bit dərinliyi',
-			'fileInfo.pixelFormat' => 'Piksel formatı',
-			'fileInfo.colorSpace' => 'Rəng sahəsi',
-			'fileInfo.colorRange' => 'Rəng diapazonu',
-			'fileInfo.colorPrimaries' => 'Əsas rənglər',
-			'fileInfo.colorTransfer' => 'Rəng ötürməsi',
-			'fileInfo.chromaSubsampling' => 'Rəng alt-diskretləşdirməsi',
-			'fileInfo.chromaLocation' => 'Chroma mövqeyi',
-			'fileInfo.scanType' => 'Tarama növü',
-			'fileInfo.interlaced' => 'Sətirlərarası',
+			'fileInfo.level' => 'SÉ™viyyÉ™',
+			'fileInfo.bitDepth' => 'Bit dÉ™rinliyi',
+			'fileInfo.pixelFormat' => 'Piksel formatÄ±',
+			'fileInfo.colorSpace' => 'RÉ™ng sahÉ™si',
+			'fileInfo.colorRange' => 'RÉ™ng diapazonu',
+			'fileInfo.colorPrimaries' => 'Æsas rÉ™nglÉ™r',
+			'fileInfo.colorTransfer' => 'RÉ™ng Ã¶tÃ¼rmÉ™si',
+			'fileInfo.chromaSubsampling' => 'RÉ™ng alt-diskretlÉ™ÅŸdirmÉ™si',
+			'fileInfo.chromaLocation' => 'Chroma mÃ¶vqeyi',
+			'fileInfo.scanType' => 'Tarama nÃ¶vÃ¼',
+			'fileInfo.interlaced' => 'SÉ™tirlÉ™rarasÄ±',
 			'fileInfo.anamorphic' => 'Anamorfik',
-			'fileInfo.referenceFrames' => 'İstinad kadrları',
+			'fileInfo.referenceFrames' => 'Ä°stinad kadrlarÄ±',
 			'fileInfo.dynamicRange' => 'Dinamik diapazon',
 			'fileInfo.dolbyVision' => 'Dolby Vision',
-			'fileInfo.dolbyVisionLevel' => 'Dolby Vision səviyyəsi',
-			'fileInfo.dolbyVisionVersion' => 'Dolby Vision versiyası',
-			'fileInfo.dolbyVisionLayers' => 'Dolby Vision təbəqələri',
-			'fileInfo.baseLayerCompatibility' => 'Baza təbəqə uyğunluğu',
-			'fileInfo.avcBitstream' => 'AVC bit axını',
-			'fileInfo.nalLengthSize' => 'NAL uzunluq ölçüsü',
-			'fileInfo.scalingMatrix' => 'Xüsusi miqyaslama matrisi',
-			'fileInfo.streamIdentifier' => 'Axın identifikatoru',
-			'fileInfo.streamIndex' => 'Axın indeksi',
-			'fileInfo.streamId' => 'Axın ID-si',
+			'fileInfo.dolbyVisionLevel' => 'Dolby Vision sÉ™viyyÉ™si',
+			'fileInfo.dolbyVisionVersion' => 'Dolby Vision versiyasÄ±',
+			'fileInfo.dolbyVisionLayers' => 'Dolby Vision tÉ™bÉ™qÉ™lÉ™ri',
+			'fileInfo.baseLayerCompatibility' => 'Baza tÉ™bÉ™qÉ™ uyÄŸunluÄŸu',
+			'fileInfo.avcBitstream' => 'AVC bit axÄ±nÄ±',
+			'fileInfo.nalLengthSize' => 'NAL uzunluq Ã¶lÃ§Ã¼sÃ¼',
+			'fileInfo.scalingMatrix' => 'XÃ¼susi miqyaslama matrisi',
+			'fileInfo.streamIdentifier' => 'AxÄ±n identifikatoru',
+			'fileInfo.streamIndex' => 'AxÄ±n indeksi',
+			'fileInfo.streamId' => 'AxÄ±n ID-si',
 			'fileInfo.language' => 'Dil',
 			'fileInfo.languageCode' => 'Dil kodu',
-			'fileInfo.streamTitle' => 'Trek başlığı',
+			'fileInfo.streamTitle' => 'Trek baÅŸlÄ±ÄŸÄ±',
 			'fileInfo.channels' => 'Kanallar',
-			'fileInfo.sampleRate' => 'Diskretləşdirmə tezliyi',
-			'fileInfo.spatialAudio' => 'Məkan səsi',
-			'fileInfo.textBased' => 'Mətn əsaslı',
-			'fileInfo.subtitleFormat' => 'Sidecar formatı',
+			'fileInfo.sampleRate' => 'DiskretlÉ™ÅŸdirmÉ™ tezliyi',
+			'fileInfo.spatialAudio' => 'MÉ™kan sÉ™si',
+			'fileInfo.textBased' => 'MÉ™tn É™saslÄ±',
+			'fileInfo.subtitleFormat' => 'Sidecar formatÄ±',
 			'fileInfo.provider' => 'Provayder',
-			'fileInfo.matchScore' => 'Uyğunluq balı',
-			'fileInfo.externalDelivery' => 'Ayrıca ötürülə bilər',
+			'fileInfo.matchScore' => 'UyÄŸunluq balÄ±',
+			'fileInfo.externalDelivery' => 'AyrÄ±ca Ã¶tÃ¼rÃ¼lÉ™ bilÉ™r',
 			'fileInfo.sidecarPath' => 'Sidecar yolu',
-			'fileInfo.sourceStream' => 'Kopyalanan mənbə',
-			'fileInfo.temporary' => 'Müvəqqəti',
-			'fileInfo.timeBase' => 'Vaxt bazası',
-			'fileInfo.overallBitrate' => 'Ümumi bit sürəti',
+			'fileInfo.sourceStream' => 'Kopyalanan mÉ™nbÉ™',
+			'fileInfo.temporary' => 'MÃ¼vÉ™qqÉ™ti',
+			'fileInfo.timeBase' => 'Vaxt bazasÄ±',
+			'fileInfo.overallBitrate' => 'Ãœmumi bit sÃ¼rÉ™ti',
 			'fileInfo.path' => 'Yol',
-			'fileInfo.fileName' => 'Fayl adı',
-			'fileInfo.size' => 'Həcm',
-			'fileInfo.totalSize' => 'Ümumi ölçü',
+			'fileInfo.fileName' => 'Fayl adÄ±',
+			'fileInfo.size' => 'HÉ™cm',
+			'fileInfo.totalSize' => 'Ãœmumi Ã¶lÃ§Ã¼',
 			'fileInfo.container' => 'Konteyner',
-			'fileInfo.duration' => 'Müddət',
-			'fileInfo.previewThumbnails' => 'Önizləmə miniatürləri',
-			'fileInfo.previewIndex' => 'Önizləmə indeksi',
-			'fileInfo.packetLength' => 'Paket uzunluğu',
-			'fileInfo.filePresent' => 'Fayl mövcuddur',
-			'fileInfo.fileReadable' => 'Server tərəfindən oxuna bilir',
-			'fileInfo.streamPath' => 'Axın yolu',
-			'fileInfo.optimizedForStreaming' => 'Yayım üçün optimallaşdırılıb',
-			'fileInfo.has64bitOffsets' => '64-bit ofsetlər',
+			'fileInfo.duration' => 'MÃ¼ddÉ™t',
+			'fileInfo.previewThumbnails' => 'Ã–nizlÉ™mÉ™ miniatÃ¼rlÉ™ri',
+			'fileInfo.previewIndex' => 'Ã–nizlÉ™mÉ™ indeksi',
+			'fileInfo.packetLength' => 'Paket uzunluÄŸu',
+			'fileInfo.filePresent' => 'Fayl mÃ¶vcuddur',
+			'fileInfo.fileReadable' => 'Server tÉ™rÉ™findÉ™n oxuna bilir',
+			'fileInfo.streamPath' => 'AxÄ±n yolu',
+			'fileInfo.optimizedForStreaming' => 'YayÄ±m Ã¼Ã§Ã¼n optimallaÅŸdÄ±rÄ±lÄ±b',
+			'fileInfo.has64bitOffsets' => '64-bit ofsetlÉ™r',
 			'fileInfo.protocol' => 'Protokol',
-			'fileInfo.mediaType' => 'Media növü',
-			'fileInfo.sourceKind' => 'Mənbə növü',
-			'fileInfo.optimizedVersion' => 'Optimallaşdırılmış versiya',
-			'fileInfo.optimizationTarget' => 'Optimallaşdırma hədəfi',
+			'fileInfo.mediaType' => 'Media nÃ¶vÃ¼',
+			'fileInfo.sourceKind' => 'MÉ™nbÉ™ nÃ¶vÃ¼',
+			'fileInfo.optimizedVersion' => 'OptimallaÅŸdÄ±rÄ±lmÄ±ÅŸ versiya',
+			'fileInfo.optimizationTarget' => 'OptimallaÅŸdÄ±rma hÉ™dÉ™fi',
 			'fileInfo.deletedAt' => 'Silinib',
-			'fileInfo.remoteSource' => 'Uzaq mənbə',
-			'fileInfo.infiniteStream' => 'Sonsuz axın',
-			'fileInfo.directPlay' => 'Birbaşa oynatma',
-			'fileInfo.directStream' => 'Birbaşa axın',
-			'fileInfo.transcoding' => 'Yenidən kodlaşdırma',
+			'fileInfo.remoteSource' => 'Uzaq mÉ™nbÉ™',
+			'fileInfo.infiniteStream' => 'Sonsuz axÄ±n',
+			'fileInfo.directPlay' => 'BirbaÅŸa oynatma',
+			'fileInfo.directStream' => 'BirbaÅŸa axÄ±n',
+			'fileInfo.transcoding' => 'YenidÉ™n kodlaÅŸdÄ±rma',
 			'fileInfo.etag' => 'ETag',
 			'fileInfo.versionId' => 'Versiya ID-si',
 			'fileInfo.fileId' => 'Fayl ID-si',
-			'fileInfo.defaultAudioTrack' => 'Defolt səs treki',
-			'fileInfo.defaultSubtitleTrack' => 'Defolt altyazı treki',
-			'fileInfo.subtitlesOff' => 'Söndürülüb',
+			'fileInfo.defaultAudioTrack' => 'Defolt sÉ™s treki',
+			'fileInfo.defaultSubtitleTrack' => 'Defolt altyazÄ± treki',
+			'fileInfo.subtitlesOff' => 'SÃ¶ndÃ¼rÃ¼lÃ¼b',
 			'fileInfo.flagDefault' => 'Defolt',
-			'fileInfo.flagForced' => 'Məcburi',
-			'fileInfo.flagSelected' => 'Seçilib',
+			'fileInfo.flagForced' => 'MÉ™cburi',
+			'fileInfo.flagSelected' => 'SeÃ§ilib',
 			'fileInfo.flagExternal' => 'Xarici',
-			'fileInfo.flagHearingImpaired' => 'Eşitmə qüsurlu üçün',
+			'fileInfo.flagHearingImpaired' => 'EÅŸitmÉ™ qÃ¼surlu Ã¼Ã§Ã¼n',
 			'fileInfo.flagDub' => 'Dublyaj',
 			'fileInfo.flagOriginal' => 'Orijinal',
 			'fileInfo.channelsMono' => 'Mono',
 			'fileInfo.dolbyVisionProfile' => ({required Object profile}) => 'Profil ${profile}',
-			'mediaMenu.markAsWatched' => 'Baxıldı olaraq işarələ',
-			'mediaMenu.markAsUnwatched' => 'Baxılmadı olaraq işarələ',
-			'mediaMenu.removeFromContinueWatching' => 'İzləməyə davam et-dən sil',
-			'mediaMenu.viewDetails' => 'Ətraflı bax',
-			'mediaMenu.goToSeries' => 'Seriala keç',
-			'mediaMenu.shufflePlay' => 'Qarışıq oynat',
-			'mediaMenu.shuffleNotAvailableOffline' => 'Qarışıq oynatma oflayn rejimdə əlçatan deyil',
-			'mediaMenu.fileInfo' => 'Fayl məlumatı',
-			'mediaMenu.deleteEpisodeFromServer' => 'Seriyanı serverdən sil',
-			'mediaMenu.deleteSeasonFromServer' => 'Mövsümü serverdən sil',
-			'mediaMenu.deleteShowFromServer' => 'Serialı serverdən sil',
-			'mediaMenu.deleteMovieFromServer' => 'Kinonu serverdən sil',
+			'mediaMenu.markAsWatched' => 'BaxÄ±ldÄ± olaraq iÅŸarÉ™lÉ™',
+			'mediaMenu.markAsUnwatched' => 'BaxÄ±lmadÄ± olaraq iÅŸarÉ™lÉ™',
+			'mediaMenu.removeFromContinueWatching' => 'Ä°zlÉ™mÉ™yÉ™ davam et-dÉ™n sil',
+			'mediaMenu.viewDetails' => 'ÆtraflÄ± bax',
+			'mediaMenu.goToSeries' => 'Seriala keÃ§',
+			'mediaMenu.shufflePlay' => 'QarÄ±ÅŸÄ±q oynat',
+			'mediaMenu.shuffleNotAvailableOffline' => 'QarÄ±ÅŸÄ±q oynatma oflayn rejimdÉ™ É™lÃ§atan deyil',
+			'mediaMenu.fileInfo' => 'Fayl mÉ™lumatÄ±',
+			'mediaMenu.deleteEpisodeFromServer' => 'SeriyanÄ± serverdÉ™n sil',
+			'mediaMenu.deleteSeasonFromServer' => 'MÃ¶vsÃ¼mÃ¼ serverdÉ™n sil',
+			'mediaMenu.deleteShowFromServer' => 'SerialÄ± serverdÉ™n sil',
+			'mediaMenu.deleteMovieFromServer' => 'Kinonu serverdÉ™n sil',
 			'mediaMenu.deleteEpisodeTitle' => 'Bu seriya silinsin?',
-			'mediaMenu.deleteSeasonTitle' => 'Bu mövsüm silinsin?',
+			'mediaMenu.deleteSeasonTitle' => 'Bu mÃ¶vsÃ¼m silinsin?',
 			'mediaMenu.deleteShowTitle' => 'Bu serial silinsin?',
 			'mediaMenu.deleteMovieTitle' => 'Bu kino silinsin?',
-			'mediaMenu.deleteEpisodeConfirm' => 'Seriyanı sil',
-			'mediaMenu.deleteSeasonConfirm' => 'Mövsümü sil',
-			'mediaMenu.deleteShowConfirm' => 'Serialı sil',
+			'mediaMenu.deleteEpisodeConfirm' => 'SeriyanÄ± sil',
+			'mediaMenu.deleteSeasonConfirm' => 'MÃ¶vsÃ¼mÃ¼ sil',
+			'mediaMenu.deleteShowConfirm' => 'SerialÄ± sil',
 			'mediaMenu.deleteMovieConfirm' => 'Kinonu sil',
-			'mediaMenu.deleteAnyway' => 'Yenə də sil',
-			'mediaMenu.confirmDeleteTarget' => ({required Object title}) => '${title} serverinizdən birdəfəlik silinsin?',
-			'mediaMenu.deleteMultipleWarning' => 'Bu bütün seriyaları və faylları əhatə edir.',
-			'mediaMenu.deleteEpisodeCountWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: 'Bu, içindəki ${n} seriyanı və onun faylını siləcək.', other: 'Bu, içindəki ${n} seriyanı və onların fayllarını siləcək.', ), 
-			'mediaMenu.deleteMultiPartWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: 'Bu element ${n} fayl kimi saxlanılır və o silinəcək.', other: 'Bu element ${n} faylda saxlanılır və hamısı silinəcək.', ), 
-			'mediaMenu.deleteSharedFileHeading' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: 'Eyni faylda saxlanılan ${n} başqa seriya da silinəcək:', other: 'Eyni faylda saxlanılan ${n} başqa seriya da silinəcək:', ), 
-			'mediaMenu.deleteScopeUnverifiedProbeFailed' => 'Plezy bunun hansı faylları siləcəyini yoxlaya bilmədi, ona görə də yuxarıda adı çəkilən elementdən daha çoxunu silə bilər. Ləğv edib təzədən cəhd edin və ya yenə də silin.',
-			'mediaMenu.deleteScopeUnverifiedNoFileInfo' => 'Serveriniz bu element üçün fayl təfərrüatlarını təqdim etmədi, ona görə Plezy bunun hansı faylları siləcəyini yoxlaya bilmir. Yuxarıda adı çəkilən elementdən daha çoxunu silə bilər.',
-			'mediaMenu.mediaDeletedSuccessfully' => 'Media elementi uğurla silindi',
-			'mediaMenu.mediaFailedToDelete' => 'Media elementi silinə bilmədi',
-			'mediaMenu.rate' => 'Qiymətləndir',
-			'mediaMenu.playFromBeginning' => 'Əvvəldən oynat',
-			'mediaMenu.playVersion' => 'Versiyanı oynat...',
-			'rateSheet.title' => 'Qiymətləndir',
+			'mediaMenu.deleteAnyway' => 'YenÉ™ dÉ™ sil',
+			'mediaMenu.confirmDeleteTarget' => ({required Object title}) => '${title} serverinizdÉ™n birdÉ™fÉ™lik silinsin?',
+			'mediaMenu.deleteMultipleWarning' => 'Bu bÃ¼tÃ¼n seriyalarÄ± vÉ™ fayllarÄ± É™hatÉ™ edir.',
+			'mediaMenu.deleteEpisodeCountWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: 'Bu, iÃ§indÉ™ki ${n} seriyanÄ± vÉ™ onun faylÄ±nÄ± silÉ™cÉ™k.', other: 'Bu, iÃ§indÉ™ki ${n} seriyanÄ± vÉ™ onlarÄ±n fayllarÄ±nÄ± silÉ™cÉ™k.', ), 
+			'mediaMenu.deleteMultiPartWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: 'Bu element ${n} fayl kimi saxlanÄ±lÄ±r vÉ™ o silinÉ™cÉ™k.', other: 'Bu element ${n} faylda saxlanÄ±lÄ±r vÉ™ hamÄ±sÄ± silinÉ™cÉ™k.', ), 
+			'mediaMenu.deleteSharedFileHeading' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: 'Eyni faylda saxlanÄ±lan ${n} baÅŸqa seriya da silinÉ™cÉ™k:', other: 'Eyni faylda saxlanÄ±lan ${n} baÅŸqa seriya da silinÉ™cÉ™k:', ), 
+			'mediaMenu.deleteScopeUnverifiedProbeFailed' => 'Frenzy bunun hansÄ± fayllarÄ± silÉ™cÉ™yini yoxlaya bilmÉ™di, ona gÃ¶rÉ™ dÉ™ yuxarÄ±da adÄ± Ã§É™kilÉ™n elementdÉ™n daha Ã§oxunu silÉ™ bilÉ™r. LÉ™ÄŸv edib tÉ™zÉ™dÉ™n cÉ™hd edin vÉ™ ya yenÉ™ dÉ™ silin.',
+			'mediaMenu.deleteScopeUnverifiedNoFileInfo' => 'Serveriniz bu element Ã¼Ã§Ã¼n fayl tÉ™fÉ™rrÃ¼atlarÄ±nÄ± tÉ™qdim etmÉ™di, ona gÃ¶rÉ™ Frenzy bunun hansÄ± fayllarÄ± silÉ™cÉ™yini yoxlaya bilmir. YuxarÄ±da adÄ± Ã§É™kilÉ™n elementdÉ™n daha Ã§oxunu silÉ™ bilÉ™r.',
+			'mediaMenu.mediaDeletedSuccessfully' => 'Media elementi uÄŸurla silindi',
+			'mediaMenu.mediaFailedToDelete' => 'Media elementi silinÉ™ bilmÉ™di',
+			'mediaMenu.rate' => 'QiymÉ™tlÉ™ndir',
+			'mediaMenu.playFromBeginning' => 'ÆvvÉ™ldÉ™n oynat',
+			'mediaMenu.playVersion' => 'VersiyanÄ± oynat...',
+			'rateSheet.title' => 'QiymÉ™tlÉ™ndir',
 			'rateSheet.server' => 'Server',
 			'rateSheet.favorite' => 'Sevimli',
-			'rateSheet.favorited' => 'Sevimlilərə əlavə edildi',
-			'rateSheet.saved' => 'Yadda saxlanıldı',
-			'rateSheet.notAvailable' => 'Uyğunluq tapılmadı',
-			'rateSheet.noConnectedServices' => 'Orada qiymətləndirmək üçün Tənzimləmələrdən xidmət qoşun.',
+			'rateSheet.favorited' => 'SevimlilÉ™rÉ™ É™lavÉ™ edildi',
+			'rateSheet.saved' => 'Yadda saxlanÄ±ldÄ±',
+			'rateSheet.notAvailable' => 'UyÄŸunluq tapÄ±lmadÄ±',
+			'rateSheet.noConnectedServices' => 'Orada qiymÉ™tlÉ™ndirmÉ™k Ã¼Ã§Ã¼n TÉ™nzimlÉ™mÉ™lÉ™rdÉ™n xidmÉ™t qoÅŸun.',
 			'accessibility.mediaCardMovie' => ({required Object title}) => '${title}, kino',
-			'accessibility.mediaCardShow' => ({required Object title}) => '${title}, TV şou',
+			'accessibility.mediaCardShow' => ({required Object title}) => '${title}, TV ÅŸou',
 			'accessibility.mediaCardEpisode' => ({required Object title, required Object episodeInfo}) => '${title}, ${episodeInfo}',
 			'accessibility.mediaCardSeason' => ({required Object title, required Object seasonInfo}) => '${title}, ${seasonInfo}',
-			'accessibility.mediaCardWatched' => 'baxılıb',
-			'accessibility.mediaCardPartiallyWatched' => ({required Object percent}) => '%${percent} baxılıb',
-			'accessibility.mediaCardUnwatched' => 'baxılmayıb',
-			'accessibility.tapToPlay' => 'Oynatmaq üçün toxunun',
+			'accessibility.mediaCardWatched' => 'baxÄ±lÄ±b',
+			'accessibility.mediaCardPartiallyWatched' => ({required Object percent}) => '%${percent} baxÄ±lÄ±b',
+			'accessibility.mediaCardUnwatched' => 'baxÄ±lmayÄ±b',
+			'accessibility.tapToPlay' => 'Oynatmaq Ã¼Ã§Ã¼n toxunun',
 			'accessibility.decrease' => 'Azalt',
-			'accessibility.increase' => 'Artır',
-			'accessibility.decreaseValue' => ({required Object label}) => '${label} dəyərini azalt',
-			'accessibility.increaseValue' => ({required Object label}) => '${label} dəyərini artır',
-			'accessibility.hue' => 'Rəng çaları',
-			'accessibility.saturation' => 'Doyğunluq',
-			'accessibility.brightness' => 'Parlaqlıq',
-			'accessibility.hexColor' => 'Hex rəngi',
-			'accessibility.expandText' => 'Mətni genişləndir',
-			'accessibility.collapseText' => 'Mətni yığ',
-			'accessibility.alphabetNavigation' => 'Əlifba naviqasiyası',
-			'accessibility.alphabetScrollHint' => 'Hərflərə görə keçmək üçün yuxarı və ya aşağı sürüşdürün',
-			'accessibility.rowColumnPosition' => ({required Object row, required Object rowCount, required Object column, required Object columnCount}) => 'Sətir ${row} / ${rowCount}, sütun ${column} / ${columnCount}',
-			'accessibility.rowPosition' => ({required Object row, required Object rowCount}) => 'Sətir ${row} / ${rowCount}',
-			'accessibility.autoScrollPlay' => 'Avtomatik sürüşdürməni başlat',
-			'accessibility.autoScrollPause' => 'Avtomatik sürüşdürməyə fasilə ver',
+			'accessibility.increase' => 'ArtÄ±r',
+			'accessibility.decreaseValue' => ({required Object label}) => '${label} dÉ™yÉ™rini azalt',
+			'accessibility.increaseValue' => ({required Object label}) => '${label} dÉ™yÉ™rini artÄ±r',
+			'accessibility.hue' => 'RÉ™ng Ã§alarÄ±',
+			'accessibility.saturation' => 'DoyÄŸunluq',
+			'accessibility.brightness' => 'ParlaqlÄ±q',
+			'accessibility.hexColor' => 'Hex rÉ™ngi',
+			'accessibility.expandText' => 'MÉ™tni geniÅŸlÉ™ndir',
+			'accessibility.collapseText' => 'MÉ™tni yÄ±ÄŸ',
+			'accessibility.alphabetNavigation' => 'Ælifba naviqasiyasÄ±',
+			'accessibility.alphabetScrollHint' => 'HÉ™rflÉ™rÉ™ gÃ¶rÉ™ keÃ§mÉ™k Ã¼Ã§Ã¼n yuxarÄ± vÉ™ ya aÅŸaÄŸÄ± sÃ¼rÃ¼ÅŸdÃ¼rÃ¼n',
+			'accessibility.rowColumnPosition' => ({required Object row, required Object rowCount, required Object column, required Object columnCount}) => 'SÉ™tir ${row} / ${rowCount}, sÃ¼tun ${column} / ${columnCount}',
+			'accessibility.rowPosition' => ({required Object row, required Object rowCount}) => 'SÉ™tir ${row} / ${rowCount}',
+			'accessibility.autoScrollPlay' => 'Avtomatik sÃ¼rÃ¼ÅŸdÃ¼rmÉ™ni baÅŸlat',
+			'accessibility.autoScrollPause' => 'Avtomatik sÃ¼rÃ¼ÅŸdÃ¼rmÉ™yÉ™ fasilÉ™ ver',
 			'accessibility.hueShort' => 'H',
 			'accessibility.saturationShort' => 'S',
 			'accessibility.valueShort' => 'V',
-			'tooltips.shufflePlay' => 'Qarışıq oynat',
+			'tooltips.shufflePlay' => 'QarÄ±ÅŸÄ±q oynat',
 			'tooltips.playTrailer' => 'Treyleri oynat',
-			'tooltips.markAsWatched' => 'Baxıldı olaraq işarələ',
-			'tooltips.markAsUnwatched' => 'Baxılmadı olaraq işarələ',
-			'audioTracks.track' => ({required Object n}) => 'Səs zolağı ${n}',
-			'videoControls.audioLabel' => 'Səs',
-			'videoControls.subtitlesLabel' => 'Altyazı',
+			'tooltips.markAsWatched' => 'BaxÄ±ldÄ± olaraq iÅŸarÉ™lÉ™',
+			'tooltips.markAsUnwatched' => 'BaxÄ±lmadÄ± olaraq iÅŸarÉ™lÉ™',
+			'audioTracks.track' => ({required Object n}) => 'SÉ™s zolaÄŸÄ± ${n}',
+			'videoControls.audioLabel' => 'SÉ™s',
+			'videoControls.subtitlesLabel' => 'AltyazÄ±',
 			'videoControls.addTime' => ({required Object amount, required Object unit}) => '+${amount}${unit}',
-			'videoControls.letterbox' => 'Geniş ekran (Letterbox)',
+			'videoControls.letterbox' => 'GeniÅŸ ekran (Letterbox)',
 			'videoControls.fillScreen' => 'Ekrana doldur',
-			'videoControls.stretch' => 'Gərmək',
-			'videoControls.lockRotation' => 'Dönməni kilidlə',
-			'videoControls.unlockRotation' => 'Dönmə kilidini aç',
+			'videoControls.stretch' => 'GÉ™rmÉ™k',
+			'videoControls.lockRotation' => 'DÃ¶nmÉ™ni kilidlÉ™',
+			'videoControls.unlockRotation' => 'DÃ¶nmÉ™ kilidini aÃ§',
 			'videoControls.timerActive' => 'Taymer aktivdir',
-			'videoControls.playbackWillPauseIn' => ({required Object duration}) => 'Oynatma ${duration} sonra fasilə olunacaq',
+			'videoControls.playbackWillPauseIn' => ({required Object duration}) => 'Oynatma ${duration} sonra fasilÉ™ olunacaq',
 			'videoControls.sleepTimerEndOfVideo' => 'Cari videonun sonu',
-			'videoControls.sleepTimerStopAtHeader' => 'Dayanma vaxtı',
+			'videoControls.sleepTimerStopAtHeader' => 'Dayanma vaxtÄ±',
 			'videoControls.sleepTimerDurationHeader' => 'Taymer',
-			'videoControls.playbackWillPauseAtEnd' => 'Oynatma bu videonun sonunda fasilə olunacaq',
-			'videoControls.stillWatching' => 'Hələ də baxırsınız?',
-			'videoControls.pausingIn' => ({required Object seconds}) => '${seconds}san sonra fasilə edilir',
+			'videoControls.playbackWillPauseAtEnd' => 'Oynatma bu videonun sonunda fasilÉ™ olunacaq',
+			'videoControls.stillWatching' => 'HÉ™lÉ™ dÉ™ baxÄ±rsÄ±nÄ±z?',
+			'videoControls.pausingIn' => ({required Object seconds}) => '${seconds}san sonra fasilÉ™ edilir',
 			'videoControls.continueWatching' => 'Davam et',
-			'videoControls.autoPlayNext' => 'Növbətini avtomatik oynat',
-			'videoControls.playNext' => 'Növbətini oynat',
+			'videoControls.autoPlayNext' => 'NÃ¶vbÉ™tini avtomatik oynat',
+			'videoControls.playNext' => 'NÃ¶vbÉ™tini oynat',
 			'videoControls.playButton' => 'Oynat',
-			'videoControls.pauseButton' => 'Fasilə',
-			'videoControls.playbackPaused' => 'Fasilədə',
-			'videoControls.playbackResumed' => 'Oynadılır',
-			'videoControls.loadingVideo' => 'Video yüklənir',
-			'videoControls.showPlaybackControls' => 'Oynatma idarəetmələrini göstər',
-			'videoControls.hidePlaybackControls' => 'Oynatma idarəetmələrini gizlət',
-			'videoControls.seekBackwardButton' => ({required Object seconds}) => '${seconds} saniyə geri sar',
-			'videoControls.seekForwardButton' => ({required Object seconds}) => '${seconds} saniyə irəli sar',
-			'videoControls.previousButton' => 'Əvvəlki seriya',
-			'videoControls.nextButton' => 'Növbəti seriya',
-			'videoControls.previousChapterButton' => 'Əvvəlki hissə',
-			'videoControls.nextChapterButton' => 'Növbəti hissə',
-			'videoControls.muteButton' => 'Səsi söndür',
-			'videoControls.unmuteButton' => 'Səsi aç',
-			'videoControls.settingsButton' => 'Oynatma tənzimləmələri',
-			'videoControls.tracksButton' => 'Səs və Altyazılar',
-			'videoControls.chaptersButton' => 'Hissələr',
-			'videoControls.versionQualityButton' => 'Versiya və Keyfiyyət',
+			'videoControls.pauseButton' => 'FasilÉ™',
+			'videoControls.playbackPaused' => 'FasilÉ™dÉ™',
+			'videoControls.playbackResumed' => 'OynadÄ±lÄ±r',
+			'videoControls.loadingVideo' => 'Video yÃ¼klÉ™nir',
+			'videoControls.showPlaybackControls' => 'Oynatma idarÉ™etmÉ™lÉ™rini gÃ¶stÉ™r',
+			'videoControls.hidePlaybackControls' => 'Oynatma idarÉ™etmÉ™lÉ™rini gizlÉ™t',
+			'videoControls.seekBackwardButton' => ({required Object seconds}) => '${seconds} saniyÉ™ geri sar',
+			'videoControls.seekForwardButton' => ({required Object seconds}) => '${seconds} saniyÉ™ irÉ™li sar',
+			'videoControls.previousButton' => 'ÆvvÉ™lki seriya',
+			'videoControls.nextButton' => 'NÃ¶vbÉ™ti seriya',
+			'videoControls.previousChapterButton' => 'ÆvvÉ™lki hissÉ™',
+			'videoControls.nextChapterButton' => 'NÃ¶vbÉ™ti hissÉ™',
+			'videoControls.muteButton' => 'SÉ™si sÃ¶ndÃ¼r',
+			'videoControls.unmuteButton' => 'SÉ™si aÃ§',
+			'videoControls.settingsButton' => 'Oynatma tÉ™nzimlÉ™mÉ™lÉ™ri',
+			'videoControls.tracksButton' => 'SÉ™s vÉ™ AltyazÄ±lar',
+			'videoControls.chaptersButton' => 'HissÉ™lÉ™r',
+			'videoControls.versionQualityButton' => 'Versiya vÉ™ KeyfiyyÉ™t',
 			'videoControls.versionColumnHeader' => 'Versiya',
-			'videoControls.qualityColumnHeader' => 'Keyfiyyət',
+			'videoControls.qualityColumnHeader' => 'KeyfiyyÉ™t',
 			'videoControls.qualityOriginal' => 'Orijinal',
 			'videoControls.qualityPresetLabel' => ({required Object resolution, required Object bitrate}) => '${resolution}p ${bitrate} Mbps',
-			'videoControls.transcodeUnavailableFallback' => 'Kod dəyişmə əlçatan deyil — orijinal keyfiyyətdə oynadılır',
-			'videoControls.subtitleUnavailableFallback' => 'Seçilmiş altyazı yüklənə bilmədi — altyazısız davam edilir',
-			'videoControls.pipButton' => 'Pəncərə daxilində pəncərə rejimi',
-			'videoControls.aspectRatioButton' => 'Tərəf nisbəti',
-			'videoControls.ambientLighting' => 'Ətraf işıqlandırması',
-			'videoControls.fullscreenButton' => 'Tam ekrana keç',
-			'videoControls.exitFullscreenButton' => 'Tam ekrandan çıx',
-			'videoControls.alwaysOnTopButton' => 'Həmişə üstə',
-			'videoControls.rotationLockButton' => 'Dönmə kilidi',
-			'videoControls.lockScreen' => 'Ekranı kilidlə',
+			'videoControls.transcodeUnavailableFallback' => 'Kod dÉ™yiÅŸmÉ™ É™lÃ§atan deyil â€” orijinal keyfiyyÉ™tdÉ™ oynadÄ±lÄ±r',
+			'videoControls.subtitleUnavailableFallback' => 'SeÃ§ilmiÅŸ altyazÄ± yÃ¼klÉ™nÉ™ bilmÉ™di â€” altyazÄ±sÄ±z davam edilir',
+			'videoControls.pipButton' => 'PÉ™ncÉ™rÉ™ daxilindÉ™ pÉ™ncÉ™rÉ™ rejimi',
+			'videoControls.aspectRatioButton' => 'TÉ™rÉ™f nisbÉ™ti',
+			'videoControls.ambientLighting' => 'Ætraf iÅŸÄ±qlandÄ±rmasÄ±',
+			'videoControls.fullscreenButton' => 'Tam ekrana keÃ§',
+			'videoControls.exitFullscreenButton' => 'Tam ekrandan Ã§Ä±x',
+			'videoControls.alwaysOnTopButton' => 'HÉ™miÅŸÉ™ Ã¼stÉ™',
+			'videoControls.rotationLockButton' => 'DÃ¶nmÉ™ kilidi',
+			'videoControls.lockScreen' => 'EkranÄ± kilidlÉ™',
 			'videoControls.screenLockButton' => 'Ekran kilidi',
-			'videoControls.timelineSlider' => 'Video zaman çubuğu',
-			'videoControls.volumeSlider' => 'Səs səviyyəsi',
-			'videoControls.endsAt' => ({required Object time}) => 'Bitiş vaxtı: ${time}',
-			'videoControls.pipActive' => 'Pəncərə daxilində pəncərə rejimində oynadılır',
-			'videoControls.pipFailed' => 'PiP rejimi başladılarkən xəta',
-			'videoControls.screenshotSaved' => 'Ekran şəkli yadda saxlanıldı',
-			'videoControls.screenshotFailed' => 'Ekran şəkli çəkilə bilmədi',
+			'videoControls.timelineSlider' => 'Video zaman Ã§ubuÄŸu',
+			'videoControls.volumeSlider' => 'SÉ™s sÉ™viyyÉ™si',
+			'videoControls.endsAt' => ({required Object time}) => 'BitiÅŸ vaxtÄ±: ${time}',
+			'videoControls.pipActive' => 'PÉ™ncÉ™rÉ™ daxilindÉ™ pÉ™ncÉ™rÉ™ rejimindÉ™ oynadÄ±lÄ±r',
+			'videoControls.pipFailed' => 'PiP rejimi baÅŸladÄ±larkÉ™n xÉ™ta',
+			'videoControls.screenshotSaved' => 'Ekran ÅŸÉ™kli yadda saxlanÄ±ldÄ±',
+			'videoControls.screenshotFailed' => 'Ekran ÅŸÉ™kli Ã§É™kilÉ™ bilmÉ™di',
 			'videoControls.zoomPercent' => ({required Object percent}) => 'Miqyas %${percent}',
-			'videoControls.volumePercent' => ({required Object percent}) => 'Səs ${percent}%',
-			'videoControls.pipErrors.androidVersion' => 'Android 8.0 və ya daha yenisini tələb edir',
-			'videoControls.pipErrors.iosVersion' => 'iOS 15.0 və ya daha yenisini tələb edir',
-			'videoControls.pipErrors.permissionDisabled' => 'PiP rejimi söndürülüb. Sistem tənzimləmələrindən aktivləşdirin.',
-			'videoControls.pipErrors.notSupported' => 'Cihaz PiP rejimini dəstəkləmir',
-			'videoControls.pipErrors.voSwitchFailed' => 'PiP üçün video çıxışı dəyişdirilə bilmədi',
-			'videoControls.pipErrors.failed' => 'PiP rejimi başladılarkən xəta',
-			'videoControls.pipErrors.prepareFailed' => 'PiP rejimi hazırlana bilmədi',
-			'videoControls.pipErrors.unknown' => ({required Object error}) => 'Xəta baş verdi: ${error}',
-			'videoControls.chapters' => 'Hissələr',
-			'videoControls.noChaptersAvailable' => 'Hissələr əlçatan deyil',
-			'videoControls.queue' => 'Növbə',
-			'videoControls.noQueueItems' => 'Növbədə element yoxdur',
-			'videoControls.noAudioDevicesAvailable' => 'Səs cihazları əlçatan deyil',
-			'videoControls.searchSubtitles' => 'Altyazı axtar',
+			'videoControls.volumePercent' => ({required Object percent}) => 'SÉ™s ${percent}%',
+			'videoControls.pipErrors.androidVersion' => 'Android 8.0 vÉ™ ya daha yenisini tÉ™lÉ™b edir',
+			'videoControls.pipErrors.iosVersion' => 'iOS 15.0 vÉ™ ya daha yenisini tÉ™lÉ™b edir',
+			'videoControls.pipErrors.permissionDisabled' => 'PiP rejimi sÃ¶ndÃ¼rÃ¼lÃ¼b. Sistem tÉ™nzimlÉ™mÉ™lÉ™rindÉ™n aktivlÉ™ÅŸdirin.',
+			'videoControls.pipErrors.notSupported' => 'Cihaz PiP rejimini dÉ™stÉ™klÉ™mir',
+			'videoControls.pipErrors.voSwitchFailed' => 'PiP Ã¼Ã§Ã¼n video Ã§Ä±xÄ±ÅŸÄ± dÉ™yiÅŸdirilÉ™ bilmÉ™di',
+			'videoControls.pipErrors.failed' => 'PiP rejimi baÅŸladÄ±larkÉ™n xÉ™ta',
+			'videoControls.pipErrors.prepareFailed' => 'PiP rejimi hazÄ±rlana bilmÉ™di',
+			'videoControls.pipErrors.unknown' => ({required Object error}) => 'XÉ™ta baÅŸ verdi: ${error}',
+			'videoControls.chapters' => 'HissÉ™lÉ™r',
+			'videoControls.noChaptersAvailable' => 'HissÉ™lÉ™r É™lÃ§atan deyil',
+			'videoControls.queue' => 'NÃ¶vbÉ™',
+			'videoControls.noQueueItems' => 'NÃ¶vbÉ™dÉ™ element yoxdur',
+			'videoControls.noAudioDevicesAvailable' => 'SÉ™s cihazlarÄ± É™lÃ§atan deyil',
+			'videoControls.searchSubtitles' => 'AltyazÄ± axtar',
 			'videoControls.language' => 'Dil',
-			'videoControls.noSubtitlesFound' => 'Altyazı tapılmadı',
-			'videoControls.subtitleDownloaded' => 'Altyazı yükləndi',
-			'videoControls.subtitleDownloadedNotApplied' => 'Altyazı yükləndi, lakin seçilə bilmədi',
-			'videoControls.subtitleDownloadFailed' => 'Altyazı yüklənə bilmədi',
-			'videoControls.subtitleDownloadTimedOut' => 'Altyazı vaxtında görünmədi. Yükləmə uğursuz olmuş ola bilər',
-			'videoControls.searchLanguages' => 'Dillərdə axtar...',
-			'videoControls.skipIntro' => 'Girişi keç',
-			'videoControls.skipCredits' => 'Titrləri keç',
-			'videoControls.nextEpisode' => 'Növbəti seriya',
+			'videoControls.noSubtitlesFound' => 'AltyazÄ± tapÄ±lmadÄ±',
+			'videoControls.subtitleDownloaded' => 'AltyazÄ± yÃ¼klÉ™ndi',
+			'videoControls.subtitleDownloadedNotApplied' => 'AltyazÄ± yÃ¼klÉ™ndi, lakin seÃ§ilÉ™ bilmÉ™di',
+			'videoControls.subtitleDownloadFailed' => 'AltyazÄ± yÃ¼klÉ™nÉ™ bilmÉ™di',
+			'videoControls.subtitleDownloadTimedOut' => 'AltyazÄ± vaxtÄ±nda gÃ¶rÃ¼nmÉ™di. YÃ¼klÉ™mÉ™ uÄŸursuz olmuÅŸ ola bilÉ™r',
+			'videoControls.searchLanguages' => 'DillÉ™rdÉ™ axtar...',
+			'videoControls.skipIntro' => 'GiriÅŸi keÃ§',
+			'videoControls.skipCredits' => 'TitrlÉ™ri keÃ§',
+			'videoControls.nextEpisode' => 'NÃ¶vbÉ™ti seriya',
 			'videoControls.subtitleTrack' => ({required Object n}) => 'Zolaq ${n}',
-			'videoControls.subtitleFile' => ({required Object name}) => 'Altyazı ${name}',
-			'videoControls.forcedTrack' => ({required Object label}) => '${label} (Məcburi)',
-			'videoControls.osdSubtitlesOff' => 'Altyazı: Söndürülüb',
-			'videoControls.osdSubtitles' => ({required Object track}) => 'Altyazı: ${track}',
-			'videoControls.osdAudio' => ({required Object track}) => 'Səs: ${track}',
-			'messages.markedAsWatched' => 'Baxıldı olaraq işarələndi',
-			'messages.markedAsUnwatched' => 'Baxılmadı olaraq işarələndi',
-			'messages.markedAsWatchedOffline' => 'Baxıldı olaraq işarələndi (onlayn olduqda eyniləşdiriləcək)',
-			'messages.markedAsUnwatchedOffline' => 'Baxılmadı olaraq işarələndi (onlayn olduqda eyniləşdiriləcək)',
+			'videoControls.subtitleFile' => ({required Object name}) => 'AltyazÄ± ${name}',
+			'videoControls.forcedTrack' => ({required Object label}) => '${label} (MÉ™cburi)',
+			'videoControls.osdSubtitlesOff' => 'AltyazÄ±: SÃ¶ndÃ¼rÃ¼lÃ¼b',
+			'videoControls.osdSubtitles' => ({required Object track}) => 'AltyazÄ±: ${track}',
+			'videoControls.osdAudio' => ({required Object track}) => 'SÉ™s: ${track}',
+			'messages.markedAsWatched' => 'BaxÄ±ldÄ± olaraq iÅŸarÉ™lÉ™ndi',
+			'messages.markedAsUnwatched' => 'BaxÄ±lmadÄ± olaraq iÅŸarÉ™lÉ™ndi',
+			'messages.markedAsWatchedOffline' => 'BaxÄ±ldÄ± olaraq iÅŸarÉ™lÉ™ndi (onlayn olduqda eynilÉ™ÅŸdirilÉ™cÉ™k)',
+			'messages.markedAsUnwatchedOffline' => 'BaxÄ±lmadÄ± olaraq iÅŸarÉ™lÉ™ndi (onlayn olduqda eynilÉ™ÅŸdirilÉ™cÉ™k)',
 			'messages.autoRemovedWatchedDownload' => ({required Object title}) => 'Avtomatik silindi: ${title}',
-			'messages.autoRemovedWatchedDownloads' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: 'Baxılmış ${n} yükləmə avtomatik silindi', other: 'Baxılmış ${n} yükləmə avtomatik silindi', ), 
-			'messages.removedFromContinueWatching' => 'İzləməyə davam et-dən silindi',
-			'messages.errorLoading' => ({required Object error}) => 'Xəta: ${error}',
-			'messages.searchPartialResults' => 'Bəzi media serverlərində axtarış aparıla bilmədi. Mövcud nəticələr göstərilir.',
-			'messages.streamInterrupted' => 'Yayım kəsildi. Yenidən cəhd etmək üçün oynat düyməsinə basın və ya irəli-geri çəkin.',
-			'messages.liveStreamInterrupted' => 'Canlı yayım kəsildi. Təzədən cəhd etmək üçün oynat düyməsinə basın.',
-			'messages.fileInfoNotAvailable' => 'Fayl məlumatı əlçatan deyil',
-			'messages.playbackAuthenticationRequired' => 'Bu elementi oynatmaq üçün media serverinə yenidən daxil olun.',
-			'messages.playbackServerUnavailable' => 'Media serveri əlçatan deyil. Sonra təzədən cəhd edin.',
-			'messages.playbackDataInvalid' => 'Server yanlış oynatma məlumatı qaytardı.',
-			'messages.playbackCancelled' => 'Oynatma ləğv edildi.',
-			'messages.playbackFailed' => 'Oynatma başladılarkən xəta.',
-			'messages.playbackFailedDetail' => ({required Object error}) => 'Oynatma başladıla bilmədi: ${error}',
-			'messages.audioOutputFailed' => 'Səs çıxışı cavab verməyi dayandırdı. TV və ya resiverin səs bağlantısını yoxlayın; başqa tətbiqlərdə də səs yoxdursa, cihazı yenidən başladın.',
-			'messages.mediaUnavailable' => 'Bu məzmun artıq əlçatan deyil.',
-			'messages.errorLoadingFileInfo' => ({required Object error}) => 'Fayl məlumatı yüklənərkən xəta: ${error}',
-			'messages.errorLoadingSeries' => 'Serial yüklənərkən xəta',
-			'messages.musicNotSupported' => 'Musiqi oynatması hələ dəstəklənmir',
-			'messages.noDescriptionAvailable' => 'Təsvir əlçatan deyil',
+			'messages.autoRemovedWatchedDownloads' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: 'BaxÄ±lmÄ±ÅŸ ${n} yÃ¼klÉ™mÉ™ avtomatik silindi', other: 'BaxÄ±lmÄ±ÅŸ ${n} yÃ¼klÉ™mÉ™ avtomatik silindi', ), 
+			'messages.removedFromContinueWatching' => 'Ä°zlÉ™mÉ™yÉ™ davam et-dÉ™n silindi',
+			'messages.errorLoading' => ({required Object error}) => 'XÉ™ta: ${error}',
+			'messages.searchPartialResults' => 'BÉ™zi media serverlÉ™rindÉ™ axtarÄ±ÅŸ aparÄ±la bilmÉ™di. MÃ¶vcud nÉ™ticÉ™lÉ™r gÃ¶stÉ™rilir.',
+			'messages.streamInterrupted' => 'YayÄ±m kÉ™sildi. YenidÉ™n cÉ™hd etmÉ™k Ã¼Ã§Ã¼n oynat dÃ¼ymÉ™sinÉ™ basÄ±n vÉ™ ya irÉ™li-geri Ã§É™kin.',
+			'messages.liveStreamInterrupted' => 'CanlÄ± yayÄ±m kÉ™sildi. TÉ™zÉ™dÉ™n cÉ™hd etmÉ™k Ã¼Ã§Ã¼n oynat dÃ¼ymÉ™sinÉ™ basÄ±n.',
+			'messages.fileInfoNotAvailable' => 'Fayl mÉ™lumatÄ± É™lÃ§atan deyil',
+			'messages.playbackAuthenticationRequired' => 'Bu elementi oynatmaq Ã¼Ã§Ã¼n media serverinÉ™ yenidÉ™n daxil olun.',
+			'messages.playbackServerUnavailable' => 'Media serveri É™lÃ§atan deyil. Sonra tÉ™zÉ™dÉ™n cÉ™hd edin.',
+			'messages.playbackDataInvalid' => 'Server yanlÄ±ÅŸ oynatma mÉ™lumatÄ± qaytardÄ±.',
+			'messages.playbackCancelled' => 'Oynatma lÉ™ÄŸv edildi.',
+			'messages.playbackFailed' => 'Oynatma baÅŸladÄ±larkÉ™n xÉ™ta.',
+			'messages.playbackFailedDetail' => ({required Object error}) => 'Oynatma baÅŸladÄ±la bilmÉ™di: ${error}',
+			'messages.audioOutputFailed' => 'SÉ™s Ã§Ä±xÄ±ÅŸÄ± cavab vermÉ™yi dayandÄ±rdÄ±. TV vÉ™ ya resiverin sÉ™s baÄŸlantÄ±sÄ±nÄ± yoxlayÄ±n; baÅŸqa tÉ™tbiqlÉ™rdÉ™ dÉ™ sÉ™s yoxdursa, cihazÄ± yenidÉ™n baÅŸladÄ±n.',
+			'messages.mediaUnavailable' => 'Bu mÉ™zmun artÄ±q É™lÃ§atan deyil.',
+			'messages.errorLoadingFileInfo' => ({required Object error}) => 'Fayl mÉ™lumatÄ± yÃ¼klÉ™nÉ™rkÉ™n xÉ™ta: ${error}',
+			'messages.errorLoadingSeries' => 'Serial yÃ¼klÉ™nÉ™rkÉ™n xÉ™ta',
+			'messages.musicNotSupported' => 'Musiqi oynatmasÄ± hÉ™lÉ™ dÉ™stÉ™klÉ™nmir',
+			'messages.noDescriptionAvailable' => 'TÉ™svir É™lÃ§atan deyil',
 			'messages.noProfilesAvailable' => 'Profil yoxdur',
-			'messages.contactAdminForProfiles' => 'Profil əlavə etmək üçün server inzibatçınızla əlaqə saxlayın',
-			'messages.unableToDetermineLibrarySection' => 'Bu element üçün kitabxana bölməsi müəyyən edilə bilmədi',
-			'messages.logsCleared' => 'Jurnallar təmizləndi',
-			'messages.logsCopied' => 'Jurnallar buferə kopyalandı',
+			'messages.contactAdminForProfiles' => 'Profil É™lavÉ™ etmÉ™k Ã¼Ã§Ã¼n server inzibatÃ§Ä±nÄ±zla É™laqÉ™ saxlayÄ±n',
+			'messages.unableToDetermineLibrarySection' => 'Bu element Ã¼Ã§Ã¼n kitabxana bÃ¶lmÉ™si mÃ¼É™yyÉ™n edilÉ™ bilmÉ™di',
+			'messages.logsCleared' => 'Jurnallar tÉ™mizlÉ™ndi',
+			'messages.logsCopied' => 'Jurnallar buferÉ™ kopyalandÄ±',
 			'messages.noLogsAvailable' => 'Jurnal yoxdur',
 			'messages.libraryScanning' => ({required Object title}) => '"${title}" skan edilir...',
-			'messages.libraryScanStarted' => ({required Object title}) => '"${title}" üçün skan başladı',
-			'messages.libraryScanFailed' => ({required Object error}) => 'Kitabxana skan edilə bilmədi: ${error}',
-			'messages.metadataRefreshing' => ({required Object title}) => '"${title}" üçün meta-məlumatlar yenilənir...',
-			'messages.metadataRefreshStarted' => ({required Object title}) => '"${title}" üçün meta-məlumat yenilənməsi başladı',
-			'messages.metadataRefreshFailed' => ({required Object error}) => 'Meta-məlumatlar yenilənə bilmədi: ${error}',
-			'messages.logoutConfirm' => 'Çıxış etmək istədiyinizdən əminsiniz?',
-			'messages.noSeasonsFound' => 'Mövsüm tapılmadı',
-			'messages.seasonsLoadFailed' => 'Mövsümlər yüklənə bilmədi',
-			'messages.noEpisodesFound' => 'Birinci mövsümdə seriya tapılmadı',
-			'messages.noEpisodesFoundGeneral' => 'Seriya tapılmadı',
-			'messages.episodesLoadFailed' => 'Seriyalar yüklənə bilmədi',
-			'messages.noResultsFound' => 'Nəticə tapılmadı',
-			'messages.sleepTimerSet' => ({required Object label}) => 'Yuxu taymeri ${label} üçün təyin edildi',
+			'messages.libraryScanStarted' => ({required Object title}) => '"${title}" Ã¼Ã§Ã¼n skan baÅŸladÄ±',
+			'messages.libraryScanFailed' => ({required Object error}) => 'Kitabxana skan edilÉ™ bilmÉ™di: ${error}',
+			'messages.metadataRefreshing' => ({required Object title}) => '"${title}" Ã¼Ã§Ã¼n meta-mÉ™lumatlar yenilÉ™nir...',
+			'messages.metadataRefreshStarted' => ({required Object title}) => '"${title}" Ã¼Ã§Ã¼n meta-mÉ™lumat yenilÉ™nmÉ™si baÅŸladÄ±',
+			'messages.metadataRefreshFailed' => ({required Object error}) => 'Meta-mÉ™lumatlar yenilÉ™nÉ™ bilmÉ™di: ${error}',
+			'messages.logoutConfirm' => 'Ã‡Ä±xÄ±ÅŸ etmÉ™k istÉ™diyinizdÉ™n É™minsiniz?',
+			'messages.noSeasonsFound' => 'MÃ¶vsÃ¼m tapÄ±lmadÄ±',
+			'messages.seasonsLoadFailed' => 'MÃ¶vsÃ¼mlÉ™r yÃ¼klÉ™nÉ™ bilmÉ™di',
+			'messages.noEpisodesFound' => 'Birinci mÃ¶vsÃ¼mdÉ™ seriya tapÄ±lmadÄ±',
+			'messages.noEpisodesFoundGeneral' => 'Seriya tapÄ±lmadÄ±',
+			'messages.episodesLoadFailed' => 'Seriyalar yÃ¼klÉ™nÉ™ bilmÉ™di',
+			'messages.noResultsFound' => 'NÉ™ticÉ™ tapÄ±lmadÄ±',
+			'messages.sleepTimerSet' => ({required Object label}) => 'Yuxu taymeri ${label} Ã¼Ã§Ã¼n tÉ™yin edildi',
 			'messages.noItemsAvailable' => 'Element yoxdur',
-			'messages.failedToCreatePlayQueueNoItems' => 'Oynatma növbəsi yaradıla bilmədi — element yoxdur',
-			'messages.failedPlayback' => ({required Object action, required Object error}) => '${action} uğursuz oldu: ${error}',
-			'messages.switchingToCompatiblePlayer' => 'Uyğun oynadıcıya keçilir...',
-			'messages.serverLimitTitle' => 'Oynatma uğursuz oldu',
-			'messages.serverLimitBody' => 'Server xətası (HTTP 500). Məhdudiyyət bu seansı rədd etdi.',
-			'messages.mediaUnreadableTitle' => 'Fayl əlçatan deyil',
-			'messages.mediaUnreadableBody' => 'Server bu elementi tapdı, lakin onun faylını oxuya bilmədi (HTTP 404). Fayl yəqin ki, köçürülüb, silinib və ya onun saxlanma yeri oflayndır. Server sahibindən faylı yoxlamasını və kitabxananı yenidən skan etməsini xahiş edin.',
-			'messages.serverBusyTitle' => 'Yayım əlçatan deyil',
-			'messages.serverBusyBody' => 'Server bu faylı yayımlamaqdan dəfələrlə imtina etdi (HTTP 503). Server yenidən başladılır və ya məşğul ola bilər, yaxud faylın yerləşdiyi yaddaş oflayn ola bilər. Bir az sonra təzədən cəhd edin — problem davam edərsə, server sahibindən serveri və faylın yerləşdiyi yaddaşı yoxlamasını istəyin.',
-			'messages.playbackNotAllowedTitle' => 'Oynatmaya icazə verilmir',
-			'messages.playbackNotAllowedBody' => 'Server bu elementi yayımlamaqdan imtina etdi (HTTP 403). Hesabınızın onu oynatmaq icazəsi olmaya bilər, yaxud server oynatmaya yalnız öz yerli şəbəkəsində icazə verə bilər.',
-			'messages.logsUploaded' => 'Jurnallar yükləndi',
-			'messages.logsUploadFailed' => 'Jurnallar yüklənə bilmədi',
+			'messages.failedToCreatePlayQueueNoItems' => 'Oynatma nÃ¶vbÉ™si yaradÄ±la bilmÉ™di â€” element yoxdur',
+			'messages.failedPlayback' => ({required Object action, required Object error}) => '${action} uÄŸursuz oldu: ${error}',
+			'messages.switchingToCompatiblePlayer' => 'UyÄŸun oynadÄ±cÄ±ya keÃ§ilir...',
+			'messages.serverLimitTitle' => 'Oynatma uÄŸursuz oldu',
+			'messages.serverLimitBody' => 'Server xÉ™tasÄ± (HTTP 500). MÉ™hdudiyyÉ™t bu seansÄ± rÉ™dd etdi.',
+			'messages.mediaUnreadableTitle' => 'Fayl É™lÃ§atan deyil',
+			'messages.mediaUnreadableBody' => 'Server bu elementi tapdÄ±, lakin onun faylÄ±nÄ± oxuya bilmÉ™di (HTTP 404). Fayl yÉ™qin ki, kÃ¶Ã§Ã¼rÃ¼lÃ¼b, silinib vÉ™ ya onun saxlanma yeri oflayndÄ±r. Server sahibindÉ™n faylÄ± yoxlamasÄ±nÄ± vÉ™ kitabxananÄ± yenidÉ™n skan etmÉ™sini xahiÅŸ edin.',
+			'messages.serverBusyTitle' => 'YayÄ±m É™lÃ§atan deyil',
+			'messages.serverBusyBody' => 'Server bu faylÄ± yayÄ±mlamaqdan dÉ™fÉ™lÉ™rlÉ™ imtina etdi (HTTP 503). Server yenidÉ™n baÅŸladÄ±lÄ±r vÉ™ ya mÉ™ÅŸÄŸul ola bilÉ™r, yaxud faylÄ±n yerlÉ™ÅŸdiyi yaddaÅŸ oflayn ola bilÉ™r. Bir az sonra tÉ™zÉ™dÉ™n cÉ™hd edin â€” problem davam edÉ™rsÉ™, server sahibindÉ™n serveri vÉ™ faylÄ±n yerlÉ™ÅŸdiyi yaddaÅŸÄ± yoxlamasÄ±nÄ± istÉ™yin.',
+			'messages.playbackNotAllowedTitle' => 'Oynatmaya icazÉ™ verilmir',
+			'messages.playbackNotAllowedBody' => 'Server bu elementi yayÄ±mlamaqdan imtina etdi (HTTP 403). HesabÄ±nÄ±zÄ±n onu oynatmaq icazÉ™si olmaya bilÉ™r, yaxud server oynatmaya yalnÄ±z Ã¶z yerli ÅŸÉ™bÉ™kÉ™sindÉ™ icazÉ™ verÉ™ bilÉ™r.',
+			'messages.logsUploaded' => 'Jurnallar yÃ¼klÉ™ndi',
+			'messages.logsUploadFailed' => 'Jurnallar yÃ¼klÉ™nÉ™ bilmÉ™di',
 			'messages.logId' => 'Jurnal ID-si',
-			'messages.burnedSubtitlesUseMenu' => 'Altyazılar bu yayıma həkk edilib. Onları altyazı menyusundan dəyişin.',
-			'messages.noVideoUrl' => 'Video URL-i mövcud deyil',
-			'messages.playbackNoMediaSources' => 'Server oynadıla bilən media mənbəyi qaytarmadı',
-			'messages.playbackDataNotPrepared' => 'Məlumatları hazır olmadan oynatma başladıldı',
-			'messages.streamSelectionUnavailable' => 'Bu mənbə üçün yayım seçimi mövcud deyil',
-			'messages.streamSelectionFailed' => 'Seçilmiş yayımları tətbiq etmək olmadı',
-			'messages.trackSelectionNotRemembered' => 'Bu trek seçimi yalnız cari oynatmaya tətbiq olunur.',
-			'messages.serverUnavailableForProfile' => 'Aktiv profil üçün heç bir server mövcud deyil',
-			'subtitlingStyling.text' => 'Mətn',
-			'subtitlingStyling.border' => 'Haşiyə',
+			'messages.burnedSubtitlesUseMenu' => 'AltyazÄ±lar bu yayÄ±ma hÉ™kk edilib. OnlarÄ± altyazÄ± menyusundan dÉ™yiÅŸin.',
+			'messages.noVideoUrl' => 'Video URL-i mÃ¶vcud deyil',
+			'messages.playbackNoMediaSources' => 'Server oynadÄ±la bilÉ™n media mÉ™nbÉ™yi qaytarmadÄ±',
+			'messages.playbackDataNotPrepared' => 'MÉ™lumatlarÄ± hazÄ±r olmadan oynatma baÅŸladÄ±ldÄ±',
+			'messages.streamSelectionUnavailable' => 'Bu mÉ™nbÉ™ Ã¼Ã§Ã¼n yayÄ±m seÃ§imi mÃ¶vcud deyil',
+			'messages.streamSelectionFailed' => 'SeÃ§ilmiÅŸ yayÄ±mlarÄ± tÉ™tbiq etmÉ™k olmadÄ±',
+			'messages.trackSelectionNotRemembered' => 'Bu trek seÃ§imi yalnÄ±z cari oynatmaya tÉ™tbiq olunur.',
+			'messages.serverUnavailableForProfile' => 'Aktiv profil Ã¼Ã§Ã¼n heÃ§ bir server mÃ¶vcud deyil',
+			'subtitlingStyling.text' => 'MÉ™tn',
+			'subtitlingStyling.border' => 'HaÅŸiyÉ™',
 			'subtitlingStyling.background' => 'Arxa fon',
-			'subtitlingStyling.fontSize' => 'Şrift ölçüsü',
-			'subtitlingStyling.textColor' => 'Mətn rəngi',
-			'subtitlingStyling.borderSize' => 'Haşiyə ölçüsü',
-			'subtitlingStyling.borderColor' => 'Haşiyə rəngi',
-			'subtitlingStyling.backgroundOpacity' => 'Arxa fon şəffaflığı',
-			'subtitlingStyling.backgroundColor' => 'Arxa fon rəngi',
-			'subtitlingStyling.position' => 'Mövqe',
-			'subtitlingStyling.assOverride' => 'ASS ləğvi',
+			'subtitlingStyling.fontSize' => 'Åžrift Ã¶lÃ§Ã¼sÃ¼',
+			'subtitlingStyling.textColor' => 'MÉ™tn rÉ™ngi',
+			'subtitlingStyling.borderSize' => 'HaÅŸiyÉ™ Ã¶lÃ§Ã¼sÃ¼',
+			'subtitlingStyling.borderColor' => 'HaÅŸiyÉ™ rÉ™ngi',
+			'subtitlingStyling.backgroundOpacity' => 'Arxa fon ÅŸÉ™ffaflÄ±ÄŸÄ±',
+			'subtitlingStyling.backgroundColor' => 'Arxa fon rÉ™ngi',
+			'subtitlingStyling.position' => 'MÃ¶vqe',
+			'subtitlingStyling.assOverride' => 'ASS lÉ™ÄŸvi',
 			'subtitlingStyling.overrideScale' => 'Miqyasla',
-			'subtitlingStyling.overrideForce' => 'Məcburi et',
-			'subtitlingStyling.overrideStrip' => 'Formatlaşdırmanı sil',
-			'subtitlingStyling.positionTop' => 'Yuxarı',
-			'subtitlingStyling.positionBottom' => 'Aşağı',
-			'subtitlingStyling.useMargins' => 'Kənar boşluqlardan istifadə et',
-			'subtitlingStyling.useMarginsDescription' => 'Mətn altyazılarına videodan kənar sahədə icazə ver. Üslublu altyazılar öz orijinal yerləşməsini saxlaya bilər.',
-			'subtitlingStyling.anchorToScreen' => 'Ekrana bərkit',
-			'subtitlingStyling.anchorToScreenDescription' => 'Mətn altyazılarını geniş ekranlı videonun altındakı qara zolaqlarda göstər',
-			'subtitlingStyling.bold' => 'Qalın',
+			'subtitlingStyling.overrideForce' => 'MÉ™cburi et',
+			'subtitlingStyling.overrideStrip' => 'FormatlaÅŸdÄ±rmanÄ± sil',
+			'subtitlingStyling.positionTop' => 'YuxarÄ±',
+			'subtitlingStyling.positionBottom' => 'AÅŸaÄŸÄ±',
+			'subtitlingStyling.useMargins' => 'KÉ™nar boÅŸluqlardan istifadÉ™ et',
+			'subtitlingStyling.useMarginsDescription' => 'MÉ™tn altyazÄ±larÄ±na videodan kÉ™nar sahÉ™dÉ™ icazÉ™ ver. Ãœslublu altyazÄ±lar Ã¶z orijinal yerlÉ™ÅŸmÉ™sini saxlaya bilÉ™r.',
+			'subtitlingStyling.anchorToScreen' => 'Ekrana bÉ™rkit',
+			'subtitlingStyling.anchorToScreenDescription' => 'MÉ™tn altyazÄ±larÄ±nÄ± geniÅŸ ekranlÄ± videonun altÄ±ndakÄ± qara zolaqlarda gÃ¶stÉ™r',
+			'subtitlingStyling.bold' => 'QalÄ±n',
 			'subtitlingStyling.italic' => 'Kursiv',
-			'subtitlingStyling.renderResolution' => 'Emal imkanı (Resolution)',
-			'subtitlingStyling.renderResolutionScreen' => 'Ekran imkanı',
-			'subtitlingStyling.renderResolutionVideo' => 'Video imkanı',
+			'subtitlingStyling.renderResolution' => 'Emal imkanÄ± (Resolution)',
+			'subtitlingStyling.renderResolutionScreen' => 'Ekran imkanÄ±',
+			'subtitlingStyling.renderResolutionVideo' => 'Video imkanÄ±',
 			'mpvConfig.title' => 'mpv.conf',
-			'mpvConfig.description' => 'Təkmilləşdirilmiş video oynatıcı tənzimləmələri',
-			'mpvConfig.presets' => 'Ön ayarlar',
-			'mpvConfig.noPresets' => 'Yadda saxlanılmış ön ayar yoxdur',
-			'mpvConfig.saveAsPreset' => 'Ön ayar kimi yadda saxla...',
-			'mpvConfig.presetName' => 'Ön ayar adı',
-			'mpvConfig.presetNameHint' => 'Bu ön ayar üçün ad daxil edin',
-			'mpvConfig.loadPreset' => 'Yüklə',
+			'mpvConfig.description' => 'TÉ™kmillÉ™ÅŸdirilmiÅŸ video oynatÄ±cÄ± tÉ™nzimlÉ™mÉ™lÉ™ri',
+			'mpvConfig.presets' => 'Ã–n ayarlar',
+			'mpvConfig.noPresets' => 'Yadda saxlanÄ±lmÄ±ÅŸ Ã¶n ayar yoxdur',
+			'mpvConfig.saveAsPreset' => 'Ã–n ayar kimi yadda saxla...',
+			'mpvConfig.presetName' => 'Ã–n ayar adÄ±',
+			'mpvConfig.presetNameHint' => 'Bu Ã¶n ayar Ã¼Ã§Ã¼n ad daxil edin',
+			'mpvConfig.loadPreset' => 'YÃ¼klÉ™',
 			'mpvConfig.deletePreset' => 'Sil',
-			'mpvConfig.presetSaved' => 'Ön ayar yadda saxlanıldı',
-			'mpvConfig.presetLoaded' => 'Ön ayar yükləndi',
-			'mpvConfig.presetDeleted' => 'Ön ayar silindi',
-			'mpvConfig.confirmDeletePreset' => 'Bu ön ayarı silmək istədiyinizə əminsiniz?',
-			'mpvConfig.configPlaceholder' => 'gpu-api=vulkan\nhwdec=auto\n# şərh',
+			'mpvConfig.presetSaved' => 'Ã–n ayar yadda saxlanÄ±ldÄ±',
+			'mpvConfig.presetLoaded' => 'Ã–n ayar yÃ¼klÉ™ndi',
+			'mpvConfig.presetDeleted' => 'Ã–n ayar silindi',
+			'mpvConfig.confirmDeletePreset' => 'Bu Ã¶n ayarÄ± silmÉ™k istÉ™diyinizÉ™ É™minsiniz?',
+			'mpvConfig.configPlaceholder' => 'gpu-api=vulkan\nhwdec=auto\n# ÅŸÉ™rh',
 			'mpvConfig.lineHint' => 'option=value',
-			'mpvConfig.addLine' => 'Sətir əlavə et',
-			'mpvConfig.removeLine' => 'Sətiri sil',
-			'mpvConfig.embeddedVoHint' => 'vo, gpu-context və gpu-api Linux-da nəzərə alınmır: daxili video həmişə video müstəvisində vo=libmpv vasitəsilə göstərilir və gpu-next (ArtCNN kimi hesablama şeyderlərinə lazımdır) daxili işləyə bilməz.',
-			'dialog.confirmAction' => 'Əməliyyatı təsdiqlə',
-			'profiles.addPlezyProfile' => 'Plezy profili əlavə et',
-			'profiles.switchingProfile' => 'Profil dəyişdirilir…',
+			'mpvConfig.addLine' => 'SÉ™tir É™lavÉ™ et',
+			'mpvConfig.removeLine' => 'SÉ™tiri sil',
+			'mpvConfig.embeddedVoHint' => 'vo, gpu-context vÉ™ gpu-api Linux-da nÉ™zÉ™rÉ™ alÄ±nmÄ±r: daxili video hÉ™miÅŸÉ™ video mÃ¼stÉ™visindÉ™ vo=libmpv vasitÉ™silÉ™ gÃ¶stÉ™rilir vÉ™ gpu-next (ArtCNN kimi hesablama ÅŸeyderlÉ™rinÉ™ lazÄ±mdÄ±r) daxili iÅŸlÉ™yÉ™ bilmÉ™z.',
+			'dialog.confirmAction' => 'ÆmÉ™liyyatÄ± tÉ™sdiqlÉ™',
+			'profiles.addPlezyProfile' => 'Frenzy profili É™lavÉ™ et',
+			'profiles.switchingProfile' => 'Profil dÉ™yiÅŸdirilirâ€¦',
 			'profiles.deleteThisProfileTitle' => 'Bu profil silinsin?',
-			'profiles.deleteThisProfileMessage' => ({required Object displayName}) => '${displayName} silinəcək. Qoşulmalar təsirlənmir.',
+			'profiles.deleteThisProfileMessage' => ({required Object displayName}) => '${displayName} silinÉ™cÉ™k. QoÅŸulmalar tÉ™sirlÉ™nmir.',
 			'profiles.active' => 'Aktiv',
-			'profiles.manage' => 'İdarə et',
+			'profiles.manage' => 'Ä°darÉ™ et',
 			'profiles.delete' => 'Sil',
-			'profiles.signOut' => 'Çıxış et',
-			'profiles.signOutPlexTitle' => 'Plex-dən çıxılsın?',
-			'profiles.signOutPlexMessage' => ({required Object displayName}) => '${displayName} və bütün Plex Home istifadəçiləri silinsin? İstənilən vaxt yenidən daxil ola bilərsiniz.',
-			'profiles.signOutPlexDeleteDownloads' => 'Yükləmələri də sil',
-			'profiles.signOutPlexDeleteDownloadsDescription' => 'Əks halda onlar bu cihazda qalır və bu hesaba yenidən daxil olduqda geri qayıdır.',
-			'profiles.signedOutPlex' => 'Plex-dən çıxıldı.',
-			'profiles.signOutFailed' => 'Çıxış uğursuz oldu.',
-			'profiles.sectionTitle' => 'Profillər',
-			'profiles.summarySingle' => 'İdarə olunan istifadəçiləri və yerli kimlikləri qarışdırmaq üçün profillər əlavə edin',
-			'profiles.summaryMultipleWithActive' => ({required Object count, required Object activeName}) => '${count} profil · aktiv: ${activeName}',
+			'profiles.signOut' => 'Ã‡Ä±xÄ±ÅŸ et',
+			'profiles.signOutPlexTitle' => 'Plex-dÉ™n Ã§Ä±xÄ±lsÄ±n?',
+			'profiles.signOutPlexMessage' => ({required Object displayName}) => '${displayName} vÉ™ bÃ¼tÃ¼n Plex Home istifadÉ™Ã§ilÉ™ri silinsin? Ä°stÉ™nilÉ™n vaxt yenidÉ™n daxil ola bilÉ™rsiniz.',
+			'profiles.signOutPlexDeleteDownloads' => 'YÃ¼klÉ™mÉ™lÉ™ri dÉ™ sil',
+			'profiles.signOutPlexDeleteDownloadsDescription' => 'Æks halda onlar bu cihazda qalÄ±r vÉ™ bu hesaba yenidÉ™n daxil olduqda geri qayÄ±dÄ±r.',
+			'profiles.signedOutPlex' => 'Plex-dÉ™n Ã§Ä±xÄ±ldÄ±.',
+			'profiles.signOutFailed' => 'Ã‡Ä±xÄ±ÅŸ uÄŸursuz oldu.',
+			'profiles.sectionTitle' => 'ProfillÉ™r',
+			'profiles.summarySingle' => 'Ä°darÉ™ olunan istifadÉ™Ã§ilÉ™ri vÉ™ yerli kimliklÉ™ri qarÄ±ÅŸdÄ±rmaq Ã¼Ã§Ã¼n profillÉ™r É™lavÉ™ edin',
+			'profiles.summaryMultipleWithActive' => ({required Object count, required Object activeName}) => '${count} profil Â· aktiv: ${activeName}',
 			'profiles.summaryMultiple' => ({required Object count}) => '${count} profil',
-			'profiles.removeConnectionTitle' => 'Qoşulma silinsin?',
-			'profiles.removeConnectionMessage' => ({required Object displayName, required Object connectionLabel}) => '${displayName} istifadəçisinin ${connectionLabel} giriş hüququ silinəcək. Digər profillərdə qalacaq.',
+			'profiles.removeConnectionTitle' => 'QoÅŸulma silinsin?',
+			'profiles.removeConnectionMessage' => ({required Object displayName, required Object connectionLabel}) => '${displayName} istifadÉ™Ã§isinin ${connectionLabel} giriÅŸ hÃ¼ququ silinÉ™cÉ™k. DigÉ™r profillÉ™rdÉ™ qalacaq.',
 			'profiles.deleteProfileTitle' => 'Profil silinsin?',
-			'profiles.deleteProfileMessage' => ({required Object displayName}) => '${displayName} və onun qoşulmaları silinəcək. Serverlər əlçatan qalır.',
-			'profiles.profileNameLabel' => 'Profil adı',
-			'profiles.pinProtectionLabel' => 'PIN mühafizəsi',
-			'profiles.pinManagedByPlex' => 'PIN Plex tərəfindən idarə olunur. plex.tv-də düzəliş edin.',
-			'profiles.noPinSetEditOnPlex' => 'PIN təyin edilməyib. Tələb etmək üçün plex.tv-də düzəliş edin.',
-			'profiles.setPin' => 'PIN təyin et',
-			'profiles.setPinTitle' => 'PIN təyin et',
-			'profiles.confirmPinTitle' => 'PIN-i təsdiqlə',
-			'profiles.pinSet' => 'PIN təyin edildi',
-			'profiles.changePin' => 'Dəyişdir',
+			'profiles.deleteProfileMessage' => ({required Object displayName}) => '${displayName} vÉ™ onun qoÅŸulmalarÄ± silinÉ™cÉ™k. ServerlÉ™r É™lÃ§atan qalÄ±r.',
+			'profiles.profileNameLabel' => 'Profil adÄ±',
+			'profiles.pinProtectionLabel' => 'PIN mÃ¼hafizÉ™si',
+			'profiles.pinManagedByPlex' => 'PIN Plex tÉ™rÉ™findÉ™n idarÉ™ olunur. plex.tv-dÉ™ dÃ¼zÉ™liÅŸ edin.',
+			'profiles.noPinSetEditOnPlex' => 'PIN tÉ™yin edilmÉ™yib. TÉ™lÉ™b etmÉ™k Ã¼Ã§Ã¼n plex.tv-dÉ™ dÃ¼zÉ™liÅŸ edin.',
+			'profiles.setPin' => 'PIN tÉ™yin et',
+			'profiles.setPinTitle' => 'PIN tÉ™yin et',
+			'profiles.confirmPinTitle' => 'PIN-i tÉ™sdiqlÉ™',
+			'profiles.pinSet' => 'PIN tÉ™yin edildi',
+			'profiles.changePin' => 'DÉ™yiÅŸdir',
 			'profiles.removePin' => 'Sil',
-			'profiles.connectionsLabel' => 'Qoşulmalar',
-			'profiles.add' => 'Əlavə et',
+			'profiles.connectionsLabel' => 'QoÅŸulmalar',
+			'profiles.add' => 'ÆlavÉ™ et',
 			'profiles.deleteProfileButton' => 'Profili sil',
-			'profiles.noConnectionsHint' => 'Qoşulma yoxdur — bu profili istifadə etmək üçün birini əlavə edin.',
-			'profiles.noConnections' => 'Qoşulma yoxdur',
-			'profiles.plexHomeAccount' => 'Plex Ev hesabı',
-			'profiles.plexAccountChip' => ({required Object account}) => 'Plex hesabı: ${account}',
-			'profiles.plexAccountUserChip' => ({required Object account, required Object user}) => '${account} hesabı vasitəsilə ${user}',
+			'profiles.noConnectionsHint' => 'QoÅŸulma yoxdur â€” bu profili istifadÉ™ etmÉ™k Ã¼Ã§Ã¼n birini É™lavÉ™ edin.',
+			'profiles.noConnections' => 'QoÅŸulma yoxdur',
+			'profiles.plexHomeAccount' => 'Plex Ev hesabÄ±',
+			'profiles.plexAccountChip' => ({required Object account}) => 'Plex hesabÄ±: ${account}',
+			'profiles.plexAccountUserChip' => ({required Object account, required Object user}) => '${account} hesabÄ± vasitÉ™silÉ™ ${user}',
 			'profiles.connectionDefault' => 'Defolt',
 			'profiles.connectionAs' => ({required Object displayName}) => '${displayName} olaraq',
 			'profiles.makeDefault' => 'Defolt et',
 			'profiles.removeConnection' => 'Sil',
-			'profiles.profileRenamed' => 'Profil adı dəyişdirildi.',
-			'profiles.borrowAddTo' => ({required Object displayName}) => '${displayName} profilinə əlavə et',
-			'profiles.borrowExplain' => 'Başqa profilin qoşulmasını istifadə edin. PIN ilə qorunan profillər PIN tələb edir.',
-			'profiles.borrowEmpty' => 'Hələ istifadə ediləcək bir şey yoxdur.',
-			'profiles.borrowEmptySubtitle' => 'Əvvəlcə başqa bir profile Plex, Jellyfin və ya Emby qoşun.',
-			'profiles.borrowLoadFailed' => 'Əlçatan qoşulmalar yüklənə bilmədi. Təzədən cəhd edin.',
-			'profiles.borrowFromProfile' => ({required Object displayName}) => '${displayName} profilindən',
-			'profiles.borrowConnectionBorrowed' => 'Qoşulma istifadə edildi.',
-			'profiles.borrowFailed' => 'Qoşulma istifadə edilə bilmədi.',
-			'profiles.incorrectPin' => 'Səhv PIN.',
-			'profiles.incorrectPinTryAgain' => 'Səhv PIN. Lütfən təzədən cəhd edin.',
-			'profiles.sourceProfileMissingParentAccount' => 'Mənbə profilin əsas hesabı yoxdur.',
-			'profiles.failedToLoadHomeUsers' => 'Plex Home istifadəçiləriniz yüklənə bilmədi. Bağlantınızı yoxlayın və yenidən cəhd edin.',
-			'profiles.failedToVerifyPin' => 'PIN təsdiqlənə bilmədi.',
+			'profiles.profileRenamed' => 'Profil adÄ± dÉ™yiÅŸdirildi.',
+			'profiles.borrowAddTo' => ({required Object displayName}) => '${displayName} profilinÉ™ É™lavÉ™ et',
+			'profiles.borrowExplain' => 'BaÅŸqa profilin qoÅŸulmasÄ±nÄ± istifadÉ™ edin. PIN ilÉ™ qorunan profillÉ™r PIN tÉ™lÉ™b edir.',
+			'profiles.borrowEmpty' => 'HÉ™lÉ™ istifadÉ™ edilÉ™cÉ™k bir ÅŸey yoxdur.',
+			'profiles.borrowEmptySubtitle' => 'ÆvvÉ™lcÉ™ baÅŸqa bir profile Plex, Jellyfin vÉ™ ya Emby qoÅŸun.',
+			'profiles.borrowLoadFailed' => 'ÆlÃ§atan qoÅŸulmalar yÃ¼klÉ™nÉ™ bilmÉ™di. TÉ™zÉ™dÉ™n cÉ™hd edin.',
+			'profiles.borrowFromProfile' => ({required Object displayName}) => '${displayName} profilindÉ™n',
+			'profiles.borrowConnectionBorrowed' => 'QoÅŸulma istifadÉ™ edildi.',
+			'profiles.borrowFailed' => 'QoÅŸulma istifadÉ™ edilÉ™ bilmÉ™di.',
+			'profiles.incorrectPin' => 'SÉ™hv PIN.',
+			'profiles.incorrectPinTryAgain' => 'SÉ™hv PIN. LÃ¼tfÉ™n tÉ™zÉ™dÉ™n cÉ™hd edin.',
+			'profiles.sourceProfileMissingParentAccount' => 'MÉ™nbÉ™ profilin É™sas hesabÄ± yoxdur.',
+			'profiles.failedToLoadHomeUsers' => 'Plex Home istifadÉ™Ã§ilÉ™riniz yÃ¼klÉ™nÉ™ bilmÉ™di. BaÄŸlantÄ±nÄ±zÄ± yoxlayÄ±n vÉ™ yenidÉ™n cÉ™hd edin.',
+			'profiles.failedToVerifyPin' => 'PIN tÉ™sdiqlÉ™nÉ™ bilmÉ™di.',
 			'profiles.newProfile' => 'Yeni profil',
-			'profiles.profileNameHint' => 'məs. Qonaqlar, Uşaqlar, Qonaq otağı',
-			'profiles.pinProtectionOptional' => 'PIN mühafizəsi (istəyə bağlı)',
-			'profiles.pinExplain' => 'Profillər arası keçid üçün 4 rəqəmli PIN tələb olunur.',
+			'profiles.profileNameHint' => 'mÉ™s. Qonaqlar, UÅŸaqlar, Qonaq otaÄŸÄ±',
+			'profiles.pinProtectionOptional' => 'PIN mÃ¼hafizÉ™si (istÉ™yÉ™ baÄŸlÄ±)',
+			'profiles.pinExplain' => 'ProfillÉ™r arasÄ± keÃ§id Ã¼Ã§Ã¼n 4 rÉ™qÉ™mli PIN tÉ™lÉ™b olunur.',
 			'profiles.continueButton' => 'Davam et',
-			'profiles.pinsDontMatch' => 'PIN-lər uyğun gəlmir',
-			'profiles.tokenIdentityMismatch' => 'Plex profil tokeni gözlənilməyən serveri müəyyən etdi',
-			'connections.sectionTitle' => 'Qoşulmalar',
+			'profiles.pinsDontMatch' => 'PIN-lÉ™r uyÄŸun gÉ™lmir',
+			'profiles.tokenIdentityMismatch' => 'Plex profil tokeni gÃ¶zlÉ™nilmÉ™yÉ™n serveri mÃ¼É™yyÉ™n etdi',
+			'connections.sectionTitle' => 'QoÅŸulmalar',
 			_ => null,
 		} ?? switch (path) {
-			'connections.addConnection' => 'Qoşulma əlavə et',
-			'connections.addConnectionSubtitleNoProfile' => 'Plex ilə daxil olun və ya Jellyfin yaxud Emby serverinə qoşulun',
-			'connections.addConnectionSubtitleScoped' => ({required Object displayName}) => '${displayName} profilinə əlavə et: Plex, Jellyfin, Emby və ya başqa profil qoşulması',
-			'connections.sessionExpiredOne' => ({required Object name}) => '${name} üçün seansın vaxtı bitdi',
-			'connections.sessionExpiredMany' => ({required Object count}) => '${count} server üçün seansın vaxtı bitdi',
-			'connections.accessDeniedOne' => ({required Object name}) => '${name} bu hesaba girişi rədd etdi',
-			'connections.accessDeniedMany' => ({required Object count}) => '${count} server bu hesaba girişi rədd etdi',
-			'connections.signInAgain' => 'Yenidən daxil ol',
-			'connections.editMediaBrowserTitle' => ({required Object product}) => '${product} qoşulmasını düzəliş et',
-			'connections.editMediaBrowserIntro' => ({required Object serverName}) => '${serverName} üçün URL-lər əlavə edin və ya silin. Plezy əlçatan olan ən aşağı gecikməli URL-i istifadə edəcək.',
-			'accountPreferences.sectionTitle' => 'Hesab tərcihləri',
-			'accountPreferences.hubSubtitleSingle' => ({required Object account}) => '${account} hesabında saxlanılan səs, altyazı və kitabxana seçimləri',
-			'accountPreferences.hubSubtitleMultiple' => ({required Object count}) => '${count} hesabda saxlanılan səs, altyazı və kitabxana seçimləri',
-			'accountPreferences.pickAccount' => 'Hər hesab öz tərcihlərini saxlayır. Düzəliş etmək üçün birini seçin.',
-			'accountPreferences.storedOnAccount' => 'Bu seçimlər hesabın özündə saxlanılır, ona görə də ona daxil olan hər tətbiq onlardan istifadə edir — digər cihazlarınızdakı Plezy də daxil olmaqla.',
-			'accountPreferences.noAccounts' => 'Konfiqurasiya ediləcək hesab yoxdur',
-			'accountPreferences.noAccountsHint' => 'Plex-ə daxil olun və ya Jellyfin və ya Emby serverinə qoşulun; o hesabda saxlanılan tərcihlər burada görünəcək.',
-			'accountPreferences.unavailable' => 'Bu hesaba çatmaq olmur',
-			'accountPreferences.loadFailed' => 'Bu tərcihlər yüklənə bilmədi',
-			'accountPreferences.noPreference' => 'Tərcih yoxdur',
-			'accountPreferences.notSet' => 'Təyin edilməyib',
-			'accountPreferences.groups.audioAndSubtitles' => 'Səs və altyazılar',
+			'connections.addConnection' => 'QoÅŸulma É™lavÉ™ et',
+			'connections.addConnectionSubtitleNoProfile' => 'Plex ilÉ™ daxil olun vÉ™ ya Jellyfin yaxud Emby serverinÉ™ qoÅŸulun',
+			'connections.addConnectionSubtitleScoped' => ({required Object displayName}) => '${displayName} profilinÉ™ É™lavÉ™ et: Plex, Jellyfin, Emby vÉ™ ya baÅŸqa profil qoÅŸulmasÄ±',
+			'connections.sessionExpiredOne' => ({required Object name}) => '${name} Ã¼Ã§Ã¼n seansÄ±n vaxtÄ± bitdi',
+			'connections.sessionExpiredMany' => ({required Object count}) => '${count} server Ã¼Ã§Ã¼n seansÄ±n vaxtÄ± bitdi',
+			'connections.accessDeniedOne' => ({required Object name}) => '${name} bu hesaba giriÅŸi rÉ™dd etdi',
+			'connections.accessDeniedMany' => ({required Object count}) => '${count} server bu hesaba giriÅŸi rÉ™dd etdi',
+			'connections.signInAgain' => 'YenidÉ™n daxil ol',
+			'connections.editMediaBrowserTitle' => ({required Object product}) => '${product} qoÅŸulmasÄ±nÄ± dÃ¼zÉ™liÅŸ et',
+			'connections.editMediaBrowserIntro' => ({required Object serverName}) => '${serverName} Ã¼Ã§Ã¼n URL-lÉ™r É™lavÉ™ edin vÉ™ ya silin. Frenzy É™lÃ§atan olan É™n aÅŸaÄŸÄ± gecikmÉ™li URL-i istifadÉ™ edÉ™cÉ™k.',
+			'accountPreferences.sectionTitle' => 'Hesab tÉ™rcihlÉ™ri',
+			'accountPreferences.hubSubtitleSingle' => ({required Object account}) => '${account} hesabÄ±nda saxlanÄ±lan sÉ™s, altyazÄ± vÉ™ kitabxana seÃ§imlÉ™ri',
+			'accountPreferences.hubSubtitleMultiple' => ({required Object count}) => '${count} hesabda saxlanÄ±lan sÉ™s, altyazÄ± vÉ™ kitabxana seÃ§imlÉ™ri',
+			'accountPreferences.pickAccount' => 'HÉ™r hesab Ã¶z tÉ™rcihlÉ™rini saxlayÄ±r. DÃ¼zÉ™liÅŸ etmÉ™k Ã¼Ã§Ã¼n birini seÃ§in.',
+			'accountPreferences.storedOnAccount' => 'Bu seÃ§imlÉ™r hesabÄ±n Ã¶zÃ¼ndÉ™ saxlanÄ±lÄ±r, ona gÃ¶rÉ™ dÉ™ ona daxil olan hÉ™r tÉ™tbiq onlardan istifadÉ™ edir â€” digÉ™r cihazlarÄ±nÄ±zdakÄ± Frenzy dÉ™ daxil olmaqla.',
+			'accountPreferences.noAccounts' => 'Konfiqurasiya edilÉ™cÉ™k hesab yoxdur',
+			'accountPreferences.noAccountsHint' => 'Plex-É™ daxil olun vÉ™ ya Jellyfin vÉ™ ya Emby serverinÉ™ qoÅŸulun; o hesabda saxlanÄ±lan tÉ™rcihlÉ™r burada gÃ¶rÃ¼nÉ™cÉ™k.',
+			'accountPreferences.unavailable' => 'Bu hesaba Ã§atmaq olmur',
+			'accountPreferences.loadFailed' => 'Bu tÉ™rcihlÉ™r yÃ¼klÉ™nÉ™ bilmÉ™di',
+			'accountPreferences.noPreference' => 'TÉ™rcih yoxdur',
+			'accountPreferences.notSet' => 'TÉ™yin edilmÉ™yib',
+			'accountPreferences.groups.audioAndSubtitles' => 'SÉ™s vÉ™ altyazÄ±lar',
 			'accountPreferences.groups.libraryDisplay' => 'Kitabxana',
-			'accountPreferences.groups.personalMedia' => 'Şəxsi media',
-			'accountPreferences.preferredAudioLanguage' => 'Üstünlük verilən səs dili',
-			'accountPreferences.autoSelectAudio' => 'Səsi dilə görə seç',
-			'accountPreferences.autoSelectAudioDescription' => 'Söndürüldükdə faylın defolt olaraq işarələdiyi səs treki istifadə olunur.',
-			'accountPreferences.preferredSubtitleLanguage' => 'Üstünlük verilən altyazı dili',
-			'accountPreferences.subtitleMode' => 'Altyazıları aç',
-			'accountPreferences.subtitleModes.none' => 'Əl ilə seçilmiş',
-			'accountPreferences.subtitleModes.noneDescription' => 'Altyazıları heç vaxt özbaşına açma.',
-			'accountPreferences.subtitleModes.defaultMode' => 'Trek bayraqlarına əməl et',
-			'accountPreferences.subtitleModes.defaultModeDescription' => 'Hər altyazı trekində saxlanılan defolt və məcburi bayraqları istifadə et.',
-			'accountPreferences.subtitleModes.always' => 'Həmişə aktivdir',
-			'accountPreferences.subtitleModes.alwaysDescription' => 'Üstünlük verilən dildə altyazı treki mövcuddursa, onu aç.',
-			'accountPreferences.subtitleModes.onlyForced' => 'Yalnız məcburi altyazılar',
-			'accountPreferences.subtitleModes.onlyForcedDescription' => 'Yalnız məcburi işarələnmiş trekləri yüklə.',
-			'accountPreferences.subtitleModes.smart' => 'Xarici səs olduqda göstərilən',
-			'accountPreferences.subtitleModes.smartDescription' => 'Altyazıları yalnız səs başqa dildə olduqda aç.',
-			'accountPreferences.subtitleAccessibility' => 'SDH altyazıları',
-			'accountPreferences.subtitleAccessibilityOptions.preferNonSdh' => 'SDH olmayan altyazılara üstünlük ver',
-			'accountPreferences.subtitleAccessibilityOptions.preferSdh' => 'SDH altyazılarına üstünlük ver',
-			'accountPreferences.subtitleAccessibilityOptions.onlySdh' => 'Yalnız SDH altyazıları',
-			'accountPreferences.subtitleAccessibilityOptions.onlyNonSdh' => 'Yalnız SDH olmayan altyazılar',
-			'accountPreferences.forcedSubtitles' => 'Məcburi altyazılar',
-			'accountPreferences.forcedSubtitleOptions.preferNonForced' => 'Məcburi olmayan altyazılara üstünlük ver',
-			'accountPreferences.forcedSubtitleOptions.preferForced' => 'Məcburi altyazılara üstünlük ver',
-			'accountPreferences.forcedSubtitleOptions.onlyForced' => 'Yalnız məcburi altyazılar',
-			'accountPreferences.forcedSubtitleOptions.onlyNonForced' => 'Yalnız məcburi olmayan altyazılar',
-			'accountPreferences.displayMissingEpisodes' => 'Çatışmayan seriyaları göstər',
-			'accountPreferences.displayMissingEpisodesDescription' => 'Serverin bildiyi, lakin faylı olmayan seriyaları siyahıya al.',
-			'accountPreferences.hidePlayedInLatest' => 'Baxılmış elementləri Son əlavə olunanlarda gizlət',
-			'accountPreferences.hidePlayedInLatestDescription' => 'Artıq baxdığınız elementləri serverin Son əlavə olunanlar sətirlərində göstərmə.',
-			'accountPreferences.displayCollectionsView' => 'Kolleksiyalar görünüşünü göstər',
-			'accountPreferences.displayCollectionsViewDescription' => 'Kitabxanalarınızla yanaşı serverin Kolleksiyalar görünüşünü də təklif et.',
-			'accountPreferences.rewatchingInNextUp' => 'Təkrar baxılan serialları Sırada saxla',
-			'accountPreferences.rewatchingInNextUpDescription' => 'Bir serialı bitirdikdən sonra yenidən başlasanız, Sırada serialı atmaq əvəzinə təkrar baxışı izləyir.',
-			'accountPreferences.watchedIndicator' => 'Baxıldı göstəriciləri',
-			'accountPreferences.watchedIndicatorOptions.none' => 'Heç vaxt',
-			'accountPreferences.watchedIndicatorOptions.moviesAndShows' => 'Kinolar və TV şoular',
-			'accountPreferences.watchedIndicatorOptions.movies' => 'Yalnız kinolar',
-			'accountPreferences.watchedIndicatorOptions.shows' => 'Yalnız TV şoular',
-			'accountPreferences.mediaReviewsVisibility' => 'Reytinq və rəylər',
-			'accountPreferences.mediaReviewsOptions.usersAndCritics' => 'İstifadəçilər və tənqidçilər',
-			'accountPreferences.mediaReviewsOptions.usersOnly' => 'Yalnız istifadəçilər',
-			'accountPreferences.mediaReviewsOptions.criticsOnly' => 'Yalnız tənqidçilər',
-			'accountPreferences.mediaReviewsOptions.nobody' => 'Gizlədilib',
-			'discover.title' => 'Kəşf et',
-			'discover.noContentAvailable' => 'Məzmun əlçatan deyil',
-			'discover.addMediaToLibraries' => 'Kitabxanalarınıza bir az media əlavə edin',
-			'discover.continueWatching' => 'İzləməyə davam et',
-			'discover.continueWatchingIn' => ({required Object library}) => '${library} daxilində İzləməyə davam et',
-			'discover.nextUp' => 'Sırada',
-			'discover.nextUpIn' => ({required Object library}) => '${library} daxilində Sırada',
-			'discover.recentlyAdded' => 'Son əlavə olunanlar',
-			'discover.recentlyAddedIn' => ({required Object library}) => '${library} daxilində Son əlavə olunanlar',
-			'discover.latestAlbumsIn' => ({required Object library}) => '${library} daxilində Son albomlar',
-			'discover.recentlyPlayedIn' => ({required Object library}) => '${library} daxilində Son oynadılanlar',
-			'discover.mostPlayedIn' => ({required Object library}) => '${library} daxilində Ən çox oynadılanlar',
+			'accountPreferences.groups.personalMedia' => 'ÅžÉ™xsi media',
+			'accountPreferences.preferredAudioLanguage' => 'ÃœstÃ¼nlÃ¼k verilÉ™n sÉ™s dili',
+			'accountPreferences.autoSelectAudio' => 'SÉ™si dilÉ™ gÃ¶rÉ™ seÃ§',
+			'accountPreferences.autoSelectAudioDescription' => 'SÃ¶ndÃ¼rÃ¼ldÃ¼kdÉ™ faylÄ±n defolt olaraq iÅŸarÉ™lÉ™diyi sÉ™s treki istifadÉ™ olunur.',
+			'accountPreferences.preferredSubtitleLanguage' => 'ÃœstÃ¼nlÃ¼k verilÉ™n altyazÄ± dili',
+			'accountPreferences.subtitleMode' => 'AltyazÄ±larÄ± aÃ§',
+			'accountPreferences.subtitleModes.none' => 'Æl ilÉ™ seÃ§ilmiÅŸ',
+			'accountPreferences.subtitleModes.noneDescription' => 'AltyazÄ±larÄ± heÃ§ vaxt Ã¶zbaÅŸÄ±na aÃ§ma.',
+			'accountPreferences.subtitleModes.defaultMode' => 'Trek bayraqlarÄ±na É™mÉ™l et',
+			'accountPreferences.subtitleModes.defaultModeDescription' => 'HÉ™r altyazÄ± trekindÉ™ saxlanÄ±lan defolt vÉ™ mÉ™cburi bayraqlarÄ± istifadÉ™ et.',
+			'accountPreferences.subtitleModes.always' => 'HÉ™miÅŸÉ™ aktivdir',
+			'accountPreferences.subtitleModes.alwaysDescription' => 'ÃœstÃ¼nlÃ¼k verilÉ™n dildÉ™ altyazÄ± treki mÃ¶vcuddursa, onu aÃ§.',
+			'accountPreferences.subtitleModes.onlyForced' => 'YalnÄ±z mÉ™cburi altyazÄ±lar',
+			'accountPreferences.subtitleModes.onlyForcedDescription' => 'YalnÄ±z mÉ™cburi iÅŸarÉ™lÉ™nmiÅŸ treklÉ™ri yÃ¼klÉ™.',
+			'accountPreferences.subtitleModes.smart' => 'Xarici sÉ™s olduqda gÃ¶stÉ™rilÉ™n',
+			'accountPreferences.subtitleModes.smartDescription' => 'AltyazÄ±larÄ± yalnÄ±z sÉ™s baÅŸqa dildÉ™ olduqda aÃ§.',
+			'accountPreferences.subtitleAccessibility' => 'SDH altyazÄ±larÄ±',
+			'accountPreferences.subtitleAccessibilityOptions.preferNonSdh' => 'SDH olmayan altyazÄ±lara Ã¼stÃ¼nlÃ¼k ver',
+			'accountPreferences.subtitleAccessibilityOptions.preferSdh' => 'SDH altyazÄ±larÄ±na Ã¼stÃ¼nlÃ¼k ver',
+			'accountPreferences.subtitleAccessibilityOptions.onlySdh' => 'YalnÄ±z SDH altyazÄ±larÄ±',
+			'accountPreferences.subtitleAccessibilityOptions.onlyNonSdh' => 'YalnÄ±z SDH olmayan altyazÄ±lar',
+			'accountPreferences.forcedSubtitles' => 'MÉ™cburi altyazÄ±lar',
+			'accountPreferences.forcedSubtitleOptions.preferNonForced' => 'MÉ™cburi olmayan altyazÄ±lara Ã¼stÃ¼nlÃ¼k ver',
+			'accountPreferences.forcedSubtitleOptions.preferForced' => 'MÉ™cburi altyazÄ±lara Ã¼stÃ¼nlÃ¼k ver',
+			'accountPreferences.forcedSubtitleOptions.onlyForced' => 'YalnÄ±z mÉ™cburi altyazÄ±lar',
+			'accountPreferences.forcedSubtitleOptions.onlyNonForced' => 'YalnÄ±z mÉ™cburi olmayan altyazÄ±lar',
+			'accountPreferences.displayMissingEpisodes' => 'Ã‡atÄ±ÅŸmayan seriyalarÄ± gÃ¶stÉ™r',
+			'accountPreferences.displayMissingEpisodesDescription' => 'Serverin bildiyi, lakin faylÄ± olmayan seriyalarÄ± siyahÄ±ya al.',
+			'accountPreferences.hidePlayedInLatest' => 'BaxÄ±lmÄ±ÅŸ elementlÉ™ri Son É™lavÉ™ olunanlarda gizlÉ™t',
+			'accountPreferences.hidePlayedInLatestDescription' => 'ArtÄ±q baxdÄ±ÄŸÄ±nÄ±z elementlÉ™ri serverin Son É™lavÉ™ olunanlar sÉ™tirlÉ™rindÉ™ gÃ¶stÉ™rmÉ™.',
+			'accountPreferences.displayCollectionsView' => 'Kolleksiyalar gÃ¶rÃ¼nÃ¼ÅŸÃ¼nÃ¼ gÃ¶stÉ™r',
+			'accountPreferences.displayCollectionsViewDescription' => 'KitabxanalarÄ±nÄ±zla yanaÅŸÄ± serverin Kolleksiyalar gÃ¶rÃ¼nÃ¼ÅŸÃ¼nÃ¼ dÉ™ tÉ™klif et.',
+			'accountPreferences.rewatchingInNextUp' => 'TÉ™krar baxÄ±lan seriallarÄ± SÄ±rada saxla',
+			'accountPreferences.rewatchingInNextUpDescription' => 'Bir serialÄ± bitirdikdÉ™n sonra yenidÉ™n baÅŸlasanÄ±z, SÄ±rada serialÄ± atmaq É™vÉ™zinÉ™ tÉ™krar baxÄ±ÅŸÄ± izlÉ™yir.',
+			'accountPreferences.watchedIndicator' => 'BaxÄ±ldÄ± gÃ¶stÉ™ricilÉ™ri',
+			'accountPreferences.watchedIndicatorOptions.none' => 'HeÃ§ vaxt',
+			'accountPreferences.watchedIndicatorOptions.moviesAndShows' => 'Kinolar vÉ™ TV ÅŸoular',
+			'accountPreferences.watchedIndicatorOptions.movies' => 'YalnÄ±z kinolar',
+			'accountPreferences.watchedIndicatorOptions.shows' => 'YalnÄ±z TV ÅŸoular',
+			'accountPreferences.mediaReviewsVisibility' => 'Reytinq vÉ™ rÉ™ylÉ™r',
+			'accountPreferences.mediaReviewsOptions.usersAndCritics' => 'Ä°stifadÉ™Ã§ilÉ™r vÉ™ tÉ™nqidÃ§ilÉ™r',
+			'accountPreferences.mediaReviewsOptions.usersOnly' => 'YalnÄ±z istifadÉ™Ã§ilÉ™r',
+			'accountPreferences.mediaReviewsOptions.criticsOnly' => 'YalnÄ±z tÉ™nqidÃ§ilÉ™r',
+			'accountPreferences.mediaReviewsOptions.nobody' => 'GizlÉ™dilib',
+			'discover.title' => 'KÉ™ÅŸf et',
+			'discover.noContentAvailable' => 'MÉ™zmun É™lÃ§atan deyil',
+			'discover.addMediaToLibraries' => 'KitabxanalarÄ±nÄ±za bir az media É™lavÉ™ edin',
+			'discover.continueWatching' => 'Ä°zlÉ™mÉ™yÉ™ davam et',
+			'discover.continueWatchingIn' => ({required Object library}) => '${library} daxilindÉ™ Ä°zlÉ™mÉ™yÉ™ davam et',
+			'discover.nextUp' => 'SÄ±rada',
+			'discover.nextUpIn' => ({required Object library}) => '${library} daxilindÉ™ SÄ±rada',
+			'discover.recentlyAdded' => 'Son É™lavÉ™ olunanlar',
+			'discover.recentlyAddedIn' => ({required Object library}) => '${library} daxilindÉ™ Son É™lavÉ™ olunanlar',
+			'discover.latestAlbumsIn' => ({required Object library}) => '${library} daxilindÉ™ Son albomlar',
+			'discover.recentlyPlayedIn' => ({required Object library}) => '${library} daxilindÉ™ Son oynadÄ±lanlar',
+			'discover.mostPlayedIn' => ({required Object library}) => '${library} daxilindÉ™ Æn Ã§ox oynadÄ±lanlar',
 			'discover.playEpisode' => ({required Object season, required Object episode}) => 'M${season}S${episode}',
-			'discover.overview' => 'İcmal',
+			'discover.overview' => 'Ä°cmal',
 			'discover.cast' => 'Aktyorlar',
-			'discover.extras' => 'Treylerlər və Əlavələr',
+			'discover.extras' => 'TreylerlÉ™r vÉ™ ÆlavÉ™lÉ™r',
 			'discover.studio' => 'Studiya',
 			'discover.rating' => 'Reytinq',
 			'discover.director' => 'Rejissor',
 			'discover.directors' => 'Rejissorlar',
 			'discover.movie' => 'Kino',
-			'discover.tvShow' => 'TV Şou',
-			'discover.minutesLeft' => ({required Object minutes}) => '${minutes} dəq qaldı',
-			'discover.moreLikeThis' => 'Buna bənzərlər',
-			'discover.titleCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: '${n} başlıq', other: '${n} başlıq', ), 
-			'discover.person.born' => 'Doğum tarixi',
-			'discover.person.died' => 'Vəfat tarixi',
-			'discover.person.birthplace' => 'Doğum yeri',
-			'discover.person.dateWithAge' => ({required Object date, required Object age}) => '${date} (${age} yaş)',
-			'discover.person.dateWithAgeAtDeath' => ({required Object date, required Object age}) => '${date} (${age} yaşında)',
-			'errors.searchFailed' => ({required Object error}) => 'Axtarış uğursuz oldu: ${error}',
-			'errors.searchUnavailable' => 'Axtarış heç bir media serverinə çata bilmədi.',
-			'errors.connectionTimeout' => ({required Object context}) => '${context} yüklənərkən vaxt bitdi',
-			'errors.connectionFailed' => 'Media serverinə qoşulmaq olmur',
-			'errors.unableToLoad' => ({required Object context}) => '${context} yüklənə bilmədi. Lütfən təzədən cəhd edin.',
-			'errors.noClientAvailable' => 'Əlçatan klient yoxdur',
-			'errors.pleaseEnterToken' => 'Lütfən token daxil edin',
-			'errors.invalidToken' => 'Yanlış token',
-			'errors.failedToVerifyToken' => ({required Object error}) => 'Token təsdiqlənə bilmədi: ${error}',
-			'errors.failedToSwitchProfile' => ({required Object displayName}) => '${displayName} profilinə keçilə bilmədi',
-			'errors.failedToDeleteProfile' => ({required Object displayName}) => '${displayName} profili silinə bilmədi',
-			'errors.failedToRate' => 'Reytinq yenilənə bilmədi',
-			'errors.reasonTimedOut' => 'bağlantının vaxtı bitdi',
-			'errors.reasonUnreachable' => 'serverə çatmaq mümkün olmadı',
-			'errors.reasonRefused' => 'server sorğunu rədd etdi',
-			'errors.reasonNotFound' => 'element artıq serverdə yoxdur',
-			'errors.reasonServerError' => 'server xəta bildirdi',
-			'errors.reasonCancelled' => 'sorğu ləğv edildi',
-			'errors.reasonUnexpected' => 'gözlənilməz xəta baş verdi',
+			'discover.tvShow' => 'TV Åžou',
+			'discover.minutesLeft' => ({required Object minutes}) => '${minutes} dÉ™q qaldÄ±',
+			'discover.moreLikeThis' => 'Buna bÉ™nzÉ™rlÉ™r',
+			'discover.titleCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: '${n} baÅŸlÄ±q', other: '${n} baÅŸlÄ±q', ), 
+			'discover.person.born' => 'DoÄŸum tarixi',
+			'discover.person.died' => 'VÉ™fat tarixi',
+			'discover.person.birthplace' => 'DoÄŸum yeri',
+			'discover.person.dateWithAge' => ({required Object date, required Object age}) => '${date} (${age} yaÅŸ)',
+			'discover.person.dateWithAgeAtDeath' => ({required Object date, required Object age}) => '${date} (${age} yaÅŸÄ±nda)',
+			'errors.searchFailed' => ({required Object error}) => 'AxtarÄ±ÅŸ uÄŸursuz oldu: ${error}',
+			'errors.searchUnavailable' => 'AxtarÄ±ÅŸ heÃ§ bir media serverinÉ™ Ã§ata bilmÉ™di.',
+			'errors.connectionTimeout' => ({required Object context}) => '${context} yÃ¼klÉ™nÉ™rkÉ™n vaxt bitdi',
+			'errors.connectionFailed' => 'Media serverinÉ™ qoÅŸulmaq olmur',
+			'errors.unableToLoad' => ({required Object context}) => '${context} yÃ¼klÉ™nÉ™ bilmÉ™di. LÃ¼tfÉ™n tÉ™zÉ™dÉ™n cÉ™hd edin.',
+			'errors.noClientAvailable' => 'ÆlÃ§atan klient yoxdur',
+			'errors.pleaseEnterToken' => 'LÃ¼tfÉ™n token daxil edin',
+			'errors.invalidToken' => 'YanlÄ±ÅŸ token',
+			'errors.failedToVerifyToken' => ({required Object error}) => 'Token tÉ™sdiqlÉ™nÉ™ bilmÉ™di: ${error}',
+			'errors.failedToSwitchProfile' => ({required Object displayName}) => '${displayName} profilinÉ™ keÃ§ilÉ™ bilmÉ™di',
+			'errors.failedToDeleteProfile' => ({required Object displayName}) => '${displayName} profili silinÉ™ bilmÉ™di',
+			'errors.failedToRate' => 'Reytinq yenilÉ™nÉ™ bilmÉ™di',
+			'errors.reasonTimedOut' => 'baÄŸlantÄ±nÄ±n vaxtÄ± bitdi',
+			'errors.reasonUnreachable' => 'serverÉ™ Ã§atmaq mÃ¼mkÃ¼n olmadÄ±',
+			'errors.reasonRefused' => 'server sorÄŸunu rÉ™dd etdi',
+			'errors.reasonNotFound' => 'element artÄ±q serverdÉ™ yoxdur',
+			'errors.reasonServerError' => 'server xÉ™ta bildirdi',
+			'errors.reasonCancelled' => 'sorÄŸu lÉ™ÄŸv edildi',
+			'errors.reasonUnexpected' => 'gÃ¶zlÉ™nilmÉ™z xÉ™ta baÅŸ verdi',
 			'libraries.title' => 'Kitabxanalar',
 			'libraries.fallbackTitle' => 'Kitabxana',
-			'libraries.scanLibraryFiles' => 'Kitabxana fayllarını skan et',
-			'libraries.scanLibrary' => 'Kitabxananı skan et',
+			'libraries.scanLibraryFiles' => 'Kitabxana fayllarÄ±nÄ± skan et',
+			'libraries.scanLibrary' => 'KitabxananÄ± skan et',
 			'libraries.analyze' => 'Analiz et',
-			'libraries.analyzeLibrary' => 'Kitabxananı analiz et',
-			'libraries.refreshMetadata' => 'Meta-məlumatları yenilə',
-			'libraries.emptyTrash' => 'Zibil qutusunu təmizlə',
-			'libraries.emptyingTrash' => ({required Object title}) => '"${title}" üçün zibil qutusu təmizlənir...',
-			'libraries.trashEmptied' => ({required Object title}) => '"${title}" üçün zibil qutusu təmizləndi',
-			'libraries.failedToEmptyTrash' => ({required Object error}) => 'Zibil qutusu təmizlənə bilmədi: ${error}',
+			'libraries.analyzeLibrary' => 'KitabxananÄ± analiz et',
+			'libraries.refreshMetadata' => 'Meta-mÉ™lumatlarÄ± yenilÉ™',
+			'libraries.emptyTrash' => 'Zibil qutusunu tÉ™mizlÉ™',
+			'libraries.emptyingTrash' => ({required Object title}) => '"${title}" Ã¼Ã§Ã¼n zibil qutusu tÉ™mizlÉ™nir...',
+			'libraries.trashEmptied' => ({required Object title}) => '"${title}" Ã¼Ã§Ã¼n zibil qutusu tÉ™mizlÉ™ndi',
+			'libraries.failedToEmptyTrash' => ({required Object error}) => 'Zibil qutusu tÉ™mizlÉ™nÉ™ bilmÉ™di: ${error}',
 			'libraries.analyzing' => ({required Object title}) => '"${title}" analiz edilir...',
-			'libraries.analysisStarted' => ({required Object title}) => '"${title}" üçün analiz başladı',
-			'libraries.failedToAnalyze' => ({required Object error}) => 'Kitabxana analiz edilə bilmədi: ${error}',
-			'libraries.noLibrariesFound' => 'Kitabxana tapılmadı',
-			'libraries.allLibrariesHidden' => 'Bütün kitabxanalar gizlədilib',
+			'libraries.analysisStarted' => ({required Object title}) => '"${title}" Ã¼Ã§Ã¼n analiz baÅŸladÄ±',
+			'libraries.failedToAnalyze' => ({required Object error}) => 'Kitabxana analiz edilÉ™ bilmÉ™di: ${error}',
+			'libraries.noLibrariesFound' => 'Kitabxana tapÄ±lmadÄ±',
+			'libraries.allLibrariesHidden' => 'BÃ¼tÃ¼n kitabxanalar gizlÉ™dilib',
 			'libraries.hiddenLibrariesCount' => ({required Object count}) => 'Gizli kitabxanalar (${count})',
-			'libraries.thisLibraryIsEmpty' => 'Bu kitabxana boşdur',
-			'libraries.noItemsMatchFilters' => 'Filtrlərə uyğun element tapılmadı',
-			'libraries.resetFilters' => 'Filtrləri sıfırla',
-			'libraries.all' => 'Hamısı',
-			'libraries.clearAll' => 'Hamısını təmizlə',
-			'libraries.scanLibraryConfirm' => ({required Object title}) => '"${title}" kitabxanasını skan etmək istədiyinizdən əminsiniz?',
-			'libraries.analyzeLibraryConfirm' => ({required Object title}) => '"${title}" kitabxanasını analiz etmək istədiyinizdən əminsiniz?',
-			'libraries.refreshMetadataConfirm' => ({required Object title}) => '"${title}" üçün meta-məlumatları yeniləmək istədiyinizdən əminsiniz?',
-			'libraries.emptyTrashConfirm' => ({required Object title}) => '"${title}" üçün zibil qutusunu təmizləmək istədiyinizdən əminsiniz?',
-			'libraries.manageLibraries' => 'Kitabxanaları idarə et',
-			'libraries.sort' => 'Sırala',
-			'libraries.sortBy' => 'Sıralama meyarı',
-			'libraries.filters' => 'Filtrlər',
-			'libraries.confirmActionMessage' => 'Bu əməliyyatı yerinə yetirmək istədiyinizdən əminsiniz?',
-			'libraries.showLibrary' => 'Kitabxananı göstər',
-			'libraries.hideLibrary' => 'Kitabxananı gizlət',
-			'libraries.libraryOptions' => 'Kitabxana seçimləri',
-			'libraries.content' => 'kitabxana məzmunu',
-			'libraries.selectLibrary' => 'Kitabxana seç',
-			'libraries.filtersWithCount' => ({required Object count}) => 'Filtrlər (${count})',
-			'libraries.noRecommendations' => 'Tövsiyə yoxdur',
+			'libraries.thisLibraryIsEmpty' => 'Bu kitabxana boÅŸdur',
+			'libraries.noItemsMatchFilters' => 'FiltrlÉ™rÉ™ uyÄŸun element tapÄ±lmadÄ±',
+			'libraries.resetFilters' => 'FiltrlÉ™ri sÄ±fÄ±rla',
+			'libraries.all' => 'HamÄ±sÄ±',
+			'libraries.clearAll' => 'HamÄ±sÄ±nÄ± tÉ™mizlÉ™',
+			'libraries.scanLibraryConfirm' => ({required Object title}) => '"${title}" kitabxanasÄ±nÄ± skan etmÉ™k istÉ™diyinizdÉ™n É™minsiniz?',
+			'libraries.analyzeLibraryConfirm' => ({required Object title}) => '"${title}" kitabxanasÄ±nÄ± analiz etmÉ™k istÉ™diyinizdÉ™n É™minsiniz?',
+			'libraries.refreshMetadataConfirm' => ({required Object title}) => '"${title}" Ã¼Ã§Ã¼n meta-mÉ™lumatlarÄ± yenilÉ™mÉ™k istÉ™diyinizdÉ™n É™minsiniz?',
+			'libraries.emptyTrashConfirm' => ({required Object title}) => '"${title}" Ã¼Ã§Ã¼n zibil qutusunu tÉ™mizlÉ™mÉ™k istÉ™diyinizdÉ™n É™minsiniz?',
+			'libraries.manageLibraries' => 'KitabxanalarÄ± idarÉ™ et',
+			'libraries.sort' => 'SÄ±rala',
+			'libraries.sortBy' => 'SÄ±ralama meyarÄ±',
+			'libraries.filters' => 'FiltrlÉ™r',
+			'libraries.confirmActionMessage' => 'Bu É™mÉ™liyyatÄ± yerinÉ™ yetirmÉ™k istÉ™diyinizdÉ™n É™minsiniz?',
+			'libraries.showLibrary' => 'KitabxananÄ± gÃ¶stÉ™r',
+			'libraries.hideLibrary' => 'KitabxananÄ± gizlÉ™t',
+			'libraries.libraryOptions' => 'Kitabxana seÃ§imlÉ™ri',
+			'libraries.content' => 'kitabxana mÉ™zmunu',
+			'libraries.selectLibrary' => 'Kitabxana seÃ§',
+			'libraries.filtersWithCount' => ({required Object count}) => 'FiltrlÉ™r (${count})',
+			'libraries.noRecommendations' => 'TÃ¶vsiyÉ™ yoxdur',
 			'libraries.noCollections' => 'Bu kitabxanada kolleksiya yoxdur',
-			'libraries.noFoldersFound' => 'Qovluq tapılmadı',
+			'libraries.noFoldersFound' => 'Qovluq tapÄ±lmadÄ±',
 			'libraries.folders' => 'qovluqlar',
-			'libraries.tabs.recommended' => 'Tövsiyə olunanlar',
-			'libraries.tabs.browse' => 'Baxış',
+			'libraries.tabs.recommended' => 'TÃ¶vsiyÉ™ olunanlar',
+			'libraries.tabs.browse' => 'BaxÄ±ÅŸ',
 			'libraries.tabs.collections' => 'Kolleksiyalar',
-			'libraries.tabs.playlists' => 'Oynatma siyahıları',
-			'libraries.groupings.title' => 'Qruplaşdırma',
-			'libraries.groupings.all' => 'Hamısı',
+			'libraries.tabs.playlists' => 'Oynatma siyahÄ±larÄ±',
+			'libraries.groupings.title' => 'QruplaÅŸdÄ±rma',
+			'libraries.groupings.all' => 'HamÄ±sÄ±',
 			'libraries.groupings.movies' => 'Kinolar',
-			'libraries.groupings.shows' => 'TV Şoular',
-			'libraries.groupings.seasons' => 'Mövsümlər',
+			'libraries.groupings.shows' => 'TV Åžoular',
+			'libraries.groupings.seasons' => 'MÃ¶vsÃ¼mlÉ™r',
 			'libraries.groupings.episodes' => 'Seriyalar',
-			'libraries.groupings.artists' => 'Müğənnilər/Müəlliflər',
+			'libraries.groupings.artists' => 'MÃ¼ÄŸÉ™nnilÉ™r/MÃ¼É™lliflÉ™r',
 			'libraries.groupings.albums' => 'Albomlar',
-			'libraries.groupings.tracks' => 'Mahnılar',
+			'libraries.groupings.tracks' => 'MahnÄ±lar',
 			'libraries.groupings.folders' => 'Qovluqlar',
 			'libraries.filterCategories.genre' => 'Janr',
-			'libraries.filterCategories.year' => 'İl',
-			'libraries.filterCategories.contentRating' => 'Məzmun reytinqi',
+			'libraries.filterCategories.year' => 'Ä°l',
+			'libraries.filterCategories.contentRating' => 'MÉ™zmun reytinqi',
 			'libraries.filterCategories.tag' => 'Teq',
-			'libraries.filterCategories.unwatched' => 'Baxılmayıb',
-			'libraries.filterCategories.unplayed' => 'Oynadılmayıb',
-			'libraries.filterCategories.favorites' => 'Sevimlilər',
+			'libraries.filterCategories.unwatched' => 'BaxÄ±lmayÄ±b',
+			'libraries.filterCategories.unplayed' => 'OynadÄ±lmayÄ±b',
+			'libraries.filterCategories.favorites' => 'SevimlilÉ™r',
 			'libraries.filterCategories.filePath' => 'Fayl yolu',
 			'libraries.sortLabels.title' => 'Ad',
-			'libraries.sortLabels.dateAdded' => 'Əlavə olunma tarixi',
-			'libraries.sortLabels.releaseDate' => 'Buraxılış tarixi',
+			'libraries.sortLabels.dateAdded' => 'ÆlavÉ™ olunma tarixi',
+			'libraries.sortLabels.releaseDate' => 'BuraxÄ±lÄ±ÅŸ tarixi',
 			'libraries.sortLabels.rating' => 'Reytinq',
-			'libraries.sortLabels.communityRating' => 'İcma reytinqi',
-			'libraries.sortLabels.criticRating' => 'Tənqidçi reytinqi',
-			'libraries.sortLabels.userRating' => 'İstifadəçi reytinqi',
-			'libraries.sortLabels.datePlayed' => 'Oynadılma tarixi',
-			'libraries.sortLabels.playCount' => 'Oynadılma sayı',
-			'libraries.sortLabels.productionYear' => 'İstehsal ili',
-			'libraries.sortLabels.runtime' => 'Müddət',
-			'libraries.sortLabels.officialRating' => 'Rəsmi reytinq',
+			'libraries.sortLabels.communityRating' => 'Ä°cma reytinqi',
+			'libraries.sortLabels.criticRating' => 'TÉ™nqidÃ§i reytinqi',
+			'libraries.sortLabels.userRating' => 'Ä°stifadÉ™Ã§i reytinqi',
+			'libraries.sortLabels.datePlayed' => 'OynadÄ±lma tarixi',
+			'libraries.sortLabels.playCount' => 'OynadÄ±lma sayÄ±',
+			'libraries.sortLabels.productionYear' => 'Ä°stehsal ili',
+			'libraries.sortLabels.runtime' => 'MÃ¼ddÉ™t',
+			'libraries.sortLabels.officialRating' => 'RÉ™smi reytinq',
 			'libraries.sortLabels.premiereDate' => 'Premyera tarixi',
-			'libraries.sortLabels.startDate' => 'Başlanğıc tarixi',
-			'libraries.sortLabels.airTime' => 'Yayımlanma vaxtı',
+			'libraries.sortLabels.startDate' => 'BaÅŸlanÄŸÄ±c tarixi',
+			'libraries.sortLabels.airTime' => 'YayÄ±mlanma vaxtÄ±',
 			'libraries.sortLabels.studio' => 'Studiya',
-			'libraries.sortLabels.random' => 'Təsadüfi',
-			'libraries.sortLabels.dateShared' => 'Paylaşılma tarixi',
-			'libraries.sortLabels.latestEpisodeAirDate' => 'Son seriya yayın tarixi',
-			'libraries.sortLabels.lastEpisodeDateAdded' => 'Əlavə olunan son seriya tarixi',
-			'libraries.sortLabels.dateDownloaded' => 'Yüklənmə tarixi',
-			'libraries.sortLabels.size' => 'Həcm',
+			'libraries.sortLabels.random' => 'TÉ™sadÃ¼fi',
+			'libraries.sortLabels.dateShared' => 'PaylaÅŸÄ±lma tarixi',
+			'libraries.sortLabels.latestEpisodeAirDate' => 'Son seriya yayÄ±n tarixi',
+			'libraries.sortLabels.lastEpisodeDateAdded' => 'ÆlavÉ™ olunan son seriya tarixi',
+			'libraries.sortLabels.dateDownloaded' => 'YÃ¼klÉ™nmÉ™ tarixi',
+			'libraries.sortLabels.size' => 'HÉ™cm',
 			'libraries.sortLabels.library' => 'Kitabxana',
 			'libraries.advancedFilters.include' => 'Daxil et',
 			'libraries.advancedFilters.exclude' => 'Xaric et',
-			'libraries.advancedFilters.any' => 'İstənilən',
-			'libraries.advancedFilters.yes' => 'Bəli',
+			'libraries.advancedFilters.any' => 'Ä°stÉ™nilÉ™n',
+			'libraries.advancedFilters.yes' => 'BÉ™li',
 			'libraries.advancedFilters.no' => 'Xeyr',
 			'libraries.advancedFilters.not' => ({required Object value}) => '${value} deyil',
-			'libraries.advancedFilters.valueCount' => ({required Object count}) => '${count} seçilib',
+			'libraries.advancedFilters.valueCount' => ({required Object count}) => '${count} seÃ§ilib',
 			'libraries.advancedFilters.valueCountExcluded' => ({required Object count}) => '${count} xaric edilib',
-			'libraries.advancedFilters.searchValues' => 'Dəyərlərdə axtar',
-			'libraries.advancedFilters.noValues' => 'Dəyər yoxdur',
+			'libraries.advancedFilters.searchValues' => 'DÉ™yÉ™rlÉ™rdÉ™ axtar',
+			'libraries.advancedFilters.noValues' => 'DÉ™yÉ™r yoxdur',
 			'libraries.advancedFilters.matchContains' => 'Ehtiva edir',
 			'libraries.advancedFilters.matchNotContains' => 'Ehtiva etmir',
-			'libraries.advancedFilters.matchIs' => 'Bərabərdir',
-			'libraries.advancedFilters.matchIsNot' => 'Bərabər deyil',
-			'libraries.advancedFilters.matchBeginsWith' => 'İlə başlayır',
-			'libraries.advancedFilters.matchEndsWith' => 'İlə bitir',
-			'libraries.advancedFilters.textHint' => 'Uyğunluq üçün yazın',
-			'libraries.advancedFilters.from' => 'Başlanğıc',
+			'libraries.advancedFilters.matchIs' => 'BÉ™rabÉ™rdir',
+			'libraries.advancedFilters.matchIsNot' => 'BÉ™rabÉ™r deyil',
+			'libraries.advancedFilters.matchBeginsWith' => 'Ä°lÉ™ baÅŸlayÄ±r',
+			'libraries.advancedFilters.matchEndsWith' => 'Ä°lÉ™ bitir',
+			'libraries.advancedFilters.textHint' => 'UyÄŸunluq Ã¼Ã§Ã¼n yazÄ±n',
+			'libraries.advancedFilters.from' => 'BaÅŸlanÄŸÄ±c',
 			'libraries.advancedFilters.to' => 'Son',
-			'libraries.advancedFilters.range' => ({required Object from, required Object to}) => '${from} – ${to}',
-			'libraries.advancedFilters.atLeast' => ({required Object value}) => '${value} və yuxarı',
-			'libraries.advancedFilters.atMost' => ({required Object value}) => '${value} və aşağı',
-			'libraries.advancedFilters.dateLastDays' => ({required Object count}) => 'Son ${count} gün',
+			'libraries.advancedFilters.range' => ({required Object from, required Object to}) => '${from} â€“ ${to}',
+			'libraries.advancedFilters.atLeast' => ({required Object value}) => '${value} vÉ™ yuxarÄ±',
+			'libraries.advancedFilters.atMost' => ({required Object value}) => '${value} vÉ™ aÅŸaÄŸÄ±',
+			'libraries.advancedFilters.dateLastDays' => ({required Object count}) => 'Son ${count} gÃ¼n',
 			'libraries.advancedFilters.dateLastYear' => 'Son bir il',
-			'libraries.advancedFilters.dateOlderThanDays' => ({required Object count}) => '${count} gündən köhnə',
-			'libraries.advancedFilters.dateOlderThanYear' => 'Bir ildən köhnə',
-			'about.title' => 'Haqqında',
-			'about.openSourceLicenses' => 'Açıq mənbə lisenziyaları',
+			'libraries.advancedFilters.dateOlderThanDays' => ({required Object count}) => '${count} gÃ¼ndÉ™n kÃ¶hnÉ™',
+			'libraries.advancedFilters.dateOlderThanYear' => 'Bir ildÉ™n kÃ¶hnÉ™',
+			'about.title' => 'HaqqÄ±nda',
+			'about.openSourceLicenses' => 'AÃ§Ä±q mÉ™nbÉ™ lisenziyalarÄ±',
 			'about.versionLabel' => ({required Object version}) => 'Versiya ${version}',
-			'about.appDescription' => 'Flutter üçün gözəl bir Plex, Jellyfin və Emby klienti',
-			'about.viewLicensesDescription' => 'Üçüncü tərəf kitabxanalarının lisenziyalarına baxın',
-			'serverSelection.noServersFoundForAccount' => ({required Object username, required Object email}) => '${username} (${email}) üçün server tapılmadı',
-			'serverSelection.failedToLoadServers' => ({required Object error}) => 'Serverlər yüklənə bilmədi: ${error}',
-			'serverSelection.noValidServers' => 'Bu hesabda istifadəyə yararlı server tapılmadı',
-			'hubDetail.title' => 'Başlıq',
-			'hubDetail.releaseYear' => 'Buraxılış ili',
-			'hubDetail.dateAdded' => 'Əlavə olunma tarixi',
+			'about.appDescription' => 'Flutter Ã¼Ã§Ã¼n gÃ¶zÉ™l bir Plex, Jellyfin vÉ™ Emby klienti',
+			'about.viewLicensesDescription' => 'ÃœÃ§Ã¼ncÃ¼ tÉ™rÉ™f kitabxanalarÄ±nÄ±n lisenziyalarÄ±na baxÄ±n',
+			'serverSelection.noServersFoundForAccount' => ({required Object username, required Object email}) => '${username} (${email}) Ã¼Ã§Ã¼n server tapÄ±lmadÄ±',
+			'serverSelection.failedToLoadServers' => ({required Object error}) => 'ServerlÉ™r yÃ¼klÉ™nÉ™ bilmÉ™di: ${error}',
+			'serverSelection.noValidServers' => 'Bu hesabda istifadÉ™yÉ™ yararlÄ± server tapÄ±lmadÄ±',
+			'hubDetail.title' => 'BaÅŸlÄ±q',
+			'hubDetail.releaseYear' => 'BuraxÄ±lÄ±ÅŸ ili',
+			'hubDetail.dateAdded' => 'ÆlavÉ™ olunma tarixi',
 			'hubDetail.rating' => 'Reytinq',
-			'hubDetail.noItemsFound' => 'Element tapılmadı',
-			'logs.clearLogs' => 'Jurnalları təmizlə',
-			'logs.copyLogs' => 'Jurnalları kopyala',
-			'logs.uploadLogs' => 'Jurnalları yüklə',
-			'startup.failedTitle' => 'Plezy başlaya bilmədi',
-			'startup.failedBody' => 'Başlatma zamanı nəsə səhv getdi. Aşağıdakı təfərrüatlar nəyin uğursuz olduğunu göstərir.',
-			'startup.failedBodyRepairable' => 'Plezy-nin saxlanmış tənzimləmə faylı zədələnib və Plezy başlamazdan əvvəl yenidən qurulmalıdır. Təzədən cəhd etmək kömək etməyəcək — Yaddaşı təmir et seçin.',
-			'startup.phaseLabel' => 'Addım',
-			'startup.showDetails' => 'Təfərrüatları göstər',
-			'startup.hideDetails' => 'Təfərrüatları gizlət',
-			'startup.copyDetails' => 'Təfərrüatları kopyala',
-			'startup.detailsCopied' => 'Təfərrüatlar buferə kopyalandı',
-			'startup.uploadDetails' => 'Təfərrüatları yüklə',
-			'startup.repairStorage' => 'Yaddaşı təmir et',
-			'startup.repairTitle' => 'Saxlanmış məlumatlar təmir edilsin?',
-			'startup.repairBodyCommon' => 'Plezy-nin tənzimləmə faylı zədələnib və oxuna bilmir. Təmir bütün tənzimləmələri defolt vəziyyətinə sıfırlayır.',
-			'startup.repairBodyOneCredential' => 'Bir saxlanmış daxil olma məlumatı zədələnib və oxuna bilmir. Təmir yalnız onu silir; digər tənzimləmələrinizə toxunulmur.',
-			'startup.repairBodySignInsKept' => 'Serverləriniz və profilləriniz daxil olmuş vəziyyətdə qalmalıdır.',
-			'startup.repairBodySignInsLost' => 'Saxlanmış daxil olmalarınızı qoruyan açar bu fayldan bərpa edilə bilmir, ona görə də hər serverə və profilə yenidən daxil olmalı olacaqsınız. Media serverinizdə heç nəyə təsir olunmur.',
-			'startup.repairBodySessionsUncertain' => 'İzləyicilər (MAL, AniList, Simkl, Trakt) və Seerr ayrıca saxlanılır və qalıb-qalmayacaqları bəlli deyil. Plezy sizə nəyi saxladığını dəqiq bildirəcək.',
-			'startup.repairConfirm' => 'Təmir et',
-			'startup.repairSucceeded' => 'Yaddaş təmir edildi',
-			'startup.repairNeedsRestart' => 'Yaddaş təmir edildi — yenidən başlatma tələb olunur',
-			'startup.restartRequiredBody' => 'Məlumatlarınız təmir edildi, lakin Plezy ondan istifadə etmək üçün yenidən başlamalıdır. Plezy-ni bağlayın və yenidən açın.',
-			'startup.quitPlezy' => 'Plezy-dən çıx',
-			'startup.repairFailed' => 'Təmir uğursuz oldu',
-			'startup.repairKeptSignIns' => 'Serverləriniz və profilləriniz hələ də daxil olub.',
-			'startup.repairLostSignIns' => 'Saxlanmış daxil olmalarınızı qoruyan açar bərpa edilə bilmədi. Hər serverə və profilə yenidən daxil olmalı olacaqsınız.',
-			'startup.repairLostSessions' => 'Ən azı bir izləyici və ya Seerr əlaqəsi itirildi və yenidən qoşulmalıdır.',
-			'startup.backupTitle' => 'Zədələnmiş faylın nüsxəsi saxlanıldı',
-			'startup.backupWarning' => 'O, daxil olma məlumatlarınızı ehtiva edir. Onu yükləməyin və ya paylaşmayın.',
-			'startup.deleteBackup' => 'Nüsxəni sil',
-			'startup.backupDeleted' => 'Nüsxə silindi.',
-			'startup.previousFailureTitle' => 'Plezy son dəfə başlaya bilmədi',
-			'licenses.relatedPackages' => 'Əlaqəli paketlər',
+			'hubDetail.noItemsFound' => 'Element tapÄ±lmadÄ±',
+			'logs.clearLogs' => 'JurnallarÄ± tÉ™mizlÉ™',
+			'logs.copyLogs' => 'JurnallarÄ± kopyala',
+			'logs.uploadLogs' => 'JurnallarÄ± yÃ¼klÉ™',
+			'startup.failedTitle' => 'Frenzy baÅŸlaya bilmÉ™di',
+			'startup.failedBody' => 'BaÅŸlatma zamanÄ± nÉ™sÉ™ sÉ™hv getdi. AÅŸaÄŸÄ±dakÄ± tÉ™fÉ™rrÃ¼atlar nÉ™yin uÄŸursuz olduÄŸunu gÃ¶stÉ™rir.',
+			'startup.failedBodyRepairable' => 'Frenzy-nin saxlanmÄ±ÅŸ tÉ™nzimlÉ™mÉ™ faylÄ± zÉ™dÉ™lÉ™nib vÉ™ Frenzy baÅŸlamazdan É™vvÉ™l yenidÉ™n qurulmalÄ±dÄ±r. TÉ™zÉ™dÉ™n cÉ™hd etmÉ™k kÃ¶mÉ™k etmÉ™yÉ™cÉ™k â€” YaddaÅŸÄ± tÉ™mir et seÃ§in.',
+			'startup.phaseLabel' => 'AddÄ±m',
+			'startup.showDetails' => 'TÉ™fÉ™rrÃ¼atlarÄ± gÃ¶stÉ™r',
+			'startup.hideDetails' => 'TÉ™fÉ™rrÃ¼atlarÄ± gizlÉ™t',
+			'startup.copyDetails' => 'TÉ™fÉ™rrÃ¼atlarÄ± kopyala',
+			'startup.detailsCopied' => 'TÉ™fÉ™rrÃ¼atlar buferÉ™ kopyalandÄ±',
+			'startup.uploadDetails' => 'TÉ™fÉ™rrÃ¼atlarÄ± yÃ¼klÉ™',
+			'startup.repairStorage' => 'YaddaÅŸÄ± tÉ™mir et',
+			'startup.repairTitle' => 'SaxlanmÄ±ÅŸ mÉ™lumatlar tÉ™mir edilsin?',
+			'startup.repairBodyCommon' => 'Frenzy-nin tÉ™nzimlÉ™mÉ™ faylÄ± zÉ™dÉ™lÉ™nib vÉ™ oxuna bilmir. TÉ™mir bÃ¼tÃ¼n tÉ™nzimlÉ™mÉ™lÉ™ri defolt vÉ™ziyyÉ™tinÉ™ sÄ±fÄ±rlayÄ±r.',
+			'startup.repairBodyOneCredential' => 'Bir saxlanmÄ±ÅŸ daxil olma mÉ™lumatÄ± zÉ™dÉ™lÉ™nib vÉ™ oxuna bilmir. TÉ™mir yalnÄ±z onu silir; digÉ™r tÉ™nzimlÉ™mÉ™lÉ™rinizÉ™ toxunulmur.',
+			'startup.repairBodySignInsKept' => 'ServerlÉ™riniz vÉ™ profillÉ™riniz daxil olmuÅŸ vÉ™ziyyÉ™tdÉ™ qalmalÄ±dÄ±r.',
+			'startup.repairBodySignInsLost' => 'SaxlanmÄ±ÅŸ daxil olmalarÄ±nÄ±zÄ± qoruyan aÃ§ar bu fayldan bÉ™rpa edilÉ™ bilmir, ona gÃ¶rÉ™ dÉ™ hÉ™r serverÉ™ vÉ™ profilÉ™ yenidÉ™n daxil olmalÄ± olacaqsÄ±nÄ±z. Media serverinizdÉ™ heÃ§ nÉ™yÉ™ tÉ™sir olunmur.',
+			'startup.repairBodySessionsUncertain' => 'Ä°zlÉ™yicilÉ™r (MAL, AniList, Simkl, Trakt) vÉ™ Seerr ayrÄ±ca saxlanÄ±lÄ±r vÉ™ qalÄ±b-qalmayacaqlarÄ± bÉ™lli deyil. Frenzy sizÉ™ nÉ™yi saxladÄ±ÄŸÄ±nÄ± dÉ™qiq bildirÉ™cÉ™k.',
+			'startup.repairConfirm' => 'TÉ™mir et',
+			'startup.repairSucceeded' => 'YaddaÅŸ tÉ™mir edildi',
+			'startup.repairNeedsRestart' => 'YaddaÅŸ tÉ™mir edildi â€” yenidÉ™n baÅŸlatma tÉ™lÉ™b olunur',
+			'startup.restartRequiredBody' => 'MÉ™lumatlarÄ±nÄ±z tÉ™mir edildi, lakin Frenzy ondan istifadÉ™ etmÉ™k Ã¼Ã§Ã¼n yenidÉ™n baÅŸlamalÄ±dÄ±r. Frenzy-ni baÄŸlayÄ±n vÉ™ yenidÉ™n aÃ§Ä±n.',
+			'startup.quitPlezy' => 'Frenzy-dÉ™n Ã§Ä±x',
+			'startup.repairFailed' => 'TÉ™mir uÄŸursuz oldu',
+			'startup.repairKeptSignIns' => 'ServerlÉ™riniz vÉ™ profillÉ™riniz hÉ™lÉ™ dÉ™ daxil olub.',
+			'startup.repairLostSignIns' => 'SaxlanmÄ±ÅŸ daxil olmalarÄ±nÄ±zÄ± qoruyan aÃ§ar bÉ™rpa edilÉ™ bilmÉ™di. HÉ™r serverÉ™ vÉ™ profilÉ™ yenidÉ™n daxil olmalÄ± olacaqsÄ±nÄ±z.',
+			'startup.repairLostSessions' => 'Æn azÄ± bir izlÉ™yici vÉ™ ya Seerr É™laqÉ™si itirildi vÉ™ yenidÉ™n qoÅŸulmalÄ±dÄ±r.',
+			'startup.backupTitle' => 'ZÉ™dÉ™lÉ™nmiÅŸ faylÄ±n nÃ¼sxÉ™si saxlanÄ±ldÄ±',
+			'startup.backupWarning' => 'O, daxil olma mÉ™lumatlarÄ±nÄ±zÄ± ehtiva edir. Onu yÃ¼klÉ™mÉ™yin vÉ™ ya paylaÅŸmayÄ±n.',
+			'startup.deleteBackup' => 'NÃ¼sxÉ™ni sil',
+			'startup.backupDeleted' => 'NÃ¼sxÉ™ silindi.',
+			'startup.previousFailureTitle' => 'Frenzy son dÉ™fÉ™ baÅŸlaya bilmÉ™di',
+			'licenses.relatedPackages' => 'ÆlaqÉ™li paketlÉ™r',
 			'licenses.license' => 'Lisenziya',
 			'licenses.licenseNumber' => ({required Object number}) => 'Lisenziya ${number}',
 			'licenses.licensesCount' => ({required Object count}) => '${count} lisenziya',
 			'navigation.libraries' => 'Kitabxanalar',
-			'navigation.downloads' => 'Yükləmələr',
-			'navigation.liveTv' => 'Canlı TV',
-			'navigation.explore' => 'Kəşf et',
-			'explore.title' => 'Kəşf et',
-			'explore.selectSource' => 'Mənbə seçin',
-			'explore.rows.watchlist' => 'İzləmə siyahısı',
-			'explore.rows.recommendedMovies' => 'Tövsiyə olunan kinolar',
-			'explore.rows.recommendedShows' => 'Tövsiyə olunan seriallar',
+			'navigation.downloads' => 'YÃ¼klÉ™mÉ™lÉ™r',
+			'navigation.liveTv' => 'CanlÄ± TV',
+			'navigation.explore' => 'KÉ™ÅŸf et',
+			'explore.title' => 'KÉ™ÅŸf et',
+			'explore.selectSource' => 'MÉ™nbÉ™ seÃ§in',
+			'explore.rows.watchlist' => 'Ä°zlÉ™mÉ™ siyahÄ±sÄ±',
+			'explore.rows.recommendedMovies' => 'TÃ¶vsiyÉ™ olunan kinolar',
+			'explore.rows.recommendedShows' => 'TÃ¶vsiyÉ™ olunan seriallar',
 			'explore.rows.trendingMovies' => 'Trend kinolar',
 			'explore.rows.trendingShows' => 'Trend seriallar',
-			'explore.rows.popularMovies' => 'Məşhur kinolar',
-			'explore.rows.popularShows' => 'Məşhur seriallar',
-			'explore.rows.trendingAnime' => 'Trend animelər',
-			'explore.rows.suggestedAnime' => 'Tövsiyə olunan animelər',
-			'explore.rows.airingAnime' => 'Ən yaxşı yayımlanan animelər',
-			'explore.rows.popularAnime' => 'Ən məşhur animelər',
-			'explore.rows.trending' => 'Trendlər',
-			'explore.rows.upcomingMovies' => 'Gələcək kinolar',
-			'explore.rows.upcomingShows' => 'Gələcək seriallar',
-			'explore.status.airing' => 'Yayımlanır',
+			'explore.rows.popularMovies' => 'MÉ™ÅŸhur kinolar',
+			'explore.rows.popularShows' => 'MÉ™ÅŸhur seriallar',
+			'explore.rows.trendingAnime' => 'Trend animelÉ™r',
+			'explore.rows.suggestedAnime' => 'TÃ¶vsiyÉ™ olunan animelÉ™r',
+			'explore.rows.airingAnime' => 'Æn yaxÅŸÄ± yayÄ±mlanan animelÉ™r',
+			'explore.rows.popularAnime' => 'Æn mÉ™ÅŸhur animelÉ™r',
+			'explore.rows.trending' => 'TrendlÉ™r',
+			'explore.rows.upcomingMovies' => 'GÉ™lÉ™cÉ™k kinolar',
+			'explore.rows.upcomingShows' => 'GÉ™lÉ™cÉ™k seriallar',
+			'explore.status.airing' => 'YayÄ±mlanÄ±r',
 			'explore.status.ended' => 'Bitdi',
-			'explore.status.canceled' => 'Ləğv edildi',
-			'explore.status.upcoming' => 'Gələcək',
+			'explore.status.canceled' => 'LÉ™ÄŸv edildi',
+			'explore.status.upcoming' => 'GÉ™lÉ™cÉ™k',
 			'explore.episodeCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: '${n} seriya', other: '${n} seriya', ), 
 			'explore.cast' => 'Aktyorlar',
 			'explore.characters' => 'Personajlar',
-			'explore.addToWatchlist' => 'İzləmə siyahısına əlavə et',
-			'explore.removeFromWatchlist' => 'İzləmə siyahısından sil',
-			'explore.addedToWatchlist' => 'Baxış siyahısına əlavə edildi',
-			'explore.removedFromWatchlist' => 'Baxış siyahısından silindi',
-			'explore.watchlistUpdateFailed' => 'İzləmə siyahısı yenilənə bilmədi',
-			'explore.watchlistNoMatch' => 'Bu elementi heç bir baxış siyahısı ilə uyğunlaşdırmaq olmadı',
-			'explore.notInLibrary' => 'Kitabxananızda yoxdur',
+			'explore.addToWatchlist' => 'Ä°zlÉ™mÉ™ siyahÄ±sÄ±na É™lavÉ™ et',
+			'explore.removeFromWatchlist' => 'Ä°zlÉ™mÉ™ siyahÄ±sÄ±ndan sil',
+			'explore.addedToWatchlist' => 'BaxÄ±ÅŸ siyahÄ±sÄ±na É™lavÉ™ edildi',
+			'explore.removedFromWatchlist' => 'BaxÄ±ÅŸ siyahÄ±sÄ±ndan silindi',
+			'explore.watchlistUpdateFailed' => 'Ä°zlÉ™mÉ™ siyahÄ±sÄ± yenilÉ™nÉ™ bilmÉ™di',
+			'explore.watchlistNoMatch' => 'Bu elementi heÃ§ bir baxÄ±ÅŸ siyahÄ±sÄ± ilÉ™ uyÄŸunlaÅŸdÄ±rmaq olmadÄ±',
+			'explore.notInLibrary' => 'KitabxananÄ±zda yoxdur',
 			'explore.inTheseLibraries' => 'Bu kitabxanalarda var',
-			'explore.checkingLibrary' => 'Kitabxananız yoxlanılır...',
-			'explore.libraryCheckFailed' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: '${n} serveri yoxlamaq olmadı', other: '${n} serveri yoxlamaq olmadı', ), 
-			'explore.emptyTitle' => 'Hələlik burada heç nə yoxdur',
-			'explore.emptyMessage' => ({required Object source}) => '${source} mənbəsindən olan sətirlər burada görünəcək.',
-			'explore.searchHint' => ({required Object source}) => '${source} daxilində axtar',
-			'explore.searchEmpty' => ({required Object query}) => '"${query}" üçün nəticə tapılmadı',
-			'explore.searchPrompt' => ({required Object source}) => '${source} vasitəsilə kino və seriallar axtarın.',
-			'explore.searchFailed' => 'Axtarış uğursuz oldu. Bağlantınızı yoxlayın və yenidən cəhd edin.',
+			'explore.checkingLibrary' => 'KitabxananÄ±z yoxlanÄ±lÄ±r...',
+			'explore.libraryCheckFailed' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: '${n} serveri yoxlamaq olmadÄ±', other: '${n} serveri yoxlamaq olmadÄ±', ), 
+			'explore.emptyTitle' => 'HÉ™lÉ™lik burada heÃ§ nÉ™ yoxdur',
+			'explore.emptyMessage' => ({required Object source}) => '${source} mÉ™nbÉ™sindÉ™n olan sÉ™tirlÉ™r burada gÃ¶rÃ¼nÉ™cÉ™k.',
+			'explore.searchHint' => ({required Object source}) => '${source} daxilindÉ™ axtar',
+			'explore.searchEmpty' => ({required Object query}) => '"${query}" Ã¼Ã§Ã¼n nÉ™ticÉ™ tapÄ±lmadÄ±',
+			'explore.searchPrompt' => ({required Object source}) => '${source} vasitÉ™silÉ™ kino vÉ™ seriallar axtarÄ±n.',
+			'explore.searchFailed' => 'AxtarÄ±ÅŸ uÄŸursuz oldu. BaÄŸlantÄ±nÄ±zÄ± yoxlayÄ±n vÉ™ yenidÉ™n cÉ™hd edin.',
 			'explore.badge.rankPopular' => ({required Object n}) => '#${n} populyar',
-			'explore.badge.rankAiring' => ({required Object n}) => '#${n} yayımlanır',
-			'explore.badge.rankRated' => ({required Object n}) => '#${n} qiymətləndirilib',
-			'explore.badge.rankTrending' => ({required Object n}) => '#${n} trenddə',
-			'explore.badge.rankSeasonal' => ({required Object season, required Object n}) => '${season} üçün #${n}',
-			'explore.badge.watchingNow' => ({required Object n}) => '${n} izləyir',
-			'explore.badge.available' => 'Əlçatandır',
-			'explore.badge.partiallyAvailable' => 'Hissəvi əlçatandır',
-			'explore.badge.availableIn4k' => '4K əlçatandır',
-			'explore.badge.requested' => 'Sorğu göndərildi',
-			'explore.badge.pendingApproval' => 'Təsdiq gözlənilir',
+			'explore.badge.rankAiring' => ({required Object n}) => '#${n} yayÄ±mlanÄ±r',
+			'explore.badge.rankRated' => ({required Object n}) => '#${n} qiymÉ™tlÉ™ndirilib',
+			'explore.badge.rankTrending' => ({required Object n}) => '#${n} trenddÉ™',
+			'explore.badge.rankSeasonal' => ({required Object season, required Object n}) => '${season} Ã¼Ã§Ã¼n #${n}',
+			'explore.badge.watchingNow' => ({required Object n}) => '${n} izlÉ™yir',
+			'explore.badge.available' => 'ÆlÃ§atandÄ±r',
+			'explore.badge.partiallyAvailable' => 'HissÉ™vi É™lÃ§atandÄ±r',
+			'explore.badge.availableIn4k' => '4K É™lÃ§atandÄ±r',
+			'explore.badge.requested' => 'SorÄŸu gÃ¶ndÉ™rildi',
+			'explore.badge.pendingApproval' => 'TÉ™sdiq gÃ¶zlÉ™nilir',
 			'explore.badge.processing' => 'Emal edilir',
-			'explore.badge.declined' => 'Rədd edildi',
-			'explore.badge.requestFailed' => 'Sorğu uğursuz oldu',
-			'explore.badge.requested4k' => '4K sorğu göndərildi',
-			'explore.badge.seasonsAvailable' => ({required Object available, required Object total}) => '${available}/${total} mövsüm',
+			'explore.badge.declined' => 'RÉ™dd edildi',
+			'explore.badge.requestFailed' => 'SorÄŸu uÄŸursuz oldu',
+			'explore.badge.requested4k' => '4K sorÄŸu gÃ¶ndÉ™rildi',
+			'explore.badge.seasonsAvailable' => ({required Object available, required Object total}) => '${available}/${total} mÃ¶vsÃ¼m',
 			'explore.badge.nextEpisodeIn' => ({required Object episode, required Object duration}) => 'Ep ${episode} ${duration} sonra',
-			'explore.badge.nextAiringIn' => ({required Object duration}) => 'Növbəti ${duration} sonra',
+			'explore.badge.nextAiringIn' => ({required Object duration}) => 'NÃ¶vbÉ™ti ${duration} sonra',
 			'explore.badge.episodesShort' => ({required Object n}) => '${n} ep',
-			'explore.badge.minutesPerEpisode' => ({required Object n}) => '${n} dəq/ep',
+			'explore.badge.minutesPerEpisode' => ({required Object n}) => '${n} dÉ™q/ep',
 			'explore.badge.adult' => '18+',
-			'explore.stats.listed' => ({required Object n}) => '${n} siyahıya alınıb',
-			'explore.stats.viewersDay' => ({required Object n}) => 'Bu gün ${n} izlədi',
-			'explore.stats.viewersWeek' => ({required Object n}) => 'Bu həftə ${n} izlədi',
-			'explore.stats.viewersMonth' => ({required Object n}) => 'Bu ay ${n} izlədi',
-			'explore.stats.viewersYear' => ({required Object n}) => 'Bu il ${n} izlədi',
-			'explore.stats.viewersAllTime' => ({required Object n}) => '${n} izləyici',
-			'explore.stats.planning' => ({required Object n}) => '${n} izləməyi planlaşdırır',
+			'explore.stats.listed' => ({required Object n}) => '${n} siyahÄ±ya alÄ±nÄ±b',
+			'explore.stats.viewersDay' => ({required Object n}) => 'Bu gÃ¼n ${n} izlÉ™di',
+			'explore.stats.viewersWeek' => ({required Object n}) => 'Bu hÉ™ftÉ™ ${n} izlÉ™di',
+			'explore.stats.viewersMonth' => ({required Object n}) => 'Bu ay ${n} izlÉ™di',
+			'explore.stats.viewersYear' => ({required Object n}) => 'Bu il ${n} izlÉ™di',
+			'explore.stats.viewersAllTime' => ({required Object n}) => '${n} izlÉ™yici',
+			'explore.stats.planning' => ({required Object n}) => '${n} izlÉ™mÉ™yi planlaÅŸdÄ±rÄ±r',
 			'explore.stats.favorited' => ({required Object n}) => '${n} favorit',
-			'explore.stats.dropRate' => ({required Object percent}) => '${percent} izləməyi dayandırdı',
-			'explore.stats.comments' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: '${n} şərh', other: '${n} şərh', ), 
-			'explore.stats.votes' => ({required Object n}) => '${n} səs',
-			'explore.stats.watching' => ({required Object n}) => '${n} izləyir',
-			'explore.stats.completed' => ({required Object n}) => '${n} tamamladı',
-			'explore.stats.onHold' => ({required Object n}) => '${n} fasilədə',
-			'explore.stats.dropped' => ({required Object n}) => '${n} izləməyi dayandırdı',
-			'explore.season.winter' => 'Qış',
+			'explore.stats.dropRate' => ({required Object percent}) => '${percent} izlÉ™mÉ™yi dayandÄ±rdÄ±',
+			'explore.stats.comments' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: '${n} ÅŸÉ™rh', other: '${n} ÅŸÉ™rh', ), 
+			'explore.stats.votes' => ({required Object n}) => '${n} sÉ™s',
+			'explore.stats.watching' => ({required Object n}) => '${n} izlÉ™yir',
+			'explore.stats.completed' => ({required Object n}) => '${n} tamamladÄ±',
+			'explore.stats.onHold' => ({required Object n}) => '${n} fasilÉ™dÉ™',
+			'explore.stats.dropped' => ({required Object n}) => '${n} izlÉ™mÉ™yi dayandÄ±rdÄ±',
+			'explore.season.winter' => 'QÄ±ÅŸ',
 			'explore.season.spring' => 'Yaz',
 			'explore.season.summer' => 'Yay',
-			'explore.season.fall' => 'Payız',
+			'explore.season.fall' => 'PayÄ±z',
 			'explore.season.withYear' => ({required Object season, required Object year}) => '${season} ${year}',
 			'explore.format.tv' => 'TV',
-			'explore.format.tvShort' => 'Qısa TV',
+			'explore.format.tvShort' => 'QÄ±sa TV',
 			'explore.format.movie' => 'Kino',
-			'explore.format.special' => 'Xüsusi buraxılış',
+			'explore.format.special' => 'XÃ¼susi buraxÄ±lÄ±ÅŸ',
 			'explore.format.ova' => 'OVA',
 			'explore.format.ona' => 'ONA',
 			'explore.format.music' => 'Musiqi',
-			'explore.format.other' => 'Digər',
+			'explore.format.other' => 'DigÉ™r',
 			'explore.sourceMaterial.original' => 'Orijinal',
 			'explore.sourceMaterial.manga' => 'Manga',
 			'explore.sourceMaterial.lightNovel' => 'Light novel',
@@ -4804,911 +4804,911 @@ extension on TranslationsAz {
 			'explore.sourceMaterial.game' => 'Oyun',
 			'explore.sourceMaterial.webComic' => 'Veb komiks',
 			'explore.sourceMaterial.musicRelease' => 'Musiqi',
-			'explore.sourceMaterial.otherMedia' => 'Digər',
+			'explore.sourceMaterial.otherMedia' => 'DigÉ™r',
 			'explore.creditRole.actor' => 'Aktyor',
 			'explore.creditRole.director' => 'Rejissor',
 			'explore.creditRole.writer' => 'Ssenarist',
-			'explore.creditRole.producer' => 'Prodüser',
-			'explore.creditRole.creator' => 'Yaradıcı',
-			'explore.creditRole.composer' => 'Bəstəkar',
+			'explore.creditRole.producer' => 'ProdÃ¼ser',
+			'explore.creditRole.creator' => 'YaradÄ±cÄ±',
+			'explore.creditRole.composer' => 'BÉ™stÉ™kar',
 			'explore.relation.prequel' => 'Prikvel',
 			'explore.relation.sequel' => 'Sikvel',
-			'explore.relation.sideStory' => 'Yan hekayə',
+			'explore.relation.sideStory' => 'Yan hekayÉ™',
 			'explore.relation.spinOff' => 'Spin-off',
 			'explore.relation.alternativeVersion' => 'Alternativ versiya',
-			'explore.relation.summary' => 'Xülasə',
-			'explore.relation.parentStory' => 'Əsas hekayə',
+			'explore.relation.summary' => 'XÃ¼lasÉ™',
+			'explore.relation.parentStory' => 'Æsas hekayÉ™',
 			'explore.relation.adaptation' => 'Adaptasiya',
-			'explore.relation.other' => 'Əlaqəli',
-			'explore.broadcast' => ({required Object day, required Object time}) => '${day} saat ${time}-da yayımlanır',
-			'explore.broadcastWithZone' => ({required Object day, required Object time, required Object timezone}) => '${day} saat ${time} (${timezone}) yayımlanır',
-			'explore.detail.originalTitle' => 'Orijinal başlıq',
-			'explore.detail.alsoKnownAs' => 'Digər adları',
+			'explore.relation.other' => 'ÆlaqÉ™li',
+			'explore.broadcast' => ({required Object day, required Object time}) => '${day} saat ${time}-da yayÄ±mlanÄ±r',
+			'explore.broadcastWithZone' => ({required Object day, required Object time, required Object timezone}) => '${day} saat ${time} (${timezone}) yayÄ±mlanÄ±r',
+			'explore.detail.originalTitle' => 'Orijinal baÅŸlÄ±q',
+			'explore.detail.alsoKnownAs' => 'DigÉ™r adlarÄ±',
 			'explore.detail.studios' => 'Studiyalar',
-			'explore.detail.country' => 'Ölkə',
+			'explore.detail.country' => 'Ã–lkÉ™',
 			'explore.detail.language' => 'Dil',
-			'explore.detail.released' => 'Buraxılıb',
-			'explore.detail.physicalRelease' => 'Diskdə',
+			'explore.detail.released' => 'BuraxÄ±lÄ±b',
+			'explore.detail.physicalRelease' => 'DiskdÉ™',
 			'explore.detail.ended' => 'Bitib',
-			'explore.detail.addedOn' => ({required Object date}) => '${date} əlavə edildi',
-			'explore.detail.yourRating' => 'Sizin qiymətləndirməniz',
-			'explore.detail.budget' => 'Büdcə',
-			'explore.detail.revenue' => 'Kassa gəliri',
-			'explore.detail.contentAdvisory' => 'Yaş tövsiyəsi',
-			'explore.detail.tags' => 'Teqlər',
-			'explore.detail.revealSpoilerTags' => 'Spoyler teqlərini göstər',
-			'explore.detail.links' => 'Keçidlər',
-			'explore.detail.watchOn' => 'İzlə',
-			'explore.detail.watchTrailer' => 'Treyleri izlə',
-			'explore.detail.openOn' => ({required Object site}) => '${site} saytında aç',
-			'explore.detail.trailerUnavailable' => 'Bu cihazda treyler açıla bilmədi',
-			'explore.detail.linkUnavailable' => 'Bu cihazda bu keçid açıla bilmədi',
-			'explore.detail.crew' => 'Heyət',
+			'explore.detail.addedOn' => ({required Object date}) => '${date} É™lavÉ™ edildi',
+			'explore.detail.yourRating' => 'Sizin qiymÉ™tlÉ™ndirmÉ™niz',
+			'explore.detail.budget' => 'BÃ¼dcÉ™',
+			'explore.detail.revenue' => 'Kassa gÉ™liri',
+			'explore.detail.contentAdvisory' => 'YaÅŸ tÃ¶vsiyÉ™si',
+			'explore.detail.tags' => 'TeqlÉ™r',
+			'explore.detail.revealSpoilerTags' => 'Spoyler teqlÉ™rini gÃ¶stÉ™r',
+			'explore.detail.links' => 'KeÃ§idlÉ™r',
+			'explore.detail.watchOn' => 'Ä°zlÉ™',
+			'explore.detail.watchTrailer' => 'Treyleri izlÉ™',
+			'explore.detail.openOn' => ({required Object site}) => '${site} saytÄ±nda aÃ§',
+			'explore.detail.trailerUnavailable' => 'Bu cihazda treyler aÃ§Ä±la bilmÉ™di',
+			'explore.detail.linkUnavailable' => 'Bu cihazda bu keÃ§id aÃ§Ä±la bilmÉ™di',
+			'explore.detail.crew' => 'HeyÉ™t',
 			'explore.detail.ratings' => 'Reytinq',
-			'explore.detail.schedule' => 'Cədvəl',
-			'explore.detail.recommendedByUsers' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: '${n} istifadəçi tövsiyə edir', other: '${n} istifadəçi tövsiyə edir', ), 
-			'explore.detail.recommendedBy' => ({required Object who}) => '${who} tövsiyə edir',
+			'explore.detail.schedule' => 'CÉ™dvÉ™l',
+			'explore.detail.recommendedByUsers' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: '${n} istifadÉ™Ã§i tÃ¶vsiyÉ™ edir', other: '${n} istifadÉ™Ã§i tÃ¶vsiyÉ™ edir', ), 
+			'explore.detail.recommendedBy' => ({required Object who}) => '${who} tÃ¶vsiyÉ™ edir',
 			'explore.detail.favoritedBy' => ({required Object who}) => '${who} favorit edib',
-			'explore.detail.unairedEpisodes' => ({required Object n}) => '${n} hələ yayımlanmayıb',
-			'explore.detail.recommendedByPercent' => ({required Object percent}) => 'İzləyicilərin ${percent}-i tövsiyə edir',
-			'explore.detail.relatedTitles' => 'Əlaqəli başlıqlar',
+			'explore.detail.unairedEpisodes' => ({required Object n}) => '${n} hÉ™lÉ™ yayÄ±mlanmayÄ±b',
+			'explore.detail.recommendedByPercent' => ({required Object percent}) => 'Ä°zlÉ™yicilÉ™rin ${percent}-i tÃ¶vsiyÉ™ edir',
+			'explore.detail.relatedTitles' => 'ÆlaqÉ™li baÅŸlÄ±qlar',
 			'explore.detail.background' => 'Arxa fon',
-			'explore.totalResults' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: '${n} nəticə', other: '${n} nəticə', ), 
-			'liveTv.title' => 'Canlı TV',
-			'liveTv.guide' => 'Bələdçi',
-			'liveTv.noChannels' => 'Əlçatan kanal yoxdur',
-			'liveTv.noDvr' => 'Serverdə DVR tənzimlənməyib',
-			'liveTv.serverUnavailable' => 'Canlı TV serveri əlçatan deyil.',
-			'liveTv.serverNotConnected' => 'Canlı TV serverinə qoşulmayıb.',
-			'liveTv.noPrograms' => 'Proqram məlumatı yoxdur',
-			'liveTv.liveStreamFailed' => 'Canlı yayım uğursuz oldu',
-			'liveTv.unknownProgram' => 'Bilinməyən proqram',
-			'liveTv.unknownHub' => 'Məlum deyil',
-			'liveTv.unknownError' => 'Bilinməyən xəta',
+			'explore.totalResults' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: '${n} nÉ™ticÉ™', other: '${n} nÉ™ticÉ™', ), 
+			'liveTv.title' => 'CanlÄ± TV',
+			'liveTv.guide' => 'BÉ™lÉ™dÃ§i',
+			'liveTv.noChannels' => 'ÆlÃ§atan kanal yoxdur',
+			'liveTv.noDvr' => 'ServerdÉ™ DVR tÉ™nzimlÉ™nmÉ™yib',
+			'liveTv.serverUnavailable' => 'CanlÄ± TV serveri É™lÃ§atan deyil.',
+			'liveTv.serverNotConnected' => 'CanlÄ± TV serverinÉ™ qoÅŸulmayÄ±b.',
+			'liveTv.noPrograms' => 'Proqram mÉ™lumatÄ± yoxdur',
+			'liveTv.liveStreamFailed' => 'CanlÄ± yayÄ±m uÄŸursuz oldu',
+			'liveTv.unknownProgram' => 'BilinmÉ™yÉ™n proqram',
+			'liveTv.unknownHub' => 'MÉ™lum deyil',
+			'liveTv.unknownError' => 'BilinmÉ™yÉ™n xÉ™ta',
 			'liveTv.channelNumber' => ({required Object number}) => 'Kanal ${number}',
-			'liveTv.unknownChannel' => 'Bilinməyən kanal',
+			'liveTv.unknownChannel' => 'BilinmÉ™yÉ™n kanal',
 			'liveTv.live' => 'CANLI',
-			'liveTv.reloadGuide' => 'Bələdçini yenilə',
-			'liveTv.searchGuide' => 'Bələdçidə axtar',
-			'liveTv.searchHint' => 'Kanal və proqram axtar',
-			'liveTv.searchNoResults' => ({required Object query}) => '"${query}" üçün uyğunluq tapılmadı',
+			'liveTv.reloadGuide' => 'BÉ™lÉ™dÃ§ini yenilÉ™',
+			'liveTv.searchGuide' => 'BÉ™lÉ™dÃ§idÉ™ axtar',
+			'liveTv.searchHint' => 'Kanal vÉ™ proqram axtar',
+			'liveTv.searchNoResults' => ({required Object query}) => '"${query}" Ã¼Ã§Ã¼n uyÄŸunluq tapÄ±lmadÄ±',
 			'liveTv.channelsSection' => 'Kanallar',
 			'liveTv.programsSection' => 'Proqramlar',
-			'liveTv.now' => 'İndi',
-			'liveTv.today' => 'Bu gün',
+			'liveTv.now' => 'Ä°ndi',
+			'liveTv.today' => 'Bu gÃ¼n',
 			'liveTv.tomorrow' => 'Sabah',
-			'liveTv.midnight' => 'Gecə yarısı',
-			'liveTv.overnight' => 'Gecə boyu',
-			'liveTv.morning' => 'Səhər',
-			'liveTv.daytime' => 'Gündüz',
-			'liveTv.evening' => 'Axşam',
-			'liveTv.lateNight' => 'Gecə vaxtı',
-			'liveTv.whatsOn' => 'İndi nə var?',
+			'liveTv.midnight' => 'GecÉ™ yarÄ±sÄ±',
+			'liveTv.overnight' => 'GecÉ™ boyu',
+			'liveTv.morning' => 'SÉ™hÉ™r',
+			'liveTv.daytime' => 'GÃ¼ndÃ¼z',
+			'liveTv.evening' => 'AxÅŸam',
+			'liveTv.lateNight' => 'GecÉ™ vaxtÄ±',
+			'liveTv.whatsOn' => 'Ä°ndi nÉ™ var?',
 			'liveTv.watchChannel' => 'Kanala bax',
-			'liveTv.favorites' => 'Sevimlilər',
-			'liveTv.reorderFavorites' => 'Sevimliləri yenidən sırala',
+			'liveTv.favorites' => 'SevimlilÉ™r',
+			'liveTv.reorderFavorites' => 'SevimlilÉ™ri yenidÉ™n sÄ±rala',
 			'liveTv.noFavoriteChannels' => 'Sevimli kanal yoxdur',
-			'liveTv.noFavoriteChannelsHint' => 'Bütün kanalları göstərin, sonra kanalı sevimlilərə əlavə etmək üçün üzərinə uzun basın.',
-			'liveTv.showAllChannels' => 'Bütün kanalları göstər',
-			'liveTv.favoritesLoadFailed' => 'Sevimlilər yüklənə bilmədi. Bağlantınızı yoxlayın və yenidən cəhd edin.',
-			'liveTv.favoritesUpdateFailed' => 'Sevimlilər yenilənə bilmədi.',
-			'liveTv.joinSession' => 'Davam edən seansa qoşul',
-			'liveTv.watchFromStart' => ({required Object minutes}) => 'Əvvəldən bax (${minutes} dəq əvvəl)',
-			'liveTv.watchLive' => 'Canlı bax',
-			'liveTv.goToLive' => 'Canlı yayıma keç',
+			'liveTv.noFavoriteChannelsHint' => 'BÃ¼tÃ¼n kanallarÄ± gÃ¶stÉ™rin, sonra kanalÄ± sevimlilÉ™rÉ™ É™lavÉ™ etmÉ™k Ã¼Ã§Ã¼n Ã¼zÉ™rinÉ™ uzun basÄ±n.',
+			'liveTv.showAllChannels' => 'BÃ¼tÃ¼n kanallarÄ± gÃ¶stÉ™r',
+			'liveTv.favoritesLoadFailed' => 'SevimlilÉ™r yÃ¼klÉ™nÉ™ bilmÉ™di. BaÄŸlantÄ±nÄ±zÄ± yoxlayÄ±n vÉ™ yenidÉ™n cÉ™hd edin.',
+			'liveTv.favoritesUpdateFailed' => 'SevimlilÉ™r yenilÉ™nÉ™ bilmÉ™di.',
+			'liveTv.joinSession' => 'Davam edÉ™n seansa qoÅŸul',
+			'liveTv.watchFromStart' => ({required Object minutes}) => 'ÆvvÉ™ldÉ™n bax (${minutes} dÉ™q É™vvÉ™l)',
+			'liveTv.watchLive' => 'CanlÄ± bax',
+			'liveTv.goToLive' => 'CanlÄ± yayÄ±ma keÃ§',
 			'liveTv.record' => 'Yaz',
-			'liveTv.recordEpisode' => 'Seriyanı yaz',
-			'liveTv.recordSeries' => 'Serialı yaz',
-			'liveTv.recordOptions' => 'Yazma seçimləri',
+			'liveTv.recordEpisode' => 'SeriyanÄ± yaz',
+			'liveTv.recordSeries' => 'SerialÄ± yaz',
+			'liveTv.recordOptions' => 'Yazma seÃ§imlÉ™ri',
 			'liveTv.saveTo' => 'Buraya saxla',
-			'liveTv.recordings' => 'Yazılmışlar',
-			'liveTv.scheduledRecordings' => 'Planlaşdırılmışlar',
-			'liveTv.recordingRules' => 'Yazma qaydaları',
-			'liveTv.noScheduledRecordings' => 'Yazılacaq heç nə planlaşdırılmayıb',
-			'liveTv.manageRecording' => 'Yazmanı idarə et',
-			'liveTv.cancelRecording' => 'Yazmanı ləğv et',
-			'liveTv.cancelRecordingTitle' => 'Bu yazma ləğv edilsin?',
-			'liveTv.cancelRecordingMessage' => ({required Object title}) => '${title} artıq yazılmayacaq.',
-			'liveTv.deleteRule' => 'Qaydanı sil',
-			'liveTv.deleteRuleTitle' => 'Yazma qaydası silinsin?',
-			'liveTv.deleteRuleMessage' => ({required Object title}) => '${title} serialının gələcək seriyaları yazılmayacaq.',
-			'liveTv.recordingScheduled' => 'Yazma planlaşdırıldı',
-			'liveTv.alreadyScheduled' => 'Bu proqram artıq planlaşdırılıb',
-			'liveTv.dvrAdminRequired' => 'DVR tənzimləmələri inzibatçı hesabı tələb edir',
-			'liveTv.recordingFailed' => 'Yazma planlaşdırıla bilmədi',
-			'liveTv.recordingTargetMissing' => 'Yazma kitabxanası müəyyən edilə bilmədi',
-			'liveTv.recordNotAvailable' => 'Bu proqram üçün yazma əlçatan deyil',
-			'liveTv.recordingCancelled' => 'Yazma ləğv edildi',
-			'liveTv.recordingRuleDeleted' => 'Yazma qaydası silindi',
-			'liveTv.processRecordingRules' => 'Qaydaları yenidən qiymətləndir',
-			'liveTv.recordingInProgress' => 'İndi yazılır',
-			'liveTv.recordingsCount' => ({required Object count}) => '${count} planlaşdırılıb',
-			'liveTv.editRule' => 'Qaydanı dəyişdir',
-			'liveTv.editRuleAction' => 'Düzəliş et',
-			'liveTv.recordingRuleUpdated' => 'Yazma qaydası yeniləndi',
-			'liveTv.guideReloadRequested' => 'Bələdçi yenilənməsi tələb olundu',
-			'liveTv.guideReloadFailed' => 'Bələdçi yenilənmədi',
-			'liveTv.rulesProcessRequested' => 'Qaydaların yenidən qiymətləndirilməsi tələb olundu',
-			'liveTv.rulesProcessFailed' => 'Yazı qaydaları yenidən qiymətləndirilmədi',
-			'liveTv.recordShow' => 'Şounu yaz',
-			'liveTv.recordSettings.startEarly' => 'Erkən başla (saniyə)',
-			'liveTv.recordSettings.endLate' => 'Gec bitir (saniyə)',
-			'liveTv.recordSettings.newOnly' => 'Yalnız yeni epizodlar',
-			'liveTv.recordSettings.anyChannel' => 'İstənilən kanalda yaz',
-			'liveTv.recordSettings.anyTime' => 'İstənilən vaxt yaz',
-			'liveTv.recordSettings.skipInLibrary' => 'Kitabxanada artıq olan epizodları ötür',
-			'liveTv.recordSettings.keepUpTo' => 'Saxlanılacaq epizodlar',
+			'liveTv.recordings' => 'YazÄ±lmÄ±ÅŸlar',
+			'liveTv.scheduledRecordings' => 'PlanlaÅŸdÄ±rÄ±lmÄ±ÅŸlar',
+			'liveTv.recordingRules' => 'Yazma qaydalarÄ±',
+			'liveTv.noScheduledRecordings' => 'YazÄ±lacaq heÃ§ nÉ™ planlaÅŸdÄ±rÄ±lmayÄ±b',
+			'liveTv.manageRecording' => 'YazmanÄ± idarÉ™ et',
+			'liveTv.cancelRecording' => 'YazmanÄ± lÉ™ÄŸv et',
+			'liveTv.cancelRecordingTitle' => 'Bu yazma lÉ™ÄŸv edilsin?',
+			'liveTv.cancelRecordingMessage' => ({required Object title}) => '${title} artÄ±q yazÄ±lmayacaq.',
+			'liveTv.deleteRule' => 'QaydanÄ± sil',
+			'liveTv.deleteRuleTitle' => 'Yazma qaydasÄ± silinsin?',
+			'liveTv.deleteRuleMessage' => ({required Object title}) => '${title} serialÄ±nÄ±n gÉ™lÉ™cÉ™k seriyalarÄ± yazÄ±lmayacaq.',
+			'liveTv.recordingScheduled' => 'Yazma planlaÅŸdÄ±rÄ±ldÄ±',
+			'liveTv.alreadyScheduled' => 'Bu proqram artÄ±q planlaÅŸdÄ±rÄ±lÄ±b',
+			'liveTv.dvrAdminRequired' => 'DVR tÉ™nzimlÉ™mÉ™lÉ™ri inzibatÃ§Ä± hesabÄ± tÉ™lÉ™b edir',
+			'liveTv.recordingFailed' => 'Yazma planlaÅŸdÄ±rÄ±la bilmÉ™di',
+			'liveTv.recordingTargetMissing' => 'Yazma kitabxanasÄ± mÃ¼É™yyÉ™n edilÉ™ bilmÉ™di',
+			'liveTv.recordNotAvailable' => 'Bu proqram Ã¼Ã§Ã¼n yazma É™lÃ§atan deyil',
+			'liveTv.recordingCancelled' => 'Yazma lÉ™ÄŸv edildi',
+			'liveTv.recordingRuleDeleted' => 'Yazma qaydasÄ± silindi',
+			'liveTv.processRecordingRules' => 'QaydalarÄ± yenidÉ™n qiymÉ™tlÉ™ndir',
+			'liveTv.recordingInProgress' => 'Ä°ndi yazÄ±lÄ±r',
+			'liveTv.recordingsCount' => ({required Object count}) => '${count} planlaÅŸdÄ±rÄ±lÄ±b',
+			'liveTv.editRule' => 'QaydanÄ± dÉ™yiÅŸdir',
+			'liveTv.editRuleAction' => 'DÃ¼zÉ™liÅŸ et',
+			'liveTv.recordingRuleUpdated' => 'Yazma qaydasÄ± yenilÉ™ndi',
+			'liveTv.guideReloadRequested' => 'BÉ™lÉ™dÃ§i yenilÉ™nmÉ™si tÉ™lÉ™b olundu',
+			'liveTv.guideReloadFailed' => 'BÉ™lÉ™dÃ§i yenilÉ™nmÉ™di',
+			'liveTv.rulesProcessRequested' => 'QaydalarÄ±n yenidÉ™n qiymÉ™tlÉ™ndirilmÉ™si tÉ™lÉ™b olundu',
+			'liveTv.rulesProcessFailed' => 'YazÄ± qaydalarÄ± yenidÉ™n qiymÉ™tlÉ™ndirilmÉ™di',
+			'liveTv.recordShow' => 'Åžounu yaz',
+			'liveTv.recordSettings.startEarly' => 'ErkÉ™n baÅŸla (saniyÉ™)',
+			'liveTv.recordSettings.endLate' => 'Gec bitir (saniyÉ™)',
+			'liveTv.recordSettings.newOnly' => 'YalnÄ±z yeni epizodlar',
+			'liveTv.recordSettings.anyChannel' => 'Ä°stÉ™nilÉ™n kanalda yaz',
+			'liveTv.recordSettings.anyTime' => 'Ä°stÉ™nilÉ™n vaxt yaz',
+			'liveTv.recordSettings.skipInLibrary' => 'Kitabxanada artÄ±q olan epizodlarÄ± Ã¶tÃ¼r',
+			'liveTv.recordSettings.keepUpTo' => 'SaxlanÄ±lacaq epizodlar',
 			_ => null,
 		} ?? switch (path) {
-			'liveTv.recordSettings.keepUpToHint' => '0 bütün epizodları saxlayır',
-			'liveTv.startingInMinutes' => ({required Object minutes}) => '${minutes} dəq sonra başlayır',
+			'liveTv.recordSettings.keepUpToHint' => '0 bÃ¼tÃ¼n epizodlarÄ± saxlayÄ±r',
+			'liveTv.startingInMinutes' => ({required Object minutes}) => '${minutes} dÉ™q sonra baÅŸlayÄ±r',
 			'liveTv.dayAtTime' => ({required Object day, required Object time}) => '${day}, saat ${time}',
-			'liveTv.invalidPlaybackData' => ({required Object product}) => '${product} etibarsız Canlı TV oynatma məlumatı qaytardı',
-			'liveTv.failedToStartChannel' => 'Canlı kanalı başlatmaq olmadı',
-			'liveTv.failedToBuildStreamUrl' => 'Yayım URL-i yaratmaq olmadı',
-			'liveTv.playbackStartFailed' => ({required Object reason}) => 'Kanal başladıla bilmədi: ${reason}',
-			'liveTv.channelSwitchFailed' => ({required Object reason}) => 'Kanal dəyişdirilə bilmədi: ${reason}',
+			'liveTv.invalidPlaybackData' => ({required Object product}) => '${product} etibarsÄ±z CanlÄ± TV oynatma mÉ™lumatÄ± qaytardÄ±',
+			'liveTv.failedToStartChannel' => 'CanlÄ± kanalÄ± baÅŸlatmaq olmadÄ±',
+			'liveTv.failedToBuildStreamUrl' => 'YayÄ±m URL-i yaratmaq olmadÄ±',
+			'liveTv.playbackStartFailed' => ({required Object reason}) => 'Kanal baÅŸladÄ±la bilmÉ™di: ${reason}',
+			'liveTv.channelSwitchFailed' => ({required Object reason}) => 'Kanal dÉ™yiÅŸdirilÉ™ bilmÉ™di: ${reason}',
 			'collections.title' => 'Kolleksiyalar',
 			'collections.collection' => 'Kolleksiya',
-			'collections.empty' => 'Kolleksiya boşdur',
-			'collections.deleteCollection' => 'Kolleksiyanı sil',
-			'collections.deleteConfirm' => ({required Object title}) => '"${title}" silinsin? Bu əməliyyat geri qaytarıla bilməz.',
+			'collections.empty' => 'Kolleksiya boÅŸdur',
+			'collections.deleteCollection' => 'KolleksiyanÄ± sil',
+			'collections.deleteConfirm' => ({required Object title}) => '"${title}" silinsin? Bu É™mÉ™liyyat geri qaytarÄ±la bilmÉ™z.',
 			'collections.deleted' => 'Kolleksiya silindi',
-			'collections.deleteFailed' => 'Kolleksiya silinə bilmədi',
-			'collections.deleteFailedWithError' => ({required Object error}) => 'Kolleksiya silinə bilmədi: ${error}',
-			'collections.selectCollection' => 'Kolleksiya seç',
-			'collections.collectionName' => 'Kolleksiya adı',
-			'collections.enterCollectionName' => 'Kolleksiya adını daxil edin',
-			'collections.addedToCollection' => 'Kolleksiyaya əlavə edildi',
-			'collections.errorAddingToCollection' => 'Kolleksiyaya əlavə edilə bilmədi',
-			'collections.created' => 'Kolleksiya yaradıldı',
+			'collections.deleteFailed' => 'Kolleksiya silinÉ™ bilmÉ™di',
+			'collections.deleteFailedWithError' => ({required Object error}) => 'Kolleksiya silinÉ™ bilmÉ™di: ${error}',
+			'collections.selectCollection' => 'Kolleksiya seÃ§',
+			'collections.collectionName' => 'Kolleksiya adÄ±',
+			'collections.enterCollectionName' => 'Kolleksiya adÄ±nÄ± daxil edin',
+			'collections.addedToCollection' => 'Kolleksiyaya É™lavÉ™ edildi',
+			'collections.errorAddingToCollection' => 'Kolleksiyaya É™lavÉ™ edilÉ™ bilmÉ™di',
+			'collections.created' => 'Kolleksiya yaradÄ±ldÄ±',
 			'collections.removeFromCollection' => 'Kolleksiyadan sil',
 			'collections.removeFromCollectionConfirm' => ({required Object title}) => '"${title}" bu kolleksiyadan silinsin?',
 			'collections.removedFromCollection' => 'Kolleksiyadan silindi',
-			'collections.removeFromCollectionFailed' => 'Kolleksiyadan silinə bilmədi',
-			'collections.removeFromCollectionError' => ({required Object error}) => 'Kolleksiyadan silinərkən xəta: ${error}',
+			'collections.removeFromCollectionFailed' => 'Kolleksiyadan silinÉ™ bilmÉ™di',
+			'collections.removeFromCollectionError' => ({required Object error}) => 'Kolleksiyadan silinÉ™rkÉ™n xÉ™ta: ${error}',
 			'collections.searchCollections' => 'Kolleksiyalarda axtar...',
-			'playlists.title' => 'Oynatma siyahıları',
-			'playlists.playlist' => 'Oynatma siyahısı',
-			'playlists.noPlaylists' => 'Oynatma siyahısı tapılmadı',
-			'playlists.create' => 'Oynatma siyahısı yarat',
-			'playlists.playlistName' => 'Oynatma siyahısı adı',
-			'playlists.enterPlaylistName' => 'Oynatma siyahısı adını daxil edin',
-			'playlists.delete' => 'Oynatma siyahısını sil',
-			'playlists.removeItem' => 'Oynatma siyahısından sil',
-			'playlists.smartPlaylist' => 'Ağıllı oynatma siyahısı',
+			'playlists.title' => 'Oynatma siyahÄ±larÄ±',
+			'playlists.playlist' => 'Oynatma siyahÄ±sÄ±',
+			'playlists.noPlaylists' => 'Oynatma siyahÄ±sÄ± tapÄ±lmadÄ±',
+			'playlists.create' => 'Oynatma siyahÄ±sÄ± yarat',
+			'playlists.playlistName' => 'Oynatma siyahÄ±sÄ± adÄ±',
+			'playlists.enterPlaylistName' => 'Oynatma siyahÄ±sÄ± adÄ±nÄ± daxil edin',
+			'playlists.delete' => 'Oynatma siyahÄ±sÄ±nÄ± sil',
+			'playlists.removeItem' => 'Oynatma siyahÄ±sÄ±ndan sil',
+			'playlists.smartPlaylist' => 'AÄŸÄ±llÄ± oynatma siyahÄ±sÄ±',
 			'playlists.itemCount' => ({required Object count}) => '${count} element',
 			'playlists.oneItem' => '1 element',
-			'playlists.emptyPlaylist' => 'Bu oynatma siyahısı boşdur',
-			'playlists.deleteConfirm' => 'Oynatma siyahısı silinsin?',
-			'playlists.deleteMessage' => ({required Object name}) => '"${name}" siyahısını silmək istədiyinizdən əminsiniz?',
-			'playlists.created' => 'Oynatma siyahısı yaradıldı',
-			'playlists.deleted' => 'Oynatma siyahısı silindi',
-			'playlists.itemAdded' => 'Oynatma siyahısına əlavə edildi',
-			'playlists.itemRemoved' => 'Oynatma siyahısından silindi',
-			'playlists.selectPlaylist' => 'Oynatma siyahısı seç',
-			'playlists.searchPlaylists' => 'Oynatma siyahılarında axtar...',
-			'playlists.errorCreating' => 'Oynatma siyahısı yaradıla bilmədi',
-			'playlists.errorDeleting' => 'Oynatma siyahısı silinə bilmədi',
-			'playlists.errorLoading' => 'Oynatma siyahıları yüklənə bilmədi',
-			'playlists.errorAdding' => 'Oynatma siyahısına əlavə edilə bilmədi',
-			'playlists.errorReordering' => 'Element yenidən sıralana bilmədi',
-			'playlists.errorRemoving' => 'Oynatma siyahısından silinə bilmədi',
-			'music.goToAlbum' => 'Alboma keç',
-			'music.goToArtist' => 'İfaçıya keç',
-			'music.instantMix' => 'Anında qarışıq',
-			'music.playNext' => 'Növbətini oynat',
-			'music.addToQueue' => 'Növbəyə əlavə et',
+			'playlists.emptyPlaylist' => 'Bu oynatma siyahÄ±sÄ± boÅŸdur',
+			'playlists.deleteConfirm' => 'Oynatma siyahÄ±sÄ± silinsin?',
+			'playlists.deleteMessage' => ({required Object name}) => '"${name}" siyahÄ±sÄ±nÄ± silmÉ™k istÉ™diyinizdÉ™n É™minsiniz?',
+			'playlists.created' => 'Oynatma siyahÄ±sÄ± yaradÄ±ldÄ±',
+			'playlists.deleted' => 'Oynatma siyahÄ±sÄ± silindi',
+			'playlists.itemAdded' => 'Oynatma siyahÄ±sÄ±na É™lavÉ™ edildi',
+			'playlists.itemRemoved' => 'Oynatma siyahÄ±sÄ±ndan silindi',
+			'playlists.selectPlaylist' => 'Oynatma siyahÄ±sÄ± seÃ§',
+			'playlists.searchPlaylists' => 'Oynatma siyahÄ±larÄ±nda axtar...',
+			'playlists.errorCreating' => 'Oynatma siyahÄ±sÄ± yaradÄ±la bilmÉ™di',
+			'playlists.errorDeleting' => 'Oynatma siyahÄ±sÄ± silinÉ™ bilmÉ™di',
+			'playlists.errorLoading' => 'Oynatma siyahÄ±larÄ± yÃ¼klÉ™nÉ™ bilmÉ™di',
+			'playlists.errorAdding' => 'Oynatma siyahÄ±sÄ±na É™lavÉ™ edilÉ™ bilmÉ™di',
+			'playlists.errorReordering' => 'Element yenidÉ™n sÄ±ralana bilmÉ™di',
+			'playlists.errorRemoving' => 'Oynatma siyahÄ±sÄ±ndan silinÉ™ bilmÉ™di',
+			'music.goToAlbum' => 'Alboma keÃ§',
+			'music.goToArtist' => 'Ä°faÃ§Ä±ya keÃ§',
+			'music.instantMix' => 'AnÄ±nda qarÄ±ÅŸÄ±q',
+			'music.playNext' => 'NÃ¶vbÉ™tini oynat',
+			'music.addToQueue' => 'NÃ¶vbÉ™yÉ™ É™lavÉ™ et',
 			'music.discNumber' => ({required Object n}) => 'Disk ${n}',
-			'music.trackCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: '${n} mahnı', other: '${n} mahnı', ), 
-			'music.nowPlaying' => 'İndi oynadılır',
-			'music.playingFrom' => ({required Object title}) => '${title} mənbəsindən oynadılır',
-			'music.queue' => 'Növbə',
-			'music.clearQueue' => 'Növbəni təmizlə',
-			'music.lyrics' => 'Mahnı sözləri',
-			'music.noLyrics' => 'Mahnı sözləri yoxdur',
+			'music.trackCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: '${n} mahnÄ±', other: '${n} mahnÄ±', ), 
+			'music.nowPlaying' => 'Ä°ndi oynadÄ±lÄ±r',
+			'music.playingFrom' => ({required Object title}) => '${title} mÉ™nbÉ™sindÉ™n oynadÄ±lÄ±r',
+			'music.queue' => 'NÃ¶vbÉ™',
+			'music.clearQueue' => 'NÃ¶vbÉ™ni tÉ™mizlÉ™',
+			'music.lyrics' => 'MahnÄ± sÃ¶zlÉ™ri',
+			'music.noLyrics' => 'MahnÄ± sÃ¶zlÉ™ri yoxdur',
 			'music.sleepTimer' => 'Yuxu taymeri',
-			'music.sleepTimerEndOfTrack' => 'Mahnının sonu',
-			'music.sleepTimerMinutes' => ({required Object n}) => '${n} dəqiqə',
-			'music.stopPlayback' => 'Oynatmanı saxla',
-			'music.previousTrack' => 'Əvvəlki mahnı',
-			'music.nextTrack' => 'Növbəti mahnı',
-			'music.repeat' => 'Təkrarla',
-			'music.repeatAll' => 'Hamısını təkrarla',
-			'music.repeatOne' => 'Birini təkrarla',
-			'music.instantMixNoServer' => 'Ani miks üçün heç bir server mövcud deyil',
-			'music.instantMixFailed' => 'Anında qarışıq yüklənə bilmədi',
-			'music.instantMixEmpty' => 'Anında qarışıq heç bir mahnı qaytarmadı',
-			'music.noAudioUrl' => ({required Object track}) => '${track} üçün səs URL-i mövcud deyil',
-			'music.discography.singlesAndEps' => 'Single-lar və EP-lər',
-			'music.discography.live' => 'Canlı',
+			'music.sleepTimerEndOfTrack' => 'MahnÄ±nÄ±n sonu',
+			'music.sleepTimerMinutes' => ({required Object n}) => '${n} dÉ™qiqÉ™',
+			'music.stopPlayback' => 'OynatmanÄ± saxla',
+			'music.previousTrack' => 'ÆvvÉ™lki mahnÄ±',
+			'music.nextTrack' => 'NÃ¶vbÉ™ti mahnÄ±',
+			'music.repeat' => 'TÉ™krarla',
+			'music.repeatAll' => 'HamÄ±sÄ±nÄ± tÉ™krarla',
+			'music.repeatOne' => 'Birini tÉ™krarla',
+			'music.instantMixNoServer' => 'Ani miks Ã¼Ã§Ã¼n heÃ§ bir server mÃ¶vcud deyil',
+			'music.instantMixFailed' => 'AnÄ±nda qarÄ±ÅŸÄ±q yÃ¼klÉ™nÉ™ bilmÉ™di',
+			'music.instantMixEmpty' => 'AnÄ±nda qarÄ±ÅŸÄ±q heÃ§ bir mahnÄ± qaytarmadÄ±',
+			'music.noAudioUrl' => ({required Object track}) => '${track} Ã¼Ã§Ã¼n sÉ™s URL-i mÃ¶vcud deyil',
+			'music.discography.singlesAndEps' => 'Single-lar vÉ™ EP-lÉ™r',
+			'music.discography.live' => 'CanlÄ±',
 			'music.discography.compilations' => 'Kompilyasiyalar',
-			'watchTogether.title' => 'Birlikdə İzlə',
-			'watchTogether.description' => 'Dostlarınız və ailənizlə eyni vaxtda baxın',
+			'watchTogether.title' => 'BirlikdÉ™ Ä°zlÉ™',
+			'watchTogether.description' => 'DostlarÄ±nÄ±z vÉ™ ailÉ™nizlÉ™ eyni vaxtda baxÄ±n',
 			'watchTogether.createRoom' => 'Otaq yarat',
-			'watchTogether.creatingRoom' => 'Otaq yaradılır...',
-			'watchTogether.joinRoom' => 'Otağa qoşul',
-			'watchTogether.joiningRoom' => 'Otağa qoşulunur...',
-			'watchTogether.connecting' => 'Qoşulunur...',
-			'watchTogether.relayPublic' => 'Otaqlar ictimai Open Watch Party relelərindən istifadə edir.',
-			'watchTogether.relayCustom' => ({required Object url}) => 'Otaqlar ${url} ünvanındakı relenizdən istifadə edir.',
+			'watchTogether.creatingRoom' => 'Otaq yaradÄ±lÄ±r...',
+			'watchTogether.joinRoom' => 'OtaÄŸa qoÅŸul',
+			'watchTogether.joiningRoom' => 'OtaÄŸa qoÅŸulunur...',
+			'watchTogether.connecting' => 'QoÅŸulunur...',
+			'watchTogether.relayPublic' => 'Otaqlar ictimai Open Watch Party relelÉ™rindÉ™n istifadÉ™ edir.',
+			'watchTogether.relayCustom' => ({required Object url}) => 'Otaqlar ${url} Ã¼nvanÄ±ndakÄ± relenizdÉ™n istifadÉ™ edir.',
 			'watchTogether.recentRooms' => 'Son otaqlar',
-			'watchTogether.roomActions' => 'Otaq əməliyyatları',
-			'watchTogether.renameRoom' => 'Otağın adını dəyişdir',
+			'watchTogether.roomActions' => 'Otaq É™mÉ™liyyatlarÄ±',
+			'watchTogether.renameRoom' => 'OtaÄŸÄ±n adÄ±nÄ± dÉ™yiÅŸdir',
 			'watchTogether.removeRoom' => 'Sil',
-			'watchTogether.enterRoomCode' => 'Təşkilatçının verdiyi 6 simvollu kodu daxil edin.',
+			'watchTogether.enterRoomCode' => 'TÉ™ÅŸkilatÃ§Ä±nÄ±n verdiyi 6 simvollu kodu daxil edin.',
 			'watchTogether.roomCode' => 'Otaq kodu',
-			'watchTogether.paste' => 'Yapışdır',
-			'watchTogether.noCodeInClipboard' => 'Buferdə otaq kodu yoxdur',
+			'watchTogether.paste' => 'YapÄ±ÅŸdÄ±r',
+			'watchTogether.noCodeInClipboard' => 'BuferdÉ™ otaq kodu yoxdur',
 			'watchTogether.copyCode' => 'Kodu kopyala',
-			'watchTogether.codeCopied' => 'Otaq kodu kopyalandı',
-			'watchTogether.shareInvite' => 'Dəvəti paylaş',
-			'watchTogether.inviteCopied' => 'Dəvət kopyalandı. Onu mesaja yapışdırın.',
-			'watchTogether.inviteMessage' => ({required Object code}) => 'Plezy-də Birlikdə İzlə otağıma qoşul: Birlikdə İzlə bölməsini aç, "Otağa qoşul" düyməsinə bas və ${code} kodunu daxil et.',
-			'watchTogether.openSessionControls' => 'Birlikdə İzlə seans idarəetmələrini aç',
-			'watchTogether.reconnecting' => 'Yenidən qoşulunur...',
-			'watchTogether.reconnectingDescription' => 'Əlaqə kəsildi. Otağa avtomatik olaraq yenidən qoşulacaqsınız.',
-			'watchTogether.connected' => 'Qoşulub',
-			'watchTogether.disconnected' => 'Əlaqə kəsilib',
-			'watchTogether.youAreHost' => 'Təşkilatçı sizsiniz',
-			'watchTogether.hostedBy' => ({required Object name}) => 'Təşkilatçı: ${name}',
-			'watchTogether.hostControlsPlayback' => 'Oynatmanı təşkilatçı idarə edir',
-			'watchTogether.anyoneCanControl' => 'Oynatmanı hər kəs idarə edə bilər',
-			'watchTogether.roomLocked' => 'Otaq kilidlənib',
-			'watchTogether.nowPlaying' => 'İndi oynadılır',
-			'watchTogether.nothingPlaying' => 'Heç nə oynadılmır',
-			'watchTogether.nothingPlayingHost' => 'Otaqla paylaşmaq üçün istənilən kitabxanadan nəsə oynadın.',
-			'watchTogether.nothingPlayingGuest' => 'Təşkilatçı nəsə oynatdıqda, burada açılacaq.',
-			'watchTogether.notShareable' => 'Bu videonun kataloqda uyğunluğu yoxdur, ona görə də onu yalnız eyni serverə çıxışı olanlar oynada bilər.',
-			'watchTogether.searching' => 'Bu video kitabxanalarınızda axtarılır...',
-			'watchTogether.yourCopy' => 'Sizin nüsxəniz',
-			'watchTogether.sharingYourCopy' => 'Nüsxənizi paylaşırsınız',
-			'watchTogether.playingOtherLength' => ({required Object difference}) => 'Nüsxəniz oynadılır (${difference})',
-			'watchTogether.mismatchTitle' => 'Nüsxənizin uzunluğu fərqlidir',
-			'watchTogether.mismatchDescription' => ({required Object difference}) => 'Ən yaxın nüsxəniz otaqdakı videodan ${difference}. Bu, başqa montaj və ya versiya ola bilər.',
-			'watchTogether.playAnyway' => 'Yenə də oynat',
-			'watchTogether.chooseAnotherCopy' => 'Başqa nüsxə seç',
+			'watchTogether.codeCopied' => 'Otaq kodu kopyalandÄ±',
+			'watchTogether.shareInvite' => 'DÉ™vÉ™ti paylaÅŸ',
+			'watchTogether.inviteCopied' => 'DÉ™vÉ™t kopyalandÄ±. Onu mesaja yapÄ±ÅŸdÄ±rÄ±n.',
+			'watchTogether.inviteMessage' => ({required Object code}) => 'Frenzy-dÉ™ BirlikdÉ™ Ä°zlÉ™ otaÄŸÄ±ma qoÅŸul: BirlikdÉ™ Ä°zlÉ™ bÃ¶lmÉ™sini aÃ§, "OtaÄŸa qoÅŸul" dÃ¼ymÉ™sinÉ™ bas vÉ™ ${code} kodunu daxil et.',
+			'watchTogether.openSessionControls' => 'BirlikdÉ™ Ä°zlÉ™ seans idarÉ™etmÉ™lÉ™rini aÃ§',
+			'watchTogether.reconnecting' => 'YenidÉ™n qoÅŸulunur...',
+			'watchTogether.reconnectingDescription' => 'ÆlaqÉ™ kÉ™sildi. OtaÄŸa avtomatik olaraq yenidÉ™n qoÅŸulacaqsÄ±nÄ±z.',
+			'watchTogether.connected' => 'QoÅŸulub',
+			'watchTogether.disconnected' => 'ÆlaqÉ™ kÉ™silib',
+			'watchTogether.youAreHost' => 'TÉ™ÅŸkilatÃ§Ä± sizsiniz',
+			'watchTogether.hostedBy' => ({required Object name}) => 'TÉ™ÅŸkilatÃ§Ä±: ${name}',
+			'watchTogether.hostControlsPlayback' => 'OynatmanÄ± tÉ™ÅŸkilatÃ§Ä± idarÉ™ edir',
+			'watchTogether.anyoneCanControl' => 'OynatmanÄ± hÉ™r kÉ™s idarÉ™ edÉ™ bilÉ™r',
+			'watchTogether.roomLocked' => 'Otaq kilidlÉ™nib',
+			'watchTogether.nowPlaying' => 'Ä°ndi oynadÄ±lÄ±r',
+			'watchTogether.nothingPlaying' => 'HeÃ§ nÉ™ oynadÄ±lmÄ±r',
+			'watchTogether.nothingPlayingHost' => 'Otaqla paylaÅŸmaq Ã¼Ã§Ã¼n istÉ™nilÉ™n kitabxanadan nÉ™sÉ™ oynadÄ±n.',
+			'watchTogether.nothingPlayingGuest' => 'TÉ™ÅŸkilatÃ§Ä± nÉ™sÉ™ oynatdÄ±qda, burada aÃ§Ä±lacaq.',
+			'watchTogether.notShareable' => 'Bu videonun kataloqda uyÄŸunluÄŸu yoxdur, ona gÃ¶rÉ™ dÉ™ onu yalnÄ±z eyni serverÉ™ Ã§Ä±xÄ±ÅŸÄ± olanlar oynada bilÉ™r.',
+			'watchTogether.searching' => 'Bu video kitabxanalarÄ±nÄ±zda axtarÄ±lÄ±r...',
+			'watchTogether.yourCopy' => 'Sizin nÃ¼sxÉ™niz',
+			'watchTogether.sharingYourCopy' => 'NÃ¼sxÉ™nizi paylaÅŸÄ±rsÄ±nÄ±z',
+			'watchTogether.playingOtherLength' => ({required Object difference}) => 'NÃ¼sxÉ™niz oynadÄ±lÄ±r (${difference})',
+			'watchTogether.mismatchTitle' => 'NÃ¼sxÉ™nizin uzunluÄŸu fÉ™rqlidir',
+			'watchTogether.mismatchDescription' => ({required Object difference}) => 'Æn yaxÄ±n nÃ¼sxÉ™niz otaqdakÄ± videodan ${difference}. Bu, baÅŸqa montaj vÉ™ ya versiya ola bilÉ™r.',
+			'watchTogether.playAnyway' => 'YenÉ™ dÉ™ oynat',
+			'watchTogether.chooseAnotherCopy' => 'BaÅŸqa nÃ¼sxÉ™ seÃ§',
 			'watchTogether.dontPlay' => 'Oynatma',
-			'watchTogether.unavailableTitle' => 'Bu video sizdə yoxdur',
-			'watchTogether.unavailableDescription' => 'Plezy onu kitabxanalarınızda tapa bilmədi. Nüsxəni özünüz seçin və ya yenidən axtarın.',
-			'watchTogether.chooseCopy' => 'Nüsxə seç',
-			'watchTogether.searchAgain' => 'Yenidən axtar',
-			'watchTogether.noCandidates' => 'Kitabxanalarınızda nüsxə tapılmadı.',
-			'watchTogether.choiceFailed' => 'Bu nüsxəni otaq üçün oynatmaq mümkün olmadı',
+			'watchTogether.unavailableTitle' => 'Bu video sizdÉ™ yoxdur',
+			'watchTogether.unavailableDescription' => 'Frenzy onu kitabxanalarÄ±nÄ±zda tapa bilmÉ™di. NÃ¼sxÉ™ni Ã¶zÃ¼nÃ¼z seÃ§in vÉ™ ya yenidÉ™n axtarÄ±n.',
+			'watchTogether.chooseCopy' => 'NÃ¼sxÉ™ seÃ§',
+			'watchTogether.searchAgain' => 'YenidÉ™n axtar',
+			'watchTogether.noCandidates' => 'KitabxanalarÄ±nÄ±zda nÃ¼sxÉ™ tapÄ±lmadÄ±.',
+			'watchTogether.choiceFailed' => 'Bu nÃ¼sxÉ™ni otaq Ã¼Ã§Ã¼n oynatmaq mÃ¼mkÃ¼n olmadÄ±',
 			'watchTogether.lengthLonger' => ({required Object duration}) => '${duration} daha uzun',
-			'watchTogether.lengthShorter' => ({required Object duration}) => '${duration} daha qısa',
+			'watchTogether.lengthShorter' => ({required Object duration}) => '${duration} daha qÄ±sa',
 			'watchTogether.lengthSame' => 'Eyni uzunluq',
-			'watchTogether.lengthUnknown' => 'Uzunluq məlum deyil',
-			'watchTogether.joinCurrentPlayback' => 'Cari oynatmaya qoşul',
-			'watchTogether.joinCurrentPlaybackDescription' => 'Təşkilatçının indi baxdığı hissəyə keçin',
-			'watchTogether.stopMedia' => 'Videonu hamı üçün dayandır',
+			'watchTogether.lengthUnknown' => 'Uzunluq mÉ™lum deyil',
+			'watchTogether.joinCurrentPlayback' => 'Cari oynatmaya qoÅŸul',
+			'watchTogether.joinCurrentPlaybackDescription' => 'TÉ™ÅŸkilatÃ§Ä±nÄ±n indi baxdÄ±ÄŸÄ± hissÉ™yÉ™ keÃ§in',
+			'watchTogether.stopMedia' => 'Videonu hamÄ± Ã¼Ã§Ã¼n dayandÄ±r',
 			'watchTogether.syncOffset' => 'Sinxronizasiya ofseti',
-			'watchTogether.syncOffsetDescription' => 'Videonuz otaqdan qabaqda və ya geridə qalırsa, onu sürüşdürün.',
-			'watchTogether.offsetHint' => ({required Object difference}) => 'Nüsxəniz otaqdakı videodan ${difference}.',
-			'watchTogether.applyDifference' => ({required Object offset}) => '${offset} tətbiq et',
+			'watchTogether.syncOffsetDescription' => 'Videonuz otaqdan qabaqda vÉ™ ya geridÉ™ qalÄ±rsa, onu sÃ¼rÃ¼ÅŸdÃ¼rÃ¼n.',
+			'watchTogether.offsetHint' => ({required Object difference}) => 'NÃ¼sxÉ™niz otaqdakÄ± videodan ${difference}.',
+			'watchTogether.applyDifference' => ({required Object offset}) => '${offset} tÉ™tbiq et',
 			'watchTogether.offsetMinusSecond' => '-1 san',
 			'watchTogether.offsetMinusTenth' => '-100 ms',
 			'watchTogether.offsetPlusTenth' => '+100 ms',
 			'watchTogether.offsetPlusSecond' => '+1 san',
-			'watchTogether.participants' => 'İştirakçılar',
-			'watchTogether.participantCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: '${n} iştirakçı', other: '${n} iştirakçı', ), 
-			'watchTogether.hostBadge' => 'TƏŞKİLATÇI',
+			'watchTogether.participants' => 'Ä°ÅŸtirakÃ§Ä±lar',
+			'watchTogether.participantCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('az'))(n, one: '${n} iÅŸtirakÃ§Ä±', other: '${n} iÅŸtirakÃ§Ä±', ), 
+			'watchTogether.hostBadge' => 'TÆÅžKÄ°LATÃ‡I',
 			'watchTogether.nameYou' => ({required Object name}) => '${name} (Siz)',
-			'watchTogether.playerIdle' => 'Gözləmədə',
-			'watchTogether.playerLoading' => 'Yüklənir',
-			'watchTogether.playerReady' => 'Hazırdır',
-			'watchTogether.playerBuffering' => 'Buferlənir',
-			'watchTogether.matchSearching' => 'Axtarır',
+			'watchTogether.playerIdle' => 'GÃ¶zlÉ™mÉ™dÉ™',
+			'watchTogether.playerLoading' => 'YÃ¼klÉ™nir',
+			'watchTogether.playerReady' => 'HazÄ±rdÄ±r',
+			'watchTogether.playerBuffering' => 'BuferlÉ™nir',
+			'watchTogether.matchSearching' => 'AxtarÄ±r',
 			'watchTogether.matchMatched' => 'Video var',
-			'watchTogether.matchMismatched' => 'Fərqli uzunluq',
+			'watchTogether.matchMismatched' => 'FÉ™rqli uzunluq',
 			'watchTogether.matchUnavailable' => 'Video yoxdur',
 			'watchTogether.participantOffset' => ({required Object offset}) => 'Ofset ${offset}',
-			'watchTogether.makeHost' => 'Təşkilatçı təyin et',
-			'watchTogether.makeHostQuestion' => 'Təşkilatçı köçürülsün?',
-			'watchTogether.makeHostConfirm' => ({required Object name}) => '${name} oynatmanı idarə edəcək və seansı hər kəs üçün aparacaq.',
-			'watchTogether.transfer' => 'Köçür',
-			'watchTogether.removeParticipant' => 'Otaqdan çıxar',
-			'watchTogether.removeParticipantQuestion' => ({required Object name}) => '${name} çıxarılsın?',
-			'watchTogether.removeParticipantConfirm' => ({required Object name}) => '${name} otağı tərk edəcək. Otağı kilidləməsəniz, kodla yenidən qoşula bilər.',
-			'watchTogether.remove' => 'Çıxar',
-			'watchTogether.roomSettings' => 'Otaq tənzimləmələri',
-			'watchTogether.letEveryoneControl' => 'Hamıya oynatmanı idarə etməyə icazə ver',
-			'watchTogether.lockRoom' => 'Otağı kilidlə',
-			'watchTogether.lockRoomDescription' => 'Heç kim yeni qoşula bilməz',
-			'watchTogether.leaveRoom' => 'Otağı tərk et',
-			'watchTogether.leaveRoomQuestion' => 'Otaq tərk edilsin?',
-			'watchTogether.leaveRoomConfirm' => 'Otaq kodu ilə yenidən qoşula bilərsiniz.',
-			'watchTogether.leave' => 'Çıx',
-			'watchTogether.endRoom' => 'Otağı bağla',
-			'watchTogether.endRoomQuestion' => 'Otaq bağlansın?',
-			'watchTogether.endRoomConfirm' => 'Bu, otağı hamı üçün bağlayır.',
+			'watchTogether.makeHost' => 'TÉ™ÅŸkilatÃ§Ä± tÉ™yin et',
+			'watchTogether.makeHostQuestion' => 'TÉ™ÅŸkilatÃ§Ä± kÃ¶Ã§Ã¼rÃ¼lsÃ¼n?',
+			'watchTogether.makeHostConfirm' => ({required Object name}) => '${name} oynatmanÄ± idarÉ™ edÉ™cÉ™k vÉ™ seansÄ± hÉ™r kÉ™s Ã¼Ã§Ã¼n aparacaq.',
+			'watchTogether.transfer' => 'KÃ¶Ã§Ã¼r',
+			'watchTogether.removeParticipant' => 'Otaqdan Ã§Ä±xar',
+			'watchTogether.removeParticipantQuestion' => ({required Object name}) => '${name} Ã§Ä±xarÄ±lsÄ±n?',
+			'watchTogether.removeParticipantConfirm' => ({required Object name}) => '${name} otaÄŸÄ± tÉ™rk edÉ™cÉ™k. OtaÄŸÄ± kilidlÉ™mÉ™sÉ™niz, kodla yenidÉ™n qoÅŸula bilÉ™r.',
+			'watchTogether.remove' => 'Ã‡Ä±xar',
+			'watchTogether.roomSettings' => 'Otaq tÉ™nzimlÉ™mÉ™lÉ™ri',
+			'watchTogether.letEveryoneControl' => 'HamÄ±ya oynatmanÄ± idarÉ™ etmÉ™yÉ™ icazÉ™ ver',
+			'watchTogether.lockRoom' => 'OtaÄŸÄ± kilidlÉ™',
+			'watchTogether.lockRoomDescription' => 'HeÃ§ kim yeni qoÅŸula bilmÉ™z',
+			'watchTogether.leaveRoom' => 'OtaÄŸÄ± tÉ™rk et',
+			'watchTogether.leaveRoomQuestion' => 'Otaq tÉ™rk edilsin?',
+			'watchTogether.leaveRoomConfirm' => 'Otaq kodu ilÉ™ yenidÉ™n qoÅŸula bilÉ™rsiniz.',
+			'watchTogether.leave' => 'Ã‡Ä±x',
+			'watchTogether.endRoom' => 'OtaÄŸÄ± baÄŸla',
+			'watchTogether.endRoomQuestion' => 'Otaq baÄŸlansÄ±n?',
+			'watchTogether.endRoomConfirm' => 'Bu, otaÄŸÄ± hamÄ± Ã¼Ã§Ã¼n baÄŸlayÄ±r.',
 			'watchTogether.end' => 'Bitir',
-			'watchTogether.playBlockedTitle' => 'Oynatma başlamadı',
-			'watchTogether.playBlockedDescription' => 'Otaqla birlikdə baxmağa başlamaq üçün oynat düyməsinə basın.',
-			'watchTogether.notices.pressedPlay' => ({required Object name}) => '${name} oynat düyməsinə basdı',
-			'watchTogether.notices.playbackStarted' => 'Oynatma başladı',
-			'watchTogether.notices.paused' => ({required Object name}) => '${name} fasilə etdi',
-			'watchTogether.notices.playbackPaused' => 'Oynatma fasilə edildi',
-			'watchTogether.notices.jumpedTo' => ({required Object name, required Object position}) => '${name} ${position} anına keçdi',
-			'watchTogether.notices.roomJumpedTo' => ({required Object position}) => '${position} anına keçildi',
-			'watchTogether.notices.changedSpeed' => ({required Object name, required Object speed}) => '${name} sürəti ${speed} olaraq təyin etdi',
-			'watchTogether.notices.speedChanged' => ({required Object speed}) => 'Sürət ${speed} olaraq təyin edildi',
-			'watchTogether.notices.startedMedia' => ({required Object name, required Object title}) => '${name} oynatmağa başladı: ${title}',
-			'watchTogether.notices.mediaStarted' => ({required Object title}) => 'İndi oynadılır: ${title}',
-			'watchTogether.notices.stoppedMedia' => ({required Object name}) => '${name} videonu dayandırdı',
-			'watchTogether.notices.mediaStopped' => 'Video dayandı',
-			'watchTogether.notices.waitingFor' => ({required Object name}) => '${name} gözlənilir...',
-			'watchTogether.notices.waitingForSomeone' => 'Kiminsə yetişməsi gözlənilir...',
+			'watchTogether.playBlockedTitle' => 'Oynatma baÅŸlamadÄ±',
+			'watchTogether.playBlockedDescription' => 'Otaqla birlikdÉ™ baxmaÄŸa baÅŸlamaq Ã¼Ã§Ã¼n oynat dÃ¼ymÉ™sinÉ™ basÄ±n.',
+			'watchTogether.notices.pressedPlay' => ({required Object name}) => '${name} oynat dÃ¼ymÉ™sinÉ™ basdÄ±',
+			'watchTogether.notices.playbackStarted' => 'Oynatma baÅŸladÄ±',
+			'watchTogether.notices.paused' => ({required Object name}) => '${name} fasilÉ™ etdi',
+			'watchTogether.notices.playbackPaused' => 'Oynatma fasilÉ™ edildi',
+			'watchTogether.notices.jumpedTo' => ({required Object name, required Object position}) => '${name} ${position} anÄ±na keÃ§di',
+			'watchTogether.notices.roomJumpedTo' => ({required Object position}) => '${position} anÄ±na keÃ§ildi',
+			'watchTogether.notices.changedSpeed' => ({required Object name, required Object speed}) => '${name} sÃ¼rÉ™ti ${speed} olaraq tÉ™yin etdi',
+			'watchTogether.notices.speedChanged' => ({required Object speed}) => 'SÃ¼rÉ™t ${speed} olaraq tÉ™yin edildi',
+			'watchTogether.notices.startedMedia' => ({required Object name, required Object title}) => '${name} oynatmaÄŸa baÅŸladÄ±: ${title}',
+			'watchTogether.notices.mediaStarted' => ({required Object title}) => 'Ä°ndi oynadÄ±lÄ±r: ${title}',
+			'watchTogether.notices.stoppedMedia' => ({required Object name}) => '${name} videonu dayandÄ±rdÄ±',
+			'watchTogether.notices.mediaStopped' => 'Video dayandÄ±',
+			'watchTogether.notices.waitingFor' => ({required Object name}) => '${name} gÃ¶zlÉ™nilir...',
+			'watchTogether.notices.waitingForSomeone' => 'KiminsÉ™ yetiÅŸmÉ™si gÃ¶zlÉ™nilir...',
 			'watchTogether.notices.finished' => 'Bitdi',
-			'watchTogether.notices.hostChangedTo' => ({required Object name}) => '${name} indi təşkilatçıdır',
-			'watchTogether.notices.youAreNowHost' => 'İndi təşkilatçı sizsiniz',
-			'watchTogether.notices.joined' => ({required Object name}) => '${name} qoşuldu',
-			'watchTogether.notices.left' => ({required Object name}) => '${name} ayrıldı',
-			'watchTogether.notices.controlRefused' => 'Oynatmanı yalnız təşkilatçı idarə edə bilər',
-			'watchTogether.notices.searchFailed' => 'Bəzi serverlərdə otağın videosunu axtarmaq mümkün olmadı',
-			'watchTogether.notices.playBlocked' => 'Başlamaq üçün oynat düyməsinə basın',
-			'watchTogether.notices.shareFailed' => 'Bu videonu otaqla paylaşmaq mümkün olmadı',
-			'watchTogether.notices.downloadNotShared' => 'Serverləri oflayn olduğu müddətdə yükləmələr otaqla paylaşılmır',
-			'watchTogether.notices.openFailed' => 'Otağın videosunu açmaq mümkün olmadı',
-			'watchTogether.ended.ended' => 'Təşkilatçı otağı bağladı',
-			'watchTogether.ended.kicked' => 'Siz otaqdan çıxarıldınız',
-			'watchTogether.ended.expired' => 'Otağın vaxtı bitdi',
-			'watchTogether.ended.replaced' => 'Bu otağa başqa cihazda qoşuldunuz',
-			'watchTogether.ended.lost' => 'Otaqla əlaqə kəsildi',
-			'watchTogether.errors.invalidCode' => 'Bu, otaq kodu deyil. Kodlar 0, 1, I, L və ya O olmadan 6 hərf və rəqəmdən ibarətdir.',
-			'watchTogether.errors.roomNotFound' => 'Bu kodla otaq yoxdur. O, bağlanmış ola bilər.',
+			'watchTogether.notices.hostChangedTo' => ({required Object name}) => '${name} indi tÉ™ÅŸkilatÃ§Ä±dÄ±r',
+			'watchTogether.notices.youAreNowHost' => 'Ä°ndi tÉ™ÅŸkilatÃ§Ä± sizsiniz',
+			'watchTogether.notices.joined' => ({required Object name}) => '${name} qoÅŸuldu',
+			'watchTogether.notices.left' => ({required Object name}) => '${name} ayrÄ±ldÄ±',
+			'watchTogether.notices.controlRefused' => 'OynatmanÄ± yalnÄ±z tÉ™ÅŸkilatÃ§Ä± idarÉ™ edÉ™ bilÉ™r',
+			'watchTogether.notices.searchFailed' => 'BÉ™zi serverlÉ™rdÉ™ otaÄŸÄ±n videosunu axtarmaq mÃ¼mkÃ¼n olmadÄ±',
+			'watchTogether.notices.playBlocked' => 'BaÅŸlamaq Ã¼Ã§Ã¼n oynat dÃ¼ymÉ™sinÉ™ basÄ±n',
+			'watchTogether.notices.shareFailed' => 'Bu videonu otaqla paylaÅŸmaq mÃ¼mkÃ¼n olmadÄ±',
+			'watchTogether.notices.downloadNotShared' => 'ServerlÉ™ri oflayn olduÄŸu mÃ¼ddÉ™tdÉ™ yÃ¼klÉ™mÉ™lÉ™r otaqla paylaÅŸÄ±lmÄ±r',
+			'watchTogether.notices.openFailed' => 'OtaÄŸÄ±n videosunu aÃ§maq mÃ¼mkÃ¼n olmadÄ±',
+			'watchTogether.ended.ended' => 'TÉ™ÅŸkilatÃ§Ä± otaÄŸÄ± baÄŸladÄ±',
+			'watchTogether.ended.kicked' => 'Siz otaqdan Ã§Ä±xarÄ±ldÄ±nÄ±z',
+			'watchTogether.ended.expired' => 'OtaÄŸÄ±n vaxtÄ± bitdi',
+			'watchTogether.ended.replaced' => 'Bu otaÄŸa baÅŸqa cihazda qoÅŸuldunuz',
+			'watchTogether.ended.lost' => 'Otaqla É™laqÉ™ kÉ™sildi',
+			'watchTogether.errors.invalidCode' => 'Bu, otaq kodu deyil. Kodlar 0, 1, I, L vÉ™ ya O olmadan 6 hÉ™rf vÉ™ rÉ™qÉ™mdÉ™n ibarÉ™tdir.',
+			'watchTogether.errors.roomNotFound' => 'Bu kodla otaq yoxdur. O, baÄŸlanmÄ±ÅŸ ola bilÉ™r.',
 			'watchTogether.errors.roomFull' => 'Bu otaq doludur.',
-			'watchTogether.errors.roomLocked' => 'Təşkilatçı bu otağı kilidləyib.',
-			'watchTogether.errors.relayFull' => 'Birlikdə İzlə hazırda məşğuldur. Sonra yenidən cəhd edin.',
-			'watchTogether.errors.unreachable' => 'Birlikdə İzlə relesinə qoşulmaq mümkün olmadı. Bağlantınızı yoxlayın.',
-			'watchTogether.errors.rateLimited' => 'Həddindən çox cəhd. Bir az gözləyib yenidən cəhd edin.',
-			'watchTogether.errors.clientBlocked' => 'Plezy-nin bu versiyası releni istifadə edə bilmir. Tətbiqi yeniləyin.',
-			'watchTogether.errors.forbidden' => 'Bunu yalnız təşkilatçı edə bilər.',
+			'watchTogether.errors.roomLocked' => 'TÉ™ÅŸkilatÃ§Ä± bu otaÄŸÄ± kilidlÉ™yib.',
+			'watchTogether.errors.relayFull' => 'BirlikdÉ™ Ä°zlÉ™ hazÄ±rda mÉ™ÅŸÄŸuldur. Sonra yenidÉ™n cÉ™hd edin.',
+			'watchTogether.errors.unreachable' => 'BirlikdÉ™ Ä°zlÉ™ relesinÉ™ qoÅŸulmaq mÃ¼mkÃ¼n olmadÄ±. BaÄŸlantÄ±nÄ±zÄ± yoxlayÄ±n.',
+			'watchTogether.errors.rateLimited' => 'HÉ™ddindÉ™n Ã§ox cÉ™hd. Bir az gÃ¶zlÉ™yib yenidÉ™n cÉ™hd edin.',
+			'watchTogether.errors.clientBlocked' => 'Frenzy-nin bu versiyasÄ± releni istifadÉ™ edÉ™ bilmir. TÉ™tbiqi yenilÉ™yin.',
+			'watchTogether.errors.forbidden' => 'Bunu yalnÄ±z tÉ™ÅŸkilatÃ§Ä± edÉ™ bilÉ™r.',
 			'watchTogether.errors.notInRoom' => 'Siz otaqda deyilsiniz.',
-			'watchTogether.errors.alreadyInRoom' => 'Siz artıq otaqdasınız.',
-			'watchTogether.errors.resumeFailed' => 'Otağa yenidən qoşulmaq mümkün olmadı.',
-			'watchTogether.errors.unsupported' => 'Rele bunu dəstəkləmir.',
-			'watchTogether.errors.generic' => 'Nəsə səhv getdi. Yenidən cəhd edin.',
+			'watchTogether.errors.alreadyInRoom' => 'Siz artÄ±q otaqdasÄ±nÄ±z.',
+			'watchTogether.errors.resumeFailed' => 'OtaÄŸa yenidÉ™n qoÅŸulmaq mÃ¼mkÃ¼n olmadÄ±.',
+			'watchTogether.errors.unsupported' => 'Rele bunu dÉ™stÉ™klÉ™mir.',
+			'watchTogether.errors.generic' => 'NÉ™sÉ™ sÉ™hv getdi. YenidÉ™n cÉ™hd edin.',
 			'watchTogether.untitledEpisode' => ({required Object number}) => 'Seriya ${number}',
-			'downloads.title' => 'Yükləmələr',
-			'downloads.manage' => 'İdarə et',
-			'downloads.tvShows' => 'TV Şoular',
+			'downloads.title' => 'YÃ¼klÉ™mÉ™lÉ™r',
+			'downloads.manage' => 'Ä°darÉ™ et',
+			'downloads.tvShows' => 'TV Åžoular',
 			'downloads.movies' => 'Kinolar',
 			'downloads.music' => 'Musiqi',
-			'downloads.tracksQueued' => ({required Object count}) => 'Yükləmə üçün ${count} mahnı növbəyə alındı',
-			'downloads.noDownloads' => 'Hələlik yükləmə yoxdur',
-			'downloads.noDownloadsDescription' => 'Yüklənmiş məzmun oflayn baxış üçün burada görünəcək',
-			'downloads.downloadNow' => 'Yüklə',
-			'downloads.deleteDownload' => 'Yükləməni sil',
-			'downloads.retryDownload' => 'Yükləməni təzədən cəhd et',
-			'downloads.downloadQueued' => 'Yükləmə növbəyə alındı',
-			'downloads.downloadResumed' => 'Yükləmə davam etdirildi',
-			'downloads.serverErrorBitrate' => 'Server xətası: fayl sürət limitini aşa bilər',
-			'downloads.storageFull' => 'Boş yaddaşı qorumaq üçün yükləmələr dayandırıldı. Yer boşaldın və ya başqa yükləmə yeri seçin, sonra yenidən cəhd edin.',
-			'downloads.storageUnavailable' => 'Boş yaddaşı yoxlamaq mümkün olmadığı üçün yükləmələr dayandırıldı. Yükləmə yerini yoxlayın, sonra təzədən cəhd edin.',
-			'downloads.episodesQueued' => ({required Object count}) => 'Yükləmə üçün ${count} seriya növbəyə alındı',
-			'downloads.downloadDeleted' => 'Yükləmə silindi',
+			'downloads.tracksQueued' => ({required Object count}) => 'YÃ¼klÉ™mÉ™ Ã¼Ã§Ã¼n ${count} mahnÄ± nÃ¶vbÉ™yÉ™ alÄ±ndÄ±',
+			'downloads.noDownloads' => 'HÉ™lÉ™lik yÃ¼klÉ™mÉ™ yoxdur',
+			'downloads.noDownloadsDescription' => 'YÃ¼klÉ™nmiÅŸ mÉ™zmun oflayn baxÄ±ÅŸ Ã¼Ã§Ã¼n burada gÃ¶rÃ¼nÉ™cÉ™k',
+			'downloads.downloadNow' => 'YÃ¼klÉ™',
+			'downloads.deleteDownload' => 'YÃ¼klÉ™mÉ™ni sil',
+			'downloads.retryDownload' => 'YÃ¼klÉ™mÉ™ni tÉ™zÉ™dÉ™n cÉ™hd et',
+			'downloads.downloadQueued' => 'YÃ¼klÉ™mÉ™ nÃ¶vbÉ™yÉ™ alÄ±ndÄ±',
+			'downloads.downloadResumed' => 'YÃ¼klÉ™mÉ™ davam etdirildi',
+			'downloads.serverErrorBitrate' => 'Server xÉ™tasÄ±: fayl sÃ¼rÉ™t limitini aÅŸa bilÉ™r',
+			'downloads.storageFull' => 'BoÅŸ yaddaÅŸÄ± qorumaq Ã¼Ã§Ã¼n yÃ¼klÉ™mÉ™lÉ™r dayandÄ±rÄ±ldÄ±. Yer boÅŸaldÄ±n vÉ™ ya baÅŸqa yÃ¼klÉ™mÉ™ yeri seÃ§in, sonra yenidÉ™n cÉ™hd edin.',
+			'downloads.storageUnavailable' => 'BoÅŸ yaddaÅŸÄ± yoxlamaq mÃ¼mkÃ¼n olmadÄ±ÄŸÄ± Ã¼Ã§Ã¼n yÃ¼klÉ™mÉ™lÉ™r dayandÄ±rÄ±ldÄ±. YÃ¼klÉ™mÉ™ yerini yoxlayÄ±n, sonra tÉ™zÉ™dÉ™n cÉ™hd edin.',
+			'downloads.episodesQueued' => ({required Object count}) => 'YÃ¼klÉ™mÉ™ Ã¼Ã§Ã¼n ${count} seriya nÃ¶vbÉ™yÉ™ alÄ±ndÄ±',
+			'downloads.downloadDeleted' => 'YÃ¼klÉ™mÉ™ silindi',
 			'downloads.deleteConfirm' => ({required Object title}) => '"${title}" bu cihazdan silinsin?',
-			'downloads.deleteCollectionDownloads' => 'Yükləmələri sil',
-			'downloads.deleteCollectionDownloadsConfirm' => ({required Object title}) => '"${title}" daxilindəki bütün yükləmələr bu cihazdan silinsin?',
-			'downloads.collectionDownloadsDeleted' => 'Yükləmələr silindi',
-			'downloads.cancelledDownloadTitle' => 'Ləğv edilmiş yükləmə',
-			'downloads.cancelledDownloadMessage' => 'Bu yükləmə ləğv edildi. Nə etmək istərdiniz?',
-			'downloads.allEpisodesAlreadyDownloaded' => 'Bütün seriyalar artıq yüklənib',
-			'downloads.resumeDownload' => 'Yükləməni davam etdir',
-			'downloads.cancelledDownload' => 'Ləğv edilmiş yükləmə',
-			'downloads.syncingFile' => ({required Object file, required Object status}) => '${file} (${status} eyniləşdirilir)',
-			'downloads.downloadedFileClickToComplete' => ({required Object file}) => 'Yükləndi ${file} - Tamamlamaq üçün toxunun',
-			'downloads.partialDownloadClickToComplete' => 'Hissəvi yükləndi - Tamamlamaq üçün toxunun',
+			'downloads.deleteCollectionDownloads' => 'YÃ¼klÉ™mÉ™lÉ™ri sil',
+			'downloads.deleteCollectionDownloadsConfirm' => ({required Object title}) => '"${title}" daxilindÉ™ki bÃ¼tÃ¼n yÃ¼klÉ™mÉ™lÉ™r bu cihazdan silinsin?',
+			'downloads.collectionDownloadsDeleted' => 'YÃ¼klÉ™mÉ™lÉ™r silindi',
+			'downloads.cancelledDownloadTitle' => 'LÉ™ÄŸv edilmiÅŸ yÃ¼klÉ™mÉ™',
+			'downloads.cancelledDownloadMessage' => 'Bu yÃ¼klÉ™mÉ™ lÉ™ÄŸv edildi. NÉ™ etmÉ™k istÉ™rdiniz?',
+			'downloads.allEpisodesAlreadyDownloaded' => 'BÃ¼tÃ¼n seriyalar artÄ±q yÃ¼klÉ™nib',
+			'downloads.resumeDownload' => 'YÃ¼klÉ™mÉ™ni davam etdir',
+			'downloads.cancelledDownload' => 'LÉ™ÄŸv edilmiÅŸ yÃ¼klÉ™mÉ™',
+			'downloads.syncingFile' => ({required Object file, required Object status}) => '${file} (${status} eynilÉ™ÅŸdirilir)',
+			'downloads.downloadedFileClickToComplete' => ({required Object file}) => 'YÃ¼klÉ™ndi ${file} - Tamamlamaq Ã¼Ã§Ã¼n toxunun',
+			'downloads.partialDownloadClickToComplete' => 'HissÉ™vi yÃ¼klÉ™ndi - Tamamlamaq Ã¼Ã§Ã¼n toxunun',
 			'downloads.deleting' => 'Silinir...',
 			'downloads.deletingWithProgress' => ({required Object title, required Object current, required Object total}) => '${title} silinir... (${current} / ${total})',
-			'downloads.queuedTooltip' => 'Növbədədir',
-			'downloads.queuedFilesTooltip' => ({required Object files}) => 'Növbəyə alınan fayllar: ${files}',
-			'downloads.downloadingTooltip' => 'Yüklənir...',
-			'downloads.downloadingFilesTooltip' => ({required Object files}) => 'Yüklənən fayllar: ${files}',
-			'downloads.noDownloadsTree' => 'Yükləmə yoxdur',
-			'downloads.pauseAll' => 'Hamısını fasilə et',
-			'downloads.resumeAll' => 'Hamısını davam etdir',
-			'downloads.retryAll' => 'Hamısını təzədən cəhd et',
-			'downloads.retryFailed' => 'Uğursuz yükləmələri təzədən cəhd et',
-			'downloads.deleteAll' => 'Hamısını sil',
-			'downloads.selectVersion' => 'Versiya seç',
-			'downloads.allEpisodes' => 'Bütün seriyalar',
-			'downloads.unwatchedOnly' => 'Yalnız baxılmayanlar',
-			'downloads.nextNUnwatched' => ({required Object count}) => 'Növbəti ${count} baxılmayan',
-			'downloads.customAmount' => 'Xüsusi miqdar...',
-			'downloads.includeSpecials' => 'Xüsusi seriyaları daxil et',
-			'downloads.howManyEpisodes' => 'Neçə seriya?',
-			'downloads.invalidEpisodeCount' => 'Düzgün seriya sayı daxil edin.',
-			'downloads.keepSynced' => 'Eyniləşdirilmiş saxla',
-			'downloads.downloadOnce' => 'Bir dəfə yüklə',
-			'downloads.keepNUnwatched' => ({required Object count}) => '${count} baxılmayan seriyanı saxla',
-			'downloads.editSyncRule' => 'Eyniləşdirmə qaydasını dəyişdir',
-			'downloads.removeSyncRule' => 'Eyniləşdirmə qaydasını sil',
-			'downloads.removeSyncRuleConfirm' => ({required Object title}) => '"${title}" eyniləşdirməsi dayandırılsın? Yüklənmiş seriyalar saxlanılacaq.',
-			'downloads.removeListSyncRuleConfirm' => ({required Object title}) => '"${title}" eyniləşdirməsi dayandırılsın?',
-			'downloads.deleteSyncRuleDownloads' => 'Əlaqəli yükləmələri də sil',
-			'downloads.deleteSyncRuleDownloadsDescription' => 'Başqa eyniləşdirmə qaydası və ya profil tərəfindən istifadə olunan yükləmələr saxlanılacaq.',
-			'downloads.syncRuleCreated' => ({required Object count}) => 'Eyniləşdirmə qaydası yaradıldı — ${count} baxılmayan seriya saxlanılır',
-			'downloads.syncRuleUpdated' => 'Eyniləşdirmə qaydası yeniləndi',
-			'downloads.syncRuleRemoved' => 'Eyniləşdirmə qaydası silindi',
-			'downloads.syncRuleAndDownloadsRemoved' => 'Eyniləşdirmə qaydası və əlaqəli yükləmələr silindi',
-			'downloads.syncRuleCleanupBusy' => 'Eyniləşdirmə qaydaları hazırda yenilənir. Bir azdan təzədən cəhd edin.',
-			'downloads.syncRuleCleanupUnavailable' => 'Əlaqəli yükləmələr təhlükəsiz şəkildə müəyyən edilə bilmədi. Serverə yenidən qoşulub cəhd edin və ya qaydanı yükləmələri silmədən silin.',
-			'downloads.syncedNewEpisodes' => ({required Object title, required Object count}) => '${title} üçün ${count} yeni seriya eyniləşdirildi',
-			'downloads.activeSyncRules' => 'Eyniləşdirmə qaydaları',
-			'downloads.noSyncRules' => 'Eyniləşdirmə qaydası yoxdur',
-			'downloads.manageSyncRule' => 'Eyniləşdirməni idarə et',
-			'downloads.editEpisodeCount' => 'Seriya sayı',
-			'downloads.editSyncFilter' => 'Eyniləşdirmə filtri',
-			'downloads.syncAllItems' => 'Bütün elementlər eyniləşdirilir',
-			'downloads.syncUnwatchedItems' => 'Baxılmayan elementlər eyniləşdirilir',
-			'downloads.syncRuleServerContext' => ({required Object server, required Object status}) => 'Server: ${server} • ${status}',
-			'downloads.syncRuleAvailable' => 'Əlçatandır',
+			'downloads.queuedTooltip' => 'NÃ¶vbÉ™dÉ™dir',
+			'downloads.queuedFilesTooltip' => ({required Object files}) => 'NÃ¶vbÉ™yÉ™ alÄ±nan fayllar: ${files}',
+			'downloads.downloadingTooltip' => 'YÃ¼klÉ™nir...',
+			'downloads.downloadingFilesTooltip' => ({required Object files}) => 'YÃ¼klÉ™nÉ™n fayllar: ${files}',
+			'downloads.noDownloadsTree' => 'YÃ¼klÉ™mÉ™ yoxdur',
+			'downloads.pauseAll' => 'HamÄ±sÄ±nÄ± fasilÉ™ et',
+			'downloads.resumeAll' => 'HamÄ±sÄ±nÄ± davam etdir',
+			'downloads.retryAll' => 'HamÄ±sÄ±nÄ± tÉ™zÉ™dÉ™n cÉ™hd et',
+			'downloads.retryFailed' => 'UÄŸursuz yÃ¼klÉ™mÉ™lÉ™ri tÉ™zÉ™dÉ™n cÉ™hd et',
+			'downloads.deleteAll' => 'HamÄ±sÄ±nÄ± sil',
+			'downloads.selectVersion' => 'Versiya seÃ§',
+			'downloads.allEpisodes' => 'BÃ¼tÃ¼n seriyalar',
+			'downloads.unwatchedOnly' => 'YalnÄ±z baxÄ±lmayanlar',
+			'downloads.nextNUnwatched' => ({required Object count}) => 'NÃ¶vbÉ™ti ${count} baxÄ±lmayan',
+			'downloads.customAmount' => 'XÃ¼susi miqdar...',
+			'downloads.includeSpecials' => 'XÃ¼susi seriyalarÄ± daxil et',
+			'downloads.howManyEpisodes' => 'NeÃ§É™ seriya?',
+			'downloads.invalidEpisodeCount' => 'DÃ¼zgÃ¼n seriya sayÄ± daxil edin.',
+			'downloads.keepSynced' => 'EynilÉ™ÅŸdirilmiÅŸ saxla',
+			'downloads.downloadOnce' => 'Bir dÉ™fÉ™ yÃ¼klÉ™',
+			'downloads.keepNUnwatched' => ({required Object count}) => '${count} baxÄ±lmayan seriyanÄ± saxla',
+			'downloads.editSyncRule' => 'EynilÉ™ÅŸdirmÉ™ qaydasÄ±nÄ± dÉ™yiÅŸdir',
+			'downloads.removeSyncRule' => 'EynilÉ™ÅŸdirmÉ™ qaydasÄ±nÄ± sil',
+			'downloads.removeSyncRuleConfirm' => ({required Object title}) => '"${title}" eynilÉ™ÅŸdirmÉ™si dayandÄ±rÄ±lsÄ±n? YÃ¼klÉ™nmiÅŸ seriyalar saxlanÄ±lacaq.',
+			'downloads.removeListSyncRuleConfirm' => ({required Object title}) => '"${title}" eynilÉ™ÅŸdirmÉ™si dayandÄ±rÄ±lsÄ±n?',
+			'downloads.deleteSyncRuleDownloads' => 'ÆlaqÉ™li yÃ¼klÉ™mÉ™lÉ™ri dÉ™ sil',
+			'downloads.deleteSyncRuleDownloadsDescription' => 'BaÅŸqa eynilÉ™ÅŸdirmÉ™ qaydasÄ± vÉ™ ya profil tÉ™rÉ™findÉ™n istifadÉ™ olunan yÃ¼klÉ™mÉ™lÉ™r saxlanÄ±lacaq.',
+			'downloads.syncRuleCreated' => ({required Object count}) => 'EynilÉ™ÅŸdirmÉ™ qaydasÄ± yaradÄ±ldÄ± â€” ${count} baxÄ±lmayan seriya saxlanÄ±lÄ±r',
+			'downloads.syncRuleUpdated' => 'EynilÉ™ÅŸdirmÉ™ qaydasÄ± yenilÉ™ndi',
+			'downloads.syncRuleRemoved' => 'EynilÉ™ÅŸdirmÉ™ qaydasÄ± silindi',
+			'downloads.syncRuleAndDownloadsRemoved' => 'EynilÉ™ÅŸdirmÉ™ qaydasÄ± vÉ™ É™laqÉ™li yÃ¼klÉ™mÉ™lÉ™r silindi',
+			'downloads.syncRuleCleanupBusy' => 'EynilÉ™ÅŸdirmÉ™ qaydalarÄ± hazÄ±rda yenilÉ™nir. Bir azdan tÉ™zÉ™dÉ™n cÉ™hd edin.',
+			'downloads.syncRuleCleanupUnavailable' => 'ÆlaqÉ™li yÃ¼klÉ™mÉ™lÉ™r tÉ™hlÃ¼kÉ™siz ÅŸÉ™kildÉ™ mÃ¼É™yyÉ™n edilÉ™ bilmÉ™di. ServerÉ™ yenidÉ™n qoÅŸulub cÉ™hd edin vÉ™ ya qaydanÄ± yÃ¼klÉ™mÉ™lÉ™ri silmÉ™dÉ™n silin.',
+			'downloads.syncedNewEpisodes' => ({required Object title, required Object count}) => '${title} Ã¼Ã§Ã¼n ${count} yeni seriya eynilÉ™ÅŸdirildi',
+			'downloads.activeSyncRules' => 'EynilÉ™ÅŸdirmÉ™ qaydalarÄ±',
+			'downloads.noSyncRules' => 'EynilÉ™ÅŸdirmÉ™ qaydasÄ± yoxdur',
+			'downloads.manageSyncRule' => 'EynilÉ™ÅŸdirmÉ™ni idarÉ™ et',
+			'downloads.editEpisodeCount' => 'Seriya sayÄ±',
+			'downloads.editSyncFilter' => 'EynilÉ™ÅŸdirmÉ™ filtri',
+			'downloads.syncAllItems' => 'BÃ¼tÃ¼n elementlÉ™r eynilÉ™ÅŸdirilir',
+			'downloads.syncUnwatchedItems' => 'BaxÄ±lmayan elementlÉ™r eynilÉ™ÅŸdirilir',
+			'downloads.syncRuleServerContext' => ({required Object server, required Object status}) => 'Server: ${server} â€¢ ${status}',
+			'downloads.syncRuleAvailable' => 'ÆlÃ§atandÄ±r',
 			'downloads.syncRuleOffline' => 'Oflayn',
-			'downloads.syncRuleSignInRequired' => 'Daxil olmaq tələb olunur',
-			'downloads.syncRuleAccessDenied' => 'Giriş rədd edildi',
-			'downloads.syncRuleNotAvailableForProfile' => 'Cari profil üçün əlçatan deyil',
-			'downloads.syncRuleUnknownServer' => 'Bilinməyən server',
-			'downloads.syncRuleListCreated' => 'Eyniləşdirmə qaydası yaradıldı',
-			'downloads.backgroundWarning.bannerBlocked' => 'Tətbiqdən çıxdıqda yükləmələr dayanacaq',
-			'downloads.backgroundWarning.bannerDegraded' => 'Arxa fonda yükləmələr məhdudlaşdırıla bilər',
-			'downloads.backgroundWarning.bannerAction' => 'Ətraflı',
-			'downloads.backgroundWarning.sheetTitle' => 'Arxa fonda yükləmələr bloklanıb',
-			'downloads.backgroundWarning.sheetTitleDegraded' => 'Arxa fonda yükləmələr məhdudlaşdırıla bilər',
-			'downloads.backgroundWarning.sheetIntro' => 'Android Plezy-nin arxa fonda etibarlı şəkildə yükləməsinə mane olur.',
-			'downloads.backgroundWarning.sheetIntroDegraded' => 'Cihazınız Plezy-nin arxa fonda nə vaxt yükləyə biləcəyini məhdudlaşdırır.',
-			'downloads.backgroundWarning.reasonBackgroundRestricted' => 'Plezy-nin arxa fon istifadəsi məhdudlaşdırılıb. Batareya və ya arxa fon istifadəsini "Məhdudiyyətsiz" edin.',
-			'downloads.backgroundWarning.reasonStandbyRestricted' => 'Android Plezy-ni məhdud gözləmə rejiminə salıb. Batareya istifadəsini "Məhdudiyyətsiz" edin.',
-			'downloads.backgroundWarning.reasonDownloadChannelBlocked' => 'Yükləmə bildirişləri söndürülüb, ona görə gedişat və idarəetmələr əlçatan olmaya bilər.',
-			'downloads.backgroundWarning.reasonNotificationsDisabled' => 'Bildirişlər söndürülüb. Android 13 və daha yeni versiyalarda uzun arxa fon yükləmələri üçün onlar tələb olunur.',
-			'downloads.backgroundWarning.reasonDataSaver' => 'Data Saver aktivdir və bu, mobil internetdə arxa fon yükləmələrini bloklayır. Wi-Fi ilə yükləmələr işləməlidir.',
-			'downloads.backgroundWarning.reasonOemUnknown' => 'Plezy arxa fonda olarkən yükləmələr dəfələrlə dayandı. Plezy-nin batareya və ya arxa fon istifadəsi tənzimləmələrini yoxlayın.',
-			'downloads.backgroundWarning.openSettings' => 'Tənzimləmələri aç',
-			'downloads.backgroundWarning.stillNotWorking' => 'Cihaza özəl kömək',
-			'downloads.backgroundWarning.stillNotWorkingDescription' => 'Cihazınız üçün addımlara baxın və ya problem davam edərsə Tənzimləmələr › Jurnallara bax bölməsindən jurnal göndərin.',
-			'downloads.backgroundWarning.dialogTitle' => 'Yükləmələr tamamlanmaya bilər',
-			'downloads.backgroundWarning.dialogDownloadAnyway' => 'Yenə də yüklə',
-			'downloads.backgroundWarning.dialogFixFirst' => 'Əvvəlcə bunu düzəlt',
-			'downloads.backgroundWarning.statusTile' => 'Arxa fonda yükləmələr',
-			'downloads.backgroundWarning.statusOk' => 'Arxa fonda işləməyə icazə verilir',
-			'downloads.backgroundWarning.statusBlocked' => 'Sistem tənzimləmələri ilə bloklanıb',
-			'downloads.backgroundWarning.statusDegraded' => 'Sistem tənzimləmələri ilə məhdudlaşdırılıb',
-			'downloads.backgroundWarning.statusUnknown' => 'Hələ yoxlanılmayıb',
-			'downloads.backgroundWarning.settingsUnavailable' => 'Bu cihazda sistem tənzimləmələri açıla bilmədi',
-			'downloads.backgroundWarning.linkUnavailable' => 'Bu cihazda dontkillmyapp.com açıla bilmədi',
-			'downloads.options' => 'Yükləmə seçimləri',
+			'downloads.syncRuleSignInRequired' => 'Daxil olmaq tÉ™lÉ™b olunur',
+			'downloads.syncRuleAccessDenied' => 'GiriÅŸ rÉ™dd edildi',
+			'downloads.syncRuleNotAvailableForProfile' => 'Cari profil Ã¼Ã§Ã¼n É™lÃ§atan deyil',
+			'downloads.syncRuleUnknownServer' => 'BilinmÉ™yÉ™n server',
+			'downloads.syncRuleListCreated' => 'EynilÉ™ÅŸdirmÉ™ qaydasÄ± yaradÄ±ldÄ±',
+			'downloads.backgroundWarning.bannerBlocked' => 'TÉ™tbiqdÉ™n Ã§Ä±xdÄ±qda yÃ¼klÉ™mÉ™lÉ™r dayanacaq',
+			'downloads.backgroundWarning.bannerDegraded' => 'Arxa fonda yÃ¼klÉ™mÉ™lÉ™r mÉ™hdudlaÅŸdÄ±rÄ±la bilÉ™r',
+			'downloads.backgroundWarning.bannerAction' => 'ÆtraflÄ±',
+			'downloads.backgroundWarning.sheetTitle' => 'Arxa fonda yÃ¼klÉ™mÉ™lÉ™r bloklanÄ±b',
+			'downloads.backgroundWarning.sheetTitleDegraded' => 'Arxa fonda yÃ¼klÉ™mÉ™lÉ™r mÉ™hdudlaÅŸdÄ±rÄ±la bilÉ™r',
+			'downloads.backgroundWarning.sheetIntro' => 'Android Frenzy-nin arxa fonda etibarlÄ± ÅŸÉ™kildÉ™ yÃ¼klÉ™mÉ™sinÉ™ mane olur.',
+			'downloads.backgroundWarning.sheetIntroDegraded' => 'CihazÄ±nÄ±z Frenzy-nin arxa fonda nÉ™ vaxt yÃ¼klÉ™yÉ™ bilÉ™cÉ™yini mÉ™hdudlaÅŸdÄ±rÄ±r.',
+			'downloads.backgroundWarning.reasonBackgroundRestricted' => 'Frenzy-nin arxa fon istifadÉ™si mÉ™hdudlaÅŸdÄ±rÄ±lÄ±b. Batareya vÉ™ ya arxa fon istifadÉ™sini "MÉ™hdudiyyÉ™tsiz" edin.',
+			'downloads.backgroundWarning.reasonStandbyRestricted' => 'Android Frenzy-ni mÉ™hdud gÃ¶zlÉ™mÉ™ rejiminÉ™ salÄ±b. Batareya istifadÉ™sini "MÉ™hdudiyyÉ™tsiz" edin.',
+			'downloads.backgroundWarning.reasonDownloadChannelBlocked' => 'YÃ¼klÉ™mÉ™ bildiriÅŸlÉ™ri sÃ¶ndÃ¼rÃ¼lÃ¼b, ona gÃ¶rÉ™ gediÅŸat vÉ™ idarÉ™etmÉ™lÉ™r É™lÃ§atan olmaya bilÉ™r.',
+			'downloads.backgroundWarning.reasonNotificationsDisabled' => 'BildiriÅŸlÉ™r sÃ¶ndÃ¼rÃ¼lÃ¼b. Android 13 vÉ™ daha yeni versiyalarda uzun arxa fon yÃ¼klÉ™mÉ™lÉ™ri Ã¼Ã§Ã¼n onlar tÉ™lÉ™b olunur.',
+			'downloads.backgroundWarning.reasonDataSaver' => 'Data Saver aktivdir vÉ™ bu, mobil internetdÉ™ arxa fon yÃ¼klÉ™mÉ™lÉ™rini bloklayÄ±r. Wi-Fi ilÉ™ yÃ¼klÉ™mÉ™lÉ™r iÅŸlÉ™mÉ™lidir.',
+			'downloads.backgroundWarning.reasonOemUnknown' => 'Frenzy arxa fonda olarkÉ™n yÃ¼klÉ™mÉ™lÉ™r dÉ™fÉ™lÉ™rlÉ™ dayandÄ±. Frenzy-nin batareya vÉ™ ya arxa fon istifadÉ™si tÉ™nzimlÉ™mÉ™lÉ™rini yoxlayÄ±n.',
+			'downloads.backgroundWarning.openSettings' => 'TÉ™nzimlÉ™mÉ™lÉ™ri aÃ§',
+			'downloads.backgroundWarning.stillNotWorking' => 'Cihaza Ã¶zÉ™l kÃ¶mÉ™k',
+			'downloads.backgroundWarning.stillNotWorkingDescription' => 'CihazÄ±nÄ±z Ã¼Ã§Ã¼n addÄ±mlara baxÄ±n vÉ™ ya problem davam edÉ™rsÉ™ TÉ™nzimlÉ™mÉ™lÉ™r â€º Jurnallara bax bÃ¶lmÉ™sindÉ™n jurnal gÃ¶ndÉ™rin.',
+			'downloads.backgroundWarning.dialogTitle' => 'YÃ¼klÉ™mÉ™lÉ™r tamamlanmaya bilÉ™r',
+			'downloads.backgroundWarning.dialogDownloadAnyway' => 'YenÉ™ dÉ™ yÃ¼klÉ™',
+			'downloads.backgroundWarning.dialogFixFirst' => 'ÆvvÉ™lcÉ™ bunu dÃ¼zÉ™lt',
+			'downloads.backgroundWarning.statusTile' => 'Arxa fonda yÃ¼klÉ™mÉ™lÉ™r',
+			'downloads.backgroundWarning.statusOk' => 'Arxa fonda iÅŸlÉ™mÉ™yÉ™ icazÉ™ verilir',
+			'downloads.backgroundWarning.statusBlocked' => 'Sistem tÉ™nzimlÉ™mÉ™lÉ™ri ilÉ™ bloklanÄ±b',
+			'downloads.backgroundWarning.statusDegraded' => 'Sistem tÉ™nzimlÉ™mÉ™lÉ™ri ilÉ™ mÉ™hdudlaÅŸdÄ±rÄ±lÄ±b',
+			'downloads.backgroundWarning.statusUnknown' => 'HÉ™lÉ™ yoxlanÄ±lmayÄ±b',
+			'downloads.backgroundWarning.settingsUnavailable' => 'Bu cihazda sistem tÉ™nzimlÉ™mÉ™lÉ™ri aÃ§Ä±la bilmÉ™di',
+			'downloads.backgroundWarning.linkUnavailable' => 'Bu cihazda dontkillmyapp.com aÃ§Ä±la bilmÉ™di',
+			'downloads.options' => 'YÃ¼klÉ™mÉ™ seÃ§imlÉ™ri',
 			'downloads.groupings.library' => 'Kitabxana',
 			'downloads.groupings.collections' => 'Kolleksiyalar',
-			'downloads.unknownLibrary' => 'Məlum olmayan kitabxana',
-			'downloads.unknownShow' => 'Məlum olmayan serial',
-			'downloads.unknownSeason' => 'Məlum olmayan mövsüm',
-			'downloads.unknownAlbum' => 'Məlum olmayan albom',
-			'downloads.completedOfTotal' => ({required Object completed, required Object total}) => '${completed}/${total} tamamlandı',
-			'downloads.errorFileNotFound' => 'Fayl tapılmadı (404)',
-			'downloads.errorDownloadNotAllowed' => 'Server yükləməyə icazə vermir (403)',
-			'downloads.errorDownloadFailed' => 'Yükləmə uğursuz oldu',
-			'downloads.errorDownloadFailedWithReason' => ({required Object reason}) => 'Yükləmə uğursuz oldu: ${reason}',
-			'downloads.errorHttpStatus' => ({required Object status}) => 'Yükləmə uğursuz oldu (HTTP ${status})',
-			'downloads.errorPostProcessing' => ({required Object reason}) => 'Sonrakı emal uğursuz oldu: ${reason}',
-			'downloads.reasonFileNotSaved' => 'fayl bu cihazda saxlanıla bilmədi',
-			'downloads.reasonCannotResume' => 'yarımçıq yükləməni davam etdirmək mümkün olmadı',
-			'downloads.reasonDeviceStorageFull' => 'bu cihazda yer qalmayıb',
-			'downloads.notificationDownloading' => 'Yüklənir...',
-			'downloads.notificationComplete' => 'Yükləmə tamamlandı',
-			'downloads.notificationPaused' => 'Yükləmə dayandırıldı',
-			'shaders.title' => 'Şeyderlər',
-			'shaders.noShaderDescription' => 'Video təkmilləşdirməsi yoxdur',
-			'shaders.nvscalerDescription' => 'Daha kəskin video üçün NVIDIA miqyaslaması',
+			'downloads.unknownLibrary' => 'MÉ™lum olmayan kitabxana',
+			'downloads.unknownShow' => 'MÉ™lum olmayan serial',
+			'downloads.unknownSeason' => 'MÉ™lum olmayan mÃ¶vsÃ¼m',
+			'downloads.unknownAlbum' => 'MÉ™lum olmayan albom',
+			'downloads.completedOfTotal' => ({required Object completed, required Object total}) => '${completed}/${total} tamamlandÄ±',
+			'downloads.errorFileNotFound' => 'Fayl tapÄ±lmadÄ± (404)',
+			'downloads.errorDownloadNotAllowed' => 'Server yÃ¼klÉ™mÉ™yÉ™ icazÉ™ vermir (403)',
+			'downloads.errorDownloadFailed' => 'YÃ¼klÉ™mÉ™ uÄŸursuz oldu',
+			'downloads.errorDownloadFailedWithReason' => ({required Object reason}) => 'YÃ¼klÉ™mÉ™ uÄŸursuz oldu: ${reason}',
+			'downloads.errorHttpStatus' => ({required Object status}) => 'YÃ¼klÉ™mÉ™ uÄŸursuz oldu (HTTP ${status})',
+			'downloads.errorPostProcessing' => ({required Object reason}) => 'SonrakÄ± emal uÄŸursuz oldu: ${reason}',
+			'downloads.reasonFileNotSaved' => 'fayl bu cihazda saxlanÄ±la bilmÉ™di',
+			'downloads.reasonCannotResume' => 'yarÄ±mÃ§Ä±q yÃ¼klÉ™mÉ™ni davam etdirmÉ™k mÃ¼mkÃ¼n olmadÄ±',
+			'downloads.reasonDeviceStorageFull' => 'bu cihazda yer qalmayÄ±b',
+			'downloads.notificationDownloading' => 'YÃ¼klÉ™nir...',
+			'downloads.notificationComplete' => 'YÃ¼klÉ™mÉ™ tamamlandÄ±',
+			'downloads.notificationPaused' => 'YÃ¼klÉ™mÉ™ dayandÄ±rÄ±ldÄ±',
+			'shaders.title' => 'ÅžeyderlÉ™r',
+			'shaders.noShaderDescription' => 'Video tÉ™kmillÉ™ÅŸdirmÉ™si yoxdur',
+			'shaders.nvscalerDescription' => 'Daha kÉ™skin video Ã¼Ã§Ã¼n NVIDIA miqyaslamasÄ±',
 			'shaders.artcnnVariantNeutral' => 'Neytral',
-			'shaders.artcnnVariantDenoise' => 'Küyün aradan qaldırılması',
-			'shaders.artcnnVariantDenoiseSharpen' => 'Küyün aradan qaldırılması + Kəskinləşdirmə',
-			'shaders.qualityFast' => 'Sürətli',
-			'shaders.qualityHQ' => 'Yüksək keyfiyyət',
+			'shaders.artcnnVariantDenoise' => 'KÃ¼yÃ¼n aradan qaldÄ±rÄ±lmasÄ±',
+			'shaders.artcnnVariantDenoiseSharpen' => 'KÃ¼yÃ¼n aradan qaldÄ±rÄ±lmasÄ± + KÉ™skinlÉ™ÅŸdirmÉ™',
+			'shaders.qualityFast' => 'SÃ¼rÉ™tli',
+			'shaders.qualityHQ' => 'YÃ¼ksÉ™k keyfiyyÉ™t',
 			'shaders.mode' => 'Rejim',
-			'shaders.importShader' => 'Şeyder idxal et',
-			'shaders.customShaderDescription' => 'Xüsusi GLSL şeyderi',
-			'shaders.shaderImported' => 'Şeyder idxal edildi',
-			'shaders.shaderImportFailed' => 'Şeyder idxal edilə bilmədi',
-			'shaders.deleteShader' => 'Şeyderi sil',
+			'shaders.importShader' => 'Åžeyder idxal et',
+			'shaders.customShaderDescription' => 'XÃ¼susi GLSL ÅŸeyderi',
+			'shaders.shaderImported' => 'Åžeyder idxal edildi',
+			'shaders.shaderImportFailed' => 'Åžeyder idxal edilÉ™ bilmÉ™di',
+			'shaders.deleteShader' => 'Åžeyderi sil',
 			'shaders.deleteShaderConfirm' => ({required Object name}) => '"${name}" silinsin?',
-			'companionRemote.title' => 'Köməkçi pult',
-			'companionRemote.connectedTo' => ({required Object name}) => '${name} cihazına qoşuldu',
-			'companionRemote.unknownDevice' => 'Bilinməyən cihaz',
-			'companionRemote.session.startingServer' => 'Pult serveri başladılır...',
-			'companionRemote.session.hostAddress' => 'Əsas cihaz ünvanı',
-			'companionRemote.session.connected' => 'Qoşuldu',
+			'companionRemote.title' => 'KÃ¶mÉ™kÃ§i pult',
+			'companionRemote.connectedTo' => ({required Object name}) => '${name} cihazÄ±na qoÅŸuldu',
+			'companionRemote.unknownDevice' => 'BilinmÉ™yÉ™n cihaz',
+			'companionRemote.session.startingServer' => 'Pult serveri baÅŸladÄ±lÄ±r...',
+			'companionRemote.session.hostAddress' => 'Æsas cihaz Ã¼nvanÄ±',
+			'companionRemote.session.connected' => 'QoÅŸuldu',
 			'companionRemote.session.serverRunning' => 'Pult serveri aktivdir',
-			'companionRemote.session.serverStopped' => 'Pult serveri dayandırıldı',
-			'companionRemote.session.serverRunningDescription' => 'Şəbəkənizdəki mobil cihazlar qoşula bilər',
-			'companionRemote.session.serverStoppedDescription' => 'Mobil cihazların qoşulmasına icazə vermək üçün serveri başladın',
-			'companionRemote.session.usePhoneToControl' => 'Bu tətbiqi idarə etmək üçün mobil cihazınızı istifadə edin',
-			'companionRemote.session.startServer' => 'Serveri başlat',
-			'companionRemote.session.stopServer' => 'Serveri dayandır',
-			'companionRemote.session.minimize' => 'Yığ',
-			'companionRemote.session.manualAddressHint' => 'Əl ilə bağlantı ünvanı:',
-			'companionRemote.pairing.discoveryDescription' => 'Eyni Plex hesabına sahib Plezy cihazları burada görünür',
+			'companionRemote.session.serverStopped' => 'Pult serveri dayandÄ±rÄ±ldÄ±',
+			'companionRemote.session.serverRunningDescription' => 'ÅžÉ™bÉ™kÉ™nizdÉ™ki mobil cihazlar qoÅŸula bilÉ™r',
+			'companionRemote.session.serverStoppedDescription' => 'Mobil cihazlarÄ±n qoÅŸulmasÄ±na icazÉ™ vermÉ™k Ã¼Ã§Ã¼n serveri baÅŸladÄ±n',
+			'companionRemote.session.usePhoneToControl' => 'Bu tÉ™tbiqi idarÉ™ etmÉ™k Ã¼Ã§Ã¼n mobil cihazÄ±nÄ±zÄ± istifadÉ™ edin',
+			'companionRemote.session.startServer' => 'Serveri baÅŸlat',
+			'companionRemote.session.stopServer' => 'Serveri dayandÄ±r',
+			'companionRemote.session.minimize' => 'YÄ±ÄŸ',
+			'companionRemote.session.manualAddressHint' => 'Æl ilÉ™ baÄŸlantÄ± Ã¼nvanÄ±:',
+			'companionRemote.pairing.discoveryDescription' => 'Eyni Plex hesabÄ±na sahib Frenzy cihazlarÄ± burada gÃ¶rÃ¼nÃ¼r',
 			'companionRemote.pairing.hostAddressHint' => '192.168.1.100:48632',
-			'companionRemote.pairing.connecting' => 'Qoşulunur...',
-			'companionRemote.pairing.searchingForDevices' => 'Cihazlar axtarılır...',
-			'companionRemote.pairing.noDevicesFound' => 'Şəbəkənizdə cihaz tapılmadı',
-			'companionRemote.pairing.noDevicesHint' => 'Masaüstündə Plezy-ni açın və eyni Wi-Fi-dan istifadə edin',
-			'companionRemote.pairing.availableDevices' => 'Əlçatan cihazlar',
-			'companionRemote.pairing.manualConnection' => 'Əl ilə qoşulma',
-			'companionRemote.pairing.cryptoInitFailed' => 'Təhlükəsiz qoşulma başladılarkən xəta. Əvvəlcə Plex-ə daxil olun.',
-			'companionRemote.pairing.validationHostRequired' => 'Lütfən əsas cihaz ünvanını daxil edin',
-			'companionRemote.pairing.validationHostFormat' => 'Format IP:port şəklində olmalıdır',
-			'companionRemote.pairing.connectionTimedOut' => 'Qoşulma vaxtı bitdi. Hər iki cihazda eyni şəbəkədən istifadə edin.',
-			'companionRemote.pairing.sessionNotFound' => 'Cihaz tapılmadı.',
-			'companionRemote.pairing.authFailed' => 'Kimlik doğrulanması uğursuz oldu.',
-			'companionRemote.pairing.failedToConnect' => ({required Object error}) => 'Qoşulma uğursuz oldu: ${error}',
-			'companionRemote.remote.disconnectConfirm' => 'Pult seansından ayrılmaq istəyirsiniz?',
-			'companionRemote.remote.reconnecting' => 'Yenidən qoşulunur...',
-			'companionRemote.remote.attemptOf' => ({required Object current}) => 'Cəhd ${current} / 5',
-			'companionRemote.remote.retryNow' => 'İndi təzədən cəhd et',
+			'companionRemote.pairing.connecting' => 'QoÅŸulunur...',
+			'companionRemote.pairing.searchingForDevices' => 'Cihazlar axtarÄ±lÄ±r...',
+			'companionRemote.pairing.noDevicesFound' => 'ÅžÉ™bÉ™kÉ™nizdÉ™ cihaz tapÄ±lmadÄ±',
+			'companionRemote.pairing.noDevicesHint' => 'MasaÃ¼stÃ¼ndÉ™ Frenzy-ni aÃ§Ä±n vÉ™ eyni Wi-Fi-dan istifadÉ™ edin',
+			'companionRemote.pairing.availableDevices' => 'ÆlÃ§atan cihazlar',
+			'companionRemote.pairing.manualConnection' => 'Æl ilÉ™ qoÅŸulma',
+			'companionRemote.pairing.cryptoInitFailed' => 'TÉ™hlÃ¼kÉ™siz qoÅŸulma baÅŸladÄ±larkÉ™n xÉ™ta. ÆvvÉ™lcÉ™ Plex-É™ daxil olun.',
+			'companionRemote.pairing.validationHostRequired' => 'LÃ¼tfÉ™n É™sas cihaz Ã¼nvanÄ±nÄ± daxil edin',
+			'companionRemote.pairing.validationHostFormat' => 'Format IP:port ÅŸÉ™klindÉ™ olmalÄ±dÄ±r',
+			'companionRemote.pairing.connectionTimedOut' => 'QoÅŸulma vaxtÄ± bitdi. HÉ™r iki cihazda eyni ÅŸÉ™bÉ™kÉ™dÉ™n istifadÉ™ edin.',
+			'companionRemote.pairing.sessionNotFound' => 'Cihaz tapÄ±lmadÄ±.',
+			'companionRemote.pairing.authFailed' => 'Kimlik doÄŸrulanmasÄ± uÄŸursuz oldu.',
+			'companionRemote.pairing.failedToConnect' => ({required Object error}) => 'QoÅŸulma uÄŸursuz oldu: ${error}',
+			'companionRemote.remote.disconnectConfirm' => 'Pult seansÄ±ndan ayrÄ±lmaq istÉ™yirsiniz?',
+			'companionRemote.remote.reconnecting' => 'YenidÉ™n qoÅŸulunur...',
+			'companionRemote.remote.attemptOf' => ({required Object current}) => 'CÉ™hd ${current} / 5',
+			'companionRemote.remote.retryNow' => 'Ä°ndi tÉ™zÉ™dÉ™n cÉ™hd et',
 			'companionRemote.remote.tabRemote' => 'Pult',
 			'companionRemote.remote.tabPlay' => 'Oynat',
-			'companionRemote.remote.tabMore' => 'Daha çox',
+			'companionRemote.remote.tabMore' => 'Daha Ã§ox',
 			'companionRemote.remote.menu' => 'Menyu',
 			'companionRemote.remote.tabNavigation' => 'Naviqasiya',
-			'companionRemote.remote.tabDiscover' => 'Kəşf et',
+			'companionRemote.remote.tabDiscover' => 'KÉ™ÅŸf et',
 			'companionRemote.remote.tabLibraries' => 'Kitabxanalar',
 			'companionRemote.remote.tabSearch' => 'Axtar',
-			'companionRemote.remote.tabDownloads' => 'Yükləmələr',
-			'companionRemote.remote.tabSettings' => 'Tənzimləmələr',
-			'companionRemote.remote.previous' => 'Əvvəlki',
-			'companionRemote.remote.playPause' => 'Oynat/Fasilə',
-			'companionRemote.remote.next' => 'Növbəti',
+			'companionRemote.remote.tabDownloads' => 'YÃ¼klÉ™mÉ™lÉ™r',
+			'companionRemote.remote.tabSettings' => 'TÉ™nzimlÉ™mÉ™lÉ™r',
+			'companionRemote.remote.previous' => 'ÆvvÉ™lki',
+			'companionRemote.remote.playPause' => 'Oynat/FasilÉ™',
+			'companionRemote.remote.next' => 'NÃ¶vbÉ™ti',
 			'companionRemote.remote.seekBack' => 'Geri sar',
 			'companionRemote.remote.stop' => 'Saxla',
-			'companionRemote.remote.seekForward' => 'İrəli sar',
-			'companionRemote.remote.volume' => 'Səs',
+			'companionRemote.remote.seekForward' => 'Ä°rÉ™li sar',
+			'companionRemote.remote.volume' => 'SÉ™s',
 			'companionRemote.remote.volumeDown' => 'Azalt',
-			'companionRemote.remote.volumeUp' => 'Artır',
+			'companionRemote.remote.volumeUp' => 'ArtÄ±r',
 			'companionRemote.remote.fullscreen' => 'Tam ekran',
-			'companionRemote.remote.subtitles' => 'Altyazılar',
-			'companionRemote.remote.audio' => 'Səs',
-			'companionRemote.remote.searchHint' => 'Masaüstündə axtar...',
-			'companionRemote.errors.noNetworkInterface' => 'Şəbəkə interfeysi tapılmadı',
-			'companionRemote.errors.authenticationFailed' => 'Kimlik doğrulanması uğursuz oldu',
-			'companionRemote.errors.serverStartFailed' => ({required Object error}) => 'Pult serveri başladıla bilmədi: ${error}',
-			'companionRemote.errors.commandFailed' => ({required Object error}) => 'Pult əmri göndərilə bilmədi: ${error}',
-			'companionRemote.errors.joinTimedOut' => 'Seansa qoşulma vaxtı bitdi',
-			'companionRemote.errors.failedToConnectAnyAddress' => 'Heç bir ünvana qoşuluna bilmədi',
-			'companionRemote.errors.connectionLostAfterAttempts' => ({required Object attempts}) => '${attempts} cəhddən sonra əlaqə kəsildi',
-			'companionRemote.errors.connectionLost' => 'Əlaqə kəsildi',
-			'companionRemote.closedBeforeAuth' => 'Bağlantı autentifikasiyadan əvvəl bağlandı',
-			'videoSettings.playbackSpeed' => 'Oynatma sürəti',
+			'companionRemote.remote.subtitles' => 'AltyazÄ±lar',
+			'companionRemote.remote.audio' => 'SÉ™s',
+			'companionRemote.remote.searchHint' => 'MasaÃ¼stÃ¼ndÉ™ axtar...',
+			'companionRemote.errors.noNetworkInterface' => 'ÅžÉ™bÉ™kÉ™ interfeysi tapÄ±lmadÄ±',
+			'companionRemote.errors.authenticationFailed' => 'Kimlik doÄŸrulanmasÄ± uÄŸursuz oldu',
+			'companionRemote.errors.serverStartFailed' => ({required Object error}) => 'Pult serveri baÅŸladÄ±la bilmÉ™di: ${error}',
+			'companionRemote.errors.commandFailed' => ({required Object error}) => 'Pult É™mri gÃ¶ndÉ™rilÉ™ bilmÉ™di: ${error}',
+			'companionRemote.errors.joinTimedOut' => 'Seansa qoÅŸulma vaxtÄ± bitdi',
+			'companionRemote.errors.failedToConnectAnyAddress' => 'HeÃ§ bir Ã¼nvana qoÅŸuluna bilmÉ™di',
+			'companionRemote.errors.connectionLostAfterAttempts' => ({required Object attempts}) => '${attempts} cÉ™hddÉ™n sonra É™laqÉ™ kÉ™sildi',
+			'companionRemote.errors.connectionLost' => 'ÆlaqÉ™ kÉ™sildi',
+			'companionRemote.closedBeforeAuth' => 'BaÄŸlantÄ± autentifikasiyadan É™vvÉ™l baÄŸlandÄ±',
+			'videoSettings.playbackSpeed' => 'Oynatma sÃ¼rÉ™ti',
 			'videoSettings.normalSpeed' => 'Normal',
 			'videoSettings.sleepTimerActive' => ({required Object duration}) => 'Aktivdir (${duration})',
 			'videoSettings.zoom' => 'Miqyas',
 			'videoSettings.sleepTimer' => 'Yuxu taymeri',
-			'videoSettings.audioSync' => 'Səs sinxronizasiyası',
-			'videoSettings.subtitleSync' => 'Altyazı sinxronizasiyası',
+			'videoSettings.audioSync' => 'SÉ™s sinxronizasiyasÄ±',
+			'videoSettings.subtitleSync' => 'AltyazÄ± sinxronizasiyasÄ±',
 			'videoSettings.hdr' => 'HDR',
-			'videoSettings.hdrUnsupported' => 'HDR burada əlçatan deyil — bu masaüstü kompozitoru və ya video çıxışı onu ötürə bilmir.',
-			'videoSettings.hdrToneMapping' => 'HDR ton uyğunlaşdırması',
+			'videoSettings.hdrUnsupported' => 'HDR burada É™lÃ§atan deyil â€” bu masaÃ¼stÃ¼ kompozitoru vÉ™ ya video Ã§Ä±xÄ±ÅŸÄ± onu Ã¶tÃ¼rÉ™ bilmir.',
+			'videoSettings.hdrToneMapping' => 'HDR ton uyÄŸunlaÅŸdÄ±rmasÄ±',
 			'videoSettings.hdrToneMappingCompositor' => 'Kompozitor',
-			'videoSettings.hdrToneMappingCompositorDescription' => 'Mənbənin HDR metaməlumatlarını dəyişmədən ötür və ton uyğunlaşdırmasını masaüstü kompozitoruna həvalə et.',
-			'videoSettings.hdrToneMappingPlayer' => 'Oynadıcı',
-			'videoSettings.hdrToneMappingPlayerDescription' => 'Oynadıcıda tonları ekranın pik parlaqlığına uyğunlaşdır, sonra nəticəni kompozitora bildir.',
-			'videoSettings.hdrToneMappingFailed' => 'HDR ton uyğunlaşdırmasını dəyişmək olmadı — əvvəlki rejim hələ də aktivdir.',
-			'videoSettings.audioOutput' => 'Səs çıxışı',
-			'videoSettings.performanceOverlay' => 'Məhsuldarlıq paneli',
+			'videoSettings.hdrToneMappingCompositorDescription' => 'MÉ™nbÉ™nin HDR metamÉ™lumatlarÄ±nÄ± dÉ™yiÅŸmÉ™dÉ™n Ã¶tÃ¼r vÉ™ ton uyÄŸunlaÅŸdÄ±rmasÄ±nÄ± masaÃ¼stÃ¼ kompozitoruna hÉ™valÉ™ et.',
+			'videoSettings.hdrToneMappingPlayer' => 'OynadÄ±cÄ±',
+			'videoSettings.hdrToneMappingPlayerDescription' => 'OynadÄ±cÄ±da tonlarÄ± ekranÄ±n pik parlaqlÄ±ÄŸÄ±na uyÄŸunlaÅŸdÄ±r, sonra nÉ™ticÉ™ni kompozitora bildir.',
+			'videoSettings.hdrToneMappingFailed' => 'HDR ton uyÄŸunlaÅŸdÄ±rmasÄ±nÄ± dÉ™yiÅŸmÉ™k olmadÄ± â€” É™vvÉ™lki rejim hÉ™lÉ™ dÉ™ aktivdir.',
+			'videoSettings.audioOutput' => 'SÉ™s Ã§Ä±xÄ±ÅŸÄ±',
+			'videoSettings.performanceOverlay' => 'MÉ™hsuldarlÄ±q paneli',
 			'videoSettings.audioOutputDolbyAtmos' => 'Dolby Atmos',
 			'videoSettings.audioOutputDolbyAudio' => 'Dolby Audio',
-			'videoSettings.audioOutputSurround' => 'Əhatəli səs',
-			'videoSettings.audioOutputSpatial' => 'Məkan səsi',
+			'videoSettings.audioOutputSurround' => 'ÆhatÉ™li sÉ™s',
+			'videoSettings.audioOutputSpatial' => 'MÉ™kan sÉ™si',
 			'videoSettings.audioOutputStereo' => 'Stereo',
-			'videoSettings.audioNormalization' => 'Səsin gurluğunu normallaşdır',
-			'videoSettings.audioNormalizationDisablesPassthrough' => 'Səsi PCM-ə dekodlayır; bu aktivkən birbaşa ötürmə söndürülür',
-			'performanceOverlay.color' => 'Rəng',
-			'performanceOverlay.performance' => 'Məhsuldarlıq',
+			'videoSettings.audioNormalization' => 'SÉ™sin gurluÄŸunu normallaÅŸdÄ±r',
+			'videoSettings.audioNormalizationDisablesPassthrough' => 'SÉ™si PCM-É™ dekodlayÄ±r; bu aktivkÉ™n birbaÅŸa Ã¶tÃ¼rmÉ™ sÃ¶ndÃ¼rÃ¼lÃ¼r',
+			'performanceOverlay.color' => 'RÉ™ng',
+			'performanceOverlay.performance' => 'MÉ™hsuldarlÄ±q',
 			'performanceOverlay.buffer' => 'Bufer',
-			'performanceOverlay.app' => 'Tətbiq',
-			'performanceOverlay.decoder' => 'Çözücü',
-			'performanceOverlay.rawDecoder' => 'Xam çözücü',
-			'performanceOverlay.tunneling' => 'Tünelləmə',
-			'performanceOverlay.passthrough' => 'Birbaşa ötürmə',
-			'performanceOverlay.aspect' => 'Nisbət',
-			'performanceOverlay.rotation' => 'Dönmə',
-			'performanceOverlay.dvSource' => 'DV mənbəyi',
+			'performanceOverlay.app' => 'TÉ™tbiq',
+			'performanceOverlay.decoder' => 'Ã‡Ã¶zÃ¼cÃ¼',
+			'performanceOverlay.rawDecoder' => 'Xam Ã§Ã¶zÃ¼cÃ¼',
+			'performanceOverlay.tunneling' => 'TÃ¼nellÉ™mÉ™',
+			'performanceOverlay.passthrough' => 'BirbaÅŸa Ã¶tÃ¼rmÉ™',
+			'performanceOverlay.aspect' => 'NisbÉ™t',
+			'performanceOverlay.rotation' => 'DÃ¶nmÉ™',
+			'performanceOverlay.dvSource' => 'DV mÉ™nbÉ™yi',
 			'performanceOverlay.dvPath' => 'DV yolu',
-			'performanceOverlay.dvRouteDecoder' => 'Dolby Vision çözücüsü',
-			'performanceOverlay.dvRouteDecoderP81' => 'Dolby Vision çözücüsü (P7→8.1)',
-			'performanceOverlay.dvRouteBaseLayer' => 'Baza təbəqə',
-			'performanceOverlay.dvRouteBaseLayerHdr10' => 'HDR10 baza təbəqə',
-			'performanceOverlay.dvRouteBaseLayerHlg' => 'HLG baza təbəqə',
-			'performanceOverlay.dvRouteBaseLayerSdr' => 'SDR baza təbəqə',
-			'performanceOverlay.dvRouteReshaped' => 'RPU ilə yenidən formalaşdırılıb (gpu-next)',
-			'performanceOverlay.p7Conversion' => 'P7 çevrilməsi',
-			'performanceOverlay.sampleRate' => 'Diskretləşdirmə tezliyi',
-			'performanceOverlay.pixelFormat' => 'Piksel formatı',
-			'performanceOverlay.hwFormat' => 'HW formatı',
+			'performanceOverlay.dvRouteDecoder' => 'Dolby Vision Ã§Ã¶zÃ¼cÃ¼sÃ¼',
+			'performanceOverlay.dvRouteDecoderP81' => 'Dolby Vision Ã§Ã¶zÃ¼cÃ¼sÃ¼ (P7â†’8.1)',
+			'performanceOverlay.dvRouteBaseLayer' => 'Baza tÉ™bÉ™qÉ™',
+			'performanceOverlay.dvRouteBaseLayerHdr10' => 'HDR10 baza tÉ™bÉ™qÉ™',
+			'performanceOverlay.dvRouteBaseLayerHlg' => 'HLG baza tÉ™bÉ™qÉ™',
+			'performanceOverlay.dvRouteBaseLayerSdr' => 'SDR baza tÉ™bÉ™qÉ™',
+			'performanceOverlay.dvRouteReshaped' => 'RPU ilÉ™ yenidÉ™n formalaÅŸdÄ±rÄ±lÄ±b (gpu-next)',
+			'performanceOverlay.p7Conversion' => 'P7 Ã§evrilmÉ™si',
+			'performanceOverlay.sampleRate' => 'DiskretlÉ™ÅŸdirmÉ™ tezliyi',
+			'performanceOverlay.pixelFormat' => 'Piksel formatÄ±',
+			'performanceOverlay.hwFormat' => 'HW formatÄ±',
 			'performanceOverlay.matrix' => 'Matrisa',
-			'performanceOverlay.primaries' => 'Əsas rənglər',
-			'performanceOverlay.transfer' => 'Ötürmə',
+			'performanceOverlay.primaries' => 'Æsas rÉ™nglÉ™r',
+			'performanceOverlay.transfer' => 'Ã–tÃ¼rmÉ™',
 			'performanceOverlay.renderFps' => 'Emal FPS-i',
 			'performanceOverlay.displayFps' => 'Ekran FPS-i',
-			'performanceOverlay.avSync' => 'A/V Eyniləşdirilməsi',
-			'performanceOverlay.dropped' => 'İtirilmiş kadrlar',
-			'performanceOverlay.dvRpus' => 'DV RPU-ları',
+			'performanceOverlay.avSync' => 'A/V EynilÉ™ÅŸdirilmÉ™si',
+			'performanceOverlay.dropped' => 'Ä°tirilmiÅŸ kadrlar',
+			'performanceOverlay.dvRpus' => 'DV RPU-larÄ±',
 			'performanceOverlay.dvRpuAverage' => 'DV RPU Ort.',
-			'performanceOverlay.dvSampleAverage' => 'DV Nümunə Ort.',
+			'performanceOverlay.dvSampleAverage' => 'DV NÃ¼munÉ™ Ort.',
 			'performanceOverlay.maxLuma' => 'Maks Luma',
 			'performanceOverlay.minLuma' => 'Min Luma',
 			'performanceOverlay.maxCll' => 'MaxCLL',
 			'performanceOverlay.maxFall' => 'MaxFALL',
-			'performanceOverlay.cacheUsed' => 'İstifadə olunan keş',
-			'performanceOverlay.cacheLimit' => 'Keş limiti',
-			'performanceOverlay.speed' => 'Sürət',
-			'performanceOverlay.player' => 'Oynadıcı',
-			'performanceOverlay.memory' => 'Yaddaş',
-			'performanceOverlay.uiFps' => 'Arayüz (UI) FPS-i',
+			'performanceOverlay.cacheUsed' => 'Ä°stifadÉ™ olunan keÅŸ',
+			'performanceOverlay.cacheLimit' => 'KeÅŸ limiti',
+			'performanceOverlay.speed' => 'SÃ¼rÉ™t',
+			'performanceOverlay.player' => 'OynadÄ±cÄ±',
+			'performanceOverlay.memory' => 'YaddaÅŸ',
+			'performanceOverlay.uiFps' => 'ArayÃ¼z (UI) FPS-i',
 			'performanceOverlay.fps' => 'FPS',
 			'performanceOverlay.decoderAndroidHw' => 'Android HW',
 			'performanceOverlay.decoderNvidiaHw' => 'NVIDIA HW',
 			'performanceOverlay.decoderQualcommHw' => 'Qualcomm HW',
 			'performanceOverlay.decoderMediatekHw' => 'MediaTek HW',
 			'performanceOverlay.decoderExynosHw' => 'Exynos HW',
-			'performanceOverlay.decoderSoftware' => 'Proqram təminatı',
+			'performanceOverlay.decoderSoftware' => 'Proqram tÉ™minatÄ±',
 			_ => null,
 		} ?? switch (path) {
-			'performanceOverlay.decoderHardware' => 'Aparat təminatı',
+			'performanceOverlay.decoderHardware' => 'Aparat tÉ™minatÄ±',
 			'performanceOverlay.tunnelingActive' => 'Aktiv',
-			'performanceOverlay.dvRpuFailed' => ({required Object converted, required Object failures}) => '${converted} (${failures} uğursuz)',
-			'externalPlayer.title' => 'Xarici oynadıcı',
-			'externalPlayer.useExternalPlayer' => 'Xarici oynadıcı istifadə et',
-			'externalPlayer.useExternalPlayerDescription' => 'Videoları başqa tətbiqdə açın',
-			'externalPlayer.selectPlayer' => 'Oynadıcı seç',
-			'externalPlayer.customPlayers' => 'Xüsusi oynadıcılar',
+			'performanceOverlay.dvRpuFailed' => ({required Object converted, required Object failures}) => '${converted} (${failures} uÄŸursuz)',
+			'externalPlayer.title' => 'Xarici oynadÄ±cÄ±',
+			'externalPlayer.useExternalPlayer' => 'Xarici oynadÄ±cÄ± istifadÉ™ et',
+			'externalPlayer.useExternalPlayerDescription' => 'VideolarÄ± baÅŸqa tÉ™tbiqdÉ™ aÃ§Ä±n',
+			'externalPlayer.selectPlayer' => 'OynadÄ±cÄ± seÃ§',
+			'externalPlayer.customPlayers' => 'XÃ¼susi oynadÄ±cÄ±lar',
 			'externalPlayer.systemDefault' => 'Sistem defoltu',
-			'externalPlayer.addCustomPlayer' => 'Xüsusi oynadıcı əlavə et',
-			'externalPlayer.playerName' => 'Oynadıcı adı',
-			'externalPlayer.playerNameHint' => 'Mənim oynadıcım',
-			'externalPlayer.playerCommand' => 'Əmr',
-			'externalPlayer.playerPackage' => 'Paket adı',
+			'externalPlayer.addCustomPlayer' => 'XÃ¼susi oynadÄ±cÄ± É™lavÉ™ et',
+			'externalPlayer.playerName' => 'OynadÄ±cÄ± adÄ±',
+			'externalPlayer.playerNameHint' => 'MÉ™nim oynadÄ±cÄ±m',
+			'externalPlayer.playerCommand' => 'Æmr',
+			'externalPlayer.playerPackage' => 'Paket adÄ±',
 			'externalPlayer.playerUrlScheme' => 'URL sxemi',
-			'externalPlayer.off' => 'Söndürülüb',
-			'externalPlayer.launchFailed' => 'Xarici oynadıcı açıla bilmədi',
-			'externalPlayer.appNotInstalled' => ({required Object name}) => '${name} quraşdırılmayıb',
-			'externalPlayer.playInExternalPlayer' => 'Xarici oynadıcıda oynat',
-			'metadataEdit.editMetadata' => 'Düzəliş et...',
-			'metadataEdit.screenTitle' => 'Meta-məlumatlara düzəliş et',
-			'metadataEdit.basicInfo' => 'Əsas məlumatlar',
-			'metadataEdit.artwork' => 'Şəkillər/Posterlər',
-			'metadataEdit.advancedSettings' => 'Təkmilləşdirilmiş tənzimləmələr',
-			'metadataEdit.title' => 'Başlıq',
-			'metadataEdit.sortTitle' => 'Sıralama başlığı',
-			'metadataEdit.originalTitle' => 'Orijinal başlıq',
-			'metadataEdit.releaseDate' => 'Buraxılış tarixi',
-			'metadataEdit.contentRating' => 'Məzmun reytinqi',
+			'externalPlayer.off' => 'SÃ¶ndÃ¼rÃ¼lÃ¼b',
+			'externalPlayer.launchFailed' => 'Xarici oynadÄ±cÄ± aÃ§Ä±la bilmÉ™di',
+			'externalPlayer.appNotInstalled' => ({required Object name}) => '${name} quraÅŸdÄ±rÄ±lmayÄ±b',
+			'externalPlayer.playInExternalPlayer' => 'Xarici oynadÄ±cÄ±da oynat',
+			'metadataEdit.editMetadata' => 'DÃ¼zÉ™liÅŸ et...',
+			'metadataEdit.screenTitle' => 'Meta-mÉ™lumatlara dÃ¼zÉ™liÅŸ et',
+			'metadataEdit.basicInfo' => 'Æsas mÉ™lumatlar',
+			'metadataEdit.artwork' => 'ÅžÉ™killÉ™r/PosterlÉ™r',
+			'metadataEdit.advancedSettings' => 'TÉ™kmillÉ™ÅŸdirilmiÅŸ tÉ™nzimlÉ™mÉ™lÉ™r',
+			'metadataEdit.title' => 'BaÅŸlÄ±q',
+			'metadataEdit.sortTitle' => 'SÄ±ralama baÅŸlÄ±ÄŸÄ±',
+			'metadataEdit.originalTitle' => 'Orijinal baÅŸlÄ±q',
+			'metadataEdit.releaseDate' => 'BuraxÄ±lÄ±ÅŸ tarixi',
+			'metadataEdit.contentRating' => 'MÉ™zmun reytinqi',
 			'metadataEdit.studio' => 'Studiya',
 			'metadataEdit.tagline' => 'Deviz/Slogan',
-			'metadataEdit.summary' => 'Məzmun/Xülasə',
+			'metadataEdit.summary' => 'MÉ™zmun/XÃ¼lasÉ™',
 			'metadataEdit.poster' => 'Poster',
 			'metadataEdit.background' => 'Arxa fon',
 			'metadataEdit.logo' => 'Loqo',
-			'metadataEdit.squareArt' => 'Kvadrat şəkil',
-			'metadataEdit.selectPoster' => 'Poster seç',
-			'metadataEdit.selectBackground' => 'Arxa fon seç',
-			'metadataEdit.selectLogo' => 'Loqo seç',
-			'metadataEdit.selectSquareArt' => 'Kvadrat şəkil seç',
-			'metadataEdit.fromUrl' => 'URL-dən',
-			'metadataEdit.uploadFile' => 'Fayl yüklə',
-			'metadataEdit.enterImageUrl' => 'Şəkil URL-i daxil edin',
-			'metadataEdit.imageUrl' => 'Şəkil URL-i',
-			'metadataEdit.metadataUpdated' => 'Meta-məlumatlar yeniləndi',
-			'metadataEdit.metadataUpdateFailed' => 'Meta-məlumatlar yenilənə bilmədi',
-			'metadataEdit.artworkUpdated' => 'Şəkillər yeniləndi',
-			'metadataEdit.artworkUpdateFailed' => 'Şəkillər yenilənə bilmədi',
-			'metadataEdit.noArtworkAvailable' => 'Şəkil əlçatan deyil',
-			'metadataEdit.artworkOption' => ({required Object index}) => 'Şəkil seçimi ${index}',
-			'metadataEdit.selectedArtworkOption' => ({required Object index}) => 'Şəkil seçimi ${index}, seçildi',
-			'metadataEdit.notSet' => 'Təyin edilməyib',
+			'metadataEdit.squareArt' => 'Kvadrat ÅŸÉ™kil',
+			'metadataEdit.selectPoster' => 'Poster seÃ§',
+			'metadataEdit.selectBackground' => 'Arxa fon seÃ§',
+			'metadataEdit.selectLogo' => 'Loqo seÃ§',
+			'metadataEdit.selectSquareArt' => 'Kvadrat ÅŸÉ™kil seÃ§',
+			'metadataEdit.fromUrl' => 'URL-dÉ™n',
+			'metadataEdit.uploadFile' => 'Fayl yÃ¼klÉ™',
+			'metadataEdit.enterImageUrl' => 'ÅžÉ™kil URL-i daxil edin',
+			'metadataEdit.imageUrl' => 'ÅžÉ™kil URL-i',
+			'metadataEdit.metadataUpdated' => 'Meta-mÉ™lumatlar yenilÉ™ndi',
+			'metadataEdit.metadataUpdateFailed' => 'Meta-mÉ™lumatlar yenilÉ™nÉ™ bilmÉ™di',
+			'metadataEdit.artworkUpdated' => 'ÅžÉ™killÉ™r yenilÉ™ndi',
+			'metadataEdit.artworkUpdateFailed' => 'ÅžÉ™killÉ™r yenilÉ™nÉ™ bilmÉ™di',
+			'metadataEdit.noArtworkAvailable' => 'ÅžÉ™kil É™lÃ§atan deyil',
+			'metadataEdit.artworkOption' => ({required Object index}) => 'ÅžÉ™kil seÃ§imi ${index}',
+			'metadataEdit.selectedArtworkOption' => ({required Object index}) => 'ÅžÉ™kil seÃ§imi ${index}, seÃ§ildi',
+			'metadataEdit.notSet' => 'TÉ™yin edilmÉ™yib',
 			'metadataEdit.libraryDefault' => 'Kitabxana defoltu',
 			'metadataEdit.accountDefault' => 'Hesab defoltu',
 			'metadataEdit.seriesDefault' => 'Serial defoltu',
-			'metadataEdit.episodeSorting' => 'Seriya sıralaması',
-			'metadataEdit.oldestFirst' => 'Əvvəlcə ən köhnə',
-			'metadataEdit.newestFirst' => 'Əvvəlcə ən yeni',
+			'metadataEdit.episodeSorting' => 'Seriya sÄ±ralamasÄ±',
+			'metadataEdit.oldestFirst' => 'ÆvvÉ™lcÉ™ É™n kÃ¶hnÉ™',
+			'metadataEdit.newestFirst' => 'ÆvvÉ™lcÉ™ É™n yeni',
 			'metadataEdit.keep' => 'Saxla',
-			'metadataEdit.allEpisodes' => 'Bütün seriyalar',
-			'metadataEdit.latestEpisodes' => ({required Object count}) => 'Ən son ${count} seriya',
-			'metadataEdit.latestEpisode' => 'Ən son seriya',
-			'metadataEdit.episodesAddedPastDays' => ({required Object count}) => 'Son ${count} gündə əlavə olunan seriyalar',
-			'metadataEdit.deleteAfterPlaying' => 'Oynatdıqdan sonra seriyaları sil',
-			'metadataEdit.never' => 'Heç vaxt',
-			'metadataEdit.afterADay' => 'Bir gün sonra',
-			'metadataEdit.afterAWeek' => 'Bir həftə sonra',
+			'metadataEdit.allEpisodes' => 'BÃ¼tÃ¼n seriyalar',
+			'metadataEdit.latestEpisodes' => ({required Object count}) => 'Æn son ${count} seriya',
+			'metadataEdit.latestEpisode' => 'Æn son seriya',
+			'metadataEdit.episodesAddedPastDays' => ({required Object count}) => 'Son ${count} gÃ¼ndÉ™ É™lavÉ™ olunan seriyalar',
+			'metadataEdit.deleteAfterPlaying' => 'OynatdÄ±qdan sonra seriyalarÄ± sil',
+			'metadataEdit.never' => 'HeÃ§ vaxt',
+			'metadataEdit.afterADay' => 'Bir gÃ¼n sonra',
+			'metadataEdit.afterAWeek' => 'Bir hÉ™ftÉ™ sonra',
 			'metadataEdit.afterAMonth' => 'Bir ay sonra',
-			'metadataEdit.onNextRefresh' => 'Növbəti yenilənmədə',
-			'metadataEdit.seasons' => 'Mövsümlər',
-			'metadataEdit.show' => 'Göstər',
-			'metadataEdit.hide' => 'Gizlət',
-			'metadataEdit.episodeOrdering' => 'Seriya ardıcıllığı',
-			'metadataEdit.tmdbAiring' => 'The Movie Database (Yayımlanma)',
-			'metadataEdit.tvdbAiring' => 'TheTVDB (Yayımlanma)',
-			'metadataEdit.tvdbAbsolute' => 'TheTVDB (Mütləq)',
-			'metadataEdit.metadataLanguage' => 'Meta-məlumat dili',
-			'metadataEdit.useOriginalTitle' => 'Orijinal başlığı istifadə et',
-			'metadataEdit.preferredAudioLanguage' => 'Üstünlük verilən səs dili',
-			'metadataEdit.preferredSubtitleLanguage' => 'Üstünlük verilən altyazı dili',
-			'metadataEdit.subtitleMode' => 'Avtomatik altyazı seçim rejimi',
-			'metadataEdit.manuallySelected' => 'Əl ilə seçilmiş',
-			'metadataEdit.shownWithForeignAudio' => 'Xarici səs olduqda göstərilən',
-			'metadataEdit.alwaysEnabled' => 'Həmişə aktivdir',
-			'metadataEdit.tags' => 'Teqlər',
-			'metadataEdit.addTag' => 'Teq əlavə et',
+			'metadataEdit.onNextRefresh' => 'NÃ¶vbÉ™ti yenilÉ™nmÉ™dÉ™',
+			'metadataEdit.seasons' => 'MÃ¶vsÃ¼mlÉ™r',
+			'metadataEdit.show' => 'GÃ¶stÉ™r',
+			'metadataEdit.hide' => 'GizlÉ™t',
+			'metadataEdit.episodeOrdering' => 'Seriya ardÄ±cÄ±llÄ±ÄŸÄ±',
+			'metadataEdit.tmdbAiring' => 'The Movie Database (YayÄ±mlanma)',
+			'metadataEdit.tvdbAiring' => 'TheTVDB (YayÄ±mlanma)',
+			'metadataEdit.tvdbAbsolute' => 'TheTVDB (MÃ¼tlÉ™q)',
+			'metadataEdit.metadataLanguage' => 'Meta-mÉ™lumat dili',
+			'metadataEdit.useOriginalTitle' => 'Orijinal baÅŸlÄ±ÄŸÄ± istifadÉ™ et',
+			'metadataEdit.preferredAudioLanguage' => 'ÃœstÃ¼nlÃ¼k verilÉ™n sÉ™s dili',
+			'metadataEdit.preferredSubtitleLanguage' => 'ÃœstÃ¼nlÃ¼k verilÉ™n altyazÄ± dili',
+			'metadataEdit.subtitleMode' => 'Avtomatik altyazÄ± seÃ§im rejimi',
+			'metadataEdit.manuallySelected' => 'Æl ilÉ™ seÃ§ilmiÅŸ',
+			'metadataEdit.shownWithForeignAudio' => 'Xarici sÉ™s olduqda gÃ¶stÉ™rilÉ™n',
+			'metadataEdit.alwaysEnabled' => 'HÉ™miÅŸÉ™ aktivdir',
+			'metadataEdit.tags' => 'TeqlÉ™r',
+			'metadataEdit.addTag' => 'Teq É™lavÉ™ et',
 			'metadataEdit.genre' => 'Janr',
 			'metadataEdit.director' => 'Rejissor',
 			'metadataEdit.writer' => 'Ssenarist',
-			'metadataEdit.producer' => 'Prodüser',
-			'metadataEdit.country' => 'Ölkə',
+			'metadataEdit.producer' => 'ProdÃ¼ser',
+			'metadataEdit.country' => 'Ã–lkÉ™',
 			'metadataEdit.collection' => 'Kolleksiya',
 			'metadataEdit.label' => 'Etiket',
-			'metadataEdit.quickTag' => 'Sürətli etiket...',
-			'matchScreen.match' => 'Uyğunlaşdır...',
-			'matchScreen.fixMatch' => 'Uyğunluğu düzəlt...',
-			'matchScreen.unmatch' => 'Uyğunluğu ləğv et',
-			'matchScreen.unmatchConfirm' => 'Bu uyğunluq təmizlənsin? Yenidən uyğunlaşdırılana qədər Plex onu uyğunlaşdırılmamış sayacaq.',
-			'matchScreen.unmatchSuccess' => 'Element uyğunluğu ləğv edildi',
-			'matchScreen.unmatchFailed' => 'Uyğunluq ləğv edilə bilmədi',
-			'matchScreen.matchApplied' => 'Uyğunluq tətbiq edildi',
-			'matchScreen.matchFailed' => 'Uyğunluq tətbiq edilə bilmədi',
+			'metadataEdit.quickTag' => 'SÃ¼rÉ™tli etiket...',
+			'matchScreen.match' => 'UyÄŸunlaÅŸdÄ±r...',
+			'matchScreen.fixMatch' => 'UyÄŸunluÄŸu dÃ¼zÉ™lt...',
+			'matchScreen.unmatch' => 'UyÄŸunluÄŸu lÉ™ÄŸv et',
+			'matchScreen.unmatchConfirm' => 'Bu uyÄŸunluq tÉ™mizlÉ™nsin? YenidÉ™n uyÄŸunlaÅŸdÄ±rÄ±lana qÉ™dÉ™r Plex onu uyÄŸunlaÅŸdÄ±rÄ±lmamÄ±ÅŸ sayacaq.',
+			'matchScreen.unmatchSuccess' => 'Element uyÄŸunluÄŸu lÉ™ÄŸv edildi',
+			'matchScreen.unmatchFailed' => 'UyÄŸunluq lÉ™ÄŸv edilÉ™ bilmÉ™di',
+			'matchScreen.matchApplied' => 'UyÄŸunluq tÉ™tbiq edildi',
+			'matchScreen.matchFailed' => 'UyÄŸunluq tÉ™tbiq edilÉ™ bilmÉ™di',
 			'matchScreen.titleHint' => 'Ad',
-			'matchScreen.yearHint' => 'İl',
+			'matchScreen.yearHint' => 'Ä°l',
 			'matchScreen.search' => 'Axtar',
-			'matchScreen.noMatchesFound' => 'Uyğunluq tapılmadı',
-			'serverTasks.title' => 'Server tapşırıqları',
-			'serverTasks.failedToLoad' => 'Tapşırıqlar yüklənə bilmədi',
-			'serverTasks.noTasks' => 'İcra olunan tapşırıq yoxdur',
+			'matchScreen.noMatchesFound' => 'UyÄŸunluq tapÄ±lmadÄ±',
+			'serverTasks.title' => 'Server tapÅŸÄ±rÄ±qlarÄ±',
+			'serverTasks.failedToLoad' => 'TapÅŸÄ±rÄ±qlar yÃ¼klÉ™nÉ™ bilmÉ™di',
+			'serverTasks.noTasks' => 'Ä°cra olunan tapÅŸÄ±rÄ±q yoxdur',
 			'trakt.title' => 'Trakt',
-			'trakt.connected' => 'Qoşuldu',
-			'trakt.connectedAs' => ({required Object username}) => '@${username} olaraq qoşuldu',
-			'trakt.disconnectConfirm' => 'Trakt hesabı ayırılsın?',
-			'trakt.disconnectConfirmBody' => 'Plezy Trakt-a məlumat göndərməyi dayandıracaq.',
-			'trakt.scrobble' => 'Real vaxt rejimində izləmə',
-			'trakt.scrobbleDescription' => 'Oynatma zamanı Trakt-a məlumat göndər.',
-			'trakt.watchedSync' => 'Baxış statusunu eyniləşdir',
-			'trakt.watchedSyncDescription' => 'Plezy-də baxıldı işarələdikdə Trakt-da da işarələnsin.',
+			'trakt.connected' => 'QoÅŸuldu',
+			'trakt.connectedAs' => ({required Object username}) => '@${username} olaraq qoÅŸuldu',
+			'trakt.disconnectConfirm' => 'Trakt hesabÄ± ayÄ±rÄ±lsÄ±n?',
+			'trakt.disconnectConfirmBody' => 'Frenzy Trakt-a mÉ™lumat gÃ¶ndÉ™rmÉ™yi dayandÄ±racaq.',
+			'trakt.scrobble' => 'Real vaxt rejimindÉ™ izlÉ™mÉ™',
+			'trakt.scrobbleDescription' => 'Oynatma zamanÄ± Trakt-a mÉ™lumat gÃ¶ndÉ™r.',
+			'trakt.watchedSync' => 'BaxÄ±ÅŸ statusunu eynilÉ™ÅŸdir',
+			'trakt.watchedSyncDescription' => 'Frenzy-dÉ™ baxÄ±ldÄ± iÅŸarÉ™lÉ™dikdÉ™ Trakt-da da iÅŸarÉ™lÉ™nsin.',
 			'seerr.title' => 'Seerr',
-			'seerr.connectTitle' => 'Seerr qoş',
+			'seerr.connectTitle' => 'Seerr qoÅŸ',
 			'seerr.serverUrl' => 'Server URL-i',
-			'seerr.serverUrlHelper' => 'Seerr ünvanınız',
+			'seerr.serverUrlHelper' => 'Seerr Ã¼nvanÄ±nÄ±z',
 			'seerr.checkServer' => 'Davam et',
-			'seerr.signInWithJellyfin' => 'Jellyfin ilə daxil ol',
-			'seerr.signInWithEmby' => 'Emby ilə daxil ol',
-			'seerr.signInWithLocal' => 'Yerli hesab istifadə et',
-			'seerr.email' => 'E-poçt',
-			'seerr.noSignInMethods' => 'Bu Seerr dəstəklənən daxil olma üsulu təklif etmir.',
-			'seerr.instance' => 'Nüsxə',
-			'seerr.disconnectConfirm' => 'Seerr ayırılsın?',
-			'seerr.disconnectConfirmBody' => 'Plezy bu Seerr serverini unudacaq. İstənilən vaxt yenidən qoşula bilərsiniz.',
-			'seerr.request' => 'Sorğu göndər',
-			'seerr.request4k' => '4K sorğu göndər',
-			'seerr.seasons' => 'Mövsümlər',
-			'seerr.allSeasons' => 'Bütün mövsümlər',
-			'seerr.advancedOptions' => 'Təkmilləşdirilmiş',
-			'seerr.destinationServer' => 'Hədəf server',
-			'seerr.qualityProfile' => 'Keyfiyyət profili',
-			'seerr.rootFolder' => 'Kök qovluq',
+			'seerr.signInWithJellyfin' => 'Jellyfin ilÉ™ daxil ol',
+			'seerr.signInWithEmby' => 'Emby ilÉ™ daxil ol',
+			'seerr.signInWithLocal' => 'Yerli hesab istifadÉ™ et',
+			'seerr.email' => 'E-poÃ§t',
+			'seerr.noSignInMethods' => 'Bu Seerr dÉ™stÉ™klÉ™nÉ™n daxil olma Ã¼sulu tÉ™klif etmir.',
+			'seerr.instance' => 'NÃ¼sxÉ™',
+			'seerr.disconnectConfirm' => 'Seerr ayÄ±rÄ±lsÄ±n?',
+			'seerr.disconnectConfirmBody' => 'Frenzy bu Seerr serverini unudacaq. Ä°stÉ™nilÉ™n vaxt yenidÉ™n qoÅŸula bilÉ™rsiniz.',
+			'seerr.request' => 'SorÄŸu gÃ¶ndÉ™r',
+			'seerr.request4k' => '4K sorÄŸu gÃ¶ndÉ™r',
+			'seerr.seasons' => 'MÃ¶vsÃ¼mlÉ™r',
+			'seerr.allSeasons' => 'BÃ¼tÃ¼n mÃ¶vsÃ¼mlÉ™r',
+			'seerr.advancedOptions' => 'TÉ™kmillÉ™ÅŸdirilmiÅŸ',
+			'seerr.destinationServer' => 'HÉ™dÉ™f server',
+			'seerr.qualityProfile' => 'KeyfiyyÉ™t profili',
+			'seerr.rootFolder' => 'KÃ¶k qovluq',
 			'seerr.languageProfile' => 'Dil profili',
-			'seerr.tags' => 'Teqlər',
+			'seerr.tags' => 'TeqlÉ™r',
 			'seerr.noTags' => 'Teq yoxdur',
 			'seerr.defaultOption' => ({required Object name}) => '${name} (Defolt)',
 			'seerr.animeNote' => 'Bu serial animedir.',
-			'seerr.requestSubmitted' => 'Sorğu göndərildi',
-			'seerr.requestFailed' => ({required Object error}) => 'Sorğu uğursuz oldu: ${error}',
-			'seerr.requestsLoadFailed' => 'Seçimlər yüklənə bilmədi',
-			'seerr.nothingToRequest' => 'Hər şey artıq var və ya sorğu göndərilib.',
-			'seerr.statusAvailable' => 'Əlçatandır',
-			'seerr.statusPartiallyAvailable' => 'Hissəvi əlçatandır',
-			'seerr.statusRequested' => 'Sorğu göndərildi',
+			'seerr.requestSubmitted' => 'SorÄŸu gÃ¶ndÉ™rildi',
+			'seerr.requestFailed' => ({required Object error}) => 'SorÄŸu uÄŸursuz oldu: ${error}',
+			'seerr.requestsLoadFailed' => 'SeÃ§imlÉ™r yÃ¼klÉ™nÉ™ bilmÉ™di',
+			'seerr.nothingToRequest' => 'HÉ™r ÅŸey artÄ±q var vÉ™ ya sorÄŸu gÃ¶ndÉ™rilib.',
+			'seerr.statusAvailable' => 'ÆlÃ§atandÄ±r',
+			'seerr.statusPartiallyAvailable' => 'HissÉ™vi É™lÃ§atandÄ±r',
+			'seerr.statusRequested' => 'SorÄŸu gÃ¶ndÉ™rildi',
 			'seerr.statusProcessing' => 'Emal edilir',
-			'seerr.statusBlocklisted' => 'Bloklanmış',
-			'seerr.couldNotReach' => ({required Object url, required Object error}) => '${url} ünvanına çatmaq olmadı: ${error}',
-			'seerr.noInstanceAtUrl' => ({required Object url, required Object status}) => '${url} ünvanında Seerr instansiyası yoxdur (HTTP ${status})',
-			'seerr.behindAuthProxy' => 'Seerr əvəzinə autentifikasiya edən tərs proksi (SSO və ya HTTP auth) cavab verdi. Plezy onun vasitəsilə daxil ola bilmir: bu tətbiq üçün Seerr-in /api/v1 yolunun proksini yan keçməsinə icazə verin və ya Seerr-ə birbaşa çatan ünvan istifadə edin.',
-			'seerr.invalidUrl' => 'https://seerr.example.com kimi server ünvanı daxil edin',
-			'seerr.quickConnectUnsupported' => 'Bu Seerr nüsxəsi Sürətli Qoşulmanı dəstəkləmir. Seerr 3.4 və ya daha yeni versiya tələb olunur.',
-			'seerr.notInitialized' => 'Bu Seerr instansiyasının ilkin quraşdırılması tamamlanmayıb',
-			'seerr.noPlexTokenForReauth' => 'Yenidən daxil olmaq üçün Plex tokeni mövcud deyil',
-			'seerr.noStoredCredentials' => 'Yenidən daxil olmaq üçün yadda saxlanmış giriş məlumatları mövcud deyil',
-			'seerr.signInRejected' => 'Daxil olma rədd edildi',
-			'seerr.noSessionCookie' => 'Seerr sessiya kukisi yaratmadı',
-			'seerr.freshCookieRejected' => 'Seerr yeni sessiya kukisini rədd etdi',
-			'seerr.noUserInformation' => 'Seerr istifadəçi məlumatlarını qaytarmadı',
-			'seerr.sessionRejectedAfterReauth' => 'Yenidən daxil olduqdan sonra sessiya rədd edildi',
-			'seerr.permissionDenied' => 'Seerr bu əməliyyatı rədd etdi: hesabınızda artıq tələb olunan icazə yoxdur',
-			'seerr.permissionRevoked' => 'Bunu sorğulamaq üçün artıq icazəniz yoxdur',
-			'services.title' => 'Xidmətlər',
-			'services.hubSubtitle' => 'İzləmə tərəqqisini eyniləşdirin və yeni başlıqlar sorğulayın.',
-			'services.integrations' => 'İnteqrasiyalar',
-			'services.notConnected' => 'Qoşulmayıb',
-			'services.connectedAs' => ({required Object username}) => '@${username} olaraq qoşuldu',
-			'services.scrobble' => 'Tərəqqini avtomatik izlə',
-			'services.scrobbleDescription' => 'Bir epizodu və ya filmi bitirdikdə siyahınızı yeniləyin.',
-			'services.disconnectConfirm' => ({required Object service}) => '${service} ayırılsın?',
-			'services.disconnectConfirmBody' => ({required Object service}) => 'Plezy ${service} yeniləməyi dayandıracaq. İstənilən vaxt yenidən qoşula bilərsiniz.',
-			'services.connectFailed' => ({required Object service}) => '${service} qoşula bilmədi. Təzədən cəhd edin.',
+			'seerr.statusBlocklisted' => 'BloklanmÄ±ÅŸ',
+			'seerr.couldNotReach' => ({required Object url, required Object error}) => '${url} Ã¼nvanÄ±na Ã§atmaq olmadÄ±: ${error}',
+			'seerr.noInstanceAtUrl' => ({required Object url, required Object status}) => '${url} Ã¼nvanÄ±nda Seerr instansiyasÄ± yoxdur (HTTP ${status})',
+			'seerr.behindAuthProxy' => 'Seerr É™vÉ™zinÉ™ autentifikasiya edÉ™n tÉ™rs proksi (SSO vÉ™ ya HTTP auth) cavab verdi. Frenzy onun vasitÉ™silÉ™ daxil ola bilmir: bu tÉ™tbiq Ã¼Ã§Ã¼n Seerr-in /api/v1 yolunun proksini yan keÃ§mÉ™sinÉ™ icazÉ™ verin vÉ™ ya Seerr-É™ birbaÅŸa Ã§atan Ã¼nvan istifadÉ™ edin.',
+			'seerr.invalidUrl' => 'https://seerr.example.com kimi server Ã¼nvanÄ± daxil edin',
+			'seerr.quickConnectUnsupported' => 'Bu Seerr nÃ¼sxÉ™si SÃ¼rÉ™tli QoÅŸulmanÄ± dÉ™stÉ™klÉ™mir. Seerr 3.4 vÉ™ ya daha yeni versiya tÉ™lÉ™b olunur.',
+			'seerr.notInitialized' => 'Bu Seerr instansiyasÄ±nÄ±n ilkin quraÅŸdÄ±rÄ±lmasÄ± tamamlanmayÄ±b',
+			'seerr.noPlexTokenForReauth' => 'YenidÉ™n daxil olmaq Ã¼Ã§Ã¼n Plex tokeni mÃ¶vcud deyil',
+			'seerr.noStoredCredentials' => 'YenidÉ™n daxil olmaq Ã¼Ã§Ã¼n yadda saxlanmÄ±ÅŸ giriÅŸ mÉ™lumatlarÄ± mÃ¶vcud deyil',
+			'seerr.signInRejected' => 'Daxil olma rÉ™dd edildi',
+			'seerr.noSessionCookie' => 'Seerr sessiya kukisi yaratmadÄ±',
+			'seerr.freshCookieRejected' => 'Seerr yeni sessiya kukisini rÉ™dd etdi',
+			'seerr.noUserInformation' => 'Seerr istifadÉ™Ã§i mÉ™lumatlarÄ±nÄ± qaytarmadÄ±',
+			'seerr.sessionRejectedAfterReauth' => 'YenidÉ™n daxil olduqdan sonra sessiya rÉ™dd edildi',
+			'seerr.permissionDenied' => 'Seerr bu É™mÉ™liyyatÄ± rÉ™dd etdi: hesabÄ±nÄ±zda artÄ±q tÉ™lÉ™b olunan icazÉ™ yoxdur',
+			'seerr.permissionRevoked' => 'Bunu sorÄŸulamaq Ã¼Ã§Ã¼n artÄ±q icazÉ™niz yoxdur',
+			'services.title' => 'XidmÉ™tlÉ™r',
+			'services.hubSubtitle' => 'Ä°zlÉ™mÉ™ tÉ™rÉ™qqisini eynilÉ™ÅŸdirin vÉ™ yeni baÅŸlÄ±qlar sorÄŸulayÄ±n.',
+			'services.integrations' => 'Ä°nteqrasiyalar',
+			'services.notConnected' => 'QoÅŸulmayÄ±b',
+			'services.connectedAs' => ({required Object username}) => '@${username} olaraq qoÅŸuldu',
+			'services.scrobble' => 'TÉ™rÉ™qqini avtomatik izlÉ™',
+			'services.scrobbleDescription' => 'Bir epizodu vÉ™ ya filmi bitirdikdÉ™ siyahÄ±nÄ±zÄ± yenilÉ™yin.',
+			'services.disconnectConfirm' => ({required Object service}) => '${service} ayÄ±rÄ±lsÄ±n?',
+			'services.disconnectConfirmBody' => ({required Object service}) => 'Frenzy ${service} yenilÉ™mÉ™yi dayandÄ±racaq. Ä°stÉ™nilÉ™n vaxt yenidÉ™n qoÅŸula bilÉ™rsiniz.',
+			'services.connectFailed' => ({required Object service}) => '${service} qoÅŸula bilmÉ™di. TÉ™zÉ™dÉ™n cÉ™hd edin.',
 			'services.names.mal' => 'MyAnimeList',
 			'services.names.anilist' => 'AniList',
 			'services.names.simkl' => 'Simkl',
 			'services.names.seerr' => 'Seerr',
 			'services.names.mdblist' => 'MDBList',
-			'services.simklReconnect.title' => 'Simkl-ə yenidən qoşul',
-			'services.simklReconnect.subtitle' => 'Simkl bu bağlantının istifadə etdiyi daxil olma üsulunu ləğv edir. Yenidən qoşulduqda Plezy-ni təsdiqləmək üçün simkl.com açılır — Plezy parolunuzu heç vaxt görmür. Baxış tarixçəniz Simkl-də qalır.',
-			'services.deviceCode.title' => ({required Object service}) => 'Plezy-ni ${service} üzərində aktivləşdirin',
-			'services.deviceCode.instructions' => 'QR kodunu skan edin və ya aşağıdakı ünvana keçib bu kodu daxil edin:',
-			'services.deviceCode.openToActivate' => ({required Object service}) => 'Aktivləşdirmək üçün ${service} açın',
-			'services.deviceCode.copyCode' => 'Aktivləşdirmə kodunu kopyala',
-			'services.deviceCode.waitingForAuthorization' => 'Səlahiyyət gözlənilir…',
-			'services.deviceCode.codeCopied' => 'Kod kopyalandı',
-			'services.oauthProxy.title' => ({required Object service}) => '${service} xidmətinə daxil olun',
-			'services.oauthProxy.body' => 'Bu QR kodu skan edin və ya URL-i açın.',
-			'services.oauthProxy.openToSignIn' => ({required Object service}) => 'Daxil olmaq üçün ${service} açın',
+			'services.simklReconnect.title' => 'Simkl-É™ yenidÉ™n qoÅŸul',
+			'services.simklReconnect.subtitle' => 'Simkl bu baÄŸlantÄ±nÄ±n istifadÉ™ etdiyi daxil olma Ã¼sulunu lÉ™ÄŸv edir. YenidÉ™n qoÅŸulduqda Frenzy-ni tÉ™sdiqlÉ™mÉ™k Ã¼Ã§Ã¼n simkl.com aÃ§Ä±lÄ±r â€” Frenzy parolunuzu heÃ§ vaxt gÃ¶rmÃ¼r. BaxÄ±ÅŸ tarixÃ§É™niz Simkl-dÉ™ qalÄ±r.',
+			'services.deviceCode.title' => ({required Object service}) => 'Frenzy-ni ${service} Ã¼zÉ™rindÉ™ aktivlÉ™ÅŸdirin',
+			'services.deviceCode.instructions' => 'QR kodunu skan edin vÉ™ ya aÅŸaÄŸÄ±dakÄ± Ã¼nvana keÃ§ib bu kodu daxil edin:',
+			'services.deviceCode.openToActivate' => ({required Object service}) => 'AktivlÉ™ÅŸdirmÉ™k Ã¼Ã§Ã¼n ${service} aÃ§Ä±n',
+			'services.deviceCode.copyCode' => 'AktivlÉ™ÅŸdirmÉ™ kodunu kopyala',
+			'services.deviceCode.waitingForAuthorization' => 'SÉ™lahiyyÉ™t gÃ¶zlÉ™nilirâ€¦',
+			'services.deviceCode.codeCopied' => 'Kod kopyalandÄ±',
+			'services.oauthProxy.title' => ({required Object service}) => '${service} xidmÉ™tinÉ™ daxil olun',
+			'services.oauthProxy.body' => 'Bu QR kodu skan edin vÉ™ ya URL-i aÃ§Ä±n.',
+			'services.oauthProxy.openToSignIn' => ({required Object service}) => 'Daxil olmaq Ã¼Ã§Ã¼n ${service} aÃ§Ä±n',
 			'services.pendingAuth.copyUrl' => 'Daxil olma URL-ini kopyala',
-			'services.pendingAuth.urlCopied' => 'URL kopyalandı',
+			'services.pendingAuth.urlCopied' => 'URL kopyalandÄ±',
 			'services.libraryFilter.title' => 'Kitabxana filtri',
-			'services.libraryFilter.subtitleAllSyncing' => 'Bütün kitabxanalar eyniləşdirilir',
-			'services.libraryFilter.subtitleNoneSyncing' => 'Heç nə eyniləşdirilmir',
-			'services.libraryFilter.subtitleBlocked' => ({required Object count}) => '${count} bloklandı',
-			'services.libraryFilter.subtitleAllowed' => ({required Object count}) => '${count} icazə verildi',
+			'services.libraryFilter.subtitleAllSyncing' => 'BÃ¼tÃ¼n kitabxanalar eynilÉ™ÅŸdirilir',
+			'services.libraryFilter.subtitleNoneSyncing' => 'HeÃ§ nÉ™ eynilÉ™ÅŸdirilmir',
+			'services.libraryFilter.subtitleBlocked' => ({required Object count}) => '${count} bloklandÄ±',
+			'services.libraryFilter.subtitleAllowed' => ({required Object count}) => '${count} icazÉ™ verildi',
 			'services.libraryFilter.mode' => 'Filtr rejimi',
-			'services.libraryFilter.modeBlacklist' => 'Qara siyahı',
-			'services.libraryFilter.modeWhitelist' => 'Ağ siyahı',
-			'services.libraryFilter.modeHintBlacklist' => 'Aşağıda seçilənlərdən başqa bütün kitabxanaları eyniləşdir.',
-			'services.libraryFilter.modeHintWhitelist' => 'Yalnız aşağıda seçilən kitabxanaları eyniləşdir.',
+			'services.libraryFilter.modeBlacklist' => 'Qara siyahÄ±',
+			'services.libraryFilter.modeWhitelist' => 'AÄŸ siyahÄ±',
+			'services.libraryFilter.modeHintBlacklist' => 'AÅŸaÄŸÄ±da seÃ§ilÉ™nlÉ™rdÉ™n baÅŸqa bÃ¼tÃ¼n kitabxanalarÄ± eynilÉ™ÅŸdir.',
+			'services.libraryFilter.modeHintWhitelist' => 'YalnÄ±z aÅŸaÄŸÄ±da seÃ§ilÉ™n kitabxanalarÄ± eynilÉ™ÅŸdir.',
 			'services.libraryFilter.libraries' => 'Kitabxanalar',
 			'services.libraryFilter.noLibraries' => 'Kitabxana yoxdur',
-			'addServer.addMediaBrowserTitle' => ({required Object product}) => '${product} serveri əlavə et',
-			'addServer.serverUrls' => 'Server URL-ləri',
-			'addServer.serverUrlsHelper' => 'Vergüllə ayrılmış bir neçə URL-ə icazə verilir.',
+			'addServer.addMediaBrowserTitle' => ({required Object product}) => '${product} serveri É™lavÉ™ et',
+			'addServer.serverUrls' => 'Server URL-lÉ™ri',
+			'addServer.serverUrlsHelper' => 'VergÃ¼llÉ™ ayrÄ±lmÄ±ÅŸ bir neÃ§É™ URL-É™ icazÉ™ verilir.',
 			'addServer.findServer' => 'Server tap',
-			'addServer.searchingLocalMediaBrowserServers' => ({required Object product}) => 'Yerli ${product} serverləri axtarılır...',
-			'addServer.localMediaBrowserServers' => ({required Object product}) => 'Yerli ${product} serverləri',
-			'addServer.username' => 'İstifadəçi adı',
-			'addServer.password' => 'Şifrə',
+			'addServer.searchingLocalMediaBrowserServers' => ({required Object product}) => 'Yerli ${product} serverlÉ™ri axtarÄ±lÄ±r...',
+			'addServer.localMediaBrowserServers' => ({required Object product}) => 'Yerli ${product} serverlÉ™ri',
+			'addServer.username' => 'Ä°stifadÉ™Ã§i adÄ±',
+			'addServer.password' => 'ÅžifrÉ™',
 			'addServer.signIn' => 'Daxil ol',
-			'addServer.change' => 'Dəyişdir',
-			'addServer.required' => 'Tələb olunur',
-			'addServer.couldNotReachServer' => ({required Object error}) => 'Serverə çatmaq olmadı: ${error}',
-			'addServer.signInFailed' => ({required Object error}) => 'Daxil olma uğursuz oldu: ${error}',
-			'addServer.quickConnectFailed' => ({required Object error}) => 'Sürətli Qoşulma uğursuz oldu: ${error}',
-			'addServer.addPlexTitle' => 'Plex ilə daxil ol',
-			'addServer.pinExpired' => 'PIN-in vaxtı bitdi. Lütfən təzədən cəhd edin.',
-			'addServer.failedToRegisterAccount' => ({required Object error}) => 'Hesab qeydiyyatı uğursuz oldu: ${error}',
+			'addServer.change' => 'DÉ™yiÅŸdir',
+			'addServer.required' => 'TÉ™lÉ™b olunur',
+			'addServer.couldNotReachServer' => ({required Object error}) => 'ServerÉ™ Ã§atmaq olmadÄ±: ${error}',
+			'addServer.signInFailed' => ({required Object error}) => 'Daxil olma uÄŸursuz oldu: ${error}',
+			'addServer.quickConnectFailed' => ({required Object error}) => 'SÃ¼rÉ™tli QoÅŸulma uÄŸursuz oldu: ${error}',
+			'addServer.addPlexTitle' => 'Plex ilÉ™ daxil ol',
+			'addServer.pinExpired' => 'PIN-in vaxtÄ± bitdi. LÃ¼tfÉ™n tÉ™zÉ™dÉ™n cÉ™hd edin.',
+			'addServer.failedToRegisterAccount' => ({required Object error}) => 'Hesab qeydiyyatÄ± uÄŸursuz oldu: ${error}',
 			'addServer.enterMediaBrowserUrlError' => ({required Object product}) => '${product} server URL-inizi daxil edin',
-			'addServer.addConnectionTitle' => 'Qoşulma əlavə et',
-			'addServer.addConnectionTitleScoped' => ({required Object name}) => '${name} profilinə əlavə et',
-			'addServer.signInWithPlexCard' => 'Plex ilə daxil ol',
-			'addServer.signInWithPlexCardSubtitle' => 'Bu cihazı səlahiyyətləndirin. Paylaşılan serverlər əlavə olunur.',
-			'addServer.signInWithPlexCardSubtitleScoped' => 'Plex hesabını səlahiyyətləndirin. Home istifadəçiləri profillərə çevrilir.',
-			'addServer.connectToMediaBrowserCard' => ({required Object product}) => '${product}-a qoşul',
-			'addServer.connectToMediaBrowserCardSubtitle' => 'Server URL-inizi, istifadəçi adınızı və şifrənizi daxil edin.',
-			'addServer.connectToMediaBrowserCardSubtitleScoped' => ({required Object product, required Object name}) => '${product} serverinizə daxil olun. ${name} ilə əlaqələndirilir.',
-			'addServer.borrowFromAnotherProfile' => 'Başqa profildən götür',
-			'addServer.borrowFromAnotherProfileSubtitle' => 'Başqa profilin qoşulmasını yenidən istifadə edin. PIN ilə qorunan profillər PIN tələb edir.',
-			'addServer.invalidCredentials' => 'İstifadəçi adı və ya şifrə yanlışdır',
-			'addServer.authResponseNotJson' => 'Autentifikasiya cavabı etibarlı JSON deyildi',
-			'addServer.authResponseIncomplete' => 'Serverin giriş cavabı natamam idi',
-			'addServer.quickConnectRejected' => 'Quick Connect server tərəfindən rədd edildi',
-			'addServer.quickConnectNotJson' => 'Quick Connect cavabı etibarlı JSON deyildi',
-			'addServer.quickConnectMissingFields' => 'Quick Connect cavabında kod və ya məxfi açar yoxdur',
-			'addServer.quickConnectPollRejected' => 'Quick Connect sorğulaması server tərəfindən rədd edildi',
-			'addServer.serverTimedOut' => 'Server vaxtında cavab vermədi',
-			'addServer.responseNotJson' => 'Server cavabı etibarlı JSON deyildi',
-			'addServer.responseMissingIdentity' => ({required Object product}) => 'Cavabda ID və ya server adı yoxdur — bu, ${product} serveridir?',
-			'addServer.probeFailed' => ({required Object error}) => 'Serverə çatmaq olmadı: ${error}',
-			'addServer.enterAtLeastOneUrl' => ({required Object product}) => 'Ən azı bir ${product} server URL-i daxil edin',
-			'addServer.noReachableServer' => ({required Object product}) => 'Əlçatan ${product} serveri tapılmadı',
-			'addServer.urlsPointToDifferentServers' => ({required Object product}) => 'Bu URL-lər fərqli ${product} serverlərinə aiddir',
-			'addServer.urlDoesNotMatchServer' => ({required Object product}) => 'Bu URL ${product} serverinə uyğun gəlmir',
-			'addServer.redirectUnsupported' => 'Server dəstəklənməyən URL-ə yönləndirdi',
-			'addServer.redirectDifferentHost' => ({required Object product}) => 'Server başqa hosta yönləndirdi. Son ${product} URL-ni birbaşa daxil edin.',
-			'addServer.redirectInsecure' => 'Server HTTPS-dən təhlükəsiz olmayan URL-ə yönləndirdi',
-			'addServer.redirectUnsupportedEnterFinal' => ({required Object product}) => 'Server dəstəklənməyən URL-ə yönləndirdi. Son ${product} URL-ni birbaşa daxil edin.',
+			'addServer.addConnectionTitle' => 'QoÅŸulma É™lavÉ™ et',
+			'addServer.addConnectionTitleScoped' => ({required Object name}) => '${name} profilinÉ™ É™lavÉ™ et',
+			'addServer.signInWithPlexCard' => 'Plex ilÉ™ daxil ol',
+			'addServer.signInWithPlexCardSubtitle' => 'Bu cihazÄ± sÉ™lahiyyÉ™tlÉ™ndirin. PaylaÅŸÄ±lan serverlÉ™r É™lavÉ™ olunur.',
+			'addServer.signInWithPlexCardSubtitleScoped' => 'Plex hesabÄ±nÄ± sÉ™lahiyyÉ™tlÉ™ndirin. Home istifadÉ™Ã§ilÉ™ri profillÉ™rÉ™ Ã§evrilir.',
+			'addServer.connectToMediaBrowserCard' => ({required Object product}) => '${product}-a qoÅŸul',
+			'addServer.connectToMediaBrowserCardSubtitle' => 'Server URL-inizi, istifadÉ™Ã§i adÄ±nÄ±zÄ± vÉ™ ÅŸifrÉ™nizi daxil edin.',
+			'addServer.connectToMediaBrowserCardSubtitleScoped' => ({required Object product, required Object name}) => '${product} serverinizÉ™ daxil olun. ${name} ilÉ™ É™laqÉ™lÉ™ndirilir.',
+			'addServer.borrowFromAnotherProfile' => 'BaÅŸqa profildÉ™n gÃ¶tÃ¼r',
+			'addServer.borrowFromAnotherProfileSubtitle' => 'BaÅŸqa profilin qoÅŸulmasÄ±nÄ± yenidÉ™n istifadÉ™ edin. PIN ilÉ™ qorunan profillÉ™r PIN tÉ™lÉ™b edir.',
+			'addServer.invalidCredentials' => 'Ä°stifadÉ™Ã§i adÄ± vÉ™ ya ÅŸifrÉ™ yanlÄ±ÅŸdÄ±r',
+			'addServer.authResponseNotJson' => 'Autentifikasiya cavabÄ± etibarlÄ± JSON deyildi',
+			'addServer.authResponseIncomplete' => 'Serverin giriÅŸ cavabÄ± natamam idi',
+			'addServer.quickConnectRejected' => 'Quick Connect server tÉ™rÉ™findÉ™n rÉ™dd edildi',
+			'addServer.quickConnectNotJson' => 'Quick Connect cavabÄ± etibarlÄ± JSON deyildi',
+			'addServer.quickConnectMissingFields' => 'Quick Connect cavabÄ±nda kod vÉ™ ya mÉ™xfi aÃ§ar yoxdur',
+			'addServer.quickConnectPollRejected' => 'Quick Connect sorÄŸulamasÄ± server tÉ™rÉ™findÉ™n rÉ™dd edildi',
+			'addServer.serverTimedOut' => 'Server vaxtÄ±nda cavab vermÉ™di',
+			'addServer.responseNotJson' => 'Server cavabÄ± etibarlÄ± JSON deyildi',
+			'addServer.responseMissingIdentity' => ({required Object product}) => 'Cavabda ID vÉ™ ya server adÄ± yoxdur â€” bu, ${product} serveridir?',
+			'addServer.probeFailed' => ({required Object error}) => 'ServerÉ™ Ã§atmaq olmadÄ±: ${error}',
+			'addServer.enterAtLeastOneUrl' => ({required Object product}) => 'Æn azÄ± bir ${product} server URL-i daxil edin',
+			'addServer.noReachableServer' => ({required Object product}) => 'ÆlÃ§atan ${product} serveri tapÄ±lmadÄ±',
+			'addServer.urlsPointToDifferentServers' => ({required Object product}) => 'Bu URL-lÉ™r fÉ™rqli ${product} serverlÉ™rinÉ™ aiddir',
+			'addServer.urlDoesNotMatchServer' => ({required Object product}) => 'Bu URL ${product} serverinÉ™ uyÄŸun gÉ™lmir',
+			'addServer.redirectUnsupported' => 'Server dÉ™stÉ™klÉ™nmÉ™yÉ™n URL-É™ yÃ¶nlÉ™ndirdi',
+			'addServer.redirectDifferentHost' => ({required Object product}) => 'Server baÅŸqa hosta yÃ¶nlÉ™ndirdi. Son ${product} URL-ni birbaÅŸa daxil edin.',
+			'addServer.redirectInsecure' => 'Server HTTPS-dÉ™n tÉ™hlÃ¼kÉ™siz olmayan URL-É™ yÃ¶nlÉ™ndirdi',
+			'addServer.redirectUnsupportedEnterFinal' => ({required Object product}) => 'Server dÉ™stÉ™klÉ™nmÉ™yÉ™n URL-É™ yÃ¶nlÉ™ndirdi. Son ${product} URL-ni birbaÅŸa daxil edin.',
 			_ => null,
 		};
 	}

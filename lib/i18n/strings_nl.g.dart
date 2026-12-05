@@ -1,4 +1,4 @@
-///
+﻿///
 /// Generated file. Do not edit.
 ///
 // coverage:ignore-file
@@ -102,7 +102,7 @@ class _Translations$app$nl extends Translations$app$en {
 	final TranslationsNl _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'Plezy';
+	@override String get title => 'Frenzy';
 }
 
 // Path: appIcon
@@ -118,8 +118,8 @@ class _Translations$appIcon$nl extends Translations$appIcon$en {
 	@override String get locked => 'Onderdeel van het Thema- en iconenpakket';
 	@override String get lockedHint => 'Alternatieve iconen zijn onderdeel van het Thema- en iconenpakket.';
 	@override String get changeFailed => 'Het app-icoon kon niet worden gewijzigd';
-	@override String get launcherHint => 'Het nieuwe icoon verschijnt op je beginscherm zodra je Plezy verlaat.';
-	@override String get tvLauncherHint => 'De nieuwe banner verschijnt zodra je Plezy verlaat. Android TV kan de oude blijven tonen totdat de tv opnieuw is opgestart.';
+	@override String get launcherHint => 'Het nieuwe icoon verschijnt op je beginscherm zodra je Frenzy verlaat.';
+	@override String get tvLauncherHint => 'De nieuwe banner verschijnt zodra je Frenzy verlaat. Android TV kan de oude blijven tonen totdat de tv opnieuw is opgestart.';
 	@override late final _Translations$appIcon$names$nl names = _Translations$appIcon$names$nl._(_root);
 }
 
@@ -142,10 +142,10 @@ class _Translations$auth$nl extends Translations$auth$en {
 	@override String get quickConnect => 'Quick Connect';
 	@override String get useQuickConnect => 'Quick Connect gebruiken';
 	@override String get quickConnectInstructions => 'Open Quick Connect in Jellyfin en voer deze code in.';
-	@override String get quickConnectWaiting => 'Wachten op goedkeuring…';
+	@override String get quickConnectWaiting => 'Wachten op goedkeuringâ€¦';
 	@override String get quickConnectCancel => 'Annuleren';
 	@override String get quickConnectExpired => 'Quick Connect is verlopen. Probeer opnieuw.';
-	@override String get localDataRecoveryRequired => 'Plezy kon lokale aanmeldings- en openstaande afspeelgegevens niet veilig herstellen. Meld je opnieuw aan.';
+	@override String get localDataRecoveryRequired => 'Frenzy kon lokale aanmeldings- en openstaande afspeelgegevens niet veilig herstellen. Meld je opnieuw aan.';
 	@override String get pinCheckRejected => 'De controle van de Plex-pincode is geweigerd';
 }
 
@@ -253,7 +253,7 @@ class _Translations$supporter$nl extends Translations$supporter$en {
 	@override String get customTheme => 'Aangepast thema';
 	@override String get customThemeDescription => 'Kies elke kleur zelf';
 	@override String get appIcons => 'App-iconen';
-	@override String get appIconsDescription => 'Kies een alternatief Plezy-icoon';
+	@override String get appIconsDescription => 'Kies een alternatief Frenzy-icoon';
 	@override String buy({required Object price}) => 'Kopen voor ${price}';
 	@override String get loadingPrice => 'Prijs laden...';
 	@override String get restore => 'Aankopen herstellen';
@@ -262,7 +262,7 @@ class _Translations$supporter$nl extends Translations$supporter$en {
 	@override String get thankYouBody => 'Het Thema- en iconenpakket is ontgrendeld.';
 	@override String get tileSubtitle => 'Ontgrendel thema\'s en app-iconen met een eenmalige aankoop';
 	@override String get tileSubtitleThemesOnly => 'Ontgrendel thema\'s met een eenmalige aankoop';
-	@override String get tileUnlocked => 'Ontgrendeld — bedankt voor je aankoop';
+	@override String get tileUnlocked => 'Ontgrendeld â€” bedankt voor je aankoop';
 	@override late final _Translations$supporter$errors$nl errors = _Translations$supporter$errors$nl._(_root);
 }
 
@@ -274,7 +274,7 @@ class _Translations$settings$nl extends Translations$settings$en {
 
 	// Translations
 	@override String get title => 'Instellingen';
-	@override String get supportDeveloper => 'Steun Plezy';
+	@override String get supportDeveloper => 'Steun Frenzy';
 	@override String get supportDeveloperDescription => 'Doneer via Liberapay om de ontwikkeling te steunen';
 	@override String get language => 'Taal';
 	@override String get theme => 'Thema';
@@ -416,12 +416,12 @@ class _Translations$settings$nl extends Translations$settings$en {
 	@override String get backup => 'Back-up';
 	@override String get exportSettings => 'Instellingen exporteren';
 	@override String get exportSettingsDescription => 'Sla je voorkeuren op in een bestand';
-	@override String get exportSettingsSuccess => 'Instellingen geëxporteerd';
+	@override String get exportSettingsSuccess => 'Instellingen geÃ«xporteerd';
 	@override String get importSettings => 'Instellingen importeren';
 	@override String get importSettingsDescription => 'Voorkeuren herstellen vanuit een bestand';
 	@override String get importSettingsConfirm => 'Hiermee worden je huidige instellingen vervangen. Doorgaan?';
-	@override String get importSettingsSuccess => 'Instellingen geïmporteerd';
-	@override String get importSettingsInvalidFile => 'Dit bestand is geen geldige Plezy-export';
+	@override String get importSettingsSuccess => 'Instellingen geÃ¯mporteerd';
+	@override String get importSettingsInvalidFile => 'Dit bestand is geen geldige Frenzy-export';
 	@override String get importSettingsNoUser => 'Meld je aan voordat je instellingen importeert';
 	@override String get shortcutsReset => 'Sneltoetsen gereset naar standaard';
 	@override String get resetShortcutsConfirm => 'Hiermee worden je aangepaste sneltoetsen vervangen door de standaardinstellingen. Doorgaan?';
@@ -516,7 +516,7 @@ class _Translations$settings$nl extends Translations$settings$en {
 	@override String get audioChannelLimitOriginal => 'Origineel';
 	@override String get audioChannelLimitOriginalDescription => 'Speel elk kanaal van het spoor af';
 	@override String get audioChannelLimitSurround51 => 'Tot 5.1';
-	@override String get audioChannelLimitSurround51Description => 'Downmix 7.1 naar 5.1 voor tv\'s en receivers die alleen 5.1-PCM accepteren. Doorvoer wordt niet beïnvloed.';
+	@override String get audioChannelLimitSurround51Description => 'Downmix 7.1 naar 5.1 voor tv\'s en receivers die alleen 5.1-PCM accepteren. Doorvoer wordt niet beÃ¯nvloed.';
 	@override String get audioChannelLimitStereo => 'Stereo';
 	@override String get audioChannelLimitStereoDescription => 'Downmix naar twee kanalen voor stereoluidsprekers of koptelefoons. Schakelt doorvoer uit.';
 	@override String get downmixCenterBoost => 'Versterking middenkanaal';
@@ -524,13 +524,13 @@ class _Translations$settings$nl extends Translations$settings$en {
 	@override String get downmixCenterBoostLabel => 'Versterking (dB)';
 	@override String get downmixCenterBoostShort => 'dB';
 	@override String get audioDownmixNormalize => 'Volume normaliseren bij downmix';
-	@override String get audioDownmixNormalizeDescription => 'Verlaagt de mix om clipping te voorkomen. Zet uit om het originele volume te behouden (kan vervormen bij luide scènes).';
+	@override String get audioDownmixNormalizeDescription => 'Verlaagt de mix om clipping te voorkomen. Zet uit om het originele volume te behouden (kan vervormen bij luide scÃ¨nes).';
 	@override String get dvConversionMode => 'Dolby Vision-conversie';
 	@override String get dvConversionModeDescription => 'Kies hoe Dolby Vision Profile 7-bestanden worden verwerkt.';
 	@override String get dvConversionAuto => 'Automatisch';
 	@override String get dvConversionNative => 'Native / uitgeschakeld';
-	@override String get dvConversionDv81 => 'P7 → P8.1';
-	@override String get dvConversionHevcStrip => 'P7 → HEVC';
+	@override String get dvConversionDv81 => 'P7 â†’ P8.1';
+	@override String get dvConversionHevcStrip => 'P7 â†’ HEVC';
 	@override String get dvConversionAutoDescription => 'Gebruik detectie van apparaatmogelijkheden en het normale terugvalgedrag';
 	@override String get dvConversionNativeDescription => 'Dwing native DV7 af en voorkom een nieuwe poging met DV-conversie';
 	@override String get dvConversionDv81Description => 'Dwing directe RPU-conversie naar Dolby Vision-profiel 8.1 af';
@@ -558,7 +558,7 @@ class _Translations$settings$nl extends Translations$settings$en {
 	@override String get forceTvMode => 'Tv-modus afdwingen';
 	@override String get forceTvModeDescription => 'Dwing de tv-indeling af op apparaten zonder automatische detectie. Herstart vereist.';
 	@override String get startInFullscreen => 'Starten in volledig scherm';
-	@override String get startInFullscreenDescription => 'Open Plezy bij het starten in volledig scherm';
+	@override String get startInFullscreenDescription => 'Open Frenzy bij het starten in volledig scherm';
 	@override String get exitFullscreenOnPlayerClose => 'Volledig scherm verlaten bij sluiten van speler';
 	@override String get exitFullscreenOnPlayerCloseDescription => 'Verlaat automatisch de volledigschermmodus wanneer de videospeler wordt gesloten';
 	@override String get autoHidePerformanceOverlay => 'Prestatie-overlay automatisch verbergen';
@@ -608,7 +608,7 @@ class _Translations$settings$nl extends Translations$settings$en {
 	@override String get playerScopeGlobal => 'Overal';
 	@override String get playerScopeLibrary => 'Per bibliotheek';
 	@override String get playerScopeTitle => 'Per serie of film';
-	@override String get exportDialogTitle => 'Plezy-instellingen exporteren';
+	@override String get exportDialogTitle => 'Frenzy-instellingen exporteren';
 }
 
 // Path: themeEditor
@@ -625,7 +625,7 @@ class _Translations$themeEditor$nl extends Translations$themeEditor$en {
 	@override String get editCustom => 'Aangepast thema bewerken';
 	@override String get editCustomDescription => 'Kies elke kleur zelf';
 	@override String get locked => 'Ontgrendelen met het Thema- en iconenpakket';
-	@override String get savedLocked => 'Opgeslagen — wordt ontgrendeld met het Thema- en iconenpakket';
+	@override String get savedLocked => 'Opgeslagen â€” wordt ontgrendeld met het Thema- en iconenpakket';
 	@override String get title => 'Aangepast thema';
 	@override String get startFrom => 'Beginnen vanaf';
 	@override String get startFromDescription => 'Kopieer alle kleuren van een ander thema';
@@ -698,7 +698,7 @@ class _Translations$fileInfo$nl extends Translations$fileInfo$en {
 	@override String versionCounter({required Object index, required Object count}) => 'Versie ${index} van ${count}';
 	@override String fileCounter({required Object index, required Object count}) => 'Bestand ${index} van ${count}';
 	@override String get noStreams => 'De server rapporteerde geen streams voor dit bestand.';
-	@override String get copyPath => 'Pad kopiëren';
+	@override String get copyPath => 'Pad kopiÃ«ren';
 	@override String get pathCopied => 'Bestandspad gekopieerd';
 	@override String get codec => 'Codec';
 	@override String get codecTag => 'Codec-tag';
@@ -843,8 +843,8 @@ class _Translations$mediaMenu$nl extends Translations$mediaMenu$en {
 		one: '${n} andere aflevering staat in hetzelfde bestand en wordt ook verwijderd:',
 		other: '${n} andere afleveringen staan in hetzelfde bestand en worden ook verwijderd:',
 	);
-	@override String get deleteScopeUnverifiedProbeFailed => 'Plezy kon niet controleren welke bestanden hiermee worden verwijderd, dus het kan meer verwijderen dan het hierboven genoemde item. Annuleer en probeer het opnieuw, of verwijder toch.';
-	@override String get deleteScopeUnverifiedNoFileInfo => 'Je server heeft geen bestandsgegevens voor dit item verstrekt, dus Plezy kan niet controleren welke bestanden hiermee worden verwijderd. Het kan meer verwijderen dan het hierboven genoemde item.';
+	@override String get deleteScopeUnverifiedProbeFailed => 'Frenzy kon niet controleren welke bestanden hiermee worden verwijderd, dus het kan meer verwijderen dan het hierboven genoemde item. Annuleer en probeer het opnieuw, of verwijder toch.';
+	@override String get deleteScopeUnverifiedNoFileInfo => 'Je server heeft geen bestandsgegevens voor dit item verstrekt, dus Frenzy kan niet controleren welke bestanden hiermee worden verwijderd. Het kan meer verwijderen dan het hierboven genoemde item.';
 	@override String get mediaDeletedSuccessfully => 'Media-item succesvol verwijderd';
 	@override String get mediaFailedToDelete => 'Verwijderen van media-item mislukt';
 	@override String get rate => 'Beoordelen';
@@ -976,8 +976,8 @@ class _Translations$videoControls$nl extends Translations$videoControls$en {
 	@override String get qualityColumnHeader => 'Kwaliteit';
 	@override String get qualityOriginal => 'Origineel';
 	@override String qualityPresetLabel({required Object resolution, required Object bitrate}) => '${resolution}p ${bitrate} Mbps';
-	@override String get transcodeUnavailableFallback => 'Transcoderen niet beschikbaar — originele kwaliteit wordt afgespeeld';
-	@override String get subtitleUnavailableFallback => 'De geselecteerde ondertitels konden niet worden geladen — afspelen gaat door zonder ondertitels';
+	@override String get transcodeUnavailableFallback => 'Transcoderen niet beschikbaar â€” originele kwaliteit wordt afgespeeld';
+	@override String get subtitleUnavailableFallback => 'De geselecteerde ondertitels konden niet worden geladen â€” afspelen gaat door zonder ondertitels';
 	@override String get pipButton => 'Beeld-in-beeldmodus';
 	@override String get aspectRatioButton => 'Beeldverhouding';
 	@override String get ambientLighting => 'Omgevingsverlichting';
@@ -1076,7 +1076,7 @@ class _Translations$messages$nl extends Translations$messages$en {
 	@override String get noResultsFound => 'Geen resultaten gevonden';
 	@override String sleepTimerSet({required Object label}) => 'Slaaptimer ingesteld op ${label}';
 	@override String get noItemsAvailable => 'Geen items beschikbaar';
-	@override String get failedToCreatePlayQueueNoItems => 'Afspeelwachtrij maken mislukt — geen items';
+	@override String get failedToCreatePlayQueueNoItems => 'Afspeelwachtrij maken mislukt â€” geen items';
 	@override String failedPlayback({required Object action, required Object error}) => 'Afspelen van ${action} mislukt: ${error}';
 	@override String get switchingToCompatiblePlayer => 'Overschakelen naar compatibele speler...';
 	@override String get serverLimitTitle => 'Afspelen mislukt';
@@ -1084,10 +1084,10 @@ class _Translations$messages$nl extends Translations$messages$en {
 	@override String get mediaUnreadableTitle => 'Bestand niet beschikbaar';
 	@override String get mediaUnreadableBody => 'De server heeft dit item gevonden maar kon het bestand niet lezen (HTTP 404). Het bestand is waarschijnlijk verplaatst of verwijderd, of de opslag is offline. Vraag de serverbeheerder om het bestand te controleren en de bibliotheek opnieuw te scannen.';
 	@override String get serverBusyTitle => 'Stream niet beschikbaar';
-	@override String get serverBusyBody => 'De server bleef weigeren dit bestand te streamen (HTTP 503). Mogelijk wordt de server opnieuw opgestart, is deze bezet of is de opslag van het bestand offline. Probeer het over een moment opnieuw — als dit blijft gebeuren, vraag dan de servereigenaar om de server en de opslag van het bestand te controleren.';
+	@override String get serverBusyBody => 'De server bleef weigeren dit bestand te streamen (HTTP 503). Mogelijk wordt de server opnieuw opgestart, is deze bezet of is de opslag van het bestand offline. Probeer het over een moment opnieuw â€” als dit blijft gebeuren, vraag dan de servereigenaar om de server en de opslag van het bestand te controleren.';
 	@override String get playbackNotAllowedTitle => 'Afspelen niet toegestaan';
 	@override String get playbackNotAllowedBody => 'De server weigerde dit item te streamen (HTTP 403). Je account heeft mogelijk geen toestemming om het af te spelen, of de server staat afspelen alleen toe op het eigen lokale netwerk.';
-	@override String get logsUploaded => 'Logbestanden geüpload';
+	@override String get logsUploaded => 'Logbestanden geÃ¼pload';
 	@override String get logsUploadFailed => 'Uploaden van logbestanden mislukt';
 	@override String get logId => 'Logboek-ID';
 	@override String get burnedSubtitlesUseMenu => 'De ondertitels zijn in deze stream ingebrand. Wijzig ze via het ondertitelmenu.';
@@ -1178,8 +1178,8 @@ class _Translations$profiles$nl extends Translations$profiles$en {
 	final TranslationsNl _root; // ignore: unused_field
 
 	// Translations
-	@override String get addPlezyProfile => 'Plezy-profiel toevoegen';
-	@override String get switchingProfile => 'Profiel wisselen…';
+	@override String get addPlezyProfile => 'Frenzy-profiel toevoegen';
+	@override String get switchingProfile => 'Profiel wisselenâ€¦';
 	@override String get deleteThisProfileTitle => 'Dit profiel verwijderen?';
 	@override String deleteThisProfileMessage({required Object displayName}) => 'Verwijder ${displayName}. Verbindingen blijven ongewijzigd.';
 	@override String get active => 'Actief';
@@ -1194,7 +1194,7 @@ class _Translations$profiles$nl extends Translations$profiles$en {
 	@override String get signOutFailed => 'Afmelden mislukt.';
 	@override String get sectionTitle => 'Profielen';
 	@override String get summarySingle => 'Voeg profielen toe om beheerde gebruikers en lokale identiteiten te combineren';
-	@override String summaryMultipleWithActive({required Object count, required Object activeName}) => '${count} profielen · actief: ${activeName}';
+	@override String summaryMultipleWithActive({required Object count, required Object activeName}) => '${count} profielen Â· actief: ${activeName}';
 	@override String summaryMultiple({required Object count}) => '${count} profielen';
 	@override String get removeConnectionTitle => 'Verbinding verwijderen?';
 	@override String removeConnectionMessage({required Object displayName, required Object connectionLabel}) => 'Verwijder de toegang van ${displayName} tot ${connectionLabel}. Andere profielen behouden deze toegang.';
@@ -1213,7 +1213,7 @@ class _Translations$profiles$nl extends Translations$profiles$en {
 	@override String get connectionsLabel => 'Verbindingen';
 	@override String get add => 'Toevoegen';
 	@override String get deleteProfileButton => 'Profiel verwijderen';
-	@override String get noConnectionsHint => 'Geen verbindingen — voeg er één toe om dit profiel te gebruiken.';
+	@override String get noConnectionsHint => 'Geen verbindingen â€” voeg er Ã©Ã©n toe om dit profiel te gebruiken.';
 	@override String get noConnections => 'Geen verbindingen';
 	@override String get plexHomeAccount => 'Plex Home-account';
 	@override String plexAccountChip({required Object account}) => 'Plex-account: ${account}';
@@ -1276,7 +1276,7 @@ class _Translations$accountPreferences$nl extends Translations$accountPreference
 	@override String hubSubtitleSingle({required Object account}) => 'Audio-, ondertitel- en bibliotheekopties opgeslagen op ${account}';
 	@override String hubSubtitleMultiple({required Object count}) => 'Audio-, ondertitel- en bibliotheekopties opgeslagen op ${count} accounts';
 	@override String get pickAccount => 'Elk account slaat zijn eigen voorkeuren op. Kies het account dat je wilt bewerken.';
-	@override String get storedOnAccount => 'Deze opties worden op het account zelf opgeslagen, zodat elke app die ermee is aangemeld ze gebruikt — ook Plezy op je andere apparaten.';
+	@override String get storedOnAccount => 'Deze opties worden op het account zelf opgeslagen, zodat elke app die ermee is aangemeld ze gebruikt â€” ook Frenzy op je andere apparaten.';
 	@override String get noAccounts => 'Geen accounts om te configureren';
 	@override String get noAccountsHint => 'Log in bij Plex of verbind een Jellyfin- of Emby-server en de voorkeuren die op dat account zijn opgeslagen, verschijnen hier.';
 	@override String get unavailable => 'Dit account is niet bereikbaar';
@@ -1361,7 +1361,7 @@ class _Translations$errors$nl extends Translations$errors$en {
 	@override String get noClientAvailable => 'Geen client beschikbaar';
 	@override String get pleaseEnterToken => 'Voer een token in';
 	@override String get invalidToken => 'Ongeldig token';
-	@override String failedToVerifyToken({required Object error}) => 'Kon token niet verifiëren: ${error}';
+	@override String failedToVerifyToken({required Object error}) => 'Kon token niet verifiÃ«ren: ${error}';
 	@override String failedToSwitchProfile({required Object displayName}) => 'Kon niet wisselen naar ${displayName}';
 	@override String failedToDeleteProfile({required Object displayName}) => 'Kon ${displayName} niet verwijderen';
 	@override String get failedToRate => 'Beoordeling kon niet worden bijgewerkt';
@@ -1477,7 +1477,7 @@ class _Translations$logs$nl extends Translations$logs$en {
 
 	// Translations
 	@override String get clearLogs => 'Logbestanden wissen';
-	@override String get copyLogs => 'Logbestanden kopiëren';
+	@override String get copyLogs => 'Logbestanden kopiÃ«ren';
 	@override String get uploadLogs => 'Logbestanden uploaden';
 }
 
@@ -1488,36 +1488,36 @@ class _Translations$startup$nl extends Translations$startup$en {
 	final TranslationsNl _root; // ignore: unused_field
 
 	// Translations
-	@override String get failedTitle => 'Plezy kon niet starten';
+	@override String get failedTitle => 'Frenzy kon niet starten';
 	@override String get failedBody => 'Er is iets misgegaan tijdens het opstarten. De onderstaande details laten zien wat er misging.';
-	@override String get failedBodyRepairable => 'Het opgeslagen instellingenbestand van Plezy is beschadigd en moet opnieuw worden opgebouwd voordat Plezy kan starten. Opnieuw proberen helpt niet — kies \'Opslag repareren\'.';
+	@override String get failedBodyRepairable => 'Het opgeslagen instellingenbestand van Frenzy is beschadigd en moet opnieuw worden opgebouwd voordat Frenzy kan starten. Opnieuw proberen helpt niet â€” kies \'Opslag repareren\'.';
 	@override String get phaseLabel => 'Stap';
 	@override String get showDetails => 'Details tonen';
 	@override String get hideDetails => 'Details verbergen';
-	@override String get copyDetails => 'Details kopiëren';
+	@override String get copyDetails => 'Details kopiÃ«ren';
 	@override String get detailsCopied => 'Details naar het klembord gekopieerd';
 	@override String get uploadDetails => 'Details uploaden';
 	@override String get repairStorage => 'Opslag repareren';
 	@override String get repairTitle => 'Opgeslagen gegevens repareren?';
-	@override String get repairBodyCommon => 'Het instellingenbestand van Plezy is beschadigd en kan niet worden gelezen. Door te repareren worden alle instellingen teruggezet naar hun standaardwaarde.';
-	@override String get repairBodyOneCredential => 'Eén opgeslagen aanmelding is beschadigd en kan niet worden gelezen. Door te repareren wordt alleen die ene verwijderd; je andere instellingen blijven onaangetast.';
+	@override String get repairBodyCommon => 'Het instellingenbestand van Frenzy is beschadigd en kan niet worden gelezen. Door te repareren worden alle instellingen teruggezet naar hun standaardwaarde.';
+	@override String get repairBodyOneCredential => 'EÃ©n opgeslagen aanmelding is beschadigd en kan niet worden gelezen. Door te repareren wordt alleen die ene verwijderd; je andere instellingen blijven onaangetast.';
 	@override String get repairBodySignInsKept => 'Je servers en profielen blijven naar verwachting aangemeld.';
 	@override String get repairBodySignInsLost => 'De sleutel die je opgeslagen aanmeldingen beschermt, kan niet uit dit bestand worden hersteld. Je moet je daarom opnieuw aanmelden bij elke server en elk profiel. Er wordt niets op je mediaserver gewijzigd.';
-	@override String get repairBodySessionsUncertain => 'Trackers (MAL, AniList, Simkl, Trakt) en Seerr worden apart opgeslagen en blijven mogelijk wel of niet bewaard. Plezy vertelt je precies wat het heeft bewaard.';
+	@override String get repairBodySessionsUncertain => 'Trackers (MAL, AniList, Simkl, Trakt) en Seerr worden apart opgeslagen en blijven mogelijk wel of niet bewaard. Frenzy vertelt je precies wat het heeft bewaard.';
 	@override String get repairConfirm => 'Repareren';
 	@override String get repairSucceeded => 'Opslag gerepareerd';
-	@override String get repairNeedsRestart => 'Opslag gerepareerd — herstart vereist';
-	@override String get restartRequiredBody => 'Je gegevens zijn gerepareerd, maar Plezy moet opnieuw starten voordat het ze kan gebruiken. Sluit Plezy en open het opnieuw.';
-	@override String get quitPlezy => 'Plezy afsluiten';
+	@override String get repairNeedsRestart => 'Opslag gerepareerd â€” herstart vereist';
+	@override String get restartRequiredBody => 'Je gegevens zijn gerepareerd, maar Frenzy moet opnieuw starten voordat het ze kan gebruiken. Sluit Frenzy en open het opnieuw.';
+	@override String get quitPlezy => 'Frenzy afsluiten';
 	@override String get repairFailed => 'Repareren mislukt';
 	@override String get repairKeptSignIns => 'Je servers en profielen zijn nog steeds aangemeld.';
 	@override String get repairLostSignIns => 'De sleutel die je opgeslagen aanmeldingen beschermt, kon niet worden hersteld. Je moet je opnieuw aanmelden bij elke server en elk profiel.';
-	@override String get repairLostSessions => 'Er is minstens één tracker- of Seerr-verbinding verloren gegaan en die moet opnieuw worden verbonden.';
+	@override String get repairLostSessions => 'Er is minstens Ã©Ã©n tracker- of Seerr-verbinding verloren gegaan en die moet opnieuw worden verbonden.';
 	@override String get backupTitle => 'Er is een kopie van het beschadigde bestand bewaard';
 	@override String get backupWarning => 'Het bevat je aanmeldgegevens. Upload of deel het niet.';
 	@override String get deleteBackup => 'Kopie verwijderen';
 	@override String get backupDeleted => 'Kopie verwijderd.';
-	@override String get previousFailureTitle => 'Plezy kon de vorige keer niet starten';
+	@override String get previousFailureTitle => 'Frenzy kon de vorige keer niet starten';
 }
 
 // Path: licenses
@@ -1787,7 +1787,7 @@ class _Translations$music$nl extends Translations$music$en {
 	@override String get nextTrack => 'Volgend nummer';
 	@override String get repeat => 'Herhalen';
 	@override String get repeatAll => 'Alles herhalen';
-	@override String get repeatOne => 'Eén herhalen';
+	@override String get repeatOne => 'EÃ©n herhalen';
 	@override String get instantMixNoServer => 'Er is geen server beschikbaar voor een instantmix';
 	@override String get instantMixFailed => 'De instantmix kon niet worden geladen';
 	@override String get instantMixEmpty => 'De instantmix leverde geen nummers op';
@@ -1819,11 +1819,11 @@ class _Translations$watchTogether$nl extends Translations$watchTogether$en {
 	@override String get roomCode => 'Kamercode';
 	@override String get paste => 'Plakken';
 	@override String get noCodeInClipboard => 'Het klembord bevat geen kamercode';
-	@override String get copyCode => 'Code kopiëren';
+	@override String get copyCode => 'Code kopiÃ«ren';
 	@override String get codeCopied => 'Kamercode gekopieerd';
 	@override String get shareInvite => 'Uitnodiging delen';
 	@override String get inviteCopied => 'Uitnodiging gekopieerd. Plak deze in een bericht.';
-	@override String inviteMessage({required Object code}) => 'Neem deel aan mijn Samen kijken-kamer in Plezy: open Samen kijken, kies "Deelnemen aan kamer" en voer ${code} in.';
+	@override String inviteMessage({required Object code}) => 'Neem deel aan mijn Samen kijken-kamer in Frenzy: open Samen kijken, kies "Deelnemen aan kamer" en voer ${code} in.';
 	@override String get openSessionControls => 'Bediening voor Samen kijken openen';
 	@override String get reconnecting => 'Opnieuw verbinden...';
 	@override String get reconnectingDescription => 'De verbinding is verbroken. Je neemt automatisch weer deel aan de kamer.';
@@ -1849,10 +1849,10 @@ class _Translations$watchTogether$nl extends Translations$watchTogether$en {
 	@override String get chooseAnotherCopy => 'Andere kopie kiezen';
 	@override String get dontPlay => 'Niet afspelen';
 	@override String get unavailableTitle => 'Je hebt deze video niet';
-	@override String get unavailableDescription => 'Plezy kon hem niet vinden in je bibliotheken. Kies zelf een kopie of zoek opnieuw.';
+	@override String get unavailableDescription => 'Frenzy kon hem niet vinden in je bibliotheken. Kies zelf een kopie of zoek opnieuw.';
 	@override String get chooseCopy => 'Kopie kiezen';
 	@override String get searchAgain => 'Opnieuw zoeken';
-	@override String get noCandidates => 'Geen kopieën gevonden in je bibliotheken.';
+	@override String get noCandidates => 'Geen kopieÃ«n gevonden in je bibliotheken.';
 	@override String get choiceFailed => 'Kan deze kopie niet afspelen voor de kamer';
 	@override String lengthLonger({required Object duration}) => '${duration} langer';
 	@override String lengthShorter({required Object duration}) => '${duration} korter';
@@ -1904,7 +1904,7 @@ class _Translations$watchTogether$nl extends Translations$watchTogether$en {
 	@override String get endRoom => 'Kamer sluiten';
 	@override String get endRoomQuestion => 'Kamer sluiten?';
 	@override String get endRoomConfirm => 'Hiermee wordt de kamer voor iedereen gesloten.';
-	@override String get end => 'Beëindigen';
+	@override String get end => 'BeÃ«indigen';
 	@override String get playBlockedTitle => 'Afspelen is niet gestart';
 	@override String get playBlockedDescription => 'Druk op afspelen om samen met de kamer te kijken.';
 	@override late final _Translations$watchTogether$notices$nl notices = _Translations$watchTogether$notices$nl._(_root);
@@ -1948,8 +1948,8 @@ class _Translations$downloads$nl extends Translations$downloads$en {
 	@override String get resumeDownload => 'Download hervatten';
 	@override String get cancelledDownload => 'Geannuleerde download';
 	@override String syncingFile({required Object file, required Object status}) => '${file} (${status} synchroniseren)';
-	@override String downloadedFileClickToComplete({required Object file}) => '${file} gedownload — klik om te voltooien';
-	@override String get partialDownloadClickToComplete => 'Gedeeltelijk gedownload — klik om te voltooien';
+	@override String downloadedFileClickToComplete({required Object file}) => '${file} gedownload â€” klik om te voltooien';
+	@override String get partialDownloadClickToComplete => 'Gedeeltelijk gedownload â€” klik om te voltooien';
 	@override String get deleting => 'Verwijderen...';
 	@override String deletingWithProgress({required Object title, required Object current, required Object total}) => 'Verwijderen van ${title}... (${current} van ${total})';
 	@override String get queuedTooltip => 'In wachtrij';
@@ -1979,12 +1979,12 @@ class _Translations$downloads$nl extends Translations$downloads$en {
 	@override String removeListSyncRuleConfirm({required Object title}) => 'Stoppen met synchroniseren van "${title}"?';
 	@override String get deleteSyncRuleDownloads => 'Gekoppelde downloads ook verwijderen';
 	@override String get deleteSyncRuleDownloadsDescription => 'Downloads die door een andere synchronisatieregel of een ander profiel worden gebruikt, blijven behouden.';
-	@override String syncRuleCreated({required Object count}) => 'Synchronisatieregel aangemaakt — ${count} onbekeken afleveringen behouden';
+	@override String syncRuleCreated({required Object count}) => 'Synchronisatieregel aangemaakt â€” ${count} onbekeken afleveringen behouden';
 	@override String get syncRuleUpdated => 'Synchronisatieregel bijgewerkt';
 	@override String get syncRuleRemoved => 'Synchronisatieregel verwijderd';
 	@override String get syncRuleAndDownloadsRemoved => 'Synchronisatieregel en gekoppelde downloads verwijderd';
 	@override String get syncRuleCleanupBusy => 'Synchronisatieregels worden momenteel bijgewerkt. Probeer het over een moment opnieuw.';
-	@override String get syncRuleCleanupUnavailable => 'Gekoppelde downloads konden niet veilig worden geïdentificeerd. Maak opnieuw verbinding met de server en probeer het opnieuw, of verwijder de regel zonder de downloads te verwijderen.';
+	@override String get syncRuleCleanupUnavailable => 'Gekoppelde downloads konden niet veilig worden geÃ¯dentificeerd. Maak opnieuw verbinding met de server en probeer het opnieuw, of verwijder de regel zonder de downloads te verwijderen.';
 	@override String syncedNewEpisodes({required Object count, required Object title}) => '${count} nieuwe afleveringen gesynchroniseerd voor ${title}';
 	@override String get activeSyncRules => 'Synchronisatieregels';
 	@override String get noSyncRules => 'Geen synchronisatieregels';
@@ -1993,7 +1993,7 @@ class _Translations$downloads$nl extends Translations$downloads$en {
 	@override String get editSyncFilter => 'Synchronisatiefilter';
 	@override String get syncAllItems => 'Alle items synchroniseren';
 	@override String get syncUnwatchedItems => 'Ongekeken items synchroniseren';
-	@override String syncRuleServerContext({required Object server, required Object status}) => 'Server: ${server} • ${status}';
+	@override String syncRuleServerContext({required Object server, required Object status}) => 'Server: ${server} â€¢ ${status}';
 	@override String get syncRuleAvailable => 'Beschikbaar';
 	@override String get syncRuleOffline => 'Offline';
 	@override String get syncRuleSignInRequired => 'Inloggen vereist';
@@ -2041,7 +2041,7 @@ class _Translations$shaders$nl extends Translations$shaders$en {
 	@override String get mode => 'Modus';
 	@override String get importShader => 'Shader importeren';
 	@override String get customShaderDescription => 'Aangepaste GLSL-shader';
-	@override String get shaderImported => 'Shader geïmporteerd';
+	@override String get shaderImported => 'Shader geÃ¯mporteerd';
 	@override String get shaderImportFailed => 'Shader importeren mislukt';
 	@override String get deleteShader => 'Shader verwijderen';
 	@override String deleteShaderConfirm({required Object name}) => '"${name}" verwijderen?';
@@ -2061,7 +2061,7 @@ class _Translations$companionRemote$nl extends Translations$companionRemote$en {
 	@override late final _Translations$companionRemote$pairing$nl pairing = _Translations$companionRemote$pairing$nl._(_root);
 	@override late final _Translations$companionRemote$remote$nl remote = _Translations$companionRemote$remote$nl._(_root);
 	@override late final _Translations$companionRemote$errors$nl errors = _Translations$companionRemote$errors$nl._(_root);
-	@override String get closedBeforeAuth => 'De verbinding is vóór de authenticatie gesloten';
+	@override String get closedBeforeAuth => 'De verbinding is vÃ³Ã³r de authenticatie gesloten';
 }
 
 // Path: videoSettings
@@ -2079,13 +2079,13 @@ class _Translations$videoSettings$nl extends Translations$videoSettings$en {
 	@override String get audioSync => 'Audiosynchronisatie';
 	@override String get subtitleSync => 'Ondertitelsynchronisatie';
 	@override String get hdr => 'HDR';
-	@override String get hdrUnsupported => 'HDR is hier niet beschikbaar — deze desktopcompositor of video-uitvoer kan HDR niet doorgeven.';
+	@override String get hdrUnsupported => 'HDR is hier niet beschikbaar â€” deze desktopcompositor of video-uitvoer kan HDR niet doorgeven.';
 	@override String get hdrToneMapping => 'HDR-tonemapping';
 	@override String get hdrToneMappingCompositor => 'Compositor';
 	@override String get hdrToneMappingCompositorDescription => 'Geef de HDR-metadata van de bron ongewijzigd door en laat de desktopcompositor de mapping uitvoeren.';
 	@override String get hdrToneMappingPlayer => 'Speler';
 	@override String get hdrToneMappingPlayerDescription => 'Laat de speler de mapping naar de piekhelderheid van het scherm uitvoeren en geef het resultaat vervolgens door aan de compositor.';
-	@override String get hdrToneMappingFailed => 'Kon HDR-tonemapping niet wijzigen — de vorige modus is nog actief.';
+	@override String get hdrToneMappingFailed => 'Kon HDR-tonemapping niet wijzigen â€” de vorige modus is nog actief.';
 	@override String get audioOutput => 'Audio-uitvoer';
 	@override String get performanceOverlay => 'Prestatie-overlay';
 	@override String get audioOutputDolbyAtmos => 'Dolby Atmos';
@@ -2117,7 +2117,7 @@ class _Translations$performanceOverlay$nl extends Translations$performanceOverla
 	@override String get dvSource => 'DV-bron';
 	@override String get dvPath => 'DV-pad';
 	@override String get dvRouteDecoder => 'Dolby Vision-decoder';
-	@override String get dvRouteDecoderP81 => 'Dolby Vision-decoder (P7→8.1)';
+	@override String get dvRouteDecoderP81 => 'Dolby Vision-decoder (P7â†’8.1)';
 	@override String get dvRouteBaseLayer => 'Basislaag';
 	@override String get dvRouteBaseLayerHdr10 => 'HDR10-basislaag';
 	@override String get dvRouteBaseLayerHlg => 'HLG-basislaag';
@@ -2134,7 +2134,7 @@ class _Translations$performanceOverlay$nl extends Translations$performanceOverla
 	@override String get displayFps => 'Scherm-FPS';
 	@override String get avSync => 'A/V-sync';
 	@override String get dropped => 'Gedropt';
-	@override String get dvRpus => 'DV RPU’s';
+	@override String get dvRpus => 'DV RPUâ€™s';
 	@override String get dvRpuAverage => 'DV RPU gem.';
 	@override String get dvSampleAverage => 'DV-sample gem.';
 	@override String get maxLuma => 'Max luma';
@@ -2180,7 +2180,7 @@ class _Translations$externalPlayer$nl extends Translations$externalPlayer$en {
 	@override String get playerUrlScheme => 'URL-schema';
 	@override String get off => 'Uit';
 	@override String get launchFailed => 'Kan externe speler niet openen';
-	@override String appNotInstalled({required Object name}) => '${name} is niet geïnstalleerd';
+	@override String appNotInstalled({required Object name}) => '${name} is niet geÃ¯nstalleerd';
 	@override String get playInExternalPlayer => 'Afspelen in externe speler';
 }
 
@@ -2312,11 +2312,11 @@ class _Translations$trakt$nl extends Translations$trakt$en {
 	@override String get connected => 'Verbonden';
 	@override String connectedAs({required Object username}) => 'Verbonden als @${username}';
 	@override String get disconnectConfirm => 'Trakt-account loskoppelen?';
-	@override String get disconnectConfirmBody => 'Plezy stuurt geen gebeurtenissen meer naar Trakt. Je kunt op elk moment opnieuw verbinding maken.';
+	@override String get disconnectConfirmBody => 'Frenzy stuurt geen gebeurtenissen meer naar Trakt. Je kunt op elk moment opnieuw verbinding maken.';
 	@override String get scrobble => 'Realtime scrobblen';
 	@override String get scrobbleDescription => 'Stuur tijdens het afspelen gebeurtenissen voor afspelen, pauzeren en stoppen naar Trakt.';
 	@override String get watchedSync => 'Kijkstatus synchroniseren';
-	@override String get watchedSyncDescription => 'Wanneer je items in Plezy als bekeken markeert, worden ze op Trakt ook als bekeken gemarkeerd.';
+	@override String get watchedSyncDescription => 'Wanneer je items in Frenzy als bekeken markeert, worden ze op Trakt ook als bekeken gemarkeerd.';
 }
 
 // Path: seerr
@@ -2335,10 +2335,10 @@ class _Translations$seerr$nl extends Translations$seerr$en {
 	@override String get signInWithEmby => 'Inloggen met Emby';
 	@override String get signInWithLocal => 'Een lokaal account gebruiken';
 	@override String get email => 'E-mail';
-	@override String get noSignInMethods => 'Deze Seerr-instantie biedt geen inlogmethode die Plezy ondersteunt.';
+	@override String get noSignInMethods => 'Deze Seerr-instantie biedt geen inlogmethode die Frenzy ondersteunt.';
 	@override String get instance => 'Instantie';
 	@override String get disconnectConfirm => 'Seerr loskoppelen?';
-	@override String get disconnectConfirmBody => 'Plezy vergeet deze Seerr-instantie. Je kunt altijd opnieuw verbinden.';
+	@override String get disconnectConfirmBody => 'Frenzy vergeet deze Seerr-instantie. Je kunt altijd opnieuw verbinden.';
 	@override String get request => 'Aanvragen';
 	@override String get request4k => 'Aanvragen in 4K';
 	@override String get seasons => 'Seizoenen';
@@ -2363,7 +2363,7 @@ class _Translations$seerr$nl extends Translations$seerr$en {
 	@override String get statusBlocklisted => 'Op de blokkeerlijst';
 	@override String couldNotReach({required Object url, required Object error}) => 'Kon ${url} niet bereiken: ${error}';
 	@override String noInstanceAtUrl({required Object url, required Object status}) => 'Geen Seerr-instantie op ${url} (HTTP ${status})';
-	@override String get behindAuthProxy => 'Een authenticerende reverse proxy (SSO of HTTP-auth) heeft geantwoord in plaats van Seerr. Plezy kan hierdoor niet inloggen: laat het /api/v1-pad van Seerr de proxy omzeilen voor deze app, of gebruik een adres dat Seerr direct bereikt.';
+	@override String get behindAuthProxy => 'Een authenticerende reverse proxy (SSO of HTTP-auth) heeft geantwoord in plaats van Seerr. Frenzy kan hierdoor niet inloggen: laat het /api/v1-pad van Seerr de proxy omzeilen voor deze app, of gebruik een adres dat Seerr direct bereikt.';
 	@override String get invalidUrl => 'Voer een serveradres in, zoals https://seerr.example.com';
 	@override String get quickConnectUnsupported => 'Deze Seerr-instantie ondersteunt Quick Connect niet. Hiervoor is Seerr 3.4 of nieuwer nodig.';
 	@override String get notInitialized => 'De eerste configuratie van deze Seerr-instantie is niet voltooid';
@@ -2393,7 +2393,7 @@ class _Translations$services$nl extends Translations$services$en {
 	@override String get scrobble => 'Voortgang automatisch volgen';
 	@override String get scrobbleDescription => 'Werk je lijst bij wanneer je een aflevering of film afrondt.';
 	@override String disconnectConfirm({required Object service}) => '${service} loskoppelen?';
-	@override String disconnectConfirmBody({required Object service}) => 'Plezy werkt ${service} niet meer bij. Je kunt op elk moment opnieuw verbinding maken.';
+	@override String disconnectConfirmBody({required Object service}) => 'Frenzy werkt ${service} niet meer bij. Je kunt op elk moment opnieuw verbinding maken.';
 	@override String connectFailed({required Object service}) => 'Verbinding maken met ${service} is mislukt. Probeer het opnieuw.';
 	@override late final _Translations$services$names$nl names = _Translations$services$names$nl._(_root);
 	@override late final _Translations$services$simklReconnect$nl simklReconnect = _Translations$services$simklReconnect$nl._(_root);
@@ -2447,9 +2447,9 @@ class _Translations$addServer$nl extends Translations$addServer$en {
 	@override String get quickConnectPollRejected => 'Quick Connect-polling is door de server geweigerd';
 	@override String get serverTimedOut => 'De server heeft niet op tijd gereageerd';
 	@override String get responseNotJson => 'Het serverantwoord was geen geldige JSON';
-	@override String responseMissingIdentity({required Object product}) => 'In het antwoord ontbreekt een ID of servernaam — is dit een ${product}-server?';
+	@override String responseMissingIdentity({required Object product}) => 'In het antwoord ontbreekt een ID of servernaam â€” is dit een ${product}-server?';
 	@override String probeFailed({required Object error}) => 'Kon de server niet bereiken: ${error}';
-	@override String enterAtLeastOneUrl({required Object product}) => 'Voer ten minste één URL van een ${product}-server in';
+	@override String enterAtLeastOneUrl({required Object product}) => 'Voer ten minste Ã©Ã©n URL van een ${product}-server in';
 	@override String noReachableServer({required Object product}) => 'Er is geen bereikbare ${product}-server gevonden';
 	@override String urlsPointToDifferentServers({required Object product}) => 'Deze URL\'s verwijzen naar verschillende ${product}-servers';
 	@override String urlDoesNotMatchServer({required Object product}) => 'Deze URL komt niet overeen met de ${product}-server';
@@ -2795,8 +2795,8 @@ class _Translations$libraries$sortLabels$nl extends Translations$libraries$sortL
 	@override String get playCount => 'Aantal afspelingen';
 	@override String get productionYear => 'Productiejaar';
 	@override String get runtime => 'Speelduur';
-	@override String get officialRating => 'Officiële beoordeling';
-	@override String get premiereDate => 'Premièredatum';
+	@override String get officialRating => 'OfficiÃ«le beoordeling';
+	@override String get premiereDate => 'PremiÃ¨redatum';
 	@override String get startDate => 'Begindatum';
 	@override String get airTime => 'Uitzendtijd';
 	@override String get studio => 'Studio';
@@ -3033,7 +3033,7 @@ class _Translations$explore$detail$nl extends Translations$explore$detail$en {
 	@override String get language => 'Taal';
 	@override String get released => 'Uitgebracht';
 	@override String get physicalRelease => 'Op schijf';
-	@override String get ended => 'Beëindigd';
+	@override String get ended => 'BeÃ«indigd';
 	@override String addedOn({required Object date}) => 'Toegevoegd op ${date}';
 	@override String get yourRating => 'Jouw beoordeling';
 	@override String get budget => 'Budget';
@@ -3153,7 +3153,7 @@ class _Translations$watchTogether$errors$nl extends Translations$watchTogether$e
 	@override String get relayFull => 'Samen kijken is momenteel druk. Probeer het later opnieuw.';
 	@override String get unreachable => 'Kan de relay voor Samen kijken niet bereiken. Controleer je verbinding.';
 	@override String get rateLimited => 'Te veel pogingen. Wacht even en probeer het opnieuw.';
-	@override String get clientBlocked => 'Deze versie van Plezy kan de relay niet gebruiken. Werk de app bij.';
+	@override String get clientBlocked => 'Deze versie van Frenzy kan de relay niet gebruiken. Werk de app bij.';
 	@override String get forbidden => 'Alleen de host kan dat doen.';
 	@override String get notInRoom => 'Je zit niet in een kamer.';
 	@override String get alreadyInRoom => 'Je zit al in een kamer.';
@@ -3174,17 +3174,17 @@ class _Translations$downloads$backgroundWarning$nl extends Translations$download
 	@override String get bannerAction => 'Details';
 	@override String get sheetTitle => 'Downloads op de achtergrond zijn geblokkeerd';
 	@override String get sheetTitleDegraded => 'Downloads op de achtergrond kunnen beperkt zijn';
-	@override String get sheetIntro => 'Android verhindert dat Plezy betrouwbaar op de achtergrond downloadt.';
-	@override String get sheetIntroDegraded => 'Je apparaat beperkt wanneer Plezy op de achtergrond kan downloaden.';
-	@override String get reasonBackgroundRestricted => 'Het achtergrondgebruik van Plezy is beperkt. Stel het batterij- of achtergrondgebruik in op "Onbeperkt".';
-	@override String get reasonStandbyRestricted => 'Android heeft Plezy in een beperkte stand-bymodus geplaatst. Stel het batterijgebruik in op "Onbeperkt".';
+	@override String get sheetIntro => 'Android verhindert dat Frenzy betrouwbaar op de achtergrond downloadt.';
+	@override String get sheetIntroDegraded => 'Je apparaat beperkt wanneer Frenzy op de achtergrond kan downloaden.';
+	@override String get reasonBackgroundRestricted => 'Het achtergrondgebruik van Frenzy is beperkt. Stel het batterij- of achtergrondgebruik in op "Onbeperkt".';
+	@override String get reasonStandbyRestricted => 'Android heeft Frenzy in een beperkte stand-bymodus geplaatst. Stel het batterijgebruik in op "Onbeperkt".';
 	@override String get reasonDownloadChannelBlocked => 'Downloadmeldingen zijn uitgeschakeld, waardoor voortgang en bediening mogelijk niet beschikbaar zijn.';
 	@override String get reasonNotificationsDisabled => 'Meldingen zijn uitgeschakeld. Op Android 13 of nieuwer zijn ze vereist voor langdurige downloads op de achtergrond.';
 	@override String get reasonDataSaver => 'Databesparing is ingeschakeld en blokkeert downloads op de achtergrond via mobiele data. Via Wi-Fi zouden downloads nog wel moeten werken.';
-	@override String get reasonOemUnknown => 'Downloads zijn herhaaldelijk gestopt terwijl Plezy op de achtergrond draaide. Controleer de instellingen voor het batterij- of achtergrondgebruik van Plezy.';
+	@override String get reasonOemUnknown => 'Downloads zijn herhaaldelijk gestopt terwijl Frenzy op de achtergrond draaide. Controleer de instellingen voor het batterij- of achtergrondgebruik van Frenzy.';
 	@override String get openSettings => 'Instellingen openen';
 	@override String get stillNotWorking => 'Apparaatspecifieke hulp';
-	@override String get stillNotWorkingDescription => 'Bekijk de stappen voor je apparaat of stuur een logbestand vanuit Instellingen › Logbestanden bekijken als het probleem aanhoudt.';
+	@override String get stillNotWorkingDescription => 'Bekijk de stappen voor je apparaat of stuur een logbestand vanuit Instellingen â€º Logbestanden bekijken als het probleem aanhoudt.';
 	@override String get dialogTitle => 'Downloads worden mogelijk niet voltooid';
 	@override String get dialogDownloadAnyway => 'Toch downloaden';
 	@override String get dialogFixFirst => 'Dit eerst oplossen';
@@ -3236,19 +3236,19 @@ class _Translations$companionRemote$pairing$nl extends Translations$companionRem
 	final TranslationsNl _root; // ignore: unused_field
 
 	// Translations
-	@override String get discoveryDescription => 'Plezy-apparaten met hetzelfde Plex-account verschijnen hier';
+	@override String get discoveryDescription => 'Frenzy-apparaten met hetzelfde Plex-account verschijnen hier';
 	@override String get hostAddressHint => '192.168.1.100:48632';
 	@override String get connecting => 'Verbinden...';
 	@override String get searchingForDevices => 'Apparaten zoeken...';
 	@override String get noDevicesFound => 'Geen apparaten gevonden op je netwerk';
-	@override String get noDevicesHint => 'Open Plezy op je desktop en gebruik op beide apparaten dezelfde wifi';
+	@override String get noDevicesHint => 'Open Frenzy op je desktop en gebruik op beide apparaten dezelfde wifi';
 	@override String get availableDevices => 'Beschikbare apparaten';
 	@override String get manualConnection => 'Handmatige verbinding';
 	@override String get cryptoInitFailed => 'Kon beveiligde verbinding niet starten. Log eerst in bij Plex.';
 	@override String get validationHostRequired => 'Voer het hostadres in';
 	@override String get validationHostFormat => 'Formaat moet IP:poort zijn (bijv. 192.168.1.100:48632)';
 	@override String get connectionTimedOut => 'Er is een time-out opgetreden. Gebruik op beide apparaten hetzelfde netwerk.';
-	@override String get sessionNotFound => 'Apparaat niet gevonden. Zorg dat Plezy op de host draait.';
+	@override String get sessionNotFound => 'Apparaat niet gevonden. Zorg dat Frenzy op de host draait.';
 	@override String get authFailed => 'Authenticatie mislukt. Beide apparaten hebben hetzelfde Plex-account nodig.';
 	@override String failedToConnect({required Object error}) => 'Kan niet verbinden: ${error}';
 }
@@ -3328,7 +3328,7 @@ class _Translations$services$simklReconnect$nl extends Translations$services$sim
 
 	// Translations
 	@override String get title => 'Simkl opnieuw verbinden';
-	@override String get subtitle => 'Simkl stopt met de aanmeldmethode die deze verbinding gebruikt. Bij opnieuw verbinden wordt simkl.com geopend om Plezy goed te keuren — Plezy ziet je wachtwoord nooit. Je kijkgeschiedenis blijft op Simkl.';
+	@override String get subtitle => 'Simkl stopt met de aanmeldmethode die deze verbinding gebruikt. Bij opnieuw verbinden wordt simkl.com geopend om Frenzy goed te keuren â€” Frenzy ziet je wachtwoord nooit. Je kijkgeschiedenis blijft op Simkl.';
 }
 
 // Path: services.deviceCode
@@ -3338,11 +3338,11 @@ class _Translations$services$deviceCode$nl extends Translations$services$deviceC
 	final TranslationsNl _root; // ignore: unused_field
 
 	// Translations
-	@override String title({required Object service}) => 'Plezy activeren op ${service}';
+	@override String title({required Object service}) => 'Frenzy activeren op ${service}';
 	@override String get instructions => 'Scan de QR-code of ga naar het onderstaande adres en voer deze code in:';
 	@override String openToActivate({required Object service}) => 'Open ${service} om te activeren';
-	@override String get copyCode => 'Activeringscode kopiëren';
-	@override String get waitingForAuthorization => 'Wachten op autorisatie…';
+	@override String get copyCode => 'Activeringscode kopiÃ«ren';
+	@override String get waitingForAuthorization => 'Wachten op autorisatieâ€¦';
 	@override String get codeCopied => 'Code gekopieerd';
 }
 
@@ -3365,7 +3365,7 @@ class _Translations$services$pendingAuth$nl extends Translations$services$pendin
 	final TranslationsNl _root; // ignore: unused_field
 
 	// Translations
-	@override String get copyUrl => 'Aanmeldings-URL kopiëren';
+	@override String get copyUrl => 'Aanmeldings-URL kopiÃ«ren';
 	@override String get urlCopied => 'URL gekopieerd';
 }
 
@@ -3398,15 +3398,15 @@ class _Translations$services$libraryFilter$nl extends Translations$services$libr
 extension on TranslationsNl {
 	dynamic _flatMapFunction(String path) {
 		return switch (path) {
-			'app.title' => 'Plezy',
+			'app.title' => 'Frenzy',
 			'appIcon.title' => 'App-icoon',
 			'appIcon.defaultIcon' => 'Standaard',
 			'appIcon.current' => 'Huidig icoon',
 			'appIcon.locked' => 'Onderdeel van het Thema- en iconenpakket',
 			'appIcon.lockedHint' => 'Alternatieve iconen zijn onderdeel van het Thema- en iconenpakket.',
 			'appIcon.changeFailed' => 'Het app-icoon kon niet worden gewijzigd',
-			'appIcon.launcherHint' => 'Het nieuwe icoon verschijnt op je beginscherm zodra je Plezy verlaat.',
-			'appIcon.tvLauncherHint' => 'De nieuwe banner verschijnt zodra je Plezy verlaat. Android TV kan de oude blijven tonen totdat de tv opnieuw is opgestart.',
+			'appIcon.launcherHint' => 'Het nieuwe icoon verschijnt op je beginscherm zodra je Frenzy verlaat.',
+			'appIcon.tvLauncherHint' => 'De nieuwe banner verschijnt zodra je Frenzy verlaat. Android TV kan de oude blijven tonen totdat de tv opnieuw is opgestart.',
 			'appIcon.names.midnight' => 'Middernacht',
 			'appIcon.names.ember' => 'Sintel',
 			'appIcon.names.paper' => 'Papier',
@@ -3442,10 +3442,10 @@ extension on TranslationsNl {
 			'auth.quickConnect' => 'Quick Connect',
 			'auth.useQuickConnect' => 'Quick Connect gebruiken',
 			'auth.quickConnectInstructions' => 'Open Quick Connect in Jellyfin en voer deze code in.',
-			'auth.quickConnectWaiting' => 'Wachten op goedkeuring…',
+			'auth.quickConnectWaiting' => 'Wachten op goedkeuringâ€¦',
 			'auth.quickConnectCancel' => 'Annuleren',
 			'auth.quickConnectExpired' => 'Quick Connect is verlopen. Probeer opnieuw.',
-			'auth.localDataRecoveryRequired' => 'Plezy kon lokale aanmeldings- en openstaande afspeelgegevens niet veilig herstellen. Meld je opnieuw aan.',
+			'auth.localDataRecoveryRequired' => 'Frenzy kon lokale aanmeldings- en openstaande afspeelgegevens niet veilig herstellen. Meld je opnieuw aan.',
 			'auth.pinCheckRejected' => 'De controle van de Plex-pincode is geweigerd',
 			'common.cancel' => 'Annuleren',
 			'common.save' => 'Opslaan',
@@ -3540,7 +3540,7 @@ extension on TranslationsNl {
 			'supporter.customTheme' => 'Aangepast thema',
 			'supporter.customThemeDescription' => 'Kies elke kleur zelf',
 			'supporter.appIcons' => 'App-iconen',
-			'supporter.appIconsDescription' => 'Kies een alternatief Plezy-icoon',
+			'supporter.appIconsDescription' => 'Kies een alternatief Frenzy-icoon',
 			'supporter.buy' => ({required Object price}) => 'Kopen voor ${price}',
 			'supporter.loadingPrice' => 'Prijs laden...',
 			'supporter.restore' => 'Aankopen herstellen',
@@ -3549,7 +3549,7 @@ extension on TranslationsNl {
 			'supporter.thankYouBody' => 'Het Thema- en iconenpakket is ontgrendeld.',
 			'supporter.tileSubtitle' => 'Ontgrendel thema\'s en app-iconen met een eenmalige aankoop',
 			'supporter.tileSubtitleThemesOnly' => 'Ontgrendel thema\'s met een eenmalige aankoop',
-			'supporter.tileUnlocked' => 'Ontgrendeld — bedankt voor je aankoop',
+			'supporter.tileUnlocked' => 'Ontgrendeld â€” bedankt voor je aankoop',
 			'supporter.errors.storeUnavailable' => 'Aankopen zijn niet beschikbaar. Controleer of je bent aangemeld bij de store en of aankopen op dit apparaat zijn toegestaan.',
 			'supporter.errors.productNotFound' => 'Het Thema- en iconenpakket is momenteel niet beschikbaar in jouw store.',
 			'supporter.errors.productQueryFailed' => 'De prijs kon niet worden geladen. Controleer je verbinding en probeer het opnieuw.',
@@ -3557,7 +3557,7 @@ extension on TranslationsNl {
 			'supporter.errors.restoreFailed' => 'De store kon niet worden bereikt om je aankoop te herstellen. Probeer het opnieuw.',
 			'supporter.errors.nothingToRestore' => 'Er is geen aankoop van het Thema- en iconenpakket gevonden voor dit store-account.',
 			'settings.title' => 'Instellingen',
-			'settings.supportDeveloper' => 'Steun Plezy',
+			'settings.supportDeveloper' => 'Steun Frenzy',
 			'settings.supportDeveloperDescription' => 'Doneer via Liberapay om de ontwikkeling te steunen',
 			'settings.language' => 'Taal',
 			'settings.theme' => 'Thema',
@@ -3699,12 +3699,12 @@ extension on TranslationsNl {
 			'settings.backup' => 'Back-up',
 			'settings.exportSettings' => 'Instellingen exporteren',
 			'settings.exportSettingsDescription' => 'Sla je voorkeuren op in een bestand',
-			'settings.exportSettingsSuccess' => 'Instellingen geëxporteerd',
+			'settings.exportSettingsSuccess' => 'Instellingen geÃ«xporteerd',
 			'settings.importSettings' => 'Instellingen importeren',
 			'settings.importSettingsDescription' => 'Voorkeuren herstellen vanuit een bestand',
 			'settings.importSettingsConfirm' => 'Hiermee worden je huidige instellingen vervangen. Doorgaan?',
-			'settings.importSettingsSuccess' => 'Instellingen geïmporteerd',
-			'settings.importSettingsInvalidFile' => 'Dit bestand is geen geldige Plezy-export',
+			'settings.importSettingsSuccess' => 'Instellingen geÃ¯mporteerd',
+			'settings.importSettingsInvalidFile' => 'Dit bestand is geen geldige Frenzy-export',
 			'settings.importSettingsNoUser' => 'Meld je aan voordat je instellingen importeert',
 			'settings.shortcutsReset' => 'Sneltoetsen gereset naar standaard',
 			'settings.resetShortcutsConfirm' => 'Hiermee worden je aangepaste sneltoetsen vervangen door de standaardinstellingen. Doorgaan?',
@@ -3799,7 +3799,7 @@ extension on TranslationsNl {
 			'settings.audioChannelLimitOriginal' => 'Origineel',
 			'settings.audioChannelLimitOriginalDescription' => 'Speel elk kanaal van het spoor af',
 			'settings.audioChannelLimitSurround51' => 'Tot 5.1',
-			'settings.audioChannelLimitSurround51Description' => 'Downmix 7.1 naar 5.1 voor tv\'s en receivers die alleen 5.1-PCM accepteren. Doorvoer wordt niet beïnvloed.',
+			'settings.audioChannelLimitSurround51Description' => 'Downmix 7.1 naar 5.1 voor tv\'s en receivers die alleen 5.1-PCM accepteren. Doorvoer wordt niet beÃ¯nvloed.',
 			'settings.audioChannelLimitStereo' => 'Stereo',
 			'settings.audioChannelLimitStereoDescription' => 'Downmix naar twee kanalen voor stereoluidsprekers of koptelefoons. Schakelt doorvoer uit.',
 			'settings.downmixCenterBoost' => 'Versterking middenkanaal',
@@ -3807,13 +3807,13 @@ extension on TranslationsNl {
 			'settings.downmixCenterBoostLabel' => 'Versterking (dB)',
 			'settings.downmixCenterBoostShort' => 'dB',
 			'settings.audioDownmixNormalize' => 'Volume normaliseren bij downmix',
-			'settings.audioDownmixNormalizeDescription' => 'Verlaagt de mix om clipping te voorkomen. Zet uit om het originele volume te behouden (kan vervormen bij luide scènes).',
+			'settings.audioDownmixNormalizeDescription' => 'Verlaagt de mix om clipping te voorkomen. Zet uit om het originele volume te behouden (kan vervormen bij luide scÃ¨nes).',
 			'settings.dvConversionMode' => 'Dolby Vision-conversie',
 			'settings.dvConversionModeDescription' => 'Kies hoe Dolby Vision Profile 7-bestanden worden verwerkt.',
 			'settings.dvConversionAuto' => 'Automatisch',
 			'settings.dvConversionNative' => 'Native / uitgeschakeld',
-			'settings.dvConversionDv81' => 'P7 → P8.1',
-			'settings.dvConversionHevcStrip' => 'P7 → HEVC',
+			'settings.dvConversionDv81' => 'P7 â†’ P8.1',
+			'settings.dvConversionHevcStrip' => 'P7 â†’ HEVC',
 			'settings.dvConversionAutoDescription' => 'Gebruik detectie van apparaatmogelijkheden en het normale terugvalgedrag',
 			'settings.dvConversionNativeDescription' => 'Dwing native DV7 af en voorkom een nieuwe poging met DV-conversie',
 			'settings.dvConversionDv81Description' => 'Dwing directe RPU-conversie naar Dolby Vision-profiel 8.1 af',
@@ -3841,7 +3841,7 @@ extension on TranslationsNl {
 			'settings.forceTvMode' => 'Tv-modus afdwingen',
 			'settings.forceTvModeDescription' => 'Dwing de tv-indeling af op apparaten zonder automatische detectie. Herstart vereist.',
 			'settings.startInFullscreen' => 'Starten in volledig scherm',
-			'settings.startInFullscreenDescription' => 'Open Plezy bij het starten in volledig scherm',
+			'settings.startInFullscreenDescription' => 'Open Frenzy bij het starten in volledig scherm',
 			'settings.exitFullscreenOnPlayerClose' => 'Volledig scherm verlaten bij sluiten van speler',
 			'settings.exitFullscreenOnPlayerCloseDescription' => 'Verlaat automatisch de volledigschermmodus wanneer de videospeler wordt gesloten',
 			'settings.autoHidePerformanceOverlay' => 'Prestatie-overlay automatisch verbergen',
@@ -3891,7 +3891,7 @@ extension on TranslationsNl {
 			'settings.playerScopeGlobal' => 'Overal',
 			'settings.playerScopeLibrary' => 'Per bibliotheek',
 			'settings.playerScopeTitle' => 'Per serie of film',
-			'settings.exportDialogTitle' => 'Plezy-instellingen exporteren',
+			'settings.exportDialogTitle' => 'Frenzy-instellingen exporteren',
 			'themeEditor.builtIn' => 'Ingebouwd',
 			'themeEditor.presets' => 'Voorinstellingen',
 			'themeEditor.custom' => 'Aangepast',
@@ -3899,7 +3899,7 @@ extension on TranslationsNl {
 			'themeEditor.editCustom' => 'Aangepast thema bewerken',
 			'themeEditor.editCustomDescription' => 'Kies elke kleur zelf',
 			'themeEditor.locked' => 'Ontgrendelen met het Thema- en iconenpakket',
-			'themeEditor.savedLocked' => 'Opgeslagen — wordt ontgrendeld met het Thema- en iconenpakket',
+			'themeEditor.savedLocked' => 'Opgeslagen â€” wordt ontgrendeld met het Thema- en iconenpakket',
 			'themeEditor.title' => 'Aangepast thema',
 			'themeEditor.startFrom' => 'Beginnen vanaf',
 			'themeEditor.startFromDescription' => 'Kopieer alle kleuren van een ander thema',
@@ -3982,7 +3982,7 @@ extension on TranslationsNl {
 			'fileInfo.versionCounter' => ({required Object index, required Object count}) => 'Versie ${index} van ${count}',
 			'fileInfo.fileCounter' => ({required Object index, required Object count}) => 'Bestand ${index} van ${count}',
 			'fileInfo.noStreams' => 'De server rapporteerde geen streams voor dit bestand.',
-			'fileInfo.copyPath' => 'Pad kopiëren',
+			'fileInfo.copyPath' => 'Pad kopiÃ«ren',
 			'fileInfo.pathCopied' => 'Bestandspad gekopieerd',
 			'fileInfo.codec' => 'Codec',
 			'fileInfo.codecTag' => 'Codec-tag',
@@ -4109,8 +4109,8 @@ extension on TranslationsNl {
 			'mediaMenu.deleteEpisodeCountWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('nl'))(n, one: 'Hiermee wordt de ${n} aflevering erin verwijderd, inclusief het bestand.', other: 'Hiermee worden alle ${n} afleveringen erin verwijderd, inclusief hun bestanden.', ), 
 			'mediaMenu.deleteMultiPartWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('nl'))(n, one: 'Dit item wordt opgeslagen als ${n} bestand, dat wordt verwijderd.', other: 'Dit item wordt opgeslagen over ${n} bestanden, en ze worden allemaal verwijderd.', ), 
 			'mediaMenu.deleteSharedFileHeading' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('nl'))(n, one: '${n} andere aflevering staat in hetzelfde bestand en wordt ook verwijderd:', other: '${n} andere afleveringen staan in hetzelfde bestand en worden ook verwijderd:', ), 
-			'mediaMenu.deleteScopeUnverifiedProbeFailed' => 'Plezy kon niet controleren welke bestanden hiermee worden verwijderd, dus het kan meer verwijderen dan het hierboven genoemde item. Annuleer en probeer het opnieuw, of verwijder toch.',
-			'mediaMenu.deleteScopeUnverifiedNoFileInfo' => 'Je server heeft geen bestandsgegevens voor dit item verstrekt, dus Plezy kan niet controleren welke bestanden hiermee worden verwijderd. Het kan meer verwijderen dan het hierboven genoemde item.',
+			'mediaMenu.deleteScopeUnverifiedProbeFailed' => 'Frenzy kon niet controleren welke bestanden hiermee worden verwijderd, dus het kan meer verwijderen dan het hierboven genoemde item. Annuleer en probeer het opnieuw, of verwijder toch.',
+			'mediaMenu.deleteScopeUnverifiedNoFileInfo' => 'Je server heeft geen bestandsgegevens voor dit item verstrekt, dus Frenzy kan niet controleren welke bestanden hiermee worden verwijderd. Het kan meer verwijderen dan het hierboven genoemde item.',
 			'mediaMenu.mediaDeletedSuccessfully' => 'Media-item succesvol verwijderd',
 			'mediaMenu.mediaFailedToDelete' => 'Verwijderen van media-item mislukt',
 			'mediaMenu.rate' => 'Beoordelen',
@@ -4197,8 +4197,8 @@ extension on TranslationsNl {
 			'videoControls.qualityColumnHeader' => 'Kwaliteit',
 			'videoControls.qualityOriginal' => 'Origineel',
 			'videoControls.qualityPresetLabel' => ({required Object resolution, required Object bitrate}) => '${resolution}p ${bitrate} Mbps',
-			'videoControls.transcodeUnavailableFallback' => 'Transcoderen niet beschikbaar — originele kwaliteit wordt afgespeeld',
-			'videoControls.subtitleUnavailableFallback' => 'De geselecteerde ondertitels konden niet worden geladen — afspelen gaat door zonder ondertitels',
+			'videoControls.transcodeUnavailableFallback' => 'Transcoderen niet beschikbaar â€” originele kwaliteit wordt afgespeeld',
+			'videoControls.subtitleUnavailableFallback' => 'De geselecteerde ondertitels konden niet worden geladen â€” afspelen gaat door zonder ondertitels',
 			'videoControls.pipButton' => 'Beeld-in-beeldmodus',
 			'videoControls.aspectRatioButton' => 'Beeldverhouding',
 			'videoControls.ambientLighting' => 'Omgevingsverlichting',
@@ -4292,7 +4292,7 @@ extension on TranslationsNl {
 			'messages.noResultsFound' => 'Geen resultaten gevonden',
 			'messages.sleepTimerSet' => ({required Object label}) => 'Slaaptimer ingesteld op ${label}',
 			'messages.noItemsAvailable' => 'Geen items beschikbaar',
-			'messages.failedToCreatePlayQueueNoItems' => 'Afspeelwachtrij maken mislukt — geen items',
+			'messages.failedToCreatePlayQueueNoItems' => 'Afspeelwachtrij maken mislukt â€” geen items',
 			'messages.failedPlayback' => ({required Object action, required Object error}) => 'Afspelen van ${action} mislukt: ${error}',
 			'messages.switchingToCompatiblePlayer' => 'Overschakelen naar compatibele speler...',
 			'messages.serverLimitTitle' => 'Afspelen mislukt',
@@ -4300,10 +4300,10 @@ extension on TranslationsNl {
 			'messages.mediaUnreadableTitle' => 'Bestand niet beschikbaar',
 			'messages.mediaUnreadableBody' => 'De server heeft dit item gevonden maar kon het bestand niet lezen (HTTP 404). Het bestand is waarschijnlijk verplaatst of verwijderd, of de opslag is offline. Vraag de serverbeheerder om het bestand te controleren en de bibliotheek opnieuw te scannen.',
 			'messages.serverBusyTitle' => 'Stream niet beschikbaar',
-			'messages.serverBusyBody' => 'De server bleef weigeren dit bestand te streamen (HTTP 503). Mogelijk wordt de server opnieuw opgestart, is deze bezet of is de opslag van het bestand offline. Probeer het over een moment opnieuw — als dit blijft gebeuren, vraag dan de servereigenaar om de server en de opslag van het bestand te controleren.',
+			'messages.serverBusyBody' => 'De server bleef weigeren dit bestand te streamen (HTTP 503). Mogelijk wordt de server opnieuw opgestart, is deze bezet of is de opslag van het bestand offline. Probeer het over een moment opnieuw â€” als dit blijft gebeuren, vraag dan de servereigenaar om de server en de opslag van het bestand te controleren.',
 			'messages.playbackNotAllowedTitle' => 'Afspelen niet toegestaan',
 			'messages.playbackNotAllowedBody' => 'De server weigerde dit item te streamen (HTTP 403). Je account heeft mogelijk geen toestemming om het af te spelen, of de server staat afspelen alleen toe op het eigen lokale netwerk.',
-			'messages.logsUploaded' => 'Logbestanden geüpload',
+			'messages.logsUploaded' => 'Logbestanden geÃ¼pload',
 			'messages.logsUploadFailed' => 'Uploaden van logbestanden mislukt',
 			'messages.logId' => 'Logboek-ID',
 			'messages.burnedSubtitlesUseMenu' => 'De ondertitels zijn in deze stream ingebrand. Wijzig ze via het ondertitelmenu.',
@@ -4358,8 +4358,8 @@ extension on TranslationsNl {
 			'mpvConfig.removeLine' => 'Regel verwijderen',
 			'mpvConfig.embeddedVoHint' => 'vo, gpu-context en gpu-api worden genegeerd op Linux: ingebedde video wordt altijd weergegeven via vo=libmpv op het videovlak, en gpu-next (nodig voor compute-shaders zoals ArtCNN) kan niet ingebed draaien.',
 			'dialog.confirmAction' => 'Bevestig actie',
-			'profiles.addPlezyProfile' => 'Plezy-profiel toevoegen',
-			'profiles.switchingProfile' => 'Profiel wisselen…',
+			'profiles.addPlezyProfile' => 'Frenzy-profiel toevoegen',
+			'profiles.switchingProfile' => 'Profiel wisselenâ€¦',
 			'profiles.deleteThisProfileTitle' => 'Dit profiel verwijderen?',
 			'profiles.deleteThisProfileMessage' => ({required Object displayName}) => 'Verwijder ${displayName}. Verbindingen blijven ongewijzigd.',
 			'profiles.active' => 'Actief',
@@ -4374,7 +4374,7 @@ extension on TranslationsNl {
 			'profiles.signOutFailed' => 'Afmelden mislukt.',
 			'profiles.sectionTitle' => 'Profielen',
 			'profiles.summarySingle' => 'Voeg profielen toe om beheerde gebruikers en lokale identiteiten te combineren',
-			'profiles.summaryMultipleWithActive' => ({required Object count, required Object activeName}) => '${count} profielen · actief: ${activeName}',
+			'profiles.summaryMultipleWithActive' => ({required Object count, required Object activeName}) => '${count} profielen Â· actief: ${activeName}',
 			'profiles.summaryMultiple' => ({required Object count}) => '${count} profielen',
 			'profiles.removeConnectionTitle' => 'Verbinding verwijderen?',
 			'profiles.removeConnectionMessage' => ({required Object displayName, required Object connectionLabel}) => 'Verwijder de toegang van ${displayName} tot ${connectionLabel}. Andere profielen behouden deze toegang.',
@@ -4393,7 +4393,7 @@ extension on TranslationsNl {
 			'profiles.connectionsLabel' => 'Verbindingen',
 			'profiles.add' => 'Toevoegen',
 			'profiles.deleteProfileButton' => 'Profiel verwijderen',
-			'profiles.noConnectionsHint' => 'Geen verbindingen — voeg er één toe om dit profiel te gebruiken.',
+			'profiles.noConnectionsHint' => 'Geen verbindingen â€” voeg er Ã©Ã©n toe om dit profiel te gebruiken.',
 			'profiles.noConnections' => 'Geen verbindingen',
 			'profiles.plexHomeAccount' => 'Plex Home-account',
 			'profiles.plexAccountChip' => ({required Object account}) => 'Plex-account: ${account}',
@@ -4440,7 +4440,7 @@ extension on TranslationsNl {
 			'accountPreferences.hubSubtitleSingle' => ({required Object account}) => 'Audio-, ondertitel- en bibliotheekopties opgeslagen op ${account}',
 			'accountPreferences.hubSubtitleMultiple' => ({required Object count}) => 'Audio-, ondertitel- en bibliotheekopties opgeslagen op ${count} accounts',
 			'accountPreferences.pickAccount' => 'Elk account slaat zijn eigen voorkeuren op. Kies het account dat je wilt bewerken.',
-			'accountPreferences.storedOnAccount' => 'Deze opties worden op het account zelf opgeslagen, zodat elke app die ermee is aangemeld ze gebruikt — ook Plezy op je andere apparaten.',
+			'accountPreferences.storedOnAccount' => 'Deze opties worden op het account zelf opgeslagen, zodat elke app die ermee is aangemeld ze gebruikt â€” ook Frenzy op je andere apparaten.',
 			'accountPreferences.noAccounts' => 'Geen accounts om te configureren',
 			'accountPreferences.noAccountsHint' => 'Log in bij Plex of verbind een Jellyfin- of Emby-server en de voorkeuren die op dat account zijn opgeslagen, verschijnen hier.',
 			'accountPreferences.unavailable' => 'Dit account is niet bereikbaar',
@@ -4531,7 +4531,7 @@ extension on TranslationsNl {
 			'errors.noClientAvailable' => 'Geen client beschikbaar',
 			'errors.pleaseEnterToken' => 'Voer een token in',
 			'errors.invalidToken' => 'Ongeldig token',
-			'errors.failedToVerifyToken' => ({required Object error}) => 'Kon token niet verifiëren: ${error}',
+			'errors.failedToVerifyToken' => ({required Object error}) => 'Kon token niet verifiÃ«ren: ${error}',
 			'errors.failedToSwitchProfile' => ({required Object displayName}) => 'Kon niet wisselen naar ${displayName}',
 			'errors.failedToDeleteProfile' => ({required Object displayName}) => 'Kon ${displayName} niet verwijderen',
 			'errors.failedToRate' => 'Beoordeling kon niet worden bijgewerkt',
@@ -4616,8 +4616,8 @@ extension on TranslationsNl {
 			'libraries.sortLabels.playCount' => 'Aantal afspelingen',
 			'libraries.sortLabels.productionYear' => 'Productiejaar',
 			'libraries.sortLabels.runtime' => 'Speelduur',
-			'libraries.sortLabels.officialRating' => 'Officiële beoordeling',
-			'libraries.sortLabels.premiereDate' => 'Premièredatum',
+			'libraries.sortLabels.officialRating' => 'OfficiÃ«le beoordeling',
+			'libraries.sortLabels.premiereDate' => 'PremiÃ¨redatum',
 			'libraries.sortLabels.startDate' => 'Begindatum',
 			'libraries.sortLabels.airTime' => 'Uitzendtijd',
 			'libraries.sortLabels.studio' => 'Studio',
@@ -4668,38 +4668,38 @@ extension on TranslationsNl {
 			'hubDetail.rating' => 'Beoordeling',
 			'hubDetail.noItemsFound' => 'Geen items gevonden',
 			'logs.clearLogs' => 'Logbestanden wissen',
-			'logs.copyLogs' => 'Logbestanden kopiëren',
+			'logs.copyLogs' => 'Logbestanden kopiÃ«ren',
 			'logs.uploadLogs' => 'Logbestanden uploaden',
-			'startup.failedTitle' => 'Plezy kon niet starten',
+			'startup.failedTitle' => 'Frenzy kon niet starten',
 			'startup.failedBody' => 'Er is iets misgegaan tijdens het opstarten. De onderstaande details laten zien wat er misging.',
-			'startup.failedBodyRepairable' => 'Het opgeslagen instellingenbestand van Plezy is beschadigd en moet opnieuw worden opgebouwd voordat Plezy kan starten. Opnieuw proberen helpt niet — kies \'Opslag repareren\'.',
+			'startup.failedBodyRepairable' => 'Het opgeslagen instellingenbestand van Frenzy is beschadigd en moet opnieuw worden opgebouwd voordat Frenzy kan starten. Opnieuw proberen helpt niet â€” kies \'Opslag repareren\'.',
 			'startup.phaseLabel' => 'Stap',
 			'startup.showDetails' => 'Details tonen',
 			'startup.hideDetails' => 'Details verbergen',
-			'startup.copyDetails' => 'Details kopiëren',
+			'startup.copyDetails' => 'Details kopiÃ«ren',
 			'startup.detailsCopied' => 'Details naar het klembord gekopieerd',
 			'startup.uploadDetails' => 'Details uploaden',
 			'startup.repairStorage' => 'Opslag repareren',
 			'startup.repairTitle' => 'Opgeslagen gegevens repareren?',
-			'startup.repairBodyCommon' => 'Het instellingenbestand van Plezy is beschadigd en kan niet worden gelezen. Door te repareren worden alle instellingen teruggezet naar hun standaardwaarde.',
-			'startup.repairBodyOneCredential' => 'Eén opgeslagen aanmelding is beschadigd en kan niet worden gelezen. Door te repareren wordt alleen die ene verwijderd; je andere instellingen blijven onaangetast.',
+			'startup.repairBodyCommon' => 'Het instellingenbestand van Frenzy is beschadigd en kan niet worden gelezen. Door te repareren worden alle instellingen teruggezet naar hun standaardwaarde.',
+			'startup.repairBodyOneCredential' => 'EÃ©n opgeslagen aanmelding is beschadigd en kan niet worden gelezen. Door te repareren wordt alleen die ene verwijderd; je andere instellingen blijven onaangetast.',
 			'startup.repairBodySignInsKept' => 'Je servers en profielen blijven naar verwachting aangemeld.',
 			'startup.repairBodySignInsLost' => 'De sleutel die je opgeslagen aanmeldingen beschermt, kan niet uit dit bestand worden hersteld. Je moet je daarom opnieuw aanmelden bij elke server en elk profiel. Er wordt niets op je mediaserver gewijzigd.',
-			'startup.repairBodySessionsUncertain' => 'Trackers (MAL, AniList, Simkl, Trakt) en Seerr worden apart opgeslagen en blijven mogelijk wel of niet bewaard. Plezy vertelt je precies wat het heeft bewaard.',
+			'startup.repairBodySessionsUncertain' => 'Trackers (MAL, AniList, Simkl, Trakt) en Seerr worden apart opgeslagen en blijven mogelijk wel of niet bewaard. Frenzy vertelt je precies wat het heeft bewaard.',
 			'startup.repairConfirm' => 'Repareren',
 			'startup.repairSucceeded' => 'Opslag gerepareerd',
-			'startup.repairNeedsRestart' => 'Opslag gerepareerd — herstart vereist',
-			'startup.restartRequiredBody' => 'Je gegevens zijn gerepareerd, maar Plezy moet opnieuw starten voordat het ze kan gebruiken. Sluit Plezy en open het opnieuw.',
-			'startup.quitPlezy' => 'Plezy afsluiten',
+			'startup.repairNeedsRestart' => 'Opslag gerepareerd â€” herstart vereist',
+			'startup.restartRequiredBody' => 'Je gegevens zijn gerepareerd, maar Frenzy moet opnieuw starten voordat het ze kan gebruiken. Sluit Frenzy en open het opnieuw.',
+			'startup.quitPlezy' => 'Frenzy afsluiten',
 			'startup.repairFailed' => 'Repareren mislukt',
 			'startup.repairKeptSignIns' => 'Je servers en profielen zijn nog steeds aangemeld.',
 			'startup.repairLostSignIns' => 'De sleutel die je opgeslagen aanmeldingen beschermt, kon niet worden hersteld. Je moet je opnieuw aanmelden bij elke server en elk profiel.',
-			'startup.repairLostSessions' => 'Er is minstens één tracker- of Seerr-verbinding verloren gegaan en die moet opnieuw worden verbonden.',
+			'startup.repairLostSessions' => 'Er is minstens Ã©Ã©n tracker- of Seerr-verbinding verloren gegaan en die moet opnieuw worden verbonden.',
 			'startup.backupTitle' => 'Er is een kopie van het beschadigde bestand bewaard',
 			'startup.backupWarning' => 'Het bevat je aanmeldgegevens. Upload of deel het niet.',
 			'startup.deleteBackup' => 'Kopie verwijderen',
 			'startup.backupDeleted' => 'Kopie verwijderd.',
-			'startup.previousFailureTitle' => 'Plezy kon de vorige keer niet starten',
+			'startup.previousFailureTitle' => 'Frenzy kon de vorige keer niet starten',
 			'licenses.relatedPackages' => 'Gerelateerde pakketten',
 			'licenses.license' => 'Licentie',
 			'licenses.licenseNumber' => ({required Object number}) => 'Licentie ${number}',
@@ -4829,7 +4829,7 @@ extension on TranslationsNl {
 			'explore.detail.language' => 'Taal',
 			'explore.detail.released' => 'Uitgebracht',
 			'explore.detail.physicalRelease' => 'Op schijf',
-			'explore.detail.ended' => 'Beëindigd',
+			'explore.detail.ended' => 'BeÃ«indigd',
 			'explore.detail.addedOn' => ({required Object date}) => 'Toegevoegd op ${date}',
 			'explore.detail.yourRating' => 'Jouw beoordeling',
 			'explore.detail.budget' => 'Budget',
@@ -5015,7 +5015,7 @@ extension on TranslationsNl {
 			'music.nextTrack' => 'Volgend nummer',
 			'music.repeat' => 'Herhalen',
 			'music.repeatAll' => 'Alles herhalen',
-			'music.repeatOne' => 'Eén herhalen',
+			'music.repeatOne' => 'EÃ©n herhalen',
 			'music.instantMixNoServer' => 'Er is geen server beschikbaar voor een instantmix',
 			'music.instantMixFailed' => 'De instantmix kon niet worden geladen',
 			'music.instantMixEmpty' => 'De instantmix leverde geen nummers op',
@@ -5040,11 +5040,11 @@ extension on TranslationsNl {
 			'watchTogether.roomCode' => 'Kamercode',
 			'watchTogether.paste' => 'Plakken',
 			'watchTogether.noCodeInClipboard' => 'Het klembord bevat geen kamercode',
-			'watchTogether.copyCode' => 'Code kopiëren',
+			'watchTogether.copyCode' => 'Code kopiÃ«ren',
 			'watchTogether.codeCopied' => 'Kamercode gekopieerd',
 			'watchTogether.shareInvite' => 'Uitnodiging delen',
 			'watchTogether.inviteCopied' => 'Uitnodiging gekopieerd. Plak deze in een bericht.',
-			'watchTogether.inviteMessage' => ({required Object code}) => 'Neem deel aan mijn Samen kijken-kamer in Plezy: open Samen kijken, kies "Deelnemen aan kamer" en voer ${code} in.',
+			'watchTogether.inviteMessage' => ({required Object code}) => 'Neem deel aan mijn Samen kijken-kamer in Frenzy: open Samen kijken, kies "Deelnemen aan kamer" en voer ${code} in.',
 			'watchTogether.openSessionControls' => 'Bediening voor Samen kijken openen',
 			'watchTogether.reconnecting' => 'Opnieuw verbinden...',
 			'watchTogether.reconnectingDescription' => 'De verbinding is verbroken. Je neemt automatisch weer deel aan de kamer.',
@@ -5070,10 +5070,10 @@ extension on TranslationsNl {
 			'watchTogether.chooseAnotherCopy' => 'Andere kopie kiezen',
 			'watchTogether.dontPlay' => 'Niet afspelen',
 			'watchTogether.unavailableTitle' => 'Je hebt deze video niet',
-			'watchTogether.unavailableDescription' => 'Plezy kon hem niet vinden in je bibliotheken. Kies zelf een kopie of zoek opnieuw.',
+			'watchTogether.unavailableDescription' => 'Frenzy kon hem niet vinden in je bibliotheken. Kies zelf een kopie of zoek opnieuw.',
 			'watchTogether.chooseCopy' => 'Kopie kiezen',
 			'watchTogether.searchAgain' => 'Opnieuw zoeken',
-			'watchTogether.noCandidates' => 'Geen kopieën gevonden in je bibliotheken.',
+			'watchTogether.noCandidates' => 'Geen kopieÃ«n gevonden in je bibliotheken.',
 			'watchTogether.choiceFailed' => 'Kan deze kopie niet afspelen voor de kamer',
 			'watchTogether.lengthLonger' => ({required Object duration}) => '${duration} langer',
 			'watchTogether.lengthShorter' => ({required Object duration}) => '${duration} korter',
@@ -5122,7 +5122,7 @@ extension on TranslationsNl {
 			'watchTogether.endRoom' => 'Kamer sluiten',
 			'watchTogether.endRoomQuestion' => 'Kamer sluiten?',
 			'watchTogether.endRoomConfirm' => 'Hiermee wordt de kamer voor iedereen gesloten.',
-			'watchTogether.end' => 'Beëindigen',
+			'watchTogether.end' => 'BeÃ«indigen',
 			'watchTogether.playBlockedTitle' => 'Afspelen is niet gestart',
 			'watchTogether.playBlockedDescription' => 'Druk op afspelen om samen met de kamer te kijken.',
 			'watchTogether.notices.pressedPlay' => ({required Object name}) => '${name} heeft op afspelen gedrukt',
@@ -5162,7 +5162,7 @@ extension on TranslationsNl {
 			'watchTogether.errors.relayFull' => 'Samen kijken is momenteel druk. Probeer het later opnieuw.',
 			'watchTogether.errors.unreachable' => 'Kan de relay voor Samen kijken niet bereiken. Controleer je verbinding.',
 			'watchTogether.errors.rateLimited' => 'Te veel pogingen. Wacht even en probeer het opnieuw.',
-			'watchTogether.errors.clientBlocked' => 'Deze versie van Plezy kan de relay niet gebruiken. Werk de app bij.',
+			'watchTogether.errors.clientBlocked' => 'Deze versie van Frenzy kan de relay niet gebruiken. Werk de app bij.',
 			'watchTogether.errors.forbidden' => 'Alleen de host kan dat doen.',
 			'watchTogether.errors.notInRoom' => 'Je zit niet in een kamer.',
 			'watchTogether.errors.alreadyInRoom' => 'Je zit al in een kamer.',
@@ -5198,8 +5198,8 @@ extension on TranslationsNl {
 			'downloads.resumeDownload' => 'Download hervatten',
 			'downloads.cancelledDownload' => 'Geannuleerde download',
 			'downloads.syncingFile' => ({required Object file, required Object status}) => '${file} (${status} synchroniseren)',
-			'downloads.downloadedFileClickToComplete' => ({required Object file}) => '${file} gedownload — klik om te voltooien',
-			'downloads.partialDownloadClickToComplete' => 'Gedeeltelijk gedownload — klik om te voltooien',
+			'downloads.downloadedFileClickToComplete' => ({required Object file}) => '${file} gedownload â€” klik om te voltooien',
+			'downloads.partialDownloadClickToComplete' => 'Gedeeltelijk gedownload â€” klik om te voltooien',
 			'downloads.deleting' => 'Verwijderen...',
 			'downloads.deletingWithProgress' => ({required Object title, required Object current, required Object total}) => 'Verwijderen van ${title}... (${current} van ${total})',
 			'downloads.queuedTooltip' => 'In wachtrij',
@@ -5229,12 +5229,12 @@ extension on TranslationsNl {
 			'downloads.removeListSyncRuleConfirm' => ({required Object title}) => 'Stoppen met synchroniseren van "${title}"?',
 			'downloads.deleteSyncRuleDownloads' => 'Gekoppelde downloads ook verwijderen',
 			'downloads.deleteSyncRuleDownloadsDescription' => 'Downloads die door een andere synchronisatieregel of een ander profiel worden gebruikt, blijven behouden.',
-			'downloads.syncRuleCreated' => ({required Object count}) => 'Synchronisatieregel aangemaakt — ${count} onbekeken afleveringen behouden',
+			'downloads.syncRuleCreated' => ({required Object count}) => 'Synchronisatieregel aangemaakt â€” ${count} onbekeken afleveringen behouden',
 			'downloads.syncRuleUpdated' => 'Synchronisatieregel bijgewerkt',
 			'downloads.syncRuleRemoved' => 'Synchronisatieregel verwijderd',
 			'downloads.syncRuleAndDownloadsRemoved' => 'Synchronisatieregel en gekoppelde downloads verwijderd',
 			'downloads.syncRuleCleanupBusy' => 'Synchronisatieregels worden momenteel bijgewerkt. Probeer het over een moment opnieuw.',
-			'downloads.syncRuleCleanupUnavailable' => 'Gekoppelde downloads konden niet veilig worden geïdentificeerd. Maak opnieuw verbinding met de server en probeer het opnieuw, of verwijder de regel zonder de downloads te verwijderen.',
+			'downloads.syncRuleCleanupUnavailable' => 'Gekoppelde downloads konden niet veilig worden geÃ¯dentificeerd. Maak opnieuw verbinding met de server en probeer het opnieuw, of verwijder de regel zonder de downloads te verwijderen.',
 			'downloads.syncedNewEpisodes' => ({required Object count, required Object title}) => '${count} nieuwe afleveringen gesynchroniseerd voor ${title}',
 			'downloads.activeSyncRules' => 'Synchronisatieregels',
 			'downloads.noSyncRules' => 'Geen synchronisatieregels',
@@ -5243,7 +5243,7 @@ extension on TranslationsNl {
 			'downloads.editSyncFilter' => 'Synchronisatiefilter',
 			'downloads.syncAllItems' => 'Alle items synchroniseren',
 			'downloads.syncUnwatchedItems' => 'Ongekeken items synchroniseren',
-			'downloads.syncRuleServerContext' => ({required Object server, required Object status}) => 'Server: ${server} • ${status}',
+			'downloads.syncRuleServerContext' => ({required Object server, required Object status}) => 'Server: ${server} â€¢ ${status}',
 			'downloads.syncRuleAvailable' => 'Beschikbaar',
 			'downloads.syncRuleOffline' => 'Offline',
 			'downloads.syncRuleSignInRequired' => 'Inloggen vereist',
@@ -5256,17 +5256,17 @@ extension on TranslationsNl {
 			'downloads.backgroundWarning.bannerAction' => 'Details',
 			'downloads.backgroundWarning.sheetTitle' => 'Downloads op de achtergrond zijn geblokkeerd',
 			'downloads.backgroundWarning.sheetTitleDegraded' => 'Downloads op de achtergrond kunnen beperkt zijn',
-			'downloads.backgroundWarning.sheetIntro' => 'Android verhindert dat Plezy betrouwbaar op de achtergrond downloadt.',
-			'downloads.backgroundWarning.sheetIntroDegraded' => 'Je apparaat beperkt wanneer Plezy op de achtergrond kan downloaden.',
-			'downloads.backgroundWarning.reasonBackgroundRestricted' => 'Het achtergrondgebruik van Plezy is beperkt. Stel het batterij- of achtergrondgebruik in op "Onbeperkt".',
-			'downloads.backgroundWarning.reasonStandbyRestricted' => 'Android heeft Plezy in een beperkte stand-bymodus geplaatst. Stel het batterijgebruik in op "Onbeperkt".',
+			'downloads.backgroundWarning.sheetIntro' => 'Android verhindert dat Frenzy betrouwbaar op de achtergrond downloadt.',
+			'downloads.backgroundWarning.sheetIntroDegraded' => 'Je apparaat beperkt wanneer Frenzy op de achtergrond kan downloaden.',
+			'downloads.backgroundWarning.reasonBackgroundRestricted' => 'Het achtergrondgebruik van Frenzy is beperkt. Stel het batterij- of achtergrondgebruik in op "Onbeperkt".',
+			'downloads.backgroundWarning.reasonStandbyRestricted' => 'Android heeft Frenzy in een beperkte stand-bymodus geplaatst. Stel het batterijgebruik in op "Onbeperkt".',
 			'downloads.backgroundWarning.reasonDownloadChannelBlocked' => 'Downloadmeldingen zijn uitgeschakeld, waardoor voortgang en bediening mogelijk niet beschikbaar zijn.',
 			'downloads.backgroundWarning.reasonNotificationsDisabled' => 'Meldingen zijn uitgeschakeld. Op Android 13 of nieuwer zijn ze vereist voor langdurige downloads op de achtergrond.',
 			'downloads.backgroundWarning.reasonDataSaver' => 'Databesparing is ingeschakeld en blokkeert downloads op de achtergrond via mobiele data. Via Wi-Fi zouden downloads nog wel moeten werken.',
-			'downloads.backgroundWarning.reasonOemUnknown' => 'Downloads zijn herhaaldelijk gestopt terwijl Plezy op de achtergrond draaide. Controleer de instellingen voor het batterij- of achtergrondgebruik van Plezy.',
+			'downloads.backgroundWarning.reasonOemUnknown' => 'Downloads zijn herhaaldelijk gestopt terwijl Frenzy op de achtergrond draaide. Controleer de instellingen voor het batterij- of achtergrondgebruik van Frenzy.',
 			'downloads.backgroundWarning.openSettings' => 'Instellingen openen',
 			'downloads.backgroundWarning.stillNotWorking' => 'Apparaatspecifieke hulp',
-			'downloads.backgroundWarning.stillNotWorkingDescription' => 'Bekijk de stappen voor je apparaat of stuur een logbestand vanuit Instellingen › Logbestanden bekijken als het probleem aanhoudt.',
+			'downloads.backgroundWarning.stillNotWorkingDescription' => 'Bekijk de stappen voor je apparaat of stuur een logbestand vanuit Instellingen â€º Logbestanden bekijken als het probleem aanhoudt.',
 			'downloads.backgroundWarning.dialogTitle' => 'Downloads worden mogelijk niet voltooid',
 			'downloads.backgroundWarning.dialogDownloadAnyway' => 'Toch downloaden',
 			'downloads.backgroundWarning.dialogFixFirst' => 'Dit eerst oplossen',
@@ -5308,7 +5308,7 @@ extension on TranslationsNl {
 			'shaders.mode' => 'Modus',
 			'shaders.importShader' => 'Shader importeren',
 			'shaders.customShaderDescription' => 'Aangepaste GLSL-shader',
-			'shaders.shaderImported' => 'Shader geïmporteerd',
+			'shaders.shaderImported' => 'Shader geÃ¯mporteerd',
 			'shaders.shaderImportFailed' => 'Shader importeren mislukt',
 			'shaders.deleteShader' => 'Shader verwijderen',
 			'shaders.deleteShaderConfirm' => ({required Object name}) => '"${name}" verwijderen?',
@@ -5327,19 +5327,19 @@ extension on TranslationsNl {
 			'companionRemote.session.stopServer' => 'Server stoppen',
 			'companionRemote.session.minimize' => 'Minimaliseren',
 			'companionRemote.session.manualAddressHint' => 'Handmatig verbindingsadres:',
-			'companionRemote.pairing.discoveryDescription' => 'Plezy-apparaten met hetzelfde Plex-account verschijnen hier',
+			'companionRemote.pairing.discoveryDescription' => 'Frenzy-apparaten met hetzelfde Plex-account verschijnen hier',
 			'companionRemote.pairing.hostAddressHint' => '192.168.1.100:48632',
 			'companionRemote.pairing.connecting' => 'Verbinden...',
 			'companionRemote.pairing.searchingForDevices' => 'Apparaten zoeken...',
 			'companionRemote.pairing.noDevicesFound' => 'Geen apparaten gevonden op je netwerk',
-			'companionRemote.pairing.noDevicesHint' => 'Open Plezy op je desktop en gebruik op beide apparaten dezelfde wifi',
+			'companionRemote.pairing.noDevicesHint' => 'Open Frenzy op je desktop en gebruik op beide apparaten dezelfde wifi',
 			'companionRemote.pairing.availableDevices' => 'Beschikbare apparaten',
 			'companionRemote.pairing.manualConnection' => 'Handmatige verbinding',
 			'companionRemote.pairing.cryptoInitFailed' => 'Kon beveiligde verbinding niet starten. Log eerst in bij Plex.',
 			'companionRemote.pairing.validationHostRequired' => 'Voer het hostadres in',
 			'companionRemote.pairing.validationHostFormat' => 'Formaat moet IP:poort zijn (bijv. 192.168.1.100:48632)',
 			'companionRemote.pairing.connectionTimedOut' => 'Er is een time-out opgetreden. Gebruik op beide apparaten hetzelfde netwerk.',
-			'companionRemote.pairing.sessionNotFound' => 'Apparaat niet gevonden. Zorg dat Plezy op de host draait.',
+			'companionRemote.pairing.sessionNotFound' => 'Apparaat niet gevonden. Zorg dat Frenzy op de host draait.',
 			'companionRemote.pairing.authFailed' => 'Authenticatie mislukt. Beide apparaten hebben hetzelfde Plex-account nodig.',
 			'companionRemote.pairing.failedToConnect' => ({required Object error}) => 'Kan niet verbinden: ${error}',
 			'companionRemote.remote.disconnectConfirm' => 'Wil je de verbinding met de externe sessie verbreken?',
@@ -5377,7 +5377,7 @@ extension on TranslationsNl {
 			'companionRemote.errors.failedToConnectAnyAddress' => 'Er kon met geen enkel adres verbinding worden gemaakt',
 			'companionRemote.errors.connectionLostAfterAttempts' => ({required Object attempts}) => 'Verbinding verbroken na ${attempts} pogingen',
 			'companionRemote.errors.connectionLost' => 'Verbinding verloren',
-			'companionRemote.closedBeforeAuth' => 'De verbinding is vóór de authenticatie gesloten',
+			'companionRemote.closedBeforeAuth' => 'De verbinding is vÃ³Ã³r de authenticatie gesloten',
 			'videoSettings.playbackSpeed' => 'Afspeelsnelheid',
 			'videoSettings.normalSpeed' => 'Normaal',
 			'videoSettings.sleepTimerActive' => ({required Object duration}) => 'Actief (${duration})',
@@ -5386,13 +5386,13 @@ extension on TranslationsNl {
 			'videoSettings.audioSync' => 'Audiosynchronisatie',
 			'videoSettings.subtitleSync' => 'Ondertitelsynchronisatie',
 			'videoSettings.hdr' => 'HDR',
-			'videoSettings.hdrUnsupported' => 'HDR is hier niet beschikbaar — deze desktopcompositor of video-uitvoer kan HDR niet doorgeven.',
+			'videoSettings.hdrUnsupported' => 'HDR is hier niet beschikbaar â€” deze desktopcompositor of video-uitvoer kan HDR niet doorgeven.',
 			'videoSettings.hdrToneMapping' => 'HDR-tonemapping',
 			'videoSettings.hdrToneMappingCompositor' => 'Compositor',
 			'videoSettings.hdrToneMappingCompositorDescription' => 'Geef de HDR-metadata van de bron ongewijzigd door en laat de desktopcompositor de mapping uitvoeren.',
 			'videoSettings.hdrToneMappingPlayer' => 'Speler',
 			'videoSettings.hdrToneMappingPlayerDescription' => 'Laat de speler de mapping naar de piekhelderheid van het scherm uitvoeren en geef het resultaat vervolgens door aan de compositor.',
-			'videoSettings.hdrToneMappingFailed' => 'Kon HDR-tonemapping niet wijzigen — de vorige modus is nog actief.',
+			'videoSettings.hdrToneMappingFailed' => 'Kon HDR-tonemapping niet wijzigen â€” de vorige modus is nog actief.',
 			'videoSettings.audioOutput' => 'Audio-uitvoer',
 			'videoSettings.performanceOverlay' => 'Prestatie-overlay',
 			'videoSettings.audioOutputDolbyAtmos' => 'Dolby Atmos',
@@ -5415,7 +5415,7 @@ extension on TranslationsNl {
 			'performanceOverlay.dvSource' => 'DV-bron',
 			'performanceOverlay.dvPath' => 'DV-pad',
 			'performanceOverlay.dvRouteDecoder' => 'Dolby Vision-decoder',
-			'performanceOverlay.dvRouteDecoderP81' => 'Dolby Vision-decoder (P7→8.1)',
+			'performanceOverlay.dvRouteDecoderP81' => 'Dolby Vision-decoder (P7â†’8.1)',
 			'performanceOverlay.dvRouteBaseLayer' => 'Basislaag',
 			'performanceOverlay.dvRouteBaseLayerHdr10' => 'HDR10-basislaag',
 			'performanceOverlay.dvRouteBaseLayerHlg' => 'HLG-basislaag',
@@ -5432,7 +5432,7 @@ extension on TranslationsNl {
 			'performanceOverlay.displayFps' => 'Scherm-FPS',
 			'performanceOverlay.avSync' => 'A/V-sync',
 			'performanceOverlay.dropped' => 'Gedropt',
-			'performanceOverlay.dvRpus' => 'DV RPU’s',
+			'performanceOverlay.dvRpus' => 'DV RPUâ€™s',
 			'performanceOverlay.dvRpuAverage' => 'DV RPU gem.',
 			'performanceOverlay.dvSampleAverage' => 'DV-sample gem.',
 			'performanceOverlay.maxLuma' => 'Max luma',
@@ -5471,7 +5471,7 @@ extension on TranslationsNl {
 			'externalPlayer.playerUrlScheme' => 'URL-schema',
 			'externalPlayer.off' => 'Uit',
 			'externalPlayer.launchFailed' => 'Kan externe speler niet openen',
-			'externalPlayer.appNotInstalled' => ({required Object name}) => '${name} is niet geïnstalleerd',
+			'externalPlayer.appNotInstalled' => ({required Object name}) => '${name} is niet geÃ¯nstalleerd',
 			'externalPlayer.playInExternalPlayer' => 'Afspelen in externe speler',
 			'metadataEdit.editMetadata' => 'Bewerken...',
 			'metadataEdit.screenTitle' => 'Metadata bewerken',
@@ -5567,11 +5567,11 @@ extension on TranslationsNl {
 			'trakt.connected' => 'Verbonden',
 			'trakt.connectedAs' => ({required Object username}) => 'Verbonden als @${username}',
 			'trakt.disconnectConfirm' => 'Trakt-account loskoppelen?',
-			'trakt.disconnectConfirmBody' => 'Plezy stuurt geen gebeurtenissen meer naar Trakt. Je kunt op elk moment opnieuw verbinding maken.',
+			'trakt.disconnectConfirmBody' => 'Frenzy stuurt geen gebeurtenissen meer naar Trakt. Je kunt op elk moment opnieuw verbinding maken.',
 			'trakt.scrobble' => 'Realtime scrobblen',
 			'trakt.scrobbleDescription' => 'Stuur tijdens het afspelen gebeurtenissen voor afspelen, pauzeren en stoppen naar Trakt.',
 			'trakt.watchedSync' => 'Kijkstatus synchroniseren',
-			'trakt.watchedSyncDescription' => 'Wanneer je items in Plezy als bekeken markeert, worden ze op Trakt ook als bekeken gemarkeerd.',
+			'trakt.watchedSyncDescription' => 'Wanneer je items in Frenzy als bekeken markeert, worden ze op Trakt ook als bekeken gemarkeerd.',
 			'seerr.title' => 'Seerr',
 			'seerr.connectTitle' => 'Verbinden met Seerr',
 			'seerr.serverUrl' => 'Server-URL',
@@ -5581,10 +5581,10 @@ extension on TranslationsNl {
 			'seerr.signInWithEmby' => 'Inloggen met Emby',
 			'seerr.signInWithLocal' => 'Een lokaal account gebruiken',
 			'seerr.email' => 'E-mail',
-			'seerr.noSignInMethods' => 'Deze Seerr-instantie biedt geen inlogmethode die Plezy ondersteunt.',
+			'seerr.noSignInMethods' => 'Deze Seerr-instantie biedt geen inlogmethode die Frenzy ondersteunt.',
 			'seerr.instance' => 'Instantie',
 			'seerr.disconnectConfirm' => 'Seerr loskoppelen?',
-			'seerr.disconnectConfirmBody' => 'Plezy vergeet deze Seerr-instantie. Je kunt altijd opnieuw verbinden.',
+			'seerr.disconnectConfirmBody' => 'Frenzy vergeet deze Seerr-instantie. Je kunt altijd opnieuw verbinden.',
 			'seerr.request' => 'Aanvragen',
 			'seerr.request4k' => 'Aanvragen in 4K',
 			'seerr.seasons' => 'Seizoenen',
@@ -5609,7 +5609,7 @@ extension on TranslationsNl {
 			'seerr.statusBlocklisted' => 'Op de blokkeerlijst',
 			'seerr.couldNotReach' => ({required Object url, required Object error}) => 'Kon ${url} niet bereiken: ${error}',
 			'seerr.noInstanceAtUrl' => ({required Object url, required Object status}) => 'Geen Seerr-instantie op ${url} (HTTP ${status})',
-			'seerr.behindAuthProxy' => 'Een authenticerende reverse proxy (SSO of HTTP-auth) heeft geantwoord in plaats van Seerr. Plezy kan hierdoor niet inloggen: laat het /api/v1-pad van Seerr de proxy omzeilen voor deze app, of gebruik een adres dat Seerr direct bereikt.',
+			'seerr.behindAuthProxy' => 'Een authenticerende reverse proxy (SSO of HTTP-auth) heeft geantwoord in plaats van Seerr. Frenzy kan hierdoor niet inloggen: laat het /api/v1-pad van Seerr de proxy omzeilen voor deze app, of gebruik een adres dat Seerr direct bereikt.',
 			'seerr.invalidUrl' => 'Voer een serveradres in, zoals https://seerr.example.com',
 			'seerr.quickConnectUnsupported' => 'Deze Seerr-instantie ondersteunt Quick Connect niet. Hiervoor is Seerr 3.4 of nieuwer nodig.',
 			'seerr.notInitialized' => 'De eerste configuratie van deze Seerr-instantie is niet voltooid',
@@ -5630,7 +5630,7 @@ extension on TranslationsNl {
 			'services.scrobble' => 'Voortgang automatisch volgen',
 			'services.scrobbleDescription' => 'Werk je lijst bij wanneer je een aflevering of film afrondt.',
 			'services.disconnectConfirm' => ({required Object service}) => '${service} loskoppelen?',
-			'services.disconnectConfirmBody' => ({required Object service}) => 'Plezy werkt ${service} niet meer bij. Je kunt op elk moment opnieuw verbinding maken.',
+			'services.disconnectConfirmBody' => ({required Object service}) => 'Frenzy werkt ${service} niet meer bij. Je kunt op elk moment opnieuw verbinding maken.',
 			'services.connectFailed' => ({required Object service}) => 'Verbinding maken met ${service} is mislukt. Probeer het opnieuw.',
 			'services.names.mal' => 'MyAnimeList',
 			'services.names.anilist' => 'AniList',
@@ -5638,17 +5638,17 @@ extension on TranslationsNl {
 			'services.names.seerr' => 'Seerr',
 			'services.names.mdblist' => 'MDBList',
 			'services.simklReconnect.title' => 'Simkl opnieuw verbinden',
-			'services.simklReconnect.subtitle' => 'Simkl stopt met de aanmeldmethode die deze verbinding gebruikt. Bij opnieuw verbinden wordt simkl.com geopend om Plezy goed te keuren — Plezy ziet je wachtwoord nooit. Je kijkgeschiedenis blijft op Simkl.',
-			'services.deviceCode.title' => ({required Object service}) => 'Plezy activeren op ${service}',
+			'services.simklReconnect.subtitle' => 'Simkl stopt met de aanmeldmethode die deze verbinding gebruikt. Bij opnieuw verbinden wordt simkl.com geopend om Frenzy goed te keuren â€” Frenzy ziet je wachtwoord nooit. Je kijkgeschiedenis blijft op Simkl.',
+			'services.deviceCode.title' => ({required Object service}) => 'Frenzy activeren op ${service}',
 			'services.deviceCode.instructions' => 'Scan de QR-code of ga naar het onderstaande adres en voer deze code in:',
 			'services.deviceCode.openToActivate' => ({required Object service}) => 'Open ${service} om te activeren',
-			'services.deviceCode.copyCode' => 'Activeringscode kopiëren',
-			'services.deviceCode.waitingForAuthorization' => 'Wachten op autorisatie…',
+			'services.deviceCode.copyCode' => 'Activeringscode kopiÃ«ren',
+			'services.deviceCode.waitingForAuthorization' => 'Wachten op autorisatieâ€¦',
 			'services.deviceCode.codeCopied' => 'Code gekopieerd',
 			'services.oauthProxy.title' => ({required Object service}) => 'Aanmelden bij ${service}',
 			'services.oauthProxy.body' => 'Scan deze QR-code of open de URL op een apparaat.',
 			'services.oauthProxy.openToSignIn' => ({required Object service}) => '${service} openen om aan te melden',
-			'services.pendingAuth.copyUrl' => 'Aanmeldings-URL kopiëren',
+			'services.pendingAuth.copyUrl' => 'Aanmeldings-URL kopiÃ«ren',
 			'services.pendingAuth.urlCopied' => 'URL gekopieerd',
 			'services.libraryFilter.title' => 'Bibliotheekfilter',
 			'services.libraryFilter.subtitleAllSyncing' => 'Alle bibliotheken synchroniseren',
@@ -5699,9 +5699,9 @@ extension on TranslationsNl {
 			'addServer.quickConnectPollRejected' => 'Quick Connect-polling is door de server geweigerd',
 			'addServer.serverTimedOut' => 'De server heeft niet op tijd gereageerd',
 			'addServer.responseNotJson' => 'Het serverantwoord was geen geldige JSON',
-			'addServer.responseMissingIdentity' => ({required Object product}) => 'In het antwoord ontbreekt een ID of servernaam — is dit een ${product}-server?',
+			'addServer.responseMissingIdentity' => ({required Object product}) => 'In het antwoord ontbreekt een ID of servernaam â€” is dit een ${product}-server?',
 			'addServer.probeFailed' => ({required Object error}) => 'Kon de server niet bereiken: ${error}',
-			'addServer.enterAtLeastOneUrl' => ({required Object product}) => 'Voer ten minste één URL van een ${product}-server in',
+			'addServer.enterAtLeastOneUrl' => ({required Object product}) => 'Voer ten minste Ã©Ã©n URL van een ${product}-server in',
 			'addServer.noReachableServer' => ({required Object product}) => 'Er is geen bereikbare ${product}-server gevonden',
 			'addServer.urlsPointToDifferentServers' => ({required Object product}) => 'Deze URL\'s verwijzen naar verschillende ${product}-servers',
 			'addServer.urlDoesNotMatchServer' => ({required Object product}) => 'Deze URL komt niet overeen met de ${product}-server',

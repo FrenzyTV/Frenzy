@@ -304,6 +304,7 @@ android {
 
   defaultConfig {
     applicationId = "com.edde746.plezy"
+    applicationIdSuffix = ".firetv"
     minSdk = 25 // Fire OS 6.x (API 25); the mpv-android AAR shares the same floor
     targetSdk = flutter.targetSdkVersion
     versionCode = flutter.versionCode
@@ -356,6 +357,8 @@ android {
       val keystorePropertiesFile = rootProject.file("key.properties")
       if (keystorePropertiesFile.exists()) {
         signingConfig = signingConfigs.getByName("release")
+      } else {
+        signingConfig = signingConfigs.getByName("debug")
       }
       // If key.properties doesn't exist, it will use debug signing for CI builds
       ndk {
@@ -504,9 +507,9 @@ dependencies {
   implementation("androidx.media3:media3-ui:$media3Version")
   implementation("androidx.media3:media3-common:$media3Version")
 
-  // Cronet for HTTP/2 multiplexing + better connection management
-  implementation("androidx.media3:media3-datasource-cronet:$media3Version")
-  implementation("org.chromium.net:cronet-embedded:143.7445.0")
+  // OkHttpDataSource for ExoPlayer (avoids Cronet throttling and HttpURLConnection TLS stalls)
+  implementation("androidx.media3:media3-datasource-okhttp:$media3Version")
+  implementation("com.squareup.okhttp3:okhttp:4.12.0")
 
   // Keeping libass in-project lets its static core share the app's native
   // packaging rules.
