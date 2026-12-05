@@ -2,7 +2,6 @@ import 'dart:io' show HttpClient, Platform;
 
 import 'package:http/http.dart' as http;
 import 'package:http/io_client.dart';
-import 'package:win_http/win_http.dart';
 
 import 'app_logger.dart';
 import 'happy_eyeballs.dart';
@@ -64,20 +63,6 @@ ManagedHttpClient _createIoClient(String debugLabel, Duration connectTimeout) {
 /// answer short and surface it as a connection error, which endpoint failover
 /// reads as a dead endpoint (#2581).
 http.Client createPlatformClient({Duration connectTimeout = MediaServerTimeouts.connect}) {
-  if (Platform.isWindows) {
-    try {
-      final client = WinHttpClient.fromConfiguration(
-        // A zero receive timeout is WinHTTP's "wait indefinitely".
-        WinHttpClientConfiguration(connectTimeout: connectTimeout, receiveTimeout: Duration.zero),
-      );
-      _logPlatformClient('windows', 'WinHttpClient');
-      return ManagedHttpClient(client, debugLabel: 'WinHttpClient');
-    } catch (e, st) {
-      appLogger.w('WinHttpClient init failed, falling back to IOClient', error: e, stackTrace: st);
-      _logPlatformClient('windows', 'IOClient (fallback)');
-      return _createIoClient('IOClient (fallback)', connectTimeout);
-    }
-  }
   _logPlatformClient(Platform.operatingSystem, 'IOClient');
   return _createIoClient('IOClient', connectTimeout);
 }
