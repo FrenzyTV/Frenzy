@@ -15,8 +15,9 @@ import 'base_shared_preferences_service.dart';
 /// via auto_updater for native update dialogs and in-app installs.
 /// On all other platforms: falls back to GitHub API check + browser link dialog.
 class UpdateService {
-  static const String _githubRepo = 'edde746/plezy';
+  static const String _githubRepo = 'xx8008/frenzy';
   static const String _feedUrl = 'https://cdn.jsdelivr.net/gh/edde746/plezy@appcast/appcast.xml';
+  static const int _currentBuildNumber = int.fromEnvironment('APP_BUILD_NUMBER', defaultValue: 0);
 
   static const String _keySkippedVersion = 'update_skipped_version';
   static const String _keyLastCheckTime = 'update_last_check_time';
@@ -39,13 +40,8 @@ class UpdateService {
   static bool get isUpdateCheckAvailable => isUpdateCheckEnabled && !PlatformDetector.isPackagedInstall();
 
   /// Whether the native auto_updater (Sparkle/WinSparkle) should be used.
-  /// True on macOS (non-Homebrew) and installed Windows (has uninstaller).
-  static bool get useNativeUpdater {
-    if (!isUpdateCheckAvailable) return false;
-    if (Platform.isMacOS) return !_isHomebrewInstall();
-    if (Platform.isWindows) return _isInstalledApp() && !_isWingetInstall();
-    return false;
-  }
+  /// Disabled in this fork so desktop builds check GitHub Releases directly.
+  static bool get useNativeUpdater => false;
 
   /// Initialize the native auto_updater (Sparkle/WinSparkle).
   /// Call once at startup if [useNativeUpdater] is true.
@@ -223,13 +219,16 @@ class UpdateService {
     return _performUpdateCheck(respectCooldown: true);
   }
 
-  /// Parse version string into list of integers
-  /// Handles versions like "1.2.3+4" by taking only the numeric parts
+  /// Parse base semver string into list of integers.
+  /// Handles versions like "1.2.3+4" or "2.26.0-build.3" by taking only the base numeric parts.
   static List<int> _parseVersionParts(String version) {
-    return version.split('.').map((p) {
-      final numPart = p.split('+').first.split('-').first;
-      return int.tryParse(numPart) ?? 0;
-    }).toList();
+    final base = version.split('+').first.split('-').first;
+    return base.split('.').map((p) => int.tryParse(p) ?? 0).toList();
+  }
+
+  static int _parseBuildTagNumber(String version) {
+    final match = RegExp(r'-build\.(\d+)$').firstMatch(version);
+    return match != null ? (int.tryParse(match.group(1)!) ?? 0) : 0;
   }
 
   /// Compare two version strings
@@ -250,7 +249,8 @@ class UpdateService {
         if (newPart < currentPart) return false;
       }
 
-      return false;
+      final newBuild = _parseBuildTagNumber(newVersion);
+      return newBuild > _currentBuildNumber;
     } catch (error, stackTrace) {
       appLogger.e('Error comparing versions', error: error, stackTrace: stackTrace);
       return false;

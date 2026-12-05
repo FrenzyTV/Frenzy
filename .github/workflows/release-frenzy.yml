@@ -89,10 +89,10 @@ jobs:
         run: flutter pub get --enforce-lockfile --no-example
 
       - name: Build Universal Release APK
-        run: flutter build apk --release --dart-define=GIT_COMMIT=${{ github.sha }}
+        run: flutter build apk --release --dart-define=ENABLE_UPDATE_CHECK=true --dart-define=APP_BUILD_NUMBER=${{ github.run_number }} --dart-define=GIT_COMMIT=${{ github.sha }}
 
       - name: Build Split-per-ABI Release APKs
-        run: flutter build apk --release --split-per-abi --dart-define=GIT_COMMIT=${{ github.sha }}
+        run: flutter build apk --release --split-per-abi --dart-define=ENABLE_UPDATE_CHECK=true --dart-define=APP_BUILD_NUMBER=${{ github.run_number }} --dart-define=GIT_COMMIT=${{ github.sha }}
 
       - name: Prepare Release APKs
         run: |
@@ -140,7 +140,7 @@ jobs:
 
       - name: Build Windows x64
         shell: pwsh
-        run: flutter build windows --release --dart-define=GIT_COMMIT=${{ github.sha }}
+        run: flutter build windows --release --dart-define=ENABLE_UPDATE_CHECK=true --dart-define=APP_BUILD_NUMBER=${{ github.run_number }} --dart-define=GIT_COMMIT=${{ github.sha }}
 
       - name: Read version from pubspec
         id: version
@@ -215,7 +215,7 @@ jobs:
 
       - name: Build Linux x64
         shell: bash
-        run: flutter build linux --release --dart-define=GIT_COMMIT=${{ github.sha }}
+        run: flutter build linux --release --dart-define=ENABLE_UPDATE_CHECK=true --dart-define=APP_BUILD_NUMBER=${{ github.run_number }} --dart-define=GIT_COMMIT=${{ github.sha }}
         env:
           PKG_CONFIG_PATH: ${{ github.workspace }}/libmpv-prefix/lib/pkgconfig:${{ github.workspace }}/libmpv-prefix/lib/x86_64-linux-gnu/pkgconfig
 
