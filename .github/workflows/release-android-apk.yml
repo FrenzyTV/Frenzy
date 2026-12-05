@@ -52,6 +52,30 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-gradle-
 
+      - name: Configure Gradle fallback repositories
+        run: |
+          mkdir -p ~/.gradle/init.d
+          cat > ~/.gradle/init.d/maven-central.gradle << 'EOF'
+          gradle.beforeSettings { settings ->
+            settings.pluginManagement {
+              repositories {
+                mavenCentral()
+                google()
+                gradlePluginPortal()
+              }
+            }
+          }
+          allprojects {
+            buildscript {
+              repositories {
+                mavenCentral()
+                google()
+                gradlePluginPortal()
+              }
+            }
+          }
+          EOF
+
       - name: Install Flutter dependencies
         run: flutter pub get --enforce-lockfile --no-example
 
