@@ -184,6 +184,9 @@ jobs:
       - name: Build installer and portable archive
         shell: pwsh
         run: |
+          if ((Test-Path "build/windows/x64/runner/Release/frenzy.exe") -and -not (Test-Path "build/windows/x64/runner/Release/plezy.exe")) {
+            Copy-Item "build/windows/x64/runner/Release/frenzy.exe" "build/windows/x64/runner/Release/plezy.exe"
+          }
           .\windows\build-installer.ps1 -X64BuildDir "build/windows/x64/runner/Release" -Version "${{ steps.version.outputs.version }}"
 
       - name: Upload Windows artifacts
