@@ -223,6 +223,9 @@ jobs:
         shell: bash
         run: |
           BUNDLE_DIR=build/linux/x64/release/bundle
+          if [[ -f "$BUNDLE_DIR/frenzy" && ! -e "$BUNDLE_DIR/plezy" ]]; then
+            ln -s frenzy "$BUNDLE_DIR/plezy"
+          fi
           BUNDLE_LIB="$BUNDLE_DIR/lib"
           LIBMPV_DIR=$(dirname "$(find libmpv-prefix -name 'libmpv.so' | head -1)")
           cp -a "$LIBMPV_DIR"/libmpv.so* "$BUNDLE_LIB/"
