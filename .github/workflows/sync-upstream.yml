@@ -2,8 +2,8 @@ name: Sync Upstream (Plezy)
 
 on:
   schedule:
-    # Check daily at 06:00 UTC for new upstream commits
-    - cron: '0 6 * * *'
+    # Check hourly for new upstream commits
+    - cron: '0 * * * *'
   workflow_dispatch:
 
 permissions:
