@@ -1,0 +1,310 @@
+name: Release Frenzy (Android, Windows, Linux)
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - '**.md'
+      - '.github/workflows/sync-upstream.yml'
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: Optional release tag (leave blank for auto tag)
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+
+env:
+  FLUTTER_VERSION: "3.47.1"
+  LINUX_APT_PACKAGES: >
+    clang cmake meson ninja-build pkg-config nasm libgtk-3-dev libevdev-dev liblzma-dev
+    libstdc++-12-dev libasound2-dev libass-dev libfreetype-dev libfontconfig-dev libfribidi-dev
+    libharfbuzz-dev libepoxy-dev libegl-dev libgl-dev libgnutls28-dev libpipewire-0.3-dev
+    libva-dev libvdpau-dev libx11-dev libxext-dev libxrandr-dev libxcursor-dev libxi-dev
+    libxss-dev libxpresent-dev libxkbcommon-dev libpulse-dev libdbus-1-dev libdrm-dev
+    libdisplay-info-dev libgbm-dev libwayland-dev wayland-protocols liblcms2-dev libmujs-dev liblua5.2-dev
+    ruby ruby-dev rubygems build-essential rpm libarchive-tools imagemagick libcurl4-openssl-dev
+    zsync desktop-file-utils
+
+jobs:
+  build-android:
+    name: Build Android APKs
+    runs-on: ubuntu-latest
+    if: github.repository != 'edde746/plezy'
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
+
+      - name: Cache Gradle
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: ${{ runner.os }}-gradle-${{ hashFiles('**/*.gradle*', '**/gradle-wrapper.properties') }}
+          restore-keys: |
+            ${{ runner.os }}-gradle-
+
+      - name: Configure Gradle fallback repositories
+        run: |
+          mkdir -p ~/.gradle/init.d
+          cat > ~/.gradle/init.d/maven-central.gradle << 'EOF'
+          gradle.beforeSettings { settings ->
+            settings.pluginManagement {
+              repositories {
+                mavenCentral()
+                google()
+                gradlePluginPortal()
+              }
+            }
+          }
+          allprojects {
+            buildscript {
+              repositories {
+                mavenCentral()
+                google()
+                gradlePluginPortal()
+              }
+            }
+          }
+          EOF
+
+      - name: Install Flutter dependencies
+        run: flutter pub get --enforce-lockfile --no-example
+
+      - name: Build Universal Release APK
+        run: flutter build apk --release --dart-define=GIT_COMMIT=${{ github.sha }}
+
+      - name: Build Split-per-ABI Release APKs
+        run: flutter build apk --release --split-per-abi --dart-define=GIT_COMMIT=${{ github.sha }}
+
+      - name: Prepare Release APKs
+        run: |
+          mkdir -p release-apks
+          cp build/app/outputs/flutter-apk/app-release.apk release-apks/frenzy-universal.apk
+          cp build/app/outputs/flutter-apk/app-armeabi-v7a-release.apk release-apks/frenzy-armeabi-v7a.apk
+          cp build/app/outputs/flutter-apk/app-arm64-v8a-release.apk release-apks/frenzy-arm64-v8a.apk
+
+      - name: Upload Android APKs artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: frenzy-android-apks
+          path: release-apks/*.apk
+
+  build-windows:
+    name: Build Windows (x64)
+    runs-on: windows-latest
+    if: github.repository != 'edde746/plezy'
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Cache Windows native dependencies
+        uses: actions/cache@v4
+        with:
+          path: build/windows/x64/_deps
+          key: windows-native-x64-${{ hashFiles('windows/CMakeLists.txt', 'mpv-build.lock.json') }}
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
+
+      - name: Install dependencies
+        shell: pwsh
+        run: flutter pub get --enforce-lockfile --no-example
+
+      - name: Install patched Flutter engine (DComp)
+        shell: pwsh
+        run: |
+          flutter precache --windows
+          .\windows\tool\install-patched-engine.ps1
+
+      - name: Build Windows x64
+        shell: pwsh
+        run: flutter build windows --release --dart-define=GIT_COMMIT=${{ github.sha }}
+
+      - name: Read version from pubspec
+        id: version
+        shell: bash
+        run: |
+          VERSION=$(python3 scripts/pubspec_version.py pubspec.yaml)
+          echo "version=${VERSION%%+*}" >> "$GITHUB_OUTPUT"
+
+      - name: Build installer and portable archive
+        shell: pwsh
+        run: |
+          .\windows\build-installer.ps1 -X64BuildDir "build/windows/x64/runner/Release" -Version "${{ steps.version.outputs.version }}"
+
+      - name: Upload Windows artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: frenzy-windows-x64
+          path: |
+            plezy-windows-x64-portable.7z
+            plezy-windows-installer.exe
+
+  build-linux:
+    name: Build Linux (x64)
+    runs-on: ubuntu-24.04
+    if: github.repository != 'edde746/plezy'
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
+
+      - name: Install Linux dependencies
+        shell: bash
+        run: |
+          read -r -a packages <<< "$LINUX_APT_PACKAGES"
+          for attempt in 1 2 3; do
+            if sudo apt-get update -o Acquire::Retries=3 && sudo apt-get install -y -o Acquire::Retries=3 "${packages[@]}"; then
+              exit 0
+            fi
+            sudo apt-get clean
+            sudo rm -rf /var/lib/apt/lists/*
+            sleep $((attempt * 15))
+          done
+          exit 1
+
+      - name: Cache libmpv prefix
+        id: libmpv-cache
+        uses: actions/cache@v4
+        with:
+          path: libmpv-prefix
+          key: linux-libmpv-${{ runner.arch }}-${{ hashFiles('mpv-build.lock.json') }}
+
+      - name: Fetch libmpv
+        if: steps.libmpv-cache.outputs.cache-hit != 'true'
+        shell: bash
+        run: |
+          command -v zstd >/dev/null 2>&1 || { sudo apt-get update && sudo apt-get install -y --no-install-recommends zstd; }
+          python3 scripts/fetch_linux_libmpv.py --dest libmpv-prefix
+
+      - name: Install fpm
+        shell: bash
+        run: sudo gem install fpm --version 1.17.0 --no-document
+
+      - name: Install dependencies
+        shell: bash
+        run: flutter pub get --enforce-lockfile --no-example
+
+      - name: Build Linux x64
+        shell: bash
+        run: flutter build linux --release --dart-define=GIT_COMMIT=${{ github.sha }}
+        env:
+          PKG_CONFIG_PATH: ${{ github.workspace }}/libmpv-prefix/lib/pkgconfig:${{ github.workspace }}/libmpv-prefix/lib/x86_64-linux-gnu/pkgconfig
+
+      - name: Bundle libmpv and package Linux builds
+        shell: bash
+        run: |
+          BUNDLE_DIR=build/linux/x64/release/bundle
+          BUNDLE_LIB="$BUNDLE_DIR/lib"
+          LIBMPV_DIR=$(dirname "$(find libmpv-prefix -name 'libmpv.so' | head -1)")
+          cp -a "$LIBMPV_DIR"/libmpv.so* "$BUNDLE_LIB/"
+          cp -a libmpv-prefix/lib/libshaderc_shared.so* "$BUNDLE_LIB/"
+          bash linux/packaging/bundle-libs.sh "$BUNDLE_DIR"
+          cp linux/packaging/plezy.sh "$BUNDLE_DIR/plezy.sh"
+          BUILD_DIR="$BUNDLE_DIR" \
+          ARCH_SUFFIX=x64 \
+          OUTPUT_DIR="$GITHUB_WORKSPACE" \
+          PLEZY_SKIP_HOST_DEP_CHECK=1 \
+          python3 linux/packaging/build-packages.py
+
+      - name: Upload Linux artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: frenzy-linux-x64
+          path: plezy-linux-x64.*
+
+  publish-release:
+    name: Publish GitHub Release
+    needs: [build-android, build-windows, build-linux]
+    runs-on: ubuntu-latest
+    if: ${{ always() && (needs.build-android.result == 'success' || needs.build-windows.result == 'success' || needs.build-linux.result == 'success') }}
+    steps:
+      - name: Checkout pubspec.yaml
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            pubspec.yaml
+          sparse-checkout-cone-mode: false
+
+      - name: Compute release tag
+        id: prep
+        run: |
+          VERSION=$(grep '^version:' pubspec.yaml | awk '{print $2}' | cut -d'+' -f1)
+          INPUT_TAG="${{ inputs.release_tag }}"
+          if [ -n "$INPUT_TAG" ]; then
+            TAG="$INPUT_TAG"
+          else
+            TAG="v${VERSION}-build.${{ github.run_number }}"
+          fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+
+      - name: Download Android APKs
+        if: needs.build-android.result == 'success'
+        uses: actions/download-artifact@v4
+        with:
+          name: frenzy-android-apks
+          path: release-assets
+
+      - name: Download Windows x64
+        if: needs.build-windows.result == 'success'
+        uses: actions/download-artifact@v4
+        with:
+          name: frenzy-windows-x64
+          path: release-assets
+
+      - name: Download Linux x64
+        if: needs.build-linux.result == 'success'
+        uses: actions/download-artifact@v4
+        with:
+          name: frenzy-linux-x64
+          path: release-assets
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.prep.outputs.tag }}
+          name: Frenzy ${{ steps.prep.outputs.tag }}
+          body: |
+            Automated multi-platform Frenzy release built from `${{ github.sha }}`.
+
+            ### Android
+            - `frenzy-armeabi-v7a.apk` — Fire TV Sticks & 32-bit ARM Android TV devices
+            - `frenzy-arm64-v8a.apk` — Modern 64-bit ARM Android & Fire TV devices
+            - `frenzy-universal.apk` — Universal Android APK
+
+            ### Windows (x64)
+            - `plezy-windows-installer.exe` — Windows installer
+            - `plezy-windows-x64-portable.7z` — Portable Windows archive
+
+            ### Linux (x64)
+            - `plezy-linux-x64.deb`, `plezy-linux-x64.rpm`, `plezy-linux-x64.tar.gz` (plus any generated Linux packages)
+          files: release-assets/*
