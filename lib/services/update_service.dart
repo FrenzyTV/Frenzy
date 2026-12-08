@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:flutter/foundation.dart';
 import 'package:auto_updater/auto_updater.dart';
+import 'package:path_provider/path_provider.dart';
 import 'package:plezy/utils/app_logger.dart';
 import 'package:plezy/utils/app_version.dart';
 import 'package:plezy/utils/media_server_http_client.dart';
@@ -173,6 +174,8 @@ class UpdateService {
           return null;
         }
 
+        final asset = _selectPlatformAsset(data['assets']);
+
         return {
           'hasUpdate': true,
           'currentVersion': currentVersion,
@@ -181,6 +184,11 @@ class UpdateService {
           'releaseName': data['name'] as String? ?? 'Version $cleanVersion',
           'releaseNotes': data['body'] as String? ?? '',
           'publishedAt': data['published_at'] as String,
+          if (asset != null) ...{
+            'downloadAssetName': asset['name'] as String,
+            'downloadAssetUrl': asset['browser_download_url'] as String,
+            'downloadAssetSize': asset['size'] as int? ?? 0,
+          },
         };
       }
     } catch (error, stackTrace) {
@@ -217,6 +225,141 @@ class UpdateService {
   /// Returns update info if available, null otherwise
   static Future<Map<String, dynamic>?> checkForUpdatesOnStartup() {
     return _performUpdateCheck(respectCooldown: true);
+  }
+
+  static Map<String, dynamic>? _selectPlatformAsset(dynamic rawAssets) {
+    if (rawAssets is! List || rawAssets.isEmpty) return null;
+    final assets = rawAssets.whereType<Map<String, dynamic>>().toList(growable: false);
+    if (assets.isEmpty) return null;
+
+    Map<String, dynamic>? findByNames(List<String> names) {
+      for (final candidate in names) {
+        for (final asset in assets) {
+          final name = asset['name'] as String?;
+          final url = asset['browser_download_url'] as String?;
+          if (name == candidate && url != null && url.isNotEmpty) return asset;
+        }
+      }
+      return null;
+    }
+
+    if (Platform.isWindows) {
+      return findByNames(const [
+        'frenzy-windows-installer.exe',
+        'plezy-windows-installer.exe',
+        'frenzy-windows-x64-portable.7z',
+      ]);
+    }
+    if (Platform.isLinux) {
+      if (File('/etc/arch-release').existsSync()) {
+        return findByNames(const [
+          'frenzy-linux-x64.pkg.tar.zst',
+          'plezy-linux-x64.pkg.tar.zst',
+        ]);
+      }
+      if (File('/etc/redhat-release').existsSync() || File('/etc/fedora-release').existsSync()) {
+        return findByNames(const [
+          'frenzy-linux-x64.rpm',
+          'plezy-linux-x64.rpm',
+        ]);
+      }
+      return findByNames(const [
+        'frenzy-linux-x64.deb',
+        'plezy-linux-x64.deb',
+        'frenzy-linux-x64.rpm',
+        'frenzy-linux-x64.pkg.tar.zst',
+      ]);
+    }
+    if (Platform.isAndroid) {
+      return findByNames(const [
+        'frenzy-universal.apk',
+        'frenzy-arm64-v8a.apk',
+        'frenzy-armeabi-v7a.apk',
+      ]);
+    }
+    return null;
+  }
+
+  /// Whether this platform supports seamless in-app download & install.
+  static bool get supportsInAppInstall => Platform.isWindows || Platform.isLinux;
+
+  /// Downloads [url] directly to a temp file and launches the platform installer.
+  ///
+  /// On Windows, runs the Inno Setup installer with `/SILENT` and exits the app
+  /// so files can be replaced cleanly and the installer relaunches Frenzy.
+  /// On Linux, installs the `.deb`/`.rpm`/`.pkg.tar.zst` via `pkexec` (or opens
+  /// it in the desktop software installer if `pkexec` is unavailable).
+  static Future<void> downloadAndInstallUpdate(
+    String url,
+    String fileName, {
+    void Function(double progress)? onProgress,
+  }) async {
+    final tempDir = await getTemporaryDirectory();
+    final destFile = File('${tempDir.path}${Platform.pathSeparator}$fileName');
+    if (destFile.existsSync()) {
+      await destFile.delete();
+    }
+
+    final client = HttpClient();
+    try {
+      final request = await client.getUrl(Uri.parse(url));
+      request.followRedirects = true;
+      request.maxRedirects = 8;
+      final response = await request.close();
+      if (response.statusCode < 200 || response.statusCode >= 300) {
+        throw StateError('Download failed with HTTP ${response.statusCode}');
+      }
+
+      final total = response.contentLength;
+      var received = 0;
+      final sink = destFile.openWrite();
+      try {
+        await for (final chunk in response) {
+          sink.add(chunk);
+          received += chunk.length;
+          if (total > 0) {
+            onProgress?.call((received / total).clamp(0.0, 1.0));
+          }
+        }
+        await sink.flush();
+      } finally {
+        await sink.close();
+      }
+    } finally {
+      client.close(force: true);
+    }
+
+    if (Platform.isWindows) {
+      await Process.start(
+        destFile.path,
+        const ['/SILENT', '/CLOSEAPPLICATIONS'],
+        mode: ProcessStartMode.detached,
+      );
+      exit(0);
+    }
+
+    if (Platform.isLinux) {
+      final List<String> installArgs;
+      if (fileName.endsWith('.deb')) {
+        installArgs = ['apt-get', 'install', '-y', destFile.path];
+      } else if (fileName.endsWith('.rpm')) {
+        installArgs = ['dnf', 'install', '-y', destFile.path];
+      } else if (fileName.endsWith('.pkg.tar.zst')) {
+        installArgs = ['pacman', '-U', '--noconfirm', destFile.path];
+      } else {
+        installArgs = const [];
+      }
+
+      if (installArgs.isNotEmpty) {
+        try {
+          final result = await Process.run('pkexec', installArgs);
+          if (result.exitCode == 0) return;
+        } catch (_) {
+          // Fall back to opening the package with the desktop handler below.
+        }
+      }
+      await Process.start('xdg-open', [destFile.path], mode: ProcessStartMode.detached);
+    }
   }
 
   /// Parse base semver string into list of integers.
