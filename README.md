@@ -3,7 +3,7 @@
   Frenzy
 </h1>
 
-**Frenzy** is a Fire TV–focused fork of [Plezy](https://github.com/edde746/plezy) — a modern Flutter client for Plex, Jellyfin, and Emby on TV, desktop, and mobile — featuring an animated Theme Studio with a real-time GPU smoke shader, an inline D-pad Focus Halo system, subtitle styling presets, hybrid Dolby Vision-to-HDR fallback on ExoPlayer, and cold-start Plex connection reliability fixes.
+**Frenzy** is a Fire TV–focused fork of [Plezy](https://github.com/edde746/plezy) — a modern Flutter client for Plex, Jellyfin, and Emby on TV, desktop, and mobile — adding a full Theme Studio with animated backgrounds, customizable D-pad Focus Halos, subtitle styling presets, an HDR-over-Dolby-Vision option, and Fire TV playback and reliability improvements.
 
 <p>
   <a href="#what-makes-frenzy-different-from-plezy">What's Different from Plezy</a> ·
@@ -15,15 +15,15 @@
 
 ## What Makes Frenzy Different from Plezy
 
-Frenzy tracks upstream [`edde746/plezy`](https://github.com/edde746/plezy) hourly and builds on top of it with enhancements tuned for Fire TV Stick / Android TV and living-room setups:
+Unlike upstream [`edde746/plezy`](https://github.com/edde746/plezy) (which only has standard light/dark appearance), Frenzy introduces full visual theming alongside features tailored for Fire TV Stick and Android TV setups (while syncing upstream updates hourly):
 
-- **Unified Theme Studio & Animated Themes (`420 Pepe Haze`):** Replaces the separate theme/halo menus with a single **Settings → Appearance → Theme** studio combining classic themes, 10 neon/dark palettes, 7 animated gradient themes (`Pepe Haze`, `Aurora`, `Synthwave`, `Cyber Pulse`, `Obsidian Gold`, `Crimson Ember`, `Oceanic`) + a 3-color Custom Color Mixer, animation speed control, and translucent glassmorphic UI chrome.
-- **Real-Time GPU GLSL Smoke Shader:** `420 Pepe Haze` renders a lightweight domain-warped smoke shader (`shaders/smoke_420.frag`) over custom 16:9 artwork and automatically pauses/hides during playback so native Android `SurfaceView` video punches through cleanly.
-- **Inline D-Pad Focus Halo:** Hardware-accelerated rotating gradient Focus Halo rendered directly onto focused cards, tiles, pills, and settings groups with matching corner radii and zero-lag D-pad traversal (with blur disabled on TV for smooth frame pacing).
-- **Prioritize HDR over Dolby Vision (ExoPlayer + MPV):** Toggle in **Settings → Video Playback → Video & Display** that strips Dolby Vision RPU/EL NALs (`types 62/63`) and DV config data on hybrid **Profile 7** and **Profile 8** streams to force clean **HDR10 / HDR10+ / HLG** output on TVs where HDR looks better than DV (while keeping DV-only Profile 5 untouched, and preferring non-DV HDR copies on multi-version titles).
-- **Subtitle Color & Position Presets:** **Settings → Video Playback → Subtitle Styling** replaces hex/number-only prompts with a live-preview 10-color preset picker + custom `#RRGGBB` entry, and common vertical position presets (`Top 0%` to `Bottom 100%` / `110%`) + custom `%` entry.
-- **ExoPlayer & Audio Tuning for Fire TV:** Replaces Cronet with `OkHttpDataSource` in ExoPlayer for faster TLS/HTTP2 startup, tunes buffer/DV bridge defaults for Fire TV devices, prefers compatible AC3/EAC3 tracks when lossless audio isn't supported, and fixes TV sidebar hover glitches.
-- **Cold-Start Connection Reliability & Separate Package ID:** Fixes false offline disconnects during cold-start Plex profile/resource reconciliation (`GET /identity` fallback, in-place online client reuse, and post-reconcile offline retries). Ships under `com.xx8008.frenzy` with updates pointed at [`xx8008/frenzy`](https://github.com/xx8008/frenzy/releases) so it installs side-by-side with stock Plezy.
+- **Theme Studio & Animated Themes:** A dedicated **Settings → Appearance → Theme** studio (new in Frenzy) with 10 curated dark/neon color palettes, 7 animated gradient themes (`420 Pepe Haze`, `Aurora`, `Synthwave`, `Cyber Pulse`, `Obsidian Gold`, `Crimson Ember`, and `Oceanic`), a 3-color **Custom Color Mixer**, animation speed controls, and translucent glassmorphic UI styling.
+- **`420 Pepe Haze` Theme:** A signature animated theme pairing custom 16:9 artwork with a real-time rising smoke effect across browsing and menu screens.
+- **D-Pad Focus Halo System:** Customizable rotating gradient Focus Halos on focused cards, buttons, pills, and settings groups for clear, responsive D-pad navigation on TV.
+- **Prioritize HDR over Dolby Vision:** A toggle in **Settings → Video Playback → Video & Display** for TVs where HDR looks better than Dolby Vision — plays hybrid Profile 7 and Profile 8 streams in **HDR10 / HDR10+ / HLG**, prefers HDR versions on multi-version titles, and keeps Dolby Vision–only Profile 5 titles playing as Dolby Vision.
+- **Subtitle Color & Position Presets:** Preset pickers in **Settings → Video Playback → Subtitle Styling** with live previews for common text colors (plus custom hex entry) and vertical screen positions (`Top 0%` through `Bottom 100%` / `110%`, plus custom percentage entry).
+- **Fire TV Performance & Audio Compatibility:** Improved stream startup and buffering defaults for Fire TV devices, smoother TV sidebar navigation, and automatic fallback to compatible AC3/EAC3 audio tracks when lossless formats aren't supported.
+- **Cold-Start Connection Reliability & Standalone Package ID:** Prevents false offline server disconnects when launching the app and uses a separate `com.xx8008.frenzy` package ID (with updates from [`xx8008/frenzy`](https://github.com/xx8008/frenzy/releases)) so Frenzy installs side-by-side with Plezy without overwriting it.
 
 ## Download
 
