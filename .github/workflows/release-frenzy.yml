@@ -336,8 +336,11 @@ jobs:
             pubspec.yaml
           sparse-checkout-cone-mode: false
 
-      - name: Compute release tag
+      - name: Compute release tag & changelog
         id: prep
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TARGET_SHA: ${{ needs.check-release-needed.outputs.target_sha }}
         run: |
           VERSION=$(grep '^version:' pubspec.yaml | awk '{print $2}' | cut -d'+' -f1)
           INPUT_TAG="${{ inputs.release_tag }}"
@@ -348,6 +351,80 @@ jobs:
           fi
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+
+          PREV_TAG=$(gh api "repos/${{ github.repository }}/releases/latest" --jq .tag_name 2>/dev/null || echo "")
+          export PREV_TAG TAG TARGET_SHA REPO="${{ github.repository }}"
+
+          python3 - <<'PY'
+          import json, os, subprocess
+
+          repo = os.environ['REPO']
+          prev_tag = os.environ.get('PREV_TAG', '').strip()
+          tag = os.environ['TAG'].strip()
+          target_sha = os.environ['TARGET_SHA'].strip()
+
+          def gh_json(endpoint):
+              out = subprocess.check_output(['gh', 'api', endpoint], text=True)
+              return json.loads(out)
+
+          commits = []
+          compare_url = ''
+          if prev_tag and prev_tag != tag:
+              try:
+                  cmp = gh_json(f'repos/{repo}/compare/{prev_tag}...{target_sha}')
+                  commits = list(reversed(cmp.get('commits', [])))
+                  if cmp.get('status') in ('ahead', 'diverged') and commits:
+                      compare_url = f'https://github.com/{repo}/compare/{prev_tag}...{tag}'
+              except Exception:
+                  commits = []
+
+          if not commits:
+              try:
+                  commits = gh_json(f'repos/{repo}/commits?sha={target_sha}&per_page=10')
+              except Exception:
+                  commits = []
+
+          changelog_lines = []
+          for c in commits[:30]:
+              sha = (c.get('sha') or '')[:9]
+              msg = ((c.get('commit') or {}).get('message') or '').splitlines()[0].strip()
+              if not msg:
+                  continue
+              author = ((c.get('author') or {}).get('login')) or ((c.get('commit') or {}).get('author') or {}).get('name') or ''
+              by = f' (@{author})' if (c.get('author') or {}).get('login') else (f' ({author})' if author else '')
+              changelog_lines.append(f'- {msg}{by} (`{sha}`)')
+
+          if not changelog_lines:
+              changelog_lines = [f'- Maintenance release from `{target_sha[:9]}`']
+
+          if len(commits) > 30:
+              changelog_lines.append(f'- …and {len(commits) - 30} more commits')
+
+          changelog_block = '\n'.join(changelog_lines)
+          compare_line = f'\n\n**Full Changelog**: {compare_url}' if compare_url else ''
+
+          body = '\n'.join([
+              f'Automated multi-platform Frenzy release built from `{target_sha}`.',
+              '',
+              "### What's Changed",
+              changelog_block + compare_line,
+              '',
+              '### Android',
+              '- `frenzy-armeabi-v7a.apk` — Fire TV Sticks & 32-bit ARM Android TV devices',
+              '- `frenzy-arm64-v8a.apk` — Modern 64-bit ARM Android & Fire TV devices',
+              '- `frenzy-universal.apk` — Universal Android APK',
+              '',
+              '### Windows (x64)',
+              '- `plezy-windows-installer.exe` — Windows installer',
+              '- `plezy-windows-x64-portable.7z` — Portable Windows archive',
+              '',
+              '### Linux (x64)',
+              '- `plezy-linux-x64.deb`, `plezy-linux-x64.rpm`, `plezy-linux-x64.tar.gz` (plus any generated Linux packages)',
+              '',
+          ])
+          with open('release_body.md', 'w', encoding='utf-8') as f:
+              f.write(body)
+          PY
 
       - name: Download Android APKs
         if: needs.build-android.result == 'success'
@@ -375,18 +452,5 @@ jobs:
         with:
           tag_name: ${{ steps.prep.outputs.tag }}
           name: Frenzy ${{ steps.prep.outputs.tag }}
-          body: |
-            Automated multi-platform Frenzy release built from `${{ needs.check-release-needed.outputs.target_sha }}`.
-
-            ### Android
-            - `frenzy-armeabi-v7a.apk` — Fire TV Sticks & 32-bit ARM Android TV devices
-            - `frenzy-arm64-v8a.apk` — Modern 64-bit ARM Android & Fire TV devices
-            - `frenzy-universal.apk` — Universal Android APK
-
-            ### Windows (x64)
-            - `plezy-windows-installer.exe` — Windows installer
-            - `plezy-windows-x64-portable.7z` — Portable Windows archive
-
-            ### Linux (x64)
-            - `plezy-linux-x64.deb`, `plezy-linux-x64.rpm`, `plezy-linux-x64.tar.gz` (plus any generated Linux packages)
+          body_path: release_body.md
           files: release-assets/*
