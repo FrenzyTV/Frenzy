@@ -303,7 +303,7 @@ android {
   }
 
   defaultConfig {
-    applicationId = "com.xx8008.frenzy"
+    applicationId = "com.frenzytv.frenzy"
     minSdk = 25 // Fire OS 6.x (API 25); the mpv-android AAR shares the same floor
     targetSdk = flutter.targetSdkVersion
     versionCode = flutter.versionCode

@@ -15,7 +15,7 @@ import 'base_shared_preferences_service.dart';
 /// via auto_updater for native update dialogs and in-app installs.
 /// On all other platforms: falls back to GitHub API check + browser link dialog.
 class UpdateService {
-  static const String _githubRepo = 'xx8008/frenzy';
+  static const String _githubRepo = 'FrenzyTV/Frenzy';
   static const String _feedUrl = 'https://cdn.jsdelivr.net/gh/edde746/plezy@appcast/appcast.xml';
   static const int _currentBuildNumber = int.fromEnvironment('APP_BUILD_NUMBER', defaultValue: 0);
 

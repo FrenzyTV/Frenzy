@@ -23,19 +23,19 @@ Unlike upstream [`edde746/plezy`](https://github.com/edde746/plezy) (which only 
 - **Prioritize HDR over Dolby Vision:** A toggle in **Settings → Video Playback → Video & Display** for TVs where HDR looks better than Dolby Vision — plays hybrid Profile 7 and Profile 8 streams in **HDR10 / HDR10+ / HLG**, prefers HDR versions on multi-version titles, and keeps Dolby Vision–only Profile 5 titles playing as Dolby Vision.
 - **Subtitle Color & Position Presets:** Preset pickers in **Settings → Video Playback → Subtitle Styling** with live previews for common text colors (plus custom hex entry) and vertical screen positions (`Top 0%` through `Bottom 100%` / `110%`, plus custom percentage entry).
 - **Fire TV Performance & Audio Compatibility:** Improved stream startup and buffering defaults for Fire TV devices, smoother TV sidebar navigation, and automatic fallback to compatible AC3/EAC3 audio tracks when lossless formats aren't supported.
-- **Cold-Start Connection Reliability & Standalone Package ID:** Prevents false offline server disconnects when launching the app and uses a separate `com.xx8008.frenzy` package ID (with updates from [`xx8008/frenzy`](https://github.com/xx8008/frenzy/releases)) so Frenzy installs side-by-side with Plezy without overwriting it.
+- **Cold-Start Connection Reliability & Standalone Package ID:** Prevents false offline server disconnects when launching the app and uses a separate `com.frenzytv.frenzy` package ID (with updates from [`FrenzyTV/Frenzy`](https://github.com/FrenzyTV/Frenzy/releases)) so Frenzy installs side-by-side with Plezy without overwriting it.
 
 ## Download
 
-Prebuilt releases are published automatically on the [Frenzy Releases page](https://github.com/xx8008/frenzy/releases/latest):
+Prebuilt releases are published automatically on the [Frenzy Releases page](https://github.com/FrenzyTV/Frenzy/releases/latest):
 
 | Platform | Download |
 | --- | --- |
-| Android TV / Fire TV (32-bit ARM, e.g. Firestick) | [`frenzy-armeabi-v7a.apk`](https://github.com/xx8008/frenzy/releases/latest/download/frenzy-armeabi-v7a.apk) |
-| Android / Modern Android TV (64-bit ARM) | [`frenzy-arm64-v8a.apk`](https://github.com/xx8008/frenzy/releases/latest/download/frenzy-arm64-v8a.apk) |
-| Android (Universal APK) | [`frenzy-universal.apk`](https://github.com/xx8008/frenzy/releases/latest/download/frenzy-universal.apk) |
-| Windows (x64) | [Installer (`plezy-windows-installer.exe`)](https://github.com/xx8008/frenzy/releases/latest/download/plezy-windows-installer.exe) · [Portable (`plezy-windows-x64-portable.7z`)](https://github.com/xx8008/frenzy/releases/latest/download/plezy-windows-x64-portable.7z) |
-| Linux (x64) | [Latest Linux packages on Releases](https://github.com/xx8008/frenzy/releases/latest) |
+| Android TV / Fire TV (32-bit ARM, e.g. Firestick) | [`frenzy-armeabi-v7a.apk`](https://github.com/FrenzyTV/Frenzy/releases/latest/download/frenzy-armeabi-v7a.apk) |
+| Android / Modern Android TV (64-bit ARM) | [`frenzy-arm64-v8a.apk`](https://github.com/FrenzyTV/Frenzy/releases/latest/download/frenzy-arm64-v8a.apk) |
+| Android (Universal APK) | [`frenzy-universal.apk`](https://github.com/FrenzyTV/Frenzy/releases/latest/download/frenzy-universal.apk) |
+| Windows (x64) | [Installer (`plezy-windows-installer.exe`)](https://github.com/FrenzyTV/Frenzy/releases/latest/download/plezy-windows-installer.exe) · [Portable (`plezy-windows-x64-portable.7z`)](https://github.com/FrenzyTV/Frenzy/releases/latest/download/plezy-windows-x64-portable.7z) |
+| Linux (x64) | [Latest Linux packages on Releases](https://github.com/FrenzyTV/Frenzy/releases/latest) |
 
 ## Features
 
@@ -173,7 +173,7 @@ On iOS, use the Open URLs action in Shortcuts.
 ### Setup
 
 ```bash
-git clone https://github.com/xx8008/frenzy.git
+git clone https://github.com/FrenzyTV/Frenzy.git
 cd frenzy
 flutter pub get
 scripts/codegen.sh

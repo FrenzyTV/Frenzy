@@ -22,7 +22,7 @@ import java.util.concurrent.TimeUnit
 
 class SystemShelfArtworkProvider : ContentProvider() {
   companion object {
-    const val AUTHORITY = "com.xx8008.frenzy.systemshelf.artwork"
+    const val AUTHORITY = "com.frenzytv.frenzy.systemshelf.artwork"
   }
 
   override fun onCreate(): Boolean = context != null

@@ -45,7 +45,7 @@ class MainFlutterWindow: NSWindow {
 
     RegisterGeneratedPlugins(registry: flutterViewController)
 
-    self.setFrameAutosaveName("com.xx8008.frenzy.MainWindow")
+    self.setFrameAutosaveName("com.frenzytv.frenzy.MainWindow")
     WindowUtilsPlugin.syncWindowChrome()
 
     super.awakeFromNib()
