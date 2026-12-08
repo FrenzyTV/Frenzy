@@ -222,9 +222,6 @@ jobs:
       - name: Build installer and portable archive
         shell: pwsh
         run: |
-          if ((Test-Path "build/windows/x64/runner/Release/frenzy.exe") -and -not (Test-Path "build/windows/x64/runner/Release/plezy.exe")) {
-            Copy-Item "build/windows/x64/runner/Release/frenzy.exe" "build/windows/x64/runner/Release/plezy.exe"
-          }
           .\windows\build-installer.ps1 -X64BuildDir "build/windows/x64/runner/Release" -Version "${{ steps.version.outputs.version }}"
 
       - name: Upload Windows artifacts
@@ -232,8 +229,8 @@ jobs:
         with:
           name: frenzy-windows-x64
           path: |
-            plezy-windows-x64-portable.7z
-            plezy-windows-installer.exe
+            frenzy-windows-x64-portable.7z
+            frenzy-windows-installer.exe
 
   build-linux:
     name: Build Linux (x64)
@@ -300,15 +297,13 @@ jobs:
         shell: bash
         run: |
           BUNDLE_DIR=build/linux/x64/release/bundle
-          if [[ -f "$BUNDLE_DIR/frenzy" && ! -e "$BUNDLE_DIR/plezy" ]]; then
-            ln -s frenzy "$BUNDLE_DIR/plezy"
-          fi
           BUNDLE_LIB="$BUNDLE_DIR/lib"
           LIBMPV_DIR=$(dirname "$(find libmpv-prefix -name 'libmpv.so' | head -1)")
           cp -a "$LIBMPV_DIR"/libmpv.so* "$BUNDLE_LIB/"
           cp -a libmpv-prefix/lib/libshaderc_shared.so* "$BUNDLE_LIB/"
           bash linux/packaging/bundle-libs.sh "$BUNDLE_DIR"
-          cp linux/packaging/plezy.sh "$BUNDLE_DIR/plezy.sh"
+          cp linux/packaging/frenzy.sh "$BUNDLE_DIR/frenzy.sh"
+          chmod +x "$BUNDLE_DIR/frenzy.sh"
           BUILD_DIR="$BUNDLE_DIR" \
           ARCH_SUFFIX=x64 \
           OUTPUT_DIR="$GITHUB_WORKSPACE" \
@@ -319,7 +314,7 @@ jobs:
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
         with:
           name: frenzy-linux-x64
-          path: plezy-linux-x64.*
+          path: frenzy-linux-x64.*
 
   publish-release:
     name: Publish GitHub Release
@@ -415,11 +410,11 @@ jobs:
               '- `frenzy-universal.apk` — Universal Android APK',
               '',
               '### Windows (x64)',
-              '- `plezy-windows-installer.exe` — Windows installer',
-              '- `plezy-windows-x64-portable.7z` — Portable Windows archive',
+              '- `frenzy-windows-installer.exe` — Windows installer',
+              '- `frenzy-windows-x64-portable.7z` — Portable Windows archive',
               '',
               '### Linux (x64)',
-              '- `plezy-linux-x64.deb`, `plezy-linux-x64.rpm`, `plezy-linux-x64.tar.gz` (plus any generated Linux packages)',
+              '- `frenzy-linux-x64.deb`, `frenzy-linux-x64.rpm`, `frenzy-linux-x64.pkg.tar.zst`',
               '',
           ])
           with open('release_body.md', 'w', encoding='utf-8') as f:

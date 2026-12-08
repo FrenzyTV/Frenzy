@@ -34,7 +34,7 @@ Prebuilt releases are published automatically on the [Frenzy Releases page](http
 | Android TV / Fire TV (32-bit ARM, e.g. Firestick) | [`frenzy-armeabi-v7a.apk`](https://github.com/FrenzyTV/Frenzy/releases/latest/download/frenzy-armeabi-v7a.apk) |
 | Android / Modern Android TV (64-bit ARM) | [`frenzy-arm64-v8a.apk`](https://github.com/FrenzyTV/Frenzy/releases/latest/download/frenzy-arm64-v8a.apk) |
 | Android (Universal APK) | [`frenzy-universal.apk`](https://github.com/FrenzyTV/Frenzy/releases/latest/download/frenzy-universal.apk) |
-| Windows (x64) | [Installer (`plezy-windows-installer.exe`)](https://github.com/FrenzyTV/Frenzy/releases/latest/download/plezy-windows-installer.exe) · [Portable (`plezy-windows-x64-portable.7z`)](https://github.com/FrenzyTV/Frenzy/releases/latest/download/plezy-windows-x64-portable.7z) |
+| Windows (x64) | [Installer (`frenzy-windows-installer.exe`)](https://github.com/FrenzyTV/Frenzy/releases/latest/download/frenzy-windows-installer.exe) · [Portable (`frenzy-windows-x64-portable.7z`)](https://github.com/FrenzyTV/Frenzy/releases/latest/download/frenzy-windows-x64-portable.7z) |
 | Linux (x64) | [Latest Linux packages on Releases](https://github.com/FrenzyTV/Frenzy/releases/latest) |
 
 ## Features
@@ -214,7 +214,7 @@ BUNDLE_DIR=build/linux/x64/release/bundle
 python3 linux/packaging/build-flatpak.py --bundle "$BUNDLE_DIR" --arch x64 --output "$PWD"
 ```
 
-That writes `plezy-linux-x64.flatpak`, installable with the Flatpak commands above; on arm64, use the prepared arm64 bundle directory and `--arch arm64`. Package from the checkout matching the bundle, since the version comes from `pubspec.yaml`.
+That writes `frenzy-linux-x64.flatpak`, installable with the Flatpak commands above; on arm64, use the prepared arm64 bundle directory and `--arch arm64`. Package from the checkout matching the bundle, since the version comes from `pubspec.yaml`.
 
 Cross-architecture packaging needs native Flatpak tools, a registered binfmt interpreter, and the target SDK/runtime installed with `flatpak install --user --arch=x86_64` (or `aarch64`) — never run Flatpak's namespace tools under emulation. Pass `--arch x64` or `--arch arm64` to the checker and the matching Flatpak architecture to `flatpak run --arch=...`.
 
@@ -224,7 +224,7 @@ Check the installed package against the runtime (not just the SDK), then launch 
 python3 linux/packaging/check-flatpak.py
 ```
 
-The check fails on a non-executable entry point or an unresolved bundled ELF dependency. A container without a GPU can use `flatpak run --env=GALLIUM_DRIVER=softpipe com.edde746.plezy` for software-rendered verification; this is not a hardware-decoding or HDR test.
+The check fails on a non-executable entry point or an unresolved bundled ELF dependency. A container without a GPU can use `flatpak run --env=GALLIUM_DRIVER=softpipe com.frenzytv.frenzy` for software-rendered verification; this is not a hardware-decoding or HDR test.
 
 </details>
 
