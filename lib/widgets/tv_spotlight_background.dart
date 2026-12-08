@@ -69,12 +69,12 @@ class TvSpotlightBackground extends StatelessWidget {
     final fallbackPaths = media == null
         ? const <String>[]
         : <String>[...media.heroArtCandidates(containerAspectRatio: containerAspect), ?media.thumbPath];
-    final is420 = context.watch<DynamicThemeProvider?>()?.isStoner420Active ?? false;
+    final hideSpotlightBackdrop = context.watch<DynamicThemeProvider?>()?.hasCustomWallpaperActive ?? false;
 
     return SettingValueBuilder<bool>(
       pref: SettingsService.tvSpotlightBackdropEnabled,
       builder: (context, backdropEnabled, _) {
-        final showArtwork = backdropEnabled && !is420;
+        final showArtwork = backdropEnabled && !hideSpotlightBackdrop;
         return SettingValueBuilder<bool>(
           pref: SettingsService.tvCornerSpotlightBackdrop,
           builder: (context, cornerBackdrop, _) {

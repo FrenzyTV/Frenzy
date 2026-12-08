@@ -6,6 +6,7 @@ import 'package:flutter/scheduler.dart';
 
 import '../services/device_performance.dart';
 import '../services/settings_service.dart';
+import '../theme/dynamic_theme_presets.dart';
 import '../theme/theme_halo_tokens.dart';
 import '../utils/platform_detector.dart';
 import 'input_mode_tracker.dart';
@@ -189,6 +190,7 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
   double _targetRadius = 12.0;
   bool _postFrameScheduled = false;
   bool _currentTokensAreGradient = false;
+  Duration _haloCycleDuration = DynamicThemeSpeed.normal.haloCycleDuration;
 
   @override
   void initState() {
@@ -495,7 +497,12 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
   }
 
   void _syncRotationTicker(bool shouldRotate) {
-    if (shouldRotate) {
+    if (shouldRotate && _haloCycleDuration > Duration.zero) {
+      if (_rotationController.duration != _haloCycleDuration) {
+        final wasAnimating = _rotationController.isAnimating;
+        _rotationController.duration = _haloCycleDuration;
+        if (wasAnimating) _rotationController.repeat();
+      }
       if (!_rotationController.isAnimating) {
         _rotationController.repeat();
       }
@@ -560,9 +567,17 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
     if (settings == null) return widget.child;
     final themeTokens = ThemeHaloTokens.of(context);
 
-    return ValueListenableBuilder<FocusHaloVariant>(
-      valueListenable: settings.listenable(SettingsService.focusHaloVariant),
-      builder: (context, variant, _) {
+    return ValueListenableBuilder<DynamicThemeSpeed>(
+      valueListenable: settings.listenable(SettingsService.dynamicThemeSpeed),
+      builder: (context, speed, _) {
+        final nextCycle = speed.haloCycleDuration;
+        if (_haloCycleDuration != nextCycle) {
+          _haloCycleDuration = nextCycle;
+          _syncRotationTicker(_targetRect != null && _currentTokensAreGradient);
+        }
+        return ValueListenableBuilder<FocusHaloVariant>(
+          valueListenable: settings.listenable(SettingsService.focusHaloVariant),
+          builder: (context, variant, _) {
         final palette = FocusHaloPalette.forVariant(variant, activeThemeTokens: themeTokens);
         if (palette == null) {
           if (_currentTokensAreGradient) {
@@ -643,6 +658,8 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
               ),
           ],
         );
+      },
+    );
       },
     );
   }

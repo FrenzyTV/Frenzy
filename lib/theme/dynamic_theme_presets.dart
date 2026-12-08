@@ -16,6 +16,14 @@ enum DynamicThemeSpeed {
 
   final String label;
   final Duration cycleDuration;
+
+  /// Full clockwise sweep duration for animated focus halos (`Duration.zero` when static).
+  Duration get haloCycleDuration => switch (this) {
+    DynamicThemeSpeed.off => Duration.zero,
+    DynamicThemeSpeed.chill => const Duration(milliseconds: 5200),
+    DynamicThemeSpeed.normal => const Duration(milliseconds: 2400),
+    DynamicThemeSpeed.hyper => const Duration(milliseconds: 950),
+  };
 }
 
 /// Presets for the 2nd (Dynamic) theme system.

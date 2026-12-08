@@ -1045,11 +1045,11 @@ class SettingsService extends BaseSharedPreferencesService {
 
   // 2nd Theme System (Dynamic / Animated Themes) — kept independent of the
   // original themeMode/customThemePalette so enabling it never overwrites them.
-  static const dynamicThemeEnabled = BoolPref('dynamic_theme_enabled');
+  static const dynamicThemeEnabled = BoolPref('dynamic_theme_enabled', defaultValue: true);
   static const dynamicThemePreset = EnumPref<DynamicThemePreset>(
     'dynamic_theme_preset',
     values: DynamicThemePreset.values,
-    defaultValue: DynamicThemePreset.aurora,
+    defaultValue: DynamicThemePreset.frenzyNeon,
   );
   static const dynamicThemeSpeed = EnumPref<DynamicThemeSpeed>(
     'dynamic_theme_speed',

@@ -1,11 +1,13 @@
 import 'dart:math' as math;
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/scheduler.dart';
 
 import '../services/device_performance.dart';
 import '../services/settings_service.dart';
+import '../theme/dynamic_theme_presets.dart';
 import '../theme/theme_halo_tokens.dart';
 import '../utils/platform_detector.dart';
 import 'cyberpunk_focus_halo.dart';
@@ -79,25 +81,65 @@ class _SharedHaloRotation extends ChangeNotifier {
   final Set<Object> _activeTokens = <Object>{};
   Ticker? _ticker;
   double _angle = 0.0;
+  int _lastElapsedUs = 0;
+  Duration _cycleDuration = DynamicThemeSpeed.normal.haloCycleDuration;
+  ValueListenable<DynamicThemeSpeed>? _speedListenable;
 
   double get angle => _angle;
 
-  void attach(Object token) {
-    if (!_activeTokens.add(token)) return;
+  void _bindSpeed() {
+    final listenable = SettingsService.instanceOrNull?.listenable(SettingsService.dynamicThemeSpeed);
+    if (!identical(_speedListenable, listenable)) {
+      _speedListenable?.removeListener(_onSpeedChanged);
+      _speedListenable = listenable;
+      _speedListenable?.addListener(_onSpeedChanged);
+    }
+    _cycleDuration = (_speedListenable?.value ?? DynamicThemeSpeed.normal).haloCycleDuration;
+  }
+
+  void _onSpeedChanged() {
+    _cycleDuration = (_speedListenable?.value ?? DynamicThemeSpeed.normal).haloCycleDuration;
+    if (_cycleDuration == Duration.zero) {
+      _ticker?.stop();
+      _lastElapsedUs = 0;
+      notifyListeners();
+    } else if (_activeTokens.isNotEmpty) {
+      _ensureTickerStarted();
+    }
+  }
+
+  void _ensureTickerStarted() {
+    if (_cycleDuration == Duration.zero) return;
     _ticker ??= Ticker((elapsed) {
-      // One full clockwise sweep every 2.4 seconds.
-      _angle = ((elapsed.inMicroseconds % 2400000) / 2400000.0) * 6.283185307179586;
+      final elapsedUs = elapsed.inMicroseconds;
+      if (_lastElapsedUs == 0) {
+        _lastElapsedUs = elapsedUs;
+        return;
+      }
+      final dtUs = (elapsedUs - _lastElapsedUs).clamp(0, 100000);
+      _lastElapsedUs = elapsedUs;
+      final cycleUs = _cycleDuration.inMicroseconds;
+      if (cycleUs <= 0) return;
+      _angle = (_angle + (dtUs / cycleUs) * 6.283185307179586) % 6.283185307179586;
       notifyListeners();
     });
     if (!_ticker!.isActive) {
+      _lastElapsedUs = 0;
       _ticker!.start();
     }
+  }
+
+  void attach(Object token) {
+    if (!_activeTokens.add(token)) return;
+    _bindSpeed();
+    _ensureTickerStarted();
   }
 
   void detach(Object token) {
     if (!_activeTokens.remove(token)) return;
     if (_activeTokens.isEmpty) {
       _ticker?.stop();
+      _lastElapsedUs = 0;
     }
   }
 }

@@ -1370,18 +1370,16 @@ class _DiscoverScreenState extends State<DiscoverScreen>
     final isTv = PlatformDetector.isTV();
     final dynamicTheme = context.watch<DynamicThemeProvider?>();
     final isDynamic = dynamicTheme?.enabled ?? false;
-    final is420 = dynamicTheme?.isStoner420Active ?? false;
+    final hideHeroBackdrop = dynamicTheme?.hasCustomWallpaperActive ?? false;
 
     return IgnorePointer(
       child: Stack(
         fit: StackFit.expand,
         clipBehavior: Clip.none,
         children: [
-          // 420 Pepe Haze leaves the animated Pepe + smoke backdrop unobstructed,
-          // matching Fire TV's spotlight behavior. Other dynamic themes feather
-          // the hero artwork smoothly into the animated shell instead of ending
-          // in an opaque scaffold bar.
-          if (!is420)
+          // Wallpaper themes (420 Pepe Haze, Frenzy Neon 24/7) leave the custom
+          // backdrop unobstructed, matching Fire TV's spotlight behavior.
+          if (!hideHeroBackdrop)
             ClipRect(
               child: Builder(
                 builder: (context) {
@@ -1451,8 +1449,8 @@ class _DiscoverScreenState extends State<DiscoverScreen>
                         begin: Alignment.centerLeft,
                         end: Alignment.centerRight,
                         colors: [
-                          bgColor.withValues(alpha: is420 ? 0.50 : 0.42),
-                          bgColor.withValues(alpha: is420 ? 0.14 : 0.10),
+                          bgColor.withValues(alpha: hideHeroBackdrop ? 0.50 : 0.42),
+                          bgColor.withValues(alpha: hideHeroBackdrop ? 0.14 : 0.10),
                           Colors.transparent,
                         ],
                         stops: const [0.0, 0.48, 0.80],

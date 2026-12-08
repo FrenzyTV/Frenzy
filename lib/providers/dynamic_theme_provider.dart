@@ -17,8 +17,8 @@ import '../theme/theme_halo_tokens.dart';
 class DynamicThemeProvider extends ChangeNotifier with DisposableChangeNotifierMixin {
   late final SettingsBindingOwner _settingsBinding;
 
-  bool _enabled = false;
-  DynamicThemePreset _preset = DynamicThemePreset.aurora;
+  bool _enabled = true;
+  DynamicThemePreset _preset = DynamicThemePreset.frenzyNeon;
   DynamicThemeSpeed _speed = DynamicThemeSpeed.normal;
   List<Color>? _customColors;
   (DynamicThemePreset, int, int, int)? _cachedThemeKey;
@@ -80,6 +80,7 @@ class DynamicThemeProvider extends ChangeNotifier with DisposableChangeNotifierM
   DynamicThemeSpec get activeSpec => _preset.spec;
   List<Color> get resolvedColors => activeSpec.resolvedColors(_customColors);
   bool get isStoner420Active => _enabled && _preset == DynamicThemePreset.pepe420;
+  bool get hasCustomWallpaperActive => _enabled && activeSpec.backgroundAsset != null;
 
   static bool isEnabledOf(BuildContext context) => context.watch<DynamicThemeProvider?>()?.enabled ?? false;
 
