@@ -1,9 +1,13 @@
 #include "my_application.h"
 
+#include <dlfcn.h>
 #include <flutter_linux/flutter_linux.h>
 #include <gdk/gdk.h>
+#include <string.h>
 #ifdef GDK_WINDOWING_WAYLAND
 #include <gdk/gdkwayland.h>
+#include <wayland-client.h>
+#include <wayland-egl.h>
 #endif
 
 #include "flutter/generated_plugin_registrant.h"
@@ -42,6 +46,77 @@ static void enable_video_plane_transparency(GtkWindow* window, FlView* view) {
   (void)view;
 #endif
 }
+
+#ifdef GDK_WINDOWING_WAYLAND
+// Flutter 3.50+ renders FlView into a Wayland wl_subsurface (FlSubsurfaceEGL)
+// and only calls wl_surface_set_buffer_scale once at initial creation. When
+// the window maximizes near or moves onto a monitor with a different scale
+// factor, GTK updates FlView's scale-factor and Flutter renders at the new
+// DPR while the subsurface stays stuck at the initial buffer_scale, zooming
+// and clipping the UI. Keep the subsurface's buffer_scale synced with FlView.
+static FlView* g_fl_view = nullptr;
+static struct wl_egl_window* g_fl_view_egl_window = nullptr;
+static struct wl_surface* g_fl_view_wl_surface = nullptr;
+static gint g_fl_view_buffer_scale = 0;
+
+static void sync_fl_view_buffer_scale() {
+  if (g_fl_view == nullptr || g_fl_view_wl_surface == nullptr) return;
+  gint scale = gtk_widget_get_scale_factor(GTK_WIDGET(g_fl_view));
+  if (scale < 1) scale = 1;
+  if (scale != g_fl_view_buffer_scale) {
+    g_fl_view_buffer_scale = scale;
+    wl_surface_set_buffer_scale(g_fl_view_wl_surface, scale);
+  }
+}
+
+static void on_fl_view_scale_factor_changed(GObject* object, GParamSpec* /*pspec*/, gpointer /*user_data*/) {
+  sync_fl_view_buffer_scale();
+  gtk_widget_queue_draw(GTK_WIDGET(object));
+}
+
+extern "C" {
+struct wl_egl_window* wl_egl_window_create(struct wl_surface* surface, int width, int height) {
+  using CreateFn = struct wl_egl_window* (*)(struct wl_surface*, int, int);
+  static CreateFn real_create = reinterpret_cast<CreateFn>(dlsym(RTLD_NEXT, "wl_egl_window_create"));
+  struct wl_egl_window* win = real_create ? real_create(surface, width, height) : nullptr;
+  if (win != nullptr && g_fl_view != nullptr) {
+    Dl_info info{};
+    if (dladdr(__builtin_return_address(0), &info) != 0 && info.dli_fname != nullptr &&
+        strstr(info.dli_fname, "libflutter_linux_gtk") != nullptr) {
+      g_fl_view_egl_window = win;
+      g_fl_view_wl_surface = surface;
+      g_fl_view_buffer_scale = 0;
+      sync_fl_view_buffer_scale();
+    }
+  }
+  return win;
+}
+
+void wl_egl_window_resize(struct wl_egl_window* egl_window, int width, int height, int dx, int dy) {
+  using ResizeFn = void (*)(struct wl_egl_window*, int, int, int, int);
+  static ResizeFn real_resize = reinterpret_cast<ResizeFn>(dlsym(RTLD_NEXT, "wl_egl_window_resize"));
+  if (egl_window != nullptr && egl_window == g_fl_view_egl_window) {
+    sync_fl_view_buffer_scale();
+  }
+  if (real_resize) {
+    real_resize(egl_window, width, height, dx, dy);
+  }
+}
+
+void wl_egl_window_destroy(struct wl_egl_window* egl_window) {
+  using DestroyFn = void (*)(struct wl_egl_window*);
+  static DestroyFn real_destroy = reinterpret_cast<DestroyFn>(dlsym(RTLD_NEXT, "wl_egl_window_destroy"));
+  if (egl_window != nullptr && egl_window == g_fl_view_egl_window) {
+    g_fl_view_egl_window = nullptr;
+    g_fl_view_wl_surface = nullptr;
+    g_fl_view_buffer_scale = 0;
+  }
+  if (real_destroy) {
+    real_destroy(egl_window);
+  }
+}
+}  // extern "C"
+#endif
 
 struct _MyApplication {
   GtkApplication parent_instance;
@@ -89,6 +164,10 @@ static void my_application_activate(GApplication* application) {
   fl_dart_project_set_dart_entrypoint_arguments(project, self->dart_entrypoint_arguments);
 
   self->flutter_view = fl_view_new(project);
+#ifdef GDK_WINDOWING_WAYLAND
+  g_fl_view = self->flutter_view;
+  g_signal_connect(self->flutter_view, "notify::scale-factor", G_CALLBACK(on_fl_view_scale_factor_changed), nullptr);
+#endif
   enable_video_plane_transparency(window, self->flutter_view);
   gtk_widget_show(GTK_WIDGET(self->flutter_view));
   gtk_container_add(GTK_CONTAINER(window), GTK_WIDGET(self->flutter_view));
@@ -144,6 +223,14 @@ static void my_application_shutdown(GApplication* application) {
 // Implements GObject::dispose.
 static void my_application_dispose(GObject* object) {
   MyApplication* self = MY_APPLICATION(object);
+#ifdef GDK_WINDOWING_WAYLAND
+  if (g_fl_view == self->flutter_view) {
+    g_fl_view = nullptr;
+    g_fl_view_egl_window = nullptr;
+    g_fl_view_wl_surface = nullptr;
+    g_fl_view_buffer_scale = 0;
+  }
+#endif
   g_clear_pointer(&self->dart_entrypoint_arguments, g_strfreev);
   G_OBJECT_CLASS(my_application_parent_class)->dispose(object);
 }

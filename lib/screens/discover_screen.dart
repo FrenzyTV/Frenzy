@@ -1368,42 +1368,67 @@ class _DiscoverScreenState extends State<DiscoverScreen>
   /// sliding two images past each other with a hard seam (#2660).
   Widget _buildHeroBackdrop(double heroHeight) {
     final isTv = PlatformDetector.isTV();
+    final dynamicTheme = context.watch<DynamicThemeProvider?>();
+    final isDynamic = dynamicTheme?.enabled ?? false;
+    final is420 = dynamicTheme?.isStoner420Active ?? false;
+
     return IgnorePointer(
       child: Stack(
         fit: StackFit.expand,
         clipBehavior: Clip.none,
         children: [
-          // Vertical-scroll parallax plus a fade/zoom when the hero first shows.
-          ClipRect(
-            child: AnimatedBuilder(
-              animation: _scrollController,
-              builder: (context, child) {
-                final scrollOffset = _scrollController.hasClients ? _scrollController.offset : 0.0;
-                return Transform.translate(offset: Offset(0, scrollOffset * 0.3), child: child);
-              },
-              child: TweenAnimationBuilder<double>(
-                tween: Tween(begin: 0.0, end: 1.0),
-                duration: const Duration(milliseconds: 800),
-                curve: Curves.easeOut,
-                builder: (context, value, child) {
-                  return Transform.scale(
-                    scale: 1.0 + (0.1 * (1 - value)),
-                    child: Opacity(opacity: value, child: child),
+          // 420 Pepe Haze leaves the animated Pepe + smoke backdrop unobstructed,
+          // matching Fire TV's spotlight behavior. Other dynamic themes feather
+          // the hero artwork smoothly into the animated shell instead of ending
+          // in an opaque scaffold bar.
+          if (!is420)
+            ClipRect(
+              child: Builder(
+                builder: (context) {
+                  final artwork = AnimatedBuilder(
+                    animation: _scrollController,
+                    builder: (context, child) {
+                      final scrollOffset = _scrollController.hasClients ? _scrollController.offset : 0.0;
+                      return Transform.translate(offset: Offset(0, scrollOffset * 0.3), child: child);
+                    },
+                    child: TweenAnimationBuilder<double>(
+                      tween: Tween(begin: 0.0, end: 1.0),
+                      duration: const Duration(milliseconds: 800),
+                      curve: Curves.easeOut,
+                      builder: (context, value, child) {
+                        return Transform.scale(
+                          scale: 1.0 + (0.1 * (1 - value)),
+                          child: Opacity(opacity: value, child: child),
+                        );
+                      },
+                      child: ValueListenableBuilder<int>(
+                        valueListenable: _heroIndex,
+                        builder: (context, heroIndex, _) => HeroCarouselBackdrop(
+                          controller: _heroController,
+                          currentIndex: heroIndex,
+                          itemCount: _onDeck.length,
+                          backdropBuilder: (context, index, active, artSize) =>
+                              _buildHeroArtwork(_onDeck[index], heroHeight, artSize: artSize, active: active),
+                        ),
+                      ),
+                    ),
+                  );
+
+                  if (!isDynamic) return artwork;
+
+                  return ShaderMask(
+                    blendMode: BlendMode.dstIn,
+                    shaderCallback: (bounds) => const LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      colors: [Colors.white, Color(0xCCFFFFFF), Colors.transparent],
+                      stops: [0.0, 0.55, 1.0],
+                    ).createShader(bounds),
+                    child: artwork,
                   );
                 },
-                child: ValueListenableBuilder<int>(
-                  valueListenable: _heroIndex,
-                  builder: (context, heroIndex, _) => HeroCarouselBackdrop(
-                    controller: _heroController,
-                    currentIndex: heroIndex,
-                    itemCount: _onDeck.length,
-                    backdropBuilder: (context, index, active, artSize) =>
-                        _buildHeroArtwork(_onDeck[index], heroHeight, artSize: artSize, active: active),
-                  ),
-                ),
               ),
             ),
-          ),
           // Gradient Overlay - blends into scaffold background. Rasterised:
           // Impeller's GLES gradient shader over the artwork pushed raster
           // frames past 30ms while scrolling a full-size Linux window; the
@@ -1416,6 +1441,25 @@ class _DiscoverScreenState extends State<DiscoverScreen>
             child: Builder(
               builder: (context) {
                 final bgColor = Theme.of(context).scaffoldBackgroundColor;
+                if (isDynamic) {
+                  // Dynamic themes rely on DynamicThemeShell behind the Scaffold;
+                  // use a translucent left-edge readability scrim instead of an
+                  // opaque bottom wall that covers the animated backdrop.
+                  return DecoratedBox(
+                    decoration: BoxDecoration(
+                      gradient: LinearGradient(
+                        begin: Alignment.centerLeft,
+                        end: Alignment.centerRight,
+                        colors: [
+                          bgColor.withValues(alpha: is420 ? 0.50 : 0.42),
+                          bgColor.withValues(alpha: is420 ? 0.14 : 0.10),
+                          Colors.transparent,
+                        ],
+                        stops: const [0.0, 0.48, 0.80],
+                      ),
+                    ),
+                  );
+                }
                 return RasterizedGradient(
                   gradient: LinearGradient(
                     begin: Alignment.topCenter,

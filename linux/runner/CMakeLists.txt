@@ -69,6 +69,12 @@ target_link_libraries(${BINARY_NAME} PRIVATE PkgConfig::WAYLAND_EGL)
 target_link_libraries(${BINARY_NAME} PRIVATE PkgConfig::EGL)
 target_link_libraries(${BINARY_NAME} PRIVATE wayland_protocols)
 target_link_libraries(${BINARY_NAME} PRIVATE simdutf)
+target_link_libraries(${BINARY_NAME} PRIVATE ${CMAKE_DL_LIBS})
+target_link_options(${BINARY_NAME} PRIVATE
+  "-Wl,--export-dynamic-symbol=wl_egl_window_create"
+  "-Wl,--export-dynamic-symbol=wl_egl_window_resize"
+  "-Wl,--export-dynamic-symbol=wl_egl_window_destroy"
+)
 
 target_include_directories(${BINARY_NAME} PRIVATE "${CMAKE_SOURCE_DIR}")
 target_include_directories(${BINARY_NAME} PRIVATE "${CMAKE_SOURCE_DIR}/../shared/cpp")

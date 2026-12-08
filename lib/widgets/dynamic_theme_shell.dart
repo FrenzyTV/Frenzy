@@ -156,34 +156,44 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
               Positioned.fill(
                 child: IgnorePointer(
                   child: RepaintBoundary(
-                    child: DecoratedBox(
-                      decoration: BoxDecoration(
-                        color: activeTheme.scaffoldBackgroundColor,
-                        gradient: colors.length >= 3
-                            ? LinearGradient(
-                                begin: Alignment.topLeft,
-                                end: Alignment.bottomRight,
-                                colors: [
-                                  colors[0].withValues(alpha: spec.isStoner420 ? 0.065 : 0.10),
-                                  Colors.transparent,
-                                  colors[1].withValues(alpha: spec.isStoner420 ? 0.085 : 0.12),
-                                ],
-                                stops: const [0.0, 0.5, 1.0],
-                              )
-                            : null,
-                      ),
-                      child: spec.isStoner420
-                          ? Opacity(
-                              opacity: 0.62,
-                              child: Image.asset(
-                                'assets/Gemini_Generated_Image_r9lo7xr9lo7xr9lo.jpeg',
-                                fit: BoxFit.cover,
-                                alignment: Alignment.centerRight,
-                                cacheWidth: lowEnd ? 720 : (PlatformDetector.isTV() ? 960 : 1920),
-                                filterQuality: PlatformDetector.isDesktopOS() ? FilterQuality.medium : FilterQuality.low,
-                              ),
-                            )
-                          : const SizedBox.expand(),
+                    // Paint the opaque base color in its own ColoredBox: Flutter's
+                    // BoxDecoration ignores `color` whenever `gradient != null`,
+                    // which left Wayland's transparent FlView alpha < 1.0.
+                    child: Stack(
+                      fit: StackFit.expand,
+                      children: [
+                        ColoredBox(color: activeTheme.scaffoldBackgroundColor),
+                        DecoratedBox(
+                          decoration: BoxDecoration(
+                            gradient: colors.length >= 3
+                                ? LinearGradient(
+                                    begin: Alignment.topLeft,
+                                    end: Alignment.bottomRight,
+                                    colors: [
+                                      colors[0].withValues(alpha: spec.isStoner420 ? 0.065 : 0.10),
+                                      Colors.transparent,
+                                      colors[1].withValues(alpha: spec.isStoner420 ? 0.085 : 0.12),
+                                    ],
+                                    stops: const [0.0, 0.5, 1.0],
+                                  )
+                                : null,
+                          ),
+                          child: spec.isStoner420
+                              ? Opacity(
+                                  opacity: 0.62,
+                                  child: Image.asset(
+                                    'assets/Gemini_Generated_Image_r9lo7xr9lo7xr9lo.jpeg',
+                                    fit: BoxFit.cover,
+                                    alignment: Alignment.centerRight,
+                                    cacheWidth: lowEnd ? 720 : (PlatformDetector.isTV() ? 960 : 1920),
+                                    filterQuality: PlatformDetector.isDesktopOS()
+                                        ? FilterQuality.medium
+                                        : FilterQuality.low,
+                                  ),
+                                )
+                              : const SizedBox.expand(),
+                        ),
+                      ],
                     ),
                   ),
                 ),
