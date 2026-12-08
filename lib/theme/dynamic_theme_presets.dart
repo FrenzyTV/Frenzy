@@ -30,6 +30,16 @@ enum DynamicThemePreset {
   obsidianGold,
   crimsonEmber,
   oceanic,
+  neonNoir,
+  darkCircuit,
+  retroSunset,
+  midnightDrive,
+  forestGlow,
+  deepTide,
+  emberNight,
+  warmEclipse,
+  frostCore,
+  midnightAurora,
   custom;
 
   DynamicThemeSpec get spec => switch (this) {
@@ -40,6 +50,16 @@ enum DynamicThemePreset {
     obsidianGold => _obsidianGoldSpec,
     crimsonEmber => _crimsonEmberSpec,
     oceanic => _oceanicSpec,
+    neonNoir => _neonNoirSpec,
+    darkCircuit => _darkCircuitSpec,
+    retroSunset => _retroSunsetSpec,
+    midnightDrive => _midnightDriveSpec,
+    forestGlow => _forestGlowSpec,
+    deepTide => _deepTideSpec,
+    emberNight => _emberNightSpec,
+    warmEclipse => _warmEclipseSpec,
+    frostCore => _frostCoreSpec,
+    midnightAurora => _midnightAuroraSpec,
     custom => _customDefaultSpec,
   };
 }
@@ -226,6 +246,136 @@ const _oceanicSpec = DynamicThemeSpec(
   text: Color(0xFFFFFFFF),
   textMuted: Color(0xD4CFFAFE),
   colors: [Color(0xFF06B6D4), Color(0xFF3B82F6), Color(0xFF2DD4BF)],
+);
+
+const _neonNoirSpec = DynamicThemeSpec(
+  preset: DynamicThemePreset.neonNoir,
+  name: 'Neon Noir',
+  subtitle: 'Night city • hot magenta, electric violet & cyber cyan',
+  badge: 'CYBERPUNK',
+  bg: Color(0xFF0B0C10),
+  surface: Color(0xFF1F2833),
+  outline: Color(0x2E00FFF0),
+  text: Color(0xFFEFF8FA),
+  textMuted: Color(0xC2EFF8FA),
+  colors: [Color(0xFFFF007F), Color(0xFF9D4EDD), Color(0xFF00FFF0)],
+);
+
+const _darkCircuitSpec = DynamicThemeSpec(
+  preset: DynamicThemePreset.darkCircuit,
+  name: 'Dark Circuit',
+  subtitle: 'Overclocked grid • amber gold, matrix mint & circuit blue',
+  badge: 'CYBERPUNK',
+  bg: Color(0xFF080B0E),
+  surface: Color(0xFF121920),
+  outline: Color(0x2E00E5A3),
+  text: Color(0xFFECF7F4),
+  textMuted: Color(0xC2ECF7F4),
+  colors: [Color(0xFFFFB800), Color(0xFF00E5A3), Color(0xFF00B4D8)],
+);
+
+const _retroSunsetSpec = DynamicThemeSpec(
+  preset: DynamicThemePreset.retroSunset,
+  name: 'Retro Sunset',
+  subtitle: '80s skyline • sunset orange, neon rose & synth violet',
+  badge: 'SYNTHWAVE',
+  bg: Color(0xFF12072B),
+  surface: Color(0xFF241142),
+  outline: Color(0x2EFF3864),
+  text: Color(0xFFF7EFFA),
+  textMuted: Color(0xC2F7EFFA),
+  colors: [Color(0xFFFF9F1C), Color(0xFFFF3864), Color(0xFF9D4EDD)],
+);
+
+const _midnightDriveSpec = DynamicThemeSpec(
+  preset: DynamicThemePreset.midnightDrive,
+  name: 'Midnight Drive',
+  subtitle: 'After-hours • mint laser, ultraviolet & vapor pink',
+  badge: 'SYNTHWAVE',
+  bg: Color(0xFF0D0D1E),
+  surface: Color(0xFF1B1B3A),
+  outline: Color(0x2EB967FF),
+  text: Color(0xFFF1EEFC),
+  textMuted: Color(0xC2F1EEFC),
+  colors: [Color(0xFF05FFA1), Color(0xFFB967FF), Color(0xFFFF71CE)],
+);
+
+const _forestGlowSpec = DynamicThemeSpec(
+  preset: DynamicThemePreset.forestGlow,
+  name: 'Forest Glow',
+  subtitle: 'Bioluminescent canopy • mint leaf, emerald & jade',
+  badge: 'EMERALD',
+  bg: Color(0xFF09140E),
+  surface: Color(0xFF13251B),
+  outline: Color(0x2E25D366),
+  text: Color(0xFFECF6F0),
+  textMuted: Color(0xC2ECF6F0),
+  colors: [Color(0xFF5AF09C), Color(0xFF25D366), Color(0xFF00E5A3)],
+);
+
+const _deepTideSpec = DynamicThemeSpec(
+  preset: DynamicThemePreset.deepTide,
+  name: 'Deep Tide',
+  subtitle: 'Trench current • sky aqua, lagoon cyan & hyper teal',
+  badge: 'EMERALD',
+  bg: Color(0xFF05131A),
+  surface: Color(0xFF0C2533),
+  outline: Color(0x2E00C2CB),
+  text: Color(0xFFEAF5F8),
+  textMuted: Color(0xC2EAF5F8),
+  colors: [Color(0xFF48CAE4), Color(0xFF00C2CB), Color(0xFF00F5D4)],
+);
+
+const _emberNightSpec = DynamicThemeSpec(
+  preset: DynamicThemePreset.emberNight,
+  name: 'Ember Night',
+  subtitle: 'Molten core • coral flame, blazing orange & amber',
+  badge: 'SOLAR',
+  bg: Color(0xFF140A06),
+  surface: Color(0xFF26140D),
+  outline: Color(0x2EFF5722),
+  text: Color(0xFFFAF0EC),
+  textMuted: Color(0xC2FAF0EC),
+  colors: [Color(0xFFFF8A65), Color(0xFFFF5722), Color(0xFFFFB300)],
+);
+
+const _warmEclipseSpec = DynamicThemeSpec(
+  preset: DynamicThemePreset.warmEclipse,
+  name: 'Warm Eclipse',
+  subtitle: 'Solar corona • pale gold, molten amber & sunset flare',
+  badge: 'SOLAR',
+  bg: Color(0xFF0F0C08),
+  surface: Color(0xFF211C14),
+  outline: Color(0x2EFFB300),
+  text: Color(0xFFF9F4EC),
+  textMuted: Color(0xC2F9F4EC),
+  colors: [Color(0xFFFFE082), Color(0xFFFFB300), Color(0xFFFF6D00)],
+);
+
+const _frostCoreSpec = DynamicThemeSpec(
+  preset: DynamicThemePreset.frostCore,
+  name: 'Frost Core',
+  subtitle: 'Cryo crystal • glacier white, ice blue & frozen cyan',
+  badge: 'ICE',
+  bg: Color(0xFF0A1118),
+  surface: Color(0xFF132230),
+  outline: Color(0x2E64B5F6),
+  text: Color(0xFFEDF5FC),
+  textMuted: Color(0xC2EDF5FC),
+  colors: [Color(0xFFE0F7FA), Color(0xFF64B5F6), Color(0xFF80DEEA)],
+);
+
+const _midnightAuroraSpec = DynamicThemeSpec(
+  preset: DynamicThemePreset.midnightAurora,
+  name: 'Midnight Aurora',
+  subtitle: 'Polar sky • cryo cyan, cobalt pulse & mint aura',
+  badge: 'ICE',
+  bg: Color(0xFF080E14),
+  surface: Color(0xFF111D28),
+  outline: Color(0x2E4E65FF),
+  text: Color(0xFFEEF4FB),
+  textMuted: Color(0xC2EEF4FB),
+  colors: [Color(0xFF92EFFD), Color(0xFF4E65FF), Color(0xFF64FFDA)],
 );
 
 const _customDefaultSpec = DynamicThemeSpec(

@@ -58,14 +58,6 @@ const _classicPresets = [
   settings.ThemeMode.paper,
 ];
 
-const _classicAestheticGroups = <(String title, List<settings.ThemeMode> modes)>[
-  ('Cyberpunk', [settings.ThemeMode.cyberpunkNeonNoir, settings.ThemeMode.cyberpunkDarkCircuit]),
-  ('Synthwave', [settings.ThemeMode.synthwaveRetroSunset, settings.ThemeMode.synthwaveMidnightDrive]),
-  ('Emerald', [settings.ThemeMode.emeraldForestGlow, settings.ThemeMode.emeraldDeepTide]),
-  ('Solar', [settings.ThemeMode.solarEmberNight, settings.ThemeMode.solarWarmEclipse]),
-  ('Ice', [settings.ThemeMode.iceFrostCore, settings.ThemeMode.iceMidnightAurora]),
-];
-
 const _perksCompiled = supporterBuildMode != SupporterMode.off || !kReleaseMode;
 
 /// Unified Settings → Appearance → Theme screen.
@@ -195,8 +187,6 @@ class DynamicThemeSettingsScreen extends StatelessWidget {
           title: showPerks ? t.themeEditor.builtIn : 'Default Themes',
           children: [for (final mode in _classicBuiltIns) classicOption(mode)],
         ),
-        for (final (groupTitle, modes) in _classicAestheticGroups)
-          SettingsGroup(title: groupTitle, children: [for (final mode in modes) classicOption(mode)]),
         if (showPerks) ...[
           SettingsGroup(
             title: t.themeEditor.presets,
