@@ -5,6 +5,7 @@ import '../media/ids.dart';
 import 'package:flutter/material.dart';
 
 import '../navigation/profile_navigation_scope.dart';
+import '../providers/dynamic_theme_provider.dart';
 import '../services/device_performance.dart';
 import '../services/fullscreen_state_manager.dart';
 import 'package:flutter/services.dart';
@@ -3430,8 +3431,10 @@ class _MediaDetailScreenState extends State<MediaDetailScreen>
 
   @override
   Widget build(BuildContext context) {
+    final isDynamic = DynamicThemeProvider.isEnabledOf(context);
     if (_isDeleted) {
       return Scaffold(
+        backgroundColor: isDynamic ? Colors.transparent : null,
         body: SafeArea(
           child: EmptyStateWidget(message: t.messages.mediaUnavailable, icon: Symbols.block_rounded),
         ),
@@ -3460,6 +3463,7 @@ class _MediaDetailScreenState extends State<MediaDetailScreen>
         builder: (context, _) => Focus(
           onKeyEvent: _handleMediaDetailBackKey,
           child: Scaffold(
+            backgroundColor: isDynamic ? Colors.transparent : null,
             appBar: AppBar(
               leading: DesktopAppBarHelper.buildAdjustedLeading(
                 backButton,
@@ -3872,6 +3876,7 @@ class _MediaDetailScreenState extends State<MediaDetailScreen>
       child: Focus(
         onKeyEvent: handleBack,
         child: Scaffold(
+          backgroundColor: DynamicThemeProvider.isEnabledOf(context) ? Colors.transparent : null,
           body: Stack(
             children: [
               TvSpotlightBackground(

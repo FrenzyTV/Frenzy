@@ -1138,6 +1138,6 @@ class _LibrariesScreenState extends State<LibrariesScreen>
       child: body,
     );
 
-    return Scaffold(body: scrollBody);
+    return Scaffold(backgroundColor: isDynamic ? Colors.transparent : null, body: scrollBody);
   }
 }

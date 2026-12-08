@@ -19,6 +19,7 @@ import '../../mixins/refreshable.dart';
 import '../../providers/account_preferences_controller.dart';
 import '../../providers/hidden_libraries_provider.dart';
 import '../../providers/download_provider.dart';
+import '../../providers/dynamic_theme_provider.dart';
 import '../../providers/libraries_provider.dart';
 import '../../services/donation_service.dart';
 import '../../services/download_storage_service.dart';
@@ -197,6 +198,7 @@ class _SettingsScreenState extends State<SettingsScreen> with FocusableTab, Moun
 
   Widget _buildContent(BuildContext sheetContext, {required bool hasLibraries}) {
     return Scaffold(
+      backgroundColor: DynamicThemeProvider.isEnabledOf(sheetContext) ? Colors.transparent : null,
       body: Focus(
         onKeyEvent: _handleKeyEvent,
         // Horizontal-only SafeArea: the groups clear a landscape notch or

@@ -27,6 +27,7 @@ import '../models/catalog/catalog_item.dart';
 import '../models/catalog/catalog_labels.dart';
 import '../models/catalog/catalog_metadata.dart';
 import '../providers/catalog_sources_provider.dart';
+import '../providers/dynamic_theme_provider.dart';
 import '../providers/multi_server_provider.dart';
 import '../providers/seerr_account_provider.dart';
 import '../services/catalog/catalog_library_matcher.dart';
@@ -1409,6 +1410,7 @@ class _CatalogItemDetailScreenState extends State<CatalogItemDetailScreen> {
         builder: (hostContext) => Focus(
           onKeyEvent: (_, event) => handleBackKeyNavigation(hostContext, event),
           child: Scaffold(
+            backgroundColor: DynamicThemeProvider.isEnabledOf(hostContext) ? Colors.transparent : null,
             body: Stack(
               children: [
                 SingleChildScrollView(

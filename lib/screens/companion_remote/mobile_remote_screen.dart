@@ -11,6 +11,7 @@ import '../../models/companion_remote/remote_session.dart';
 import '../../i18n/strings.g.dart';
 import '../../mixins/controller_disposer_mixin.dart';
 import '../../providers/companion_remote_provider.dart';
+import '../../providers/dynamic_theme_provider.dart';
 import '../../utils/platform_detector.dart';
 import '../../theme/mono_tokens.dart';
 import '../../utils/app_logger.dart';
@@ -42,6 +43,7 @@ class _MobileRemoteScreenState extends State<MobileRemoteScreen> {
       // Close an open sheet on system back instead of popping the screen.
       canPop: true,
       child: Scaffold(
+        backgroundColor: DynamicThemeProvider.isEnabledOf(context) ? Colors.transparent : null,
         appBar: AppBar(
           title: Text(t.companionRemote.title),
           actions: [

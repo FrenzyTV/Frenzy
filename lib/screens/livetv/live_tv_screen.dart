@@ -16,6 +16,7 @@ import '../../models/livetv_dvr.dart';
 import '../../models/livetv_program.dart';
 import '../../mixins/refreshable.dart';
 import '../../mixins/tab_navigation_mixin.dart';
+import '../../providers/dynamic_theme_provider.dart';
 import '../../providers/multi_server_provider.dart';
 import '../../services/settings_service.dart';
 import '../../widgets/settings_builder.dart';
@@ -782,6 +783,7 @@ class _LiveTvScreenState extends State<LiveTvScreen>
 
     final isRecordings = _currentTab == LiveTvTab.recordings;
     return Scaffold(
+      backgroundColor: DynamicThemeProvider.isEnabledOf(context) ? Colors.transparent : null,
       appBar: AppBar(
         title: useSideNav ? TabChipStrip(children: _buildTabChipItems()) : Text(t.liveTv.title),
         actions: DesktopAppBarHelper.buildAdjustedActions([

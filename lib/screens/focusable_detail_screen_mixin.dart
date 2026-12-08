@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../focus/focusable_action_bar.dart';
+import '../providers/dynamic_theme_provider.dart';
 import '../focus/input_mode_tracker.dart';
 import '../focus/key_event_utils.dart';
 import '../i18n/strings.g.dart';
@@ -120,7 +121,10 @@ mixin FocusableDetailScreenMixin<T extends StatefulWidget> on State<T>, GridFocu
             Navigator.pop(context);
           }
         },
-        child: Scaffold(body: body),
+        child: Scaffold(
+          backgroundColor: DynamicThemeProvider.isEnabledOf(context) ? Colors.transparent : null,
+          body: body,
+        ),
       ),
     );
   }

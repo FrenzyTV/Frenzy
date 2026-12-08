@@ -57,8 +57,8 @@ class PlaybackSettingsScreen extends StatelessWidget {
             (Platform.isMacOS && svc.read(SettingsService.matchRefreshRate)) ||
             (Platform.isAndroid &&
                 (svc.read(SettingsService.matchContentFrameRate) || svc.read(SettingsService.matchContentResolution)));
-        // Active on Android (ExoPlayer & mpv) and Apple TV; Profile 5 has no HDR10/HLG base layer so it stays DV.
-        final showDisableDolbyVision = Platform.isAndroid || PlatformDetector.isAppleTV();
+        // Active on Android (ExoPlayer & mpv), Apple TV, and Desktop (multi-version HDR10 selection); Profile 5 stays DV.
+        final showDisableDolbyVision = Platform.isAndroid || PlatformDetector.isAppleTV() || PlatformDetector.isDesktopOS();
         // With HDR prioritized over DV, hybrid P7/P8 streams strip DV to HDR10/HLG so P7 conversion choices are inactive.
         final showDvConversionMode = Platform.isAndroid && !svc.read(SettingsService.disableDolbyVision);
 

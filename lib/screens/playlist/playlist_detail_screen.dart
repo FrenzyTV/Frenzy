@@ -23,6 +23,7 @@ import 'package:provider/provider.dart';
 import 'playlist_item_card.dart';
 import '../../i18n/strings.g.dart';
 import '../../providers/download_provider.dart';
+import '../../providers/dynamic_theme_provider.dart';
 import '../../utils/platform_detector.dart';
 import '../../utils/download_utils.dart';
 import '../../utils/scroll_utils.dart';
@@ -784,7 +785,10 @@ class _PlaylistDetailScreenState extends BaseMediaListDetailScreen<PlaylistDetai
         controller: scrollController,
         // Horizontal-only SafeArea: rows clear a landscape notch or iPhone
         // Duo's portrait sensor column.
-        child: Scaffold(body: SafeArea(top: false, bottom: false, child: scrollView)),
+        child: Scaffold(
+          backgroundColor: DynamicThemeProvider.isEnabledOf(context) ? Colors.transparent : null,
+          body: SafeArea(top: false, bottom: false, child: scrollView),
+        ),
       ),
     );
   }

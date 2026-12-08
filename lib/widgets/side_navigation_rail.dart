@@ -9,6 +9,7 @@ import 'package:material_symbols_icons/symbols.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 
+import '../focus/cyberpunk_focus_halo.dart';
 import '../focus/dpad_navigator.dart';
 import '../focus/focus_halo.dart';
 import '../focus/focus_memory_tracker.dart';
@@ -390,7 +391,17 @@ class NavigationRailItem extends StatelessWidget {
                 alignment: .centerLeft,
                 constrainedAxis: Axis.vertical,
                 clipBehavior: Clip.hardEdge,
-                child: content,
+                child: Builder(
+                  builder: (hoverContext) => MouseRegion(
+                    onEnter: PlatformDetector.isDesktopOS()
+                        ? (_) => FocusHaloController.instance.setHovered(hoverContext, borderRadius: MonoTokens.radiusFull)
+                        : null,
+                    onExit: PlatformDetector.isDesktopOS()
+                        ? (_) => FocusHaloController.instance.clearHovered(hoverContext)
+                        : null,
+                    child: content,
+                  ),
+                ),
               ),
             ),
           ),

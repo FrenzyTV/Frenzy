@@ -13,6 +13,7 @@ import '../../widgets/dialog_action_button.dart';
 import '../../widgets/app_icon.dart';
 import '../../focus/key_event_utils.dart';
 import '../../navigation/page_refresh_shortcut.dart';
+import '../../providers/dynamic_theme_provider.dart';
 import '../../i18n/strings.g.dart';
 import '../../mixins/mounted_set_state_mixin.dart';
 import '../../utils/dialogs.dart';
@@ -455,6 +456,7 @@ class _LogsScreenState extends State<LogsScreen> with MountedSetStateMixin {
       child: PrimaryScrollController(
         controller: _scrollController,
         child: Scaffold(
+          backgroundColor: DynamicThemeProvider.isEnabledOf(context) ? Colors.transparent : null,
           body: Actions(
             actions: <Type, Action<Intent>>{
               ExtendSelectionByCharacterIntent: _CollapsingSelectionMoveAction<ExtendSelectionByCharacterIntent>(),

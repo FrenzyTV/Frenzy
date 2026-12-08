@@ -179,8 +179,8 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
                                 'assets/Gemini_Generated_Image_r9lo7xr9lo7xr9lo.jpeg',
                                 fit: BoxFit.cover,
                                 alignment: Alignment.centerRight,
-                                cacheWidth: lowEnd ? 720 : 960,
-                                filterQuality: FilterQuality.low,
+                                cacheWidth: lowEnd ? 720 : (PlatformDetector.isTV() ? 960 : 1920),
+                                filterQuality: PlatformDetector.isDesktopOS() ? FilterQuality.medium : FilterQuality.low,
                               ),
                             )
                           : const SizedBox.expand(),

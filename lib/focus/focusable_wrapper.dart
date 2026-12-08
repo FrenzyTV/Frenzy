@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter/rendering.dart';
 
 import '../widgets/clickable_cursor.dart';
+import '../utils/platform_detector.dart';
 import '../utils/text_input_diagnostics.dart';
 import 'cyberpunk_focus_halo.dart';
 import 'dpad_navigator.dart';
@@ -255,6 +256,7 @@ class _FocusableWrapperState extends State<FocusableWrapper> with SingleTickerPr
   final OwnedFocusNodeBinding _focusNodeBinding = OwnedFocusNodeBinding();
   FocusNode get _focusNode => _focusNodeBinding.node;
   bool _isFocused = false;
+  BuildContext? _hoveredContext;
 
   // Created lazily on first focus/keyboard-mode build: touch scrolling builds
   // hundreds of these wrappers and must not pay for a Ticker per card.
@@ -313,6 +315,10 @@ class _FocusableWrapperState extends State<FocusableWrapper> with SingleTickerPr
 
   @override
   void dispose() {
+    if (_hoveredContext != null) {
+      FocusHaloController.instance.clearHovered(_hoveredContext!);
+      _hoveredContext = null;
+    }
     _selectLongPress.dispose();
     _animationController?.dispose();
     _focusNodeBinding.dispose();
@@ -548,7 +554,27 @@ class _FocusableWrapperState extends State<FocusableWrapper> with SingleTickerPr
 
     Widget inner;
     if (!isKeyboardMode) {
-      inner = widget.child;
+      if (PlatformDetector.isDesktopOS()) {
+        inner = Builder(
+          builder: (hoverContext) => MouseRegion(
+            onEnter: (_) {
+              _hoveredContext = hoverContext;
+              FocusHaloController.instance.setHovered(
+                hoverContext,
+                borderRadius: widget.borderRadius,
+                rectBuilder: widget.haloRectBuilder,
+              );
+            },
+            onExit: (_) {
+              FocusHaloController.instance.clearHovered(hoverContext);
+              if (_hoveredContext == hoverContext) _hoveredContext = null;
+            },
+            child: widget.child,
+          ),
+        );
+      } else {
+        inner = widget.child;
+      }
     } else {
       final duration = FocusTheme.getAnimationDuration(context);
       final controller = _ensureAnimationController();

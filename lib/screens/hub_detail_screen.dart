@@ -9,6 +9,7 @@ import '../media/media_hub.dart';
 import '../media/media_item.dart';
 import '../media/media_server_client.dart';
 import '../media/media_sort.dart';
+import '../providers/dynamic_theme_provider.dart';
 import '../services/settings_service.dart';
 import '../widgets/settings_builder.dart';
 import '../widgets/system_bottom_inset.dart';
@@ -500,6 +501,7 @@ class _HubDetailScreenState extends State<HubDetailScreen>
         },
         child: Scaffold(
           key: _overlayChildKey,
+          backgroundColor: DynamicThemeProvider.isEnabledOf(context) ? Colors.transparent : null,
           // Horizontal-only SafeArea: the grid clears a landscape notch or
           // iPhone Duo's portrait sensor column.
           body: SafeArea(

@@ -9,7 +9,17 @@ import '../focus/input_mode_tracker.dart';
 import '../utils/platform_detector.dart';
 import 'clickable_cursor.dart';
 
-/// A ListTile that accepts a FocusNode for keyboard/controller navigation.
+Widget _wrapDesktopHover(BuildContext context, {required bool enabled, required Widget child}) {
+  if (!PlatformDetector.isDesktopOS() || !enabled) return child;
+  final scopedRadius = FocusHaloShapeScope.maybeOf(context);
+  return Builder(
+    builder: (hoverContext) => MouseRegion(
+      onEnter: (_) => FocusHaloController.instance.setHovered(hoverContext, borderRadius: scopedRadius?.topLeft.x ?? 10.0),
+      onExit: (_) => FocusHaloController.instance.clearHovered(hoverContext),
+      child: child,
+    ),
+  );
+}
 ///
 /// Uses Flutter's native ListTile focus support - no custom styling wrapper.
 /// The focusNode allows programmatic focus control (e.g., auto-focus first item).
@@ -134,32 +144,30 @@ class _FocusableListTileState extends State<FocusableListTile> with FocusableTil
 
   Widget _buildTile(bool automotive) {
     final scopedRadius = FocusHaloShapeScope.maybeOf(context);
-    final tile = MouseRegion(
-      cursor: widget.enabled && (widget.onTap != null || widget.onLongPress != null)
-          ? SystemMouseCursors.click
-          : MouseCursor.defer,
-      onEnter: PlatformDetector.isDesktopOS() && widget.enabled
-          ? (_) => FocusHaloController.instance.setHovered(context, borderRadius: scopedRadius?.topLeft.x ?? 10.0)
-          : null,
-      onExit: PlatformDetector.isDesktopOS() && widget.enabled
-          ? (_) => FocusHaloController.instance.clearHovered(context)
-          : null,
-      child: ListTile(
-        title: widget.title,
-        subtitle: widget.subtitle,
-        leading: widget.leading,
-        trailing: widget.trailing,
-        onTap: widget.onTap,
-        onLongPress: widget.onLongPress,
-        dense: automotive ? false : widget.dense,
-        enabled: widget.enabled,
-        selected: widget.selected,
-        contentPadding: widget.contentPadding,
-        visualDensity: automotive ? VisualDensity.standard : widget.visualDensity,
-        focusNode: effectiveFocusNode,
-        autofocus: widget.autofocus,
-        horizontalTitleGap: widget.horizontalTitleGap,
-        minLeadingWidth: widget.minLeadingWidth,
+    final tile = _wrapDesktopHover(
+      context,
+      enabled: widget.enabled,
+      child: MouseRegion(
+        cursor: widget.enabled && (widget.onTap != null || widget.onLongPress != null)
+            ? SystemMouseCursors.click
+            : MouseCursor.defer,
+        child: ListTile(
+          title: widget.title,
+          subtitle: widget.subtitle,
+          leading: widget.leading,
+          trailing: widget.trailing,
+          onTap: widget.onTap,
+          onLongPress: widget.onLongPress,
+          dense: automotive ? false : widget.dense,
+          enabled: widget.enabled,
+          selected: widget.selected,
+          contentPadding: widget.contentPadding,
+          visualDensity: automotive ? VisualDensity.standard : widget.visualDensity,
+          focusNode: effectiveFocusNode,
+          autofocus: widget.autofocus,
+          horizontalTitleGap: widget.horizontalTitleGap,
+          minLeadingWidth: widget.minLeadingWidth,
+        ),
       ),
     );
 
@@ -247,9 +255,12 @@ class _FocusableSwitchListTileState extends State<FocusableSwitchListTile>
   Widget build(BuildContext context) {
     final automotive = PlatformDetector.isAutomotive();
     final scopedRadius = FocusHaloShapeScope.maybeOf(context);
-    final tile = ClickableCursor(
+    final tile = _wrapDesktopHover(
+      context,
       enabled: widget.onChanged != null,
-      child: SwitchListTile(
+      child: ClickableCursor(
+        enabled: widget.onChanged != null,
+        child: SwitchListTile(
         title: widget.title,
         subtitle: widget.subtitle,
         secondary: widget.secondary,
@@ -262,6 +273,7 @@ class _FocusableSwitchListTileState extends State<FocusableSwitchListTile>
         autofocus: widget.autofocus,
         horizontalTitleGap: widget.horizontalTitleGap,
         minLeadingWidth: widget.minLeadingWidth,
+        ),
       ),
     );
     if (scopedRadius != null) return tile;
@@ -322,9 +334,12 @@ class _FocusableCheckboxListTileState extends State<FocusableCheckboxListTile>
   Widget build(BuildContext context) {
     final automotive = PlatformDetector.isAutomotive();
     final scopedRadius = FocusHaloShapeScope.maybeOf(context);
-    final tile = ClickableCursor(
+    final tile = _wrapDesktopHover(
+      context,
       enabled: widget.onChanged != null,
-      child: CheckboxListTile(
+      child: ClickableCursor(
+        enabled: widget.onChanged != null,
+        child: CheckboxListTile(
         title: widget.title,
         subtitle: widget.subtitle,
         secondary: widget.secondary,
@@ -337,6 +352,7 @@ class _FocusableCheckboxListTileState extends State<FocusableCheckboxListTile>
         focusNode: effectiveFocusNode,
         autofocus: widget.autofocus,
         controlAffinity: widget.controlAffinity,
+        ),
       ),
     );
     if (scopedRadius != null) return tile;

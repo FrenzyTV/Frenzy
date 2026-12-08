@@ -16,6 +16,7 @@ import '../media/search_hit.dart';
 import '../mixins/debounced_media_search.dart';
 import '../mixins/mounted_set_state_mixin.dart';
 import '../mixins/refreshable.dart';
+import '../providers/dynamic_theme_provider.dart';
 import '../providers/hidden_libraries_provider.dart';
 import '../providers/libraries_provider.dart';
 import '../providers/multi_server_provider.dart';
@@ -542,6 +543,7 @@ class _SearchScreenState extends State<SearchScreen>
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: DynamicThemeProvider.isEnabledOf(context) ? Colors.transparent : null,
       body: SafeArea(
         child: CustomScrollView(
           primary: false,

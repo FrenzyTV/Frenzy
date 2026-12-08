@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../providers/dynamic_theme_provider.dart';
 import 'focusable_filter_chip.dart';
 
 /// Height of an [OptionsChipsBar] (padding + chip + padding).
@@ -96,7 +97,9 @@ class OptionsChipsBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      color: Theme.of(context).scaffoldBackgroundColor,
+      color: DynamicThemeProvider.isEnabledOf(context)
+          ? Colors.transparent
+          : Theme.of(context).scaffoldBackgroundColor,
       padding: const EdgeInsets.symmetric(horizontal: 16),
       alignment: .centerLeft,
       child: Row(

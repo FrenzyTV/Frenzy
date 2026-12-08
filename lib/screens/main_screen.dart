@@ -2249,6 +2249,7 @@ class _MainScreenState extends State<MainScreen>
   /// iPhone Duo with the system vertical bar: the tabs live in the bar.
   Widget _buildVerticalBarShell(BuildContext context, VerticalBarEdge edge) {
     return Scaffold(
+      backgroundColor: DynamicThemeProvider.isEnabledOf(context) ? Colors.transparent : null,
       body: VerticalBarShell(
         edge: edge,
         railBuilder: (context, barWidth) => SettingValueBuilder<bool>(
@@ -2284,6 +2285,7 @@ class _MainScreenState extends State<MainScreen>
   /// the content must not indent for it a second time.
   Widget _buildLandscapeShell(BuildContext context) {
     return Scaffold(
+      backgroundColor: DynamicThemeProvider.isEnabledOf(context) ? Colors.transparent : null,
       body: Builder(
         builder: (context) {
           final isRtl = Directionality.of(context) == TextDirection.rtl;
@@ -2323,6 +2325,7 @@ class _MainScreenState extends State<MainScreen>
 
   Widget _buildPortraitShell(BuildContext context) {
     return Scaffold(
+      backgroundColor: DynamicThemeProvider.isEnabledOf(context) ? Colors.transparent : null,
       body: _buildTickerAwareStack(),
       bottomNavigationBar: Column(
         key: _navBarKey,

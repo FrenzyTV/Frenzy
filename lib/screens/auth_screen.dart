@@ -17,6 +17,7 @@ import '../services/plex_auth_service.dart';
 import '../services/settings_service.dart';
 import '../services/storage_service.dart';
 import '../providers/account_preferences_controller.dart';
+import '../providers/dynamic_theme_provider.dart';
 import '../i18n/strings.g.dart';
 import '../utils/app_logger.dart';
 import '../utils/dialogs.dart';
@@ -268,6 +269,7 @@ class _AuthScreenState extends State<AuthScreen> {
       canRequestFocus: false,
       onKeyEvent: (_, event) => handleBackKeyNavigation(context, event),
       child: Scaffold(
+        backgroundColor: DynamicThemeProvider.isEnabledOf(context) ? Colors.transparent : null,
         body: Center(
           child: Container(
             constraints: BoxConstraints(maxWidth: isDesktop ? 800 : 400),

@@ -179,9 +179,10 @@ class _ExpressiveButtonGroupState<T> extends State<ExpressiveButtonGroup<T>> {
         ? Row(mainAxisSize: MainAxisSize.min, children: [icon, const SizedBox(width: 8), label])
         : (label ?? icon);
 
+    final hovered = PlatformDetector.isDesktopOS() && _hoveredIndex == i;
     final radii = _radiiFor(i, selected, pressed, t);
     Widget child = FocusHalo(
-      isFocused: focused && enabled,
+      isFocused: (focused || hovered) && enabled,
       borderRadius: radii,
       child: AnimatedContainer(
         duration: duration,
