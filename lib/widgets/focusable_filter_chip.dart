@@ -87,6 +87,7 @@ class _FocusableFilterChipState extends State<FocusableFilterChip> with Focusabl
       onKeyEvent: _handleKeyEvent,
       onTap: widget.onPressed,
       semanticLabel: widget.label,
+      isFocused: showFocus,
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
       backgroundColor: backgroundColor,
       child: Row(

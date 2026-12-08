@@ -67,6 +67,7 @@ class SkipMarkerButton extends StatelessWidget {
       useBackgroundFocus: true,
       focusColor: FocusTheme.onMediaFocusFill,
       autoScroll: false,
+      descendantsAreFocusable: false,
       onKeyEvent: (node, event) {
         if (event is KeyDownEvent && event.logicalKey == LogicalKeyboardKey.arrowDown) {
           onFocusDown();
@@ -77,6 +78,7 @@ class SkipMarkerButton extends StatelessWidget {
       child: Material(
         color: Colors.transparent,
         child: InkWell(
+          canRequestFocus: false,
           onTap: _activate,
           borderRadius: BorderRadius.circular(tokens(context).radiusSm),
           child: Stack(

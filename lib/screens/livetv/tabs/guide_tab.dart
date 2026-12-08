@@ -10,6 +10,7 @@ import 'package:provider/provider.dart';
 
 import '../../../focus/dpad_navigator.dart';
 import '../../../focus/dpad_select_long_press_controller.dart';
+import '../../../focus/focus_halo.dart';
 import '../../../focus/focus_theme.dart';
 import '../../../focus/input_mode_tracker.dart';
 import '../../../focus/key_event_utils.dart';
@@ -1736,12 +1737,16 @@ class GuideTabState extends State<GuideTab>
           subtitleColor = tk.textMuted;
         }
         final radius = BorderRadius.circular(isFocused ? tk.radiusSm : tk.radiusXs);
+        final showHalo = isFocused && InputModeTracker.isKeyboardMode(context);
 
         return Padding(
           padding: EdgeInsets.only(right: tk.groupGap, bottom: tk.groupGap),
-          child: Material(
-            color: fillColor,
-            shape: RoundedRectangleBorder(borderRadius: radius),
+          child: FocusHalo(
+            isFocused: showHalo,
+            borderRadius: radius,
+            child: Material(
+              color: fillColor,
+              shape: RoundedRectangleBorder(borderRadius: radius),
             child: InkWell(
               borderRadius: radius,
               mouseCursor: SystemMouseCursors.click,
@@ -1798,6 +1803,7 @@ class GuideTabState extends State<GuideTab>
                 ),
               ),
             ),
+          ),
           ),
         );
       },
@@ -1937,9 +1943,12 @@ class _ChannelCellState extends State<_ChannelCell> {
           height: widget.rowHeight,
           child: Padding(
             padding: EdgeInsets.only(right: tk.groupGap, bottom: tk.groupGap),
-            child: Material(
-              color: widget.isFocused ? theme.colorScheme.primary : tk.surface,
-              shape: RoundedRectangleBorder(borderRadius: radius),
+            child: FocusHalo(
+              isFocused: widget.isFocused && InputModeTracker.isKeyboardMode(context),
+              borderRadius: radius,
+              child: Material(
+                color: widget.isFocused ? theme.colorScheme.primary : tk.surface,
+                shape: RoundedRectangleBorder(borderRadius: radius),
               child: InkWell(
                 borderRadius: radius,
                 canRequestFocus: false,
@@ -1986,6 +1995,7 @@ class _ChannelCellState extends State<_ChannelCell> {
               ),
             ),
           ),
+        ),
         ),
       ),
     );

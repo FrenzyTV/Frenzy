@@ -151,6 +151,7 @@ class _VolumeControlState extends State<VolumeControl> {
                     onKeyEvent: _handleKeyEvent,
                     onFocusChange: _handleFocusChange,
                     autoScroll: false,
+                    descendantsAreFocusable: false,
                     delegateFocusBorder: true,
                     focusScale: FocusTheme.playerControlFocusScale,
                     semanticLabel: _isAdjustMode ? t.videoControls.volumeSlider : muteLabel,

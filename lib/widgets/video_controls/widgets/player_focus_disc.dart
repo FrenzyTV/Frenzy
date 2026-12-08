@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../../focus/card_focus_scope.dart';
+import '../../../focus/focus_halo.dart';
 import '../../../focus/focus_theme.dart';
 
 /// Focus chrome for a round player control sitting on video.
@@ -48,8 +49,9 @@ class PlayerFocusDisc extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final showFocus = (CardFocusScope.maybeOf(context) ?? false) || isHovered;
-    return AnimatedContainer(
+    final cardFocused = CardFocusScope.maybeOf(context);
+    final showFocus = (cardFocused ?? false) || isHovered;
+    final disc = AnimatedContainer(
       duration: FocusTheme.getAnimationDuration(context),
       curve: Curves.easeOutCubic,
       decoration: BoxDecoration(
@@ -59,6 +61,12 @@ class PlayerFocusDisc extends StatelessWidget {
         boxShadow: showFocus ? const [playerFocusShadow] : const [],
       ),
       child: builder(context, showFocus ? Colors.black.withValues(alpha: iconColor.a) : iconColor),
+    );
+    if (cardFocused == null) return disc;
+    return FocusHalo(
+      isFocused: cardFocused,
+      borderRadius: borderRadius ?? const BorderRadius.all(Radius.circular(999)),
+      child: disc,
     );
   }
 }

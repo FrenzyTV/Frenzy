@@ -7,18 +7,19 @@ import 'package:flutter/scheduler.dart';
 import 'package:provider/provider.dart';
 
 import '../providers/dynamic_theme_provider.dart';
+import '../services/device_performance.dart';
 import '../theme/dynamic_theme_presets.dart';
+import '../utils/platform_detector.dart';
 
 /// Hosts the 2nd (Dynamic / Animated) theme engine around the app's UI.
 ///
-/// Optimized for low-RAM / low-CPU Android TV devices (e.g. Firestick 4K):
-/// - Builds [ThemeData] only when preset/colors/enabled changes (zero per-frame
+/// Optimized for low-RAM / low-GPU Android TV devices (e.g. Firestick 4K):
+/// - Builds & caches [ThemeData] only when preset/colors change (zero per-frame
 ///   widget-tree or [ThemeData] rebuilds).
-/// - Uses [ThemeHaloTokens.gradientColors] so focus rings animate smoothly.
-/// - For 420 Pepe Haze, renders the user's smoke-free 16:9 stoner Pepe artwork
-///   (`assets/Gemini_Generated_Image_r9lo7xr9lo7xr9lo.jpeg`, `cacheWidth: 960`)
-///   and overlays a GPU fragment shader (`shaders/smoke_420.frag`) that draws
-///   domain-warped FBM turbulent smoke rising continuously from the joint tip.
+/// - Keeps static backdrop artwork + atmospheric tint in its own cached
+///   [RepaintBoundary] so scrolling and D-pad focus stay snappy.
+/// - Confines 420 Pepe Haze's cached GPU fragment shader (`shaders/smoke_420.frag`)
+///   to a tight plume [RepaintBoundary] and throttles low-end / TV frames.
 class DynamicThemeShell extends StatefulWidget {
   const DynamicThemeShell({super.key, required this.child});
 
@@ -32,17 +33,26 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
   late final Ticker _ticker;
   final ValueNotifier<double> _elapsedSeconds = ValueNotifier<double>(0.0);
   ui.FragmentProgram? _smokeProgram;
+  ui.FragmentShader? _smokeShader;
   bool _loadingShader = false;
   double _speedMultiplier = 1.0;
+  int _minFrameIntervalUs = 16000;
   Duration _lastTick = Duration.zero;
 
   @override
   void initState() {
     super.initState();
     _ticker = createTicker((elapsed) {
-      final dt = _lastTick == Duration.zero ? 0.016 : (elapsed - _lastTick).inMicroseconds / 1e6;
+      if (_lastTick == Duration.zero) {
+        _lastTick = elapsed;
+        _elapsedSeconds.value += 0.016 * _speedMultiplier;
+        return;
+      }
+      final deltaUs = (elapsed - _lastTick).inMicroseconds;
+      if (deltaUs < _minFrameIntervalUs) return;
       _lastTick = elapsed;
-      _elapsedSeconds.value += dt.clamp(0.0, 0.05) * _speedMultiplier;
+      final dt = (deltaUs / 1e6).clamp(0.0, 0.12);
+      _elapsedSeconds.value += dt * _speedMultiplier;
     });
   }
 
@@ -50,6 +60,8 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
   void dispose() {
     _ticker.dispose();
     _elapsedSeconds.dispose();
+    _smokeShader?.dispose();
+    _smokeShader = null;
     super.dispose();
   }
 
@@ -65,6 +77,7 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
       if (!mounted) return;
       setState(() {
         _smokeProgram = program;
+        _smokeShader = program.fragmentShader();
       });
     } catch (_) {
       _loadingShader = false;
@@ -82,6 +95,19 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
       DynamicThemeSpeed.normal => 1.0,
       DynamicThemeSpeed.hyper => 1.85,
     };
+
+    // Throttle GPU background redraws so low-end Firestick/Android TV devices
+    // keep plenty of headroom for crisp D-pad navigation & smooth scrolling.
+    final lowEnd = DevicePerformance.isLowEndHardware || DevicePerformance.isReduced;
+    if (!dynamicTheme.activeSpec.isStoner420) {
+      _minFrameIntervalUs = lowEnd ? 66000 : 50000; // ~15-20fps for slow gradient drift
+    } else if (lowEnd) {
+      _minFrameIntervalUs = 50000; // 20fps on low-end / 32-bit Android sticks
+    } else if (PlatformDetector.isTV()) {
+      _minFrameIntervalUs = 33000; // 30fps on higher-tier TVs
+    } else {
+      _minFrameIntervalUs = 16000;
+    }
 
     if (shouldAnimate) {
       if (!_ticker.isActive) {
@@ -111,6 +137,7 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
 
     final activeTheme = dynamicTheme.themeAt(0.0);
     final colors = dynamicTheme.resolvedColors;
+    final lowEnd = DevicePerformance.isLowEndHardware || DevicePerformance.isReduced || PlatformDetector.isTV();
 
     return Theme(
       data: activeTheme,
@@ -124,47 +151,62 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
           return Stack(
             fit: StackFit.expand,
             children: [
-              // Render backdrop BEHIND the UI so settings menus, buttons, and text
-              // stay at 100% native brightness without any dimming overlay.
+              // Static backdrop lives in its own cached RepaintBoundary so animated
+              // smoke ticks never re-composite the background image or full screen.
               Positioned.fill(
                 child: IgnorePointer(
                   child: RepaintBoundary(
-                    child: ColoredBox(
-                      color: activeTheme.scaffoldBackgroundColor,
-                      child: Stack(
-                        fit: StackFit.expand,
-                        children: [
-                          if (spec.isStoner420)
-                            Opacity(
+                    child: DecoratedBox(
+                      decoration: BoxDecoration(
+                        color: activeTheme.scaffoldBackgroundColor,
+                        gradient: colors.length >= 3
+                            ? LinearGradient(
+                                begin: Alignment.topLeft,
+                                end: Alignment.bottomRight,
+                                colors: [
+                                  colors[0].withValues(alpha: spec.isStoner420 ? 0.065 : 0.10),
+                                  Colors.transparent,
+                                  colors[1].withValues(alpha: spec.isStoner420 ? 0.085 : 0.12),
+                                ],
+                                stops: const [0.0, 0.5, 1.0],
+                              )
+                            : null,
+                      ),
+                      child: spec.isStoner420
+                          ? Opacity(
                               opacity: 0.62,
                               child: Image.asset(
                                 'assets/Gemini_Generated_Image_r9lo7xr9lo7xr9lo.jpeg',
                                 fit: BoxFit.cover,
                                 alignment: Alignment.centerRight,
-                                cacheWidth: 960,
+                                cacheWidth: lowEnd ? 720 : 960,
                                 filterQuality: FilterQuality.low,
                               ),
-                            ),
-                          ValueListenableBuilder<double>(
-                            valueListenable: _elapsedSeconds,
-                            builder: (context, elapsed, _) {
-                              return CustomPaint(
-                                isComplex: spec.isStoner420,
-                                willChange: dynamicTheme.speed != DynamicThemeSpeed.off,
-                                painter: spec.isStoner420
-                                    ? _Pepe420ShaderSmokePainter(
-                                        elapsed: elapsed,
-                                        colors: colors,
-                                        smokeProgram: _smokeProgram,
-                                      )
-                                    : _AmbientTintPainter(elapsed: elapsed, colors: colors),
-                              );
-                            },
-                          ),
-                        ],
-                      ),
+                            )
+                          : const SizedBox.expand(),
                     ),
                   ),
+                ),
+              ),
+              // Dynamic shader layer (confined to the tight plume box for 420 Pepe Haze).
+              Positioned.fill(
+                child: IgnorePointer(
+                  child: spec.isStoner420
+                      ? _Pepe420SmokeLayer(
+                          elapsedSeconds: _elapsedSeconds,
+                          colors: colors,
+                          smokeShader: _smokeShader,
+                          animated: dynamicTheme.speed != DynamicThemeSpeed.off,
+                        )
+                      : RepaintBoundary(
+                          child: ValueListenableBuilder<double>(
+                            valueListenable: _elapsedSeconds,
+                            builder: (context, elapsed, _) => CustomPaint(
+                              willChange: dynamicTheme.speed != DynamicThemeSpeed.off,
+                              painter: _AmbientTintPainter(elapsed: elapsed, colors: colors),
+                            ),
+                          ),
+                        ),
                 ),
               ),
               child!,
@@ -197,7 +239,7 @@ class _AmbientTintPainter extends CustomPainter {
       ..shader = LinearGradient(
         begin: Alignment.topLeft,
         end: Alignment.bottomRight,
-        colors: [topColor.withValues(alpha: 0.16), Colors.transparent, bottomColor.withValues(alpha: 0.20)],
+        colors: [topColor.withValues(alpha: 0.14), Colors.transparent, bottomColor.withValues(alpha: 0.18)],
         stops: const [0.0, 0.50, 1.0],
       ).createShader(Offset.zero & size);
 
@@ -208,74 +250,113 @@ class _AmbientTintPainter extends CustomPainter {
   bool shouldRepaint(_AmbientTintPainter oldDelegate) => oldDelegate.elapsed != elapsed || oldDelegate.colors != colors;
 }
 
-/// Renders real-time GPU domain-warped FBM turbulent smoke rising from the
-/// joint tip in `assets/Gemini_Generated_Image_r9lo7xr9lo7xr9lo.jpeg`.
-class _Pepe420ShaderSmokePainter extends CustomPainter {
-  const _Pepe420ShaderSmokePainter({required this.elapsed, required this.colors, required this.smokeProgram});
+/// Hosts the 420 smoke shader inside a tight [RepaintBoundary] sized strictly
+/// to the plume above the joint tip (~15% of viewport pixels).
+class _Pepe420SmokeLayer extends StatelessWidget {
+  const _Pepe420SmokeLayer({
+    required this.elapsedSeconds,
+    required this.colors,
+    required this.smokeShader,
+    required this.animated,
+  });
 
-  final double elapsed;
+  final ValueNotifier<double> elapsedSeconds;
   final List<Color> colors;
-  final ui.FragmentProgram? smokeProgram;
+  final ui.FragmentShader? smokeShader;
+  final bool animated;
 
   // Normalized coordinates of the joint tip in 16:9 Gemini artwork.
   static const double _jointTipX = 0.558;
   static const double _jointTipY = 0.460;
 
   @override
+  Widget build(BuildContext context) {
+    final shader = smokeShader;
+    if (shader == null || colors.length < 3) return const SizedBox.shrink();
+
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final size = constraints.biggest;
+        if (size.isEmpty) return const SizedBox.shrink();
+
+        // Map 16:9 BoxFit.cover + Alignment.centerRight so smoke stays locked to the joint tip.
+        const imageAspect = 16.0 / 9.0;
+        final viewAspect = size.width / size.height;
+        final double drawnWidth;
+        final double drawnHeight;
+        if (viewAspect > imageAspect) {
+          drawnWidth = size.width;
+          drawnHeight = size.width / imageAspect;
+        } else {
+          drawnHeight = size.height;
+          drawnWidth = size.height * imageAspect;
+        }
+        final offsetX = size.width - drawnWidth;
+        final offsetY = (size.height - drawnHeight) * 0.5;
+
+        final tipX = offsetX + drawnWidth * _jointTipX;
+        final tipY = offsetY + drawnHeight * _jointTipY;
+
+        final plumeWidth = drawnWidth * 0.34;
+        final plumeHeight = (tipY + 8.0).clamp(140.0, size.height);
+        final left = (tipX - plumeWidth * 0.56).clamp(0.0, (size.width - plumeWidth).clamp(0.0, size.width));
+        final top = (tipY - plumeHeight).clamp(0.0, size.height);
+        final width = math.min(plumeWidth, size.width - left);
+        final height = (tipY + 8.0) - top;
+        if (width <= 0 || height <= 0) return const SizedBox.shrink();
+
+        final smokeRect = Rect.fromLTWH(left, top, width, height);
+
+        return RepaintBoundary(
+          child: ValueListenableBuilder<double>(
+            valueListenable: elapsedSeconds,
+            builder: (context, elapsed, _) => CustomPaint(
+              isComplex: true,
+              willChange: animated,
+              painter: _Pepe420PlumePainter(
+                smokeRect: smokeRect,
+                tipPos: Offset(tipX, tipY),
+                elapsed: elapsed,
+                colors: colors,
+                shader: shader,
+              ),
+            ),
+          ),
+        );
+      },
+    );
+  }
+}
+
+/// Paints real-time GPU domain-warped FBM turbulent smoke using a single reused
+/// [ui.FragmentShader] inside the tight plume bounds.
+class _Pepe420PlumePainter extends CustomPainter {
+  _Pepe420PlumePainter({
+    required this.smokeRect,
+    required this.tipPos,
+    required this.elapsed,
+    required this.colors,
+    required this.shader,
+  });
+
+  final Rect smokeRect;
+  final Offset tipPos;
+  final double elapsed;
+  final List<Color> colors;
+  final ui.FragmentShader shader;
+
+  final Paint _paint = Paint();
+
+  @override
   void paint(Canvas canvas, Size size) {
-    if (size.isEmpty || colors.length < 3) return;
+    if (size.isEmpty) return;
 
-    // 1. Subtle breathing kush-green & purple-haze atmospheric wash.
-    final washPaint = Paint()
-      ..shader = LinearGradient(
-        begin: Alignment.topLeft,
-        end: Alignment.bottomRight,
-        colors: [
-          colors[0].withValues(alpha: 0.055 + 0.025 * math.sin(elapsed * 0.5)),
-          Colors.transparent,
-          colors[1].withValues(alpha: 0.075 + 0.025 * math.cos(elapsed * 0.39)),
-        ],
-        stops: const [0.0, 0.5, 1.0],
-      ).createShader(Offset.zero & size);
-    canvas.drawRect(Offset.zero & size, washPaint);
-
-    final program = smokeProgram;
-    if (program == null) return;
-
-    // Map 16:9 BoxFit.cover + Alignment.centerRight so smoke stays locked to the joint tip.
-    const imageAspect = 16.0 / 9.0;
-    final viewAspect = size.width / size.height;
-    final double drawnWidth;
-    final double drawnHeight;
-    if (viewAspect > imageAspect) {
-      drawnWidth = size.width;
-      drawnHeight = size.width / imageAspect;
-    } else {
-      drawnHeight = size.height;
-      drawnWidth = size.height * imageAspect;
-    }
-    final offsetX = size.width - drawnWidth;
-    final offsetY = (size.height - drawnHeight) * 0.5;
-
-    final tipX = offsetX + drawnWidth * _jointTipX;
-    final tipY = offsetY + drawnHeight * _jointTipY;
-
-    // Confine shader execution to a generous plume region above the joint
-    // (full height to top edge, wide enough that curls never clip) while still
-    // skipping the left half of the screen for Firestick 4K GPU speed.
-    final plumeWidth = drawnWidth * 0.44;
-    final plumeHeight = (tipY + 8.0).clamp(160.0, size.height);
-    final left = (tipX - plumeWidth * 0.58).clamp(0.0, (size.width - plumeWidth).clamp(0.0, size.width));
-    final top = (tipY - plumeHeight).clamp(0.0, size.height);
-    final smokeRect = Rect.fromLTWH(left, top, math.min(plumeWidth, size.width - left), (tipY + 8.0) - top);
-
-    final shader = program.fragmentShader();
     shader.setFloat(0, smokeRect.left);
     shader.setFloat(1, smokeRect.top);
     shader.setFloat(2, smokeRect.width);
     shader.setFloat(3, smokeRect.height);
-    shader.setFloat(4, tipX);
-    shader.setFloat(5, tipY);
+    shader.setFloat(4, tipPos.dx);
+    shader.setFloat(5, tipPos.dy);
     shader.setFloat(6, elapsed);
     shader.setFloat(7, colors[0].r);
     shader.setFloat(8, colors[0].g);
@@ -284,10 +365,15 @@ class _Pepe420ShaderSmokePainter extends CustomPainter {
     shader.setFloat(11, colors[1].g);
     shader.setFloat(12, colors[1].b);
 
-    canvas.drawRect(smokeRect, Paint()..shader = shader);
+    _paint.shader = shader;
+    canvas.drawRect(smokeRect, _paint);
   }
 
   @override
-  bool shouldRepaint(_Pepe420ShaderSmokePainter oldDelegate) =>
-      oldDelegate.elapsed != elapsed || oldDelegate.colors != colors || oldDelegate.smokeProgram != smokeProgram;
+  bool shouldRepaint(_Pepe420PlumePainter oldDelegate) =>
+      oldDelegate.elapsed != elapsed ||
+      oldDelegate.smokeRect != smokeRect ||
+      oldDelegate.tipPos != tipPos ||
+      oldDelegate.colors != colors ||
+      oldDelegate.shader != shader;
 }

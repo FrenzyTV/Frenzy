@@ -4,6 +4,7 @@ import 'package:material_symbols_icons/symbols.dart';
 import 'package:provider/provider.dart';
 
 import '../../focus/cyberpunk_focus_halo.dart';
+import '../../focus/focusable_wrapper.dart';
 import '../../focus/input_mode_tracker.dart';
 import '../../i18n/strings.g.dart';
 import '../../providers/dynamic_theme_provider.dart';
@@ -151,11 +152,18 @@ class DynamicThemeSettingsScreen extends StatelessWidget {
                       runSpacing: 8,
                       children: [
                         for (final option in DynamicThemeSpeed.values)
-                          ChoiceChip(
-                            shape: const StadiumBorder(),
-                            label: Text(option.label),
-                            selected: speed == option,
-                            onSelected: (_) => _writePref(context, settings.SettingsService.dynamicThemeSpeed, option),
+                          FocusableWrapper(
+                            borderRadius: 100,
+                            disableScale: true,
+                            descendantsAreFocusable: false,
+                            onSelect: () => _writePref(context, settings.SettingsService.dynamicThemeSpeed, option),
+                            child: ChoiceChip(
+                              shape: const StadiumBorder(),
+                              label: Text(option.label),
+                              selected: speed == option,
+                              onSelected: (_) =>
+                                  _writePref(context, settings.SettingsService.dynamicThemeSpeed, option),
+                            ),
                           ),
                       ],
                     ),
@@ -607,18 +615,25 @@ class _CustomColorMixerGroup extends StatelessWidget {
                   runSpacing: 10,
                   children: [
                     for (final swatch in _customColorSwatches)
-                      InkWell(
-                        borderRadius: BorderRadius.circular(999),
-                        onTap: () => onColorChanged(slot, swatch),
-                        child: Container(
-                          width: 30,
-                          height: 30,
-                          decoration: BoxDecoration(
-                            color: swatch,
-                            shape: BoxShape.circle,
-                            border: Border.all(
-                              color: colors[slot] == swatch ? Colors.white : Colors.black38,
-                              width: colors[slot] == swatch ? 3 : 1,
+                      FocusableWrapper(
+                        borderRadius: 999,
+                        disableScale: true,
+                        descendantsAreFocusable: false,
+                        onSelect: () => onColorChanged(slot, swatch),
+                        child: InkWell(
+                          canRequestFocus: false,
+                          borderRadius: BorderRadius.circular(999),
+                          onTap: () => onColorChanged(slot, swatch),
+                          child: Container(
+                            width: 30,
+                            height: 30,
+                            decoration: BoxDecoration(
+                              color: swatch,
+                              shape: BoxShape.circle,
+                              border: Border.all(
+                                color: colors[slot] == swatch ? Colors.white : Colors.black38,
+                                width: colors[slot] == swatch ? 3 : 1,
+                              ),
                             ),
                           ),
                         ),

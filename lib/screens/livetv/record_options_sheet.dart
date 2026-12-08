@@ -401,6 +401,7 @@ class _EntryChooser extends StatelessWidget {
       children: [
         for (final entry in entries)
           FocusableButton(
+            borderRadius: 8,
             onPressed: () => onSelect(entry),
             child: ChoiceChip(
               label: Text(entry.title ?? ''),

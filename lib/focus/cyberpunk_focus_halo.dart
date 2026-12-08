@@ -8,6 +8,7 @@ import '../services/device_performance.dart';
 import '../services/settings_service.dart';
 import '../theme/theme_halo_tokens.dart';
 import '../utils/platform_detector.dart';
+import 'input_mode_tracker.dart';
 
 /// Color palettes and token metadata for [FocusHaloVariant].
 @immutable
@@ -204,9 +205,12 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
     );
 
     FocusManager.instance.addListener(_scheduleSync);
+    FocusManager.instance.addHighlightModeListener(_handleHighlightModeChange);
     FocusHaloController.instance.revision.addListener(_scheduleSync);
     _scheduleSync();
   }
+
+  void _handleHighlightModeChange(FocusHighlightMode _) => _scheduleSync();
 
   void _handleVisibilityStatus(AnimationStatus status) {
     if (status == AnimationStatus.dismissed && _targetRect == null && mounted) {
@@ -219,6 +223,7 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
   @override
   void dispose() {
     FocusManager.instance.removeListener(_scheduleSync);
+    FocusManager.instance.removeHighlightModeListener(_handleHighlightModeChange);
     FocusHaloController.instance.revision.removeListener(_scheduleSync);
     _visibilityController.removeStatusListener(_handleVisibilityStatus);
     _visibilityAnimation.dispose();
@@ -303,18 +308,24 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
     bool nextStrictLeafSize = false;
 
     // 1. Explicit pointer hover target (must be on the current route).
-    if (hoveredCtx != null && hoveredCtx.mounted && _isOnCurrentRoute(hoveredCtx)) {
-      final hoveredBuilder = FocusHaloController.instance._hoveredRectBuilder;
-      nextRect = _resolveTargetRect(hoveredCtx, screenSize, rectBuilder: hoveredBuilder);
-      if (nextRect != null) {
-        nextCtx = hoveredCtx;
-        nextRectBuilder = hoveredBuilder;
-        nextRadius = FocusHaloController.instance._hoveredRadius ?? _resolveTargetRadius(hoveredCtx, nextRect);
+    if (hoveredCtx != null) {
+      if (hoveredCtx.mounted && _isOnCurrentRoute(hoveredCtx)) {
+        final hoveredBuilder = FocusHaloController.instance._hoveredRectBuilder;
+        nextRect = _resolveTargetRect(hoveredCtx, screenSize, rectBuilder: hoveredBuilder);
+        if (nextRect != null) {
+          nextCtx = hoveredCtx;
+          nextRectBuilder = hoveredBuilder;
+          nextRadius = FocusHaloController.instance._hoveredRadius ?? _resolveTargetRadius(hoveredCtx, nextRect);
+        }
+      } else {
+        FocusHaloController.instance._hoveredContext = null;
+        FocusHaloController.instance._hoveredRadius = null;
+        FocusHaloController.instance._hoveredRectBuilder = null;
       }
     }
 
     // 2. Explicit focused leaf widget (used for custom rect builders like slider knobs).
-    if (nextRect == null) {
+    if (nextRect == null && InputModeTracker.currentMode == InputMode.keyboard) {
       final focusedCtx = FocusHaloController.instance._focusedContext;
       if (focusedCtx != null) {
         if (focusedCtx.mounted && _isOnCurrentRoute(focusedCtx) && _isRelatedToPrimaryFocus(focusedCtx, primary)) {
@@ -333,9 +344,10 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
       }
     }
 
-    // 3. Fallback to primaryFocus only for un-wrapped Material controls (ChoiceChip,
-    //    FilledButton, IconButton, TextField) on the current route.
-    if (nextRect == null) {
+    // 3. Fallback to primaryFocus only in keyboard/D-pad mode for un-wrapped
+    //    Material controls (ChoiceChip, FilledButton, IconButton, TextField)
+    //    on the current route.
+    if (nextRect == null && InputModeTracker.currentMode == InputMode.keyboard) {
       final focusCtx = primary?.context;
       if (primary != null &&
           primary is! FocusScopeNode &&

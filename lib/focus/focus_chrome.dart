@@ -35,7 +35,7 @@ Widget buildFocusChrome(
   required Widget child,
 }) {
   final haloVariant = SettingsService.instanceOrNull?.read(SettingsService.focusHaloVariant);
-  final haloEnabled = haloVariant != null && haloVariant != FocusHaloVariant.off && !useBackgroundFocus;
+  final haloEnabled = haloVariant != null && haloVariant != FocusHaloVariant.off;
 
   if (haloEnabled && haloRectBuilder != null) {
     WidgetsBinding.instance.addPostFrameCallback((_) {

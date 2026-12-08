@@ -206,7 +206,7 @@ class _SyncOffsetControlState extends State<SyncOffsetControl> {
   }) {
     return FocusableWrapper(
       onSelect: onTap,
-      borderRadius: 18,
+      borderRadius: 8,
       autoScroll: false,
       useBackgroundFocus: true,
       child: GestureDetector(

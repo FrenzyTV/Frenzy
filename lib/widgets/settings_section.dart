@@ -160,7 +160,14 @@ class _SettingsGroupCard extends StatefulWidget {
 }
 
 class _SettingsGroupCardState extends State<_SettingsGroupCard> {
+  final ValueNotifier<int> _activeChildHaloCount = ValueNotifier<int>(0);
   bool _hasFocus = false;
+
+  @override
+  void dispose() {
+    _activeChildHaloCount.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -177,9 +184,15 @@ class _SettingsGroupCardState extends State<_SettingsGroupCard> {
       },
       child: FocusHaloShapeScope(
         borderRadius: widget.radii,
-        child: FocusHalo(
-          isFocused: showHalo,
-          borderRadius: widget.radii,
+        activeChildHaloCount: _activeChildHaloCount,
+        child: ValueListenableBuilder<int>(
+          valueListenable: _activeChildHaloCount,
+          builder: (context, childHaloCount, child) => FocusHalo(
+            isFocused: showHalo && childHaloCount == 0,
+            borderRadius: widget.radii,
+            notifyAncestorScope: false,
+            child: child!,
+          ),
           child: Material(
             color: widget.cardColor,
             clipBehavior: Clip.antiAlias,

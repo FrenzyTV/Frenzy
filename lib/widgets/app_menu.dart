@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:material_symbols_icons/symbols.dart';
 
 import '../focus/dpad_navigator.dart';
+import '../focus/focus_halo.dart';
 import '../focus/focusable_tile_mixin.dart';
 import '../focus/input_mode_tracker.dart';
 import '../focus/key_event_utils.dart';
@@ -579,61 +580,65 @@ class _AppMenuItemTileState<T> extends State<AppMenuItemTile<T>> with FocusableT
               onTap: enabled ? widget.onPressed : null,
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
-                child: AnimatedContainer(
-                  duration: tokens(context).fast,
-                  decoration: BoxDecoration(
-                    color: background,
-                    borderRadius: BorderRadius.circular(tokens(context).radiusSm),
-                  ),
-                  constraints: BoxConstraints(minHeight: subtitle == null ? 40 : 52),
-                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
-                  child: Row(
-                    children: [
-                      if (leading != null) ...[
-                        SizedBox(
-                          width: 24,
-                          child: IconTheme.merge(
-                            data: IconThemeData(color: foreground),
-                            child: leading,
-                          ),
-                        ),
-                        const SizedBox(width: 12),
-                      ],
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          mainAxisAlignment: MainAxisAlignment.center,
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            DefaultTextStyle.merge(
-                              style: textTheme.bodyMedium?.copyWith(
-                                color: enabled ? foreground : colorScheme.onSurface.withValues(alpha: 0.38),
-                                fontWeight: item.selected ? FontWeight.w600 : null,
-                              ),
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                              child: item.child ?? Text(item.label!),
+                child: FocusHalo(
+                  isFocused: enabled && _isFocused && InputModeTracker.isKeyboardMode(context),
+                  borderRadius: BorderRadius.circular(tokens(context).radiusSm),
+                  child: AnimatedContainer(
+                    duration: tokens(context).fast,
+                    decoration: BoxDecoration(
+                      color: background,
+                      borderRadius: BorderRadius.circular(tokens(context).radiusSm),
+                    ),
+                    constraints: BoxConstraints(minHeight: subtitle == null ? 40 : 52),
+                    padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
+                    child: Row(
+                      children: [
+                        if (leading != null) ...[
+                          SizedBox(
+                            width: 24,
+                            child: IconTheme.merge(
+                              data: IconThemeData(color: foreground),
+                              child: leading,
                             ),
-                            if (subtitle != null)
+                          ),
+                          const SizedBox(width: 12),
+                        ],
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
                               DefaultTextStyle.merge(
-                                style: textTheme.labelSmall?.copyWith(
-                                  color: enabled ? subtitleColor : colorScheme.onSurface.withValues(alpha: 0.38),
+                                style: textTheme.bodyMedium?.copyWith(
+                                  color: enabled ? foreground : colorScheme.onSurface.withValues(alpha: 0.38),
+                                  fontWeight: item.selected ? FontWeight.w600 : null,
                                 ),
                                 maxLines: 1,
                                 overflow: TextOverflow.ellipsis,
-                                child: subtitle,
+                                child: item.child ?? Text(item.label!),
                               ),
-                          ],
+                              if (subtitle != null)
+                                DefaultTextStyle.merge(
+                                  style: textTheme.labelSmall?.copyWith(
+                                    color: enabled ? subtitleColor : colorScheme.onSurface.withValues(alpha: 0.38),
+                                  ),
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  child: subtitle,
+                                ),
+                            ],
+                          ),
                         ),
-                      ),
-                      if (trailing != null) ...[
-                        const SizedBox(width: 12),
-                        IconTheme.merge(
-                          data: IconThemeData(color: foreground),
-                          child: trailing,
-                        ),
+                        if (trailing != null) ...[
+                          const SizedBox(width: 12),
+                          IconTheme.merge(
+                            data: IconThemeData(color: foreground),
+                            child: trailing,
+                          ),
+                        ],
                       ],
-                    ],
+                    ),
                   ),
                 ),
               ),

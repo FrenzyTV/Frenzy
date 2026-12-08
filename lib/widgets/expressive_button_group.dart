@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../focus/focus_halo.dart';
 import '../focus/input_mode_tracker.dart';
 import '../focus/key_event_utils.dart';
 import '../theme/mono_motion.dart';
@@ -178,20 +179,25 @@ class _ExpressiveButtonGroupState<T> extends State<ExpressiveButtonGroup<T>> {
         ? Row(mainAxisSize: MainAxisSize.min, children: [icon, const SizedBox(width: 8), label])
         : (label ?? icon);
 
-    Widget child = AnimatedContainer(
-      duration: duration,
-      curve: MonoMotion.emphasized,
-      constraints: BoxConstraints(minHeight: widget.minHeight),
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-      alignment: Alignment.center,
-      decoration: BoxDecoration(
-        color: _fillFor(selected, focused, _hoveredIndex == i, theme.colorScheme, t),
-        borderRadius: _radiiFor(i, selected, pressed, t),
+    final radii = _radiiFor(i, selected, pressed, t);
+    Widget child = FocusHalo(
+      isFocused: focused && enabled,
+      borderRadius: radii,
+      child: AnimatedContainer(
+        duration: duration,
+        curve: MonoMotion.emphasized,
+        constraints: BoxConstraints(minHeight: widget.minHeight),
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+        alignment: Alignment.center,
+        decoration: BoxDecoration(
+          color: _fillFor(selected, focused, _hoveredIndex == i, theme.colorScheme, t),
+          borderRadius: radii,
+        ),
+        // Labels never wrap: a group where one segment breaks onto two lines
+        // while its neighbors stay on one reads broken. Overlong labels scale
+        // down to fit instead.
+        child: content == null ? null : FittedBox(fit: BoxFit.scaleDown, child: content),
       ),
-      // Labels never wrap: a group where one segment breaks onto two lines
-      // while its neighbors stay on one reads broken. Overlong labels scale
-      // down to fit instead.
-      child: content == null ? null : FittedBox(fit: BoxFit.scaleDown, child: content),
     );
 
     if (!enabled) {

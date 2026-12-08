@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../focus/focus_chrome.dart';
+import '../focus/focus_halo.dart';
 import '../focus/focus_theme.dart';
 import '../focus/input_mode_tracker.dart';
 import 'clickable_cursor.dart';
@@ -30,6 +31,7 @@ class FocusBuilders {
     required VoidCallback onTap,
     required String semanticLabel,
     bool? selected,
+    bool isFocused = false,
     required EdgeInsetsGeometry padding,
     required Color backgroundColor,
     double borderRadius = 20,
@@ -49,12 +51,16 @@ class FocusBuilders {
         child: ClickableCursor(
           child: GestureDetector(
             onTap: onTap,
-            child: AnimatedContainer(
-              duration: duration,
-              curve: Curves.easeOutCubic,
-              padding: padding,
-              decoration: BoxDecoration(color: backgroundColor, borderRadius: BorderRadius.circular(borderRadius)),
-              child: child,
+            child: FocusHalo(
+              isFocused: isFocused,
+              borderRadius: BorderRadius.circular(borderRadius),
+              child: AnimatedContainer(
+                duration: duration,
+                curve: Curves.easeOutCubic,
+                padding: padding,
+                decoration: BoxDecoration(color: backgroundColor, borderRadius: BorderRadius.circular(borderRadius)),
+                child: child,
+              ),
             ),
           ),
         ),

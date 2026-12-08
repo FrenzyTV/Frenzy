@@ -170,7 +170,7 @@ class _FocusableListTileState extends State<FocusableListTile> with FocusableTil
       listenable: effectiveFocusNode,
       builder: (context, child) {
         final focused = effectiveFocusNode.hasFocus && InputModeTracker.isKeyboardMode(context);
-        return FocusHalo(isFocused: focused, borderRadius: BorderRadius.circular(12), child: child!);
+        return FocusHalo(isFocused: focused, borderRadius: BorderRadius.circular(12), inset: 2.5, child: child!);
       },
       child: tile,
     );
@@ -269,7 +269,7 @@ class _FocusableSwitchListTileState extends State<FocusableSwitchListTile>
       listenable: effectiveFocusNode,
       builder: (context, child) {
         final focused = effectiveFocusNode.hasFocus && InputModeTracker.isKeyboardMode(context);
-        return FocusHalo(isFocused: focused, borderRadius: BorderRadius.circular(12), child: child!);
+        return FocusHalo(isFocused: focused, borderRadius: BorderRadius.circular(12), inset: 2.5, child: child!);
       },
       child: tile,
     );
@@ -321,7 +321,8 @@ class _FocusableCheckboxListTileState extends State<FocusableCheckboxListTile>
   @override
   Widget build(BuildContext context) {
     final automotive = PlatformDetector.isAutomotive();
-    return ClickableCursor(
+    final scopedRadius = FocusHaloShapeScope.maybeOf(context);
+    final tile = ClickableCursor(
       enabled: widget.onChanged != null,
       child: CheckboxListTile(
         title: widget.title,
@@ -337,6 +338,15 @@ class _FocusableCheckboxListTileState extends State<FocusableCheckboxListTile>
         autofocus: widget.autofocus,
         controlAffinity: widget.controlAffinity,
       ),
+    );
+    if (scopedRadius != null) return tile;
+    return ListenableBuilder(
+      listenable: effectiveFocusNode,
+      builder: (context, child) {
+        final focused = effectiveFocusNode.hasFocus && InputModeTracker.isKeyboardMode(context);
+        return FocusHalo(isFocused: focused, borderRadius: BorderRadius.circular(12), inset: 2.5, child: child!);
+      },
+      child: tile,
     );
   }
 }

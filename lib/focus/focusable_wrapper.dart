@@ -272,6 +272,7 @@ class _FocusableWrapperState extends State<FocusableWrapper> with SingleTickerPr
   void _bindFocusNode() {
     _focusNodeBinding.bind(externalNode: widget.focusNode, debugLabel: widget.semanticLabel ?? 'FocusableWrapper');
     _focusNode.canRequestFocus = widget.canRequestFocus;
+    _isFocused = _focusNode.hasFocus;
   }
 
   AnimationController _ensureAnimationController() {

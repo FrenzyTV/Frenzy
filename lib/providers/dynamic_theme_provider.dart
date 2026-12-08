@@ -21,6 +21,8 @@ class DynamicThemeProvider extends ChangeNotifier with DisposableChangeNotifierM
   DynamicThemePreset _preset = DynamicThemePreset.aurora;
   DynamicThemeSpeed _speed = DynamicThemeSpeed.normal;
   List<Color>? _customColors;
+  (DynamicThemePreset, int, int, int)? _cachedThemeKey;
+  ThemeData? _cachedThemeData;
 
   DynamicThemeProvider() {
     final loaded = settings.SettingsService.instanceOrNull;
@@ -91,6 +93,26 @@ class DynamicThemeProvider extends ChangeNotifier with DisposableChangeNotifierM
   ThemeHaloTokens haloTokensAt(double t) => activeSpec.haloTokensAt(t, customColors: _customColors);
 
   ThemeData themeAt(double t) {
+    if (t == 0.0) {
+      final colors = resolvedColors;
+      final key = (
+        _preset,
+        colors.isNotEmpty ? colors[0].toARGB32() : 0,
+        colors.length > 1 ? colors[1].toARGB32() : 0,
+        colors.length > 2 ? colors[2].toARGB32() : 0,
+      );
+      if (_cachedThemeKey == key && _cachedThemeData != null) {
+        return _cachedThemeData!;
+      }
+      final built = _buildThemeAt(0.0);
+      _cachedThemeKey = key;
+      _cachedThemeData = built;
+      return built;
+    }
+    return _buildThemeAt(t);
+  }
+
+  ThemeData _buildThemeAt(double t) {
     final palette = paletteAt(t);
     final base = monoThemeUncached(palette, haloTokens: haloTokensAt(t));
     final accent = palette.accent;

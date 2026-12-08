@@ -102,32 +102,34 @@ class _AppBarBackButtonState extends State<AppBarBackButton> {
     };
 
     final semanticLabel = widget.semanticLabel ?? t.common.back;
-    final button = FocusableWrapper(
-      focusNode: widget.focusNode,
-      semanticLabel: semanticLabel,
-      onSelect: _handlePressed,
-      onKeyEvent: _handleKeyEvent,
-      autoScroll: false,
-      disableScale: true,
-      descendantsAreFocusable: false,
-      borderRadius: 20,
-      child: Tooltip(
-        message: semanticLabel,
-        excludeFromSemantics: true,
-        child: MouseRegion(
-          onEnter: (_) => setState(() => _hovered = true),
-          onExit: (_) => setState(() => _hovered = false),
-          child: GestureDetector(
-            excludeFromSemantics: true,
-            onTap: _handlePressed,
-            child: AnimatedContainer(
-              duration: const Duration(milliseconds: 150),
-              curve: Curves.easeInOut,
-              margin: const EdgeInsets.all(8),
-              width: 40,
-              height: 40,
-              decoration: BoxDecoration(color: _hovered ? hover : base, shape: BoxShape.circle),
-              child: AppIcon(Symbols.arrow_back_rounded, fill: 1, color: icon, size: 20),
+    final button = Padding(
+      padding: const EdgeInsets.all(8),
+      child: FocusableWrapper(
+        focusNode: widget.focusNode,
+        semanticLabel: semanticLabel,
+        onSelect: _handlePressed,
+        onKeyEvent: _handleKeyEvent,
+        autoScroll: false,
+        disableScale: true,
+        descendantsAreFocusable: false,
+        borderRadius: 20,
+        child: Tooltip(
+          message: semanticLabel,
+          excludeFromSemantics: true,
+          child: MouseRegion(
+            onEnter: (_) => setState(() => _hovered = true),
+            onExit: (_) => setState(() => _hovered = false),
+            child: GestureDetector(
+              excludeFromSemantics: true,
+              onTap: _handlePressed,
+              child: AnimatedContainer(
+                duration: const Duration(milliseconds: 150),
+                curve: Curves.easeInOut,
+                width: 40,
+                height: 40,
+                decoration: BoxDecoration(color: _hovered ? hover : base, shape: BoxShape.circle),
+                child: AppIcon(Symbols.arrow_back_rounded, fill: 1, color: icon, size: 20),
+              ),
             ),
           ),
         ),

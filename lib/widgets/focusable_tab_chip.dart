@@ -158,6 +158,7 @@ class _FocusableTabChipState extends State<FocusableTabChip> with FocusableChipS
       onTap: widget.onSelect,
       semanticLabel: widget.label,
       selected: widget.isSelected,
+      isFocused: showFocus,
       padding: hasImage ? const EdgeInsets.all(8) : const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
       backgroundColor: backgroundColor,
       borderRadius: hasImage ? 12 : 20,
