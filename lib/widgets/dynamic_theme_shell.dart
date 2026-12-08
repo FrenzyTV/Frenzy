@@ -178,17 +178,28 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
                                   )
                                 : null,
                           ),
-                          child: spec.isStoner420
+                          child: spec.backgroundAsset != null
                               ? Opacity(
-                                  opacity: 0.62,
-                                  child: Image.asset(
-                                    'assets/Gemini_Generated_Image_r9lo7xr9lo7xr9lo.jpeg',
-                                    fit: BoxFit.cover,
-                                    alignment: Alignment.centerRight,
-                                    cacheWidth: lowEnd ? 720 : (PlatformDetector.isTV() ? 960 : 1920),
-                                    filterQuality: PlatformDetector.isDesktopOS()
-                                        ? FilterQuality.medium
-                                        : FilterQuality.low,
+                                  opacity: spec.isStoner420 ? 0.62 : 0.56,
+                                  child: Builder(
+                                    builder: (context) {
+                                      final isAnimated = dynamicTheme.speed != DynamicThemeSpeed.off;
+                                      final asset = (!isAnimated && spec.staticBackgroundAsset != null)
+                                          ? spec.staticBackgroundAsset!
+                                          : spec.backgroundAsset!;
+                                      final isAnimatedWebp = asset.endsWith('.webp');
+                                      return Image.asset(
+                                        asset,
+                                        fit: BoxFit.cover,
+                                        alignment: spec.isStoner420 ? Alignment.centerRight : Alignment.center,
+                                        cacheWidth: isAnimatedWebp
+                                            ? null
+                                            : (lowEnd ? 720 : (PlatformDetector.isTV() ? 960 : 1920)),
+                                        filterQuality: PlatformDetector.isDesktopOS()
+                                            ? FilterQuality.medium
+                                            : FilterQuality.low,
+                                      );
+                                    },
                                   ),
                                 )
                               : const SizedBox.expand(),

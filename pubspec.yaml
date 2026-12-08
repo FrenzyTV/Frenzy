@@ -166,6 +166,9 @@ flutter:
     - assets/plezy.png
     - assets/pepe_420.png
     - assets/Gemini_Generated_Image_r9lo7xr9lo7xr9lo.jpeg
+    - assets/frenzy_neon_bg.webp
+    - assets/frenzy_neon_static.jpg
+    - assets/frenzy_neon_icon.png
     - assets/plezy_adaptive_foreground.svg
     - assets/plex_chevron.svg
     - assets/jellyfin_icon.svg

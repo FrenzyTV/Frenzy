@@ -354,11 +354,11 @@ class _ActiveThemeBanner extends StatelessWidget {
         padding: const EdgeInsets.all(16),
         child: Row(
           children: [
-            if (dynamicEnabled && dynamicSpec.isStoner420)
+            if (dynamicEnabled && dynamicSpec.iconAsset != null)
               ClipRRect(
                 borderRadius: BorderRadius.circular(14),
                 child: Image.asset(
-                  'assets/pepe_420.png',
+                  dynamicSpec.iconAsset!,
                   width: 64,
                   height: 64,
                   cacheWidth: 160,
@@ -436,11 +436,11 @@ class _DynamicPresetTile extends StatelessWidget {
     return FocusableListTile(
       key: ValueKey(spec.preset),
       autofocus: autofocus,
-      leading: spec.isStoner420
+      leading: spec.iconAsset != null
           ? ClipRRect(
               borderRadius: BorderRadius.circular(8),
               child: Image.asset(
-                'assets/pepe_420.png',
+                spec.iconAsset!,
                 width: 36,
                 height: 36,
                 cacheWidth: 96,

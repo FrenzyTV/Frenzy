@@ -24,6 +24,7 @@ enum DynamicThemeSpeed {
 /// theme system remains untouched.
 enum DynamicThemePreset {
   pepe420,
+  frenzyNeon,
   aurora,
   synthwave,
   cyberPulse,
@@ -44,6 +45,7 @@ enum DynamicThemePreset {
 
   DynamicThemeSpec get spec => switch (this) {
     pepe420 => _pepe420Spec,
+    frenzyNeon => _frenzyNeonSpec,
     aurora => _auroraSpec,
     synthwave => _synthwaveSpec,
     cyberPulse => _cyberPulseSpec,
@@ -80,6 +82,9 @@ class DynamicThemeSpec {
     required this.textMuted,
     required this.colors,
     this.isStoner420 = false,
+    this.iconAsset,
+    this.backgroundAsset,
+    this.staticBackgroundAsset,
     this.surfaceTintStrength = 0.08,
     this.bgTintStrength = 0.04,
   });
@@ -95,6 +100,9 @@ class DynamicThemeSpec {
   final Color textMuted;
   final List<Color> colors;
   final bool isStoner420;
+  final String? iconAsset;
+  final String? backgroundAsset;
+  final String? staticBackgroundAsset;
   final double surfaceTintStrength;
   final double bgTintStrength;
 
@@ -164,7 +172,31 @@ const _pepe420Spec = DynamicThemeSpec(
     Color(0xFFFACC15), // Gold ember
   ],
   isStoner420: true,
+  iconAsset: 'assets/pepe_420.png',
+  backgroundAsset: 'assets/Gemini_Generated_Image_r9lo7xr9lo7xr9lo.jpeg',
   surfaceTintStrength: 0.04,
+  bgTintStrength: 0.03,
+);
+
+const _frenzyNeonSpec = DynamicThemeSpec(
+  preset: DynamicThemePreset.frenzyNeon,
+  name: 'Frenzy Neon 24/7',
+  subtitle: 'Alleyway sign • animated neon Frenzy, green smoke & 24/7 glow',
+  badge: '24/7',
+  bg: Color(0xFF06040C),
+  surface: Color(0xFF120C1F),
+  outline: Color(0x4DE879F9),
+  text: Color(0xFFFFFFFF),
+  textMuted: Color(0xD4F5D0FE),
+  colors: [
+    Color(0xFFE879F9), // Neon magenta
+    Color(0xFF38BDF8), // Electric cyan
+    Color(0xFF4ADE80), // Toxic neon green
+  ],
+  iconAsset: 'assets/frenzy_neon_icon.png',
+  backgroundAsset: 'assets/frenzy_neon_bg.webp',
+  staticBackgroundAsset: 'assets/frenzy_neon_static.jpg',
+  surfaceTintStrength: 0.06,
   bgTintStrength: 0.03,
 );
 
