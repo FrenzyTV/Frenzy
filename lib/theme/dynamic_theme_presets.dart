@@ -82,9 +82,9 @@ class DynamicThemeSpec {
     required this.textMuted,
     required this.colors,
     this.isStoner420 = false,
+    this.hasNeonRainShader = false,
     this.iconAsset,
     this.backgroundAsset,
-    this.staticBackgroundAsset,
     this.surfaceTintStrength = 0.08,
     this.bgTintStrength = 0.04,
   });
@@ -100,9 +100,9 @@ class DynamicThemeSpec {
   final Color textMuted;
   final List<Color> colors;
   final bool isStoner420;
+  final bool hasNeonRainShader;
   final String? iconAsset;
   final String? backgroundAsset;
-  final String? staticBackgroundAsset;
   final double surfaceTintStrength;
   final double bgTintStrength;
 
@@ -181,7 +181,7 @@ const _pepe420Spec = DynamicThemeSpec(
 const _frenzyNeonSpec = DynamicThemeSpec(
   preset: DynamicThemePreset.frenzyNeon,
   name: 'Frenzy Neon 24/7',
-  subtitle: 'Alleyway sign • animated neon Frenzy, green smoke & 24/7 glow',
+  subtitle: 'Rainy night alley • live neon glow, flicker & falling rain',
   badge: '24/7',
   bg: Color(0xFF06040C),
   surface: Color(0xFF120C1F),
@@ -193,9 +193,9 @@ const _frenzyNeonSpec = DynamicThemeSpec(
     Color(0xFF38BDF8), // Electric cyan
     Color(0xFF4ADE80), // Toxic neon green
   ],
+  hasNeonRainShader: true,
   iconAsset: 'assets/frenzy_neon_icon.png',
-  backgroundAsset: 'assets/frenzy_neon_bg.webp',
-  staticBackgroundAsset: 'assets/frenzy_neon_static.jpg',
+  backgroundAsset: 'assets/frenzy_neon_bg.jpg',
   surfaceTintStrength: 0.06,
   bgTintStrength: 0.03,
 );

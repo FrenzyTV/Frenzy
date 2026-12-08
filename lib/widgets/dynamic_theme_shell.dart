@@ -35,6 +35,9 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
   ui.FragmentProgram? _smokeProgram;
   ui.FragmentShader? _smokeShader;
   bool _loadingShader = false;
+  ui.FragmentProgram? _neonRainProgram;
+  ui.FragmentShader? _neonRainShader;
+  bool _loadingNeonRainShader = false;
   double _speedMultiplier = 1.0;
   int _minFrameIntervalUs = 16000;
   Duration _lastTick = Duration.zero;
@@ -62,6 +65,8 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
     _elapsedSeconds.dispose();
     _smokeShader?.dispose();
     _smokeShader = null;
+    _neonRainShader?.dispose();
+    _neonRainShader = null;
     super.dispose();
   }
 
@@ -81,6 +86,25 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
       });
     } catch (_) {
       _loadingShader = false;
+    }
+  }
+
+  void _ensureNeonRainShaderLoaded() {
+    if (_loadingNeonRainShader || _neonRainProgram != null) return;
+    _loadingNeonRainShader = true;
+    unawaited(_loadNeonRainShader());
+  }
+
+  Future<void> _loadNeonRainShader() async {
+    try {
+      final program = await ui.FragmentProgram.fromAsset('shaders/neon_rain.frag');
+      if (!mounted) return;
+      setState(() {
+        _neonRainProgram = program;
+        _neonRainShader = program.fragmentShader();
+      });
+    } catch (_) {
+      _loadingNeonRainShader = false;
     }
   }
 
@@ -133,6 +157,8 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
     final spec = dynamicTheme.activeSpec;
     if (spec.isStoner420) {
       _ensureShaderLoaded();
+    } else if (spec.hasNeonRainShader) {
+      _ensureNeonRainShaderLoaded();
     }
 
     final activeTheme = dynamicTheme.themeAt(0.0);
@@ -180,26 +206,15 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
                           ),
                           child: spec.backgroundAsset != null
                               ? Opacity(
-                                  opacity: spec.isStoner420 ? 0.62 : 0.56,
-                                  child: Builder(
-                                    builder: (context) {
-                                      final isAnimated = dynamicTheme.speed != DynamicThemeSpeed.off;
-                                      final asset = (!isAnimated && spec.staticBackgroundAsset != null)
-                                          ? spec.staticBackgroundAsset!
-                                          : spec.backgroundAsset!;
-                                      final isAnimatedWebp = asset.endsWith('.webp');
-                                      return Image.asset(
-                                        asset,
-                                        fit: BoxFit.cover,
-                                        alignment: spec.isStoner420 ? Alignment.centerRight : Alignment.center,
-                                        cacheWidth: isAnimatedWebp
-                                            ? null
-                                            : (lowEnd ? 720 : (PlatformDetector.isTV() ? 960 : 1920)),
-                                        filterQuality: PlatformDetector.isDesktopOS()
-                                            ? FilterQuality.medium
-                                            : FilterQuality.low,
-                                      );
-                                    },
+                                  opacity: spec.isStoner420 ? 0.62 : 0.68,
+                                  child: Image.asset(
+                                    spec.backgroundAsset!,
+                                    fit: BoxFit.cover,
+                                    alignment: Alignment.centerRight,
+                                    cacheWidth: lowEnd ? 720 : (PlatformDetector.isTV() ? 960 : 1920),
+                                    filterQuality: PlatformDetector.isDesktopOS()
+                                        ? FilterQuality.medium
+                                        : FilterQuality.low,
                                   ),
                                 )
                               : const SizedBox.expand(),
@@ -209,7 +224,7 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
                   ),
                 ),
               ),
-              // Dynamic shader layer (confined to the tight plume box for 420 Pepe Haze).
+              // Dynamic shader layer (smoke for 420 Pepe Haze, rain+neon radiation for Frenzy Neon 24/7).
               Positioned.fill(
                 child: IgnorePointer(
                   child: spec.isStoner420
@@ -217,6 +232,13 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
                           elapsedSeconds: _elapsedSeconds,
                           colors: colors,
                           smokeShader: _smokeShader,
+                          animated: dynamicTheme.speed != DynamicThemeSpeed.off,
+                        )
+                      : spec.hasNeonRainShader
+                      ? _NeonRainLayer(
+                          elapsedSeconds: _elapsedSeconds,
+                          colors: colors,
+                          neonRainShader: _neonRainShader,
                           animated: dynamicTheme.speed != DynamicThemeSpeed.off,
                         )
                       : RepaintBoundary(
@@ -395,6 +417,114 @@ class _Pepe420PlumePainter extends CustomPainter {
       oldDelegate.elapsed != elapsed ||
       oldDelegate.smokeRect != smokeRect ||
       oldDelegate.tipPos != tipPos ||
+      oldDelegate.colors != colors ||
+      oldDelegate.shader != shader;
+}
+
+class _NeonRainLayer extends StatelessWidget {
+  const _NeonRainLayer({
+    required this.elapsedSeconds,
+    required this.colors,
+    required this.neonRainShader,
+    required this.animated,
+  });
+
+  final ValueNotifier<double> elapsedSeconds;
+  final List<Color> colors;
+  final ui.FragmentShader? neonRainShader;
+  final bool animated;
+
+  @override
+  Widget build(BuildContext context) {
+    final shader = neonRainShader;
+    if (shader == null || colors.length < 3) return const SizedBox.shrink();
+
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final size = constraints.biggest;
+        if (size.isEmpty) return const SizedBox.shrink();
+
+        // Map 16:9 BoxFit.cover + Alignment.centerRight so neon radiation locks to the sign.
+        const imageAspect = 16.0 / 9.0;
+        final viewAspect = size.width / size.height;
+        final double drawnWidth;
+        final double drawnHeight;
+        if (viewAspect > imageAspect) {
+          drawnWidth = size.width;
+          drawnHeight = size.width / imageAspect;
+        } else {
+          drawnHeight = size.height;
+          drawnWidth = size.height * imageAspect;
+        }
+        final offsetX = size.width - drawnWidth;
+        final offsetY = (size.height - drawnHeight) * 0.5;
+
+        return RepaintBoundary(
+          child: ValueListenableBuilder<double>(
+            valueListenable: elapsedSeconds,
+            builder: (context, elapsed, _) => CustomPaint(
+              isComplex: true,
+              willChange: animated,
+              painter: _NeonRainPainter(
+                drawnOrigin: Offset(offsetX, offsetY),
+                drawnSize: Size(drawnWidth, drawnHeight),
+                elapsed: animated ? elapsed : 0.0,
+                colors: colors,
+                shader: shader,
+              ),
+            ),
+          ),
+        );
+      },
+    );
+  }
+}
+
+class _NeonRainPainter extends CustomPainter {
+  _NeonRainPainter({
+    required this.drawnOrigin,
+    required this.drawnSize,
+    required this.elapsed,
+    required this.colors,
+    required this.shader,
+  });
+
+  final Offset drawnOrigin;
+  final Size drawnSize;
+  final double elapsed;
+  final List<Color> colors;
+  final ui.FragmentShader shader;
+
+  final Paint _paint = Paint();
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    if (size.isEmpty) return;
+
+    shader.setFloat(0, drawnOrigin.dx);
+    shader.setFloat(1, drawnOrigin.dy);
+    shader.setFloat(2, drawnSize.width);
+    shader.setFloat(3, drawnSize.height);
+    shader.setFloat(4, elapsed);
+    shader.setFloat(5, colors[0].r);
+    shader.setFloat(6, colors[0].g);
+    shader.setFloat(7, colors[0].b);
+    shader.setFloat(8, colors[1].r);
+    shader.setFloat(9, colors[1].g);
+    shader.setFloat(10, colors[1].b);
+    shader.setFloat(11, colors[2].r);
+    shader.setFloat(12, colors[2].g);
+    shader.setFloat(13, colors[2].b);
+
+    _paint.shader = shader;
+    canvas.drawRect(Offset.zero & size, _paint);
+  }
+
+  @override
+  bool shouldRepaint(_NeonRainPainter oldDelegate) =>
+      oldDelegate.elapsed != elapsed ||
+      oldDelegate.drawnOrigin != drawnOrigin ||
+      oldDelegate.drawnSize != drawnSize ||
       oldDelegate.colors != colors ||
       oldDelegate.shader != shader;
 }
