@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:material_symbols_icons/symbols.dart';
 import 'package:provider/provider.dart';
+import '../providers/dynamic_theme_provider.dart';
 
 import '../focus/focusable_action_bar.dart';
 import '../focus/hub_vertical_navigation.dart';
@@ -305,7 +306,9 @@ class ExploreScreenState extends State<ExploreScreen>
       pinned: false,
       floating: true,
       snap: true,
-      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
+      backgroundColor: DynamicThemeProvider.isEnabledOf(context)
+          ? Colors.transparent
+          : Theme.of(context).scaffoldBackgroundColor,
       surfaceTintColor: Colors.transparent,
       shadowColor: Colors.transparent,
       scrolledUnderElevation: 0,

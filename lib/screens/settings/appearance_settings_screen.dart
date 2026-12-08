@@ -6,9 +6,9 @@ import 'package:provider/provider.dart';
 
 import '../../i18n/strings.g.dart';
 import '../../providers/catalog_sources_provider.dart';
+import '../../providers/dynamic_theme_provider.dart';
 import '../../providers/theme_provider.dart';
 import '../../services/settings_service.dart' hide ThemeMode;
-import '../../focus/cyberpunk_focus_halo.dart';
 import '../../focus/focusable_slider.dart';
 import '../../services/device_performance.dart';
 import '../../utils/platform_detector.dart';
@@ -19,8 +19,8 @@ import '../../widgets/settings_page.dart';
 import '../../widgets/settings_builder.dart';
 import '../../widgets/settings_section.dart';
 import 'app_icon_setting.dart';
+import 'dynamic_theme_settings_screen.dart';
 import 'settings_utils.dart';
-import 'theme_settings_screen.dart';
 
 class AppearanceSettingsScreen extends StatelessWidget {
   const AppearanceSettingsScreen({super.key});
@@ -44,7 +44,6 @@ class AppearanceSettingsScreen extends StatelessWidget {
           title: t.settings.display,
           children: [
             _themeSelector(),
-            _focusHaloSelector(),
             if (AppIconSetting.isShown(context)) const AppIconSetting(),
             if (PlatformDetector.isAutomotive()) _displayScaleSelector(),
             if (Platform.isAndroid) _visualEffectsSelector(context),
@@ -89,6 +88,13 @@ class AppearanceSettingsScreen extends StatelessWidget {
                 icon: Symbols.image_rounded,
                 title: t.settings.tvFullCardLayout,
                 subtitle: t.settings.tvFullCardLayoutDescription,
+              ),
+            if (PlatformDetector.isTV())
+              SettingSwitchTile(
+                pref: SettingsService.tvSpotlightBackdropEnabled,
+                icon: Symbols.wallpaper_rounded,
+                title: 'Show TV spotlight backdrop',
+                subtitle: 'Display movie/show artwork in the background when scrolling',
               ),
             if (PlatformDetector.isTV())
               SettingSwitchTile(
@@ -190,41 +196,16 @@ class AppearanceSettingsScreen extends StatelessWidget {
     );
   }
 
-  // Opens the theme picker; the subtitle and icon follow the theme on screen,
-  // which is the device's default theme while a stored Supporter theme is
-  // locked.
-  Widget _focusHaloSelector() {
-    return SettingSelectionTile<FocusHaloVariant>(
-      pref: SettingsService.focusHaloVariant,
-      icon: Symbols.flare_rounded,
-      title: 'Focus Halo',
-      subtitleBuilder: (variant) => switch (variant) {
-        FocusHaloVariant.off => 'Off (standard focus border)',
-        FocusHaloVariant.theme => 'Match Active Theme (Color Cycle)',
-        _ => FocusHaloPalette.forVariant(variant)!.label,
-      },
-      options: [
-        for (final variant in FocusHaloVariant.values)
-          DialogOption(
-            value: variant,
-            title: switch (variant) {
-              FocusHaloVariant.off => 'Off',
-              FocusHaloVariant.theme => 'Match Active Theme (Color Cycle)',
-              _ => FocusHaloPalette.forVariant(variant)!.label,
-            },
-          ),
-      ],
-    );
-  }
-
+  // Opens the unified Theme studio (animated + classic themes + focus halo).
   Widget _themeSelector() {
-    return Consumer<ThemeProvider>(
-      builder: (context, themeProvider, _) {
+    return Consumer2<ThemeProvider, DynamicThemeProvider>(
+      builder: (context, themeProvider, dynamicTheme, _) {
+        final isDynamic = dynamicTheme.enabled;
         return SettingNavigationTile(
-          icon: themeProvider.themeModeIcon,
+          icon: isDynamic ? Symbols.auto_awesome_rounded : themeProvider.themeModeIcon,
           title: t.settings.theme,
-          subtitle: themeModeLabel(themeProvider.themeMode),
-          destinationBuilder: (_) => const ThemeSettingsScreen(),
+          subtitle: isDynamic ? dynamicTheme.activeSpec.name : themeModeLabel(themeProvider.themeMode),
+          destinationBuilder: (_) => const DynamicThemeSettingsScreen(),
         );
       },
     );

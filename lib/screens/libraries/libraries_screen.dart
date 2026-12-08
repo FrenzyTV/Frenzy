@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:plezy/widgets/app_icon.dart';
 import 'package:material_symbols_icons/symbols.dart';
 import 'package:provider/provider.dart';
+import '../../providers/dynamic_theme_provider.dart';
 import '../../focus/focusable_action_bar.dart';
 import '../../focus/dpad_navigator.dart';
 import '../../focus/input_mode_tracker.dart';
@@ -955,6 +956,7 @@ class _LibrariesScreenState extends State<LibrariesScreen>
         ),
     ];
 
+    final isDynamic = DynamicThemeProvider.isEnabledOf(context);
     Widget appBar({required bool floating}) => DesktopSliverAppBar(
       title: _buildAppBarTitle(visibleLibraries, selectedLibrary, groupByServer: groupByServerSetting),
       // When showing the tab content, let the app bar float away with the
@@ -963,7 +965,9 @@ class _LibrariesScreenState extends State<LibrariesScreen>
       pinned: !floating,
       floating: floating,
       snap: floating,
-      backgroundColor: useTvRecommendedBackdrop ? Colors.transparent : Theme.of(context).scaffoldBackgroundColor,
+      backgroundColor: (useTvRecommendedBackdrop || isDynamic)
+          ? Colors.transparent
+          : Theme.of(context).scaffoldBackgroundColor,
       surfaceTintColor: Colors.transparent,
       shadowColor: Colors.transparent,
       scrolledUnderElevation: 0,
@@ -1085,7 +1089,7 @@ class _LibrariesScreenState extends State<LibrariesScreen>
                 if (showMobileTabsRow && !useTvRecommendedBackdrop)
                   SliverToBoxAdapter(
                     child: Container(
-                      color: Theme.of(context).scaffoldBackgroundColor,
+                      color: isDynamic ? Colors.transparent : Theme.of(context).scaffoldBackgroundColor,
                       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
                       // Horizontal-only SafeArea: the strip's background
                       // stays full-bleed; its chips clear a landscape notch

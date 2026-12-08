@@ -17,6 +17,7 @@ import '../models/mpv_config_models.dart';
 import '../models/player_setting_scope.dart';
 import '../models/external_player_models.dart';
 import '../utils/language_codes.dart';
+import '../theme/dynamic_theme_presets.dart';
 import 'base_shared_preferences_service.dart';
 import 'sensitive_prefs.dart';
 import 'device_performance.dart';
@@ -1041,6 +1042,30 @@ class SettingsService extends BaseSharedPreferencesService {
     encode: (palette) => json.encode(palette?.toJson()),
     decode: (raw) => raw == null ? null : MonoPalette.fromJson(raw),
   );
+
+  // 2nd Theme System (Dynamic / Animated Themes) — kept independent of the
+  // original themeMode/customThemePalette so enabling it never overwrites them.
+  static const dynamicThemeEnabled = BoolPref('dynamic_theme_enabled');
+  static const dynamicThemePreset = EnumPref<DynamicThemePreset>(
+    'dynamic_theme_preset',
+    values: DynamicThemePreset.values,
+    defaultValue: DynamicThemePreset.aurora,
+  );
+  static const dynamicThemeSpeed = EnumPref<DynamicThemeSpeed>(
+    'dynamic_theme_speed',
+    values: DynamicThemeSpeed.values,
+    defaultValue: DynamicThemeSpeed.normal,
+  );
+  static final dynamicThemeCustomColors = JsonPref<List<int>?>(
+    'dynamic_theme_custom_colors',
+    defaultValue: null,
+    encode: (colors) => json.encode(colors),
+    decode: (raw) {
+      if (raw is! List) return null;
+      final parsed = raw.whereType<int>().toList(growable: false);
+      return parsed.length >= 3 ? parsed.sublist(0, 3) : null;
+    },
+  );
   static const videoPlayerNavigationEnabled = BoolPref(
     'video_player_navigation_enabled',
     defaultValueProvider: PlatformDetector.isTV,
@@ -1066,6 +1091,7 @@ class SettingsService extends BaseSharedPreferencesService {
   );
   static const automotiveUiScale = _AutomotiveUiScalePref();
   static const tvCornerSpotlightBackdrop = BoolPref('tv_corner_spotlight_backdrop');
+  static const tvSpotlightBackdropEnabled = BoolPref('tv_spotlight_backdrop_enabled', defaultValue: true);
   static const episodePosterMode = _EpisodePosterModePref();
   static const continueWatchingAction = EnumPref<ContinueWatchingAction>(
     'continue_watching_action',
@@ -1618,12 +1644,17 @@ class SettingsService extends BaseSharedPreferencesService {
     scopedPlayerPrefValues,
     themeMode,
     customThemePalette,
+    dynamicThemeEnabled,
+    dynamicThemePreset,
+    dynamicThemeSpeed,
+    dynamicThemeCustomColors,
     videoPlayerNavigationEnabled,
     playbackBufferTier,
     libraryDensity,
     gridSpacing,
     automotiveUiScale,
     tvCornerSpotlightBackdrop,
+    tvSpotlightBackdropEnabled,
     episodePosterMode,
     continueWatchingAction,
     episodeAction,

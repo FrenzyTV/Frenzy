@@ -18,6 +18,7 @@ import '../media/ids.dart';
 import '../media/media_hub.dart';
 import '../media/media_item.dart';
 import '../navigation/main_screen_scope.dart';
+import '../providers/dynamic_theme_provider.dart';
 import '../screens/hub_detail_screen.dart';
 import '../services/device_performance.dart';
 import '../services/settings_service.dart';
@@ -1300,6 +1301,7 @@ class TvBrowseRailState extends State<TvBrowseRail> with TickerProviderStateMixi
           _sectionMaxScrollExtent = (nextOffset + bottomPadding - viewportHeight)
               .clamp(0.0, double.infinity)
               .toDouble();
+          final isDynamic = DynamicThemeProvider.isEnabledOf(context);
           final totalHeight =
               TvBrowseRailLayout.railTopPaddingForScale(scale) +
               viewportHeight +
@@ -1324,7 +1326,7 @@ class TvBrowseRailState extends State<TvBrowseRail> with TickerProviderStateMixi
                           end: Alignment.bottomCenter,
                           colors: [
                             theme.scaffoldBackgroundColor.withValues(alpha: 0),
-                            theme.scaffoldBackgroundColor.withValues(alpha: 0.7),
+                            theme.scaffoldBackgroundColor.withValues(alpha: isDynamic ? 0.22 : 0.7),
                           ],
                         ),
                       ),
@@ -1383,7 +1385,7 @@ class TvBrowseRailState extends State<TvBrowseRail> with TickerProviderStateMixi
                         builder: (context, railHasFocus, _) => AnimatedDimScrim(
                           dimmed: !railHasFocus,
                           color: theme.scaffoldBackgroundColor,
-                          alpha: _unfocusedRailDimAlpha,
+                          alpha: isDynamic ? 0.18 : _unfocusedRailDimAlpha,
                           // The band's top edge cuts across the spotlight
                           // artwork; ramp the dim in instead.
                           fadeTop: 36 * scale,

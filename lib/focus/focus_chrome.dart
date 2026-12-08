@@ -5,6 +5,7 @@ import '../utils/platform_detector.dart';
 import 'card_focus_scope.dart';
 import 'cyberpunk_focus_halo.dart';
 import 'focus_glow_overlay.dart';
+import 'focus_halo.dart';
 import 'focus_theme.dart';
 
 /// Builds the focus border/glow chrome shared by [FocusableWrapper] and
@@ -36,15 +37,11 @@ Widget buildFocusChrome(
   final haloVariant = SettingsService.instanceOrNull?.read(SettingsService.focusHaloVariant);
   final haloEnabled = haloVariant != null && haloVariant != FocusHaloVariant.off && !useBackgroundFocus;
 
-  if (haloEnabled) {
+  if (haloEnabled && haloRectBuilder != null) {
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!context.mounted) return;
       if (showFocus) {
-        FocusHaloController.instance.setFocused(
-          context,
-          borderRadius: borderRadius,
-          rectBuilder: haloRectBuilder,
-        );
+        FocusHaloController.instance.setFocused(context, borderRadius: borderRadius, rectBuilder: haloRectBuilder);
       } else {
         FocusHaloController.instance.clearFocused(context);
       }
@@ -54,12 +51,20 @@ Widget buildFocusChrome(
   Widget card;
   if (delegateFocusBorder) {
     card = CardFocusScope(
-      showFocus: showFocus && (!haloEnabled || keepDelegatedFocusScopeWhenHaloActive),
+      showFocus: haloRectBuilder == null
+          ? showFocus
+          : showFocus && (!haloEnabled || keepDelegatedFocusScopeWhenHaloActive),
+      child: child,
+    );
+  } else if (haloEnabled && haloRectBuilder == null) {
+    // Render the focus halo directly on this widget's render box so it moves
+    // in lock-step with scrolls/animations and matches exact button/card curves.
+    card = FocusHalo(
+      isFocused: showFocus,
+      borderRadius: borderRadii ?? BorderRadius.circular(borderRadius),
       child: child,
     );
   } else if (haloEnabled) {
-    // When the cyberpunk halo is active, omit the old grey/solid focus border & fill
-    // so only the clean glowing halo highlights the item.
     card = child;
   } else {
     final decoration = useBackgroundFocus
@@ -96,11 +101,8 @@ Widget buildFocusChrome(
 
   if (PlatformDetector.isDesktopOS()) {
     card = MouseRegion(
-      onEnter: (_) => FocusHaloController.instance.setHovered(
-        context,
-        borderRadius: borderRadius,
-        rectBuilder: haloRectBuilder,
-      ),
+      onEnter: (_) =>
+          FocusHaloController.instance.setHovered(context, borderRadius: borderRadius, rectBuilder: haloRectBuilder),
       onExit: (_) => FocusHaloController.instance.clearHovered(context),
       child: card,
     );

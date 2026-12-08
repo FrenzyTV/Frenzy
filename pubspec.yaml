@@ -159,9 +159,13 @@ dependency_overrides:
     path: packages/shared_preferences_linux
 flutter:
   uses-material-design: true
+  shaders:
+    - shaders/smoke_420.frag
   assets:
     - assets/licenses/SpatialAudioBridge.txt
     - assets/plezy.png
+    - assets/pepe_420.png
+    - assets/Gemini_Generated_Image_r9lo7xr9lo7xr9lo.jpeg
     - assets/plezy_adaptive_foreground.svg
     - assets/plex_chevron.svg
     - assets/jellyfin_icon.svg

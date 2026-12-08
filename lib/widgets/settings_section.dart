@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import '../focus/focus_halo.dart';
+import '../focus/input_mode_tracker.dart';
+import '../providers/dynamic_theme_provider.dart';
 import '../theme/mono_tokens.dart';
 import '../utils/platform_detector.dart';
 import 'app_icon.dart';
@@ -64,6 +67,8 @@ class SettingsGroup extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final t = tokens(context);
+    final isDynamic = DynamicThemeProvider.isEnabledOf(context);
+    final cardColor = isDynamic ? t.surface.withValues(alpha: 0.46) : t.surface;
     return Column(
       crossAxisAlignment: .start,
       children: [
@@ -76,11 +81,16 @@ class SettingsGroup extends StatelessWidget {
               children: [
                 for (var i = 0; i < children.length; i++) ...[
                   if (i > 0) SizedBox(height: t.groupGap),
-                  Material(
-                    color: t.surface,
-                    clipBehavior: Clip.antiAlias,
-                    shape: RoundedRectangleBorder(borderRadius: groupItemRadii(context, i, children.length)),
-                    child: children[i],
+                  Builder(
+                    builder: (context) {
+                      final radii = groupItemRadii(context, i, children.length);
+                      return _SettingsGroupCard(
+                        radii: radii,
+                        cardColor: cardColor,
+                        outlineColor: isDynamic ? t.outline.withValues(alpha: 0.55) : null,
+                        child: children[i],
+                      );
+                    },
                   ),
                 ],
               ],
@@ -127,6 +137,61 @@ class SegmentedSetting<T> extends StatelessWidget {
           const SizedBox(height: 12),
           ExpressiveButtonGroup<T>(segments: segments, selected: selected, onChanged: onChanged),
         ],
+      ),
+    );
+  }
+}
+
+class _SettingsGroupCard extends StatefulWidget {
+  const _SettingsGroupCard({
+    required this.radii,
+    required this.cardColor,
+    required this.outlineColor,
+    required this.child,
+  });
+
+  final BorderRadius radii;
+  final Color cardColor;
+  final Color? outlineColor;
+  final Widget child;
+
+  @override
+  State<_SettingsGroupCard> createState() => _SettingsGroupCardState();
+}
+
+class _SettingsGroupCardState extends State<_SettingsGroupCard> {
+  bool _hasFocus = false;
+
+  @override
+  Widget build(BuildContext context) {
+    final isKeyboard = InputModeTracker.isKeyboardMode(context);
+    final showHalo = _hasFocus && isKeyboard && FocusHalo.isSettingEnabled();
+
+    return Focus(
+      canRequestFocus: false,
+      skipTraversal: true,
+      onFocusChange: (focused) {
+        if (_hasFocus != focused) {
+          setState(() => _hasFocus = focused);
+        }
+      },
+      child: FocusHaloShapeScope(
+        borderRadius: widget.radii,
+        child: FocusHalo(
+          isFocused: showHalo,
+          borderRadius: widget.radii,
+          child: Material(
+            color: widget.cardColor,
+            clipBehavior: Clip.antiAlias,
+            shape: RoundedRectangleBorder(
+              borderRadius: widget.radii,
+              side: widget.outlineColor != null
+                  ? BorderSide(color: widget.outlineColor!, width: 0.75)
+                  : BorderSide.none,
+            ),
+            child: widget.child,
+          ),
+        ),
       ),
     );
   }

@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
+import '../providers/dynamic_theme_provider.dart';
 import 'models.dart';
 import 'player/player.dart';
 import 'player/video_rect_support.dart';
@@ -51,6 +52,7 @@ class _VideoState extends State<Video> {
   int _sentBottom = 0;
   double _sentDevicePixelRatio = 0;
   bool _hasFirstFrame = false;
+  bool _registeredVideoPlane = false;
   StreamSubscription<void>? _playbackRestartSubscription;
 
   @override
@@ -59,6 +61,11 @@ class _VideoState extends State<Video> {
     _hasFirstFrame = widget.hasFirstFrame?.value ?? false;
     widget.hasFirstFrame?.addListener(_syncExternalFirstFrame);
     _listenForPlaybackRestart();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted || _registeredVideoPlane) return;
+      _registeredVideoPlane = true;
+      DynamicThemeProvider.activeVideoCount.value++;
+    });
   }
 
   @override
@@ -83,6 +90,14 @@ class _VideoState extends State<Video> {
 
   @override
   void dispose() {
+    if (_registeredVideoPlane) {
+      _registeredVideoPlane = false;
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (DynamicThemeProvider.activeVideoCount.value > 0) {
+          DynamicThemeProvider.activeVideoCount.value--;
+        }
+      });
+    }
     widget.hasFirstFrame?.removeListener(_syncExternalFirstFrame);
     _playbackRestartSubscription?.cancel();
     super.dispose();

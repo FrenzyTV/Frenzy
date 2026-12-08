@@ -1189,6 +1189,9 @@ class ActiveProfileBinder {
     // filter by MultiServerProvider when the status emission this triggers
     // lands.
     await serverManager.refreshTokensForProfile(account.copyWith(servers: fresh), profileId: profileId);
+    if (_isCurrentBind(profileId, generation)) {
+      serverManager.scheduleOfflineReconnectRetries();
+    }
   }
 
   Future<_ProfileBindResult> _bindMediaBrowser(

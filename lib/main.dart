@@ -61,7 +61,9 @@ import 'services/deep_links/deep_link_service.dart';
 import 'providers/account_preferences_controller.dart';
 import 'services/account_preferences_repository.dart';
 import 'providers/multi_server_provider.dart';
+import 'providers/dynamic_theme_provider.dart';
 import 'providers/theme_provider.dart';
+import 'widgets/dynamic_theme_shell.dart';
 import 'services/supporter/supporter_service.dart';
 import 'providers/download_provider.dart';
 import 'providers/offline_mode_provider.dart';
@@ -1919,6 +1921,7 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
           },
         ),
         ChangeNotifierProvider(create: (context) => ThemeProvider(supporter: context.read<SupporterService>())),
+        ChangeNotifierProvider(create: (_) => DynamicThemeProvider()),
         // Shader presets are app-global — deliberately outside the
         // profile-scoped session in ProfileSessionScreen.
         ChangeNotifierProvider(create: (context) => ShaderProvider()),
@@ -1999,7 +2002,7 @@ class _AppShell extends StatelessWidget {
                       const SingleActivator(LogicalKeyboardKey.gameButtonB): const DismissIntent(),
                     },
                     builder: (context, child) {
-                      final shell = CyberpunkFocusHaloOverlay(child: rootShell(child));
+                      final shell = DynamicThemeShell(child: CyberpunkFocusHaloOverlay(child: rootShell(child)));
                       if (!agentControlEnabled) return shell;
                       return AgentControlScope(
                         commandContext: () => rootNavigatorKey.currentState?.overlay?.context,

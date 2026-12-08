@@ -3422,8 +3422,27 @@ class PlexClient
         headers: candidateHeaders,
         timeout: MediaServerTimeouts.plexProbe,
       );
-      final machineIdentifier = _getMediaContainer(identityResponse)?['machineIdentifier']?.toString();
+      var machineIdentifier = _getMediaContainer(identityResponse)?['machineIdentifier']?.toString();
+      // Shared/restricted user tokens or reverse-proxied roots may omit
+      // machineIdentifier on `/`; fall back to `/identity` before rejecting.
+      if (machineIdentifier == null || machineIdentifier.isEmpty) {
+        final fallbackResponse = await _getWithFailover(
+          '/identity',
+          headers: candidateHeaders,
+          timeout: MediaServerTimeouts.plexProbe,
+        );
+        machineIdentifier = _getMediaContainer(fallbackResponse)?['machineIdentifier']?.toString();
+      }
       if (machineIdentifier != serverId) {
+        appLogger.w(
+          'applyProfileUpdate identity mismatch for $serverId',
+          error: {
+            'statusCode': identityResponse.statusCode,
+            'dataType': identityResponse.data.runtimeType.toString(),
+            'containerKeys': _getMediaContainer(identityResponse)?.keys.toList(),
+            'receivedMachineIdentifier': machineIdentifier,
+          },
+        );
         throw MediaServerUrlException(
           'Plex profile token resolved to an unexpected server identity',
           display: t.profiles.tokenIdentityMismatch,

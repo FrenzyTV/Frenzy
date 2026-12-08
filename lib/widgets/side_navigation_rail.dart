@@ -10,6 +10,7 @@ import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 
 import '../focus/dpad_navigator.dart';
+import '../focus/focus_halo.dart';
 import '../focus/focus_memory_tracker.dart';
 import '../focus/input_mode_tracker.dart';
 import '../media/media_item.dart';
@@ -17,6 +18,7 @@ import '../media/media_library.dart';
 import '../mixins/mounted_set_state_mixin.dart';
 import '../navigation/navigation_tabs.dart';
 import '../providers/catalog_sources_provider.dart';
+import '../providers/dynamic_theme_provider.dart';
 import '../providers/hidden_libraries_provider.dart';
 import '../providers/libraries_provider.dart';
 import '../services/device_performance.dart';
@@ -205,15 +207,19 @@ class NavigationRailItem extends StatelessWidget {
       child: Center(
         child: Semantics(
           label: collapsedLabel,
-          child: Container(
-            width: width < collapsedIndicatorWidth ? width : collapsedIndicatorWidth,
-            height: collapsedIndicatorHeight,
-            alignment: .center,
-            decoration: BoxDecoration(
-              color: _indicatorColor(t, focused: focused, expansion: 0),
-              borderRadius: BorderRadius.circular(MonoTokens.radiusFull),
+          child: FocusHalo(
+            isFocused: focused,
+            borderRadius: BorderRadius.circular(MonoTokens.radiusFull),
+            child: Container(
+              width: width < collapsedIndicatorWidth ? width : collapsedIndicatorWidth,
+              height: collapsedIndicatorHeight,
+              alignment: .center,
+              decoration: BoxDecoration(
+                color: _indicatorColor(t, focused: focused, expansion: 0),
+                borderRadius: BorderRadius.circular(MonoTokens.radiusFull),
+              ),
+              child: _leadingIcon(t),
             ),
-            child: _leadingIcon(t),
           ),
         ),
       ),
@@ -266,15 +272,19 @@ class NavigationRailItem extends StatelessWidget {
   }
 
   Widget _buildExpandedLayout(BuildContext context, MonoTokens t, {required bool focused, required bool fixedHeight}) {
-    return Container(
-      constraints: fixedHeight ? null : BoxConstraints(minHeight: expandedHeight),
-      alignment: .centerLeft,
-      padding: EdgeInsets.symmetric(horizontal: horizontalPadding, vertical: fixedHeight ? 0 : 8),
-      decoration: BoxDecoration(
-        color: _indicatorColor(t, focused: focused, expansion: 1),
-        borderRadius: BorderRadius.circular(MonoTokens.radiusFull),
+    return FocusHalo(
+      isFocused: focused,
+      borderRadius: BorderRadius.circular(MonoTokens.radiusFull),
+      child: Container(
+        constraints: fixedHeight ? null : BoxConstraints(minHeight: expandedHeight),
+        alignment: .centerLeft,
+        padding: EdgeInsets.symmetric(horizontal: horizontalPadding, vertical: fixedHeight ? 0 : 8),
+        decoration: BoxDecoration(
+          color: _indicatorColor(t, focused: focused, expansion: 1),
+          borderRadius: BorderRadius.circular(MonoTokens.radiusFull),
+        ),
+        child: _buildExpandedContent(context, t, labelOpacity: 1, showLeading: true),
       ),
-      child: _buildExpandedContent(context, t, labelOpacity: 1, showLeading: true),
     );
   }
 
@@ -307,12 +317,16 @@ class NavigationRailItem extends StatelessWidget {
           Positioned(
             left: indicatorLeft,
             top: indicatorTop,
-            child: Container(
-              width: lerpDouble(collapsedPillWidth, expandedContentWidth, expansion),
-              height: lerpDouble(collapsedIndicatorHeight, expandedHeight, expansion),
-              decoration: BoxDecoration(
-                color: _indicatorColor(t, focused: focused, expansion: expansion),
-                borderRadius: BorderRadius.circular(MonoTokens.radiusFull),
+            child: FocusHalo(
+              isFocused: focused,
+              borderRadius: BorderRadius.circular(MonoTokens.radiusFull),
+              child: Container(
+                width: lerpDouble(collapsedPillWidth, expandedContentWidth, expansion),
+                height: lerpDouble(collapsedIndicatorHeight, expandedHeight, expansion),
+                decoration: BoxDecoration(
+                  color: _indicatorColor(t, focused: focused, expansion: expansion),
+                  borderRadius: BorderRadius.circular(MonoTokens.radiusFull),
+                ),
               ),
             ),
           ),
@@ -551,6 +565,7 @@ class SideNavigationRailState extends State<SideNavigationRail> with MountedSetS
   }
 
   void _onHoverEnter() {
+    if (PlatformDetector.isTV()) return;
     _collapseTimer?.cancel();
     if (_isHovered && !_isTouchExpanded) return;
     setState(() {
@@ -561,6 +576,7 @@ class SideNavigationRailState extends State<SideNavigationRail> with MountedSetS
   }
 
   void _onHoverExit() {
+    if (PlatformDetector.isTV()) return;
     _collapseTimer?.cancel();
     _collapseTimer = Timer(_collapseDelay, () {
       if (mounted && _isHovered) {
@@ -571,6 +587,7 @@ class SideNavigationRailState extends State<SideNavigationRail> with MountedSetS
   }
 
   void _expandForTouch() {
+    if (PlatformDetector.isTV()) return;
     if (_isTouchExpanded) return;
     setState(() => _isTouchExpanded = true);
     _notifyFloatingPanelIfNeeded();
@@ -978,7 +995,9 @@ class SideNavigationRailState extends State<SideNavigationRail> with MountedSetS
                           duration: expandDuration,
                           curve: expandCurve,
                           decoration: BoxDecoration(
-                            color: t.surface,
+                            color: DynamicThemeProvider.isEnabledOf(context)
+                                ? t.surface.withValues(alpha: 0.86)
+                                : t.surface,
                             // Open rails read as an M3E panel: rounded
                             // trailing corners, extra-rounded plus an edge
                             // shadow while floating over content (modal)

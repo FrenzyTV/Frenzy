@@ -753,6 +753,30 @@ class MultiServerManager {
       final profileScopeId = buildPlexProfileScopeId(serverId: ServerId(serverId), profileId: profileId);
       final existing = _clients[serverId];
       if (existing is PlexClient && ((_serverStatus[serverId] ?? false) || _refusedServers.containsKey(serverId))) {
+        // Optimistic cached binds connect moments before the background resource
+        // refresh lands; when the live client already holds the same token and
+        // scope cleanly, keep it online and just refresh server/endpoint state.
+        if ((_serverStatus[serverId] ?? false) &&
+            !_refusedServers.containsKey(serverId) &&
+            existing.config.token == server.accessToken &&
+            existing.profileScopeId == profileScopeId) {
+          _registerPlexServer(
+            serverId,
+            server,
+            clientIdentifier: connection.clientIdentifier,
+            accountId: connection.id,
+            accountToken: connection.accountToken,
+            scope: profileScopeId,
+          );
+          await existing.updateEndpointPreferences(
+            server.prioritizedEndpointUrls(preferredFirst: existing.config.baseUrl),
+            switchToFirst: false,
+          );
+          if (isStale() || !identical(_clients[serverId], existing)) return;
+          bound.add(serverId);
+          _connectProgressController.add((serverId: serverId, online: true));
+          return;
+        }
         try {
           final applied = await existing.applyProfileUpdate(
             newToken: server.accessToken,

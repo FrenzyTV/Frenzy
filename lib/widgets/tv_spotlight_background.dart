@@ -2,8 +2,10 @@ import 'dart:io';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 
 import '../i18n/strings.g.dart';
+import '../providers/dynamic_theme_provider.dart';
 import '../media/media_item.dart';
 import '../media/media_item_types.dart';
 import '../media/media_server_client.dart';
@@ -67,87 +69,108 @@ class TvSpotlightBackground extends StatelessWidget {
     final fallbackPaths = media == null
         ? const <String>[]
         : <String>[...media.heroArtCandidates(containerAspectRatio: containerAspect), ?media.thumbPath];
-    return SettingValueBuilder<bool>(
-      pref: SettingsService.tvCornerSpotlightBackdrop,
-      builder: (context, cornerBackdrop, _) {
-        final backdropSize = cornerBackdrop ? Size(size.width * 0.68, size.height * 0.72) : size;
-        final backdrop = CyclingMediaBackdrop(
-          mediaKey: media?.globalKey,
-          imagePaths: media?.heroRotationPaths(containerAspectRatio: containerAspect) ?? const [],
-          fallbackImagePaths: fallbackPaths,
-          client: client,
-          localArtworkPathResolver: localArtworkPathResolver == null ? null : (path) => localArtworkPathResolver!(path),
-          allowNetwork: allowNetwork,
-          // Always request at full-screen size: the corner box only crops the
-          // layout. A mode-dependent size would change the transcode URL and
-          // cold-start every cached backdrop when the setting is toggled.
-          width: size.width,
-          height: size.height,
-          fallbackColor: media == null ? bgColor : Theme.of(context).colorScheme.surfaceContainerHighest,
-        );
-        return Stack(
-          fit: StackFit.expand,
-          children: [
-            RepaintBoundary(
-              child: cornerBackdrop ? _buildCornerBackdrop(backdropSize, backdrop) : blurArtwork(backdrop),
-            ),
-            _buildHorizontalScrim(bgColor),
-            RasterizedGradient(
-              gradient: LinearGradient(
-                begin: Alignment.topCenter,
-                end: Alignment.bottomCenter,
-                // Hard stop at the clear point so neither ramp blends toward
-                // the other's color while fading out.
-                colors: [
-                  Colors.black.withValues(alpha: 0.45),
-                  Colors.black.withValues(alpha: 0),
-                  bgColor.withValues(alpha: 0),
-                  bgColor.withValues(alpha: 0.96),
-                ],
-                stops: const [0.0, 0.38, 0.38, 1.0],
-              ),
-            ),
-            if (media != null && showInfo)
-              Positioned(
-                left: contentLeft ?? TvLayoutConstants.horizontalInset,
-                right: MediaQuery.sizeOf(context).width * 0.43,
-                top: contentTop,
-                bottom: contentBottom,
-                // The info block still cross-fades via AnimatedSwitcher, but its
-                // saveLayers are bounded to the text region, not the screen.
-                child: AnimatedSwitcher(
-                  duration: DevicePerformance.reducedDuration(const Duration(milliseconds: 280)),
-                  switchInCurve: Curves.easeOutCubic,
-                  switchOutCurve: Curves.easeOutCubic,
-                  // Expand instead of the default loose centered Stack so the
-                  // info keeps filling the region and bottom-left aligning.
-                  layoutBuilder: (currentChild, previousChildren) =>
-                      Stack(fit: StackFit.expand, children: [...previousChildren, ?currentChild]),
-                  child: KeyedSubtree(
-                    key: ValueKey(media.globalKey),
-                    child: LayoutBuilder(
-                      builder: (context, constraints) {
-                        if (!constraints.hasBoundedHeight || constraints.maxHeight <= 0 || constraints.maxWidth <= 0) {
-                          return Align(alignment: .bottomLeft, child: _buildInfo(context, media, constraints.maxWidth));
-                        }
+    final is420 = context.watch<DynamicThemeProvider?>()?.isStoner420Active ?? false;
 
-                        return Align(
-                          alignment: .bottomLeft,
-                          child: FittedBox(
-                            fit: BoxFit.scaleDown,
-                            alignment: .bottomLeft,
-                            child: SizedBox(
-                              width: constraints.maxWidth,
-                              child: _buildInfo(context, media, constraints.maxWidth),
-                            ),
-                          ),
-                        );
-                      },
+    return SettingValueBuilder<bool>(
+      pref: SettingsService.tvSpotlightBackdropEnabled,
+      builder: (context, backdropEnabled, _) {
+        final showArtwork = backdropEnabled && !is420;
+        return SettingValueBuilder<bool>(
+          pref: SettingsService.tvCornerSpotlightBackdrop,
+          builder: (context, cornerBackdrop, _) {
+            Widget? artworkLayer;
+            if (showArtwork) {
+              final backdropSize = cornerBackdrop ? Size(size.width * 0.68, size.height * 0.72) : size;
+              final backdrop = CyclingMediaBackdrop(
+                mediaKey: media?.globalKey,
+                imagePaths: media?.heroRotationPaths(containerAspectRatio: containerAspect) ?? const [],
+                fallbackImagePaths: fallbackPaths,
+                client: client,
+                localArtworkPathResolver: localArtworkPathResolver == null
+                    ? null
+                    : (path) => localArtworkPathResolver!(path),
+                allowNetwork: allowNetwork,
+                // Always request at full-screen size: the corner box only crops the
+                // layout. A mode-dependent size would change the transcode URL and
+                // cold-start every cached backdrop when the setting is toggled.
+                width: size.width,
+                height: size.height,
+                fallbackColor: media == null ? bgColor : Theme.of(context).colorScheme.surfaceContainerHighest,
+              );
+              artworkLayer = RepaintBoundary(
+                child: cornerBackdrop ? _buildCornerBackdrop(backdropSize, backdrop) : blurArtwork(backdrop),
+              );
+            }
+            return Stack(
+              fit: StackFit.expand,
+              children: [
+                if (artworkLayer != null) ...[
+                  artworkLayer,
+                  _buildHorizontalScrim(bgColor),
+                  RasterizedGradient(
+                    gradient: LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      // Hard stop at the clear point so neither ramp blends toward
+                      // the other's color while fading out.
+                      colors: [
+                        Colors.black.withValues(alpha: 0.45),
+                        Colors.black.withValues(alpha: 0),
+                        bgColor.withValues(alpha: 0),
+                        bgColor.withValues(alpha: 0.96),
+                      ],
+                      stops: const [0.0, 0.38, 0.38, 1.0],
                     ),
                   ),
-                ),
-              ),
-          ],
+                ],
+                if (media != null && showInfo)
+                  Positioned(
+                    left: contentLeft ?? TvLayoutConstants.horizontalInset,
+                    right: MediaQuery.sizeOf(context).width * 0.43,
+                    top: contentTop,
+                    bottom: contentBottom,
+                    // The info block still cross-fades via AnimatedSwitcher, but its
+                    // saveLayers are bounded to the text region, not the screen.
+                    child: AnimatedSwitcher(
+                      duration: DevicePerformance.reducedDuration(const Duration(milliseconds: 280)),
+                      switchInCurve: Curves.easeOutCubic,
+                      switchOutCurve: Curves.easeOutCubic,
+                      // Expand instead of the default loose centered Stack so the
+                      // info keeps filling the region and bottom-left aligning.
+                      layoutBuilder: (currentChild, previousChildren) =>
+                          Stack(fit: StackFit.expand, children: [...previousChildren, ?currentChild]),
+                      child: KeyedSubtree(
+                        key: ValueKey(media.globalKey),
+                        child: LayoutBuilder(
+                          builder: (context, constraints) {
+                            if (!constraints.hasBoundedHeight ||
+                                constraints.maxHeight <= 0 ||
+                                constraints.maxWidth <= 0) {
+                              return Align(
+                                alignment: .bottomLeft,
+                                child: _buildInfo(context, media, constraints.maxWidth),
+                              );
+                            }
+
+                            return Align(
+                              alignment: .bottomLeft,
+                              child: FittedBox(
+                                fit: BoxFit.scaleDown,
+                                alignment: .bottomLeft,
+                                child: SizedBox(
+                                  width: constraints.maxWidth,
+                                  child: _buildInfo(context, media, constraints.maxWidth),
+                                ),
+                              ),
+                            );
+                          },
+                        ),
+                      ),
+                    ),
+                  ),
+              ],
+            );
+          },
         );
       },
     );

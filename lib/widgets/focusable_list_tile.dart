@@ -3,7 +3,9 @@ import 'package:flutter/services.dart';
 import '../focus/cyberpunk_focus_halo.dart';
 import '../focus/dpad_navigator.dart';
 import '../focus/dpad_select_long_press_controller.dart';
+import '../focus/focus_halo.dart';
 import '../focus/focusable_tile_mixin.dart';
+import '../focus/input_mode_tracker.dart';
 import '../utils/platform_detector.dart';
 import 'clickable_cursor.dart';
 
@@ -123,9 +125,6 @@ class _FocusableListTileState extends State<FocusableListTile> with FocusableTil
       onFocusChange: (hasFocus) {
         if (!hasFocus) {
           _selectLongPress.reset();
-          FocusHaloController.instance.clearFocused(context);
-        } else {
-          FocusHaloController.instance.setFocused(context, borderRadius: 10.0);
         }
       },
       onKeyEvent: _handleKeyEvent,
@@ -134,12 +133,13 @@ class _FocusableListTileState extends State<FocusableListTile> with FocusableTil
   }
 
   Widget _buildTile(bool automotive) {
-    return MouseRegion(
+    final scopedRadius = FocusHaloShapeScope.maybeOf(context);
+    final tile = MouseRegion(
       cursor: widget.enabled && (widget.onTap != null || widget.onLongPress != null)
           ? SystemMouseCursors.click
           : MouseCursor.defer,
       onEnter: PlatformDetector.isDesktopOS() && widget.enabled
-          ? (_) => FocusHaloController.instance.setHovered(context, borderRadius: 10.0)
+          ? (_) => FocusHaloController.instance.setHovered(context, borderRadius: scopedRadius?.topLeft.x ?? 10.0)
           : null,
       onExit: PlatformDetector.isDesktopOS() && widget.enabled
           ? (_) => FocusHaloController.instance.clearHovered(context)
@@ -161,6 +161,18 @@ class _FocusableListTileState extends State<FocusableListTile> with FocusableTil
         horizontalTitleGap: widget.horizontalTitleGap,
         minLeadingWidth: widget.minLeadingWidth,
       ),
+    );
+
+    // Inside SettingsGroup, _SettingsGroupCard renders the outer FocusHalo with
+    // exact item radii; outside SettingsGroup (dialogs/sheets), render inline here.
+    if (scopedRadius != null) return tile;
+    return ListenableBuilder(
+      listenable: effectiveFocusNode,
+      builder: (context, child) {
+        final focused = effectiveFocusNode.hasFocus && InputModeTracker.isKeyboardMode(context);
+        return FocusHalo(isFocused: focused, borderRadius: BorderRadius.circular(12), child: child!);
+      },
+      child: tile,
     );
   }
 }
@@ -234,7 +246,8 @@ class _FocusableSwitchListTileState extends State<FocusableSwitchListTile>
   @override
   Widget build(BuildContext context) {
     final automotive = PlatformDetector.isAutomotive();
-    return ClickableCursor(
+    final scopedRadius = FocusHaloShapeScope.maybeOf(context);
+    final tile = ClickableCursor(
       enabled: widget.onChanged != null,
       child: SwitchListTile(
         title: widget.title,
@@ -250,6 +263,15 @@ class _FocusableSwitchListTileState extends State<FocusableSwitchListTile>
         horizontalTitleGap: widget.horizontalTitleGap,
         minLeadingWidth: widget.minLeadingWidth,
       ),
+    );
+    if (scopedRadius != null) return tile;
+    return ListenableBuilder(
+      listenable: effectiveFocusNode,
+      builder: (context, child) {
+        final focused = effectiveFocusNode.hasFocus && InputModeTracker.isKeyboardMode(context);
+        return FocusHalo(isFocused: focused, borderRadius: BorderRadius.circular(12), child: child!);
+      },
+      child: tile,
     );
   }
 }

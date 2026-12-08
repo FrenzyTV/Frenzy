@@ -18,7 +18,7 @@ jobs:
     if: github.repository != 'edde746/plezy'
     steps:
       - name: Checkout fork
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0
 
@@ -81,6 +81,16 @@ jobs:
           \`\`\`
           EOF
           )
+          EXISTING=$(gh issue list \
+            --repo "$GITHUB_REPOSITORY" \
+            --state open \
+            --search '"Upstream sync conflict with edde746/plezy" in:title' \
+            --json number -q '.[0].number' 2>/dev/null || true)
+          if [ -n "$EXISTING" ]; then
+            echo "Conflict issue #$EXISTING is already open; skipping duplicate issue."
+            exit 0
+          fi
+
           gh issue create \
             --repo "$GITHUB_REPOSITORY" \
             --title "Upstream sync conflict with edde746/plezy" \

@@ -14,6 +14,7 @@ import 'package:flutter/services.dart'
     show HardwareKeyboard, KeyDownEvent, KeyRepeatEvent, KeyUpEvent, LogicalKeyboardKey;
 import 'package:material_symbols_icons/symbols.dart';
 import 'package:provider/provider.dart';
+import '../providers/dynamic_theme_provider.dart';
 import 'package:window_manager/window_manager.dart';
 import '../i18n/strings.g.dart';
 import '../services/app_exit_service.dart';
@@ -2140,7 +2141,8 @@ class _MainScreenState extends State<MainScreen>
                       child: Stack(
                         clipBehavior: Clip.hardEdge,
                         children: [
-                          Positioned.fill(child: ColoredBox(color: Theme.of(context).scaffoldBackgroundColor)),
+                          if (!DynamicThemeProvider.isEnabledOf(context))
+                            Positioned.fill(child: ColoredBox(color: Theme.of(context).scaffoldBackgroundColor)),
                           Positioned(
                             top: 0,
                             bottom: 0,

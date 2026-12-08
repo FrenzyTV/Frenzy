@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import 'focus_halo.dart';
 import 'focus_theme.dart';
 
 /// Exposes the focus state of an enclosing focus wrapper to a descendant
@@ -55,6 +56,14 @@ class CardFocusBorder extends StatelessWidget {
   Widget build(BuildContext context) {
     final showFocus = CardFocusScope.maybeOf(context);
     if (showFocus == null) return child;
+
+    if (FocusHalo.isSettingEnabled()) {
+      return FocusHalo(
+        isFocused: showFocus,
+        borderRadius: borderRadii ?? BorderRadius.circular(borderRadius),
+        child: child,
+      );
+    }
 
     return AnimatedContainer(
       duration: FocusTheme.getAnimationDuration(context),

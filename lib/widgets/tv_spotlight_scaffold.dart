@@ -8,6 +8,7 @@ import '../media/media_item.dart';
 import '../media/media_server_client.dart';
 import '../models/catalog/catalog_item.dart';
 import '../navigation/main_screen_scope.dart';
+import '../providers/dynamic_theme_provider.dart';
 import '../services/settings_service.dart';
 import '../utils/debouncer.dart';
 import '../utils/layout_constants.dart';
@@ -109,7 +110,7 @@ class TvSpotlightScaffold extends StatelessWidget {
     final spotlightLeft = (24 * scale).clamp(18.0, 40.0).toDouble();
 
     return Material(
-      color: Theme.of(context).scaffoldBackgroundColor,
+      color: DynamicThemeProvider.isEnabledOf(context) ? Colors.transparent : Theme.of(context).scaffoldBackgroundColor,
       child: SizedBox.expand(
         child: Stack(
           fit: StackFit.expand,

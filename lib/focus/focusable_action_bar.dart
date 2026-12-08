@@ -3,6 +3,7 @@ import 'package:material_symbols_icons/symbols.dart';
 
 import '../widgets/app_icon.dart';
 import '../widgets/clickable_cursor.dart';
+import 'focus_halo.dart';
 import 'focus_theme.dart';
 import 'input_mode_tracker.dart';
 import 'key_event_utils.dart';
@@ -347,15 +348,26 @@ class FocusableActionBarState extends State<FocusableActionBar> {
           duration: duration,
           child:
               customChild ??
-              Container(
-                decoration: FocusTheme.focusBackgroundDecoration(context, isFocused: showFocus, borderRadius: 20),
-                child:
-                    action.child ??
-                    IconButton(
-                      icon: AppIcon(action.icon, size: action.iconSize, fill: action.iconFill, color: action.iconColor),
-                      tooltip: action.tooltip,
-                      onPressed: action.onPressed,
-                    ),
+              FocusHalo(
+                isFocused: showFocus,
+                borderRadius: BorderRadius.circular(999),
+                child: Container(
+                  decoration: FocusHalo.isSettingEnabled()
+                      ? null
+                      : FocusTheme.focusBackgroundDecoration(context, isFocused: showFocus, borderRadius: 20),
+                  child:
+                      action.child ??
+                      IconButton(
+                        icon: AppIcon(
+                          action.icon,
+                          size: action.iconSize,
+                          fill: action.iconFill,
+                          color: action.iconColor,
+                        ),
+                        tooltip: action.tooltip,
+                        onPressed: action.onPressed,
+                      ),
+                ),
               ),
         ),
       ),

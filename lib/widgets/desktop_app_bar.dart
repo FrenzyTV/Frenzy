@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../providers/dynamic_theme_provider.dart';
 import '../utils/desktop_window_padding.dart';
 import '../services/fullscreen_state_manager.dart';
 import 'app_bar_back_button.dart';
@@ -114,11 +115,13 @@ class CustomAppBar extends StatelessWidget {
       listenable: FullscreenStateManager(),
       builder: (context, _) {
         final isFullscreen = FullscreenStateManager().isFullscreen;
+        final isDynamic = DynamicThemeProvider.isEnabledOf(context);
 
         return DesktopSliverAppBar(
           key: ValueKey('desktop_top_bar_$isFullscreen'),
           title: title,
           actions: actions,
+          backgroundColor: isDynamic ? Theme.of(context).scaffoldBackgroundColor.withValues(alpha: 0.35) : null,
           pinned: pinned,
           automaticallyImplyLeading: automaticallyImplyLeading,
           onBackPressed: onBackPressed,

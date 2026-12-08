@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../../media/ids.dart';
 import 'package:material_symbols_icons/symbols.dart';
 import 'package:provider/provider.dart';
+import '../../providers/dynamic_theme_provider.dart';
 import '../../focus/focusable_action_bar.dart';
 import '../../media/media_item.dart';
 import '../../media/media_server_client.dart';
@@ -164,7 +165,9 @@ class DownloadsScreenState extends State<DownloadsScreen>
 
   @override
   Widget build(BuildContext context) {
+    final isDynamic = DynamicThemeProvider.isEnabledOf(context);
     return Scaffold(
+      backgroundColor: isDynamic ? Colors.transparent : null,
       body: CustomScrollView(
         primary: false,
         slivers: [
@@ -172,7 +175,7 @@ class DownloadsScreenState extends State<DownloadsScreen>
             title: _buildAppBarTitle(),
             floating: true,
             pinned: true,
-            backgroundColor: Theme.of(context).scaffoldBackgroundColor,
+            backgroundColor: isDynamic ? Colors.transparent : Theme.of(context).scaffoldBackgroundColor,
             surfaceTintColor: Colors.transparent,
             shadowColor: Colors.transparent,
             scrolledUnderElevation: 0,

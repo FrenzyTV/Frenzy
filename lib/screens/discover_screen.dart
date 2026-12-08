@@ -8,6 +8,7 @@ import 'package:plezy/widgets/app_icon.dart';
 import '../widgets/server_activities_button.dart';
 import 'package:material_symbols_icons/symbols.dart';
 import 'package:provider/provider.dart';
+import '../providers/dynamic_theme_provider.dart';
 import '../focus/covered_route_focus_boundary.dart';
 import '../focus/focusable_action_bar.dart';
 import '../focus/hub_vertical_navigation.dart';
@@ -1007,7 +1008,7 @@ class _DiscoverScreenState extends State<DiscoverScreen>
     final theme = Theme.of(context);
     final continueWatchingHub = _onDeck.isEmpty ? null : _continueWatchingHub;
     return Material(
-      color: theme.scaffoldBackgroundColor,
+      color: DynamicThemeProvider.isEnabledOf(context) ? Colors.transparent : theme.scaffoldBackgroundColor,
       child: Stack(
         children: [
           CustomScrollView(

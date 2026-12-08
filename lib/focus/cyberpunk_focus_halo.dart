@@ -7,6 +7,7 @@ import 'package:flutter/scheduler.dart';
 import '../services/device_performance.dart';
 import '../services/settings_service.dart';
 import '../theme/theme_halo_tokens.dart';
+import '../utils/platform_detector.dart';
 
 /// Color palettes and token metadata for [FocusHaloVariant].
 @immutable
@@ -83,13 +84,51 @@ class FocusHaloController {
   BuildContext? _focusedContext;
   double? _focusedRadius;
   FocusHaloRectBuilder? _focusedRectBuilder;
+  final Set<BuildContext> _inlineContexts = <BuildContext>{};
   final ValueNotifier<int> revision = ValueNotifier<int>(0);
 
-  void setHovered(
-    BuildContext context, {
-    double borderRadius = 12.0,
-    FocusHaloRectBuilder? rectBuilder,
-  }) {
+  void registerInlineContext(BuildContext context) {
+    if (_inlineContexts.add(context)) {
+      revision.value++;
+    }
+  }
+
+  void unregisterInlineContext(BuildContext context) {
+    if (_inlineContexts.remove(context)) {
+      revision.value++;
+    }
+  }
+
+  bool hasInlineFocusFor(FocusNode? primaryFocus) {
+    if (_inlineContexts.isEmpty) return false;
+    final primaryCtx = primaryFocus?.context;
+    if (primaryCtx == null || !primaryCtx.mounted) return false;
+
+    _inlineContexts.removeWhere((c) => !c.mounted);
+    for (final inlineCtx in _inlineContexts) {
+      if (identical(inlineCtx, primaryCtx)) return true;
+      var related = false;
+      primaryCtx.visitAncestorElements((ancestor) {
+        if (identical(ancestor, inlineCtx)) {
+          related = true;
+          return false;
+        }
+        return true;
+      });
+      if (related) return true;
+      inlineCtx.visitAncestorElements((ancestor) {
+        if (identical(ancestor, primaryCtx)) {
+          related = true;
+          return false;
+        }
+        return true;
+      });
+      if (related) return true;
+    }
+    return false;
+  }
+
+  void setHovered(BuildContext context, {double borderRadius = 12.0, FocusHaloRectBuilder? rectBuilder}) {
     if (_hoveredContext == context && _hoveredRadius == borderRadius && _hoveredRectBuilder == rectBuilder) return;
     _hoveredContext = context;
     _hoveredRadius = borderRadius;
@@ -105,11 +144,7 @@ class FocusHaloController {
     revision.value++;
   }
 
-  void setFocused(
-    BuildContext context, {
-    double borderRadius = 12.0,
-    FocusHaloRectBuilder? rectBuilder,
-  }) {
+  void setFocused(BuildContext context, {double borderRadius = 12.0, FocusHaloRectBuilder? rectBuilder}) {
     if (_focusedContext == context && _focusedRadius == borderRadius && _focusedRectBuilder == rectBuilder) return;
     _focusedContext = context;
     _focusedRadius = borderRadius;
@@ -157,10 +192,7 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
   @override
   void initState() {
     super.initState();
-    _rotationController = AnimationController(
-      vsync: this,
-      duration: const Duration(milliseconds: 2400),
-    );
+    _rotationController = AnimationController(vsync: this, duration: const Duration(milliseconds: 2400));
     _visibilityController = AnimationController(
       vsync: this,
       duration: DevicePerformance.isReduced ? Duration.zero : _transitionDuration,
@@ -255,6 +287,15 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
 
     final screenSize = _overlayViewportSize();
     final primary = FocusManager.instance.primaryFocus;
+
+    // If an inline FocusHalo widget already renders the halo directly on the
+    // focused widget, keep the fallback root overlay hidden (unless hovered).
+    final hoveredCtx = FocusHaloController.instance._hoveredContext;
+    if ((hoveredCtx == null || !hoveredCtx.mounted) && FocusHaloController.instance.hasInlineFocusFor(primary)) {
+      _updateTarget(null, null, null, 12.0, strictLeafSize: false);
+      return;
+    }
+
     BuildContext? nextCtx;
     FocusHaloRectBuilder? nextRectBuilder;
     Rect? nextRect;
@@ -262,20 +303,17 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
     bool nextStrictLeafSize = false;
 
     // 1. Explicit pointer hover target (must be on the current route).
-    final hoveredCtx = FocusHaloController.instance._hoveredContext;
     if (hoveredCtx != null && hoveredCtx.mounted && _isOnCurrentRoute(hoveredCtx)) {
       final hoveredBuilder = FocusHaloController.instance._hoveredRectBuilder;
       nextRect = _resolveTargetRect(hoveredCtx, screenSize, rectBuilder: hoveredBuilder);
       if (nextRect != null) {
         nextCtx = hoveredCtx;
         nextRectBuilder = hoveredBuilder;
-        nextRadius = FocusHaloController.instance._hoveredRadius ?? _estimateRadius(nextRect);
+        nextRadius = FocusHaloController.instance._hoveredRadius ?? _resolveTargetRadius(hoveredCtx, nextRect);
       }
     }
 
-    // 2. Explicit focused leaf widget, ONLY if it is on the current route and
-    //    actually owns (or encloses) primaryFocus. If focus moved to another
-    //    menu/sidebar/dialog, prune the stale context immediately.
+    // 2. Explicit focused leaf widget (used for custom rect builders like slider knobs).
     if (nextRect == null) {
       final focusedCtx = FocusHaloController.instance._focusedContext;
       if (focusedCtx != null) {
@@ -285,7 +323,7 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
           if (nextRect != null) {
             nextCtx = focusedCtx;
             nextRectBuilder = focusedBuilder;
-            nextRadius = FocusHaloController.instance._focusedRadius ?? _estimateRadius(nextRect);
+            nextRadius = FocusHaloController.instance._focusedRadius ?? _resolveTargetRadius(focusedCtx, nextRect);
           }
         } else {
           FocusHaloController.instance._focusedContext = null;
@@ -295,8 +333,8 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
       }
     }
 
-    // 3. Fallback to primaryFocus only if it is a leaf FocusNode on the current
-    //    route (never a FocusScopeNode or large container).
+    // 3. Fallback to primaryFocus only for un-wrapped Material controls (ChoiceChip,
+    //    FilledButton, IconButton, TextField) on the current route.
     if (nextRect == null) {
       final focusCtx = primary?.context;
       if (primary != null &&
@@ -307,7 +345,7 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
         nextRect = _resolveTargetRect(focusCtx, screenSize, strictLeafSize: true);
         if (nextRect != null) {
           nextCtx = focusCtx;
-          nextRadius = _estimateRadius(nextRect);
+          nextRadius = _resolveTargetRadius(focusCtx, nextRect);
           nextStrictLeafSize = true;
         }
       }
@@ -339,12 +377,12 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
     final size = renderObject.size;
     if (size.isEmpty) return null;
 
-    // Never highlight a full-screen or container-sized region (homescreen, scroll viewport, video surface).
+    // Never highlight a full-screen or container-sized region (homescreen, TV rail, scroll viewport, video surface).
     if (screenSize != null) {
-      final maxW = strictLeafSize ? screenSize.width * 0.85 : screenSize.width * 0.90;
-      final maxH = strictLeafSize ? screenSize.height * 0.65 : screenSize.height * 0.85;
+      final maxW = strictLeafSize ? screenSize.width * 0.65 : screenSize.width * 0.90;
+      final maxH = strictLeafSize ? screenSize.height * 0.30 : screenSize.height * 0.85;
       if (size.width >= maxW && size.height >= maxH) return null;
-      if (strictLeafSize && size.height >= screenSize.height * 0.65) return null;
+      if (strictLeafSize && size.height >= screenSize.height * 0.55) return null;
     }
 
     final overlayBox = context.findRenderObject() as RenderBox?;
@@ -359,8 +397,86 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
     return rect;
   }
 
-  double _estimateRadius(Rect rect) {
-    if (rect.height <= 56 && rect.width > rect.height * 1.8) {
+  /// Extracts the actual corner radius from the focused Material/button/chip
+  /// widget tree so fallback halos hug circular, pill, and rounded buttons.
+  double _resolveTargetRadius(BuildContext targetCtx, Rect rect) {
+    double? detected;
+    double? radiusFromShape(ShapeBorder? shape) {
+      if (shape is CircleBorder || shape is StadiumBorder) {
+        return rect.shortestSide / 2;
+      }
+      if (shape is RoundedRectangleBorder) {
+        final r = shape.borderRadius.resolve(Directionality.maybeOf(targetCtx) ?? TextDirection.ltr);
+        return r.topLeft.x;
+      }
+      return null;
+    }
+
+    bool inspectWidget(Widget w) {
+      if (w is IconButton || w is FloatingActionButton || w is CircleAvatar) {
+        detected = rect.shortestSide / 2;
+        return true;
+      }
+      if (w is RawChip || w is ChoiceChip || w is FilterChip || w is ActionChip || w is InputChip) {
+        detected = (w is ChoiceChip ? radiusFromShape(w.shape) : null) ?? 10.0;
+        return true;
+      }
+      if (w is FilledButton || w is ElevatedButton || w is OutlinedButton || w is TextButton) {
+        final style = (w as ButtonStyleButton).style;
+        final shape = style?.shape?.resolve({});
+        detected = radiusFromShape(shape) ?? rect.shortestSide / 2;
+        return true;
+      }
+      if (w is Material) {
+        final r = radiusFromShape(w.shape);
+        if (r != null) {
+          detected = r;
+          return true;
+        }
+        final br = w.borderRadius?.resolve(Directionality.maybeOf(targetCtx) ?? TextDirection.ltr);
+        if (br != null) {
+          detected = br.topLeft.x;
+          return true;
+        }
+      }
+      if (w is Container && w.decoration is BoxDecoration) {
+        final dec = w.decoration as BoxDecoration;
+        if (dec.shape == BoxShape.circle) {
+          detected = rect.shortestSide / 2;
+          return true;
+        }
+        final br = dec.borderRadius?.resolve(Directionality.maybeOf(targetCtx) ?? TextDirection.ltr);
+        if (br != null) {
+          detected = br.topLeft.x;
+          return true;
+        }
+      }
+      return false;
+    }
+
+    if (!inspectWidget(targetCtx.widget)) {
+      targetCtx.visitAncestorElements((el) {
+        if (inspectWidget(el.widget)) return false;
+        // Stop walking once we leave the local control subtree.
+        return el.widget is! Material && el.widget is! ListTile;
+      });
+    }
+    if (detected == null) {
+      void walkChildren(Element el, int depth) {
+        if (detected != null || depth > 4) return;
+        if (inspectWidget(el.widget)) return;
+        el.visitChildren((child) => walkChildren(child, depth + 1));
+      }
+
+      targetCtx.visitChildElements((child) => walkChildren(child, 0));
+    }
+
+    if (detected != null) return detected!;
+    // Fallback heuristic: square icon buttons are circular; wider pills are stadium.
+    if ((rect.width - rect.height).abs() <= 6.0 && rect.height <= 64.0) {
+      return rect.shortestSide / 2;
+    }
+    if (rect.height <= 56 && rect.width >= rect.height * 1.35) {
       return rect.height / 2;
     }
     return 12.0;
@@ -465,10 +581,7 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
                 child: IgnorePointer(
                   child: RepaintBoundary(
                     child: AnimatedBuilder(
-                      animation: Listenable.merge([
-                        _visibilityAnimation,
-                        if (tokens.isGradient) _rotationController,
-                      ]),
+                      animation: Listenable.merge([_visibilityAnimation, if (tokens.isGradient) _rotationController]),
                       builder: (context, _) {
                         // Re-measure live target geometry each animation tick so
                         // route transitions, sidebar slides, card scale animations,
@@ -487,7 +600,7 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
                           if (paintRect != null) {
                             _lastVisibleRect = paintRect;
                             if (_targetStrictLeafSize) {
-                              paintRadius = _estimateRadius(paintRect);
+                              paintRadius = _resolveTargetRadius(liveCtx, paintRect);
                             }
                           }
                         } else if (_targetRect == null) {
@@ -506,7 +619,7 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
                             borderRadius: paintRadius,
                             tokens: tokens,
                             progress: progress,
-                            reducedEffects: DevicePerformance.isReduced,
+                            reducedEffects: DevicePerformance.isReduced || PlatformDetector.isTV(),
                             // Positive angle rotates the SweepGradient clockwise.
                             angle: tokens.isGradient ? _rotationController.value * 2 * math.pi : 0.0,
                           ),
@@ -573,10 +686,7 @@ class _HaloPaintCache {
     }
     final colors = tokens.gradientColors;
     final outer = _cachedOuterRRect!.outerRect;
-    if (_cachedShader == null ||
-        _shaderRect != outer ||
-        _shaderAngle != angle ||
-        !listEquals(_shaderColors, colors)) {
+    if (_cachedShader == null || _shaderRect != outer || _shaderAngle != angle || !listEquals(_shaderColors, colors)) {
       _shaderRect = outer;
       _shaderAngle = angle;
       _shaderColors = colors;
