@@ -1,111 +1,41 @@
 <h1>
-  <img src="assets/plezy.png" alt="Plezy Logo" height="24" style="vertical-align: middle;" />
-  Plezy
+  <img src="assets/plezy.png" alt="Frenzy Logo" height="28" style="vertical-align: middle;" />
+  Frenzy
 </h1>
 
-A modern client for Plex, Jellyfin, and Emby on desktop, mobile, and TV. Built with Flutter for native performance and a clean interface.
+**Frenzy** is a Fire TV–focused fork of [Plezy](https://github.com/edde746/plezy) — a modern Flutter client for Plex, Jellyfin, and Emby on TV, desktop, and mobile — featuring an animated Theme Studio with a real-time GPU smoke shader, an inline D-pad Focus Halo system, subtitle styling presets, hybrid Dolby Vision-to-HDR fallback on ExoPlayer, and cold-start Plex connection reliability fixes.
 
 <p>
-  <a href="https://plezy.app">Website</a> ·
-  <a href="https://plezy.app/#screenshots">Screenshots</a> ·
+  <a href="#what-makes-frenzy-different-from-plezy">What's Different from Plezy</a> ·
   <a href="#download">Download</a> ·
-  <a href="CONTRIBUTING.md">Contributing</a> ·
+  <a href="#features">Features</a> ·
+  <a href="#building-from-source">Building from Source</a> ·
   <a href="LICENSE">License</a>
 </p>
 
-<p align="center">
-  <img src="assets/readme-showcase.webp" alt="Plezy mobile screenshots" width="900" />
-</p>
+## What Makes Frenzy Different from Plezy
+
+Frenzy tracks upstream [`edde746/plezy`](https://github.com/edde746/plezy) hourly and builds on top of it with enhancements tuned for Fire TV Stick / Android TV and living-room setups:
+
+- **Unified Theme Studio & Animated Themes (`420 Pepe Haze`):** Replaces the separate theme/halo menus with a single **Settings → Appearance → Theme** studio combining classic themes, 10 neon/dark palettes, 7 animated gradient themes (`Pepe Haze`, `Aurora`, `Synthwave`, `Cyber Pulse`, `Obsidian Gold`, `Crimson Ember`, `Oceanic`) + a 3-color Custom Color Mixer, animation speed control, and translucent glassmorphic UI chrome.
+- **Real-Time GPU GLSL Smoke Shader:** `420 Pepe Haze` renders a lightweight domain-warped smoke shader (`shaders/smoke_420.frag`) over custom 16:9 artwork and automatically pauses/hides during playback so native Android `SurfaceView` video punches through cleanly.
+- **Inline D-Pad Focus Halo:** Hardware-accelerated rotating gradient Focus Halo rendered directly onto focused cards, tiles, pills, and settings groups with matching corner radii and zero-lag D-pad traversal (with blur disabled on TV for smooth frame pacing).
+- **Prioritize HDR over Dolby Vision (ExoPlayer + MPV):** Toggle in **Settings → Video Playback → Video & Display** that strips Dolby Vision RPU/EL NALs (`types 62/63`) and DV config data on hybrid **Profile 7** and **Profile 8** streams to force clean **HDR10 / HDR10+ / HLG** output on TVs where HDR looks better than DV (while keeping DV-only Profile 5 untouched, and preferring non-DV HDR copies on multi-version titles).
+- **Subtitle Color & Position Presets:** **Settings → Video Playback → Subtitle Styling** replaces hex/number-only prompts with a live-preview 10-color preset picker + custom `#RRGGBB` entry, and common vertical position presets (`Top 0%` to `Bottom 100%` / `110%`) + custom `%` entry.
+- **ExoPlayer & Audio Tuning for Fire TV:** Replaces Cronet with `OkHttpDataSource` in ExoPlayer for faster TLS/HTTP2 startup, tunes buffer/DV bridge defaults for Fire TV devices, prefers compatible AC3/EAC3 tracks when lossless audio isn't supported, and fixes TV sidebar hover glitches.
+- **Cold-Start Connection Reliability & Separate Package ID:** Fixes false offline disconnects during cold-start Plex profile/resource reconciliation (`GET /identity` fallback, in-place online client reuse, and post-reconcile offline retries). Ships under `com.edde746.plezy.firetv` with updates pointed at [`xx8008/frenzy`](https://github.com/xx8008/frenzy/releases) so it installs side-by-side with stock Plezy.
 
 ## Download
 
-<a href='https://apps.apple.com/app/apple-store/id6754315964?pt=128238902&ct=GitHub&mt=8'><img height='60' alt='Download on the App Store' src='./assets/app-store-badge.png'/></a>
-<a href='https://play.google.com/store/apps/details?id=com.edde746.plezy&referrer=utm_source%3Dgithub%26utm_campaign%3Dreadme_badge'><img height='60' alt='Get it on Google Play' src='./assets/play-store-badge.png'/></a>
-<a href='https://www.amazon.com/gp/product/B0GK65CVS1'><img height='60' alt='Available at the Amazon App Store' src='./assets/amazon-badge.png'/></a>
-<a href='https://get.microsoft.com/installer/download/9n5r1s1t68h7?referrer=appbadge&cid=github'><img height='60' alt='Get it from Microsoft' src='./assets/microsoft-badge.png'/></a>
+Prebuilt releases are published automatically on the [Frenzy Releases page](https://github.com/xx8008/frenzy/releases/latest):
 
 | Platform | Download |
 | --- | --- |
-| macOS | [DMG (x64, arm64)](https://github.com/edde746/plezy/releases/latest/download/plezy-macos.dmg) |
-| Linux x64 | [.deb](https://github.com/edde746/plezy/releases/latest/download/plezy-linux-x64.deb) · [.rpm](https://github.com/edde746/plezy/releases/latest/download/plezy-linux-x64.rpm) · [.pkg.tar.zst](https://github.com/edde746/plezy/releases/latest/download/plezy-linux-x64.pkg.tar.zst) · [.flatpak](https://github.com/edde746/plezy/releases/latest/download/plezy-linux-x64.flatpak) · [.AppImage](https://github.com/edde746/plezy/releases/latest/download/plezy-linux-x64.AppImage) · [portable tar.gz](https://github.com/edde746/plezy/releases/latest/download/plezy-linux-x64.tar.gz) |
-| Linux arm64 | [.deb](https://github.com/edde746/plezy/releases/latest/download/plezy-linux-arm64.deb) · [.rpm](https://github.com/edde746/plezy/releases/latest/download/plezy-linux-arm64.rpm) · [.pkg.tar.zst](https://github.com/edde746/plezy/releases/latest/download/plezy-linux-arm64.pkg.tar.zst) · [.flatpak](https://github.com/edde746/plezy/releases/latest/download/plezy-linux-arm64.flatpak) · [.AppImage](https://github.com/edde746/plezy/releases/latest/download/plezy-linux-arm64.AppImage) · [portable tar.gz](https://github.com/edde746/plezy/releases/latest/download/plezy-linux-arm64.tar.gz) |
-
-<details>
-<summary>Install with a package manager</summary>
-
-### macOS — Homebrew
-
-```bash
-brew install --cask plezy
-```
-
-Installed from the old `edde746/plezy` tap? After `brew update` moves Plezy to the official cask, run `brew untap edde746/plezy`.
-
-### Windows — WinGet
-
-```bash
-winget install edde746.Plezy
-```
-
-### Linux — Flatpak
-
-Install Flatpak with your distribution's package manager, download the bundle for your architecture above, then run:
-
-```bash
-flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
-flatpak install --user flathub org.freedesktop.Platform//25.08
-flatpak install --user ./plezy-linux-x64.flatpak
-flatpak run com.edde746.plezy
-```
-
-On arm64, install `plezy-linux-arm64.flatpak`.
-
-<details>
-<summary>Sandbox, playback, and folder access</summary>
-
-- Not on Flathub — the remote supplies the Freedesktop runtime only.
-- Video playback needs a Wayland session; a pure X11 session shows the interface but cannot create the video plane.
-- No host or home filesystem access; app data lives in `~/.var/app/com.edde746.plezy/`. Add host folders through the desktop file chooser portal, and keep download folders writable.
-- Network, display, audio, and device access are enabled. `--device=all` (Flatpak 1.14 compatibility) exposes more than GPUs and controllers; session-bus access stays filtered.
-
-</details>
-
-### Linux — AppImage
-
-Download the AppImage for your architecture above, then run:
-
-```bash
-chmod +x plezy-linux-x64.AppImage
-./plezy-linux-x64.AppImage
-```
-
-[Gear Lever](https://flathub.org/apps/it.mijorus.gearlever) and AppImageUpdate update it from the latest release. Without FUSE, add `--appimage-extract-and-run`.
-
-### Arch Linux — Pacman
-
-[Distribution package](https://archlinux.org/packages/extra/x86_64/plezy/).
-
-```bash
-sudo pacman -S plezy
-```
-
-### Fedora / Red Hat — DNF
-
-[Installation instructions](https://github.com/aldobarr/plezy-rpm) · Community repository by [@aldobarr](https://github.com/aldobarr).
-
-### Nix
-
-[Community package](https://search.nixos.org/packages?channel=unstable&query=plezy) maintained by [@mio-19](https://github.com/mio-19) and [@MiniHarinn](https://github.com/MiniHarinn).
-
-### aerynOS — Moss
-
-[Distribution package](https://github.com/aerynOS/recipes/tree/main/p/plezy).
-
-```bash
-sudo moss pad plezy
-```
-
-</details>
+| Android TV / Fire TV (32-bit ARM, e.g. Firestick) | [`frenzy-armeabi-v7a.apk`](https://github.com/xx8008/frenzy/releases/latest/download/frenzy-armeabi-v7a.apk) |
+| Android / Modern Android TV (64-bit ARM) | [`frenzy-arm64-v8a.apk`](https://github.com/xx8008/frenzy/releases/latest/download/frenzy-arm64-v8a.apk) |
+| Android (Universal APK) | [`frenzy-universal.apk`](https://github.com/xx8008/frenzy/releases/latest/download/frenzy-universal.apk) |
+| Windows (x64) | [Installer (`plezy-windows-installer.exe`)](https://github.com/xx8008/frenzy/releases/latest/download/plezy-windows-installer.exe) · [Portable (`plezy-windows-x64-portable.7z`)](https://github.com/xx8008/frenzy/releases/latest/download/plezy-windows-x64-portable.7z) |
+| Linux (x64) | [Latest Linux packages on Releases](https://github.com/xx8008/frenzy/releases/latest) |
 
 ## Features
 
@@ -243,8 +173,8 @@ On iOS, use the Open URLs action in Shortcuts.
 ### Setup
 
 ```bash
-git clone https://github.com/edde746/plezy.git
-cd plezy
+git clone https://github.com/xx8008/frenzy.git
+cd frenzy
 flutter pub get
 scripts/codegen.sh
 flutter run
@@ -323,9 +253,9 @@ python3 scripts/maestro/run_maestro.py basic
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for development workflow, formatting, tests, and translation guidelines.
 
-## License
+## License & Upstream
 
-Plezy is licensed under [GPL-3.0](LICENSE). The license covers the code, not the Plezy name or logo; forks distributed beyond personal use must follow [TRADEMARKS.md](TRADEMARKS.md).
+Frenzy is a fork of [Plezy](https://github.com/edde746/plezy) by `edde746`, licensed under [GPL-3.0](LICENSE). The license covers the code, not the Plezy name or logo; see [TRADEMARKS.md](TRADEMARKS.md).
 
 ## Acknowledgments
 

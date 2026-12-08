@@ -148,6 +148,7 @@ class ExoPlayerPlugin :
   // PlayerAndroid.setProperty), so the fallback core has to be seeded from the
   // last configured value or it loses the fork's P7/P5 handling entirely.
   private var dvConversionMode = "auto"
+  private var dolbyVisionOutput = true
   private var currentExternalSubtitles: List<Map<String, Any?>>? = null
 
   // FlutterPlugin
@@ -185,6 +186,7 @@ class ExoPlayerPlugin :
     pendingMpvProperties.clear()
     audioPassthroughRequested = false
     dvConversionMode = "auto"
+    dolbyVisionOutput = true
     if (clearActivity) {
       activity = null
       activityBinding = null
@@ -267,6 +269,7 @@ class ExoPlayerPlugin :
       "setBoxFitMode" -> handleSetBoxFitMode(call, result)
       "setVideoZoom" -> handleSetVideoZoom(call, result)
       "setDvConversionMode" -> handleSetDvConversionMode(call, result)
+      "setDolbyVisionOutput" -> handleSetDolbyVisionOutput(call, result)
       "setAudioNormalization" -> handleSetAudioNormalization(call, result)
       "setAudioPassthrough" -> handleSetAudioPassthrough(call, result)
       "setAudioDownmix" -> handleSetAudioDownmix(call, result)
@@ -304,6 +307,8 @@ class ExoPlayerPlugin :
 
     val tunnelingEnabled = call.argument<Boolean>("tunnelingEnabled") ?: false
     dvConversionMode = call.argument<String>("dvConversionMode") ?: "auto"
+    dolbyVisionOutput = call.argument<Boolean>("dolbyVisionOutput") ?: true
+    pendingMpvProperties["dolby-vision-output"] = if (dolbyVisionOutput) "yes" else "no"
     val audioPassthroughEnabled = call.argument<Boolean>("audioPassthroughEnabled") ?: false
     val assVideoLatencyFrames = call.argument<Int>("assVideoLatencyFrames") ?: 0
     val subtitleRenderScale = call.argument<Double>("subtitleRenderScale")?.toFloat() ?: 1.0f
@@ -352,7 +357,8 @@ class ExoPlayerPlugin :
         val success = core.initialize(
           tunnelingEnabled = tunnelingEnabled,
           audioPassthroughEnabled = audioPassthroughEnabled,
-          bufferTier = bufferTier
+          bufferTier = bufferTier,
+          dolbyVisionOutput = dolbyVisionOutput
         )
         if (!success) {
           if (playerCore === core) playerCore = null
@@ -1162,6 +1168,25 @@ class ExoPlayerPlugin :
         result.error("INVALID_ARGS", "Invalid DV conversion mode: $mode", null)
       }
     } ?: result.error("NO_ACTIVITY", "Activity not available", null)
+  }
+
+  private fun handleSetDolbyVisionOutput(call: MethodCall, result: MethodChannel.Result) {
+    val enabled = call.argument<Boolean>("enabled")
+    if (enabled == null) {
+      result.error("INVALID_ARGS", "Missing 'enabled'", null)
+      return
+    }
+    dolbyVisionOutput = enabled
+    val propValue = if (enabled) "yes" else "no"
+    pendingMpvProperties["dolby-vision-output"] = propValue
+    if (usingMpvFallback) {
+      handleFallbackMpvProperty("dolby-vision-output", propValue, result, true)
+      return
+    }
+    activity?.runOnUiThread {
+      playerCore?.setDolbyVisionOutput(enabled)
+      result.success(true)
+    } ?: result.success(true)
   }
 
   private fun handleSetAudioNormalization(call: MethodCall, result: MethodChannel.Result) {

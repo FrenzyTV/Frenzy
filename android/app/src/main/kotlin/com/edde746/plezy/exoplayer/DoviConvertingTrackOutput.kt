@@ -28,7 +28,8 @@ import androidx.media3.extractor.TrackOutput
 class DoviConvertingTrackOutput(
   delegate: TrackOutput,
   private val dvMode: DvConversionMode = DvConversionMode.HEVC_STRIP,
-  private val emitLog: ((String, String, String) -> Unit)? = null
+  private val emitLog: ((String, String, String) -> Unit)? = null,
+  private val forceHdrOverDv: Boolean = false
 ) : BufferedTransformingTrackOutput(delegate, INITIAL_BUFFER_SIZE) {
 
   companion object {
@@ -43,6 +44,10 @@ class DoviConvertingTrackOutput(
 
   var conversionActive = false
     private set
+  var detectedSourceProfile: Int? = null
+    private set
+  private val effectiveMode: DvConversionMode
+    get() = if (forceHdrOverDv) DvConversionMode.HEVC_STRIP else dvMode
   var strippedNalCount = 0L
     private set
   var strippedRpuNalCount = 0L
@@ -78,11 +83,16 @@ class DoviConvertingTrackOutput(
   override fun format(format: Format) {
     if (!conversionActive) {
       val codecs = format.codecs
-      if (isDvProfile7Codec(codecs)) {
+      val hybridProfile = hybridDvProfile(codecs)
+      val activeMode = effectiveMode
+      val shouldProcess = (forceHdrOverDv && hybridProfile != null) ||
+        (activeMode != DvConversionMode.DISABLED && hybridProfile == 7)
+      if (shouldProcess && hybridProfile != null) {
         val codecString = codecs ?: ""
         conversionActive = true
-        logInfo("DV Profile 7 detected ($codecString), mode=$dvMode")
-        when (dvMode) {
+        detectedSourceProfile = hybridProfile
+        logInfo("DV Profile $hybridProfile detected ($codecString), mode=$activeMode, forceHdrOverDv=$forceHdrOverDv")
+        when (activeMode) {
           DvConversionMode.DV81 -> logInfo("DV81: Kodi-style libdovi conversion (convert RPU type 62, drop EL type 63)")
           DvConversionMode.HEVC_STRIP -> logInfo("HEVC_STRIP: Kodi-compatible strip (drop RPU type 62 and EL type 63 only)")
           else -> Unit
@@ -94,7 +104,7 @@ class DoviConvertingTrackOutput(
         )
         val strippedInitializationData = stripInitializationData(format.initializationData)
 
-        val newFormat = when (dvMode) {
+        val newFormat = when (activeMode) {
           DvConversionMode.DV81 -> {
             // Parse DV level from codec string: "dvhe.07.06" → 6
             val level = codecString.split('.').getOrNull(2)?.toIntOrNull() ?: 6
@@ -577,11 +587,16 @@ class DoviConvertingTrackOutput(
   }
 
   /** Classify a NAL at sampleBuf[offset..offset+len) without copying. */
-  private fun processNalInline(offset: Int, len: Int): NalAction = classifyNal(inputBuffer, offset, len, convertRpu = dvMode == DvConversionMode.DV81)
+  private fun processNalInline(offset: Int, len: Int): NalAction =
+    classifyNal(inputBuffer, offset, len, convertRpu = effectiveMode == DvConversionMode.DV81)
 
-  private fun isDvProfile7Codec(codecs: String?): Boolean {
-    val normalized = codecs?.lowercase() ?: return false
-    return normalized.startsWith("dvhe.07") || normalized.startsWith("dvh1.07")
+  private fun hybridDvProfile(codecs: String?): Int? {
+    val normalized = codecs?.lowercase() ?: return null
+    return when {
+      normalized.startsWith("dvhe.07") || normalized.startsWith("dvh1.07") -> 7
+      normalized.startsWith("dvhe.08") || normalized.startsWith("dvh1.08") -> 8
+      else -> null
+    }
   }
 
   private fun classifyNal(data: ByteArray, offset: Int, len: Int, convertRpu: Boolean): NalAction {

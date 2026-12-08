@@ -15,6 +15,7 @@ class PlayerAndroid extends PlayerBase {
   String _bufferTier = 'auto';
   bool _tunnelingEnabled = false;
   String _dvConversionMode = 'auto';
+  bool _dolbyVisionOutput = true;
   bool _audioNormalizationEnabled = false;
   bool _audioPassthroughEnabled = false;
   bool _downmixEnabled = false;
@@ -116,6 +117,7 @@ class PlayerAndroid extends PlayerBase {
         'bufferTier': _bufferTier,
         'tunnelingEnabled': _tunnelingEnabled,
         'dvConversionMode': _dvConversionMode,
+        'dolbyVisionOutput': _dolbyVisionOutput,
         'audioPassthroughEnabled': _audioPassthroughEnabled,
         // Cheap (32-bit) TV boxes run the hardware video path a frame behind a GL
         // subtitle overlay; render the ASS one frame earlier there to realign.
@@ -332,6 +334,14 @@ class PlayerAndroid extends PlayerBase {
         await _applyWhenInitialized(
           () => invoke('setDvConversionMode', {'mode': value}),
           () => _dvConversionMode == value,
+        );
+        break;
+      case 'dolby-vision-output':
+        final allowed = value != 'no';
+        _dolbyVisionOutput = allowed;
+        await _applyWhenInitialized(
+          () => invoke('setDolbyVisionOutput', {'enabled': allowed}),
+          () => _dolbyVisionOutput == allowed,
         );
         break;
       case 'sub-visibility':

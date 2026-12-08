@@ -7,6 +7,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../media/media_item.dart';
+import '../media/media_stream.dart';
 import '../media/media_version.dart';
 import '../media/media_version_preference.dart';
 import '../mpv/mpv.dart';
@@ -381,7 +382,21 @@ Future<bool?> navigateToVideoPlayer(
   }
   if (!launchCurrent()) return null;
   final preferredVersion = savedVersion;
-  final mediaIndex = selectedMediaIndex ?? downloadedMediaIndex ?? roomVersion?.index ?? preferredVersion?.index ?? 0;
+  final autoHdrVersionIndex =
+      selectedMediaIndex == null &&
+          selectedMediaSourceId == null &&
+          downloadedMediaIndex == null &&
+          roomVersion == null &&
+          preferredVersion == null
+      ? _preferredHdrVersionIndex(metadata)
+      : null;
+  final mediaIndex =
+      selectedMediaIndex ??
+      downloadedMediaIndex ??
+      roomVersion?.index ??
+      preferredVersion?.index ??
+      autoHdrVersionIndex ??
+      0;
   final mediaSourceId =
       selectedMediaSourceId ?? downloadedMediaSourceId ?? roomVersion?.sourceId ?? preferredVersion?.sourceId;
 
@@ -659,4 +674,44 @@ Future<bool> navigateToWatchTogetherPlayback(BuildContext context, WatchCopy cop
   }
   unawaited(navigateToVideoPlayer(context, metadata: metadata, watchTogetherCopy: copy));
   return true;
+}
+
+/// When "Prioritize HDR over Dolby Vision" is enabled and an item exposes
+/// multiple versions (e.g. a Dolby Vision version alongside an HDR10 version),
+/// prefer a non-DV HDR version at the highest available resolution.
+int? _preferredHdrVersionIndex(MediaItem item) {
+  if (!SettingsService.instance.read(SettingsService.disableDolbyVision)) return null;
+  final versions = item.mediaVersions;
+  if (versions == null || versions.length < 2) return null;
+
+  MediaStream? primaryVideoStream(MediaVersion version) {
+    for (final part in version.parts) {
+      for (final stream in part.streams) {
+        if (stream.kind == MediaStreamKind.video) return stream;
+      }
+    }
+    return null;
+  }
+
+  final firstVideo = primaryVideoStream(versions.first);
+  if (firstVideo == null || !firstVideo.dolbyVision) return null;
+
+  int bestHeight = 0;
+  for (final version in versions) {
+    if (!version.isPlayable) continue;
+    final h = version.resolutionHeight ?? 0;
+    if (h > bestHeight) bestHeight = h;
+  }
+
+  for (var i = 0; i < versions.length; i++) {
+    final version = versions[i];
+    if (!version.isPlayable) continue;
+    final h = version.resolutionHeight ?? 0;
+    if (bestHeight > 0 && h < bestHeight) continue;
+    final video = primaryVideoStream(version);
+    if (video != null && video.hdr && !video.dolbyVision) {
+      return i;
+    }
+  }
+  return null;
 }

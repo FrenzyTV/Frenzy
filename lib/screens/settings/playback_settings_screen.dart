@@ -57,12 +57,10 @@ class PlaybackSettingsScreen extends StatelessWidget {
             (Platform.isMacOS && svc.read(SettingsService.matchRefreshRate)) ||
             (Platform.isAndroid &&
                 (svc.read(SettingsService.matchContentFrameRate) || svc.read(SettingsService.matchContentResolution)));
-        // Android mpv and Apple TV only: ExoPlayer is not taking new features, and
-        // elsewhere no Dolby Vision signal ever reaches the display.
-        final showDisableDolbyVision = (Platform.isAndroid && !exoActive) || PlatformDetector.isAppleTV();
-        // With Dolby Vision disabled mpv strips every Profile 7 file, so the
-        // conversion choices would change nothing.
-        final showDvConversionMode = Platform.isAndroid && (exoActive || !svc.read(SettingsService.disableDolbyVision));
+        // Active on Android (ExoPlayer & mpv) and Apple TV; Profile 5 has no HDR10/HLG base layer so it stays DV.
+        final showDisableDolbyVision = Platform.isAndroid || PlatformDetector.isAppleTV();
+        // With HDR prioritized over DV, hybrid P7/P8 streams strip DV to HDR10/HLG so P7 conversion choices are inactive.
+        final showDvConversionMode = Platform.isAndroid && !svc.read(SettingsService.disableDolbyVision);
 
         return SettingsPage(
           title: Text(t.settings.videoPlayback),
@@ -606,11 +604,11 @@ class PlaybackSettingsScreen extends StatelessWidget {
     subtitle: t.settings.tunneledPlaybackDescription,
   );
 
-  Widget _disableDolbyVisionTile() => SettingSwitchTile(
+  Widget _disableDolbyVisionTile() => const SettingSwitchTile(
     pref: SettingsService.disableDolbyVision,
-    icon: Symbols.hdr_off_rounded,
-    title: t.settings.disableDolbyVision,
-    subtitle: t.settings.disableDolbyVisionDescription,
+    icon: Symbols.hdr_on_rounded,
+    title: 'Prioritize HDR over Dolby Vision',
+    subtitle: 'Force hybrid Dolby Vision files to play in HDR10/HLG instead of DV (Profile 5 stays DV)',
   );
 
   Widget _dvConversionModeTile() => SettingSelectionTile<DvConversionModePreference>(

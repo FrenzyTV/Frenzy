@@ -513,6 +513,7 @@ class ExoPlayerCore(private val activity: Activity) :
   }
 
   // DV conversion state
+  @Volatile private var dolbyVisionOutput: Boolean = true
   private var dvMode: DvConversionMode = DvConversionMode.DISABLED
   private var debugDvModeOverride: DvConversionMode? = null
   private var dv7RetryAttempted = false
@@ -527,6 +528,7 @@ class ExoPlayerCore(private val activity: Activity) :
   @Volatile private var activeDoviMp4Wrapper: DoviExtractorWrapper? = null
 
   private fun getConfiguredDvMode(): DvConversionMode {
+    if (!dolbyVisionOutput) return DvConversionMode.HEVC_STRIP
     val override = debugDvModeOverride
     if (override != null) return override
 
@@ -541,7 +543,8 @@ class ExoPlayerCore(private val activity: Activity) :
     // Read-ahead depth, as the wire name Dart sends. Kept a String because `LoadControlPolicy`
     // is internal and this function is not; unrecognised names resolve to Auto, which is also
     // the default (#1816).
-    bufferTier: String = "auto"
+    bufferTier: String = "auto",
+    dolbyVisionOutput: Boolean = true
   ): Boolean {
     if (isInitialized) {
       Log.d(TAG, "Already initialized")
@@ -550,6 +553,7 @@ class ExoPlayerCore(private val activity: Activity) :
 
     tunnelingUserEnabled = tunnelingEnabled
     this.audioPassthroughEnabled = audioPassthroughEnabled
+    this.dolbyVisionOutput = dolbyVisionOutput
     this.dvMode = getConfiguredDvMode()
     displayHdrSupported = DoviBridge.displaySupportsHdr(activity)
     DoviBridge.logSupportSummary(activity)
@@ -707,13 +711,14 @@ class ExoPlayerCore(private val activity: Activity) :
       // change mode and reload without reinitializing the player.
       val wrappedExtractorsFactory = androidx.media3.extractor.ExtractorsFactory {
         val currentDvMode = this.dvMode
-        val doviEnabled = currentDvMode != DvConversionMode.DISABLED
+        val forceHdr = !this.dolbyVisionOutput
+        val doviEnabled = forceHdr || currentDvMode != DvConversionMode.DISABLED
         extractorsFactory.createExtractors().map { extractor ->
           when {
             extractor is MatroskaExtractor -> {
               val assExtractor = ZlibMatroskaExtractor(subtitleParserFactory, handler)
               val inner = if (doviEnabled) {
-                DoviExtractorWrapper(assExtractor, currentDvMode) { level, prefix, message ->
+                DoviExtractorWrapper(assExtractor, currentDvMode, forceHdr) { level, prefix, message ->
                   emitLog(level, prefix, message)
                 }.also {
                   activeDoviMkvWrapper = it
@@ -725,7 +730,7 @@ class ExoPlayerCore(private val activity: Activity) :
               CuelessSeekExtractorWrapper(inner)
             }
             doviEnabled && (extractor is Mp4Extractor || extractor is FragmentedMp4Extractor) -> {
-              DoviExtractorWrapper(extractor, currentDvMode) { level, prefix, message ->
+              DoviExtractorWrapper(extractor, currentDvMode, forceHdr) { level, prefix, message ->
                 emitLog(level, prefix, message)
               }.also {
                 activeDoviMp4Wrapper = it
@@ -1570,11 +1575,13 @@ class ExoPlayerCore(private val activity: Activity) :
   private fun buildDvPlaybackInfo(format: Format?, decoderName: String?): DvPlaybackInfo? {
     val doviTrack = activeDoviTrackOutput()
     val conversionActive = doviTrack?.conversionActive == true
-    val sourceProfile = if (conversionActive) 7 else (dolbyVisionProfile(format) ?: return null)
+    val sourceProfile = if (conversionActive) (doviTrack?.detectedSourceProfile ?: 7) else (dolbyVisionProfile(format) ?: return null)
     val decoder = decoderName ?: decoderInitName ?: getVideoDecoderInfo(format) ?: "unknown"
     val mimeType = format?.sampleMimeType
 
     val (path, reason) = when {
+      conversionActive && !dolbyVisionOutput ->
+        "P$sourceProfile -> HDR" to "Prioritize HDR is enabled; Profile $sourceProfile DV metadata stripped to HDR10/HLG base layer"
       sourceProfile == 7 && dvMode == DvConversionMode.DV81 ->
         "P7 -> P8.1" to "Profile 7 conversion is active; RPU metadata is converted to Profile 8.1"
       sourceProfile == 7 && dvMode == DvConversionMode.HEVC_STRIP ->
@@ -3681,6 +3688,17 @@ class ExoPlayerCore(private val activity: Activity) :
     if (clamped != previous) {
       emitLog("info", "ass-latency-cal", "applied offsetFrames=$clamped (was $previous), persisted")
     }
+  }
+
+  fun setDolbyVisionOutput(enabled: Boolean) {
+    if (dolbyVisionOutput == enabled) return
+    dolbyVisionOutput = enabled
+    dvMode = getConfiguredDvMode()
+    dv7RetryAttempted = false
+    activeDoviMkvWrapper = null
+    activeDoviMp4Wrapper = null
+    emitLog("info", "dv-hdr", "Dolby Vision output=${if (enabled) "allowed" else "forced-hdr"} (mode=$dvMode)")
+    reloadCurrentMediaForDvMode()
   }
 
   fun setDebugDvConversionMode(mode: String): Boolean {
