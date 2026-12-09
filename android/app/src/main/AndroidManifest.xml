@@ -6,6 +6,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:installLocation="auto">
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
 
@@ -46,7 +47,7 @@
         <!-- The activity itself has no launcher entry: the launcher components are the aliases
              below, so the app icon can be switched by enabling one alias and disabling the rest.
              Deep links stay here so they resolve whichever alias is enabled.
-             turnScreenOn lets a plezy:// link sent during the screensaver (e.g. by a home
+             turnScreenOn lets a frenzy:// link sent during the screensaver (e.g. by a home
              automation) wake the device; set at runtime it comes too late, as the activity
              is already launched behind the screensaver. -->
         <activity
@@ -69,13 +70,13 @@
             <meta-data
                 android:name="flutter_deeplinking_enabled"
                 android:value="false" />
-            <!-- Every plezy:// link, whatever its host. DeepLinkPlugin forwards the URL unchanged;
+            <!-- Every frenzy:// link, whatever its host. DeepLinkPlugin forwards the URL unchanged;
                  the grammar lives in lib/services/deep_links/deep_link.dart. -->
             <intent-filter>
                 <action android:name="android.intent.action.VIEW"/>
                 <category android:name="android.intent.category.DEFAULT"/>
                 <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:scheme="plezy"/>
+                <data android:scheme="frenzy"/>
             </intent-filter>
         </activity>
         <!-- The default icon. Keep this component name forever: it was the launcher activity before

@@ -43,25 +43,37 @@ class _UpdateAvailableDialog extends StatefulWidget {
 
 class _UpdateAvailableDialogState extends State<_UpdateAvailableDialog> {
   bool _isUpdating = false;
+  bool _needsPermission = false;
   double? _progress;
   String? _errorText;
 
-  Future<void> _startInAppUpdate(String url, String fileName) async {
+  Future<void> _startInAppUpdate(String url, String fileName, int expectedSize) async {
     setState(() {
       _isUpdating = true;
+      _needsPermission = false;
       _progress = 0.0;
       _errorText = null;
     });
     try {
-      await UpdateService.downloadAndInstallUpdate(
+      final outcome = await UpdateService.downloadAndInstallUpdate(
         url,
         fileName,
+        expectedSize: expectedSize,
         onProgress: (p) {
           if (!mounted) return;
           setState(() => _progress = p);
         },
       );
-      if (mounted) Navigator.pop(context);
+      if (!mounted) return;
+      if (outcome == 'needs_permission') {
+        setState(() {
+          _isUpdating = false;
+          _progress = null;
+          _needsPermission = true;
+        });
+      } else {
+        Navigator.pop(context);
+      }
     } catch (e) {
       if (!mounted) return;
       setState(() {
@@ -86,6 +98,7 @@ class _UpdateAvailableDialogState extends State<_UpdateAvailableDialog> {
     final releaseUrl = widget.updateInfo['releaseUrl'] as String;
     final assetUrl = widget.updateInfo['downloadAssetUrl'] as String?;
     final assetName = widget.updateInfo['downloadAssetName'] as String?;
+    final assetSize = widget.updateInfo['downloadAssetSize'] as int? ?? 0;
     final canInstallInApp = UpdateService.supportsInAppInstall && assetUrl != null && assetName != null;
 
     return AlertDialog(
@@ -114,6 +127,13 @@ class _UpdateAvailableDialogState extends State<_UpdateAvailableDialog> {
               style: Theme.of(context).textTheme.bodySmall,
             ),
           ],
+          if (_needsPermission) ...[
+            const SizedBox(height: 12),
+            Text(
+              'Allow Frenzy to install unknown apps in Settings, then tap Install.',
+              style: Theme.of(context).textTheme.bodySmall?.copyWith(color: Theme.of(context).colorScheme.primary),
+            ),
+          ],
           if (_errorText != null) ...[
             const SizedBox(height: 12),
             Text(
@@ -136,8 +156,8 @@ class _UpdateAvailableDialogState extends State<_UpdateAvailableDialog> {
           ),
         if (!_isUpdating && canInstallInApp)
           DialogActionButton(
-            onPressed: () => _startInAppUpdate(assetUrl, assetName),
-            label: _errorText != null ? 'Retry Update' : 'Update Now',
+            onPressed: () => _startInAppUpdate(assetUrl, assetName, assetSize),
+            label: _errorText != null ? 'Retry Update' : (_needsPermission ? 'Install' : 'Update Now'),
             isPrimary: true,
           ),
         if (!_isUpdating && (!canInstallInApp || _errorText != null))

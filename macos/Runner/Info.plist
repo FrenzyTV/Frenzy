@@ -27,7 +27,7 @@
 			<string>com.frenzytv.frenzy</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
-				<string>plezy</string>
+				<string>frenzy</string>
 			</array>
 		</dict>
 	</array>

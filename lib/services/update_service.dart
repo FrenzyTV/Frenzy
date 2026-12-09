@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:auto_updater/auto_updater.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:plezy/utils/app_logger.dart';
@@ -19,6 +20,7 @@ class UpdateService {
   static const String _githubRepo = 'FrenzyTV/Frenzy';
   static const String _feedUrl = 'https://cdn.jsdelivr.net/gh/edde746/plezy@appcast/appcast.xml';
   static const int _currentBuildNumber = int.fromEnvironment('APP_BUILD_NUMBER', defaultValue: 0);
+  static const MethodChannel _androidUpdaterChannel = MethodChannel('com.plezy/app_updater');
 
   static const String _keySkippedVersion = 'update_skipped_version';
   static const String _keyLastCheckTime = 'update_last_check_time';
@@ -174,7 +176,7 @@ class UpdateService {
           return null;
         }
 
-        final asset = _selectPlatformAsset(data['assets']);
+        final asset = await _selectPlatformAssetAsync(data['assets']);
 
         return {
           'hasUpdate': true,
@@ -227,6 +229,14 @@ class UpdateService {
     return _performUpdateCheck(respectCooldown: true);
   }
 
+  static Future<Map<String, dynamic>?> _selectPlatformAssetAsync(dynamic rawAssets) async {
+    if (Platform.isAndroid) {
+      final abis = await _getSupportedAndroidAbis();
+      return selectAndroidApkAsset(rawAssets as List<dynamic>?, abis);
+    }
+    return _selectPlatformAsset(rawAssets);
+  }
+
   static Map<String, dynamic>? _selectPlatformAsset(dynamic rawAssets) {
     if (rawAssets is! List || rawAssets.isEmpty) return null;
     final assets = rawAssets.whereType<Map<String, dynamic>>().toList(growable: false);
@@ -271,17 +281,57 @@ class UpdateService {
       ]);
     }
     if (Platform.isAndroid) {
-      return findByNames(const [
-        'frenzy-universal.apk',
-        'frenzy-arm64-v8a.apk',
-        'frenzy-armeabi-v7a.apk',
-      ]);
+      return selectAndroidApkAsset(assets, const []);
     }
     return null;
   }
 
+  /// Selects the best Android APK release asset for [supportedAbis].
+  @visibleForTesting
+  static Map<String, dynamic>? selectAndroidApkAsset(List<dynamic>? assets, List<String> supportedAbis) {
+    if (assets == null || assets.isEmpty) return null;
+
+    final apks = assets.whereType<Map>().map((a) => Map<String, dynamic>.from(a)).where((asset) {
+      final name = (asset['name'] as String?)?.toLowerCase() ?? '';
+      final url = asset['browser_download_url'] as String? ?? '';
+      return name.endsWith('.apk') && url.isNotEmpty;
+    }).toList();
+
+    if (apks.isEmpty) return null;
+
+    for (final rawAbi in supportedAbis) {
+      final abi = rawAbi.toLowerCase();
+      for (final asset in apks) {
+        final name = (asset['name'] as String).toLowerCase();
+        if (name == 'frenzy-$abi.apk' || name.contains('-$abi.apk')) {
+          return asset;
+        }
+      }
+    }
+
+    for (final asset in apks) {
+      final name = (asset['name'] as String).toLowerCase();
+      if (name == 'frenzy-universal.apk' || name.contains('universal')) {
+        return asset;
+      }
+    }
+
+    return apks.first;
+  }
+
+  static Future<List<String>> _getSupportedAndroidAbis() async {
+    if (!Platform.isAndroid) return const [];
+    try {
+      final abis = await _androidUpdaterChannel.invokeListMethod<String>('getSupportedAbis');
+      return abis ?? const [];
+    } catch (error) {
+      appLogger.w('Failed to query Android ABIs, falling back to universal APK', error: error);
+      return const [];
+    }
+  }
+
   /// Whether this platform supports seamless in-app download & install.
-  static bool get supportsInAppInstall => Platform.isWindows || Platform.isLinux;
+  static bool get supportsInAppInstall => Platform.isWindows || Platform.isLinux || Platform.isAndroid;
 
   /// Downloads [url] directly to a temp file and launches the platform installer.
   ///
@@ -289,44 +339,68 @@ class UpdateService {
   /// so files can be replaced cleanly and the installer relaunches Frenzy.
   /// On Linux, installs the `.deb`/`.rpm`/`.pkg.tar.zst` via `pkexec` (or opens
   /// it in the desktop software installer if `pkexec` is unavailable).
-  static Future<void> downloadAndInstallUpdate(
+  /// On Android, launches the system package installer via FileProvider, returning
+  /// `'needs_permission'` if the user was sent to Settings to allow unknown apps.
+  static Future<String> downloadAndInstallUpdate(
     String url,
     String fileName, {
+    int expectedSize = 0,
     void Function(double progress)? onProgress,
   }) async {
     final tempDir = await getTemporaryDirectory();
     final destFile = File('${tempDir.path}${Platform.pathSeparator}$fileName');
-    if (destFile.existsSync()) {
-      await destFile.delete();
+
+    // On Android, reuse an already-downloaded APK of the expected size when
+    // retrying immediately after granting "Install unknown apps".
+    final hasCachedApk = Platform.isAndroid &&
+        await destFile.exists() &&
+        expectedSize > 0 &&
+        (await destFile.length()) == expectedSize;
+
+    if (!hasCachedApk) {
+      final partFile = File('${destFile.path}.part');
+      if (await partFile.exists()) {
+        await partFile.delete();
+      }
+      if (await destFile.exists()) {
+        await destFile.delete();
+      }
+
+      final client = HttpClient();
+      try {
+        final request = await client.getUrl(Uri.parse(url));
+        request.followRedirects = true;
+        request.maxRedirects = 8;
+        request.headers.set(HttpHeaders.userAgentHeader, 'Frenzy-Updater');
+        final response = await request.close();
+        if (response.statusCode < 200 || response.statusCode >= 300) {
+          throw StateError('Download failed with HTTP ${response.statusCode}');
+        }
+
+        final total = response.contentLength > 0 ? response.contentLength : expectedSize;
+        var received = 0;
+        final sink = partFile.openWrite();
+        try {
+          await for (final chunk in response) {
+            sink.add(chunk);
+            received += chunk.length;
+            if (total > 0) {
+              onProgress?.call((received / total).clamp(0.0, 1.0));
+            }
+          }
+          await sink.flush();
+        } finally {
+          await sink.close();
+        }
+        await partFile.rename(destFile.path);
+      } finally {
+        client.close(force: true);
+      }
     }
 
-    final client = HttpClient();
-    try {
-      final request = await client.getUrl(Uri.parse(url));
-      request.followRedirects = true;
-      request.maxRedirects = 8;
-      final response = await request.close();
-      if (response.statusCode < 200 || response.statusCode >= 300) {
-        throw StateError('Download failed with HTTP ${response.statusCode}');
-      }
-
-      final total = response.contentLength;
-      var received = 0;
-      final sink = destFile.openWrite();
-      try {
-        await for (final chunk in response) {
-          sink.add(chunk);
-          received += chunk.length;
-          if (total > 0) {
-            onProgress?.call((received / total).clamp(0.0, 1.0));
-          }
-        }
-        await sink.flush();
-      } finally {
-        await sink.close();
-      }
-    } finally {
-      client.close(force: true);
+    if (Platform.isAndroid) {
+      final result = await _androidUpdaterChannel.invokeMethod<String>('installApk', {'filePath': destFile.path});
+      return result ?? 'started';
     }
 
     if (Platform.isWindows) {
@@ -353,15 +427,16 @@ class UpdateService {
       if (installArgs.isNotEmpty) {
         try {
           final result = await Process.run('pkexec', installArgs);
-          if (result.exitCode == 0) return;
+          if (result.exitCode == 0) return 'started';
         } catch (_) {
           // Fall back to opening the package with the desktop handler below.
         }
       }
       await Process.start('xdg-open', [destFile.path], mode: ProcessStartMode.detached);
     }
-  }
 
+    return 'started';
+  }
   /// Parse base semver string into list of integers.
   /// Handles versions like "1.2.3+4" or "2.26.0-build.3" by taking only the base numeric parts.
   static List<int> _parseVersionParts(String version) {
