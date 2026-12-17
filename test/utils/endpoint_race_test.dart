@@ -5,6 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:plezy/utils/app_logger.dart';
 import 'package:plezy/utils/endpoint_race.dart';
 import 'package:plezy/utils/log_redaction_manager.dart';
+import 'package:plezy/utils/media_server_timeouts.dart';
 
 typedef _Result = ({String url, bool ok});
 
@@ -422,5 +423,40 @@ void main() {
 
       expect(selections, isEmpty);
     });
+  });
+
+  test('cached endpoint probe gets at least head-start plus raceTimeout when merged into the race', () async {
+    final recordedTimeouts = <String, Duration>{};
+    final selections = await raceEndpointCandidates<String, _Result>(
+      label: 'test',
+      candidates: const ['cached', 'other'],
+      urlOf: (c) => c,
+      preferredUrl: 'cached',
+      preferredTimeout: const Duration(milliseconds: 100),
+      preferredHeadStart: const Duration(milliseconds: 50),
+      raceTimeout: const Duration(milliseconds: 300),
+      probe: (candidate, timeout) async {
+        recordedTimeouts[candidate] = timeout;
+        await Future<void>.delayed(const Duration(milliseconds: 120));
+        return (url: candidate, ok: candidate == 'cached');
+      },
+      measure: (candidate) async => (url: candidate, ok: false),
+      isSuccess: (r) => r.ok,
+      selectBestCandidate: (results) => results.keys.first,
+    ).toList();
+
+    expect(recordedTimeouts['cached'], const Duration(milliseconds: 350));
+    expect(recordedTimeouts['other'], const Duration(milliseconds: 300));
+    expect(selections.single.candidate, 'cached');
+    expect(selections.single.fromPreferred, isTrue);
+  });
+
+  test('default connection race timeouts allow remote discovery within perServerConnect', () {
+    expect(MediaServerTimeouts.connectionRace, greaterThanOrEqualTo(const Duration(seconds: 4)));
+    expect(MediaServerTimeouts.preferredEndpointProbe, greaterThanOrEqualTo(MediaServerTimeouts.connectionRace));
+    expect(
+      MediaServerTimeouts.perServerConnect,
+      greaterThan(MediaServerTimeouts.preferredEndpointHeadStart + MediaServerTimeouts.connectionRace),
+    );
   });
 }

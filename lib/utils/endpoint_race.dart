@@ -89,7 +89,13 @@ Stream<EndpointRaceSelection<C, R>> raceEndpointCandidates<C, R>({
   if (cachedCandidate != null) {
     final cached = cachedCandidate;
     appLogger.d('Testing cached $label endpoint with a head start on the race');
-    final cachedProbe = probe(cached, preferredTimeout);
+    // The cached probe stays in flight and merges into the race when the head
+    // start expires, so its budget must cover the head start plus a full
+    // raceTimeout — otherwise a cached remote endpoint times out early while
+    // uncached candidates get the full race window.
+    final minRaceBudget = preferredHeadStart + raceTimeout;
+    final effectivePreferredTimeout = preferredTimeout > minRaceBudget ? preferredTimeout : minRaceBudget;
+    final cachedProbe = probe(cached, effectivePreferredTimeout);
     final headStartResult = await Future.any<R?>([cachedProbe, Future<R?>.delayed(preferredHeadStart, () => null)]);
 
     if (headStartResult != null && isSuccess(headStartResult)) {

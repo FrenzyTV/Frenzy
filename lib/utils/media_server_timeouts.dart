@@ -61,7 +61,7 @@ class MediaServerTimeouts {
 
   /// Timeout for probing a cached/preferred endpoint (used in
   /// [PlexServer.findBestWorkingConnection]).
-  static const preferredEndpointProbe = Duration(milliseconds: 1500);
+  static const preferredEndpointProbe = Duration(seconds: 5);
 
   /// How long the cached/preferred endpoint probe gets to answer before the
   /// full candidate race starts alongside it. A healthy cached endpoint
@@ -72,13 +72,13 @@ class MediaServerTimeouts {
 
   /// Timeout for the connection race where all candidates are tested in
   /// parallel (used in [PlexServer.findBestWorkingConnection]).
-  static const connectionRace = Duration(seconds: 2);
+  static const connectionRace = Duration(seconds: 5);
 
   /// Per-server connection watchdog ceiling. The discovery path is no longer
   /// strictly serial (cached probe overlaps the race; the HTTPS upgrade runs
-  /// off the critical path), so this is a generous upper bound rather than a
-  /// sum of phases.
-  static const perServerConnect = Duration(milliseconds: 6500);
+  /// off the critical path), so this bounds the head-start + race window plus
+  /// initial client warm-up (`/media/providers`).
+  static const perServerConnect = Duration(seconds: 10);
 
   /// How long the startup splash waits for the initial bind when the OS
   /// reports no network. The bind still runs — `none` leaves loopback and
