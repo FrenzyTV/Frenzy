@@ -52,9 +52,9 @@ void main() {
       expect(
         probe.runs,
         unorderedEquals([
-          ['sh', '-c', _commandProbe, 'plezy-command-probe', 'vlc'],
-          ['sh', '-c', _commandProbe, 'plezy-command-probe', 'mpv'],
-          ['sh', '-c', _commandProbe, 'plezy-command-probe', 'celluloid'],
+          ['sh', '-c', _commandProbe, 'frenzy-command-probe', 'vlc'],
+          ['sh', '-c', _commandProbe, 'frenzy-command-probe', 'mpv'],
+          ['sh', '-c', _commandProbe, 'frenzy-command-probe', 'celluloid'],
         ]),
       );
     });
@@ -65,7 +65,7 @@ void main() {
 
       expect(probe.bundleLookups, unorderedEquals(['org.videolan.vlc', 'com.colliderli.iina']));
       expect(probe.runs, [
-        ['sh', '-c', _commandProbe, 'plezy-command-probe', 'mpv'],
+        ['sh', '-c', _commandProbe, 'frenzy-command-probe', 'mpv'],
       ]);
     });
 
@@ -259,7 +259,7 @@ void main() {
     };
     for (final (key, path) in [('x-success', '/success/s3'), ('x-error', '/error/s3')]) {
       final link = Uri.parse(parsed[key]!);
-      expect(link.scheme, 'plezy');
+      expect(link.scheme, 'frenzy');
       expect(link.host, 'external-player');
       expect(link.path, path);
     }

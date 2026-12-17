@@ -1,4 +1,4 @@
-﻿///
+///
 /// Generated file. Do not edit.
 ///
 // coverage:ignore-file
@@ -1273,7 +1273,7 @@ class _Translations$accountPreferences$zh_Hant extends Translations$accountPrefe
 	@override String hubSubtitleSingle({required Object account}) => 'å·²åœ¨ ${account} ä¸Šå„²å­˜éŸ³è¨Šã€å­—å¹•èˆ‡åª’é«”åº«é¸é …';
 	@override String hubSubtitleMultiple({required Object count}) => 'å·²åœ¨ ${count} å€‹å¸³æˆ¶ä¸Šå„²å­˜éŸ³è¨Šã€å­—å¹•èˆ‡åª’é«”åº«é¸é …';
 	@override String get pickAccount => 'æ¯å€‹å¸³æˆ¶éƒ½æœƒå„²å­˜å„è‡ªçš„åå¥½è¨­å®šã€‚è«‹é¸æ“‡è¦ç·¨è¼¯çš„å¸³æˆ¶ã€‚';
-	@override String get storedOnAccount => 'é€™äº›é¸é …æœƒå„²å­˜åœ¨å¸³æˆ¶æœ¬èº«ï¼Œå› æ­¤ç™»å…¥è©²å¸³æˆ¶çš„æ‰€æœ‰æ‡‰ç”¨ç¨‹å¼éƒ½æœƒä½¿ç”¨å®ƒå€‘ï¼ŒåŒ…æ‹¬æ‚¨å…¶ä»–è£ç½®ä¸Šçš„ Plezyã€‚';
+	@override String get storedOnAccount => 'é€™äº›é¸é …æœƒå„²å­˜åœ¨å¸³æˆ¶æœ¬èº«ï¼Œå› æ­¤ç™»å…¥è©²å¸³æˆ¶çš„æ‰€æœ‰æ‡‰ç”¨ç¨‹å¼éƒ½æœƒä½¿ç”¨å®ƒå€‘ï¼ŒåŒ…æ‹¬æ‚¨å…¶ä»–è£ç½®ä¸Šçš„ Frenzyã€‚';
 	@override String get noAccounts => 'æ²’æœ‰å¯è¨­å®šçš„å¸³æˆ¶';
 	@override String get noAccountsHint => 'ç™»å…¥ Plexï¼Œæˆ–é€£ç·šè‡³ Jellyfin æˆ– Emby ä¼ºæœå™¨ï¼Œå„²å­˜åœ¨è©²å¸³æˆ¶ä¸Šçš„åå¥½è¨­å®šä¾¿æœƒé¡¯ç¤ºåœ¨æ­¤è™•ã€‚';
 	@override String get unavailable => 'ç„¡æ³•é€£ç·šè‡³æ­¤å¸³æˆ¶';
@@ -3230,14 +3230,14 @@ class _Translations$companionRemote$pairing$zh_Hant extends Translations$compani
 	@override String get connecting => 'æ­£åœ¨é€£ç·šâ€¦';
 	@override String get searchingForDevices => 'æ­£åœ¨æœå°‹è£ç½®â€¦';
 	@override String get noDevicesFound => 'åœ¨å€åŸŸç¶²è·¯ä¸Šæ‰¾ä¸åˆ°è£ç½®';
-	@override String get noDevicesHint => 'è«‹åœ¨é›»è…¦ä¸Šé–‹å•Ÿ Plezyï¼Œä¸¦ç¢ºèªå…©å°è£ç½®ä½¿ç”¨ç›¸åŒçš„ Wi-Fi ç¶²è·¯';
+	@override String get noDevicesHint => 'è«‹åœ¨é›»è…¦ä¸Šé–‹å•Ÿ Frenzyï¼Œä¸¦ç¢ºèªå…©å°è£ç½®ä½¿ç”¨ç›¸åŒçš„ Wi-Fi ç¶²è·¯';
 	@override String get availableDevices => 'å¯ç”¨è£ç½®';
 	@override String get manualConnection => 'æ‰‹å‹•é€£ç·š';
 	@override String get cryptoInitFailed => 'ç„¡æ³•å•Ÿå‹•å®‰å…¨é€£ç·šã€‚è«‹å…ˆç™»å…¥ Plexã€‚';
 	@override String get validationHostRequired => 'è«‹è¼¸å…¥ä¸»æ©Ÿä½å€';
 	@override String get validationHostFormat => 'æ ¼å¼å¿…é ˆç‚º IP ä½å€:é€£æŽ¥åŸ ï¼ˆä¾‹å¦‚ 192.168.1.100:48632ï¼‰';
 	@override String get connectionTimedOut => 'é€£ç·šé€¾æ™‚ã€‚è«‹ç¢ºèªå…©å°è£ç½®éƒ½ä½¿ç”¨ç›¸åŒç¶²è·¯ã€‚';
-	@override String get sessionNotFound => 'æ‰¾ä¸åˆ°è£ç½®ã€‚è«‹ç¢ºèªä¸»æ©Ÿä¸Šå·²å•Ÿå‹• Plezyã€‚';
+	@override String get sessionNotFound => 'æ‰¾ä¸åˆ°è£ç½®ã€‚è«‹ç¢ºèªä¸»æ©Ÿä¸Šå·²å•Ÿå‹• Frenzyã€‚';
 	@override String get authFailed => 'é©—è­‰å¤±æ•—ã€‚å…©å°è£ç½®éœ€è¦ç™»å…¥ç›¸åŒçš„ Plex å¸³æˆ¶ã€‚';
 	@override String failedToConnect({required Object error}) => 'é€£ç·šå¤±æ•—ï¼š${error}';
 }
@@ -4429,7 +4429,7 @@ extension on TranslationsZhHant {
 			'accountPreferences.hubSubtitleSingle' => ({required Object account}) => 'å·²åœ¨ ${account} ä¸Šå„²å­˜éŸ³è¨Šã€å­—å¹•èˆ‡åª’é«”åº«é¸é …',
 			'accountPreferences.hubSubtitleMultiple' => ({required Object count}) => 'å·²åœ¨ ${count} å€‹å¸³æˆ¶ä¸Šå„²å­˜éŸ³è¨Šã€å­—å¹•èˆ‡åª’é«”åº«é¸é …',
 			'accountPreferences.pickAccount' => 'æ¯å€‹å¸³æˆ¶éƒ½æœƒå„²å­˜å„è‡ªçš„åå¥½è¨­å®šã€‚è«‹é¸æ“‡è¦ç·¨è¼¯çš„å¸³æˆ¶ã€‚',
-			'accountPreferences.storedOnAccount' => 'é€™äº›é¸é …æœƒå„²å­˜åœ¨å¸³æˆ¶æœ¬èº«ï¼Œå› æ­¤ç™»å…¥è©²å¸³æˆ¶çš„æ‰€æœ‰æ‡‰ç”¨ç¨‹å¼éƒ½æœƒä½¿ç”¨å®ƒå€‘ï¼ŒåŒ…æ‹¬æ‚¨å…¶ä»–è£ç½®ä¸Šçš„ Plezyã€‚',
+			'accountPreferences.storedOnAccount' => 'é€™äº›é¸é …æœƒå„²å­˜åœ¨å¸³æˆ¶æœ¬èº«ï¼Œå› æ­¤ç™»å…¥è©²å¸³æˆ¶çš„æ‰€æœ‰æ‡‰ç”¨ç¨‹å¼éƒ½æœƒä½¿ç”¨å®ƒå€‘ï¼ŒåŒ…æ‹¬æ‚¨å…¶ä»–è£ç½®ä¸Šçš„ Frenzyã€‚',
 			'accountPreferences.noAccounts' => 'æ²’æœ‰å¯è¨­å®šçš„å¸³æˆ¶',
 			'accountPreferences.noAccountsHint' => 'ç™»å…¥ Plexï¼Œæˆ–é€£ç·šè‡³ Jellyfin æˆ– Emby ä¼ºæœå™¨ï¼Œå„²å­˜åœ¨è©²å¸³æˆ¶ä¸Šçš„åå¥½è¨­å®šä¾¿æœƒé¡¯ç¤ºåœ¨æ­¤è™•ã€‚',
 			'accountPreferences.unavailable' => 'ç„¡æ³•é€£ç·šè‡³æ­¤å¸³æˆ¶',
@@ -5321,14 +5321,14 @@ extension on TranslationsZhHant {
 			'companionRemote.pairing.connecting' => 'æ­£åœ¨é€£ç·šâ€¦',
 			'companionRemote.pairing.searchingForDevices' => 'æ­£åœ¨æœå°‹è£ç½®â€¦',
 			'companionRemote.pairing.noDevicesFound' => 'åœ¨å€åŸŸç¶²è·¯ä¸Šæ‰¾ä¸åˆ°è£ç½®',
-			'companionRemote.pairing.noDevicesHint' => 'è«‹åœ¨é›»è…¦ä¸Šé–‹å•Ÿ Plezyï¼Œä¸¦ç¢ºèªå…©å°è£ç½®ä½¿ç”¨ç›¸åŒçš„ Wi-Fi ç¶²è·¯',
+			'companionRemote.pairing.noDevicesHint' => 'è«‹åœ¨é›»è…¦ä¸Šé–‹å•Ÿ Frenzyï¼Œä¸¦ç¢ºèªå…©å°è£ç½®ä½¿ç”¨ç›¸åŒçš„ Wi-Fi ç¶²è·¯',
 			'companionRemote.pairing.availableDevices' => 'å¯ç”¨è£ç½®',
 			'companionRemote.pairing.manualConnection' => 'æ‰‹å‹•é€£ç·š',
 			'companionRemote.pairing.cryptoInitFailed' => 'ç„¡æ³•å•Ÿå‹•å®‰å…¨é€£ç·šã€‚è«‹å…ˆç™»å…¥ Plexã€‚',
 			'companionRemote.pairing.validationHostRequired' => 'è«‹è¼¸å…¥ä¸»æ©Ÿä½å€',
 			'companionRemote.pairing.validationHostFormat' => 'æ ¼å¼å¿…é ˆç‚º IP ä½å€:é€£æŽ¥åŸ ï¼ˆä¾‹å¦‚ 192.168.1.100:48632ï¼‰',
 			'companionRemote.pairing.connectionTimedOut' => 'é€£ç·šé€¾æ™‚ã€‚è«‹ç¢ºèªå…©å°è£ç½®éƒ½ä½¿ç”¨ç›¸åŒç¶²è·¯ã€‚',
-			'companionRemote.pairing.sessionNotFound' => 'æ‰¾ä¸åˆ°è£ç½®ã€‚è«‹ç¢ºèªä¸»æ©Ÿä¸Šå·²å•Ÿå‹• Plezyã€‚',
+			'companionRemote.pairing.sessionNotFound' => 'æ‰¾ä¸åˆ°è£ç½®ã€‚è«‹ç¢ºèªä¸»æ©Ÿä¸Šå·²å•Ÿå‹• Frenzyã€‚',
 			'companionRemote.pairing.authFailed' => 'é©—è­‰å¤±æ•—ã€‚å…©å°è£ç½®éœ€è¦ç™»å…¥ç›¸åŒçš„ Plex å¸³æˆ¶ã€‚',
 			'companionRemote.pairing.failedToConnect' => ({required Object error}) => 'é€£ç·šå¤±æ•—ï¼š${error}',
 			'companionRemote.remote.disconnectConfirm' => 'æ˜¯å¦è¦ä¸­æ–·é ç«¯é€£ç·šå·¥ä½œéšŽæ®µï¼Ÿ',

@@ -917,7 +917,7 @@ mixin _JellyfinPlaybackMethods on _JellyfinClientInternals {
         'UserId': connection.userId,
         ...negotiation,
         'DeviceProfile': <String, Object?>{
-          'Name': 'Plezy',
+          'Name': 'Frenzy',
           'MaxStreamingBitrate': ?maxStreamingBitrate,
           'CodecProfiles': const <Map<String, Object?>>[],
           // fMP4 segments instead of MPEG-TS (#2131): ts cannot carry AV1,
@@ -1113,7 +1113,7 @@ mixin _JellyfinPlaybackMethods on _JellyfinClientInternals {
   String? _resolvePlaySessionId(String? playSessionId, String itemId) {
     if (playSessionId != null) return playSessionId;
     if (!dialect.requiresPlaySessionId) return null;
-    return 'plezy-replay-$itemId';
+    return 'frenzy-replay-$itemId';
   }
 
   /// Tell the server the user has started playing [itemId].

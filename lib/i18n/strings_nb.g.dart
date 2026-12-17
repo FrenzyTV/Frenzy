@@ -1,4 +1,4 @@
-﻿///
+///
 /// Generated file. Do not edit.
 ///
 // coverage:ignore-file
@@ -1490,7 +1490,7 @@ class _Translations$startup$nb extends Translations$startup$en {
 	// Translations
 	@override String get failedTitle => 'Frenzy kunne ikke starte';
 	@override String get failedBody => 'Noe gikk galt under oppstart. Detaljene nedenfor viser hva som feilet.';
-	@override String get failedBodyRepairable => 'Frenzy\'s lagrede innstillingsfil er skadet og mÃ¥ bygges pÃ¥ nytt fÃ¸r Plezy kan starte. Ã… prÃ¸ve igjen hjelper ikke â€“ velg Reparer lagring.';
+	@override String get failedBodyRepairable => 'Frenzy\'s lagrede innstillingsfil er skadet og mÃ¥ bygges pÃ¥ nytt fÃ¸r Frenzy kan starte. Ã… prÃ¸ve igjen hjelper ikke â€“ velg Reparer lagring.';
 	@override String get phaseLabel => 'Trinn';
 	@override String get showDetails => 'Vis detaljer';
 	@override String get hideDetails => 'Skjul detaljer';
@@ -4672,7 +4672,7 @@ extension on TranslationsNb {
 			'logs.uploadLogs' => 'Last opp logger',
 			'startup.failedTitle' => 'Frenzy kunne ikke starte',
 			'startup.failedBody' => 'Noe gikk galt under oppstart. Detaljene nedenfor viser hva som feilet.',
-			'startup.failedBodyRepairable' => 'Frenzy\'s lagrede innstillingsfil er skadet og mÃ¥ bygges pÃ¥ nytt fÃ¸r Plezy kan starte. Ã… prÃ¸ve igjen hjelper ikke â€“ velg Reparer lagring.',
+			'startup.failedBodyRepairable' => 'Frenzy\'s lagrede innstillingsfil er skadet og mÃ¥ bygges pÃ¥ nytt fÃ¸r Frenzy kan starte. Ã… prÃ¸ve igjen hjelper ikke â€“ velg Reparer lagring.',
 			'startup.phaseLabel' => 'Trinn',
 			'startup.showDetails' => 'Vis detaljer',
 			'startup.hideDetails' => 'Skjul detaljer',

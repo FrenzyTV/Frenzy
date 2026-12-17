@@ -1,4 +1,4 @@
-﻿///
+///
 /// Generated file. Do not edit.
 ///
 // coverage:ignore-file
@@ -118,8 +118,8 @@ class _Translations$appIcon$hu extends Translations$appIcon$en {
 	@override String get locked => 'A TÃ©ma- Ã©s ikoncsomag rÃ©sze';
 	@override String get lockedHint => 'Az alternatÃ­v ikonok a TÃ©ma- Ã©s ikoncsomag rÃ©szei.';
 	@override String get changeFailed => 'Nem sikerÃ¼lt mÃ³dosÃ­tani az alkalmazÃ¡sikont';
-	@override String get launcherHint => 'Az Ãºj ikon azutÃ¡n jelenik meg a kezdÅ‘kÃ©pernyÅ‘n, hogy kilÃ©ptÃ©l a PlezybÅ‘l.';
-	@override String get tvLauncherHint => 'Az Ãºj banner azutÃ¡n jelenik meg, hogy kilÃ©ptÃ©l a PlezybÅ‘l. Az Android TV a TV ÃºjraindÃ­tÃ¡sÃ¡ig mÃ©g a rÃ©git is mutathatja.';
+	@override String get launcherHint => 'Az Ãºj ikon azutÃ¡n jelenik meg a kezdÅ‘kÃ©pernyÅ‘n, hogy kilÃ©ptÃ©l a FrenzybÅ‘l.';
+	@override String get tvLauncherHint => 'Az Ãºj banner azutÃ¡n jelenik meg, hogy kilÃ©ptÃ©l a FrenzybÅ‘l. Az Android TV a TV ÃºjraindÃ­tÃ¡sÃ¡ig mÃ©g a rÃ©git is mutathatja.';
 	@override late final _Translations$appIcon$names$hu names = _Translations$appIcon$names$hu._(_root);
 }
 
@@ -1276,7 +1276,7 @@ class _Translations$accountPreferences$hu extends Translations$accountPreference
 	@override String hubSubtitleSingle({required Object account}) => 'Hang-, felirat- Ã©s kÃ¶nyvtÃ¡rbeÃ¡llÃ­tÃ¡sok mentve a(z) ${account} fiÃ³kra';
 	@override String hubSubtitleMultiple({required Object count}) => 'Hang-, felirat- Ã©s kÃ¶nyvtÃ¡rbeÃ¡llÃ­tÃ¡sok mentve ${count} fiÃ³kra';
 	@override String get pickAccount => 'Minden fiÃ³k a sajÃ¡t beÃ¡llÃ­tÃ¡sait tÃ¡rolja. VÃ¡laszd ki a szerkesztendÅ‘t.';
-	@override String get storedOnAccount => 'Ezek a beÃ¡llÃ­tÃ¡sok magÃ¡n a fiÃ³kon tÃ¡rolÃ³dnak, Ã­gy minden bejelentkezett alkalmazÃ¡s hasznÃ¡lja Å‘ket â€” beleÃ©rtve a Plezyt a tÃ¶bbi eszkÃ¶zÃ¶dÃ¶n.';
+	@override String get storedOnAccount => 'Ezek a beÃ¡llÃ­tÃ¡sok magÃ¡n a fiÃ³kon tÃ¡rolÃ³dnak, Ã­gy minden bejelentkezett alkalmazÃ¡s hasznÃ¡lja Å‘ket â€” beleÃ©rtve a Frenzyt a tÃ¶bbi eszkÃ¶zÃ¶dÃ¶n.';
 	@override String get noAccounts => 'Nincs beÃ¡llÃ­thatÃ³ fiÃ³k';
 	@override String get noAccountsHint => 'Jelentkezz be a Plexbe, vagy csatlakoztass egy Jellyfin- vagy Emby-szervert, Ã©s az azon a fiÃ³kon tÃ¡rolt beÃ¡llÃ­tÃ¡sok itt jelennek meg.';
 	@override String get unavailable => 'Ez a fiÃ³k nem Ã©rhetÅ‘ el';
@@ -1823,7 +1823,7 @@ class _Translations$watchTogether$hu extends Translations$watchTogether$en {
 	@override String get codeCopied => 'SzobakÃ³d mÃ¡solva';
 	@override String get shareInvite => 'MeghÃ­vÃ³ megosztÃ¡sa';
 	@override String get inviteCopied => 'MeghÃ­vÃ³ mÃ¡solva. Illeszd be egy Ã¼zenetbe.';
-	@override String inviteMessage({required Object code}) => 'Csatlakozz a Watch Together-szobÃ¡mhoz a Plezyben: nyisd meg a Watch Together (KÃ¶zÃ¶s nÃ©zÃ©s) menÃ¼t, vÃ¡laszd a CsatlakozÃ¡s szobÃ¡hoz lehetÅ‘sÃ©get, Ã©s Ã­rd be ezt a kÃ³dot: ${code}.';
+	@override String inviteMessage({required Object code}) => 'Csatlakozz a Watch Together-szobÃ¡mhoz a Frenzyben: nyisd meg a Watch Together (KÃ¶zÃ¶s nÃ©zÃ©s) menÃ¼t, vÃ¡laszd a CsatlakozÃ¡s szobÃ¡hoz lehetÅ‘sÃ©get, Ã©s Ã­rd be ezt a kÃ³dot: ${code}.';
 	@override String get openSessionControls => 'Watch Together munkamenet-vezÃ©rlÅ‘k megnyitÃ¡sa';
 	@override String get reconnecting => 'ÃšjracsatlakozÃ¡s...';
 	@override String get reconnectingDescription => 'Megszakadt a kapcsolat. Automatikusan visszacsatlakozol a szobÃ¡hoz.';
@@ -2316,7 +2316,7 @@ class _Translations$trakt$hu extends Translations$trakt$en {
 	@override String get scrobble => 'ValÃ³s idejÅ± scrobbling';
 	@override String get scrobbleDescription => 'LejÃ¡tszÃ¡si, szÃ¼neteltetÃ©si Ã©s leÃ¡llÃ­tÃ¡si esemÃ©nyek kÃ¼ldÃ©se a Traktnak lejÃ¡tszÃ¡s kÃ¶zben.';
 	@override String get watchedSync => 'MegtekintÃ©si Ã¡llapot szinkronizÃ¡lÃ¡sa';
-	@override String get watchedSyncDescription => 'Ha egy elemet megtekintettkÃ©nt jelÃ¶lsz meg a Plezyben, a Trakt is megtekintettkÃ©nt jelÃ¶li.';
+	@override String get watchedSyncDescription => 'Ha egy elemet megtekintettkÃ©nt jelÃ¶lsz meg a Frenzyben, a Trakt is megtekintettkÃ©nt jelÃ¶li.';
 }
 
 // Path: seerr
@@ -3177,7 +3177,7 @@ class _Translations$downloads$backgroundWarning$hu extends Translations$download
 	@override String get sheetIntro => 'Az Android megakadÃ¡lyozza, hogy a Frenzy megbÃ­zhatÃ³an tÃ¶ltsÃ¶n le a hÃ¡ttÃ©rben.';
 	@override String get sheetIntroDegraded => 'Az eszkÃ¶zÃ¶d korlÃ¡tozza, hogy a Frenzy mikor tÃ¶lthet le a hÃ¡ttÃ©rben.';
 	@override String get reasonBackgroundRestricted => 'A Frenzy hÃ¡ttÃ©rbeli hasznÃ¡lata korlÃ¡tozva van. ÃllÃ­tsd az akkumulÃ¡tor- vagy hÃ¡ttÃ©rhasznÃ¡latÃ¡t â€žKorlÃ¡tlanâ€ Ã©rtÃ©kre.';
-	@override String get reasonStandbyRestricted => 'Az Android korlÃ¡tozott kÃ©szenlÃ©ti Ã¡llapotba helyezte a Plezyt. ÃllÃ­tsd az akkumulÃ¡torhasznÃ¡latÃ¡t â€žKorlÃ¡tlanâ€ Ã©rtÃ©kre.';
+	@override String get reasonStandbyRestricted => 'Az Android korlÃ¡tozott kÃ©szenlÃ©ti Ã¡llapotba helyezte a Frenzyt. ÃllÃ­tsd az akkumulÃ¡torhasznÃ¡latÃ¡t â€žKorlÃ¡tlanâ€ Ã©rtÃ©kre.';
 	@override String get reasonDownloadChannelBlocked => 'A letÃ¶ltÃ©si Ã©rtesÃ­tÃ©sek ki vannak kapcsolva, ezÃ©rt elÅ‘fordulhat, hogy a folyamatjelzÃ©s Ã©s a vezÃ©rlÅ‘k nem Ã©rhetÅ‘k el.';
 	@override String get reasonNotificationsDisabled => 'Az Ã©rtesÃ­tÃ©sek ki vannak kapcsolva. Android 13 vagy Ãºjabb rendszeren szÃ¼ksÃ©gesek a hosszÃº hÃ¡ttÃ©rbeli letÃ¶ltÃ©sekhez.';
 	@override String get reasonDataSaver => 'Az Adatforgalom-csÃ¶kkentÅ‘ be van kapcsolva, ezÃ©rt mobiladat-kapcsolaton nem mÅ±kÃ¶dnek a hÃ¡ttÃ©rbeli letÃ¶ltÃ©sek. Wi-Fi-n tovÃ¡bbra is mÅ±kÃ¶dniÃ¼k kell.';
@@ -3241,7 +3241,7 @@ class _Translations$companionRemote$pairing$hu extends Translations$companionRem
 	@override String get connecting => 'CsatlakozÃ¡s...';
 	@override String get searchingForDevices => 'EszkÃ¶zÃ¶k keresÃ©se...';
 	@override String get noDevicesFound => 'Nem talÃ¡lhatÃ³k eszkÃ¶zÃ¶k a hÃ¡lÃ³zaton';
-	@override String get noDevicesHint => 'Nyisd meg a Plezyt asztali gÃ©pen, Ã©s hasznÃ¡ld ugyanazt a Wi-Fi-hÃ¡lÃ³zatot';
+	@override String get noDevicesHint => 'Nyisd meg a Frenzyt asztali gÃ©pen, Ã©s hasznÃ¡ld ugyanazt a Wi-Fi-hÃ¡lÃ³zatot';
 	@override String get availableDevices => 'ElÃ©rhetÅ‘ eszkÃ¶zÃ¶k';
 	@override String get manualConnection => 'KÃ©zi csatlakozÃ¡s';
 	@override String get cryptoInitFailed => 'Nem sikerÃ¼lt elindÃ­tani a biztonsÃ¡gos kapcsolatot. ElÅ‘szÃ¶r jelentkezz be a Plexbe.';
@@ -3328,7 +3328,7 @@ class _Translations$services$simklReconnect$hu extends Translations$services$sim
 
 	// Translations
 	@override String get title => 'Simkl ÃºjracsatlakoztatÃ¡sa';
-	@override String get subtitle => 'A Simkl kivezeti a kapcsolat Ã¡ltal hasznÃ¡lt bejelentkezÃ©si mÃ³dot. Az ÃºjracsatlakozÃ¡s megnyitja a simkl.com oldalt, ahol jÃ³vÃ¡hagyhatod a Plezyt â€” a Frenzy sosem lÃ¡tja a jelszavadat. A megtekintÃ©si elÅ‘zmÃ©nyeid a Simklen maradnak.';
+	@override String get subtitle => 'A Simkl kivezeti a kapcsolat Ã¡ltal hasznÃ¡lt bejelentkezÃ©si mÃ³dot. Az ÃºjracsatlakozÃ¡s megnyitja a simkl.com oldalt, ahol jÃ³vÃ¡hagyhatod a Frenzyt â€” a Frenzy sosem lÃ¡tja a jelszavadat. A megtekintÃ©si elÅ‘zmÃ©nyeid a Simklen maradnak.';
 }
 
 // Path: services.deviceCode
@@ -3405,8 +3405,8 @@ extension on TranslationsHu {
 			'appIcon.locked' => 'A TÃ©ma- Ã©s ikoncsomag rÃ©sze',
 			'appIcon.lockedHint' => 'Az alternatÃ­v ikonok a TÃ©ma- Ã©s ikoncsomag rÃ©szei.',
 			'appIcon.changeFailed' => 'Nem sikerÃ¼lt mÃ³dosÃ­tani az alkalmazÃ¡sikont',
-			'appIcon.launcherHint' => 'Az Ãºj ikon azutÃ¡n jelenik meg a kezdÅ‘kÃ©pernyÅ‘n, hogy kilÃ©ptÃ©l a PlezybÅ‘l.',
-			'appIcon.tvLauncherHint' => 'Az Ãºj banner azutÃ¡n jelenik meg, hogy kilÃ©ptÃ©l a PlezybÅ‘l. Az Android TV a TV ÃºjraindÃ­tÃ¡sÃ¡ig mÃ©g a rÃ©git is mutathatja.',
+			'appIcon.launcherHint' => 'Az Ãºj ikon azutÃ¡n jelenik meg a kezdÅ‘kÃ©pernyÅ‘n, hogy kilÃ©ptÃ©l a FrenzybÅ‘l.',
+			'appIcon.tvLauncherHint' => 'Az Ãºj banner azutÃ¡n jelenik meg, hogy kilÃ©ptÃ©l a FrenzybÅ‘l. Az Android TV a TV ÃºjraindÃ­tÃ¡sÃ¡ig mÃ©g a rÃ©git is mutathatja.',
 			'appIcon.names.midnight' => 'Ã‰jfÃ©l',
 			'appIcon.names.ember' => 'ParÃ¡zs',
 			'appIcon.names.paper' => 'PapÃ­r',
@@ -4440,7 +4440,7 @@ extension on TranslationsHu {
 			'accountPreferences.hubSubtitleSingle' => ({required Object account}) => 'Hang-, felirat- Ã©s kÃ¶nyvtÃ¡rbeÃ¡llÃ­tÃ¡sok mentve a(z) ${account} fiÃ³kra',
 			'accountPreferences.hubSubtitleMultiple' => ({required Object count}) => 'Hang-, felirat- Ã©s kÃ¶nyvtÃ¡rbeÃ¡llÃ­tÃ¡sok mentve ${count} fiÃ³kra',
 			'accountPreferences.pickAccount' => 'Minden fiÃ³k a sajÃ¡t beÃ¡llÃ­tÃ¡sait tÃ¡rolja. VÃ¡laszd ki a szerkesztendÅ‘t.',
-			'accountPreferences.storedOnAccount' => 'Ezek a beÃ¡llÃ­tÃ¡sok magÃ¡n a fiÃ³kon tÃ¡rolÃ³dnak, Ã­gy minden bejelentkezett alkalmazÃ¡s hasznÃ¡lja Å‘ket â€” beleÃ©rtve a Plezyt a tÃ¶bbi eszkÃ¶zÃ¶dÃ¶n.',
+			'accountPreferences.storedOnAccount' => 'Ezek a beÃ¡llÃ­tÃ¡sok magÃ¡n a fiÃ³kon tÃ¡rolÃ³dnak, Ã­gy minden bejelentkezett alkalmazÃ¡s hasznÃ¡lja Å‘ket â€” beleÃ©rtve a Frenzyt a tÃ¶bbi eszkÃ¶zÃ¶dÃ¶n.',
 			'accountPreferences.noAccounts' => 'Nincs beÃ¡llÃ­thatÃ³ fiÃ³k',
 			'accountPreferences.noAccountsHint' => 'Jelentkezz be a Plexbe, vagy csatlakoztass egy Jellyfin- vagy Emby-szervert, Ã©s az azon a fiÃ³kon tÃ¡rolt beÃ¡llÃ­tÃ¡sok itt jelennek meg.',
 			'accountPreferences.unavailable' => 'Ez a fiÃ³k nem Ã©rhetÅ‘ el',
@@ -5044,7 +5044,7 @@ extension on TranslationsHu {
 			'watchTogether.codeCopied' => 'SzobakÃ³d mÃ¡solva',
 			'watchTogether.shareInvite' => 'MeghÃ­vÃ³ megosztÃ¡sa',
 			'watchTogether.inviteCopied' => 'MeghÃ­vÃ³ mÃ¡solva. Illeszd be egy Ã¼zenetbe.',
-			'watchTogether.inviteMessage' => ({required Object code}) => 'Csatlakozz a Watch Together-szobÃ¡mhoz a Plezyben: nyisd meg a Watch Together (KÃ¶zÃ¶s nÃ©zÃ©s) menÃ¼t, vÃ¡laszd a CsatlakozÃ¡s szobÃ¡hoz lehetÅ‘sÃ©get, Ã©s Ã­rd be ezt a kÃ³dot: ${code}.',
+			'watchTogether.inviteMessage' => ({required Object code}) => 'Csatlakozz a Watch Together-szobÃ¡mhoz a Frenzyben: nyisd meg a Watch Together (KÃ¶zÃ¶s nÃ©zÃ©s) menÃ¼t, vÃ¡laszd a CsatlakozÃ¡s szobÃ¡hoz lehetÅ‘sÃ©get, Ã©s Ã­rd be ezt a kÃ³dot: ${code}.',
 			'watchTogether.openSessionControls' => 'Watch Together munkamenet-vezÃ©rlÅ‘k megnyitÃ¡sa',
 			'watchTogether.reconnecting' => 'ÃšjracsatlakozÃ¡s...',
 			'watchTogether.reconnectingDescription' => 'Megszakadt a kapcsolat. Automatikusan visszacsatlakozol a szobÃ¡hoz.',
@@ -5259,7 +5259,7 @@ extension on TranslationsHu {
 			'downloads.backgroundWarning.sheetIntro' => 'Az Android megakadÃ¡lyozza, hogy a Frenzy megbÃ­zhatÃ³an tÃ¶ltsÃ¶n le a hÃ¡ttÃ©rben.',
 			'downloads.backgroundWarning.sheetIntroDegraded' => 'Az eszkÃ¶zÃ¶d korlÃ¡tozza, hogy a Frenzy mikor tÃ¶lthet le a hÃ¡ttÃ©rben.',
 			'downloads.backgroundWarning.reasonBackgroundRestricted' => 'A Frenzy hÃ¡ttÃ©rbeli hasznÃ¡lata korlÃ¡tozva van. ÃllÃ­tsd az akkumulÃ¡tor- vagy hÃ¡ttÃ©rhasznÃ¡latÃ¡t â€žKorlÃ¡tlanâ€ Ã©rtÃ©kre.',
-			'downloads.backgroundWarning.reasonStandbyRestricted' => 'Az Android korlÃ¡tozott kÃ©szenlÃ©ti Ã¡llapotba helyezte a Plezyt. ÃllÃ­tsd az akkumulÃ¡torhasznÃ¡latÃ¡t â€žKorlÃ¡tlanâ€ Ã©rtÃ©kre.',
+			'downloads.backgroundWarning.reasonStandbyRestricted' => 'Az Android korlÃ¡tozott kÃ©szenlÃ©ti Ã¡llapotba helyezte a Frenzyt. ÃllÃ­tsd az akkumulÃ¡torhasznÃ¡latÃ¡t â€žKorlÃ¡tlanâ€ Ã©rtÃ©kre.',
 			'downloads.backgroundWarning.reasonDownloadChannelBlocked' => 'A letÃ¶ltÃ©si Ã©rtesÃ­tÃ©sek ki vannak kapcsolva, ezÃ©rt elÅ‘fordulhat, hogy a folyamatjelzÃ©s Ã©s a vezÃ©rlÅ‘k nem Ã©rhetÅ‘k el.',
 			'downloads.backgroundWarning.reasonNotificationsDisabled' => 'Az Ã©rtesÃ­tÃ©sek ki vannak kapcsolva. Android 13 vagy Ãºjabb rendszeren szÃ¼ksÃ©gesek a hosszÃº hÃ¡ttÃ©rbeli letÃ¶ltÃ©sekhez.',
 			'downloads.backgroundWarning.reasonDataSaver' => 'Az Adatforgalom-csÃ¶kkentÅ‘ be van kapcsolva, ezÃ©rt mobiladat-kapcsolaton nem mÅ±kÃ¶dnek a hÃ¡ttÃ©rbeli letÃ¶ltÃ©sek. Wi-Fi-n tovÃ¡bbra is mÅ±kÃ¶dniÃ¼k kell.',
@@ -5332,7 +5332,7 @@ extension on TranslationsHu {
 			'companionRemote.pairing.connecting' => 'CsatlakozÃ¡s...',
 			'companionRemote.pairing.searchingForDevices' => 'EszkÃ¶zÃ¶k keresÃ©se...',
 			'companionRemote.pairing.noDevicesFound' => 'Nem talÃ¡lhatÃ³k eszkÃ¶zÃ¶k a hÃ¡lÃ³zaton',
-			'companionRemote.pairing.noDevicesHint' => 'Nyisd meg a Plezyt asztali gÃ©pen, Ã©s hasznÃ¡ld ugyanazt a Wi-Fi-hÃ¡lÃ³zatot',
+			'companionRemote.pairing.noDevicesHint' => 'Nyisd meg a Frenzyt asztali gÃ©pen, Ã©s hasznÃ¡ld ugyanazt a Wi-Fi-hÃ¡lÃ³zatot',
 			'companionRemote.pairing.availableDevices' => 'ElÃ©rhetÅ‘ eszkÃ¶zÃ¶k',
 			'companionRemote.pairing.manualConnection' => 'KÃ©zi csatlakozÃ¡s',
 			'companionRemote.pairing.cryptoInitFailed' => 'Nem sikerÃ¼lt elindÃ­tani a biztonsÃ¡gos kapcsolatot. ElÅ‘szÃ¶r jelentkezz be a Plexbe.',
@@ -5571,7 +5571,7 @@ extension on TranslationsHu {
 			'trakt.scrobble' => 'ValÃ³s idejÅ± scrobbling',
 			'trakt.scrobbleDescription' => 'LejÃ¡tszÃ¡si, szÃ¼neteltetÃ©si Ã©s leÃ¡llÃ­tÃ¡si esemÃ©nyek kÃ¼ldÃ©se a Traktnak lejÃ¡tszÃ¡s kÃ¶zben.',
 			'trakt.watchedSync' => 'MegtekintÃ©si Ã¡llapot szinkronizÃ¡lÃ¡sa',
-			'trakt.watchedSyncDescription' => 'Ha egy elemet megtekintettkÃ©nt jelÃ¶lsz meg a Plezyben, a Trakt is megtekintettkÃ©nt jelÃ¶li.',
+			'trakt.watchedSyncDescription' => 'Ha egy elemet megtekintettkÃ©nt jelÃ¶lsz meg a Frenzyben, a Trakt is megtekintettkÃ©nt jelÃ¶li.',
 			'seerr.title' => 'Seerr',
 			'seerr.connectTitle' => 'Seerr csatlakoztatÃ¡sa',
 			'seerr.serverUrl' => 'Szerver URL-cÃ­me',
@@ -5638,7 +5638,7 @@ extension on TranslationsHu {
 			'services.names.seerr' => 'Seerr',
 			'services.names.mdblist' => 'MDBList',
 			'services.simklReconnect.title' => 'Simkl ÃºjracsatlakoztatÃ¡sa',
-			'services.simklReconnect.subtitle' => 'A Simkl kivezeti a kapcsolat Ã¡ltal hasznÃ¡lt bejelentkezÃ©si mÃ³dot. Az ÃºjracsatlakozÃ¡s megnyitja a simkl.com oldalt, ahol jÃ³vÃ¡hagyhatod a Plezyt â€” a Frenzy sosem lÃ¡tja a jelszavadat. A megtekintÃ©si elÅ‘zmÃ©nyeid a Simklen maradnak.',
+			'services.simklReconnect.subtitle' => 'A Simkl kivezeti a kapcsolat Ã¡ltal hasznÃ¡lt bejelentkezÃ©si mÃ³dot. Az ÃºjracsatlakozÃ¡s megnyitja a simkl.com oldalt, ahol jÃ³vÃ¡hagyhatod a Frenzyt â€” a Frenzy sosem lÃ¡tja a jelszavadat. A megtekintÃ©si elÅ‘zmÃ©nyeid a Simklen maradnak.',
 			'services.deviceCode.title' => ({required Object service}) => 'Frenzy aktivÃ¡lÃ¡sa a kÃ¶vetkezÅ‘n: ${service}',
 			'services.deviceCode.instructions' => 'Olvasd be a QR-kÃ³dot, vagy nyisd meg az alÃ¡bbi cÃ­met, Ã©s Ã­rd be ezt a kÃ³dot:',
 			'services.deviceCode.openToActivate' => ({required Object service}) => 'Nyisd meg a(z) ${service} oldalt az aktivÃ¡lÃ¡shoz',

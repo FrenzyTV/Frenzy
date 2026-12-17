@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:plezy/media/ids.dart';
 import 'package:plezy/profiles/profile.dart';
 import 'package:plezy/services/deep_links/deep_link.dart';
 import 'package:plezy/services/deep_links/deep_link_service.dart';
@@ -256,5 +257,29 @@ void main() {
     expect(playerReturns.single.toString(), url);
     expect(session.launched, isEmpty);
     expect(DeepLink.tryParse(url), isA<ExternalPlayerReturnLink>());
+  });
+
+  test('hasPendingPlaybackLink and pendingItemTarget reflect PlayLink and LiveLink state', () async {
+    expect(service.hasPendingPlaybackLink, isFalse);
+    expect(service.pendingItemTarget, isNull);
+
+    service.receive('frenzy://open');
+    expect(service.hasPendingPlaybackLink, isFalse);
+    expect(service.pendingItemTarget, isNull);
+
+    service.receive('frenzy://play?content_id=plezy_srv-1_ep-99');
+    expect(service.hasPendingPlaybackLink, isTrue);
+    expect(service.pendingItemTarget, ItemPlayTarget(serverId: ServerId('srv-1'), itemId: 'ep-99'));
+
+    service.receive('frenzy://live?channel=4.1&server=srv-1');
+    expect(service.hasPendingPlaybackLink, isTrue);
+    expect(service.pendingItemTarget, isNull);
+
+    service.host = _FakeHost(activeProfileId: 'parents');
+    final session = _Session('parents');
+    service.attach(session.session);
+    await pumpEventQueue();
+    expect(service.hasPendingPlaybackLink, isFalse);
+    expect(service.pendingItemTarget, isNull);
   });
 }

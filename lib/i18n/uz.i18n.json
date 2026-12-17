@@ -1398,7 +1398,7 @@
   "startup": {
     "failedTitle": "Frenzy ishga tusha olmadi",
     "failedBody": "Ishga tushirish paytida nimadir xato ketdi. Quyidagi tafsilotlar aynan nima muvaffaqiyatsiz boÊ»lganini koÊ»rsatadi.",
-    "failedBodyRepairable": "Plezyning saqlangan sozlamalar fayli shikastlangan va Frenzy ishga tushishidan oldin uni qayta tiklash kerak. Qayta urinish yordam bermaydi â€” Saqlashni tiklashni tanlang.",
+    "failedBodyRepairable": "Frenzyning saqlangan sozlamalar fayli shikastlangan va Frenzy ishga tushishidan oldin uni qayta tiklash kerak. Qayta urinish yordam bermaydi â€” Saqlashni tiklashni tanlang.",
     "phaseLabel": "Qadam",
     "showDetails": "Tafsilotlarni koÊ»rsatish",
     "hideDetails": "Tafsilotlarni yashirish",
@@ -1407,7 +1407,7 @@
     "uploadDetails": "Tafsilotlarni yuklash",
     "repairStorage": "Saqlashni tiklash",
     "repairTitle": "Saqlangan maÊ¼lumotlar tikilsinmi?",
-    "repairBodyCommon": "Plezyning sozlamalar fayli shikastlangan va uni oÊ»qib boÊ»lmaydi. Tiklash barcha sozlamalarni standart holatiga qaytaradi.",
+    "repairBodyCommon": "Frenzyning sozlamalar fayli shikastlangan va uni oÊ»qib boÊ»lmaydi. Tiklash barcha sozlamalarni standart holatiga qaytaradi.",
     "repairBodyOneCredential": "Bitta saqlangan kirish maÊ¼lumoti shikastlangan va uni oÊ»qib boÊ»lmaydi. Tiklash faqat uni olib tashlaydi; boshqa sozlamalaringizga tegilmaydi.",
     "repairBodySignInsKept": "Serverlaringiz va profillaringiz tizimga kirgan holda qoladi.",
     "repairBodySignInsLost": "Saqlangan kirish maÊ¼lumotlaringizni himoya qiluvchi kalitni ushbu fayldan tiklab boÊ»lmaydi, shuning uchun har bir server va profilga qaytadan kirishingiz kerak boÊ»ladi. Media serveringizdagi hech narsaga taÊ¼sir qilmaydi.",

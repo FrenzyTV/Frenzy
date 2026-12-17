@@ -1,4 +1,4 @@
-﻿///
+///
 /// Generated file. Do not edit.
 ///
 // coverage:ignore-file
@@ -253,7 +253,7 @@ class _Translations$supporter$it extends Translations$supporter$en {
 	@override String get customTheme => 'Tema personalizzato';
 	@override String get customThemeDescription => 'Scegli tu ogni colore';
 	@override String get appIcons => 'Icone dell\'app';
-	@override String get appIconsDescription => 'Scegli un\'icona alternativa per Plezy';
+	@override String get appIconsDescription => 'Scegli un\'icona alternativa per Frenzy';
 	@override String buy({required Object price}) => 'Acquista a ${price}';
 	@override String get loadingPrice => 'Caricamento del prezzo...';
 	@override String get restore => 'Ripristina acquisti';
@@ -421,7 +421,7 @@ class _Translations$settings$it extends Translations$settings$en {
 	@override String get importSettingsDescription => 'Ripristina le preferenze da un file';
 	@override String get importSettingsConfirm => 'Questa azione sostituirÃ  le impostazioni attuali. Continuare?';
 	@override String get importSettingsSuccess => 'Impostazioni importate';
-	@override String get importSettingsInvalidFile => 'Questo file non Ã¨ un\'esportazione Plezy valida';
+	@override String get importSettingsInvalidFile => 'Questo file non Ã¨ un\'esportazione Frenzy valida';
 	@override String get importSettingsNoUser => 'Accedi prima di importare le impostazioni';
 	@override String get shortcutsReset => 'Scorciatoie ripristinate alle impostazioni predefinite';
 	@override String get resetShortcutsConfirm => 'Le scorciatoie personalizzate verranno sostituite con quelle predefinite. Continuare?';
@@ -1276,7 +1276,7 @@ class _Translations$accountPreferences$it extends Translations$accountPreference
 	@override String hubSubtitleSingle({required Object account}) => 'Opzioni di audio, sottotitoli e libreria salvate su ${account}';
 	@override String hubSubtitleMultiple({required Object count}) => 'Opzioni di audio, sottotitoli e libreria salvate su ${count} account';
 	@override String get pickAccount => 'Ogni account conserva le proprie preferenze. Scegli quale modificare.';
-	@override String get storedOnAccount => 'Queste opzioni vengono salvate sull\'account stesso, quindi ogni app che vi accede le usa â€” inclusa Plezy sugli altri tuoi dispositivi.';
+	@override String get storedOnAccount => 'Queste opzioni vengono salvate sull\'account stesso, quindi ogni app che vi accede le usa â€” inclusa Frenzy sugli altri tuoi dispositivi.';
 	@override String get noAccounts => 'Nessun account da configurare';
 	@override String get noAccountsHint => 'Accedi a Plex oppure connetti un server Jellyfin o Emby: le preferenze salvate su quell\'account appariranno qui.';
 	@override String get unavailable => 'Impossibile raggiungere questo account';
@@ -3540,7 +3540,7 @@ extension on TranslationsIt {
 			'supporter.customTheme' => 'Tema personalizzato',
 			'supporter.customThemeDescription' => 'Scegli tu ogni colore',
 			'supporter.appIcons' => 'Icone dell\'app',
-			'supporter.appIconsDescription' => 'Scegli un\'icona alternativa per Plezy',
+			'supporter.appIconsDescription' => 'Scegli un\'icona alternativa per Frenzy',
 			'supporter.buy' => ({required Object price}) => 'Acquista a ${price}',
 			'supporter.loadingPrice' => 'Caricamento del prezzo...',
 			'supporter.restore' => 'Ripristina acquisti',
@@ -3704,7 +3704,7 @@ extension on TranslationsIt {
 			'settings.importSettingsDescription' => 'Ripristina le preferenze da un file',
 			'settings.importSettingsConfirm' => 'Questa azione sostituirÃ  le impostazioni attuali. Continuare?',
 			'settings.importSettingsSuccess' => 'Impostazioni importate',
-			'settings.importSettingsInvalidFile' => 'Questo file non Ã¨ un\'esportazione Plezy valida',
+			'settings.importSettingsInvalidFile' => 'Questo file non Ã¨ un\'esportazione Frenzy valida',
 			'settings.importSettingsNoUser' => 'Accedi prima di importare le impostazioni',
 			'settings.shortcutsReset' => 'Scorciatoie ripristinate alle impostazioni predefinite',
 			'settings.resetShortcutsConfirm' => 'Le scorciatoie personalizzate verranno sostituite con quelle predefinite. Continuare?',
@@ -4440,7 +4440,7 @@ extension on TranslationsIt {
 			'accountPreferences.hubSubtitleSingle' => ({required Object account}) => 'Opzioni di audio, sottotitoli e libreria salvate su ${account}',
 			'accountPreferences.hubSubtitleMultiple' => ({required Object count}) => 'Opzioni di audio, sottotitoli e libreria salvate su ${count} account',
 			'accountPreferences.pickAccount' => 'Ogni account conserva le proprie preferenze. Scegli quale modificare.',
-			'accountPreferences.storedOnAccount' => 'Queste opzioni vengono salvate sull\'account stesso, quindi ogni app che vi accede le usa â€” inclusa Plezy sugli altri tuoi dispositivi.',
+			'accountPreferences.storedOnAccount' => 'Queste opzioni vengono salvate sull\'account stesso, quindi ogni app che vi accede le usa â€” inclusa Frenzy sugli altri tuoi dispositivi.',
 			'accountPreferences.noAccounts' => 'Nessun account da configurare',
 			'accountPreferences.noAccountsHint' => 'Accedi a Plex oppure connetti un server Jellyfin o Emby: le preferenze salvate su quell\'account appariranno qui.',
 			'accountPreferences.unavailable' => 'Impossibile raggiungere questo account',

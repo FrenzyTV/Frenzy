@@ -80,6 +80,7 @@ class DeepLinkService {
   Profile? _startupProfile;
   DeepLinkSession? _session;
   bool _switching = false;
+  int _activePlaybackLaunches = 0;
   Future<void>? _initialFetch;
   String? _lastUrl;
   final Stopwatch _sinceLastUrl = Stopwatch();
@@ -87,6 +88,34 @@ class DeepLinkService {
   /// Whether a link is about to choose the profile: the resume-time profile
   /// picker must not ask over it.
   bool get selectsProfile => _switching || (_pending?.awaitsProfile ?? false);
+
+  final _pendingPlaybackNotifier = ValueNotifier<bool>(false);
+  ValueListenable<bool> get pendingPlaybackListenable => _pendingPlaybackNotifier;
+
+  /// Whether a playback link (`frenzy://play` or `frenzy://live`) is currently waiting to execute.
+  bool get hasPendingPlaybackLink {
+    final link = _pending?.link;
+    return link is PlayLink || link is LiveLink;
+  }
+
+  void _syncPendingNotifier() {
+    final pendingNow = hasPendingPlaybackLink;
+    if (_pendingPlaybackNotifier.value != pendingNow) {
+      _pendingPlaybackNotifier.value = pendingNow;
+    }
+  }
+
+  /// Whether a playback deep link is either queued or actively launching/running.
+  bool get isLaunchingPlayback => hasPendingPlaybackLink || _activePlaybackLaunches > 0;
+
+  /// When a pending playback link targets an explicit item on a known server, returns it.
+  ItemPlayTarget? get pendingItemTarget {
+    final link = _pending?.link;
+    if (link is PlayLink && link.target is ItemPlayTarget) {
+      return link.target as ItemPlayTarget;
+    }
+    return null;
+  }
 
   Future<dynamic> _handleMethodCall(MethodCall call) async {
     if (call.method != 'onLink') throw MissingPluginException('${call.method} is not a deep link method');
@@ -124,7 +153,7 @@ class DeepLinkService {
 
     final link = DeepLink.tryParse(url);
     if (link == null) {
-      appLogger.w('Deep link: not a valid Plezy link (host "${Uri.tryParse(url)?.host}")');
+      appLogger.w('Deep link: not a valid Frenzy link (host "${Uri.tryParse(url)?.host}")');
       _report(t.deepLinks.invalid);
       return;
     }
@@ -134,6 +163,7 @@ class DeepLinkService {
       return;
     }
     _pending = _PendingLink(link);
+    _syncPendingNotifier();
     _pump();
   }
 
@@ -179,6 +209,7 @@ class DeepLinkService {
       claim.awaitsProfile = false;
     } else {
       _pending = null;
+      _syncPendingNotifier();
     }
     _pump();
   }
@@ -207,6 +238,7 @@ class DeepLinkService {
       final profile = resolveLinkProfile(host.profiles, ref);
       if (profile == null) {
         _pending = null;
+        _syncPendingNotifier();
         _report(t.deepLinks.profileNotFound(profile: ref));
         return;
       }
@@ -220,6 +252,7 @@ class DeepLinkService {
     // A session about to be replaced by a profile switch must not act.
     if (session.profileId != host.activeProfileId) return;
     _pending = null;
+    _syncPendingNotifier();
     unawaited(_launch(session, pending.link));
   }
 
@@ -238,6 +271,7 @@ class DeepLinkService {
         pending.awaitsProfile = false;
       } else {
         _pending = null;
+        _syncPendingNotifier();
       }
     }
     // A newer link that arrived meanwhile runs now.
@@ -245,10 +279,14 @@ class DeepLinkService {
   }
 
   Future<void> _launch(DeepLinkSession session, DeepLink link) async {
+    final isPlayback = link is PlayLink || link is LiveLink;
+    if (isPlayback) _activePlaybackLaunches++;
     try {
       await session.launch(link);
     } catch (e, stackTrace) {
       appLogger.e('Deep link: launching ${link.runtimeType} failed', error: e, stackTrace: stackTrace);
+    } finally {
+      if (isPlayback) _activePlaybackLaunches--;
     }
   }
 }

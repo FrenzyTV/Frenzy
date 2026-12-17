@@ -216,7 +216,7 @@ void main() {
 
       expect(requests.single.url.queryParameters['X-Plex-Token'], token);
       expect(requests.single.url.queryParameters['url'], contains('X-Plex-Token=$token'));
-      expect(requests.single.headers.keys.map((k) => k.toLowerCase()), isNot(contains('x-plezy-credentialed-url')));
+      expect(requests.single.headers.keys.map((k) => k.toLowerCase()), isNot(contains('x-frenzy-credentialed-url')));
       expect(downloaded.originalUrl, isNot(contains(token)));
       expect(cached?.originalUrl, redactArtworkUrl(plexUrl));
 

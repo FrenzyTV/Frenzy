@@ -8,7 +8,10 @@ import 'package:plezy/media/ids.dart';
 import 'package:plezy/media/media_backend.dart';
 import 'package:plezy/media/media_item.dart';
 import 'package:plezy/media/media_kind.dart';
+import 'package:plezy/media/media_part.dart';
 import 'package:plezy/media/media_server_client.dart';
+import 'package:plezy/media/media_stream.dart';
+import 'package:plezy/media/media_version.dart';
 import 'package:plezy/media/server_capabilities.dart';
 import 'package:plezy/services/jellyfin_api_cache.dart';
 import 'package:plezy/services/plex_api_cache.dart';
@@ -22,7 +25,7 @@ class _ShelfClient implements MediaServerClient {
   _ShelfClient({this.throwOnThumbnail = false});
 
   final bool throwOnThumbnail;
-  final List<({String? path, int? width, int? height})> thumbnailRequests = [];
+  final List<({String? path, int? width, int? height, bool cover})> thumbnailRequests = [];
 
   @override
   ServerId get serverId => ServerId('server-a');
@@ -39,7 +42,7 @@ class _ShelfClient implements MediaServerClient {
   @override
   String thumbnailUrl(String? path, {int? width, int? height, bool cover = true}) {
     if (throwOnThumbnail) throw StateError('conversion failed');
-    thumbnailRequests.add((path: path, width: width, height: height));
+    thumbnailRequests.add((path: path, width: width, height: height, cover: cover));
     return 'https://media.invalid$path?token=transient';
   }
 
@@ -201,7 +204,7 @@ void main() {
     final sent = (envelope['items'] as List).single as Map;
     expect(sent['posterSourceUri'], startsWith('https://media.invalid/'));
     expect(sent, isNot(contains('posterUri')));
-    expect(client.thumbnailRequests.single, (path: '/poster', width: 640, height: 360));
+    expect(client.thumbnailRequests.single, (path: '/poster', width: 640, height: 360, cover: true));
 
     calls.clear();
     expect(
@@ -280,8 +283,12 @@ void main() {
     });
   }
 
-  test('non-tvOS target keeps 640x360 episode thumbnails and the spoiler-safe override', () async {
-    messenger.setMockMethodCallHandler(channel, (call) async => true);
+  test('non-tvOS target keeps 640x360 episode thumbnails, spoiler-safe override, and 1280x720 backdrop / 800x310 logo', () async {
+    final calls = <MethodCall>[];
+    messenger.setMockMethodCallHandler(channel, (call) async {
+      calls.add(call);
+      return true;
+    });
     final client = _ShelfClient();
     final service = SystemShelfService.forTesting(
       channel: channel,
@@ -289,15 +296,248 @@ void main() {
       isTvosTarget: () => false,
     );
     service.beginProfileSession('owner-a');
-    final episode = shelfEpisode(parentThumbPath: '/season-poster', grandparentThumbPath: '/series-poster');
+    final episode = testMediaItem(
+      id: 'ep-1',
+      backend: MediaBackend.plex,
+      kind: MediaKind.episode,
+      title: 'Finale',
+      grandparentTitle: 'Show',
+      parentThumbPath: '/season-poster',
+      grandparentThumbPath: '/series-poster',
+      grandparentArtPath: '/spoiler-safe-art',
+      thumbPath: '/episode-still',
+      clearLogoPath: '/show-clearlogo',
+      serverId: 'server-a',
+      serverName: 'Server',
+    );
 
     expect(await service.syncFromContinueWatching('owner-a', [episode], (_) => client, hideSpoilers: true), isTrue);
     expect(await service.syncFromContinueWatching('owner-a', [episode], (_) => client), isTrue);
 
-    expect(client.thumbnailRequests.map((request) => request.path), ['/spoiler-safe-art', '/episode-still']);
-    for (final request in client.thumbnailRequests) {
-      expect((request.width, request.height), (640, 360));
-    }
+    expect(client.thumbnailRequests, [
+      (path: '/spoiler-safe-art', width: 640, height: 360, cover: true),
+      (path: '/spoiler-safe-art', width: 1280, height: 720, cover: true),
+      (path: '/show-clearlogo', width: 800, height: 310, cover: false),
+      (path: '/episode-still', width: 640, height: 360, cover: true),
+      (path: '/spoiler-safe-art', width: 1280, height: 720, cover: true),
+      (path: '/show-clearlogo', width: 800, height: 310, cover: false),
+    ]);
+    final sent = ((calls.last.arguments as Map)['items'] as List).single as Map;
+    expect(sent['posterAspectRatio'], '16:9');
+    expect(sent['posterSourceUri'], 'https://media.invalid/episode-still?token=transient');
+    expect(sent['thumbnailSourceUri'], 'https://media.invalid/spoiler-safe-art?token=transient');
+    expect(sent['logoSourceUri'], 'https://media.invalid/show-clearlogo?token=transient');
+  });
+
+  test('non-tvOS target uses 600x900 2:3 season and series posters when configured', () async {
+    final calls = <MethodCall>[];
+    messenger.setMockMethodCallHandler(channel, (call) async {
+      calls.add(call);
+      return true;
+    });
+    final client = _ShelfClient();
+    final service = SystemShelfService.forTesting(
+      channel: channel,
+      isSupported: () async => true,
+      isTvosTarget: () => false,
+    );
+    service.beginProfileSession('owner-a');
+    final epWithSeason = shelfEpisode(parentThumbPath: '/season-poster', grandparentThumbPath: '/series-poster');
+    final epWithoutSeason = shelfEpisode(grandparentThumbPath: '/series-poster');
+
+    expect(
+      await service.syncFromContinueWatching(
+        'owner-a',
+        [epWithSeason, epWithoutSeason],
+        (_) => client,
+        hideSpoilers: true,
+        episodePosterMode: EpisodePosterMode.seasonPoster,
+      ),
+      isTrue,
+    );
+
+    expect(
+      client.thumbnailRequests.where((r) => r.width == 600 && r.height == 900).map((r) => r.path),
+      ['/season-poster', '/series-poster'],
+    );
+    expect(
+      client.thumbnailRequests.where((r) => r.width == 1280 && r.height == 720).map((r) => r.path),
+      ['/spoiler-safe-art', '/spoiler-safe-art'],
+    );
+    final sentItems = (calls.single.arguments as Map)['items'] as List;
+    expect(sentItems.map((e) => (e as Map)['posterAspectRatio']), ['2:3', '2:3']);
+
+    calls.clear();
+    client.thumbnailRequests.clear();
+    expect(
+      await service.syncFromContinueWatching(
+        'owner-a',
+        [epWithSeason],
+        (_) => client,
+        hideSpoilers: true,
+        episodePosterMode: EpisodePosterMode.seriesPoster,
+      ),
+      isTrue,
+    );
+    expect(client.thumbnailRequests, [
+      (path: '/series-poster', width: 600, height: 900, cover: true),
+      (path: '/spoiler-safe-art', width: 1280, height: 720, cover: true),
+    ]);
+    expect((((calls.single.arguments as Map)['items'] as List).single as Map)['posterAspectRatio'], '2:3');
+  });
+
+  test('payload populates quality, codec, resolution, rating, genre, and audioLanguage', () async {
+    final calls = <MethodCall>[];
+    messenger.setMockMethodCallHandler(channel, (call) async {
+      calls.add(call);
+      return true;
+    });
+    final client = _ShelfClient();
+    final service = SystemShelfService.forTesting(
+      channel: channel,
+      isSupported: () async => true,
+      isTvosTarget: () => false,
+    );
+    service.beginProfileSession('owner-a');
+
+    final dvMovie = testMediaItem(
+      id: '101',
+      backend: MediaBackend.plex,
+      kind: MediaKind.movie,
+      title: 'Dune',
+      year: 2021,
+      originallyAvailableAt: '2021-10-22',
+      contentRating: 'PG-13',
+      rating: 8.0,
+      genres: ['Sci-Fi', 'Adventure'],
+      thumbPath: '/dune-poster',
+      artPath: '/dune-art',
+      clearLogoPath: '/dune-logo',
+      serverId: 'server-a',
+      serverName: 'Server',
+      mediaVersions: const [
+        MediaVersion(
+          id: 'v1',
+          width: 3840,
+          height: 2160,
+          videoResolution: '4k',
+          videoCodec: 'hevc',
+          parts: [
+            MediaPart(
+              id: 'p1',
+              streams: [
+                MediaStream(id: '1', kind: MediaStreamKind.video, codec: 'hevc', hdr: true, dolbyVision: true),
+                MediaStream(
+                  id: '2',
+                  kind: MediaStreamKind.audio,
+                  codec: 'eac3',
+                  channels: 6,
+                  languageCode: 'eng',
+                  selected: true,
+                ),
+              ],
+            ),
+          ],
+        ),
+      ],
+    );
+
+    final hdr10Atmos = testMediaItem(
+      id: '102',
+      backend: MediaBackend.plex,
+      kind: MediaKind.episode,
+      title: 'Pilot',
+      grandparentTitle: 'Series',
+      year: 2024,
+      rating: 7.6,
+      genres: ['Drama'],
+      thumbPath: '/ep-thumb',
+      serverId: 'server-a',
+      serverName: 'Server',
+      mediaVersions: const [
+        MediaVersion(
+          id: 'v2',
+          width: 1920,
+          height: 1080,
+          videoResolution: '1080',
+          videoCodec: 'hevc',
+          parts: [
+            MediaPart(
+              id: 'p2',
+              streams: [
+                MediaStream(id: '1', kind: MediaStreamKind.video, codec: 'hevc', hdr: true, colorTrc: 'smpte2084'),
+                MediaStream(
+                  id: '2',
+                  kind: MediaStreamKind.audio,
+                  codec: 'truehd',
+                  channels: 8,
+                  displayTitle: 'English (TrueHD Atmos 7.1)',
+                  languageCode: 'en',
+                  selected: true,
+                ),
+              ],
+            ),
+          ],
+        ),
+      ],
+    );
+
+    final hlgShow = testMediaItem(
+      id: '103',
+      backend: MediaBackend.plex,
+      kind: MediaKind.movie,
+      title: 'Planet',
+      year: 2023,
+      serverId: 'server-a',
+      serverName: 'Server',
+      mediaVersions: const [
+        MediaVersion(
+          id: 'v3',
+          videoResolution: '4k',
+          videoCodec: 'hevc',
+          parts: [
+            MediaPart(
+              id: 'p3',
+              streams: [MediaStream(id: '1', kind: MediaStreamKind.video, codec: 'hevc', hdr: true, colorTrc: 'arib-std-b67')],
+            ),
+          ],
+        ),
+      ],
+    );
+
+    expect(
+      await service.syncFromContinueWatching('owner-a', [dvMovie, hdr10Atmos, hlgShow], (_) => client),
+      isTrue,
+    );
+
+    final items = ((calls.single.arguments as Map)['items'] as List).cast<Map>();
+    expect(items[0]['videoWidth'], 3840);
+    expect(items[0]['videoHeight'], 2160);
+    expect(items[0]['releaseDate'], '2021-10-22');
+    expect(items[0]['contentRating'], 'PG-13');
+    expect(items[0]['reviewRating'], '8.0');
+    expect(items[0]['reviewRatingStyle'], 'stars');
+    expect(items[0]['canonicalGenres'], ['Sci-Fi', 'Adventure']);
+    expect(items[0]['audioLanguage'], 'eng');
+    expect(items[0]['quality'], ['4K', 'DOLBY VISION', 'HEVC', '5.1']);
+    expect(items[0]['videoResolution'], '4k');
+    expect(items[0]['videoCodec'], 'hevc');
+    expect(items[0]['audioCodec'], 'eac3');
+    expect(items[0]['audioChannels'], 6);
+    expect(items[0]['hdr'], 'dovi');
+
+    expect(items[1]['videoWidth'], 1920);
+    expect(items[1]['videoHeight'], 1080);
+    expect(items[1]['releaseDate'], '2024');
+    expect(items[1]['reviewRating'], '7.6');
+    expect(items[1]['quality'], ['1080p', 'HDR10', 'HEVC', '7.1', 'ATMOS']);
+    expect(items[1]['hdr'], 'smpte2084');
+    expect(items[1]['audioLanguage'], 'en');
+
+    expect(items[2]['videoWidth'], 3840);
+    expect(items[2]['videoHeight'], 2160);
+    expect(items[2]['quality'], ['4K', 'HLG', 'HEVC']);
+    expect(items[2]['hdr'], 'arib-std-b67');
   });
 
   test('updateSources publishes per-kind descriptors and skips unusable clients', () async {

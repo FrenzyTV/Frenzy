@@ -81,9 +81,9 @@ void main() {
 
         expect(captured.url.queryParameters['client_id'], clientId);
         expect(captured.headers['simkl-api-key'], clientId);
-        expect(captured.url.queryParameters['app-name'], 'plezy');
+        expect(captured.url.queryParameters['app-name'], 'frenzy');
         expect(captured.url.queryParameters['app-version'], appVersion);
-        expect(captured.headers['user-agent'], 'plezy/$appVersion');
+        expect(captured.headers['user-agent'], 'frenzy/$appVersion');
         expect(captured.headers['authorization'], 'Bearer ${session.accessToken}');
       });
     }

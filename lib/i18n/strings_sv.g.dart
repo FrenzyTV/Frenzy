@@ -1,4 +1,4 @@
-﻿///
+///
 /// Generated file. Do not edit.
 ///
 // coverage:ignore-file
@@ -1490,7 +1490,7 @@ class _Translations$startup$sv extends Translations$startup$en {
 	// Translations
 	@override String get failedTitle => 'Frenzy kunde inte starta';
 	@override String get failedBody => 'NÃ¥got gick fel under starten. Detaljerna nedan visar vad som misslyckades.';
-	@override String get failedBodyRepairable => 'Plezys sparade instÃ¤llningsfil Ã¤r skadad och mÃ¥ste byggas om innan Frenzy kan starta. Att fÃ¶rsÃ¶ka igen hjÃ¤lper inte â€” vÃ¤lj Reparera lagring.';
+	@override String get failedBodyRepairable => 'Frenzys sparade instÃ¤llningsfil Ã¤r skadad och mÃ¥ste byggas om innan Frenzy kan starta. Att fÃ¶rsÃ¶ka igen hjÃ¤lper inte â€” vÃ¤lj Reparera lagring.';
 	@override String get phaseLabel => 'Steg';
 	@override String get showDetails => 'Visa detaljer';
 	@override String get hideDetails => 'DÃ¶lj detaljer';
@@ -1499,7 +1499,7 @@ class _Translations$startup$sv extends Translations$startup$en {
 	@override String get uploadDetails => 'Ladda upp detaljer';
 	@override String get repairStorage => 'Reparera lagring';
 	@override String get repairTitle => 'Reparera lagrade data?';
-	@override String get repairBodyCommon => 'Plezys instÃ¤llningsfil Ã¤r skadad och kan inte lÃ¤sas. Reparationen Ã¥terstÃ¤ller alla instÃ¤llningar till standard.';
+	@override String get repairBodyCommon => 'Frenzys instÃ¤llningsfil Ã¤r skadad och kan inte lÃ¤sas. Reparationen Ã¥terstÃ¤ller alla instÃ¤llningar till standard.';
 	@override String get repairBodyOneCredential => 'En sparad inloggning Ã¤r skadad och kan inte lÃ¤sas. Reparationen tar bort endast den; dina andra instÃ¤llningar lÃ¤mnas orÃ¶rda.';
 	@override String get repairBodySignInsKept => 'Dina servrar och profiler bÃ¶r fÃ¶rbli inloggade.';
 	@override String get repairBodySignInsLost => 'Nyckeln som skyddar dina sparade inloggningar kan inte Ã¥terstÃ¤llas frÃ¥n den hÃ¤r filen, sÃ¥ du mÃ¥ste logga in pÃ¥ varje server och profil igen. Inget pÃ¥ din medieserver pÃ¥verkas.';
@@ -3176,12 +3176,12 @@ class _Translations$downloads$backgroundWarning$sv extends Translations$download
 	@override String get sheetTitleDegraded => 'Bakgrundsnedladdningar kan begrÃ¤nsas';
 	@override String get sheetIntro => 'Android hindrar Frenzy frÃ¥n att ladda ned tillfÃ¶rlitligt i bakgrunden.';
 	@override String get sheetIntroDegraded => 'Din enhet begrÃ¤nsar nÃ¤r Frenzy kan ladda ned i bakgrunden.';
-	@override String get reasonBackgroundRestricted => 'Plezys bakgrundsanvÃ¤ndning Ã¤r begrÃ¤nsad. StÃ¤ll in batteri- eller bakgrundsanvÃ¤ndningen pÃ¥ "ObegrÃ¤nsad".';
+	@override String get reasonBackgroundRestricted => 'Frenzys bakgrundsanvÃ¤ndning Ã¤r begrÃ¤nsad. StÃ¤ll in batteri- eller bakgrundsanvÃ¤ndningen pÃ¥ "ObegrÃ¤nsad".';
 	@override String get reasonStandbyRestricted => 'Android har satt Frenzy i ett begrÃ¤nsat vÃ¤ntelÃ¤ge. StÃ¤ll in batterianvÃ¤ndningen pÃ¥ "ObegrÃ¤nsad".';
 	@override String get reasonDownloadChannelBlocked => 'Aviseringar om nedladdningar Ã¤r avstÃ¤ngda, sÃ¥ fÃ¶rlopp och kontroller kanske inte Ã¤r tillgÃ¤ngliga.';
 	@override String get reasonNotificationsDisabled => 'Aviseringar Ã¤r avstÃ¤ngda. PÃ¥ Android 13 eller senare krÃ¤vs de fÃ¶r lÃ¥nga bakgrundsnedladdningar.';
 	@override String get reasonDataSaver => 'Databesparing Ã¤r aktiverad, vilket blockerar bakgrundsnedladdningar via mobildata. Nedladdningar bÃ¶r fortfarande fungera via Wi-Fi.';
-	@override String get reasonOemUnknown => 'Nedladdningar stoppades upprepade gÃ¥nger nÃ¤r Frenzy kÃ¶rdes i bakgrunden. Kontrollera Plezys instÃ¤llningar fÃ¶r batteri- eller bakgrundsanvÃ¤ndning.';
+	@override String get reasonOemUnknown => 'Nedladdningar stoppades upprepade gÃ¥nger nÃ¤r Frenzy kÃ¶rdes i bakgrunden. Kontrollera Frenzys instÃ¤llningar fÃ¶r batteri- eller bakgrundsanvÃ¤ndning.';
 	@override String get openSettings => 'Ã–ppna instÃ¤llningar';
 	@override String get stillNotWorking => 'Enhetsspecifik hjÃ¤lp';
 	@override String get stillNotWorkingDescription => 'Se anvisningar fÃ¶r din enhet eller skicka en logg frÃ¥n InstÃ¤llningar â€º Visa loggar om problemet kvarstÃ¥r.';
@@ -4672,7 +4672,7 @@ extension on TranslationsSv {
 			'logs.uploadLogs' => 'Ladda upp loggar',
 			'startup.failedTitle' => 'Frenzy kunde inte starta',
 			'startup.failedBody' => 'NÃ¥got gick fel under starten. Detaljerna nedan visar vad som misslyckades.',
-			'startup.failedBodyRepairable' => 'Plezys sparade instÃ¤llningsfil Ã¤r skadad och mÃ¥ste byggas om innan Frenzy kan starta. Att fÃ¶rsÃ¶ka igen hjÃ¤lper inte â€” vÃ¤lj Reparera lagring.',
+			'startup.failedBodyRepairable' => 'Frenzys sparade instÃ¤llningsfil Ã¤r skadad och mÃ¥ste byggas om innan Frenzy kan starta. Att fÃ¶rsÃ¶ka igen hjÃ¤lper inte â€” vÃ¤lj Reparera lagring.',
 			'startup.phaseLabel' => 'Steg',
 			'startup.showDetails' => 'Visa detaljer',
 			'startup.hideDetails' => 'DÃ¶lj detaljer',
@@ -4681,7 +4681,7 @@ extension on TranslationsSv {
 			'startup.uploadDetails' => 'Ladda upp detaljer',
 			'startup.repairStorage' => 'Reparera lagring',
 			'startup.repairTitle' => 'Reparera lagrade data?',
-			'startup.repairBodyCommon' => 'Plezys instÃ¤llningsfil Ã¤r skadad och kan inte lÃ¤sas. Reparationen Ã¥terstÃ¤ller alla instÃ¤llningar till standard.',
+			'startup.repairBodyCommon' => 'Frenzys instÃ¤llningsfil Ã¤r skadad och kan inte lÃ¤sas. Reparationen Ã¥terstÃ¤ller alla instÃ¤llningar till standard.',
 			'startup.repairBodyOneCredential' => 'En sparad inloggning Ã¤r skadad och kan inte lÃ¤sas. Reparationen tar bort endast den; dina andra instÃ¤llningar lÃ¤mnas orÃ¶rda.',
 			'startup.repairBodySignInsKept' => 'Dina servrar och profiler bÃ¶r fÃ¶rbli inloggade.',
 			'startup.repairBodySignInsLost' => 'Nyckeln som skyddar dina sparade inloggningar kan inte Ã¥terstÃ¤llas frÃ¥n den hÃ¤r filen, sÃ¥ du mÃ¥ste logga in pÃ¥ varje server och profil igen. Inget pÃ¥ din medieserver pÃ¥verkas.',
@@ -5258,12 +5258,12 @@ extension on TranslationsSv {
 			'downloads.backgroundWarning.sheetTitleDegraded' => 'Bakgrundsnedladdningar kan begrÃ¤nsas',
 			'downloads.backgroundWarning.sheetIntro' => 'Android hindrar Frenzy frÃ¥n att ladda ned tillfÃ¶rlitligt i bakgrunden.',
 			'downloads.backgroundWarning.sheetIntroDegraded' => 'Din enhet begrÃ¤nsar nÃ¤r Frenzy kan ladda ned i bakgrunden.',
-			'downloads.backgroundWarning.reasonBackgroundRestricted' => 'Plezys bakgrundsanvÃ¤ndning Ã¤r begrÃ¤nsad. StÃ¤ll in batteri- eller bakgrundsanvÃ¤ndningen pÃ¥ "ObegrÃ¤nsad".',
+			'downloads.backgroundWarning.reasonBackgroundRestricted' => 'Frenzys bakgrundsanvÃ¤ndning Ã¤r begrÃ¤nsad. StÃ¤ll in batteri- eller bakgrundsanvÃ¤ndningen pÃ¥ "ObegrÃ¤nsad".',
 			'downloads.backgroundWarning.reasonStandbyRestricted' => 'Android har satt Frenzy i ett begrÃ¤nsat vÃ¤ntelÃ¤ge. StÃ¤ll in batterianvÃ¤ndningen pÃ¥ "ObegrÃ¤nsad".',
 			'downloads.backgroundWarning.reasonDownloadChannelBlocked' => 'Aviseringar om nedladdningar Ã¤r avstÃ¤ngda, sÃ¥ fÃ¶rlopp och kontroller kanske inte Ã¤r tillgÃ¤ngliga.',
 			'downloads.backgroundWarning.reasonNotificationsDisabled' => 'Aviseringar Ã¤r avstÃ¤ngda. PÃ¥ Android 13 eller senare krÃ¤vs de fÃ¶r lÃ¥nga bakgrundsnedladdningar.',
 			'downloads.backgroundWarning.reasonDataSaver' => 'Databesparing Ã¤r aktiverad, vilket blockerar bakgrundsnedladdningar via mobildata. Nedladdningar bÃ¶r fortfarande fungera via Wi-Fi.',
-			'downloads.backgroundWarning.reasonOemUnknown' => 'Nedladdningar stoppades upprepade gÃ¥nger nÃ¤r Frenzy kÃ¶rdes i bakgrunden. Kontrollera Plezys instÃ¤llningar fÃ¶r batteri- eller bakgrundsanvÃ¤ndning.',
+			'downloads.backgroundWarning.reasonOemUnknown' => 'Nedladdningar stoppades upprepade gÃ¥nger nÃ¤r Frenzy kÃ¶rdes i bakgrunden. Kontrollera Frenzys instÃ¤llningar fÃ¶r batteri- eller bakgrundsanvÃ¤ndning.',
 			'downloads.backgroundWarning.openSettings' => 'Ã–ppna instÃ¤llningar',
 			'downloads.backgroundWarning.stillNotWorking' => 'Enhetsspecifik hjÃ¤lp',
 			'downloads.backgroundWarning.stillNotWorkingDescription' => 'Se anvisningar fÃ¶r din enhet eller skicka en logg frÃ¥n InstÃ¤llningar â€º Visa loggar om problemet kvarstÃ¥r.',

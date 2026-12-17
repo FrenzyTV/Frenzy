@@ -1,4 +1,4 @@
-﻿///
+///
 /// Generated file. Do not edit.
 ///
 // coverage:ignore-file
@@ -105,7 +105,7 @@ class Translations$app$en {
 
 	// Translations
 
-	/// en: 'Plezy'
+	/// en: 'Frenzy'
 	String get title => 'Frenzy';
 }
 
@@ -135,10 +135,10 @@ class Translations$appIcon$en {
 	/// en: 'Couldn't change the app icon'
 	String get changeFailed => 'Couldn\'t change the app icon';
 
-	/// en: 'The new icon appears on your home screen once you leave Plezy.'
+	/// en: 'The new icon appears on your home screen once you leave Frenzy.'
 	String get launcherHint => 'The new icon appears on your home screen once you leave Frenzy.';
 
-	/// en: 'The new banner appears once you leave Plezy. Android TV can keep showing the old one until the TV restarts.'
+	/// en: 'The new banner appears once you leave Frenzy. Android TV can keep showing the old one until the TV restarts.'
 	String get tvLauncherHint => 'The new banner appears once you leave Frenzy. Android TV can keep showing the old one until the TV restarts.';
 
 	late final Translations$appIcon$names$en names = Translations$appIcon$names$en.internal(_root);
@@ -197,7 +197,7 @@ class Translations$auth$en {
 	/// en: 'Quick Connect expired. Try again.'
 	String get quickConnectExpired => 'Quick Connect expired. Try again.';
 
-	/// en: 'Plezy could not safely recover local sign-in and pending playback data. Please sign in again.'
+	/// en: 'Frenzy could not safely recover local sign-in and pending playback data. Please sign in again.'
 	String get localDataRecoveryRequired => 'Frenzy could not safely recover local sign-in and pending playback data. Please sign in again.';
 
 	/// en: 'The Plex PIN check was rejected'
@@ -447,7 +447,7 @@ class Translations$supporter$en {
 	/// en: 'App icons'
 	String get appIcons => 'App icons';
 
-	/// en: 'Choose an alternate Plezy icon'
+	/// en: 'Choose an alternate Frenzy icon'
 	String get appIconsDescription => 'Choose an alternate Frenzy icon';
 
 	/// en: 'Buy for ${price}'
@@ -491,7 +491,7 @@ class Translations$settings$en {
 	/// en: 'Settings'
 	String get title => 'Settings';
 
-	/// en: 'Support Plezy'
+	/// en: 'Support Frenzy'
 	String get supportDeveloper => 'Support Frenzy';
 
 	/// en: 'Donate via Liberapay to fund development'
@@ -932,8 +932,8 @@ class Translations$settings$en {
 	/// en: 'Settings imported'
 	String get importSettingsSuccess => 'Settings imported';
 
-	/// en: 'This file isn't a valid Plezy settings export'
-	String get importSettingsInvalidFile => 'This file isn\'t a valid Plezy settings export';
+	/// en: 'This file isn't a valid Frenzy settings export'
+	String get importSettingsInvalidFile => 'This file isn\'t a valid Frenzy settings export';
 
 	/// en: 'Sign in before importing settings'
 	String get importSettingsNoUser => 'Sign in before importing settings';
@@ -1343,7 +1343,7 @@ class Translations$settings$en {
 	/// en: 'Start in fullscreen'
 	String get startInFullscreen => 'Start in fullscreen';
 
-	/// en: 'Open Plezy in fullscreen mode at launch'
+	/// en: 'Open Frenzy in fullscreen mode at launch'
 	String get startInFullscreenDescription => 'Open Frenzy in fullscreen mode at launch';
 
 	/// en: 'Exit fullscreen on player close'
@@ -1493,7 +1493,7 @@ class Translations$settings$en {
 	/// en: 'Per show or movie'
 	String get playerScopeTitle => 'Per show or movie';
 
-	/// en: 'Export Plezy settings'
+	/// en: 'Export Frenzy settings'
 	String get exportDialogTitle => 'Export Frenzy settings';
 }
 
@@ -2087,10 +2087,10 @@ class Translations$mediaMenu$en {
 		other: '${n} other episodes are stored in the same file and will be deleted too:',
 	);
 
-	/// en: 'Plezy could not check which files this will remove, so it may delete more than the item named above. Cancel and try again, or delete anyway.'
+	/// en: 'Frenzy could not check which files this will remove, so it may delete more than the item named above. Cancel and try again, or delete anyway.'
 	String get deleteScopeUnverifiedProbeFailed => 'Frenzy could not check which files this will remove, so it may delete more than the item named above. Cancel and try again, or delete anyway.';
 
-	/// en: 'Your server did not provide file details for this item, so Plezy cannot check which files this will remove. It may delete more than the item named above.'
+	/// en: 'Your server did not provide file details for this item, so Frenzy cannot check which files this will remove. It may delete more than the item named above.'
 	String get deleteScopeUnverifiedNoFileInfo => 'Your server did not provide file details for this item, so Frenzy cannot check which files this will remove. It may delete more than the item named above.';
 
 	/// en: 'Media item deleted successfully'
@@ -2917,7 +2917,7 @@ class Translations$profiles$en {
 
 	// Translations
 
-	/// en: 'Add Plezy profile'
+	/// en: 'Add Frenzy profile'
 	String get addPlezyProfile => 'Add Frenzy profile';
 
 	/// en: 'Switching profileâ€¦'
@@ -3151,7 +3151,7 @@ class Translations$connections$en {
 	/// en: 'Edit ${product} connection'
 	String editMediaBrowserTitle({required Object product}) => 'Edit ${product} connection';
 
-	/// en: 'Add or remove URLs for ${serverName}. Plezy will use the reachable URL with the lowest latency.'
+	/// en: 'Add or remove URLs for ${serverName}. Frenzy will use the reachable URL with the lowest latency.'
 	String editMediaBrowserIntro({required Object serverName}) => 'Add or remove URLs for ${serverName}. Frenzy will use the reachable URL with the lowest latency.';
 }
 
@@ -3175,7 +3175,7 @@ class Translations$accountPreferences$en {
 	/// en: 'Every account stores its own preferences. Pick the one to edit.'
 	String get pickAccount => 'Every account stores its own preferences. Pick the one to edit.';
 
-	/// en: 'These options are saved on the account itself, so every app signed in to it uses them â€” including Plezy on your other devices.'
+	/// en: 'These options are saved on the account itself, so every app signed in to it uses them â€” including Frenzy on your other devices.'
 	String get storedOnAccount => 'These options are saved on the account itself, so every app signed in to it uses them â€” including Frenzy on your other devices.';
 
 	/// en: 'No accounts to configure'
@@ -3654,14 +3654,14 @@ class Translations$startup$en {
 
 	// Translations
 
-	/// en: 'Plezy could not start'
+	/// en: 'Frenzy could not start'
 	String get failedTitle => 'Frenzy could not start';
 
 	/// en: 'Something went wrong during startup. The details below identify what failed.'
 	String get failedBody => 'Something went wrong during startup. The details below identify what failed.';
 
-	/// en: 'Plezy's saved settings file is damaged and has to be rebuilt before Plezy can start. Retrying will not help â€” choose Repair storage.'
-	String get failedBodyRepairable => 'Frenzy\'s saved settings file is damaged and has to be rebuilt before Plezy can start. Retrying will not help â€” choose Repair storage.';
+	/// en: 'Frenzy's saved settings file is damaged and has to be rebuilt before Frenzy can start. Retrying will not help â€” choose Repair storage.'
+	String get failedBodyRepairable => 'Frenzy\'s saved settings file is damaged and has to be rebuilt before Frenzy can start. Retrying will not help â€” choose Repair storage.';
 
 	/// en: 'Step'
 	String get phaseLabel => 'Step';
@@ -3687,7 +3687,7 @@ class Translations$startup$en {
 	/// en: 'Repair stored data?'
 	String get repairTitle => 'Repair stored data?';
 
-	/// en: 'Plezy's settings file is damaged and cannot be read. Repairing resets every setting to its default.'
+	/// en: 'Frenzy's settings file is damaged and cannot be read. Repairing resets every setting to its default.'
 	String get repairBodyCommon => 'Frenzy\'s settings file is damaged and cannot be read. Repairing resets every setting to its default.';
 
 	/// en: 'One saved sign-in is damaged and cannot be read. Repairing removes just that one; your other settings are left alone.'
@@ -3699,7 +3699,7 @@ class Translations$startup$en {
 	/// en: 'The key protecting your saved sign-ins cannot be recovered from this file, so you will have to sign in to every server and profile again. Nothing on your media server is affected.'
 	String get repairBodySignInsLost => 'The key protecting your saved sign-ins cannot be recovered from this file, so you will have to sign in to every server and profile again. Nothing on your media server is affected.';
 
-	/// en: 'Trackers (MAL, AniList, Simkl, Trakt) and Seerr are stored separately and may or may not survive. Plezy will tell you exactly what it kept.'
+	/// en: 'Trackers (MAL, AniList, Simkl, Trakt) and Seerr are stored separately and may or may not survive. Frenzy will tell you exactly what it kept.'
 	String get repairBodySessionsUncertain => 'Trackers (MAL, AniList, Simkl, Trakt) and Seerr are stored separately and may or may not survive. Frenzy will tell you exactly what it kept.';
 
 	/// en: 'Repair'
@@ -3711,10 +3711,10 @@ class Translations$startup$en {
 	/// en: 'Storage repaired â€” restart required'
 	String get repairNeedsRestart => 'Storage repaired â€” restart required';
 
-	/// en: 'Your data was repaired, but Plezy has to start fresh before it can use it. Close Plezy and open it again.'
+	/// en: 'Your data was repaired, but Frenzy has to start fresh before it can use it. Close Frenzy and open it again.'
 	String get restartRequiredBody => 'Your data was repaired, but Frenzy has to start fresh before it can use it. Close Frenzy and open it again.';
 
-	/// en: 'Quit Plezy'
+	/// en: 'Quit Frenzy'
 	String get quitPlezy => 'Quit Frenzy';
 
 	/// en: 'Repair failed'
@@ -3741,7 +3741,7 @@ class Translations$startup$en {
 	/// en: 'Copy deleted.'
 	String get backupDeleted => 'Copy deleted.';
 
-	/// en: 'Plezy failed to start last time'
+	/// en: 'Frenzy failed to start last time'
 	String get previousFailureTitle => 'Frenzy failed to start last time';
 }
 
@@ -4475,7 +4475,7 @@ class Translations$watchTogether$en {
 	/// en: 'Invite copied. Paste it into a message.'
 	String get inviteCopied => 'Invite copied. Paste it into a message.';
 
-	/// en: 'Join my Watch Together room in Plezy: open Watch Together, choose Join Room and enter ${code}.'
+	/// en: 'Join my Watch Together room in Frenzy: open Watch Together, choose Join Room and enter ${code}.'
 	String inviteMessage({required Object code}) => 'Join my Watch Together room in Frenzy: open Watch Together, choose Join Room and enter ${code}.';
 
 	/// en: 'Open Watch Together session controls'
@@ -4553,7 +4553,7 @@ class Translations$watchTogether$en {
 	/// en: 'You don't have this video'
 	String get unavailableTitle => 'You don\'t have this video';
 
-	/// en: 'Plezy couldn't find it in your libraries. Pick a copy yourself or search again.'
+	/// en: 'Frenzy couldn't find it in your libraries. Pick a copy yourself or search again.'
 	String get unavailableDescription => 'Frenzy couldn\'t find it in your libraries. Pick a copy yourself or search again.';
 
 	/// en: 'Choose a Copy'
@@ -5745,7 +5745,7 @@ class Translations$trakt$en {
 	/// en: 'Disconnect Trakt account?'
 	String get disconnectConfirm => 'Disconnect Trakt account?';
 
-	/// en: 'Plezy will stop sending events to Trakt. You can reconnect any time.'
+	/// en: 'Frenzy will stop sending events to Trakt. You can reconnect any time.'
 	String get disconnectConfirmBody => 'Frenzy will stop sending events to Trakt. You can reconnect any time.';
 
 	/// en: 'Real-time scrobbling'
@@ -5757,7 +5757,7 @@ class Translations$trakt$en {
 	/// en: 'Sync watched status'
 	String get watchedSync => 'Sync watched status';
 
-	/// en: 'When you mark items as watched in Plezy, they are also marked as watched on Trakt.'
+	/// en: 'When you mark items as watched in Frenzy, they are also marked as watched on Trakt.'
 	String get watchedSyncDescription => 'When you mark items as watched in Frenzy, they are also marked as watched on Trakt.';
 }
 
@@ -5796,7 +5796,7 @@ class Translations$seerr$en {
 	/// en: 'Email'
 	String get email => 'Email';
 
-	/// en: 'This Seerr instance offers no sign-in method Plezy supports.'
+	/// en: 'This Seerr instance offers no sign-in method Frenzy supports.'
 	String get noSignInMethods => 'This Seerr instance offers no sign-in method Frenzy supports.';
 
 	/// en: 'Instance'
@@ -5805,7 +5805,7 @@ class Translations$seerr$en {
 	/// en: 'Disconnect Seerr?'
 	String get disconnectConfirm => 'Disconnect Seerr?';
 
-	/// en: 'Plezy will forget this Seerr instance. Reconnect any time.'
+	/// en: 'Frenzy will forget this Seerr instance. Reconnect any time.'
 	String get disconnectConfirmBody => 'Frenzy will forget this Seerr instance. Reconnect any time.';
 
 	/// en: 'Request'
@@ -5880,7 +5880,7 @@ class Translations$seerr$en {
 	/// en: 'No Seerr instance at ${url} (HTTP ${status})'
 	String noInstanceAtUrl({required Object url, required Object status}) => 'No Seerr instance at ${url} (HTTP ${status})';
 
-	/// en: 'An authenticating reverse proxy (SSO or HTTP auth) answered instead of Seerr. Plezy cannot sign in through it: let Seerr's /api/v1 path bypass the proxy for this app, or use an address that reaches Seerr directly.'
+	/// en: 'An authenticating reverse proxy (SSO or HTTP auth) answered instead of Seerr. Frenzy cannot sign in through it: let Seerr's /api/v1 path bypass the proxy for this app, or use an address that reaches Seerr directly.'
 	String get behindAuthProxy => 'An authenticating reverse proxy (SSO or HTTP auth) answered instead of Seerr. Frenzy cannot sign in through it: let Seerr\'s /api/v1 path bypass the proxy for this app, or use an address that reaches Seerr directly.';
 
 	/// en: 'Enter a server address like https://seerr.example.com'
@@ -5952,7 +5952,7 @@ class Translations$services$en {
 	/// en: 'Disconnect ${service}?'
 	String disconnectConfirm({required Object service}) => 'Disconnect ${service}?';
 
-	/// en: 'Plezy will stop updating ${service}. Reconnect any time.'
+	/// en: 'Frenzy will stop updating ${service}. Reconnect any time.'
 	String disconnectConfirmBody({required Object service}) => 'Frenzy will stop updating ${service}. Reconnect any time.';
 
 	/// en: 'Couldn't connect to ${service}. Try again.'
@@ -6124,7 +6124,7 @@ class Translations$deepLinks$en {
 
 	// Translations
 
-	/// en: 'This Plezy link isn't valid.'
+	/// en: 'This Frenzy link isn't valid.'
 	String get invalid => 'This Frenzy link isn\'t valid.';
 
 	/// en: 'No profile matches "${profile}".'
@@ -7624,7 +7624,7 @@ class Translations$watchTogether$errors$en {
 	/// en: 'Too many attempts. Wait a moment and try again.'
 	String get rateLimited => 'Too many attempts. Wait a moment and try again.';
 
-	/// en: 'This version of Plezy can't use the relay. Update the app.'
+	/// en: 'This version of Frenzy can't use the relay. Update the app.'
 	String get clientBlocked => 'This version of Frenzy can\'t use the relay. Update the app.';
 
 	/// en: 'Only the host can do that.'
@@ -7669,16 +7669,16 @@ class Translations$downloads$backgroundWarning$en {
 	/// en: 'Background downloads may be limited'
 	String get sheetTitleDegraded => 'Background downloads may be limited';
 
-	/// en: 'Android is preventing Plezy from downloading reliably in the background.'
+	/// en: 'Android is preventing Frenzy from downloading reliably in the background.'
 	String get sheetIntro => 'Android is preventing Frenzy from downloading reliably in the background.';
 
-	/// en: 'Your device is limiting when Plezy can download in the background.'
+	/// en: 'Your device is limiting when Frenzy can download in the background.'
 	String get sheetIntroDegraded => 'Your device is limiting when Frenzy can download in the background.';
 
-	/// en: 'Plezy's background usage is restricted. Set its battery or background usage to "Unrestricted".'
+	/// en: 'Frenzy's background usage is restricted. Set its battery or background usage to "Unrestricted".'
 	String get reasonBackgroundRestricted => 'Frenzy\'s background usage is restricted. Set its battery or background usage to "Unrestricted".';
 
-	/// en: 'Android has put Plezy in a restricted standby state. Set its battery usage to "Unrestricted".'
+	/// en: 'Android has put Frenzy in a restricted standby state. Set its battery usage to "Unrestricted".'
 	String get reasonStandbyRestricted => 'Android has put Frenzy in a restricted standby state. Set its battery usage to "Unrestricted".';
 
 	/// en: 'Download notifications are turned off, so progress and controls may be unavailable.'
@@ -7690,7 +7690,7 @@ class Translations$downloads$backgroundWarning$en {
 	/// en: 'Data Saver is on, which blocks background downloads on mobile data. Downloads should still run on Wi-Fi.'
 	String get reasonDataSaver => 'Data Saver is on, which blocks background downloads on mobile data. Downloads should still run on Wi-Fi.';
 
-	/// en: 'Downloads repeatedly stopped while Plezy was in the background. Check Plezy's battery or background usage settings.'
+	/// en: 'Downloads repeatedly stopped while Frenzy was in the background. Check Frenzy's battery or background usage settings.'
 	String get reasonOemUnknown => 'Downloads repeatedly stopped while Frenzy was in the background. Check Frenzy\'s battery or background usage settings.';
 
 	/// en: 'Open settings'
@@ -7801,7 +7801,7 @@ class Translations$companionRemote$pairing$en {
 
 	// Translations
 
-	/// en: 'Plezy devices with the same Plex account appear here'
+	/// en: 'Frenzy devices with the same Plex account appear here'
 	String get discoveryDescription => 'Frenzy devices with the same Plex account appear here';
 
 	/// en: '192.168.1.100:48632'
@@ -7816,7 +7816,7 @@ class Translations$companionRemote$pairing$en {
 	/// en: 'No devices found on your network'
 	String get noDevicesFound => 'No devices found on your network';
 
-	/// en: 'Open Plezy on desktop and use the same Wi-Fi'
+	/// en: 'Open Frenzy on desktop and use the same Wi-Fi'
 	String get noDevicesHint => 'Open Frenzy on desktop and use the same Wi-Fi';
 
 	/// en: 'Available Devices'
@@ -7837,7 +7837,7 @@ class Translations$companionRemote$pairing$en {
 	/// en: 'Connection timed out. Use the same network on both devices.'
 	String get connectionTimedOut => 'Connection timed out. Use the same network on both devices.';
 
-	/// en: 'Device not found. Make sure Plezy is running on the host.'
+	/// en: 'Device not found. Make sure Frenzy is running on the host.'
 	String get sessionNotFound => 'Device not found. Make sure Frenzy is running on the host.';
 
 	/// en: 'Authentication failed. Both devices need the same Plex account.'
@@ -8005,7 +8005,7 @@ class Translations$services$simklReconnect$en {
 	/// en: 'Reconnect Simkl'
 	String get title => 'Reconnect Simkl';
 
-	/// en: 'Simkl is retiring the sign-in method this connection uses. Reconnecting opens simkl.com to approve Plezy â€” Plezy never sees your password. Your watch history stays on Simkl.'
+	/// en: 'Simkl is retiring the sign-in method this connection uses. Reconnecting opens simkl.com to approve Frenzy â€” Frenzy never sees your password. Your watch history stays on Simkl.'
 	String get subtitle => 'Simkl is retiring the sign-in method this connection uses. Reconnecting opens simkl.com to approve Frenzy â€” Frenzy never sees your password. Your watch history stays on Simkl.';
 }
 
@@ -8017,7 +8017,7 @@ class Translations$services$deviceCode$en {
 
 	// Translations
 
-	/// en: 'Activate Plezy on ${service}'
+	/// en: 'Activate Frenzy on ${service}'
 	String title({required Object service}) => 'Activate Frenzy on ${service}';
 
 	/// en: 'Scan the QR code, or visit the address below and enter this code:'
@@ -8428,7 +8428,7 @@ extension on Translations {
 			'settings.importSettingsDescription' => 'Restore preferences from a file',
 			'settings.importSettingsConfirm' => 'This will replace your current settings. Continue?',
 			'settings.importSettingsSuccess' => 'Settings imported',
-			'settings.importSettingsInvalidFile' => 'This file isn\'t a valid Plezy settings export',
+			'settings.importSettingsInvalidFile' => 'This file isn\'t a valid Frenzy settings export',
 			'settings.importSettingsNoUser' => 'Sign in before importing settings',
 			'settings.shortcutsReset' => 'Shortcuts reset to defaults',
 			'settings.resetShortcutsConfirm' => 'This will replace your custom shortcuts with the defaults. Continue?',
@@ -9404,7 +9404,7 @@ extension on Translations {
 			'logs.uploadLogs' => 'Upload Logs',
 			'startup.failedTitle' => 'Frenzy could not start',
 			'startup.failedBody' => 'Something went wrong during startup. The details below identify what failed.',
-			'startup.failedBodyRepairable' => 'Frenzy\'s saved settings file is damaged and has to be rebuilt before Plezy can start. Retrying will not help â€” choose Repair storage.',
+			'startup.failedBodyRepairable' => 'Frenzy\'s saved settings file is damaged and has to be rebuilt before Frenzy can start. Retrying will not help â€” choose Repair storage.',
 			'startup.phaseLabel' => 'Step',
 			'startup.showDetails' => 'Show details',
 			'startup.hideDetails' => 'Hide details',

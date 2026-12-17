@@ -1,4 +1,4 @@
-﻿///
+///
 /// Generated file. Do not edit.
 ///
 // coverage:ignore-file
@@ -1262,7 +1262,7 @@ class _Translations$connections$da extends Translations$connections$en {
 	@override String accessDeniedMany({required Object count}) => '${count} servere nÃ¦gtede adgang for denne konto';
 	@override String get signInAgain => 'Log ind igen';
 	@override String editMediaBrowserTitle({required Object product}) => 'Rediger ${product}-forbindelse';
-	@override String editMediaBrowserIntro({required Object serverName}) => 'TilfÃ¸j eller fjern URL\'er for ${serverName}. Plezy bruger den tilgÃ¦ngelige URL med laveste latenstid.';
+	@override String editMediaBrowserIntro({required Object serverName}) => 'TilfÃ¸j eller fjern URL\'er for ${serverName}. Frenzy bruger den tilgÃ¦ngelige URL med laveste latenstid.';
 }
 
 // Path: accountPreferences
@@ -1490,7 +1490,7 @@ class _Translations$startup$da extends Translations$startup$en {
 	// Translations
 	@override String get failedTitle => 'Frenzy kunne ikke starte';
 	@override String get failedBody => 'Der gik noget galt under opstart. Oplysningerne nedenfor viser, hvad der gik galt.';
-	@override String get failedBodyRepairable => 'Frenzy\'s gemte indstillingsfil er beskadiget og skal genopbygges, fÃ¸r Plezy kan starte. Det hjÃ¦lper ikke at prÃ¸ve igen â€” vÃ¦lg Reparer lager.';
+	@override String get failedBodyRepairable => 'Frenzy\'s gemte indstillingsfil er beskadiget og skal genopbygges, fÃ¸r Frenzy kan starte. Det hjÃ¦lper ikke at prÃ¸ve igen â€” vÃ¦lg Reparer lager.';
 	@override String get phaseLabel => 'Trin';
 	@override String get showDetails => 'Vis detaljer';
 	@override String get hideDetails => 'Skjul detaljer';
@@ -3176,12 +3176,12 @@ class _Translations$downloads$backgroundWarning$da extends Translations$download
 	@override String get sheetTitleDegraded => 'Downloads i baggrunden kan vÃ¦re begrÃ¦nsede';
 	@override String get sheetIntro => 'Android forhindrer Frenzy i at downloade stabilt i baggrunden.';
 	@override String get sheetIntroDegraded => 'Din enhed begrÃ¦nser, hvornÃ¥r Frenzy kan downloade i baggrunden.';
-	@override String get reasonBackgroundRestricted => 'Plezys baggrundsaktivitet er begrÃ¦nset. Indstil batteriforbruget eller baggrundsaktiviteten til "UbegrÃ¦nset".';
+	@override String get reasonBackgroundRestricted => 'Frenzys baggrundsaktivitet er begrÃ¦nset. Indstil batteriforbruget eller baggrundsaktiviteten til "UbegrÃ¦nset".';
 	@override String get reasonStandbyRestricted => 'Android har sat Frenzy i begrÃ¦nset standbytilstand. Indstil batteriforbruget til "UbegrÃ¦nset".';
 	@override String get reasonDownloadChannelBlocked => 'Notifikationer om downloads er slÃ¥et fra, sÃ¥ status og betjeningsknapper muligvis ikke er tilgÃ¦ngelige.';
 	@override String get reasonNotificationsDisabled => 'Notifikationer er slÃ¥et fra. PÃ¥ Android 13 eller nyere er de nÃ¸dvendige ved lange downloads i baggrunden.';
 	@override String get reasonDataSaver => 'Datasparefunktionen er slÃ¥et til, hvilket blokerer downloads i baggrunden via mobildata. Downloads bÃ¸r stadig kÃ¸re pÃ¥ Wi-Fi.';
-	@override String get reasonOemUnknown => 'Downloads stoppede gentagne gange, mens Frenzy var i baggrunden. Tjek Plezys indstillinger for batteriforbrug eller baggrundsaktivitet.';
+	@override String get reasonOemUnknown => 'Downloads stoppede gentagne gange, mens Frenzy var i baggrunden. Tjek Frenzys indstillinger for batteriforbrug eller baggrundsaktivitet.';
 	@override String get openSettings => 'Ã…bn indstillinger';
 	@override String get stillNotWorking => 'Enhedsspecifik hjÃ¦lp';
 	@override String get stillNotWorkingDescription => 'Se vejledningen til din enhed, eller send en logfil fra Indstillinger â€º Vis logfiler, hvis problemet fortsÃ¦tter.';
@@ -4435,7 +4435,7 @@ extension on TranslationsDa {
 			'connections.accessDeniedMany' => ({required Object count}) => '${count} servere nÃ¦gtede adgang for denne konto',
 			'connections.signInAgain' => 'Log ind igen',
 			'connections.editMediaBrowserTitle' => ({required Object product}) => 'Rediger ${product}-forbindelse',
-			'connections.editMediaBrowserIntro' => ({required Object serverName}) => 'TilfÃ¸j eller fjern URL\'er for ${serverName}. Plezy bruger den tilgÃ¦ngelige URL med laveste latenstid.',
+			'connections.editMediaBrowserIntro' => ({required Object serverName}) => 'TilfÃ¸j eller fjern URL\'er for ${serverName}. Frenzy bruger den tilgÃ¦ngelige URL med laveste latenstid.',
 			'accountPreferences.sectionTitle' => 'KontoprÃ¦ferencer',
 			'accountPreferences.hubSubtitleSingle' => ({required Object account}) => 'Lyd-, undertekst- og biblioteksindstillinger gemt pÃ¥ ${account}',
 			'accountPreferences.hubSubtitleMultiple' => ({required Object count}) => 'Lyd-, undertekst- og biblioteksindstillinger gemt pÃ¥ ${count} konti',
@@ -4672,7 +4672,7 @@ extension on TranslationsDa {
 			'logs.uploadLogs' => 'Upload logfiler',
 			'startup.failedTitle' => 'Frenzy kunne ikke starte',
 			'startup.failedBody' => 'Der gik noget galt under opstart. Oplysningerne nedenfor viser, hvad der gik galt.',
-			'startup.failedBodyRepairable' => 'Frenzy\'s gemte indstillingsfil er beskadiget og skal genopbygges, fÃ¸r Plezy kan starte. Det hjÃ¦lper ikke at prÃ¸ve igen â€” vÃ¦lg Reparer lager.',
+			'startup.failedBodyRepairable' => 'Frenzy\'s gemte indstillingsfil er beskadiget og skal genopbygges, fÃ¸r Frenzy kan starte. Det hjÃ¦lper ikke at prÃ¸ve igen â€” vÃ¦lg Reparer lager.',
 			'startup.phaseLabel' => 'Trin',
 			'startup.showDetails' => 'Vis detaljer',
 			'startup.hideDetails' => 'Skjul detaljer',
@@ -5258,12 +5258,12 @@ extension on TranslationsDa {
 			'downloads.backgroundWarning.sheetTitleDegraded' => 'Downloads i baggrunden kan vÃ¦re begrÃ¦nsede',
 			'downloads.backgroundWarning.sheetIntro' => 'Android forhindrer Frenzy i at downloade stabilt i baggrunden.',
 			'downloads.backgroundWarning.sheetIntroDegraded' => 'Din enhed begrÃ¦nser, hvornÃ¥r Frenzy kan downloade i baggrunden.',
-			'downloads.backgroundWarning.reasonBackgroundRestricted' => 'Plezys baggrundsaktivitet er begrÃ¦nset. Indstil batteriforbruget eller baggrundsaktiviteten til "UbegrÃ¦nset".',
+			'downloads.backgroundWarning.reasonBackgroundRestricted' => 'Frenzys baggrundsaktivitet er begrÃ¦nset. Indstil batteriforbruget eller baggrundsaktiviteten til "UbegrÃ¦nset".',
 			'downloads.backgroundWarning.reasonStandbyRestricted' => 'Android har sat Frenzy i begrÃ¦nset standbytilstand. Indstil batteriforbruget til "UbegrÃ¦nset".',
 			'downloads.backgroundWarning.reasonDownloadChannelBlocked' => 'Notifikationer om downloads er slÃ¥et fra, sÃ¥ status og betjeningsknapper muligvis ikke er tilgÃ¦ngelige.',
 			'downloads.backgroundWarning.reasonNotificationsDisabled' => 'Notifikationer er slÃ¥et fra. PÃ¥ Android 13 eller nyere er de nÃ¸dvendige ved lange downloads i baggrunden.',
 			'downloads.backgroundWarning.reasonDataSaver' => 'Datasparefunktionen er slÃ¥et til, hvilket blokerer downloads i baggrunden via mobildata. Downloads bÃ¸r stadig kÃ¸re pÃ¥ Wi-Fi.',
-			'downloads.backgroundWarning.reasonOemUnknown' => 'Downloads stoppede gentagne gange, mens Frenzy var i baggrunden. Tjek Plezys indstillinger for batteriforbrug eller baggrundsaktivitet.',
+			'downloads.backgroundWarning.reasonOemUnknown' => 'Downloads stoppede gentagne gange, mens Frenzy var i baggrunden. Tjek Frenzys indstillinger for batteriforbrug eller baggrundsaktivitet.',
 			'downloads.backgroundWarning.openSettings' => 'Ã…bn indstillinger',
 			'downloads.backgroundWarning.stillNotWorking' => 'Enhedsspecifik hjÃ¦lp',
 			'downloads.backgroundWarning.stillNotWorkingDescription' => 'Se vejledningen til din enhed, eller send en logfil fra Indstillinger â€º Vis logfiler, hvis problemet fortsÃ¦tter.',

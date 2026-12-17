@@ -1,4 +1,4 @@
-﻿///
+///
 /// Generated file. Do not edit.
 ///
 // coverage:ignore-file
@@ -118,8 +118,8 @@ class _Translations$appIcon$ja extends Translations$appIcon$en {
 	@override String get locked => 'ãƒ†ãƒ¼ãƒžï¼†ã‚¢ã‚¤ã‚³ãƒ³ãƒ‘ãƒƒã‚¯ã«å«ã¾ã‚Œã¾ã™';
 	@override String get lockedHint => 'åˆ¥ã®ã‚¢ã‚¤ã‚³ãƒ³ã¯ãƒ†ãƒ¼ãƒžï¼†ã‚¢ã‚¤ã‚³ãƒ³ãƒ‘ãƒƒã‚¯ã«å«ã¾ã‚Œã¾ã™ã€‚';
 	@override String get changeFailed => 'ã‚¢ãƒ—ãƒªã‚¢ã‚¤ã‚³ãƒ³ã‚’å¤‰æ›´ã§ãã¾ã›ã‚“ã§ã—ãŸ';
-	@override String get launcherHint => 'Plezyã‚’é›¢ã‚Œã‚‹ã¨ã€ãƒ›ãƒ¼ãƒ ç”»é¢ã«æ–°ã—ã„ã‚¢ã‚¤ã‚³ãƒ³ãŒè¡¨ç¤ºã•ã‚Œã¾ã™ã€‚';
-	@override String get tvLauncherHint => 'Plezyã‚’é›¢ã‚Œã‚‹ã¨ã€æ–°ã—ã„ãƒãƒŠãƒ¼ãŒè¡¨ç¤ºã•ã‚Œã¾ã™ã€‚Android TVã§ã¯ã€ãƒ†ãƒ¬ãƒ“ã‚’å†èµ·å‹•ã™ã‚‹ã¾ã§å¤ã„ãƒãƒŠãƒ¼ãŒè¡¨ç¤ºã•ã‚Œç¶šã‘ã‚‹å ´åˆãŒã‚ã‚Šã¾ã™ã€‚';
+	@override String get launcherHint => 'Frenzyã‚’é›¢ã‚Œã‚‹ã¨ã€ãƒ›ãƒ¼ãƒ ç”»é¢ã«æ–°ã—ã„ã‚¢ã‚¤ã‚³ãƒ³ãŒè¡¨ç¤ºã•ã‚Œã¾ã™ã€‚';
+	@override String get tvLauncherHint => 'Frenzyã‚’é›¢ã‚Œã‚‹ã¨ã€æ–°ã—ã„ãƒãƒŠãƒ¼ãŒè¡¨ç¤ºã•ã‚Œã¾ã™ã€‚Android TVã§ã¯ã€ãƒ†ãƒ¬ãƒ“ã‚’å†èµ·å‹•ã™ã‚‹ã¾ã§å¤ã„ãƒãƒŠãƒ¼ãŒè¡¨ç¤ºã•ã‚Œç¶šã‘ã‚‹å ´åˆãŒã‚ã‚Šã¾ã™ã€‚';
 	@override late final _Translations$appIcon$names$ja names = _Translations$appIcon$names$ja._(_root);
 }
 
@@ -253,7 +253,7 @@ class _Translations$supporter$ja extends Translations$supporter$en {
 	@override String get customTheme => 'ã‚«ã‚¹ã‚¿ãƒ ãƒ†ãƒ¼ãƒž';
 	@override String get customThemeDescription => 'ã™ã¹ã¦ã®è‰²ã‚’è‡ªåˆ†ã§é¸æŠž';
 	@override String get appIcons => 'ã‚¢ãƒ—ãƒªã‚¢ã‚¤ã‚³ãƒ³';
-	@override String get appIconsDescription => 'Plezyã®åˆ¥ã®ã‚¢ã‚¤ã‚³ãƒ³ã‚’é¸æŠž';
+	@override String get appIconsDescription => 'Frenzyã®åˆ¥ã®ã‚¢ã‚¤ã‚³ãƒ³ã‚’é¸æŠž';
 	@override String buy({required Object price}) => '${price}ã§è³¼å…¥';
 	@override String get loadingPrice => 'ä¾¡æ ¼ã‚’èª­ã¿è¾¼ã¿ä¸­â€¦';
 	@override String get restore => 'è³¼å…¥ã‚’å¾©å…ƒ';
@@ -274,7 +274,7 @@ class _Translations$settings$ja extends Translations$settings$en {
 
 	// Translations
 	@override String get title => 'è¨­å®š';
-	@override String get supportDeveloper => 'Plezyã‚’æ”¯æ´';
+	@override String get supportDeveloper => 'Frenzyã‚’æ”¯æ´';
 	@override String get supportDeveloperDescription => 'Liberapayã§å¯„ä»˜ã—ã¦é–‹ç™ºã‚’æ”¯æ´';
 	@override String get language => 'è¨€èªž';
 	@override String get theme => 'ãƒ†ãƒ¼ãƒž';
@@ -421,7 +421,7 @@ class _Translations$settings$ja extends Translations$settings$en {
 	@override String get importSettingsDescription => 'ãƒ•ã‚¡ã‚¤ãƒ«ã‹ã‚‰è¨­å®šã‚’å¾©å…ƒ';
 	@override String get importSettingsConfirm => 'ç¾åœ¨ã®è¨­å®šã‚’ç½®ãæ›ãˆã¾ã™ã€‚ç¶šè¡Œã—ã¾ã™ã‹ï¼Ÿ';
 	@override String get importSettingsSuccess => 'è¨­å®šã‚’ã‚¤ãƒ³ãƒãƒ¼ãƒˆã—ã¾ã—ãŸ';
-	@override String get importSettingsInvalidFile => 'ã“ã®ãƒ•ã‚¡ã‚¤ãƒ«ã¯æœ‰åŠ¹ãªPlezyã®è¨­å®šã‚¨ã‚¯ã‚¹ãƒãƒ¼ãƒˆã§ã¯ã‚ã‚Šã¾ã›ã‚“';
+	@override String get importSettingsInvalidFile => 'ã“ã®ãƒ•ã‚¡ã‚¤ãƒ«ã¯æœ‰åŠ¹ãªFrenzyã®è¨­å®šã‚¨ã‚¯ã‚¹ãƒãƒ¼ãƒˆã§ã¯ã‚ã‚Šã¾ã›ã‚“';
 	@override String get importSettingsNoUser => 'è¨­å®šã‚’ã‚¤ãƒ³ãƒãƒ¼ãƒˆã™ã‚‹å‰ã«ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã—ã¦ãã ã•ã„';
 	@override String get shortcutsReset => 'ã‚·ãƒ§ãƒ¼ãƒˆã‚«ãƒƒãƒˆã‚’ãƒ‡ãƒ•ã‚©ãƒ«ãƒˆã«ãƒªã‚»ãƒƒãƒˆã—ã¾ã—ãŸ';
 	@override String get resetShortcutsConfirm => 'ã‚«ã‚¹ã‚¿ãƒ ã‚·ãƒ§ãƒ¼ãƒˆã‚«ãƒƒãƒˆãŒãƒ‡ãƒ•ã‚©ãƒ«ãƒˆã«ç½®ãæ›ãˆã‚‰ã‚Œã¾ã™ã€‚ç¶šè¡Œã—ã¾ã™ã‹ï¼Ÿ';
@@ -558,7 +558,7 @@ class _Translations$settings$ja extends Translations$settings$en {
 	@override String get forceTvMode => 'TVãƒ¢ãƒ¼ãƒ‰ã‚’å¼·åˆ¶';
 	@override String get forceTvModeDescription => 'TVãƒ¬ã‚¤ã‚¢ã‚¦ãƒˆã‚’å¼·åˆ¶ã—ã¾ã™ã€‚è‡ªå‹•æ¤œå‡ºã—ãªã„ãƒ‡ãƒã‚¤ã‚¹å‘ã‘ã§ã™ã€‚å†èµ·å‹•ãŒå¿…è¦ã§ã™ã€‚';
 	@override String get startInFullscreen => 'å…¨ç”»é¢è¡¨ç¤ºã§èµ·å‹•';
-	@override String get startInFullscreenDescription => 'èµ·å‹•æ™‚ã«Plezyã‚’å…¨ç”»é¢ãƒ¢ãƒ¼ãƒ‰ã§é–‹ãã¾ã™';
+	@override String get startInFullscreenDescription => 'èµ·å‹•æ™‚ã«Frenzyã‚’å…¨ç”»é¢ãƒ¢ãƒ¼ãƒ‰ã§é–‹ãã¾ã™';
 	@override String get exitFullscreenOnPlayerClose => 'ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã‚’é–‰ã˜ãŸã¨ãã«å…¨ç”»é¢ã‚’çµ‚äº†';
 	@override String get exitFullscreenOnPlayerCloseDescription => 'ãƒ“ãƒ‡ã‚ªãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã‚’é–‰ã˜ãŸã¨ãã«è‡ªå‹•çš„ã«å…¨ç”»é¢ãƒ¢ãƒ¼ãƒ‰ã‚’çµ‚äº†ã—ã¾ã™';
 	@override String get autoHidePerformanceOverlay => 'ãƒ‘ãƒ•ã‚©ãƒ¼ãƒžãƒ³ã‚¹ã‚ªãƒ¼ãƒãƒ¼ãƒ¬ã‚¤ã‚’è‡ªå‹•éžè¡¨ç¤º';
@@ -608,7 +608,7 @@ class _Translations$settings$ja extends Translations$settings$en {
 	@override String get playerScopeGlobal => 'ã™ã¹ã¦';
 	@override String get playerScopeLibrary => 'ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã”ã¨';
 	@override String get playerScopeTitle => 'ä½œå“ã”ã¨';
-	@override String get exportDialogTitle => 'Plezyã®è¨­å®šã‚’ã‚¨ã‚¯ã‚¹ãƒãƒ¼ãƒˆ';
+	@override String get exportDialogTitle => 'Frenzyã®è¨­å®šã‚’ã‚¨ã‚¯ã‚¹ãƒãƒ¼ãƒˆ';
 }
 
 // Path: themeEditor
@@ -840,8 +840,8 @@ class _Translations$mediaMenu$ja extends Translations$mediaMenu$en {
 	@override String deleteSharedFileHeading({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ja'))(n,
 		other: 'åŒã˜ãƒ•ã‚¡ã‚¤ãƒ«ã«ä¿å­˜ã•ã‚Œã¦ã„ã‚‹ä»–ã®${n}ã‚¨ãƒ”ã‚½ãƒ¼ãƒ‰ã‚‚å‰Šé™¤ã•ã‚Œã¾ã™ï¼š',
 	);
-	@override String get deleteScopeUnverifiedProbeFailed => 'Plezyã¯å‰Šé™¤å¯¾è±¡ã®ãƒ•ã‚¡ã‚¤ãƒ«ã‚’ç¢ºèªã§ããªã‹ã£ãŸãŸã‚ã€ä¸Šè¨˜ã®ã‚¢ã‚¤ãƒ†ãƒ ä»¥ä¸Šã«å‰Šé™¤ã•ã‚Œã‚‹å¯èƒ½æ€§ãŒã‚ã‚Šã¾ã™ã€‚ã‚­ãƒ£ãƒ³ã‚»ãƒ«ã—ã¦å†è©¦è¡Œã™ã‚‹ã‹ã€ãã‚Œã§ã‚‚å‰Šé™¤ã—ã¦ãã ã•ã„ã€‚';
-	@override String get deleteScopeUnverifiedNoFileInfo => 'ã‚µãƒ¼ãƒãƒ¼ãŒã“ã®ã‚¢ã‚¤ãƒ†ãƒ ã®ãƒ•ã‚¡ã‚¤ãƒ«æƒ…å ±ã‚’æä¾›ã—ãªã‹ã£ãŸãŸã‚ã€Plezyã¯å‰Šé™¤å¯¾è±¡ã®ãƒ•ã‚¡ã‚¤ãƒ«ã‚’ç¢ºèªã§ãã¾ã›ã‚“ã€‚ä¸Šè¨˜ã®ã‚¢ã‚¤ãƒ†ãƒ ä»¥ä¸Šã«å‰Šé™¤ã•ã‚Œã‚‹å¯èƒ½æ€§ãŒã‚ã‚Šã¾ã™ã€‚';
+	@override String get deleteScopeUnverifiedProbeFailed => 'Frenzyã¯å‰Šé™¤å¯¾è±¡ã®ãƒ•ã‚¡ã‚¤ãƒ«ã‚’ç¢ºèªã§ããªã‹ã£ãŸãŸã‚ã€ä¸Šè¨˜ã®ã‚¢ã‚¤ãƒ†ãƒ ä»¥ä¸Šã«å‰Šé™¤ã•ã‚Œã‚‹å¯èƒ½æ€§ãŒã‚ã‚Šã¾ã™ã€‚ã‚­ãƒ£ãƒ³ã‚»ãƒ«ã—ã¦å†è©¦è¡Œã™ã‚‹ã‹ã€ãã‚Œã§ã‚‚å‰Šé™¤ã—ã¦ãã ã•ã„ã€‚';
+	@override String get deleteScopeUnverifiedNoFileInfo => 'ã‚µãƒ¼ãƒãƒ¼ãŒã“ã®ã‚¢ã‚¤ãƒ†ãƒ ã®ãƒ•ã‚¡ã‚¤ãƒ«æƒ…å ±ã‚’æä¾›ã—ãªã‹ã£ãŸãŸã‚ã€Frenzyã¯å‰Šé™¤å¯¾è±¡ã®ãƒ•ã‚¡ã‚¤ãƒ«ã‚’ç¢ºèªã§ãã¾ã›ã‚“ã€‚ä¸Šè¨˜ã®ã‚¢ã‚¤ãƒ†ãƒ ä»¥ä¸Šã«å‰Šé™¤ã•ã‚Œã‚‹å¯èƒ½æ€§ãŒã‚ã‚Šã¾ã™ã€‚';
 	@override String get mediaDeletedSuccessfully => 'ãƒ¡ãƒ‡ã‚£ã‚¢ã‚¢ã‚¤ãƒ†ãƒ ã‚’æ­£å¸¸ã«å‰Šé™¤ã—ã¾ã—ãŸ';
 	@override String get mediaFailedToDelete => 'ãƒ¡ãƒ‡ã‚£ã‚¢ã‚¢ã‚¤ãƒ†ãƒ ã®å‰Šé™¤ã«å¤±æ•—ã—ã¾ã—ãŸ';
 	@override String get rate => 'è©•ä¾¡';
@@ -1174,7 +1174,7 @@ class _Translations$profiles$ja extends Translations$profiles$en {
 	final TranslationsJa _root; // ignore: unused_field
 
 	// Translations
-	@override String get addPlezyProfile => 'Plezyãƒ—ãƒ­ãƒ•ã‚£ãƒ¼ãƒ«ã‚’è¿½åŠ ';
+	@override String get addPlezyProfile => 'Frenzyãƒ—ãƒ­ãƒ•ã‚£ãƒ¼ãƒ«ã‚’è¿½åŠ ';
 	@override String get switchingProfile => 'ãƒ—ãƒ­ãƒ•ã‚£ãƒ¼ãƒ«ã‚’åˆ‡ã‚Šæ›¿ãˆä¸­â€¦';
 	@override String get deleteThisProfileTitle => 'ã“ã®ãƒ—ãƒ­ãƒ•ã‚£ãƒ¼ãƒ«ã‚’å‰Šé™¤ã—ã¾ã™ã‹ï¼Ÿ';
 	@override String deleteThisProfileMessage({required Object displayName}) => '${displayName}ã‚’å‰Šé™¤ã—ã¾ã™ã€‚æŽ¥ç¶šã«ã¯å½±éŸ¿ã—ã¾ã›ã‚“ã€‚';
@@ -1258,7 +1258,7 @@ class _Translations$connections$ja extends Translations$connections$en {
 	@override String accessDeniedMany({required Object count}) => '${count} å°ã®ã‚µãƒ¼ãƒãƒ¼ãŒã“ã®ã‚¢ã‚«ã‚¦ãƒ³ãƒˆã¸ã®ã‚¢ã‚¯ã‚»ã‚¹ã‚’æ‹’å¦ã—ã¾ã—ãŸ';
 	@override String get signInAgain => 'å†åº¦ã‚µã‚¤ãƒ³ã‚¤ãƒ³';
 	@override String editMediaBrowserTitle({required Object product}) => '${product}æŽ¥ç¶šã‚’ç·¨é›†';
-	@override String editMediaBrowserIntro({required Object serverName}) => '${serverName}ã®URLã‚’è¿½åŠ ã¾ãŸã¯å‰Šé™¤ã—ã¾ã™ã€‚Plezyã¯åˆ°é”å¯èƒ½ãªURLã®ã†ã¡ã€ãƒ¬ã‚¤ãƒ†ãƒ³ã‚·ãƒ¼ãŒæœ€ã‚‚ä½Žã„ã‚‚ã®ã‚’ä½¿ç”¨ã—ã¾ã™ã€‚';
+	@override String editMediaBrowserIntro({required Object serverName}) => '${serverName}ã®URLã‚’è¿½åŠ ã¾ãŸã¯å‰Šé™¤ã—ã¾ã™ã€‚Frenzyã¯åˆ°é”å¯èƒ½ãªURLã®ã†ã¡ã€ãƒ¬ã‚¤ãƒ†ãƒ³ã‚·ãƒ¼ãŒæœ€ã‚‚ä½Žã„ã‚‚ã®ã‚’ä½¿ç”¨ã—ã¾ã™ã€‚';
 }
 
 // Path: accountPreferences
@@ -1272,7 +1272,7 @@ class _Translations$accountPreferences$ja extends Translations$accountPreference
 	@override String hubSubtitleSingle({required Object account}) => 'éŸ³å£°ãƒ»å­—å¹•ãƒ»ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã®ã‚ªãƒ—ã‚·ãƒ§ãƒ³ã¯${account}ã«ä¿å­˜ã•ã‚Œã¦ã„ã¾ã™';
 	@override String hubSubtitleMultiple({required Object count}) => 'éŸ³å£°ãƒ»å­—å¹•ãƒ»ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã®ã‚ªãƒ—ã‚·ãƒ§ãƒ³ã¯${count}å€‹ã®ã‚¢ã‚«ã‚¦ãƒ³ãƒˆã«ä¿å­˜ã•ã‚Œã¦ã„ã¾ã™';
 	@override String get pickAccount => 'å„ã‚¢ã‚«ã‚¦ãƒ³ãƒˆã«ç‹¬è‡ªã®è¨­å®šãŒä¿å­˜ã•ã‚Œã¦ã„ã¾ã™ã€‚ç·¨é›†ã™ã‚‹ã‚¢ã‚«ã‚¦ãƒ³ãƒˆã‚’é¸æŠžã—ã¦ãã ã•ã„ã€‚';
-	@override String get storedOnAccount => 'ã“ã‚Œã‚‰ã®ã‚ªãƒ—ã‚·ãƒ§ãƒ³ã¯ã‚¢ã‚«ã‚¦ãƒ³ãƒˆè‡ªä½“ã«ä¿å­˜ã•ã‚Œã‚‹ãŸã‚ã€ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã—ã¦ã„ã‚‹ã™ã¹ã¦ã®ã‚¢ãƒ—ãƒªï¼ˆä»–ã®ãƒ‡ãƒã‚¤ã‚¹ã®Plezyã‚’å«ã‚€ï¼‰ã§ä½¿ç”¨ã•ã‚Œã¾ã™ã€‚';
+	@override String get storedOnAccount => 'ã“ã‚Œã‚‰ã®ã‚ªãƒ—ã‚·ãƒ§ãƒ³ã¯ã‚¢ã‚«ã‚¦ãƒ³ãƒˆè‡ªä½“ã«ä¿å­˜ã•ã‚Œã‚‹ãŸã‚ã€ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã—ã¦ã„ã‚‹ã™ã¹ã¦ã®ã‚¢ãƒ—ãƒªï¼ˆä»–ã®ãƒ‡ãƒã‚¤ã‚¹ã®Frenzyã‚’å«ã‚€ï¼‰ã§ä½¿ç”¨ã•ã‚Œã¾ã™ã€‚';
 	@override String get noAccounts => 'è¨­å®šã§ãã‚‹ã‚¢ã‚«ã‚¦ãƒ³ãƒˆãŒã‚ã‚Šã¾ã›ã‚“';
 	@override String get noAccountsHint => 'Plexã«ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã™ã‚‹ã‹ã€Jellyfinã¾ãŸã¯Embyã‚µãƒ¼ãƒãƒ¼ã«æŽ¥ç¶šã™ã‚‹ã¨ã€ãã®ã‚¢ã‚«ã‚¦ãƒ³ãƒˆã«ä¿å­˜ã•ã‚ŒãŸè¨­å®šãŒã“ã“ã«è¡¨ç¤ºã•ã‚Œã¾ã™ã€‚';
 	@override String get unavailable => 'ã“ã®ã‚¢ã‚«ã‚¦ãƒ³ãƒˆã«ã‚¢ã‚¯ã‚»ã‚¹ã§ãã¾ã›ã‚“';
@@ -1483,9 +1483,9 @@ class _Translations$startup$ja extends Translations$startup$en {
 	final TranslationsJa _root; // ignore: unused_field
 
 	// Translations
-	@override String get failedTitle => 'Plezyã‚’èµ·å‹•ã§ãã¾ã›ã‚“ã§ã—ãŸ';
+	@override String get failedTitle => 'Frenzyã‚’èµ·å‹•ã§ãã¾ã›ã‚“ã§ã—ãŸ';
 	@override String get failedBody => 'èµ·å‹•ä¸­ã«å•é¡ŒãŒç™ºç”Ÿã—ã¾ã—ãŸã€‚ä»¥ä¸‹ã®è©³ç´°ã«å¤±æ•—ã®åŽŸå› ãŒç¤ºã•ã‚Œã¦ã„ã¾ã™ã€‚';
-	@override String get failedBodyRepairable => 'Plezyã®ä¿å­˜æ¸ˆã¿è¨­å®šãƒ•ã‚¡ã‚¤ãƒ«ãŒç ´æã—ã¦ã„ã‚‹ãŸã‚ã€Plezyã‚’èµ·å‹•ã™ã‚‹å‰ã«å†æ§‹ç¯‰ã™ã‚‹å¿…è¦ãŒã‚ã‚Šã¾ã™ã€‚å†è©¦è¡Œã—ã¦ã‚‚è§£æ±ºã—ã¾ã›ã‚“ â€”ã€Œã‚¹ãƒˆãƒ¬ãƒ¼ã‚¸ã‚’ä¿®å¾©ã€ã‚’é¸æŠžã—ã¦ãã ã•ã„ã€‚';
+	@override String get failedBodyRepairable => 'Frenzyã®ä¿å­˜æ¸ˆã¿è¨­å®šãƒ•ã‚¡ã‚¤ãƒ«ãŒç ´æã—ã¦ã„ã‚‹ãŸã‚ã€Frenzyã‚’èµ·å‹•ã™ã‚‹å‰ã«å†æ§‹ç¯‰ã™ã‚‹å¿…è¦ãŒã‚ã‚Šã¾ã™ã€‚å†è©¦è¡Œã—ã¦ã‚‚è§£æ±ºã—ã¾ã›ã‚“ â€”ã€Œã‚¹ãƒˆãƒ¬ãƒ¼ã‚¸ã‚’ä¿®å¾©ã€ã‚’é¸æŠžã—ã¦ãã ã•ã„ã€‚';
 	@override String get phaseLabel => 'ã‚¹ãƒ†ãƒƒãƒ—';
 	@override String get showDetails => 'è©³ç´°ã‚’è¡¨ç¤º';
 	@override String get hideDetails => 'è©³ç´°ã‚’éžè¡¨ç¤º';
@@ -1494,16 +1494,16 @@ class _Translations$startup$ja extends Translations$startup$en {
 	@override String get uploadDetails => 'è©³ç´°ã‚’ã‚¢ãƒƒãƒ—ãƒ­ãƒ¼ãƒ‰';
 	@override String get repairStorage => 'ã‚¹ãƒˆãƒ¬ãƒ¼ã‚¸ã‚’ä¿®å¾©';
 	@override String get repairTitle => 'ä¿å­˜ãƒ‡ãƒ¼ã‚¿ã‚’ä¿®å¾©ã—ã¾ã™ã‹ï¼Ÿ';
-	@override String get repairBodyCommon => 'Plezyã®è¨­å®šãƒ•ã‚¡ã‚¤ãƒ«ãŒç ´æã—ã¦ãŠã‚Šèª­ã¿å–ã‚Œã¾ã›ã‚“ã€‚ä¿®å¾©ã™ã‚‹ã¨ã™ã¹ã¦ã®è¨­å®šãŒãƒ‡ãƒ•ã‚©ãƒ«ãƒˆã«ãƒªã‚»ãƒƒãƒˆã•ã‚Œã¾ã™ã€‚';
+	@override String get repairBodyCommon => 'Frenzyã®è¨­å®šãƒ•ã‚¡ã‚¤ãƒ«ãŒç ´æã—ã¦ãŠã‚Šèª­ã¿å–ã‚Œã¾ã›ã‚“ã€‚ä¿®å¾©ã™ã‚‹ã¨ã™ã¹ã¦ã®è¨­å®šãŒãƒ‡ãƒ•ã‚©ãƒ«ãƒˆã«ãƒªã‚»ãƒƒãƒˆã•ã‚Œã¾ã™ã€‚';
 	@override String get repairBodyOneCredential => 'ä¿å­˜æ¸ˆã¿ã®ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã®1ã¤ãŒç ´æã—ã¦ãŠã‚Šèª­ã¿å–ã‚Œã¾ã›ã‚“ã€‚ä¿®å¾©ã™ã‚‹ã¨ãã®1ã¤ã ã‘ãŒå‰Šé™¤ã•ã‚Œã€ä»–ã®è¨­å®šã«ã¯å½±éŸ¿ã—ã¾ã›ã‚“ã€‚';
 	@override String get repairBodySignInsKept => 'ã‚µãƒ¼ãƒãƒ¼ã¨ãƒ—ãƒ­ãƒ•ã‚£ãƒ¼ãƒ«ã¯ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã—ãŸã¾ã¾ã«ãªã‚Šã¾ã™ã€‚';
 	@override String get repairBodySignInsLost => 'ä¿å­˜æ¸ˆã¿ã®ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã‚’ä¿è­·ã™ã‚‹ã‚­ãƒ¼ã‚’ã“ã®ãƒ•ã‚¡ã‚¤ãƒ«ã‹ã‚‰å¾©å…ƒã§ããªã„ãŸã‚ã€ã™ã¹ã¦ã®ã‚µãƒ¼ãƒãƒ¼ã¨ãƒ—ãƒ­ãƒ•ã‚£ãƒ¼ãƒ«ã«å†åº¦ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã™ã‚‹å¿…è¦ãŒã‚ã‚Šã¾ã™ã€‚ãƒ¡ãƒ‡ã‚£ã‚¢ã‚µãƒ¼ãƒãƒ¼ä¸Šã®ãƒ‡ãƒ¼ã‚¿ã«ã¯å½±éŸ¿ã‚ã‚Šã¾ã›ã‚“ã€‚';
-	@override String get repairBodySessionsUncertain => 'ãƒˆãƒ©ãƒƒã‚«ãƒ¼ï¼ˆMALã€AniListã€Simklã€Traktï¼‰ã¨Seerrã¯åˆ¥é€”ä¿å­˜ã•ã‚Œã¦ãŠã‚Šã€ä¿æŒã•ã‚Œã‚‹ã‹ã©ã†ã‹ã¯ä¸æ˜Žã§ã™ã€‚Plezyã¯ä¿æŒã—ãŸå†…å®¹ã‚’æ­£ç¢ºã«ãŠçŸ¥ã‚‰ã›ã—ã¾ã™ã€‚';
+	@override String get repairBodySessionsUncertain => 'ãƒˆãƒ©ãƒƒã‚«ãƒ¼ï¼ˆMALã€AniListã€Simklã€Traktï¼‰ã¨Seerrã¯åˆ¥é€”ä¿å­˜ã•ã‚Œã¦ãŠã‚Šã€ä¿æŒã•ã‚Œã‚‹ã‹ã©ã†ã‹ã¯ä¸æ˜Žã§ã™ã€‚Frenzyã¯ä¿æŒã—ãŸå†…å®¹ã‚’æ­£ç¢ºã«ãŠçŸ¥ã‚‰ã›ã—ã¾ã™ã€‚';
 	@override String get repairConfirm => 'ä¿®å¾©';
 	@override String get repairSucceeded => 'ã‚¹ãƒˆãƒ¬ãƒ¼ã‚¸ã‚’ä¿®å¾©ã—ã¾ã—ãŸ';
 	@override String get repairNeedsRestart => 'ã‚¹ãƒˆãƒ¬ãƒ¼ã‚¸ã‚’ä¿®å¾©ã—ã¾ã—ãŸ â€” å†èµ·å‹•ãŒå¿…è¦ã§ã™';
-	@override String get restartRequiredBody => 'ãƒ‡ãƒ¼ã‚¿ã¯ä¿®å¾©ã•ã‚Œã¾ã—ãŸãŒã€Plezyã¯ãã‚Œã‚’ä½¿ç”¨ã™ã‚‹å‰ã«å†èµ·å‹•ã™ã‚‹å¿…è¦ãŒã‚ã‚Šã¾ã™ã€‚Plezyã‚’é–‰ã˜ã¦å†åº¦é–‹ã„ã¦ãã ã•ã„ã€‚';
-	@override String get quitPlezy => 'Plezyã‚’çµ‚äº†';
+	@override String get restartRequiredBody => 'ãƒ‡ãƒ¼ã‚¿ã¯ä¿®å¾©ã•ã‚Œã¾ã—ãŸãŒã€Frenzyã¯ãã‚Œã‚’ä½¿ç”¨ã™ã‚‹å‰ã«å†èµ·å‹•ã™ã‚‹å¿…è¦ãŒã‚ã‚Šã¾ã™ã€‚Frenzyã‚’é–‰ã˜ã¦å†åº¦é–‹ã„ã¦ãã ã•ã„ã€‚';
+	@override String get quitPlezy => 'Frenzyã‚’çµ‚äº†';
 	@override String get repairFailed => 'ä¿®å¾©ã«å¤±æ•—ã—ã¾ã—ãŸ';
 	@override String get repairKeptSignIns => 'ã‚µãƒ¼ãƒãƒ¼ã¨ãƒ—ãƒ­ãƒ•ã‚£ãƒ¼ãƒ«ã¯ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã—ãŸã¾ã¾ã§ã™ã€‚';
 	@override String get repairLostSignIns => 'ä¿å­˜æ¸ˆã¿ã®ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã‚’ä¿è­·ã™ã‚‹ã‚­ãƒ¼ã‚’å¾©å…ƒã§ãã¾ã›ã‚“ã§ã—ãŸã€‚ã™ã¹ã¦ã®ã‚µãƒ¼ãƒãƒ¼ã¨ãƒ—ãƒ­ãƒ•ã‚£ãƒ¼ãƒ«ã«å†åº¦ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã™ã‚‹å¿…è¦ãŒã‚ã‚Šã¾ã™ã€‚';
@@ -1512,7 +1512,7 @@ class _Translations$startup$ja extends Translations$startup$en {
 	@override String get backupWarning => 'ã“ã®ã‚³ãƒ”ãƒ¼ã«ã¯ã‚µã‚¤ãƒ³ã‚¤ãƒ³è³‡æ ¼æƒ…å ±ãŒå«ã¾ã‚Œã¦ã„ã¾ã™ã€‚ã‚¢ãƒƒãƒ—ãƒ­ãƒ¼ãƒ‰ã‚„å…±æœ‰ã¯ã—ãªã„ã§ãã ã•ã„ã€‚';
 	@override String get deleteBackup => 'ã‚³ãƒ”ãƒ¼ã‚’å‰Šé™¤';
 	@override String get backupDeleted => 'ã‚³ãƒ”ãƒ¼ã‚’å‰Šé™¤ã—ã¾ã—ãŸã€‚';
-	@override String get previousFailureTitle => 'å‰å›žã€Plezyã¯èµ·å‹•ã«å¤±æ•—ã—ã¾ã—ãŸ';
+	@override String get previousFailureTitle => 'å‰å›žã€Frenzyã¯èµ·å‹•ã«å¤±æ•—ã—ã¾ã—ãŸ';
 }
 
 // Path: licenses
@@ -1814,7 +1814,7 @@ class _Translations$watchTogether$ja extends Translations$watchTogether$en {
 	@override String get codeCopied => 'ãƒ«ãƒ¼ãƒ ã‚³ãƒ¼ãƒ‰ã‚’ã‚³ãƒ”ãƒ¼ã—ã¾ã—ãŸ';
 	@override String get shareInvite => 'æ‹›å¾…ã‚’å…±æœ‰';
 	@override String get inviteCopied => 'æ‹›å¾…ã‚’ã‚³ãƒ”ãƒ¼ã—ã¾ã—ãŸã€‚ãƒ¡ãƒƒã‚»ãƒ¼ã‚¸ã«è²¼ã‚Šä»˜ã‘ã¦ãã ã•ã„ã€‚';
-	@override String inviteMessage({required Object code}) => 'Plezyã®ã€Œä¸€ç·’ã«è¦‹ã‚‹ã€ãƒ«ãƒ¼ãƒ ã«å‚åŠ ã—ã¾ã›ã‚“ã‹ï¼Ÿã€Œä¸€ç·’ã«è¦‹ã‚‹ã€ã‚’é–‹ã„ã¦ã€Œãƒ«ãƒ¼ãƒ ã«å‚åŠ ã€ã‚’é¸ã³ã€${code}ã‚’å…¥åŠ›ã—ã¦ãã ã•ã„ã€‚';
+	@override String inviteMessage({required Object code}) => 'Frenzyã®ã€Œä¸€ç·’ã«è¦‹ã‚‹ã€ãƒ«ãƒ¼ãƒ ã«å‚åŠ ã—ã¾ã›ã‚“ã‹ï¼Ÿã€Œä¸€ç·’ã«è¦‹ã‚‹ã€ã‚’é–‹ã„ã¦ã€Œãƒ«ãƒ¼ãƒ ã«å‚åŠ ã€ã‚’é¸ã³ã€${code}ã‚’å…¥åŠ›ã—ã¦ãã ã•ã„ã€‚';
 	@override String get openSessionControls => 'ã€Œä¸€ç·’ã«è¦‹ã‚‹ã€ã‚»ãƒƒã‚·ãƒ§ãƒ³ã®ã‚³ãƒ³ãƒˆãƒ­ãƒ¼ãƒ«ã‚’é–‹ã';
 	@override String get reconnecting => 'å†æŽ¥ç¶šä¸­â€¦';
 	@override String get reconnectingDescription => 'æŽ¥ç¶šãŒåˆ‡æ–­ã•ã‚Œã¾ã—ãŸã€‚è‡ªå‹•çš„ã«ãƒ«ãƒ¼ãƒ ã«å†å‚åŠ ã—ã¾ã™ã€‚';
@@ -1840,7 +1840,7 @@ class _Translations$watchTogether$ja extends Translations$watchTogether$en {
 	@override String get chooseAnotherCopy => 'åˆ¥ã®ã‚³ãƒ”ãƒ¼ã‚’é¸æŠž';
 	@override String get dontPlay => 'å†ç”Ÿã—ãªã„';
 	@override String get unavailableTitle => 'ã“ã®å‹•ç”»ãŒã‚ã‚Šã¾ã›ã‚“';
-	@override String get unavailableDescription => 'Plezyã¯ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã§ã“ã®å‹•ç”»ã‚’è¦‹ã¤ã‘ã‚‰ã‚Œã¾ã›ã‚“ã§ã—ãŸã€‚è‡ªåˆ†ã§ã‚³ãƒ”ãƒ¼ã‚’é¸ã¶ã‹ã€ã‚‚ã†ä¸€åº¦æ¤œç´¢ã—ã¦ãã ã•ã„ã€‚';
+	@override String get unavailableDescription => 'Frenzyã¯ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã§ã“ã®å‹•ç”»ã‚’è¦‹ã¤ã‘ã‚‰ã‚Œã¾ã›ã‚“ã§ã—ãŸã€‚è‡ªåˆ†ã§ã‚³ãƒ”ãƒ¼ã‚’é¸ã¶ã‹ã€ã‚‚ã†ä¸€åº¦æ¤œç´¢ã—ã¦ãã ã•ã„ã€‚';
 	@override String get chooseCopy => 'ã‚³ãƒ”ãƒ¼ã‚’é¸æŠž';
 	@override String get searchAgain => 'å†æ¤œç´¢';
 	@override String get noCandidates => 'ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã«ã‚³ãƒ”ãƒ¼ãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“ã€‚';
@@ -2302,11 +2302,11 @@ class _Translations$trakt$ja extends Translations$trakt$en {
 	@override String get connected => 'æŽ¥ç¶šæ¸ˆã¿';
 	@override String connectedAs({required Object username}) => '@${username}ã¨ã—ã¦æŽ¥ç¶šæ¸ˆã¿';
 	@override String get disconnectConfirm => 'Traktã‚¢ã‚«ã‚¦ãƒ³ãƒˆã¨ã®æŽ¥ç¶šã‚’è§£é™¤ã—ã¾ã™ã‹ï¼Ÿ';
-	@override String get disconnectConfirmBody => 'Plezyã¯Traktã¸ã®ã‚¤ãƒ™ãƒ³ãƒˆé€ä¿¡ã‚’åœæ­¢ã—ã¾ã™ã€‚ã„ã¤ã§ã‚‚å†æŽ¥ç¶šã§ãã¾ã™ã€‚';
+	@override String get disconnectConfirmBody => 'Frenzyã¯Traktã¸ã®ã‚¤ãƒ™ãƒ³ãƒˆé€ä¿¡ã‚’åœæ­¢ã—ã¾ã™ã€‚ã„ã¤ã§ã‚‚å†æŽ¥ç¶šã§ãã¾ã™ã€‚';
 	@override String get scrobble => 'ãƒªã‚¢ãƒ«ã‚¿ã‚¤ãƒ ã®ã‚¹ã‚¯ãƒ­ãƒ–ãƒ«';
 	@override String get scrobbleDescription => 'å†ç”Ÿä¸­ã«å†ç”Ÿãƒ»ä¸€æ™‚åœæ­¢ãƒ»åœæ­¢ã®å„ã‚¤ãƒ™ãƒ³ãƒˆã‚’Traktã«é€ä¿¡ã—ã¾ã™ã€‚';
 	@override String get watchedSync => 'è¦–è´æ¸ˆã¿ã‚¹ãƒ†ãƒ¼ã‚¿ã‚¹ã‚’åŒæœŸ';
-	@override String get watchedSyncDescription => 'Plezyã§é …ç›®ã‚’è¦–è´æ¸ˆã¿ã«ã™ã‚‹ã¨ã€Traktã§ã‚‚è¦–è´æ¸ˆã¿ã«ãªã‚Šã¾ã™ã€‚';
+	@override String get watchedSyncDescription => 'Frenzyã§é …ç›®ã‚’è¦–è´æ¸ˆã¿ã«ã™ã‚‹ã¨ã€Traktã§ã‚‚è¦–è´æ¸ˆã¿ã«ãªã‚Šã¾ã™ã€‚';
 }
 
 // Path: seerr
@@ -2353,7 +2353,7 @@ class _Translations$seerr$ja extends Translations$seerr$en {
 	@override String get statusBlocklisted => 'ãƒ–ãƒ­ãƒƒã‚¯ãƒªã‚¹ãƒˆç™»éŒ²æ¸ˆã¿';
 	@override String couldNotReach({required Object url, required Object error}) => '${url}ã«æŽ¥ç¶šã§ãã¾ã›ã‚“ã§ã—ãŸ: ${error}';
 	@override String noInstanceAtUrl({required Object url, required Object status}) => '${url}ã«Seerrã‚¤ãƒ³ã‚¹ã‚¿ãƒ³ã‚¹ãŒã‚ã‚Šã¾ã›ã‚“ï¼ˆHTTP ${status}ï¼‰';
-	@override String get behindAuthProxy => 'Seerrã§ã¯ãªãã€èªè¨¼ãŒå¿…è¦ãªãƒªãƒãƒ¼ã‚¹ãƒ—ãƒ­ã‚­ã‚·ï¼ˆSSOã¾ãŸã¯HTTPèªè¨¼ï¼‰ãŒå¿œç­”ã—ã¾ã—ãŸã€‚Plezyã¯ã“ã‚Œã‚’é€šã˜ã¦ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã§ãã¾ã›ã‚“ã€‚ã“ã®ã‚¢ãƒ—ãƒªã§ã¯Seerrã®/api/v1ãƒ‘ã‚¹ã‚’ãƒ—ãƒ­ã‚­ã‚·ã‹ã‚‰é™¤å¤–ã™ã‚‹ã‹ã€Seerrã«ç›´æŽ¥åˆ°é”ã™ã‚‹ã‚¢ãƒ‰ãƒ¬ã‚¹ã‚’ä½¿ç”¨ã—ã¦ãã ã•ã„ã€‚';
+	@override String get behindAuthProxy => 'Seerrã§ã¯ãªãã€èªè¨¼ãŒå¿…è¦ãªãƒªãƒãƒ¼ã‚¹ãƒ—ãƒ­ã‚­ã‚·ï¼ˆSSOã¾ãŸã¯HTTPèªè¨¼ï¼‰ãŒå¿œç­”ã—ã¾ã—ãŸã€‚Frenzyã¯ã“ã‚Œã‚’é€šã˜ã¦ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã§ãã¾ã›ã‚“ã€‚ã“ã®ã‚¢ãƒ—ãƒªã§ã¯Seerrã®/api/v1ãƒ‘ã‚¹ã‚’ãƒ—ãƒ­ã‚­ã‚·ã‹ã‚‰é™¤å¤–ã™ã‚‹ã‹ã€Seerrã«ç›´æŽ¥åˆ°é”ã™ã‚‹ã‚¢ãƒ‰ãƒ¬ã‚¹ã‚’ä½¿ç”¨ã—ã¦ãã ã•ã„ã€‚';
 	@override String get invalidUrl => 'https://seerr.example.comã®ã‚ˆã†ãªã‚µãƒ¼ãƒãƒ¼ã‚¢ãƒ‰ãƒ¬ã‚¹ã‚’å…¥åŠ›ã—ã¦ãã ã•ã„';
 	@override String get quickConnectUnsupported => 'ã“ã®Seerrã‚¤ãƒ³ã‚¹ã‚¿ãƒ³ã‚¹ã¯Quick Connectã«å¯¾å¿œã—ã¦ã„ã¾ã›ã‚“ã€‚Seerr 3.4ä»¥é™ãŒå¿…è¦ã§ã™ã€‚';
 	@override String get notInitialized => 'ã“ã®Seerrã‚¤ãƒ³ã‚¹ã‚¿ãƒ³ã‚¹ã§ã¯åˆå›žã‚»ãƒƒãƒˆã‚¢ãƒƒãƒ—ãŒå®Œäº†ã—ã¦ã„ã¾ã›ã‚“';
@@ -2383,7 +2383,7 @@ class _Translations$services$ja extends Translations$services$en {
 	@override String get scrobble => 'é€²æ—ã‚’è‡ªå‹•ã§è¨˜éŒ²';
 	@override String get scrobbleDescription => 'ã‚¨ãƒ”ã‚½ãƒ¼ãƒ‰ã‚„æ˜ ç”»ã‚’è¦‹çµ‚ãˆãŸã¨ãã«ãƒªã‚¹ãƒˆã‚’æ›´æ–°ã—ã¾ã™ã€‚';
 	@override String disconnectConfirm({required Object service}) => '${service} ã®æŽ¥ç¶šã‚’è§£é™¤ã—ã¾ã™ã‹ï¼Ÿ';
-	@override String disconnectConfirmBody({required Object service}) => 'Plezyã¯${service}ã®æ›´æ–°ã‚’åœæ­¢ã—ã¾ã™ã€‚ã„ã¤ã§ã‚‚å†æŽ¥ç¶šã§ãã¾ã™ã€‚';
+	@override String disconnectConfirmBody({required Object service}) => 'Frenzyã¯${service}ã®æ›´æ–°ã‚’åœæ­¢ã—ã¾ã™ã€‚ã„ã¤ã§ã‚‚å†æŽ¥ç¶šã§ãã¾ã™ã€‚';
 	@override String connectFailed({required Object service}) => '${service} ã«æŽ¥ç¶šã§ãã¾ã›ã‚“ã§ã—ãŸã€‚ã‚‚ã†ä¸€åº¦ãŠè©¦ã—ãã ã•ã„ã€‚';
 	@override late final _Translations$services$names$ja names = _Translations$services$names$ja._(_root);
 	@override late final _Translations$services$simklReconnect$ja simklReconnect = _Translations$services$simklReconnect$ja._(_root);
@@ -3141,7 +3141,7 @@ class _Translations$watchTogether$errors$ja extends Translations$watchTogether$e
 	@override String get relayFull => 'ã€Œä¸€ç·’ã«è¦‹ã‚‹ã€ã¯ç¾åœ¨æ··ã¿åˆã£ã¦ã„ã¾ã™ã€‚ã—ã°ã‚‰ãã—ã¦ã‹ã‚‰ã‚‚ã†ä¸€åº¦ãŠè©¦ã—ãã ã•ã„ã€‚';
 	@override String get unreachable => 'ã€Œä¸€ç·’ã«è¦‹ã‚‹ã€ã®ãƒªãƒ¬ãƒ¼ã‚µãƒ¼ãƒãƒ¼ã«æŽ¥ç¶šã§ãã¾ã›ã‚“ã§ã—ãŸã€‚æŽ¥ç¶šã‚’ç¢ºèªã—ã¦ãã ã•ã„ã€‚';
 	@override String get rateLimited => 'è©¦è¡Œå›žæ•°ãŒå¤šã™ãŽã¾ã™ã€‚ã—ã°ã‚‰ãå¾…ã£ã¦ã‹ã‚‰ã‚‚ã†ä¸€åº¦ãŠè©¦ã—ãã ã•ã„ã€‚';
-	@override String get clientBlocked => 'ã“ã®ãƒãƒ¼ã‚¸ãƒ§ãƒ³ã®Plezyã§ã¯ãƒªãƒ¬ãƒ¼ã‚µãƒ¼ãƒãƒ¼ã‚’ä½¿ç”¨ã§ãã¾ã›ã‚“ã€‚ã‚¢ãƒ—ãƒªã‚’ã‚¢ãƒƒãƒ—ãƒ‡ãƒ¼ãƒˆã—ã¦ãã ã•ã„ã€‚';
+	@override String get clientBlocked => 'ã“ã®ãƒãƒ¼ã‚¸ãƒ§ãƒ³ã®Frenzyã§ã¯ãƒªãƒ¬ãƒ¼ã‚µãƒ¼ãƒãƒ¼ã‚’ä½¿ç”¨ã§ãã¾ã›ã‚“ã€‚ã‚¢ãƒ—ãƒªã‚’ã‚¢ãƒƒãƒ—ãƒ‡ãƒ¼ãƒˆã—ã¦ãã ã•ã„ã€‚';
 	@override String get forbidden => 'ãã®æ“ä½œã¯ãƒ›ã‚¹ãƒˆã®ã¿å¯èƒ½ã§ã™ã€‚';
 	@override String get notInRoom => 'ãƒ«ãƒ¼ãƒ ã«å‚åŠ ã—ã¦ã„ã¾ã›ã‚“ã€‚';
 	@override String get alreadyInRoom => 'ã™ã§ã«ãƒ«ãƒ¼ãƒ ã«å‚åŠ ã—ã¦ã„ã¾ã™ã€‚';
@@ -3162,14 +3162,14 @@ class _Translations$downloads$backgroundWarning$ja extends Translations$download
 	@override String get bannerAction => 'è©³ç´°';
 	@override String get sheetTitle => 'ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã¯ãƒ–ãƒ­ãƒƒã‚¯ã•ã‚Œã¦ã„ã¾ã™';
 	@override String get sheetTitleDegraded => 'ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ãŒåˆ¶é™ã•ã‚Œã‚‹å ´åˆãŒã‚ã‚Šã¾ã™';
-	@override String get sheetIntro => 'Androidã«ã‚ˆã‚Šã€Plezyã¯ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ã§å®‰å®šã—ã¦ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã§ãã¾ã›ã‚“ã€‚';
-	@override String get sheetIntroDegraded => 'ç«¯æœ«ã«ã‚ˆã‚Šã€PlezyãŒãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ã§ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã§ãã‚‹ã‚¿ã‚¤ãƒŸãƒ³ã‚°ãŒåˆ¶é™ã•ã‚Œã¦ã„ã¾ã™ã€‚';
-	@override String get reasonBackgroundRestricted => 'Plezyã®ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ä½¿ç”¨ãŒåˆ¶é™ã•ã‚Œã¦ã„ã¾ã™ã€‚ãƒãƒƒãƒ†ãƒªãƒ¼ä½¿ç”¨é‡ã¾ãŸã¯ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ä½¿ç”¨ã‚’ã€Œåˆ¶é™ãªã—ã€ã«è¨­å®šã—ã¦ãã ã•ã„ã€‚';
-	@override String get reasonStandbyRestricted => 'Androidã«ã‚ˆã‚Šã€PlezyãŒåˆ¶é™ä»˜ãã®ã‚¹ã‚¿ãƒ³ãƒã‚¤çŠ¶æ…‹ã«è¨­å®šã•ã‚Œã¦ã„ã¾ã™ã€‚ãƒãƒƒãƒ†ãƒªãƒ¼ä½¿ç”¨é‡ã‚’ã€Œåˆ¶é™ãªã—ã€ã«è¨­å®šã—ã¦ãã ã•ã„ã€‚';
+	@override String get sheetIntro => 'Androidã«ã‚ˆã‚Šã€Frenzyã¯ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ã§å®‰å®šã—ã¦ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã§ãã¾ã›ã‚“ã€‚';
+	@override String get sheetIntroDegraded => 'ç«¯æœ«ã«ã‚ˆã‚Šã€FrenzyãŒãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ã§ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã§ãã‚‹ã‚¿ã‚¤ãƒŸãƒ³ã‚°ãŒåˆ¶é™ã•ã‚Œã¦ã„ã¾ã™ã€‚';
+	@override String get reasonBackgroundRestricted => 'Frenzyã®ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ä½¿ç”¨ãŒåˆ¶é™ã•ã‚Œã¦ã„ã¾ã™ã€‚ãƒãƒƒãƒ†ãƒªãƒ¼ä½¿ç”¨é‡ã¾ãŸã¯ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ä½¿ç”¨ã‚’ã€Œåˆ¶é™ãªã—ã€ã«è¨­å®šã—ã¦ãã ã•ã„ã€‚';
+	@override String get reasonStandbyRestricted => 'Androidã«ã‚ˆã‚Šã€FrenzyãŒåˆ¶é™ä»˜ãã®ã‚¹ã‚¿ãƒ³ãƒã‚¤çŠ¶æ…‹ã«è¨­å®šã•ã‚Œã¦ã„ã¾ã™ã€‚ãƒãƒƒãƒ†ãƒªãƒ¼ä½¿ç”¨é‡ã‚’ã€Œåˆ¶é™ãªã—ã€ã«è¨­å®šã—ã¦ãã ã•ã„ã€‚';
 	@override String get reasonDownloadChannelBlocked => 'ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰é€šçŸ¥ãŒã‚ªãƒ•ã®ãŸã‚ã€é€²è¡ŒçŠ¶æ³ã‚„æ“ä½œãƒœã‚¿ãƒ³ã‚’åˆ©ç”¨ã§ããªã„å ´åˆãŒã‚ã‚Šã¾ã™ã€‚';
 	@override String get reasonNotificationsDisabled => 'é€šçŸ¥ãŒã‚ªãƒ•ã§ã™ã€‚Android 13ä»¥é™ã§ã¯ã€é•·æ™‚é–“ã®ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã«é€šçŸ¥ãŒå¿…è¦ã§ã™ã€‚';
 	@override String get reasonDataSaver => 'ãƒ‡ãƒ¼ã‚¿ã‚»ãƒ¼ãƒãƒ¼ãŒã‚ªãƒ³ã®ãŸã‚ã€ãƒ¢ãƒã‚¤ãƒ«ãƒ‡ãƒ¼ã‚¿é€šä¿¡ã§ã¯ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ãŒãƒ–ãƒ­ãƒƒã‚¯ã•ã‚Œã¾ã™ã€‚Wi-Fiã§ã¯å¼•ãç¶šããƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã§ãã‚‹ã¯ãšã§ã™ã€‚';
-	@override String get reasonOemUnknown => 'PlezyãŒãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ã§å‹•ä½œä¸­ã«ã€ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ãŒç¹°ã‚Šè¿”ã—åœæ­¢ã—ã¾ã—ãŸã€‚Plezyã®ãƒãƒƒãƒ†ãƒªãƒ¼ä½¿ç”¨é‡ã¾ãŸã¯ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ä½¿ç”¨ã®è¨­å®šã‚’ç¢ºèªã—ã¦ãã ã•ã„ã€‚';
+	@override String get reasonOemUnknown => 'FrenzyãŒãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ã§å‹•ä½œä¸­ã«ã€ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ãŒç¹°ã‚Šè¿”ã—åœæ­¢ã—ã¾ã—ãŸã€‚Frenzyã®ãƒãƒƒãƒ†ãƒªãƒ¼ä½¿ç”¨é‡ã¾ãŸã¯ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ä½¿ç”¨ã®è¨­å®šã‚’ç¢ºèªã—ã¦ãã ã•ã„ã€‚';
 	@override String get openSettings => 'è¨­å®šã‚’é–‹ã';
 	@override String get stillNotWorking => 'ç«¯æœ«åˆ¥ã®ãƒ˜ãƒ«ãƒ—';
 	@override String get stillNotWorkingDescription => 'ãŠä½¿ã„ã®ç«¯æœ«å‘ã‘ã®æ‰‹é †ã‚’ç¢ºèªã—ã¦ãã ã•ã„ã€‚å•é¡ŒãŒç¶šãå ´åˆã¯ã€è¨­å®š â€º ãƒ­ã‚°ã‚’è¡¨ç¤º ã‹ã‚‰ãƒ­ã‚°ã‚’é€ä¿¡ã—ã¦ãã ã•ã„ã€‚';
@@ -3224,19 +3224,19 @@ class _Translations$companionRemote$pairing$ja extends Translations$companionRem
 	final TranslationsJa _root; // ignore: unused_field
 
 	// Translations
-	@override String get discoveryDescription => 'åŒã˜Plexã‚¢ã‚«ã‚¦ãƒ³ãƒˆã‚’ä½¿ç”¨ã—ã¦ã„ã‚‹Plezyãƒ‡ãƒã‚¤ã‚¹ãŒã“ã“ã«è¡¨ç¤ºã•ã‚Œã¾ã™';
+	@override String get discoveryDescription => 'åŒã˜Plexã‚¢ã‚«ã‚¦ãƒ³ãƒˆã‚’ä½¿ç”¨ã—ã¦ã„ã‚‹Frenzyãƒ‡ãƒã‚¤ã‚¹ãŒã“ã“ã«è¡¨ç¤ºã•ã‚Œã¾ã™';
 	@override String get hostAddressHint => '192.168.1.100:48632';
 	@override String get connecting => 'æŽ¥ç¶šä¸­â€¦';
 	@override String get searchingForDevices => 'ãƒ‡ãƒã‚¤ã‚¹ã‚’æ¤œç´¢ä¸­â€¦';
 	@override String get noDevicesFound => 'ãƒãƒƒãƒˆãƒ¯ãƒ¼ã‚¯ä¸Šã«ãƒ‡ãƒã‚¤ã‚¹ãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“';
-	@override String get noDevicesHint => 'ãƒ‡ã‚¹ã‚¯ãƒˆãƒƒãƒ—ã§Plezyã‚’é–‹ãã€åŒã˜Wi-Fiãƒãƒƒãƒˆãƒ¯ãƒ¼ã‚¯ã«æŽ¥ç¶šã—ã¦ãã ã•ã„';
+	@override String get noDevicesHint => 'ãƒ‡ã‚¹ã‚¯ãƒˆãƒƒãƒ—ã§Frenzyã‚’é–‹ãã€åŒã˜Wi-Fiãƒãƒƒãƒˆãƒ¯ãƒ¼ã‚¯ã«æŽ¥ç¶šã—ã¦ãã ã•ã„';
 	@override String get availableDevices => 'åˆ©ç”¨å¯èƒ½ãªãƒ‡ãƒã‚¤ã‚¹';
 	@override String get manualConnection => 'æ‰‹å‹•æŽ¥ç¶š';
 	@override String get cryptoInitFailed => 'å®‰å…¨ãªæŽ¥ç¶šã‚’é–‹å§‹ã§ãã¾ã›ã‚“ã§ã—ãŸã€‚å…ˆã«Plexã«ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã—ã¦ãã ã•ã„ã€‚';
 	@override String get validationHostRequired => 'ãƒ›ã‚¹ãƒˆã‚¢ãƒ‰ãƒ¬ã‚¹ã‚’å…¥åŠ›ã—ã¦ãã ã•ã„';
 	@override String get validationHostFormat => 'å½¢å¼ã¯IP:ãƒãƒ¼ãƒˆã§ã‚ã‚‹å¿…è¦ãŒã‚ã‚Šã¾ã™ï¼ˆä¾‹: 192.168.1.100:48632ï¼‰';
 	@override String get connectionTimedOut => 'æŽ¥ç¶šãŒã‚¿ã‚¤ãƒ ã‚¢ã‚¦ãƒˆã—ã¾ã—ãŸã€‚ä¸¡æ–¹ã®ãƒ‡ãƒã‚¤ã‚¹ã§åŒã˜ãƒãƒƒãƒˆãƒ¯ãƒ¼ã‚¯ã‚’ä½¿ç”¨ã—ã¦ãã ã•ã„ã€‚';
-	@override String get sessionNotFound => 'ãƒ‡ãƒã‚¤ã‚¹ãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“ã€‚ãƒ›ã‚¹ãƒˆã§PlezyãŒå®Ÿè¡Œä¸­ã‹ç¢ºèªã—ã¦ãã ã•ã„ã€‚';
+	@override String get sessionNotFound => 'ãƒ‡ãƒã‚¤ã‚¹ãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“ã€‚ãƒ›ã‚¹ãƒˆã§FrenzyãŒå®Ÿè¡Œä¸­ã‹ç¢ºèªã—ã¦ãã ã•ã„ã€‚';
 	@override String get authFailed => 'èªè¨¼ã«å¤±æ•—ã—ã¾ã—ãŸã€‚ä¸¡æ–¹ã®ãƒ‡ãƒã‚¤ã‚¹ã§åŒã˜Plexã‚¢ã‚«ã‚¦ãƒ³ãƒˆãŒå¿…è¦ã§ã™ã€‚';
 	@override String failedToConnect({required Object error}) => 'æŽ¥ç¶šã«å¤±æ•—ã—ã¾ã—ãŸ: ${error}';
 }
@@ -3316,7 +3316,7 @@ class _Translations$services$simklReconnect$ja extends Translations$services$sim
 
 	// Translations
 	@override String get title => 'Simklã«å†æŽ¥ç¶š';
-	@override String get subtitle => 'Simklã¯ã“ã®æŽ¥ç¶šã§ä½¿ç”¨ã—ã¦ã„ã‚‹ã‚µã‚¤ãƒ³ã‚¤ãƒ³æ–¹æ³•ã‚’å»ƒæ­¢ã—ã¾ã™ã€‚å†æŽ¥ç¶šã™ã‚‹ã¨simkl.comãŒé–‹ãã€Plezyã‚’æ‰¿èªã§ãã¾ã™ã€‚PlezyãŒãƒ‘ã‚¹ãƒ¯ãƒ¼ãƒ‰ã‚’çŸ¥ã‚‹ã“ã¨ã¯ã‚ã‚Šã¾ã›ã‚“ã€‚è¦–è´å±¥æ­´ã¯Simklã«æ®‹ã‚Šã¾ã™ã€‚';
+	@override String get subtitle => 'Simklã¯ã“ã®æŽ¥ç¶šã§ä½¿ç”¨ã—ã¦ã„ã‚‹ã‚µã‚¤ãƒ³ã‚¤ãƒ³æ–¹æ³•ã‚’å»ƒæ­¢ã—ã¾ã™ã€‚å†æŽ¥ç¶šã™ã‚‹ã¨simkl.comãŒé–‹ãã€Frenzyã‚’æ‰¿èªã§ãã¾ã™ã€‚FrenzyãŒãƒ‘ã‚¹ãƒ¯ãƒ¼ãƒ‰ã‚’çŸ¥ã‚‹ã“ã¨ã¯ã‚ã‚Šã¾ã›ã‚“ã€‚è¦–è´å±¥æ­´ã¯Simklã«æ®‹ã‚Šã¾ã™ã€‚';
 }
 
 // Path: services.deviceCode
@@ -3393,8 +3393,8 @@ extension on TranslationsJa {
 			'appIcon.locked' => 'ãƒ†ãƒ¼ãƒžï¼†ã‚¢ã‚¤ã‚³ãƒ³ãƒ‘ãƒƒã‚¯ã«å«ã¾ã‚Œã¾ã™',
 			'appIcon.lockedHint' => 'åˆ¥ã®ã‚¢ã‚¤ã‚³ãƒ³ã¯ãƒ†ãƒ¼ãƒžï¼†ã‚¢ã‚¤ã‚³ãƒ³ãƒ‘ãƒƒã‚¯ã«å«ã¾ã‚Œã¾ã™ã€‚',
 			'appIcon.changeFailed' => 'ã‚¢ãƒ—ãƒªã‚¢ã‚¤ã‚³ãƒ³ã‚’å¤‰æ›´ã§ãã¾ã›ã‚“ã§ã—ãŸ',
-			'appIcon.launcherHint' => 'Plezyã‚’é›¢ã‚Œã‚‹ã¨ã€ãƒ›ãƒ¼ãƒ ç”»é¢ã«æ–°ã—ã„ã‚¢ã‚¤ã‚³ãƒ³ãŒè¡¨ç¤ºã•ã‚Œã¾ã™ã€‚',
-			'appIcon.tvLauncherHint' => 'Plezyã‚’é›¢ã‚Œã‚‹ã¨ã€æ–°ã—ã„ãƒãƒŠãƒ¼ãŒè¡¨ç¤ºã•ã‚Œã¾ã™ã€‚Android TVã§ã¯ã€ãƒ†ãƒ¬ãƒ“ã‚’å†èµ·å‹•ã™ã‚‹ã¾ã§å¤ã„ãƒãƒŠãƒ¼ãŒè¡¨ç¤ºã•ã‚Œç¶šã‘ã‚‹å ´åˆãŒã‚ã‚Šã¾ã™ã€‚',
+			'appIcon.launcherHint' => 'Frenzyã‚’é›¢ã‚Œã‚‹ã¨ã€ãƒ›ãƒ¼ãƒ ç”»é¢ã«æ–°ã—ã„ã‚¢ã‚¤ã‚³ãƒ³ãŒè¡¨ç¤ºã•ã‚Œã¾ã™ã€‚',
+			'appIcon.tvLauncherHint' => 'Frenzyã‚’é›¢ã‚Œã‚‹ã¨ã€æ–°ã—ã„ãƒãƒŠãƒ¼ãŒè¡¨ç¤ºã•ã‚Œã¾ã™ã€‚Android TVã§ã¯ã€ãƒ†ãƒ¬ãƒ“ã‚’å†èµ·å‹•ã™ã‚‹ã¾ã§å¤ã„ãƒãƒŠãƒ¼ãŒè¡¨ç¤ºã•ã‚Œç¶šã‘ã‚‹å ´åˆãŒã‚ã‚Šã¾ã™ã€‚',
 			'appIcon.names.midnight' => 'ãƒŸãƒƒãƒ‰ãƒŠã‚¤ãƒˆ',
 			'appIcon.names.ember' => 'æ®‹ã‚Šç«',
 			'appIcon.names.paper' => 'ãƒšãƒ¼ãƒ‘ãƒ¼',
@@ -3528,7 +3528,7 @@ extension on TranslationsJa {
 			'supporter.customTheme' => 'ã‚«ã‚¹ã‚¿ãƒ ãƒ†ãƒ¼ãƒž',
 			'supporter.customThemeDescription' => 'ã™ã¹ã¦ã®è‰²ã‚’è‡ªåˆ†ã§é¸æŠž',
 			'supporter.appIcons' => 'ã‚¢ãƒ—ãƒªã‚¢ã‚¤ã‚³ãƒ³',
-			'supporter.appIconsDescription' => 'Plezyã®åˆ¥ã®ã‚¢ã‚¤ã‚³ãƒ³ã‚’é¸æŠž',
+			'supporter.appIconsDescription' => 'Frenzyã®åˆ¥ã®ã‚¢ã‚¤ã‚³ãƒ³ã‚’é¸æŠž',
 			'supporter.buy' => ({required Object price}) => '${price}ã§è³¼å…¥',
 			'supporter.loadingPrice' => 'ä¾¡æ ¼ã‚’èª­ã¿è¾¼ã¿ä¸­â€¦',
 			'supporter.restore' => 'è³¼å…¥ã‚’å¾©å…ƒ',
@@ -3545,7 +3545,7 @@ extension on TranslationsJa {
 			'supporter.errors.restoreFailed' => 'è³¼å…¥ã‚’å¾©å…ƒã™ã‚‹ãŸã‚ã«ã‚¹ãƒˆã‚¢ã«æŽ¥ç¶šã§ãã¾ã›ã‚“ã§ã—ãŸã€‚ã‚‚ã†ä¸€åº¦ãŠè©¦ã—ãã ã•ã„ã€‚',
 			'supporter.errors.nothingToRestore' => 'ã“ã®ã‚¹ãƒˆã‚¢ã‚¢ã‚«ã‚¦ãƒ³ãƒˆã§ã¯ãƒ†ãƒ¼ãƒžï¼†ã‚¢ã‚¤ã‚³ãƒ³ãƒ‘ãƒƒã‚¯ã®è³¼å…¥ãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“ã§ã—ãŸã€‚',
 			'settings.title' => 'è¨­å®š',
-			'settings.supportDeveloper' => 'Plezyã‚’æ”¯æ´',
+			'settings.supportDeveloper' => 'Frenzyã‚’æ”¯æ´',
 			'settings.supportDeveloperDescription' => 'Liberapayã§å¯„ä»˜ã—ã¦é–‹ç™ºã‚’æ”¯æ´',
 			'settings.language' => 'è¨€èªž',
 			'settings.theme' => 'ãƒ†ãƒ¼ãƒž',
@@ -3692,7 +3692,7 @@ extension on TranslationsJa {
 			'settings.importSettingsDescription' => 'ãƒ•ã‚¡ã‚¤ãƒ«ã‹ã‚‰è¨­å®šã‚’å¾©å…ƒ',
 			'settings.importSettingsConfirm' => 'ç¾åœ¨ã®è¨­å®šã‚’ç½®ãæ›ãˆã¾ã™ã€‚ç¶šè¡Œã—ã¾ã™ã‹ï¼Ÿ',
 			'settings.importSettingsSuccess' => 'è¨­å®šã‚’ã‚¤ãƒ³ãƒãƒ¼ãƒˆã—ã¾ã—ãŸ',
-			'settings.importSettingsInvalidFile' => 'ã“ã®ãƒ•ã‚¡ã‚¤ãƒ«ã¯æœ‰åŠ¹ãªPlezyã®è¨­å®šã‚¨ã‚¯ã‚¹ãƒãƒ¼ãƒˆã§ã¯ã‚ã‚Šã¾ã›ã‚“',
+			'settings.importSettingsInvalidFile' => 'ã“ã®ãƒ•ã‚¡ã‚¤ãƒ«ã¯æœ‰åŠ¹ãªFrenzyã®è¨­å®šã‚¨ã‚¯ã‚¹ãƒãƒ¼ãƒˆã§ã¯ã‚ã‚Šã¾ã›ã‚“',
 			'settings.importSettingsNoUser' => 'è¨­å®šã‚’ã‚¤ãƒ³ãƒãƒ¼ãƒˆã™ã‚‹å‰ã«ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã—ã¦ãã ã•ã„',
 			'settings.shortcutsReset' => 'ã‚·ãƒ§ãƒ¼ãƒˆã‚«ãƒƒãƒˆã‚’ãƒ‡ãƒ•ã‚©ãƒ«ãƒˆã«ãƒªã‚»ãƒƒãƒˆã—ã¾ã—ãŸ',
 			'settings.resetShortcutsConfirm' => 'ã‚«ã‚¹ã‚¿ãƒ ã‚·ãƒ§ãƒ¼ãƒˆã‚«ãƒƒãƒˆãŒãƒ‡ãƒ•ã‚©ãƒ«ãƒˆã«ç½®ãæ›ãˆã‚‰ã‚Œã¾ã™ã€‚ç¶šè¡Œã—ã¾ã™ã‹ï¼Ÿ',
@@ -3829,7 +3829,7 @@ extension on TranslationsJa {
 			'settings.forceTvMode' => 'TVãƒ¢ãƒ¼ãƒ‰ã‚’å¼·åˆ¶',
 			'settings.forceTvModeDescription' => 'TVãƒ¬ã‚¤ã‚¢ã‚¦ãƒˆã‚’å¼·åˆ¶ã—ã¾ã™ã€‚è‡ªå‹•æ¤œå‡ºã—ãªã„ãƒ‡ãƒã‚¤ã‚¹å‘ã‘ã§ã™ã€‚å†èµ·å‹•ãŒå¿…è¦ã§ã™ã€‚',
 			'settings.startInFullscreen' => 'å…¨ç”»é¢è¡¨ç¤ºã§èµ·å‹•',
-			'settings.startInFullscreenDescription' => 'èµ·å‹•æ™‚ã«Plezyã‚’å…¨ç”»é¢ãƒ¢ãƒ¼ãƒ‰ã§é–‹ãã¾ã™',
+			'settings.startInFullscreenDescription' => 'èµ·å‹•æ™‚ã«Frenzyã‚’å…¨ç”»é¢ãƒ¢ãƒ¼ãƒ‰ã§é–‹ãã¾ã™',
 			'settings.exitFullscreenOnPlayerClose' => 'ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã‚’é–‰ã˜ãŸã¨ãã«å…¨ç”»é¢ã‚’çµ‚äº†',
 			'settings.exitFullscreenOnPlayerCloseDescription' => 'ãƒ“ãƒ‡ã‚ªãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã‚’é–‰ã˜ãŸã¨ãã«è‡ªå‹•çš„ã«å…¨ç”»é¢ãƒ¢ãƒ¼ãƒ‰ã‚’çµ‚äº†ã—ã¾ã™',
 			'settings.autoHidePerformanceOverlay' => 'ãƒ‘ãƒ•ã‚©ãƒ¼ãƒžãƒ³ã‚¹ã‚ªãƒ¼ãƒãƒ¼ãƒ¬ã‚¤ã‚’è‡ªå‹•éžè¡¨ç¤º',
@@ -3879,7 +3879,7 @@ extension on TranslationsJa {
 			'settings.playerScopeGlobal' => 'ã™ã¹ã¦',
 			'settings.playerScopeLibrary' => 'ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã”ã¨',
 			'settings.playerScopeTitle' => 'ä½œå“ã”ã¨',
-			'settings.exportDialogTitle' => 'Plezyã®è¨­å®šã‚’ã‚¨ã‚¯ã‚¹ãƒãƒ¼ãƒˆ',
+			'settings.exportDialogTitle' => 'Frenzyã®è¨­å®šã‚’ã‚¨ã‚¯ã‚¹ãƒãƒ¼ãƒˆ',
 			'themeEditor.builtIn' => 'æ¨™æº–',
 			'themeEditor.presets' => 'ãƒ—ãƒªã‚»ãƒƒãƒˆ',
 			'themeEditor.custom' => 'ã‚«ã‚¹ã‚¿ãƒ ',
@@ -4097,8 +4097,8 @@ extension on TranslationsJa {
 			'mediaMenu.deleteEpisodeCountWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ja'))(n, other: 'ä¸­ã®å…¨${n}ã‚¨ãƒ”ã‚½ãƒ¼ãƒ‰ã¨ãã®ãƒ•ã‚¡ã‚¤ãƒ«ãŒå‰Šé™¤ã•ã‚Œã¾ã™ã€‚', ), 
 			'mediaMenu.deleteMultiPartWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ja'))(n, other: 'ã“ã®ã‚¢ã‚¤ãƒ†ãƒ ã¯${n}å€‹ã®ãƒ•ã‚¡ã‚¤ãƒ«ã«ã¾ãŸãŒã£ã¦ä¿å­˜ã•ã‚Œã¦ãŠã‚Šã€ã™ã¹ã¦å‰Šé™¤ã•ã‚Œã¾ã™ã€‚', ), 
 			'mediaMenu.deleteSharedFileHeading' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ja'))(n, other: 'åŒã˜ãƒ•ã‚¡ã‚¤ãƒ«ã«ä¿å­˜ã•ã‚Œã¦ã„ã‚‹ä»–ã®${n}ã‚¨ãƒ”ã‚½ãƒ¼ãƒ‰ã‚‚å‰Šé™¤ã•ã‚Œã¾ã™ï¼š', ), 
-			'mediaMenu.deleteScopeUnverifiedProbeFailed' => 'Plezyã¯å‰Šé™¤å¯¾è±¡ã®ãƒ•ã‚¡ã‚¤ãƒ«ã‚’ç¢ºèªã§ããªã‹ã£ãŸãŸã‚ã€ä¸Šè¨˜ã®ã‚¢ã‚¤ãƒ†ãƒ ä»¥ä¸Šã«å‰Šé™¤ã•ã‚Œã‚‹å¯èƒ½æ€§ãŒã‚ã‚Šã¾ã™ã€‚ã‚­ãƒ£ãƒ³ã‚»ãƒ«ã—ã¦å†è©¦è¡Œã™ã‚‹ã‹ã€ãã‚Œã§ã‚‚å‰Šé™¤ã—ã¦ãã ã•ã„ã€‚',
-			'mediaMenu.deleteScopeUnverifiedNoFileInfo' => 'ã‚µãƒ¼ãƒãƒ¼ãŒã“ã®ã‚¢ã‚¤ãƒ†ãƒ ã®ãƒ•ã‚¡ã‚¤ãƒ«æƒ…å ±ã‚’æä¾›ã—ãªã‹ã£ãŸãŸã‚ã€Plezyã¯å‰Šé™¤å¯¾è±¡ã®ãƒ•ã‚¡ã‚¤ãƒ«ã‚’ç¢ºèªã§ãã¾ã›ã‚“ã€‚ä¸Šè¨˜ã®ã‚¢ã‚¤ãƒ†ãƒ ä»¥ä¸Šã«å‰Šé™¤ã•ã‚Œã‚‹å¯èƒ½æ€§ãŒã‚ã‚Šã¾ã™ã€‚',
+			'mediaMenu.deleteScopeUnverifiedProbeFailed' => 'Frenzyã¯å‰Šé™¤å¯¾è±¡ã®ãƒ•ã‚¡ã‚¤ãƒ«ã‚’ç¢ºèªã§ããªã‹ã£ãŸãŸã‚ã€ä¸Šè¨˜ã®ã‚¢ã‚¤ãƒ†ãƒ ä»¥ä¸Šã«å‰Šé™¤ã•ã‚Œã‚‹å¯èƒ½æ€§ãŒã‚ã‚Šã¾ã™ã€‚ã‚­ãƒ£ãƒ³ã‚»ãƒ«ã—ã¦å†è©¦è¡Œã™ã‚‹ã‹ã€ãã‚Œã§ã‚‚å‰Šé™¤ã—ã¦ãã ã•ã„ã€‚',
+			'mediaMenu.deleteScopeUnverifiedNoFileInfo' => 'ã‚µãƒ¼ãƒãƒ¼ãŒã“ã®ã‚¢ã‚¤ãƒ†ãƒ ã®ãƒ•ã‚¡ã‚¤ãƒ«æƒ…å ±ã‚’æä¾›ã—ãªã‹ã£ãŸãŸã‚ã€Frenzyã¯å‰Šé™¤å¯¾è±¡ã®ãƒ•ã‚¡ã‚¤ãƒ«ã‚’ç¢ºèªã§ãã¾ã›ã‚“ã€‚ä¸Šè¨˜ã®ã‚¢ã‚¤ãƒ†ãƒ ä»¥ä¸Šã«å‰Šé™¤ã•ã‚Œã‚‹å¯èƒ½æ€§ãŒã‚ã‚Šã¾ã™ã€‚',
 			'mediaMenu.mediaDeletedSuccessfully' => 'ãƒ¡ãƒ‡ã‚£ã‚¢ã‚¢ã‚¤ãƒ†ãƒ ã‚’æ­£å¸¸ã«å‰Šé™¤ã—ã¾ã—ãŸ',
 			'mediaMenu.mediaFailedToDelete' => 'ãƒ¡ãƒ‡ã‚£ã‚¢ã‚¢ã‚¤ãƒ†ãƒ ã®å‰Šé™¤ã«å¤±æ•—ã—ã¾ã—ãŸ',
 			'mediaMenu.rate' => 'è©•ä¾¡',
@@ -4346,7 +4346,7 @@ extension on TranslationsJa {
 			'mpvConfig.removeLine' => 'è¡Œã‚’å‰Šé™¤',
 			'mpvConfig.embeddedVoHint' => 'Linux ã§ã¯ voã€gpu-contextã€gpu-api ã¯ç„¡è¦–ã•ã‚Œã¾ã™ã€‚åŸ‹ã‚è¾¼ã¿å‹•ç”»ã¯å¸¸ã«ãƒ“ãƒ‡ã‚ªãƒ—ãƒ¬ãƒ¼ãƒ³ä¸Šã§ vo=libmpv ã‚’é€šã—ã¦ãƒ¬ãƒ³ãƒ€ãƒªãƒ³ã‚°ã•ã‚Œã€gpu-nextï¼ˆArtCNN ã®ã‚ˆã†ãªã‚³ãƒ³ãƒ”ãƒ¥ãƒ¼ãƒˆã‚·ã‚§ãƒ¼ãƒ€ãƒ¼ã«å¿…è¦ï¼‰ã¯åŸ‹ã‚è¾¼ã¿ã§ã¯å®Ÿè¡Œã§ãã¾ã›ã‚“ã€‚',
 			'dialog.confirmAction' => 'æ“ä½œã®ç¢ºèª',
-			'profiles.addPlezyProfile' => 'Plezyãƒ—ãƒ­ãƒ•ã‚£ãƒ¼ãƒ«ã‚’è¿½åŠ ',
+			'profiles.addPlezyProfile' => 'Frenzyãƒ—ãƒ­ãƒ•ã‚£ãƒ¼ãƒ«ã‚’è¿½åŠ ',
 			'profiles.switchingProfile' => 'ãƒ—ãƒ­ãƒ•ã‚£ãƒ¼ãƒ«ã‚’åˆ‡ã‚Šæ›¿ãˆä¸­â€¦',
 			'profiles.deleteThisProfileTitle' => 'ã“ã®ãƒ—ãƒ­ãƒ•ã‚£ãƒ¼ãƒ«ã‚’å‰Šé™¤ã—ã¾ã™ã‹ï¼Ÿ',
 			'profiles.deleteThisProfileMessage' => ({required Object displayName}) => '${displayName}ã‚’å‰Šé™¤ã—ã¾ã™ã€‚æŽ¥ç¶šã«ã¯å½±éŸ¿ã—ã¾ã›ã‚“ã€‚',
@@ -4423,12 +4423,12 @@ extension on TranslationsJa {
 			'connections.accessDeniedMany' => ({required Object count}) => '${count} å°ã®ã‚µãƒ¼ãƒãƒ¼ãŒã“ã®ã‚¢ã‚«ã‚¦ãƒ³ãƒˆã¸ã®ã‚¢ã‚¯ã‚»ã‚¹ã‚’æ‹’å¦ã—ã¾ã—ãŸ',
 			'connections.signInAgain' => 'å†åº¦ã‚µã‚¤ãƒ³ã‚¤ãƒ³',
 			'connections.editMediaBrowserTitle' => ({required Object product}) => '${product}æŽ¥ç¶šã‚’ç·¨é›†',
-			'connections.editMediaBrowserIntro' => ({required Object serverName}) => '${serverName}ã®URLã‚’è¿½åŠ ã¾ãŸã¯å‰Šé™¤ã—ã¾ã™ã€‚Plezyã¯åˆ°é”å¯èƒ½ãªURLã®ã†ã¡ã€ãƒ¬ã‚¤ãƒ†ãƒ³ã‚·ãƒ¼ãŒæœ€ã‚‚ä½Žã„ã‚‚ã®ã‚’ä½¿ç”¨ã—ã¾ã™ã€‚',
+			'connections.editMediaBrowserIntro' => ({required Object serverName}) => '${serverName}ã®URLã‚’è¿½åŠ ã¾ãŸã¯å‰Šé™¤ã—ã¾ã™ã€‚Frenzyã¯åˆ°é”å¯èƒ½ãªURLã®ã†ã¡ã€ãƒ¬ã‚¤ãƒ†ãƒ³ã‚·ãƒ¼ãŒæœ€ã‚‚ä½Žã„ã‚‚ã®ã‚’ä½¿ç”¨ã—ã¾ã™ã€‚',
 			'accountPreferences.sectionTitle' => 'ã‚¢ã‚«ã‚¦ãƒ³ãƒˆè¨­å®š',
 			'accountPreferences.hubSubtitleSingle' => ({required Object account}) => 'éŸ³å£°ãƒ»å­—å¹•ãƒ»ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã®ã‚ªãƒ—ã‚·ãƒ§ãƒ³ã¯${account}ã«ä¿å­˜ã•ã‚Œã¦ã„ã¾ã™',
 			'accountPreferences.hubSubtitleMultiple' => ({required Object count}) => 'éŸ³å£°ãƒ»å­—å¹•ãƒ»ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã®ã‚ªãƒ—ã‚·ãƒ§ãƒ³ã¯${count}å€‹ã®ã‚¢ã‚«ã‚¦ãƒ³ãƒˆã«ä¿å­˜ã•ã‚Œã¦ã„ã¾ã™',
 			'accountPreferences.pickAccount' => 'å„ã‚¢ã‚«ã‚¦ãƒ³ãƒˆã«ç‹¬è‡ªã®è¨­å®šãŒä¿å­˜ã•ã‚Œã¦ã„ã¾ã™ã€‚ç·¨é›†ã™ã‚‹ã‚¢ã‚«ã‚¦ãƒ³ãƒˆã‚’é¸æŠžã—ã¦ãã ã•ã„ã€‚',
-			'accountPreferences.storedOnAccount' => 'ã“ã‚Œã‚‰ã®ã‚ªãƒ—ã‚·ãƒ§ãƒ³ã¯ã‚¢ã‚«ã‚¦ãƒ³ãƒˆè‡ªä½“ã«ä¿å­˜ã•ã‚Œã‚‹ãŸã‚ã€ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã—ã¦ã„ã‚‹ã™ã¹ã¦ã®ã‚¢ãƒ—ãƒªï¼ˆä»–ã®ãƒ‡ãƒã‚¤ã‚¹ã®Plezyã‚’å«ã‚€ï¼‰ã§ä½¿ç”¨ã•ã‚Œã¾ã™ã€‚',
+			'accountPreferences.storedOnAccount' => 'ã“ã‚Œã‚‰ã®ã‚ªãƒ—ã‚·ãƒ§ãƒ³ã¯ã‚¢ã‚«ã‚¦ãƒ³ãƒˆè‡ªä½“ã«ä¿å­˜ã•ã‚Œã‚‹ãŸã‚ã€ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã—ã¦ã„ã‚‹ã™ã¹ã¦ã®ã‚¢ãƒ—ãƒªï¼ˆä»–ã®ãƒ‡ãƒã‚¤ã‚¹ã®Frenzyã‚’å«ã‚€ï¼‰ã§ä½¿ç”¨ã•ã‚Œã¾ã™ã€‚',
 			'accountPreferences.noAccounts' => 'è¨­å®šã§ãã‚‹ã‚¢ã‚«ã‚¦ãƒ³ãƒˆãŒã‚ã‚Šã¾ã›ã‚“',
 			'accountPreferences.noAccountsHint' => 'Plexã«ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã™ã‚‹ã‹ã€Jellyfinã¾ãŸã¯Embyã‚µãƒ¼ãƒãƒ¼ã«æŽ¥ç¶šã™ã‚‹ã¨ã€ãã®ã‚¢ã‚«ã‚¦ãƒ³ãƒˆã«ä¿å­˜ã•ã‚ŒãŸè¨­å®šãŒã“ã“ã«è¡¨ç¤ºã•ã‚Œã¾ã™ã€‚',
 			'accountPreferences.unavailable' => 'ã“ã®ã‚¢ã‚«ã‚¦ãƒ³ãƒˆã«ã‚¢ã‚¯ã‚»ã‚¹ã§ãã¾ã›ã‚“',
@@ -4658,9 +4658,9 @@ extension on TranslationsJa {
 			'logs.clearLogs' => 'ãƒ­ã‚°ã‚’ã‚¯ãƒªã‚¢',
 			'logs.copyLogs' => 'ãƒ­ã‚°ã‚’ã‚³ãƒ”ãƒ¼',
 			'logs.uploadLogs' => 'ãƒ­ã‚°ã‚’ã‚¢ãƒƒãƒ—ãƒ­ãƒ¼ãƒ‰',
-			'startup.failedTitle' => 'Plezyã‚’èµ·å‹•ã§ãã¾ã›ã‚“ã§ã—ãŸ',
+			'startup.failedTitle' => 'Frenzyã‚’èµ·å‹•ã§ãã¾ã›ã‚“ã§ã—ãŸ',
 			'startup.failedBody' => 'èµ·å‹•ä¸­ã«å•é¡ŒãŒç™ºç”Ÿã—ã¾ã—ãŸã€‚ä»¥ä¸‹ã®è©³ç´°ã«å¤±æ•—ã®åŽŸå› ãŒç¤ºã•ã‚Œã¦ã„ã¾ã™ã€‚',
-			'startup.failedBodyRepairable' => 'Plezyã®ä¿å­˜æ¸ˆã¿è¨­å®šãƒ•ã‚¡ã‚¤ãƒ«ãŒç ´æã—ã¦ã„ã‚‹ãŸã‚ã€Plezyã‚’èµ·å‹•ã™ã‚‹å‰ã«å†æ§‹ç¯‰ã™ã‚‹å¿…è¦ãŒã‚ã‚Šã¾ã™ã€‚å†è©¦è¡Œã—ã¦ã‚‚è§£æ±ºã—ã¾ã›ã‚“ â€”ã€Œã‚¹ãƒˆãƒ¬ãƒ¼ã‚¸ã‚’ä¿®å¾©ã€ã‚’é¸æŠžã—ã¦ãã ã•ã„ã€‚',
+			'startup.failedBodyRepairable' => 'Frenzyã®ä¿å­˜æ¸ˆã¿è¨­å®šãƒ•ã‚¡ã‚¤ãƒ«ãŒç ´æã—ã¦ã„ã‚‹ãŸã‚ã€Frenzyã‚’èµ·å‹•ã™ã‚‹å‰ã«å†æ§‹ç¯‰ã™ã‚‹å¿…è¦ãŒã‚ã‚Šã¾ã™ã€‚å†è©¦è¡Œã—ã¦ã‚‚è§£æ±ºã—ã¾ã›ã‚“ â€”ã€Œã‚¹ãƒˆãƒ¬ãƒ¼ã‚¸ã‚’ä¿®å¾©ã€ã‚’é¸æŠžã—ã¦ãã ã•ã„ã€‚',
 			'startup.phaseLabel' => 'ã‚¹ãƒ†ãƒƒãƒ—',
 			'startup.showDetails' => 'è©³ç´°ã‚’è¡¨ç¤º',
 			'startup.hideDetails' => 'è©³ç´°ã‚’éžè¡¨ç¤º',
@@ -4669,16 +4669,16 @@ extension on TranslationsJa {
 			'startup.uploadDetails' => 'è©³ç´°ã‚’ã‚¢ãƒƒãƒ—ãƒ­ãƒ¼ãƒ‰',
 			'startup.repairStorage' => 'ã‚¹ãƒˆãƒ¬ãƒ¼ã‚¸ã‚’ä¿®å¾©',
 			'startup.repairTitle' => 'ä¿å­˜ãƒ‡ãƒ¼ã‚¿ã‚’ä¿®å¾©ã—ã¾ã™ã‹ï¼Ÿ',
-			'startup.repairBodyCommon' => 'Plezyã®è¨­å®šãƒ•ã‚¡ã‚¤ãƒ«ãŒç ´æã—ã¦ãŠã‚Šèª­ã¿å–ã‚Œã¾ã›ã‚“ã€‚ä¿®å¾©ã™ã‚‹ã¨ã™ã¹ã¦ã®è¨­å®šãŒãƒ‡ãƒ•ã‚©ãƒ«ãƒˆã«ãƒªã‚»ãƒƒãƒˆã•ã‚Œã¾ã™ã€‚',
+			'startup.repairBodyCommon' => 'Frenzyã®è¨­å®šãƒ•ã‚¡ã‚¤ãƒ«ãŒç ´æã—ã¦ãŠã‚Šèª­ã¿å–ã‚Œã¾ã›ã‚“ã€‚ä¿®å¾©ã™ã‚‹ã¨ã™ã¹ã¦ã®è¨­å®šãŒãƒ‡ãƒ•ã‚©ãƒ«ãƒˆã«ãƒªã‚»ãƒƒãƒˆã•ã‚Œã¾ã™ã€‚',
 			'startup.repairBodyOneCredential' => 'ä¿å­˜æ¸ˆã¿ã®ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã®1ã¤ãŒç ´æã—ã¦ãŠã‚Šèª­ã¿å–ã‚Œã¾ã›ã‚“ã€‚ä¿®å¾©ã™ã‚‹ã¨ãã®1ã¤ã ã‘ãŒå‰Šé™¤ã•ã‚Œã€ä»–ã®è¨­å®šã«ã¯å½±éŸ¿ã—ã¾ã›ã‚“ã€‚',
 			'startup.repairBodySignInsKept' => 'ã‚µãƒ¼ãƒãƒ¼ã¨ãƒ—ãƒ­ãƒ•ã‚£ãƒ¼ãƒ«ã¯ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã—ãŸã¾ã¾ã«ãªã‚Šã¾ã™ã€‚',
 			'startup.repairBodySignInsLost' => 'ä¿å­˜æ¸ˆã¿ã®ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã‚’ä¿è­·ã™ã‚‹ã‚­ãƒ¼ã‚’ã“ã®ãƒ•ã‚¡ã‚¤ãƒ«ã‹ã‚‰å¾©å…ƒã§ããªã„ãŸã‚ã€ã™ã¹ã¦ã®ã‚µãƒ¼ãƒãƒ¼ã¨ãƒ—ãƒ­ãƒ•ã‚£ãƒ¼ãƒ«ã«å†åº¦ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã™ã‚‹å¿…è¦ãŒã‚ã‚Šã¾ã™ã€‚ãƒ¡ãƒ‡ã‚£ã‚¢ã‚µãƒ¼ãƒãƒ¼ä¸Šã®ãƒ‡ãƒ¼ã‚¿ã«ã¯å½±éŸ¿ã‚ã‚Šã¾ã›ã‚“ã€‚',
-			'startup.repairBodySessionsUncertain' => 'ãƒˆãƒ©ãƒƒã‚«ãƒ¼ï¼ˆMALã€AniListã€Simklã€Traktï¼‰ã¨Seerrã¯åˆ¥é€”ä¿å­˜ã•ã‚Œã¦ãŠã‚Šã€ä¿æŒã•ã‚Œã‚‹ã‹ã©ã†ã‹ã¯ä¸æ˜Žã§ã™ã€‚Plezyã¯ä¿æŒã—ãŸå†…å®¹ã‚’æ­£ç¢ºã«ãŠçŸ¥ã‚‰ã›ã—ã¾ã™ã€‚',
+			'startup.repairBodySessionsUncertain' => 'ãƒˆãƒ©ãƒƒã‚«ãƒ¼ï¼ˆMALã€AniListã€Simklã€Traktï¼‰ã¨Seerrã¯åˆ¥é€”ä¿å­˜ã•ã‚Œã¦ãŠã‚Šã€ä¿æŒã•ã‚Œã‚‹ã‹ã©ã†ã‹ã¯ä¸æ˜Žã§ã™ã€‚Frenzyã¯ä¿æŒã—ãŸå†…å®¹ã‚’æ­£ç¢ºã«ãŠçŸ¥ã‚‰ã›ã—ã¾ã™ã€‚',
 			'startup.repairConfirm' => 'ä¿®å¾©',
 			'startup.repairSucceeded' => 'ã‚¹ãƒˆãƒ¬ãƒ¼ã‚¸ã‚’ä¿®å¾©ã—ã¾ã—ãŸ',
 			'startup.repairNeedsRestart' => 'ã‚¹ãƒˆãƒ¬ãƒ¼ã‚¸ã‚’ä¿®å¾©ã—ã¾ã—ãŸ â€” å†èµ·å‹•ãŒå¿…è¦ã§ã™',
-			'startup.restartRequiredBody' => 'ãƒ‡ãƒ¼ã‚¿ã¯ä¿®å¾©ã•ã‚Œã¾ã—ãŸãŒã€Plezyã¯ãã‚Œã‚’ä½¿ç”¨ã™ã‚‹å‰ã«å†èµ·å‹•ã™ã‚‹å¿…è¦ãŒã‚ã‚Šã¾ã™ã€‚Plezyã‚’é–‰ã˜ã¦å†åº¦é–‹ã„ã¦ãã ã•ã„ã€‚',
-			'startup.quitPlezy' => 'Plezyã‚’çµ‚äº†',
+			'startup.restartRequiredBody' => 'ãƒ‡ãƒ¼ã‚¿ã¯ä¿®å¾©ã•ã‚Œã¾ã—ãŸãŒã€Frenzyã¯ãã‚Œã‚’ä½¿ç”¨ã™ã‚‹å‰ã«å†èµ·å‹•ã™ã‚‹å¿…è¦ãŒã‚ã‚Šã¾ã™ã€‚Frenzyã‚’é–‰ã˜ã¦å†åº¦é–‹ã„ã¦ãã ã•ã„ã€‚',
+			'startup.quitPlezy' => 'Frenzyã‚’çµ‚äº†',
 			'startup.repairFailed' => 'ä¿®å¾©ã«å¤±æ•—ã—ã¾ã—ãŸ',
 			'startup.repairKeptSignIns' => 'ã‚µãƒ¼ãƒãƒ¼ã¨ãƒ—ãƒ­ãƒ•ã‚£ãƒ¼ãƒ«ã¯ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã—ãŸã¾ã¾ã§ã™ã€‚',
 			'startup.repairLostSignIns' => 'ä¿å­˜æ¸ˆã¿ã®ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã‚’ä¿è­·ã™ã‚‹ã‚­ãƒ¼ã‚’å¾©å…ƒã§ãã¾ã›ã‚“ã§ã—ãŸã€‚ã™ã¹ã¦ã®ã‚µãƒ¼ãƒãƒ¼ã¨ãƒ—ãƒ­ãƒ•ã‚£ãƒ¼ãƒ«ã«å†åº¦ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã™ã‚‹å¿…è¦ãŒã‚ã‚Šã¾ã™ã€‚',
@@ -4687,7 +4687,7 @@ extension on TranslationsJa {
 			'startup.backupWarning' => 'ã“ã®ã‚³ãƒ”ãƒ¼ã«ã¯ã‚µã‚¤ãƒ³ã‚¤ãƒ³è³‡æ ¼æƒ…å ±ãŒå«ã¾ã‚Œã¦ã„ã¾ã™ã€‚ã‚¢ãƒƒãƒ—ãƒ­ãƒ¼ãƒ‰ã‚„å…±æœ‰ã¯ã—ãªã„ã§ãã ã•ã„ã€‚',
 			'startup.deleteBackup' => 'ã‚³ãƒ”ãƒ¼ã‚’å‰Šé™¤',
 			'startup.backupDeleted' => 'ã‚³ãƒ”ãƒ¼ã‚’å‰Šé™¤ã—ã¾ã—ãŸã€‚',
-			'startup.previousFailureTitle' => 'å‰å›žã€Plezyã¯èµ·å‹•ã«å¤±æ•—ã—ã¾ã—ãŸ',
+			'startup.previousFailureTitle' => 'å‰å›žã€Frenzyã¯èµ·å‹•ã«å¤±æ•—ã—ã¾ã—ãŸ',
 			'licenses.relatedPackages' => 'é–¢é€£ãƒ‘ãƒƒã‚±ãƒ¼ã‚¸',
 			'licenses.license' => 'ãƒ©ã‚¤ã‚»ãƒ³ã‚¹',
 			'licenses.licenseNumber' => ({required Object number}) => 'ãƒ©ã‚¤ã‚»ãƒ³ã‚¹ ${number}',
@@ -5032,7 +5032,7 @@ extension on TranslationsJa {
 			'watchTogether.codeCopied' => 'ãƒ«ãƒ¼ãƒ ã‚³ãƒ¼ãƒ‰ã‚’ã‚³ãƒ”ãƒ¼ã—ã¾ã—ãŸ',
 			'watchTogether.shareInvite' => 'æ‹›å¾…ã‚’å…±æœ‰',
 			'watchTogether.inviteCopied' => 'æ‹›å¾…ã‚’ã‚³ãƒ”ãƒ¼ã—ã¾ã—ãŸã€‚ãƒ¡ãƒƒã‚»ãƒ¼ã‚¸ã«è²¼ã‚Šä»˜ã‘ã¦ãã ã•ã„ã€‚',
-			'watchTogether.inviteMessage' => ({required Object code}) => 'Plezyã®ã€Œä¸€ç·’ã«è¦‹ã‚‹ã€ãƒ«ãƒ¼ãƒ ã«å‚åŠ ã—ã¾ã›ã‚“ã‹ï¼Ÿã€Œä¸€ç·’ã«è¦‹ã‚‹ã€ã‚’é–‹ã„ã¦ã€Œãƒ«ãƒ¼ãƒ ã«å‚åŠ ã€ã‚’é¸ã³ã€${code}ã‚’å…¥åŠ›ã—ã¦ãã ã•ã„ã€‚',
+			'watchTogether.inviteMessage' => ({required Object code}) => 'Frenzyã®ã€Œä¸€ç·’ã«è¦‹ã‚‹ã€ãƒ«ãƒ¼ãƒ ã«å‚åŠ ã—ã¾ã›ã‚“ã‹ï¼Ÿã€Œä¸€ç·’ã«è¦‹ã‚‹ã€ã‚’é–‹ã„ã¦ã€Œãƒ«ãƒ¼ãƒ ã«å‚åŠ ã€ã‚’é¸ã³ã€${code}ã‚’å…¥åŠ›ã—ã¦ãã ã•ã„ã€‚',
 			'watchTogether.openSessionControls' => 'ã€Œä¸€ç·’ã«è¦‹ã‚‹ã€ã‚»ãƒƒã‚·ãƒ§ãƒ³ã®ã‚³ãƒ³ãƒˆãƒ­ãƒ¼ãƒ«ã‚’é–‹ã',
 			'watchTogether.reconnecting' => 'å†æŽ¥ç¶šä¸­â€¦',
 			'watchTogether.reconnectingDescription' => 'æŽ¥ç¶šãŒåˆ‡æ–­ã•ã‚Œã¾ã—ãŸã€‚è‡ªå‹•çš„ã«ãƒ«ãƒ¼ãƒ ã«å†å‚åŠ ã—ã¾ã™ã€‚',
@@ -5058,7 +5058,7 @@ extension on TranslationsJa {
 			'watchTogether.chooseAnotherCopy' => 'åˆ¥ã®ã‚³ãƒ”ãƒ¼ã‚’é¸æŠž',
 			'watchTogether.dontPlay' => 'å†ç”Ÿã—ãªã„',
 			'watchTogether.unavailableTitle' => 'ã“ã®å‹•ç”»ãŒã‚ã‚Šã¾ã›ã‚“',
-			'watchTogether.unavailableDescription' => 'Plezyã¯ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã§ã“ã®å‹•ç”»ã‚’è¦‹ã¤ã‘ã‚‰ã‚Œã¾ã›ã‚“ã§ã—ãŸã€‚è‡ªåˆ†ã§ã‚³ãƒ”ãƒ¼ã‚’é¸ã¶ã‹ã€ã‚‚ã†ä¸€åº¦æ¤œç´¢ã—ã¦ãã ã•ã„ã€‚',
+			'watchTogether.unavailableDescription' => 'Frenzyã¯ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã§ã“ã®å‹•ç”»ã‚’è¦‹ã¤ã‘ã‚‰ã‚Œã¾ã›ã‚“ã§ã—ãŸã€‚è‡ªåˆ†ã§ã‚³ãƒ”ãƒ¼ã‚’é¸ã¶ã‹ã€ã‚‚ã†ä¸€åº¦æ¤œç´¢ã—ã¦ãã ã•ã„ã€‚',
 			'watchTogether.chooseCopy' => 'ã‚³ãƒ”ãƒ¼ã‚’é¸æŠž',
 			'watchTogether.searchAgain' => 'å†æ¤œç´¢',
 			'watchTogether.noCandidates' => 'ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã«ã‚³ãƒ”ãƒ¼ãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“ã€‚',
@@ -5150,7 +5150,7 @@ extension on TranslationsJa {
 			'watchTogether.errors.relayFull' => 'ã€Œä¸€ç·’ã«è¦‹ã‚‹ã€ã¯ç¾åœ¨æ··ã¿åˆã£ã¦ã„ã¾ã™ã€‚ã—ã°ã‚‰ãã—ã¦ã‹ã‚‰ã‚‚ã†ä¸€åº¦ãŠè©¦ã—ãã ã•ã„ã€‚',
 			'watchTogether.errors.unreachable' => 'ã€Œä¸€ç·’ã«è¦‹ã‚‹ã€ã®ãƒªãƒ¬ãƒ¼ã‚µãƒ¼ãƒãƒ¼ã«æŽ¥ç¶šã§ãã¾ã›ã‚“ã§ã—ãŸã€‚æŽ¥ç¶šã‚’ç¢ºèªã—ã¦ãã ã•ã„ã€‚',
 			'watchTogether.errors.rateLimited' => 'è©¦è¡Œå›žæ•°ãŒå¤šã™ãŽã¾ã™ã€‚ã—ã°ã‚‰ãå¾…ã£ã¦ã‹ã‚‰ã‚‚ã†ä¸€åº¦ãŠè©¦ã—ãã ã•ã„ã€‚',
-			'watchTogether.errors.clientBlocked' => 'ã“ã®ãƒãƒ¼ã‚¸ãƒ§ãƒ³ã®Plezyã§ã¯ãƒªãƒ¬ãƒ¼ã‚µãƒ¼ãƒãƒ¼ã‚’ä½¿ç”¨ã§ãã¾ã›ã‚“ã€‚ã‚¢ãƒ—ãƒªã‚’ã‚¢ãƒƒãƒ—ãƒ‡ãƒ¼ãƒˆã—ã¦ãã ã•ã„ã€‚',
+			'watchTogether.errors.clientBlocked' => 'ã“ã®ãƒãƒ¼ã‚¸ãƒ§ãƒ³ã®Frenzyã§ã¯ãƒªãƒ¬ãƒ¼ã‚µãƒ¼ãƒãƒ¼ã‚’ä½¿ç”¨ã§ãã¾ã›ã‚“ã€‚ã‚¢ãƒ—ãƒªã‚’ã‚¢ãƒƒãƒ—ãƒ‡ãƒ¼ãƒˆã—ã¦ãã ã•ã„ã€‚',
 			'watchTogether.errors.forbidden' => 'ãã®æ“ä½œã¯ãƒ›ã‚¹ãƒˆã®ã¿å¯èƒ½ã§ã™ã€‚',
 			'watchTogether.errors.notInRoom' => 'ãƒ«ãƒ¼ãƒ ã«å‚åŠ ã—ã¦ã„ã¾ã›ã‚“ã€‚',
 			'watchTogether.errors.alreadyInRoom' => 'ã™ã§ã«ãƒ«ãƒ¼ãƒ ã«å‚åŠ ã—ã¦ã„ã¾ã™ã€‚',
@@ -5244,14 +5244,14 @@ extension on TranslationsJa {
 			'downloads.backgroundWarning.bannerAction' => 'è©³ç´°',
 			'downloads.backgroundWarning.sheetTitle' => 'ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã¯ãƒ–ãƒ­ãƒƒã‚¯ã•ã‚Œã¦ã„ã¾ã™',
 			'downloads.backgroundWarning.sheetTitleDegraded' => 'ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ãŒåˆ¶é™ã•ã‚Œã‚‹å ´åˆãŒã‚ã‚Šã¾ã™',
-			'downloads.backgroundWarning.sheetIntro' => 'Androidã«ã‚ˆã‚Šã€Plezyã¯ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ã§å®‰å®šã—ã¦ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã§ãã¾ã›ã‚“ã€‚',
-			'downloads.backgroundWarning.sheetIntroDegraded' => 'ç«¯æœ«ã«ã‚ˆã‚Šã€PlezyãŒãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ã§ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã§ãã‚‹ã‚¿ã‚¤ãƒŸãƒ³ã‚°ãŒåˆ¶é™ã•ã‚Œã¦ã„ã¾ã™ã€‚',
-			'downloads.backgroundWarning.reasonBackgroundRestricted' => 'Plezyã®ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ä½¿ç”¨ãŒåˆ¶é™ã•ã‚Œã¦ã„ã¾ã™ã€‚ãƒãƒƒãƒ†ãƒªãƒ¼ä½¿ç”¨é‡ã¾ãŸã¯ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ä½¿ç”¨ã‚’ã€Œåˆ¶é™ãªã—ã€ã«è¨­å®šã—ã¦ãã ã•ã„ã€‚',
-			'downloads.backgroundWarning.reasonStandbyRestricted' => 'Androidã«ã‚ˆã‚Šã€PlezyãŒåˆ¶é™ä»˜ãã®ã‚¹ã‚¿ãƒ³ãƒã‚¤çŠ¶æ…‹ã«è¨­å®šã•ã‚Œã¦ã„ã¾ã™ã€‚ãƒãƒƒãƒ†ãƒªãƒ¼ä½¿ç”¨é‡ã‚’ã€Œåˆ¶é™ãªã—ã€ã«è¨­å®šã—ã¦ãã ã•ã„ã€‚',
+			'downloads.backgroundWarning.sheetIntro' => 'Androidã«ã‚ˆã‚Šã€Frenzyã¯ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ã§å®‰å®šã—ã¦ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã§ãã¾ã›ã‚“ã€‚',
+			'downloads.backgroundWarning.sheetIntroDegraded' => 'ç«¯æœ«ã«ã‚ˆã‚Šã€FrenzyãŒãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ã§ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã§ãã‚‹ã‚¿ã‚¤ãƒŸãƒ³ã‚°ãŒåˆ¶é™ã•ã‚Œã¦ã„ã¾ã™ã€‚',
+			'downloads.backgroundWarning.reasonBackgroundRestricted' => 'Frenzyã®ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ä½¿ç”¨ãŒåˆ¶é™ã•ã‚Œã¦ã„ã¾ã™ã€‚ãƒãƒƒãƒ†ãƒªãƒ¼ä½¿ç”¨é‡ã¾ãŸã¯ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ä½¿ç”¨ã‚’ã€Œåˆ¶é™ãªã—ã€ã«è¨­å®šã—ã¦ãã ã•ã„ã€‚',
+			'downloads.backgroundWarning.reasonStandbyRestricted' => 'Androidã«ã‚ˆã‚Šã€FrenzyãŒåˆ¶é™ä»˜ãã®ã‚¹ã‚¿ãƒ³ãƒã‚¤çŠ¶æ…‹ã«è¨­å®šã•ã‚Œã¦ã„ã¾ã™ã€‚ãƒãƒƒãƒ†ãƒªãƒ¼ä½¿ç”¨é‡ã‚’ã€Œåˆ¶é™ãªã—ã€ã«è¨­å®šã—ã¦ãã ã•ã„ã€‚',
 			'downloads.backgroundWarning.reasonDownloadChannelBlocked' => 'ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰é€šçŸ¥ãŒã‚ªãƒ•ã®ãŸã‚ã€é€²è¡ŒçŠ¶æ³ã‚„æ“ä½œãƒœã‚¿ãƒ³ã‚’åˆ©ç”¨ã§ããªã„å ´åˆãŒã‚ã‚Šã¾ã™ã€‚',
 			'downloads.backgroundWarning.reasonNotificationsDisabled' => 'é€šçŸ¥ãŒã‚ªãƒ•ã§ã™ã€‚Android 13ä»¥é™ã§ã¯ã€é•·æ™‚é–“ã®ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã«é€šçŸ¥ãŒå¿…è¦ã§ã™ã€‚',
 			'downloads.backgroundWarning.reasonDataSaver' => 'ãƒ‡ãƒ¼ã‚¿ã‚»ãƒ¼ãƒãƒ¼ãŒã‚ªãƒ³ã®ãŸã‚ã€ãƒ¢ãƒã‚¤ãƒ«ãƒ‡ãƒ¼ã‚¿é€šä¿¡ã§ã¯ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ãŒãƒ–ãƒ­ãƒƒã‚¯ã•ã‚Œã¾ã™ã€‚Wi-Fiã§ã¯å¼•ãç¶šããƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã§ãã‚‹ã¯ãšã§ã™ã€‚',
-			'downloads.backgroundWarning.reasonOemUnknown' => 'PlezyãŒãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ã§å‹•ä½œä¸­ã«ã€ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ãŒç¹°ã‚Šè¿”ã—åœæ­¢ã—ã¾ã—ãŸã€‚Plezyã®ãƒãƒƒãƒ†ãƒªãƒ¼ä½¿ç”¨é‡ã¾ãŸã¯ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ä½¿ç”¨ã®è¨­å®šã‚’ç¢ºèªã—ã¦ãã ã•ã„ã€‚',
+			'downloads.backgroundWarning.reasonOemUnknown' => 'FrenzyãŒãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ã§å‹•ä½œä¸­ã«ã€ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ãŒç¹°ã‚Šè¿”ã—åœæ­¢ã—ã¾ã—ãŸã€‚Frenzyã®ãƒãƒƒãƒ†ãƒªãƒ¼ä½¿ç”¨é‡ã¾ãŸã¯ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰ä½¿ç”¨ã®è¨­å®šã‚’ç¢ºèªã—ã¦ãã ã•ã„ã€‚',
 			'downloads.backgroundWarning.openSettings' => 'è¨­å®šã‚’é–‹ã',
 			'downloads.backgroundWarning.stillNotWorking' => 'ç«¯æœ«åˆ¥ã®ãƒ˜ãƒ«ãƒ—',
 			'downloads.backgroundWarning.stillNotWorkingDescription' => 'ãŠä½¿ã„ã®ç«¯æœ«å‘ã‘ã®æ‰‹é †ã‚’ç¢ºèªã—ã¦ãã ã•ã„ã€‚å•é¡ŒãŒç¶šãå ´åˆã¯ã€è¨­å®š â€º ãƒ­ã‚°ã‚’è¡¨ç¤º ã‹ã‚‰ãƒ­ã‚°ã‚’é€ä¿¡ã—ã¦ãã ã•ã„ã€‚',
@@ -5315,19 +5315,19 @@ extension on TranslationsJa {
 			'companionRemote.session.stopServer' => 'ã‚µãƒ¼ãƒãƒ¼ã‚’åœæ­¢',
 			'companionRemote.session.minimize' => 'æœ€å°åŒ–',
 			'companionRemote.session.manualAddressHint' => 'æ‰‹å‹•æŽ¥ç¶šã‚¢ãƒ‰ãƒ¬ã‚¹:',
-			'companionRemote.pairing.discoveryDescription' => 'åŒã˜Plexã‚¢ã‚«ã‚¦ãƒ³ãƒˆã‚’ä½¿ç”¨ã—ã¦ã„ã‚‹Plezyãƒ‡ãƒã‚¤ã‚¹ãŒã“ã“ã«è¡¨ç¤ºã•ã‚Œã¾ã™',
+			'companionRemote.pairing.discoveryDescription' => 'åŒã˜Plexã‚¢ã‚«ã‚¦ãƒ³ãƒˆã‚’ä½¿ç”¨ã—ã¦ã„ã‚‹Frenzyãƒ‡ãƒã‚¤ã‚¹ãŒã“ã“ã«è¡¨ç¤ºã•ã‚Œã¾ã™',
 			'companionRemote.pairing.hostAddressHint' => '192.168.1.100:48632',
 			'companionRemote.pairing.connecting' => 'æŽ¥ç¶šä¸­â€¦',
 			'companionRemote.pairing.searchingForDevices' => 'ãƒ‡ãƒã‚¤ã‚¹ã‚’æ¤œç´¢ä¸­â€¦',
 			'companionRemote.pairing.noDevicesFound' => 'ãƒãƒƒãƒˆãƒ¯ãƒ¼ã‚¯ä¸Šã«ãƒ‡ãƒã‚¤ã‚¹ãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“',
-			'companionRemote.pairing.noDevicesHint' => 'ãƒ‡ã‚¹ã‚¯ãƒˆãƒƒãƒ—ã§Plezyã‚’é–‹ãã€åŒã˜Wi-Fiãƒãƒƒãƒˆãƒ¯ãƒ¼ã‚¯ã«æŽ¥ç¶šã—ã¦ãã ã•ã„',
+			'companionRemote.pairing.noDevicesHint' => 'ãƒ‡ã‚¹ã‚¯ãƒˆãƒƒãƒ—ã§Frenzyã‚’é–‹ãã€åŒã˜Wi-Fiãƒãƒƒãƒˆãƒ¯ãƒ¼ã‚¯ã«æŽ¥ç¶šã—ã¦ãã ã•ã„',
 			'companionRemote.pairing.availableDevices' => 'åˆ©ç”¨å¯èƒ½ãªãƒ‡ãƒã‚¤ã‚¹',
 			'companionRemote.pairing.manualConnection' => 'æ‰‹å‹•æŽ¥ç¶š',
 			'companionRemote.pairing.cryptoInitFailed' => 'å®‰å…¨ãªæŽ¥ç¶šã‚’é–‹å§‹ã§ãã¾ã›ã‚“ã§ã—ãŸã€‚å…ˆã«Plexã«ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã—ã¦ãã ã•ã„ã€‚',
 			'companionRemote.pairing.validationHostRequired' => 'ãƒ›ã‚¹ãƒˆã‚¢ãƒ‰ãƒ¬ã‚¹ã‚’å…¥åŠ›ã—ã¦ãã ã•ã„',
 			'companionRemote.pairing.validationHostFormat' => 'å½¢å¼ã¯IP:ãƒãƒ¼ãƒˆã§ã‚ã‚‹å¿…è¦ãŒã‚ã‚Šã¾ã™ï¼ˆä¾‹: 192.168.1.100:48632ï¼‰',
 			'companionRemote.pairing.connectionTimedOut' => 'æŽ¥ç¶šãŒã‚¿ã‚¤ãƒ ã‚¢ã‚¦ãƒˆã—ã¾ã—ãŸã€‚ä¸¡æ–¹ã®ãƒ‡ãƒã‚¤ã‚¹ã§åŒã˜ãƒãƒƒãƒˆãƒ¯ãƒ¼ã‚¯ã‚’ä½¿ç”¨ã—ã¦ãã ã•ã„ã€‚',
-			'companionRemote.pairing.sessionNotFound' => 'ãƒ‡ãƒã‚¤ã‚¹ãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“ã€‚ãƒ›ã‚¹ãƒˆã§PlezyãŒå®Ÿè¡Œä¸­ã‹ç¢ºèªã—ã¦ãã ã•ã„ã€‚',
+			'companionRemote.pairing.sessionNotFound' => 'ãƒ‡ãƒã‚¤ã‚¹ãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“ã€‚ãƒ›ã‚¹ãƒˆã§FrenzyãŒå®Ÿè¡Œä¸­ã‹ç¢ºèªã—ã¦ãã ã•ã„ã€‚',
 			'companionRemote.pairing.authFailed' => 'èªè¨¼ã«å¤±æ•—ã—ã¾ã—ãŸã€‚ä¸¡æ–¹ã®ãƒ‡ãƒã‚¤ã‚¹ã§åŒã˜Plexã‚¢ã‚«ã‚¦ãƒ³ãƒˆãŒå¿…è¦ã§ã™ã€‚',
 			'companionRemote.pairing.failedToConnect' => ({required Object error}) => 'æŽ¥ç¶šã«å¤±æ•—ã—ã¾ã—ãŸ: ${error}',
 			'companionRemote.remote.disconnectConfirm' => 'ãƒªãƒ¢ãƒ¼ãƒˆã‚»ãƒƒã‚·ãƒ§ãƒ³ã‚’åˆ‡æ–­ã—ã¾ã™ã‹ï¼Ÿ',
@@ -5555,11 +5555,11 @@ extension on TranslationsJa {
 			'trakt.connected' => 'æŽ¥ç¶šæ¸ˆã¿',
 			'trakt.connectedAs' => ({required Object username}) => '@${username}ã¨ã—ã¦æŽ¥ç¶šæ¸ˆã¿',
 			'trakt.disconnectConfirm' => 'Traktã‚¢ã‚«ã‚¦ãƒ³ãƒˆã¨ã®æŽ¥ç¶šã‚’è§£é™¤ã—ã¾ã™ã‹ï¼Ÿ',
-			'trakt.disconnectConfirmBody' => 'Plezyã¯Traktã¸ã®ã‚¤ãƒ™ãƒ³ãƒˆé€ä¿¡ã‚’åœæ­¢ã—ã¾ã™ã€‚ã„ã¤ã§ã‚‚å†æŽ¥ç¶šã§ãã¾ã™ã€‚',
+			'trakt.disconnectConfirmBody' => 'Frenzyã¯Traktã¸ã®ã‚¤ãƒ™ãƒ³ãƒˆé€ä¿¡ã‚’åœæ­¢ã—ã¾ã™ã€‚ã„ã¤ã§ã‚‚å†æŽ¥ç¶šã§ãã¾ã™ã€‚',
 			'trakt.scrobble' => 'ãƒªã‚¢ãƒ«ã‚¿ã‚¤ãƒ ã®ã‚¹ã‚¯ãƒ­ãƒ–ãƒ«',
 			'trakt.scrobbleDescription' => 'å†ç”Ÿä¸­ã«å†ç”Ÿãƒ»ä¸€æ™‚åœæ­¢ãƒ»åœæ­¢ã®å„ã‚¤ãƒ™ãƒ³ãƒˆã‚’Traktã«é€ä¿¡ã—ã¾ã™ã€‚',
 			'trakt.watchedSync' => 'è¦–è´æ¸ˆã¿ã‚¹ãƒ†ãƒ¼ã‚¿ã‚¹ã‚’åŒæœŸ',
-			'trakt.watchedSyncDescription' => 'Plezyã§é …ç›®ã‚’è¦–è´æ¸ˆã¿ã«ã™ã‚‹ã¨ã€Traktã§ã‚‚è¦–è´æ¸ˆã¿ã«ãªã‚Šã¾ã™ã€‚',
+			'trakt.watchedSyncDescription' => 'Frenzyã§é …ç›®ã‚’è¦–è´æ¸ˆã¿ã«ã™ã‚‹ã¨ã€Traktã§ã‚‚è¦–è´æ¸ˆã¿ã«ãªã‚Šã¾ã™ã€‚',
 			'seerr.title' => 'Seerr',
 			'seerr.connectTitle' => 'Seerrã«æŽ¥ç¶š',
 			'seerr.serverUrl' => 'ã‚µãƒ¼ãƒãƒ¼ URL',
@@ -5597,7 +5597,7 @@ extension on TranslationsJa {
 			'seerr.statusBlocklisted' => 'ãƒ–ãƒ­ãƒƒã‚¯ãƒªã‚¹ãƒˆç™»éŒ²æ¸ˆã¿',
 			'seerr.couldNotReach' => ({required Object url, required Object error}) => '${url}ã«æŽ¥ç¶šã§ãã¾ã›ã‚“ã§ã—ãŸ: ${error}',
 			'seerr.noInstanceAtUrl' => ({required Object url, required Object status}) => '${url}ã«Seerrã‚¤ãƒ³ã‚¹ã‚¿ãƒ³ã‚¹ãŒã‚ã‚Šã¾ã›ã‚“ï¼ˆHTTP ${status}ï¼‰',
-			'seerr.behindAuthProxy' => 'Seerrã§ã¯ãªãã€èªè¨¼ãŒå¿…è¦ãªãƒªãƒãƒ¼ã‚¹ãƒ—ãƒ­ã‚­ã‚·ï¼ˆSSOã¾ãŸã¯HTTPèªè¨¼ï¼‰ãŒå¿œç­”ã—ã¾ã—ãŸã€‚Plezyã¯ã“ã‚Œã‚’é€šã˜ã¦ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã§ãã¾ã›ã‚“ã€‚ã“ã®ã‚¢ãƒ—ãƒªã§ã¯Seerrã®/api/v1ãƒ‘ã‚¹ã‚’ãƒ—ãƒ­ã‚­ã‚·ã‹ã‚‰é™¤å¤–ã™ã‚‹ã‹ã€Seerrã«ç›´æŽ¥åˆ°é”ã™ã‚‹ã‚¢ãƒ‰ãƒ¬ã‚¹ã‚’ä½¿ç”¨ã—ã¦ãã ã•ã„ã€‚',
+			'seerr.behindAuthProxy' => 'Seerrã§ã¯ãªãã€èªè¨¼ãŒå¿…è¦ãªãƒªãƒãƒ¼ã‚¹ãƒ—ãƒ­ã‚­ã‚·ï¼ˆSSOã¾ãŸã¯HTTPèªè¨¼ï¼‰ãŒå¿œç­”ã—ã¾ã—ãŸã€‚Frenzyã¯ã“ã‚Œã‚’é€šã˜ã¦ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã§ãã¾ã›ã‚“ã€‚ã“ã®ã‚¢ãƒ—ãƒªã§ã¯Seerrã®/api/v1ãƒ‘ã‚¹ã‚’ãƒ—ãƒ­ã‚­ã‚·ã‹ã‚‰é™¤å¤–ã™ã‚‹ã‹ã€Seerrã«ç›´æŽ¥åˆ°é”ã™ã‚‹ã‚¢ãƒ‰ãƒ¬ã‚¹ã‚’ä½¿ç”¨ã—ã¦ãã ã•ã„ã€‚',
 			'seerr.invalidUrl' => 'https://seerr.example.comã®ã‚ˆã†ãªã‚µãƒ¼ãƒãƒ¼ã‚¢ãƒ‰ãƒ¬ã‚¹ã‚’å…¥åŠ›ã—ã¦ãã ã•ã„',
 			'seerr.quickConnectUnsupported' => 'ã“ã®Seerrã‚¤ãƒ³ã‚¹ã‚¿ãƒ³ã‚¹ã¯Quick Connectã«å¯¾å¿œã—ã¦ã„ã¾ã›ã‚“ã€‚Seerr 3.4ä»¥é™ãŒå¿…è¦ã§ã™ã€‚',
 			'seerr.notInitialized' => 'ã“ã®Seerrã‚¤ãƒ³ã‚¹ã‚¿ãƒ³ã‚¹ã§ã¯åˆå›žã‚»ãƒƒãƒˆã‚¢ãƒƒãƒ—ãŒå®Œäº†ã—ã¦ã„ã¾ã›ã‚“',
@@ -5618,7 +5618,7 @@ extension on TranslationsJa {
 			'services.scrobble' => 'é€²æ—ã‚’è‡ªå‹•ã§è¨˜éŒ²',
 			'services.scrobbleDescription' => 'ã‚¨ãƒ”ã‚½ãƒ¼ãƒ‰ã‚„æ˜ ç”»ã‚’è¦‹çµ‚ãˆãŸã¨ãã«ãƒªã‚¹ãƒˆã‚’æ›´æ–°ã—ã¾ã™ã€‚',
 			'services.disconnectConfirm' => ({required Object service}) => '${service} ã®æŽ¥ç¶šã‚’è§£é™¤ã—ã¾ã™ã‹ï¼Ÿ',
-			'services.disconnectConfirmBody' => ({required Object service}) => 'Plezyã¯${service}ã®æ›´æ–°ã‚’åœæ­¢ã—ã¾ã™ã€‚ã„ã¤ã§ã‚‚å†æŽ¥ç¶šã§ãã¾ã™ã€‚',
+			'services.disconnectConfirmBody' => ({required Object service}) => 'Frenzyã¯${service}ã®æ›´æ–°ã‚’åœæ­¢ã—ã¾ã™ã€‚ã„ã¤ã§ã‚‚å†æŽ¥ç¶šã§ãã¾ã™ã€‚',
 			'services.connectFailed' => ({required Object service}) => '${service} ã«æŽ¥ç¶šã§ãã¾ã›ã‚“ã§ã—ãŸã€‚ã‚‚ã†ä¸€åº¦ãŠè©¦ã—ãã ã•ã„ã€‚',
 			'services.names.mal' => 'MyAnimeList',
 			'services.names.anilist' => 'AniList',
@@ -5626,7 +5626,7 @@ extension on TranslationsJa {
 			'services.names.seerr' => 'Seerr',
 			'services.names.mdblist' => 'MDBList',
 			'services.simklReconnect.title' => 'Simklã«å†æŽ¥ç¶š',
-			'services.simklReconnect.subtitle' => 'Simklã¯ã“ã®æŽ¥ç¶šã§ä½¿ç”¨ã—ã¦ã„ã‚‹ã‚µã‚¤ãƒ³ã‚¤ãƒ³æ–¹æ³•ã‚’å»ƒæ­¢ã—ã¾ã™ã€‚å†æŽ¥ç¶šã™ã‚‹ã¨simkl.comãŒé–‹ãã€Plezyã‚’æ‰¿èªã§ãã¾ã™ã€‚PlezyãŒãƒ‘ã‚¹ãƒ¯ãƒ¼ãƒ‰ã‚’çŸ¥ã‚‹ã“ã¨ã¯ã‚ã‚Šã¾ã›ã‚“ã€‚è¦–è´å±¥æ­´ã¯Simklã«æ®‹ã‚Šã¾ã™ã€‚',
+			'services.simklReconnect.subtitle' => 'Simklã¯ã“ã®æŽ¥ç¶šã§ä½¿ç”¨ã—ã¦ã„ã‚‹ã‚µã‚¤ãƒ³ã‚¤ãƒ³æ–¹æ³•ã‚’å»ƒæ­¢ã—ã¾ã™ã€‚å†æŽ¥ç¶šã™ã‚‹ã¨simkl.comãŒé–‹ãã€Frenzyã‚’æ‰¿èªã§ãã¾ã™ã€‚FrenzyãŒãƒ‘ã‚¹ãƒ¯ãƒ¼ãƒ‰ã‚’çŸ¥ã‚‹ã“ã¨ã¯ã‚ã‚Šã¾ã›ã‚“ã€‚è¦–è´å±¥æ­´ã¯Simklã«æ®‹ã‚Šã¾ã™ã€‚',
 			'services.deviceCode.title' => ({required Object service}) => '${service} ã§ Frenzy ã‚’æœ‰åŠ¹åŒ–',
 			'services.deviceCode.instructions' => 'QRã‚³ãƒ¼ãƒ‰ã‚’ã‚¹ã‚­ãƒ£ãƒ³ã™ã‚‹ã‹ã€ä»¥ä¸‹ã®ã‚¢ãƒ‰ãƒ¬ã‚¹ã«ã‚¢ã‚¯ã‚»ã‚¹ã—ã¦ã“ã®ã‚³ãƒ¼ãƒ‰ã‚’å…¥åŠ›ã—ã¦ãã ã•ã„:',
 			'services.deviceCode.openToActivate' => ({required Object service}) => '${service} ã‚’é–‹ã„ã¦æœ‰åŠ¹åŒ–',

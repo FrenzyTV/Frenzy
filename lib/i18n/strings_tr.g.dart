@@ -1,4 +1,4 @@
-﻿///
+///
 /// Generated file. Do not edit.
 ///
 // coverage:ignore-file
@@ -1490,7 +1490,7 @@ class _Translations$startup$tr extends Translations$startup$en {
 	// Translations
 	@override String get failedTitle => 'Frenzy baÅŸlatÄ±lamadÄ±';
 	@override String get failedBody => 'BaÅŸlatma sÄ±rasÄ±nda bir ÅŸeyler ters gitti. AÅŸaÄŸÄ±daki ayrÄ±ntÄ±lar neyin baÅŸarÄ±sÄ±z olduÄŸunu gÃ¶steriyor.';
-	@override String get failedBodyRepairable => 'Frenzy\'nin kayÄ±tlÄ± ayar dosyasÄ± hasarlÄ± ve Plezy baÅŸlamadan Ã¶nce yeniden oluÅŸturulmasÄ± gerekiyor. Tekrar denemek iÅŸe yaramaz â€” Depolama AlanÄ±nÄ± Onar\'Ä± seÃ§in.';
+	@override String get failedBodyRepairable => 'Frenzy\'nin kayÄ±tlÄ± ayar dosyasÄ± hasarlÄ± ve Frenzy baÅŸlamadan Ã¶nce yeniden oluÅŸturulmasÄ± gerekiyor. Tekrar denemek iÅŸe yaramaz â€” Depolama AlanÄ±nÄ± Onar\'Ä± seÃ§in.';
 	@override String get phaseLabel => 'AdÄ±m';
 	@override String get showDetails => 'AyrÄ±ntÄ±larÄ± gÃ¶ster';
 	@override String get hideDetails => 'AyrÄ±ntÄ±larÄ± gizle';
@@ -1507,7 +1507,7 @@ class _Translations$startup$tr extends Translations$startup$en {
 	@override String get repairConfirm => 'Onar';
 	@override String get repairSucceeded => 'Depolama alanÄ± onarÄ±ldÄ±';
 	@override String get repairNeedsRestart => 'Depolama alanÄ± onarÄ±ldÄ± â€” yeniden baÅŸlatma gerekli';
-	@override String get restartRequiredBody => 'Verileriniz onarÄ±ldÄ±, ancak Frenzy\'nin bunlarÄ± kullanabilmesi iÃ§in temiz bir baÅŸlangÄ±Ã§ yapmasÄ± gerekiyor. Plezy\'yi kapatÄ±p yeniden aÃ§Ä±n.';
+	@override String get restartRequiredBody => 'Verileriniz onarÄ±ldÄ±, ancak Frenzy\'nin bunlarÄ± kullanabilmesi iÃ§in temiz bir baÅŸlangÄ±Ã§ yapmasÄ± gerekiyor. Frenzy\'yi kapatÄ±p yeniden aÃ§Ä±n.';
 	@override String get quitPlezy => 'Frenzy\'den Ã‡Ä±k';
 	@override String get repairFailed => 'OnarÄ±m baÅŸarÄ±sÄ±z oldu';
 	@override String get repairKeptSignIns => 'SunucularÄ±nÄ±z ve profilleriniz hÃ¢lÃ¢ giriÅŸ yapÄ±lÄ±.';
@@ -3328,7 +3328,7 @@ class _Translations$services$simklReconnect$tr extends Translations$services$sim
 
 	// Translations
 	@override String get title => 'Simkl\'i Yeniden BaÄŸla';
-	@override String get subtitle => 'Simkl, bu baÄŸlantÄ±nÄ±n kullandÄ±ÄŸÄ± giriÅŸ yÃ¶ntemini kullanÄ±mdan kaldÄ±rÄ±yor. Yeniden baÄŸlandÄ±ÄŸÄ±nÄ±zda Frenzy\'yi onaylamanÄ±z iÃ§in simkl.com aÃ§Ä±lÄ±r â€” Plezy ÅŸifrenizi asla gÃ¶rmez. Ä°zleme geÃ§miÅŸiniz Simkl\'de kalÄ±r.';
+	@override String get subtitle => 'Simkl, bu baÄŸlantÄ±nÄ±n kullandÄ±ÄŸÄ± giriÅŸ yÃ¶ntemini kullanÄ±mdan kaldÄ±rÄ±yor. Yeniden baÄŸlandÄ±ÄŸÄ±nÄ±zda Frenzy\'yi onaylamanÄ±z iÃ§in simkl.com aÃ§Ä±lÄ±r â€” Frenzy ÅŸifrenizi asla gÃ¶rmez. Ä°zleme geÃ§miÅŸiniz Simkl\'de kalÄ±r.';
 }
 
 // Path: services.deviceCode
@@ -4672,7 +4672,7 @@ extension on TranslationsTr {
 			'logs.uploadLogs' => 'GÃ¼nlÃ¼kleri YÃ¼kle',
 			'startup.failedTitle' => 'Frenzy baÅŸlatÄ±lamadÄ±',
 			'startup.failedBody' => 'BaÅŸlatma sÄ±rasÄ±nda bir ÅŸeyler ters gitti. AÅŸaÄŸÄ±daki ayrÄ±ntÄ±lar neyin baÅŸarÄ±sÄ±z olduÄŸunu gÃ¶steriyor.',
-			'startup.failedBodyRepairable' => 'Frenzy\'nin kayÄ±tlÄ± ayar dosyasÄ± hasarlÄ± ve Plezy baÅŸlamadan Ã¶nce yeniden oluÅŸturulmasÄ± gerekiyor. Tekrar denemek iÅŸe yaramaz â€” Depolama AlanÄ±nÄ± Onar\'Ä± seÃ§in.',
+			'startup.failedBodyRepairable' => 'Frenzy\'nin kayÄ±tlÄ± ayar dosyasÄ± hasarlÄ± ve Frenzy baÅŸlamadan Ã¶nce yeniden oluÅŸturulmasÄ± gerekiyor. Tekrar denemek iÅŸe yaramaz â€” Depolama AlanÄ±nÄ± Onar\'Ä± seÃ§in.',
 			'startup.phaseLabel' => 'AdÄ±m',
 			'startup.showDetails' => 'AyrÄ±ntÄ±larÄ± gÃ¶ster',
 			'startup.hideDetails' => 'AyrÄ±ntÄ±larÄ± gizle',
@@ -4689,7 +4689,7 @@ extension on TranslationsTr {
 			'startup.repairConfirm' => 'Onar',
 			'startup.repairSucceeded' => 'Depolama alanÄ± onarÄ±ldÄ±',
 			'startup.repairNeedsRestart' => 'Depolama alanÄ± onarÄ±ldÄ± â€” yeniden baÅŸlatma gerekli',
-			'startup.restartRequiredBody' => 'Verileriniz onarÄ±ldÄ±, ancak Frenzy\'nin bunlarÄ± kullanabilmesi iÃ§in temiz bir baÅŸlangÄ±Ã§ yapmasÄ± gerekiyor. Plezy\'yi kapatÄ±p yeniden aÃ§Ä±n.',
+			'startup.restartRequiredBody' => 'Verileriniz onarÄ±ldÄ±, ancak Frenzy\'nin bunlarÄ± kullanabilmesi iÃ§in temiz bir baÅŸlangÄ±Ã§ yapmasÄ± gerekiyor. Frenzy\'yi kapatÄ±p yeniden aÃ§Ä±n.',
 			'startup.quitPlezy' => 'Frenzy\'den Ã‡Ä±k',
 			'startup.repairFailed' => 'OnarÄ±m baÅŸarÄ±sÄ±z oldu',
 			'startup.repairKeptSignIns' => 'SunucularÄ±nÄ±z ve profilleriniz hÃ¢lÃ¢ giriÅŸ yapÄ±lÄ±.',
@@ -5638,7 +5638,7 @@ extension on TranslationsTr {
 			'services.names.seerr' => 'Seerr',
 			'services.names.mdblist' => 'MDBList',
 			'services.simklReconnect.title' => 'Simkl\'i Yeniden BaÄŸla',
-			'services.simklReconnect.subtitle' => 'Simkl, bu baÄŸlantÄ±nÄ±n kullandÄ±ÄŸÄ± giriÅŸ yÃ¶ntemini kullanÄ±mdan kaldÄ±rÄ±yor. Yeniden baÄŸlandÄ±ÄŸÄ±nÄ±zda Frenzy\'yi onaylamanÄ±z iÃ§in simkl.com aÃ§Ä±lÄ±r â€” Plezy ÅŸifrenizi asla gÃ¶rmez. Ä°zleme geÃ§miÅŸiniz Simkl\'de kalÄ±r.',
+			'services.simklReconnect.subtitle' => 'Simkl, bu baÄŸlantÄ±nÄ±n kullandÄ±ÄŸÄ± giriÅŸ yÃ¶ntemini kullanÄ±mdan kaldÄ±rÄ±yor. Yeniden baÄŸlandÄ±ÄŸÄ±nÄ±zda Frenzy\'yi onaylamanÄ±z iÃ§in simkl.com aÃ§Ä±lÄ±r â€” Frenzy ÅŸifrenizi asla gÃ¶rmez. Ä°zleme geÃ§miÅŸiniz Simkl\'de kalÄ±r.',
 			'services.deviceCode.title' => ({required Object service}) => 'Frenzy\'yi ${service} Ã¼zerinde etkinleÅŸtirin',
 			'services.deviceCode.instructions' => 'QR kodunu tarayÄ±n veya aÅŸaÄŸÄ±daki adresi ziyaret edip bu kodu girin:',
 			'services.deviceCode.openToActivate' => ({required Object service}) => 'EtkinleÅŸtirmek iÃ§in ${service} servisini aÃ§Ä±n',

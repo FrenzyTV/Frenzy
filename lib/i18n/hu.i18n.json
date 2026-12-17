@@ -9,8 +9,8 @@
     "locked": "A TÃ©ma- Ã©s ikoncsomag rÃ©sze",
     "lockedHint": "Az alternatÃ­v ikonok a TÃ©ma- Ã©s ikoncsomag rÃ©szei.",
     "changeFailed": "Nem sikerÃ¼lt mÃ³dosÃ­tani az alkalmazÃ¡sikont",
-    "launcherHint": "Az Ãºj ikon azutÃ¡n jelenik meg a kezdÅ‘kÃ©pernyÅ‘n, hogy kilÃ©ptÃ©l a PlezybÅ‘l.",
-    "tvLauncherHint": "Az Ãºj banner azutÃ¡n jelenik meg, hogy kilÃ©ptÃ©l a PlezybÅ‘l. Az Android TV a TV ÃºjraindÃ­tÃ¡sÃ¡ig mÃ©g a rÃ©git is mutathatja.",
+    "launcherHint": "Az Ãºj ikon azutÃ¡n jelenik meg a kezdÅ‘kÃ©pernyÅ‘n, hogy kilÃ©ptÃ©l a FrenzybÅ‘l.",
+    "tvLauncherHint": "Az Ãºj banner azutÃ¡n jelenik meg, hogy kilÃ©ptÃ©l a FrenzybÅ‘l. Az Android TV a TV ÃºjraindÃ­tÃ¡sÃ¡ig mÃ©g a rÃ©git is mutathatja.",
     "names": {
       "midnight": "Ã‰jfÃ©l",
       "ember": "ParÃ¡zs",
@@ -1119,7 +1119,7 @@
     "hubSubtitleSingle": "Hang-, felirat- Ã©s kÃ¶nyvtÃ¡rbeÃ¡llÃ­tÃ¡sok mentve a(z) ${account} fiÃ³kra",
     "hubSubtitleMultiple": "Hang-, felirat- Ã©s kÃ¶nyvtÃ¡rbeÃ¡llÃ­tÃ¡sok mentve ${count} fiÃ³kra",
     "pickAccount": "Minden fiÃ³k a sajÃ¡t beÃ¡llÃ­tÃ¡sait tÃ¡rolja. VÃ¡laszd ki a szerkesztendÅ‘t.",
-    "storedOnAccount": "Ezek a beÃ¡llÃ­tÃ¡sok magÃ¡n a fiÃ³kon tÃ¡rolÃ³dnak, Ã­gy minden bejelentkezett alkalmazÃ¡s hasznÃ¡lja Å‘ket â€” beleÃ©rtve a Plezyt a tÃ¶bbi eszkÃ¶zÃ¶dÃ¶n.",
+    "storedOnAccount": "Ezek a beÃ¡llÃ­tÃ¡sok magÃ¡n a fiÃ³kon tÃ¡rolÃ³dnak, Ã­gy minden bejelentkezett alkalmazÃ¡s hasznÃ¡lja Å‘ket â€” beleÃ©rtve a Frenzyt a tÃ¶bbi eszkÃ¶zÃ¶dÃ¶n.",
     "noAccounts": "Nincs beÃ¡llÃ­thatÃ³ fiÃ³k",
     "noAccountsHint": "Jelentkezz be a Plexbe, vagy csatlakoztass egy Jellyfin- vagy Emby-szervert, Ã©s az azon a fiÃ³kon tÃ¡rolt beÃ¡llÃ­tÃ¡sok itt jelennek meg.",
     "unavailable": "Ez a fiÃ³k nem Ã©rhetÅ‘ el",
@@ -1827,7 +1827,7 @@
     "codeCopied": "SzobakÃ³d mÃ¡solva",
     "shareInvite": "MeghÃ­vÃ³ megosztÃ¡sa",
     "inviteCopied": "MeghÃ­vÃ³ mÃ¡solva. Illeszd be egy Ã¼zenetbe.",
-    "inviteMessage": "Csatlakozz a Watch Together-szobÃ¡mhoz a Plezyben: nyisd meg a Watch Together (KÃ¶zÃ¶s nÃ©zÃ©s) menÃ¼t, vÃ¡laszd a CsatlakozÃ¡s szobÃ¡hoz lehetÅ‘sÃ©get, Ã©s Ã­rd be ezt a kÃ³dot: ${code}.",
+    "inviteMessage": "Csatlakozz a Watch Together-szobÃ¡mhoz a Frenzyben: nyisd meg a Watch Together (KÃ¶zÃ¶s nÃ©zÃ©s) menÃ¼t, vÃ¡laszd a CsatlakozÃ¡s szobÃ¡hoz lehetÅ‘sÃ©get, Ã©s Ã­rd be ezt a kÃ³dot: ${code}.",
     "openSessionControls": "Watch Together munkamenet-vezÃ©rlÅ‘k megnyitÃ¡sa",
     "reconnecting": "ÃšjracsatlakozÃ¡s...",
     "reconnectingDescription": "Megszakadt a kapcsolat. Automatikusan visszacsatlakozol a szobÃ¡hoz.",
@@ -2054,7 +2054,7 @@
       "sheetIntro": "Az Android megakadÃ¡lyozza, hogy a Frenzy megbÃ­zhatÃ³an tÃ¶ltsÃ¶n le a hÃ¡ttÃ©rben.",
       "sheetIntroDegraded": "Az eszkÃ¶zÃ¶d korlÃ¡tozza, hogy a Frenzy mikor tÃ¶lthet le a hÃ¡ttÃ©rben.",
       "reasonBackgroundRestricted": "A Frenzy hÃ¡ttÃ©rbeli hasznÃ¡lata korlÃ¡tozva van. ÃllÃ­tsd az akkumulÃ¡tor- vagy hÃ¡ttÃ©rhasznÃ¡latÃ¡t â€žKorlÃ¡tlanâ€ Ã©rtÃ©kre.",
-      "reasonStandbyRestricted": "Az Android korlÃ¡tozott kÃ©szenlÃ©ti Ã¡llapotba helyezte a Plezyt. ÃllÃ­tsd az akkumulÃ¡torhasznÃ¡latÃ¡t â€žKorlÃ¡tlanâ€ Ã©rtÃ©kre.",
+      "reasonStandbyRestricted": "Az Android korlÃ¡tozott kÃ©szenlÃ©ti Ã¡llapotba helyezte a Frenzyt. ÃllÃ­tsd az akkumulÃ¡torhasznÃ¡latÃ¡t â€žKorlÃ¡tlanâ€ Ã©rtÃ©kre.",
       "reasonDownloadChannelBlocked": "A letÃ¶ltÃ©si Ã©rtesÃ­tÃ©sek ki vannak kapcsolva, ezÃ©rt elÅ‘fordulhat, hogy a folyamatjelzÃ©s Ã©s a vezÃ©rlÅ‘k nem Ã©rhetÅ‘k el.",
       "reasonNotificationsDisabled": "Az Ã©rtesÃ­tÃ©sek ki vannak kapcsolva. Android 13 vagy Ãºjabb rendszeren szÃ¼ksÃ©gesek a hosszÃº hÃ¡ttÃ©rbeli letÃ¶ltÃ©sekhez.",
       "reasonDataSaver": "Az Adatforgalom-csÃ¶kkentÅ‘ be van kapcsolva, ezÃ©rt mobiladat-kapcsolaton nem mÅ±kÃ¶dnek a hÃ¡ttÃ©rbeli letÃ¶ltÃ©sek. Wi-Fi-n tovÃ¡bbra is mÅ±kÃ¶dniÃ¼k kell.",
@@ -2137,7 +2137,7 @@
       "connecting": "CsatlakozÃ¡s...",
       "searchingForDevices": "EszkÃ¶zÃ¶k keresÃ©se...",
       "noDevicesFound": "Nem talÃ¡lhatÃ³k eszkÃ¶zÃ¶k a hÃ¡lÃ³zaton",
-      "noDevicesHint": "Nyisd meg a Plezyt asztali gÃ©pen, Ã©s hasznÃ¡ld ugyanazt a Wi-Fi-hÃ¡lÃ³zatot",
+      "noDevicesHint": "Nyisd meg a Frenzyt asztali gÃ©pen, Ã©s hasznÃ¡ld ugyanazt a Wi-Fi-hÃ¡lÃ³zatot",
       "availableDevices": "ElÃ©rhetÅ‘ eszkÃ¶zÃ¶k",
       "manualConnection": "KÃ©zi csatlakozÃ¡s",
       "cryptoInitFailed": "Nem sikerÃ¼lt elindÃ­tani a biztonsÃ¡gos kapcsolatot. ElÅ‘szÃ¶r jelentkezz be a Plexbe.",
@@ -2394,7 +2394,7 @@
     "scrobble": "ValÃ³s idejÅ± scrobbling",
     "scrobbleDescription": "LejÃ¡tszÃ¡si, szÃ¼neteltetÃ©si Ã©s leÃ¡llÃ­tÃ¡si esemÃ©nyek kÃ¼ldÃ©se a Traktnak lejÃ¡tszÃ¡s kÃ¶zben.",
     "watchedSync": "MegtekintÃ©si Ã¡llapot szinkronizÃ¡lÃ¡sa",
-    "watchedSyncDescription": "Ha egy elemet megtekintettkÃ©nt jelÃ¶lsz meg a Plezyben, a Trakt is megtekintettkÃ©nt jelÃ¶li."
+    "watchedSyncDescription": "Ha egy elemet megtekintettkÃ©nt jelÃ¶lsz meg a Frenzyben, a Trakt is megtekintettkÃ©nt jelÃ¶li."
   },
   "seerr": {
     "title": "Seerr",
@@ -2468,7 +2468,7 @@
     },
     "simklReconnect": {
       "title": "Simkl ÃºjracsatlakoztatÃ¡sa",
-      "subtitle": "A Simkl kivezeti a kapcsolat Ã¡ltal hasznÃ¡lt bejelentkezÃ©si mÃ³dot. Az ÃºjracsatlakozÃ¡s megnyitja a simkl.com oldalt, ahol jÃ³vÃ¡hagyhatod a Plezyt â€” a Frenzy sosem lÃ¡tja a jelszavadat. A megtekintÃ©si elÅ‘zmÃ©nyeid a Simklen maradnak."
+      "subtitle": "A Simkl kivezeti a kapcsolat Ã¡ltal hasznÃ¡lt bejelentkezÃ©si mÃ³dot. Az ÃºjracsatlakozÃ¡s megnyitja a simkl.com oldalt, ahol jÃ³vÃ¡hagyhatod a Frenzyt â€” a Frenzy sosem lÃ¡tja a jelszavadat. A megtekintÃ©si elÅ‘zmÃ©nyeid a Simklen maradnak."
     },
     "deviceCode": {
       "title": "Frenzy aktivÃ¡lÃ¡sa a kÃ¶vetkezÅ‘n: ${service}",

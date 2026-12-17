@@ -58,7 +58,7 @@ void main() {
     test('reads open with and without a profile', () {
       expect((DeepLink.tryParse('frenzy://open')! as OpenLink).profile, isNull);
       expect((DeepLink.tryParse('frenzy://open?profile=%20Kids%20')! as OpenLink).profile, 'Kids');
-      expect(DeepLink.tryParse('PLEZY://OPEN'), isA<OpenLink>());
+      expect(DeepLink.tryParse('FRENZY://OPEN'), isA<OpenLink>());
     });
 
     test('keeps an external player return link whole', () {

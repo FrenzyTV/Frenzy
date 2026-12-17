@@ -1256,9 +1256,9 @@ void main() {
       ]);
       final bodies = requests.requests.map((request) => jsonDecode(request.body) as Map<String, dynamic>).toList();
       expect(bodies.map((body) => body['PlaySessionId']).toList(), [
-        'plezy-replay-item-1',
-        'plezy-replay-item-1',
-        'plezy-replay-item-1',
+        'frenzy-replay-item-1',
+        'frenzy-replay-item-1',
+        'frenzy-replay-item-1',
       ]);
       expect(bodies.every((body) => body['ItemId'] == 'item-1'), isTrue);
     });

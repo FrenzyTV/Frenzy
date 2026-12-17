@@ -1,5 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:package_info_plus/package_info_plus.dart';
 import 'package:plezy/models/plex/plex_config.dart';
+import 'package:plezy/utils/app_version.dart';
+import 'package:plezy/utils/device_identity.dart';
 
 void main() {
   group('PlexConfig.headers', () {
@@ -39,6 +42,26 @@ void main() {
         version: '1.0',
       );
       expect(config.headers['Accept'], 'application/json');
+    });
+
+    test('create defaults product and X-Plex-Product header to Frenzy', () async {
+      PackageInfo.setMockInitialValues(
+        appName: 'Frenzy',
+        packageName: 'com.frenzytv.frenzy',
+        version: '2.26.0',
+        buildNumber: '160',
+        buildSignature: '',
+      );
+      AppVersion.resetForTesting();
+      DeviceIdentityService.debugOverride(const DeviceIdentity(platform: 'Android', deviceModel: 'SHIELD'));
+      addTearDown(() {
+        AppVersion.resetForTesting();
+        DeviceIdentityService.debugOverride(null);
+      });
+
+      final config = await PlexConfig.create(baseUrl: 'https://plex.example.com', clientIdentifier: 'client-1');
+      expect(config.product, 'Frenzy');
+      expect(config.headers['X-Plex-Product'], 'Frenzy');
     });
   });
 }

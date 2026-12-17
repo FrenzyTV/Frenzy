@@ -57,6 +57,7 @@ import 'services/app_icon/app_icon_service.dart';
 import 'services/gamepad_service.dart';
 import 'services/trackers/tracker_coordinator.dart';
 import 'services/playback_coordinator.dart';
+import 'services/activity_attachment_service.dart';
 import 'services/deep_links/deep_link_service.dart';
 import 'providers/account_preferences_controller.dart';
 import 'services/account_preferences_repository.dart';
@@ -278,7 +279,10 @@ Future<void> _optionalGatePhase(
 }
 
 Future<_StartupDependencies> _initializeApplication() async {
+  unawaited(DeepLinkService.instance.fetchInitialLink());
+  final attachmentInit = ActivityAttachmentService.instance.ensureInitialized();
   final settings = await _gatePhase(StartupPhase.preferences, SettingsService.getInstance);
+  await attachmentInit;
   setLoggerLevel(settings.read(SettingsService.enableDebugLogging));
 
   if (_enableSentry) {
@@ -336,9 +340,9 @@ Future<_StartupDependencies> _initializeApplication() async {
 /// `GIT_COMMIT`, so resolve that first and only pay the platform read — inside
 /// a guard — when there is no commit to use.
 String _sentryRelease() {
-  if (gitCommit.length >= 7) return 'plezy@${gitCommit.substring(0, 7)}';
-  if (gitCommit.isNotEmpty) return 'plezy@$gitCommit';
-  return 'plezy@unknown';
+  if (gitCommit.length >= 7) return 'frenzy@${gitCommit.substring(0, 7)}';
+  if (gitCommit.isNotEmpty) return 'frenzy@$gitCommit';
+  return 'frenzy@unknown';
 }
 
 Future<String?> _sentryNativeDatabasePath() async {
@@ -876,6 +880,13 @@ class _StartupBootstrapState<T> extends State<StartupBootstrap<T>> {
       );
     }
 
+    if (Platform.isAndroid && !ActivityAttachmentService.instance.isAttached) {
+      return Scaffold(
+        backgroundColor: widget.transparentWhileLoading ? Colors.transparent : null,
+        body: const SizedBox.shrink(),
+      );
+    }
+
     // Nothing here is worth covering the launch screen for. The platform
     // window already holds the user's launch colour, and this frame outlives
     // the whole gate, so painting a theme guessed from platform brightness is
@@ -1090,7 +1101,7 @@ Future<void> _logEnvironmentDiagnostics() async {
     await Future.sync(() => Sentry.configureScope((scope) => scope.setTag('renderer', rendererName ?? 'unknown')));
   }
   appLogger.i(
-    'Plezy v${appVersion.label}$commitSuffix$renderer'
+    'Frenzy v${appVersion.label}$commitSuffix$renderer'
     ' [effects: ${DevicePerformance.describeSync()}]',
   );
   appLogger.i('Display: ${DevicePerformance.describeDisplay()}');
@@ -2149,10 +2160,16 @@ class _SetupScreenState extends State<SetupScreen> with MountedSetStateMixin {
   @override
   void initState() {
     super.initState();
+    ActivityAttachmentService.instance.addListener(_onStartupUiTriggerChanged);
+    DeepLinkService.instance.pendingPlaybackListenable.addListener(_onStartupUiTriggerChanged);
     _loadSavedCredentials();
     // The app's first screen: undo any orientation lock a previous run's
     // full-screen player left behind.
     unawaited(OrientationHelper.restoreDefaultOrientations());
+  }
+
+  void _onStartupUiTriggerChanged() {
+    if (mounted) setState(() {});
   }
 
   void _setStatus(String message) {
@@ -2202,6 +2219,7 @@ class _SetupScreenState extends State<SetupScreen> with MountedSetStateMixin {
 
     _setStatus(t.common.checkingNetwork);
 
+    final initialLinkFuture = DeepLinkService.instance.fetchInitialLink();
     final storage = await StorageService.getInstance();
     final registry = ServerRegistry(storage);
 
@@ -2343,11 +2361,16 @@ class _SetupScreenState extends State<SetupScreen> with MountedSetStateMixin {
     // still asks for its PIN; backing out drops the link and, since nothing
     // is bound, shows the picker.
     final deepLinks = DeepLinkService.instance;
-    await deepLinks.fetchInitialLink();
+    await Future.wait<void>([
+      initialLinkFuture,
+      ActivityAttachmentService.instance.ensureInitialized(),
+    ]);
     if (!mounted) return;
-    final linkProfile = deepLinks.claimStartupProfile(activeProfile.profiles);
-    final linkSwitches = linkProfile != null && linkProfile.id != activeProfile.activeId;
+    var linkProfile = deepLinks.claimStartupProfile(activeProfile.profiles);
+    var linkSwitches = linkProfile != null && linkProfile.id != activeProfile.activeId;
     var linkApplied = linkProfile != null && !linkSwitches;
+    var hasPendingPlaybackLink = deepLinks.hasPendingPlaybackLink;
+    var pendingItemTarget = deepLinks.pendingItemTarget;
     try {
       // Start only after the active profile snapshot is hydrated. Without a
       // network the initial bind stays PIN-free: plex.tv cannot verify a PIN,
@@ -2370,8 +2393,25 @@ class _SetupScreenState extends State<SetupScreen> with MountedSetStateMixin {
       final settings = await SettingsService.getInstance();
       if (!mounted) return;
       final hasNoActive = activeProfile.active == null && activeProfile.profiles.isNotEmpty;
-      final shouldPrompt =
+      var shouldPrompt =
           !linkApplied && (linkSwitches || hasNoActive || activeProfile.requiresSelectionOnOpen(settings));
+      if (Platform.isAndroid && !ActivityAttachmentService.instance.isAttached && shouldPrompt) {
+        // In headless pre-warm mode with profile-prompt enabled, wait until an Activity attaches
+        // or a playback deep link arrives rather than popping UI without a window.
+        await ActivityAttachmentService.instance.waitUntilAttachedOrDeepLink();
+        if (!mounted) return;
+        linkProfile = deepLinks.claimStartupProfile(activeProfile.profiles);
+        linkSwitches = linkProfile != null && linkProfile.id != activeProfile.activeId;
+        linkApplied = linkProfile != null && !linkSwitches;
+        if (linkSwitches) {
+          linkApplied = await switchProfileFromUi(context, linkProfile);
+          if (!mounted) return;
+        }
+        hasPendingPlaybackLink = deepLinks.hasPendingPlaybackLink;
+        pendingItemTarget = deepLinks.pendingItemTarget;
+        shouldPrompt =
+            !linkApplied && (linkSwitches || hasNoActive || activeProfile.requiresSelectionOnOpen(settings));
+      }
 
       var bindingSucceeded = activeProfile.lastBindingSucceeded;
       if (shouldPrompt) {
@@ -2381,13 +2421,38 @@ class _SetupScreenState extends State<SetupScreen> with MountedSetStateMixin {
         if (!mounted) return;
         bindingSucceeded = activeProfile.active != null && activeProfile.lastBindingSucceeded;
       } else if (!linkSwitches) {
-        // Now wait for the binder to settle. This is the media-server client
-        // race: per-server status flips on the splash list as each client comes
-        // online, and we don't push MainScreen until they're all done (success
-        // or fail). Eliminates the "Failed to load discover content: No servers
-        // available" race the old eager-navigate flow caused. Without a network
-        // the wait is capped so airplane mode reaches the offline shell fast.
-        bindingSucceeded = await awaitStartupBindSettle(activeProfile.awaitBindingSettle(), hasNetwork: hasNetwork);
+        final bindFuture = awaitStartupBindSettle(activeProfile.awaitBindingSettle(), hasNetwork: hasNetwork);
+        if (pendingItemTarget case final itemTarget? when hasNetwork) {
+          final multiServer = context.read<MultiServerProvider>();
+          final readyCompleter = Completer<bool>();
+          bool checkReady() =>
+              activeProfile.active != null &&
+              multiServer.isServerOnline(itemTarget.serverId) &&
+              multiServer.getClientForServer(itemTarget.serverId) != null;
+          void onServersChanged() {
+            if (!readyCompleter.isCompleted && checkReady()) {
+              readyCompleter.complete(true);
+            }
+          }
+
+          multiServer.addListener(onServersChanged);
+          if (checkReady() && !readyCompleter.isCompleted) {
+            readyCompleter.complete(true);
+          }
+          try {
+            bindingSucceeded = await Future.any<bool>([bindFuture, readyCompleter.future]);
+          } finally {
+            multiServer.removeListener(onServersChanged);
+          }
+        } else {
+          // Now wait for the binder to settle. This is the media-server client
+          // race: per-server status flips on the splash list as each client comes
+          // online, and we don't push MainScreen until they're all done (success
+          // or fail). Eliminates the "Failed to load discover content: No servers
+          // available" race the old eager-navigate flow caused. Without a network
+          // the wait is capped so airplane mode reaches the offline shell fast.
+          bindingSucceeded = await bindFuture;
+        }
         if (!mounted) return;
       }
       AndroidExitDiagnostics.markStartupPhase(AndroidStartupPhase.bindingSettled);
@@ -2401,12 +2466,14 @@ class _SetupScreenState extends State<SetupScreen> with MountedSetStateMixin {
         return;
       }
 
-      // Repopulate metadata for downloaded items now that per-backend caches
-      // are resolvable (the Connections row + live MediaBrowser client are in
-      // place). Without this the downloads list and sync-rule titles render
-      // empty until something forces a later refresh.
-      await downloadProvider.refreshMetadataFromCache();
-      if (!mounted) return;
+      // Skip blocking cold-start navigation on downloads metadata when a
+      // deep-link playback is waiting to launch immediately.
+      if (hasPendingPlaybackLink && !shouldPrompt) {
+        unawaited(downloadProvider.refreshMetadataFromCache());
+      } else {
+        await downloadProvider.refreshMetadataFromCache();
+        if (!mounted) return;
+      }
 
       AndroidExitDiagnostics.markStartupPhase(AndroidStartupPhase.mainScreen);
       unawaited(
@@ -2459,6 +2526,8 @@ class _SetupScreenState extends State<SetupScreen> with MountedSetStateMixin {
 
   @override
   void dispose() {
+    ActivityAttachmentService.instance.removeListener(_onStartupUiTriggerChanged);
+    DeepLinkService.instance.pendingPlaybackListenable.removeListener(_onStartupUiTriggerChanged);
     _statusSub?.cancel();
     _connectProgressSub?.cancel();
     super.dispose();
@@ -2515,6 +2584,13 @@ class _SetupScreenState extends State<SetupScreen> with MountedSetStateMixin {
 
   @override
   Widget build(BuildContext context) {
+    final hideBranding =
+        DeepLinkService.instance.hasPendingPlaybackLink ||
+        (Platform.isAndroid && !ActivityAttachmentService.instance.isAttached);
+    if (hideBranding) {
+      return ColoredBox(color: Theme.of(context).scaffoldBackgroundColor);
+    }
+
     const coralColor = Color(0xFFE5A00D);
     final height = MediaQuery.sizeOf(context).height;
     // The stacked layout below hangs its two rows off fixed ±170/180 offsets from the middle, which

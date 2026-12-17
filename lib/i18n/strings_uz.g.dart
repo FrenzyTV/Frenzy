@@ -1,4 +1,4 @@
-﻿///
+///
 /// Generated file. Do not edit.
 ///
 // coverage:ignore-file
@@ -1490,7 +1490,7 @@ class _Translations$startup$uz extends Translations$startup$en {
 	// Translations
 	@override String get failedTitle => 'Frenzy ishga tusha olmadi';
 	@override String get failedBody => 'Ishga tushirish paytida nimadir xato ketdi. Quyidagi tafsilotlar aynan nima muvaffaqiyatsiz boÊ»lganini koÊ»rsatadi.';
-	@override String get failedBodyRepairable => 'Plezyning saqlangan sozlamalar fayli shikastlangan va Frenzy ishga tushishidan oldin uni qayta tiklash kerak. Qayta urinish yordam bermaydi â€” Saqlashni tiklashni tanlang.';
+	@override String get failedBodyRepairable => 'Frenzyning saqlangan sozlamalar fayli shikastlangan va Frenzy ishga tushishidan oldin uni qayta tiklash kerak. Qayta urinish yordam bermaydi â€” Saqlashni tiklashni tanlang.';
 	@override String get phaseLabel => 'Qadam';
 	@override String get showDetails => 'Tafsilotlarni koÊ»rsatish';
 	@override String get hideDetails => 'Tafsilotlarni yashirish';
@@ -1499,7 +1499,7 @@ class _Translations$startup$uz extends Translations$startup$en {
 	@override String get uploadDetails => 'Tafsilotlarni yuklash';
 	@override String get repairStorage => 'Saqlashni tiklash';
 	@override String get repairTitle => 'Saqlangan maÊ¼lumotlar tikilsinmi?';
-	@override String get repairBodyCommon => 'Plezyning sozlamalar fayli shikastlangan va uni oÊ»qib boÊ»lmaydi. Tiklash barcha sozlamalarni standart holatiga qaytaradi.';
+	@override String get repairBodyCommon => 'Frenzyning sozlamalar fayli shikastlangan va uni oÊ»qib boÊ»lmaydi. Tiklash barcha sozlamalarni standart holatiga qaytaradi.';
 	@override String get repairBodyOneCredential => 'Bitta saqlangan kirish maÊ¼lumoti shikastlangan va uni oÊ»qib boÊ»lmaydi. Tiklash faqat uni olib tashlaydi; boshqa sozlamalaringizga tegilmaydi.';
 	@override String get repairBodySignInsKept => 'Serverlaringiz va profillaringiz tizimga kirgan holda qoladi.';
 	@override String get repairBodySignInsLost => 'Saqlangan kirish maÊ¼lumotlaringizni himoya qiluvchi kalitni ushbu fayldan tiklab boÊ»lmaydi, shuning uchun har bir server va profilga qaytadan kirishingiz kerak boÊ»ladi. Media serveringizdagi hech narsaga taÊ¼sir qilmaydi.';
@@ -4672,7 +4672,7 @@ extension on TranslationsUz {
 			'logs.uploadLogs' => 'Jurnallarni yuklash',
 			'startup.failedTitle' => 'Frenzy ishga tusha olmadi',
 			'startup.failedBody' => 'Ishga tushirish paytida nimadir xato ketdi. Quyidagi tafsilotlar aynan nima muvaffaqiyatsiz boÊ»lganini koÊ»rsatadi.',
-			'startup.failedBodyRepairable' => 'Plezyning saqlangan sozlamalar fayli shikastlangan va Frenzy ishga tushishidan oldin uni qayta tiklash kerak. Qayta urinish yordam bermaydi â€” Saqlashni tiklashni tanlang.',
+			'startup.failedBodyRepairable' => 'Frenzyning saqlangan sozlamalar fayli shikastlangan va Frenzy ishga tushishidan oldin uni qayta tiklash kerak. Qayta urinish yordam bermaydi â€” Saqlashni tiklashni tanlang.',
 			'startup.phaseLabel' => 'Qadam',
 			'startup.showDetails' => 'Tafsilotlarni koÊ»rsatish',
 			'startup.hideDetails' => 'Tafsilotlarni yashirish',
@@ -4681,7 +4681,7 @@ extension on TranslationsUz {
 			'startup.uploadDetails' => 'Tafsilotlarni yuklash',
 			'startup.repairStorage' => 'Saqlashni tiklash',
 			'startup.repairTitle' => 'Saqlangan maÊ¼lumotlar tikilsinmi?',
-			'startup.repairBodyCommon' => 'Plezyning sozlamalar fayli shikastlangan va uni oÊ»qib boÊ»lmaydi. Tiklash barcha sozlamalarni standart holatiga qaytaradi.',
+			'startup.repairBodyCommon' => 'Frenzyning sozlamalar fayli shikastlangan va uni oÊ»qib boÊ»lmaydi. Tiklash barcha sozlamalarni standart holatiga qaytaradi.',
 			'startup.repairBodyOneCredential' => 'Bitta saqlangan kirish maÊ¼lumoti shikastlangan va uni oÊ»qib boÊ»lmaydi. Tiklash faqat uni olib tashlaydi; boshqa sozlamalaringizga tegilmaydi.',
 			'startup.repairBodySignInsKept' => 'Serverlaringiz va profillaringiz tizimga kirgan holda qoladi.',
 			'startup.repairBodySignInsLost' => 'Saqlangan kirish maÊ¼lumotlaringizni himoya qiluvchi kalitni ushbu fayldan tiklab boÊ»lmaydi, shuning uchun har bir server va profilga qaytadan kirishingiz kerak boÊ»ladi. Media serveringizdagi hech narsaga taÊ¼sir qilmaydi.',

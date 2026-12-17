@@ -1,4 +1,4 @@
-﻿///
+///
 /// Generated file. Do not edit.
 ///
 // coverage:ignore-file
@@ -844,7 +844,7 @@ class _Translations$mediaMenu$fr extends Translations$mediaMenu$en {
 		other: '${n} autres Ã©pisodes sont stockÃ©s dans le mÃªme fichier et seront Ã©galement supprimÃ©s :',
 	);
 	@override String get deleteScopeUnverifiedProbeFailed => 'Frenzy n\'a pas pu vÃ©rifier quels fichiers seront supprimÃ©s ; il risque donc d\'en supprimer plus que l\'Ã©lÃ©ment nommÃ© ci-dessus. Annulez et rÃ©essayez, ou supprimez quand mÃªme.';
-	@override String get deleteScopeUnverifiedNoFileInfo => 'Votre serveur n\'a pas fourni les dÃ©tails du fichier pour cet Ã©lÃ©ment, Plezy ne peut donc pas vÃ©rifier quels fichiers seront supprimÃ©s. Il risque d\'en supprimer plus que l\'Ã©lÃ©ment nommÃ© ci-dessus.';
+	@override String get deleteScopeUnverifiedNoFileInfo => 'Votre serveur n\'a pas fourni les dÃ©tails du fichier pour cet Ã©lÃ©ment, Frenzy ne peut donc pas vÃ©rifier quels fichiers seront supprimÃ©s. Il risque d\'en supprimer plus que l\'Ã©lÃ©ment nommÃ© ci-dessus.';
 	@override String get mediaDeletedSuccessfully => 'Ã‰lÃ©ment mÃ©dia supprimÃ© avec succÃ¨s';
 	@override String get mediaFailedToDelete => 'Ã‰chec de la suppression de l\'Ã©lÃ©ment mÃ©dia';
 	@override String get rate => 'Noter';
@@ -4110,7 +4110,7 @@ extension on TranslationsFr {
 			'mediaMenu.deleteMultiPartWarning' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('fr'))(n, one: 'Cet Ã©lÃ©ment est stockÃ© sous forme de ${n} fichier, qui sera supprimÃ©.', other: 'Cet Ã©lÃ©ment est stockÃ© sur ${n} fichiers, et ils seront tous supprimÃ©s.', ), 
 			'mediaMenu.deleteSharedFileHeading' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('fr'))(n, one: '${n} autre Ã©pisode est stockÃ© dans le mÃªme fichier et sera Ã©galement supprimÃ© :', other: '${n} autres Ã©pisodes sont stockÃ©s dans le mÃªme fichier et seront Ã©galement supprimÃ©s :', ), 
 			'mediaMenu.deleteScopeUnverifiedProbeFailed' => 'Frenzy n\'a pas pu vÃ©rifier quels fichiers seront supprimÃ©s ; il risque donc d\'en supprimer plus que l\'Ã©lÃ©ment nommÃ© ci-dessus. Annulez et rÃ©essayez, ou supprimez quand mÃªme.',
-			'mediaMenu.deleteScopeUnverifiedNoFileInfo' => 'Votre serveur n\'a pas fourni les dÃ©tails du fichier pour cet Ã©lÃ©ment, Plezy ne peut donc pas vÃ©rifier quels fichiers seront supprimÃ©s. Il risque d\'en supprimer plus que l\'Ã©lÃ©ment nommÃ© ci-dessus.',
+			'mediaMenu.deleteScopeUnverifiedNoFileInfo' => 'Votre serveur n\'a pas fourni les dÃ©tails du fichier pour cet Ã©lÃ©ment, Frenzy ne peut donc pas vÃ©rifier quels fichiers seront supprimÃ©s. Il risque d\'en supprimer plus que l\'Ã©lÃ©ment nommÃ© ci-dessus.',
 			'mediaMenu.mediaDeletedSuccessfully' => 'Ã‰lÃ©ment mÃ©dia supprimÃ© avec succÃ¨s',
 			'mediaMenu.mediaFailedToDelete' => 'Ã‰chec de la suppression de l\'Ã©lÃ©ment mÃ©dia',
 			'mediaMenu.rate' => 'Noter',

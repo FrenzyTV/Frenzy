@@ -393,6 +393,8 @@ mixin _PlexClientInternals on MediaServerCacheMixin {
   );
 
   Future<String> buildMetadataUri(String ratingKey);
+
+  Future<void> _ensureMediaProvidersInitialized();
 }
 
 class PlexClient
@@ -493,6 +495,10 @@ class PlexClient
   /// EPG providers parsed from /media/providers
   @override
   List<PlexEpgProvider> _providerEpg = const [];
+  Future<void>? _mediaProvidersInitFuture;
+
+  @override
+  Future<void> _ensureMediaProvidersInitialized() => _mediaProvidersInitFuture ?? Future.value();
   int _profileUpdateGeneration = 0;
 
   /// Server-level preferences fetched from /:/prefs
@@ -531,6 +537,7 @@ class PlexClient
     VoidCallback? onAllEndpointsExhausted,
     bool? seedTranscoderVideoSupport,
     http.Client? httpClient,
+    bool deferMediaProviders = false,
   }) async {
     final client = PlexClient._(
       config,
@@ -545,7 +552,13 @@ class PlexClient
     if (seedTranscoderVideoSupport != null) {
       client._serverTranscoderCached = seedTranscoderVideoSupport;
     }
-    await client._initMediaProviders();
+    final providersFuture = client._initMediaProviders();
+    client._mediaProvidersInitFuture = providersFuture;
+    if (!deferMediaProviders) {
+      await providersFuture;
+    } else {
+      unawaited(providersFuture);
+    }
     // If the connection race didn't seed the capability, warm the cache in
     // the background so the first playback doesn't pay the probe cost on its
     // hot path.
@@ -819,8 +832,8 @@ class PlexClient
       final headers = <String, String>{'X-Plex-Token': token};
       if (clientIdentifier != null) {
         headers['X-Plex-Client-Identifier'] = clientIdentifier;
-        headers['X-Plex-Product'] = 'Plezy';
-        headers['X-Plex-Device-Name'] = sanitizeHeaderValue(identity.deviceName) ?? 'Plezy';
+        headers['X-Plex-Product'] = 'Frenzy';
+        headers['X-Plex-Device-Name'] = sanitizeHeaderValue(identity.deviceName) ?? 'Frenzy';
       }
 
       final response = await client.get('/', headers: headers, timeout: timeout);
@@ -1125,6 +1138,7 @@ class PlexClient
   /// Prefers /media/providers data (includes individually shared items),
   /// falls back to /library/sections for old servers.
   Future<List<PlexLibraryDto>> _getLibraries() async {
+    await _ensureMediaProvidersInitialized();
     if (_providerLibraries.isNotEmpty) return _providerLibraries;
     // Fallback for old servers that don't support /media/providers
     final response = await _getWithFailover('/library/sections');
@@ -1653,6 +1667,7 @@ class PlexClient
   /// advertised; fall back to Plex Web's legacy hubs query. Both respect the
   /// server's OnDeckWindow preference (unlike /library/onDeck).
   Future<List<PlexMetadataDto>> _getContinueWatching({int? count = 20}) async {
+    await _ensureMediaProvidersInitialized();
     final continueWatchingHubKey = _providerContinueWatchingHubKey;
     final queryParameters = <String, dynamic>{'count': ?count, 'includeGuids': 1};
     if (continueWatchingHubKey == null) {
@@ -1726,19 +1741,29 @@ class PlexClient
         allowEndpointFailover: false,
       );
       final metadata = _getMediaContainer(response)?['Metadata'] as List? ?? const [];
-      final logosByKey = <String, String>{};
+      final ownersByKey = <String, PlexMetadataDto>{};
       for (final entry in metadata) {
         final json = entry as Map<String, dynamic>;
-        final ratingKey = json['ratingKey']?.toString();
-        final logo = PlexMetadataDto.fromJsonWithImages(json).clearLogo;
-        if (ratingKey == null || ratingKey.isEmpty || logo == null || logo.isEmpty) continue;
-        logosByKey[ratingKey] = logo;
+        final dto = PlexMetadataDto.fromJsonWithImages(json);
+        if (dto.ratingKey.isEmpty) continue;
+        ownersByKey[dto.ratingKey] = dto;
       }
       for (final entry in missingByOwner.entries) {
-        final logo = logosByKey[entry.key];
-        if (logo == null) continue;
+        final owner = ownersByKey[entry.key];
+        if (owner == null) continue;
+        final ownerLogo = (owner.clearLogo != null && owner.clearLogo!.isNotEmpty) ? owner.clearLogo : null;
+        final ownerRating = (owner.contentRating != null && owner.contentRating!.isNotEmpty)
+            ? owner.contentRating
+            : null;
+        final ownerGenres = (owner.genre != null && owner.genre!.isNotEmpty) ? owner.genre : null;
         for (final index in entry.value) {
-          items[index] = items[index].copyWith(clearLogo: logo);
+          final current = items[index];
+          items[index] = current.copyWith(
+            clearLogo: ownerLogo,
+            contentRating: (current.contentRating == null || current.contentRating!.isEmpty) ? ownerRating : null,
+            genre: (current.genre == null || current.genre!.isEmpty) ? ownerGenres : null,
+            rating: current.rating ?? owner.rating,
+          );
         }
       }
     } catch (e, st) {
@@ -2577,15 +2602,17 @@ class PlexClient
   /// Get global hubs (home page recommendations)
   /// Returns actual home page hubs like "Recently Added Movies", "Recently Added TV", etc.
   /// This matches the official Plex client's home page layout.
-  Future<List<PlexHubDto>> _getGlobalHubs({int limit = defaultHubPreviewLimit, HubFetchDiagnostics? diagnostics}) =>
-      _fetchHubs(
-        path: _providerPromotedHubKey ?? _providerHomeHubKey ?? '/hubs',
-        queryParameters: {'count': limit, 'includeGuids': 1},
-        operation: 'Plex global hubs',
-        deadline: MediaServerTimeouts.homeHubDeadline,
-        failureLabel: 'global hubs',
-        diagnostics: diagnostics,
-      );
+  Future<List<PlexHubDto>> _getGlobalHubs({int limit = defaultHubPreviewLimit, HubFetchDiagnostics? diagnostics}) async {
+    await _ensureMediaProvidersInitialized();
+    return _fetchHubs(
+      path: _providerPromotedHubKey ?? _providerHomeHubKey ?? '/hubs',
+      queryParameters: {'count': limit, 'includeGuids': 1},
+      operation: 'Plex global hubs',
+      deadline: MediaServerTimeouts.homeHubDeadline,
+      failureLabel: 'global hubs',
+      diagnostics: diagnostics,
+    );
+  }
 
   /// Get related hubs for a specific metadata item (collections, similar, "more from" director/actor)
   Future<List<PlexHubDto>> _getRelatedHubs(String ratingKey, {int count = 10}) => _fetchHubs(

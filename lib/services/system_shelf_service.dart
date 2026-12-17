@@ -10,7 +10,9 @@ import '../media/media_item.dart';
 import '../media/media_item_types.dart';
 import '../media/media_kind.dart';
 import '../media/media_server_client.dart';
+import '../media/media_stream.dart';
 import '../utils/app_logger.dart';
+import '../utils/media_quality_labels.dart';
 import '../utils/platform_detector.dart';
 import 'jellyfin_client.dart';
 import 'plex_client.dart';
@@ -245,7 +247,7 @@ class SystemShelfService {
     List<MediaItem> continueWatchingItems,
     MediaServerClient Function(ServerId serverId) getClientForServerId, {
     bool hideSpoilers = false,
-    EpisodePosterMode episodePosterMode = EpisodePosterMode.seriesPoster,
+    EpisodePosterMode episodePosterMode = EpisodePosterMode.episodeThumbnail,
   }) async {
     final channel = _channel;
     if (channel == null || _activeOwner != profileId) return false;
@@ -394,6 +396,16 @@ class SystemShelfService {
     final contentId = _buildContentId(serverIdOrNull(item.serverId), item.id);
 
     String? posterSourceUri;
+    String? thumbnailSourceUri;
+    String? logoSourceUri;
+    final bool isWideArtwork;
+    if (_isTvosTarget) {
+      isWideArtwork = false;
+    } else if (episodePosterMode == EpisodePosterMode.episodeThumbnail) {
+      isWideArtwork = true;
+    } else {
+      isWideArtwork = item.usesWideAspectRatio(episodePosterMode);
+    }
     try {
       if (item.serverId != null) {
         final client = getClientForServerId(ServerId(item.serverId!));
@@ -406,6 +418,13 @@ class SystemShelfService {
           if (thumbPath != null) {
             posterSourceUri = client.thumbnailUrl(thumbPath, width: 600, height: 900);
           }
+        } else if (!isWideArtwork) {
+          // Season / series / movie poster mode on Android Watch Next uses 2:3
+          // portrait posters (posters cannot spoil, so skip spoiler override).
+          thumbPath = item.posterThumb(mode: episodePosterMode);
+          if (thumbPath != null) {
+            posterSourceUri = client.thumbnailUrl(thumbPath, width: 600, height: 900);
+          }
         } else {
           if (hideSpoilers && item.shouldHideSpoiler) {
             thumbPath = item.spoilerSafeArt;
@@ -413,6 +432,16 @@ class SystemShelfService {
           thumbPath ??= item.posterThumb(mode: EpisodePosterMode.episodeThumbnail, mixedHubContext: true);
           if (thumbPath != null) {
             posterSourceUri = client.thumbnailUrl(thumbPath, width: 640, height: 360);
+          }
+        }
+        if (!_isTvosTarget) {
+          final backdropPath = item.heroBackdropPaths.firstOrNull;
+          if (backdropPath != null && backdropPath.isNotEmpty) {
+            thumbnailSourceUri = client.thumbnailUrl(backdropPath, width: 1280, height: 720);
+          }
+          final logoPath = item.clearLogoPath;
+          if (logoPath != null && logoPath.isNotEmpty) {
+            logoSourceUri = client.thumbnailUrl(logoPath, width: 800, height: 310, cover: false);
           }
         }
       }
@@ -434,12 +463,37 @@ class SystemShelfService {
         ? item.lastViewedAt! * 1000
         : DateTime.now().millisecondsSinceEpoch;
 
+    final streamMeta = _extractMediaMetadata(item);
+    final releaseDate = (item.originallyAvailableAt != null && item.originallyAvailableAt!.trim().isNotEmpty)
+        ? item.originallyAvailableAt!.trim()
+        : item.year?.toString();
+    final contentRating = item.contentRating?.trim();
+    final rawScore = item.rating ?? item.ratings?.firstOrNull?.value;
+    String? reviewRating;
+    String? reviewRatingStyle;
+    if (rawScore != null && rawScore > 0) {
+      if (rawScore <= 10.0) {
+        reviewRating = rawScore.toStringAsFixed(1);
+        reviewRatingStyle = 'stars';
+      } else if (rawScore <= 100.0) {
+        reviewRating = rawScore.round().toString();
+        reviewRatingStyle = 'percentage';
+      }
+    }
+    final canonicalGenres = item.genres
+        ?.map((g) => g.trim())
+        .where((g) => g.isNotEmpty)
+        .toList(growable: false);
+
     return {
       'contentId': contentId,
       'title': title,
       'episodeTitle': episodeTitle,
       'description': item.summary,
       'posterSourceUri': posterSourceUri,
+      'posterAspectRatio': isWideArtwork ? '16:9' : '2:3',
+      'thumbnailSourceUri': ?thumbnailSourceUri,
+      'logoSourceUri': ?logoSourceUri,
       'type': item.kind.name,
       'duration': item.durationMs ?? 0,
       'lastPlaybackPosition': item.viewOffsetMs ?? 0,
@@ -447,6 +501,151 @@ class SystemShelfService {
       'seriesTitle': item.grandparentTitle,
       'seasonNumber': item.parentIndex,
       'episodeNumber': item.index,
+      'videoWidth': ?streamMeta.videoWidth,
+      'videoHeight': ?streamMeta.videoHeight,
+      'releaseDate': ?releaseDate,
+      if (contentRating != null && contentRating.isNotEmpty) 'contentRating': contentRating,
+      'reviewRating': ?reviewRating,
+      'reviewRatingStyle': ?reviewRatingStyle,
+      if (canonicalGenres != null && canonicalGenres.isNotEmpty) 'canonicalGenres': canonicalGenres,
+      'audioLanguage': ?streamMeta.audioLanguage,
+      if (streamMeta.quality.isNotEmpty) 'quality': streamMeta.quality,
+      'videoResolution': ?streamMeta.videoResolution,
+      'videoCodec': ?streamMeta.videoCodec,
+      'audioCodec': ?streamMeta.audioCodec,
+      'audioChannels': ?streamMeta.audioChannels,
+      'hdr': ?streamMeta.hdr,
     };
   }
+
+  static _ShelfMediaMetadata _extractMediaMetadata(MediaItem item) {
+    final version = selectedMediaVersion(item.mediaVersions);
+    if (version == null) return const _ShelfMediaMetadata();
+
+    final videoStream = firstMediaStreamOfKind(version, MediaStreamKind.video);
+    final audioStream = selectedAudioMediaStream(version);
+
+    int? videoWidth = (version.width != null && version.width! > 0) ? version.width : null;
+    int? videoHeight = (version.height != null && version.height! > 0) ? version.height : null;
+    if (videoHeight == null || videoWidth == null) {
+      final resHeight = version.resolutionHeight;
+      if (videoHeight == null && resHeight != null && resHeight > 0) {
+        videoHeight = resHeight;
+      }
+      if (videoWidth == null && videoHeight != null) {
+        videoWidth = switch (videoHeight) {
+          2160 => 3840,
+          1080 => 1920,
+          720 => 1280,
+          576 => 1024,
+          480 => 854,
+          _ => (videoHeight * 16 / 9).round(),
+        };
+      }
+    }
+
+    final rawRes = version.videoResolution?.trim().toLowerCase();
+    final String? videoResolution;
+    if (rawRes != null && rawRes.isNotEmpty) {
+      videoResolution = rawRes;
+    } else if (videoHeight != null && videoHeight >= 2160) {
+      videoResolution = '4k';
+    } else if (videoHeight != null && videoHeight > 0) {
+      videoResolution = '$videoHeight';
+    } else {
+      videoResolution = null;
+    }
+
+    final rawVideoCodec = (videoStream?.codec ?? version.videoCodec)?.trim().toLowerCase();
+    final videoCodec = (rawVideoCodec != null && rawVideoCodec.isNotEmpty) ? rawVideoCodec : null;
+
+    final rawAudioCodec = audioStream?.codec?.trim().toLowerCase();
+    final audioCodec = (rawAudioCodec != null && rawAudioCodec.isNotEmpty) ? rawAudioCodec : null;
+
+    final rawChannels = audioStream?.channels;
+    final audioChannels = (rawChannels != null && rawChannels > 0) ? rawChannels : null;
+
+    final String? hdr;
+    if (videoStream?.dolbyVision == true) {
+      hdr = 'dovi';
+    } else if (videoStream?.hdr == true) {
+      final trc = videoStream?.colorTrc?.trim().toLowerCase();
+      hdr = (trc != null && trc.isNotEmpty) ? trc : 'hdr';
+    } else {
+      hdr = null;
+    }
+
+    final quality = <String>[];
+    if (videoResolution == '4k' || (videoHeight != null && videoHeight >= 2160)) {
+      quality.add('4K');
+    } else if (videoHeight != null && videoHeight > 0) {
+      quality.add('${videoHeight}p');
+    } else if (videoResolution != null) {
+      final numeric = int.tryParse(videoResolution);
+      quality.add(numeric != null ? '${numeric}p' : videoResolution.toUpperCase());
+    }
+
+    if (hdr != null) {
+      quality.add(switch (hdr) {
+        'dovi' => 'DOLBY VISION',
+        'smpte2084' => 'HDR10',
+        'arib-std-b67' => 'HLG',
+        _ => hdr.toUpperCase(),
+      });
+    }
+
+    if (videoCodec != null) {
+      quality.add(videoCodec.toUpperCase());
+    }
+
+    if (audioChannels != null) {
+      if (audioChannels >= 8) {
+        quality.add('7.1');
+      } else if (audioChannels >= 6) {
+        quality.add('5.1');
+      }
+    }
+    if (audioStream != null && isAtmosAudioStream(audioStream)) {
+      quality.add('ATMOS');
+    }
+
+    final rawLang = (audioStream?.languageCode ?? audioStream?.language)?.trim();
+    final audioLanguage = (rawLang != null && rawLang.isNotEmpty) ? rawLang : null;
+
+    return _ShelfMediaMetadata(
+      videoWidth: videoWidth,
+      videoHeight: videoHeight,
+      videoResolution: videoResolution,
+      videoCodec: videoCodec,
+      audioCodec: audioCodec,
+      audioChannels: audioChannels,
+      hdr: hdr,
+      quality: quality,
+      audioLanguage: audioLanguage,
+    );
+  }
+}
+
+class _ShelfMediaMetadata {
+  final int? videoWidth;
+  final int? videoHeight;
+  final String? videoResolution;
+  final String? videoCodec;
+  final String? audioCodec;
+  final int? audioChannels;
+  final String? hdr;
+  final List<String> quality;
+  final String? audioLanguage;
+
+  const _ShelfMediaMetadata({
+    this.videoWidth,
+    this.videoHeight,
+    this.videoResolution,
+    this.videoCodec,
+    this.audioCodec,
+    this.audioChannels,
+    this.hdr,
+    this.quality = const [],
+    this.audioLanguage,
+  });
 }

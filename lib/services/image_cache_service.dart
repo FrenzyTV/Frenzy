@@ -107,7 +107,7 @@ String redactArtworkUrl(String url) => url.replaceAllMapped(_artworkCredentialPa
 /// Request header carrying the credentialed URL from
 /// [PlexImageCacheManager.getFileStream] to [_ArtworkCredentialInterceptor].
 /// Never sent: the interceptor removes it.
-const _credentialedUrlHeader = 'x-plezy-credentialed-url';
+const _credentialedUrlHeader = 'x-frenzy-credentialed-url';
 
 class _ArtworkCredentialInterceptor extends HttpInterceptor {
   const _ArtworkCredentialInterceptor();

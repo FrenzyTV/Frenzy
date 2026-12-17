@@ -256,7 +256,6 @@ class UpdateService {
     if (Platform.isWindows) {
       return findByNames(const [
         'frenzy-windows-installer.exe',
-        'plezy-windows-installer.exe',
         'frenzy-windows-x64-portable.7z',
       ]);
     }
@@ -264,18 +263,15 @@ class UpdateService {
       if (File('/etc/arch-release').existsSync()) {
         return findByNames(const [
           'frenzy-linux-x64.pkg.tar.zst',
-          'plezy-linux-x64.pkg.tar.zst',
         ]);
       }
       if (File('/etc/redhat-release').existsSync() || File('/etc/fedora-release').existsSync()) {
         return findByNames(const [
           'frenzy-linux-x64.rpm',
-          'plezy-linux-x64.rpm',
         ]);
       }
       return findByNames(const [
         'frenzy-linux-x64.deb',
-        'plezy-linux-x64.deb',
         'frenzy-linux-x64.rpm',
         'frenzy-linux-x64.pkg.tar.zst',
       ]);
