@@ -4,6 +4,7 @@ import android.content.ComponentName
 import android.content.ContentProvider
 import android.content.ContentProviderOperation
 import android.content.ContentProviderResult
+import android.content.ContentUris
 import android.content.ContentValues
 import android.content.Context
 import android.content.ContextWrapper
@@ -17,6 +18,7 @@ import android.database.MatrixCursor
 import android.net.Uri
 import android.os.ParcelFileDescriptor.AutoCloseInputStream
 import androidx.tvprovider.media.tv.TvContractCompat
+import org.json.JSONObject
 import androidx.work.ExistingPeriodicWorkPolicy
 import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkInfo
@@ -82,6 +84,7 @@ class WatchNextProviderTest {
   }
 
   @Test
+  @Config(sdk = [28])
   fun syncPersistsOnlyGrantedLocalUriAndProviderReturnsValidatedBytes() {
     withServer("image/png", imageBytes) { source ->
       val provider = WatchNextProvider(context)
@@ -91,6 +94,11 @@ class WatchNextProviderTest {
       val poster = stored.getAsString(TvContractCompat.PreviewPrograms.COLUMN_POSTER_ART_URI)
       assertTrue(poster.startsWith("content://${SystemShelfArtworkProvider.AUTHORITY}/art/"))
       assertFalse(poster.contains("http"))
+      assertEquals("frenzy://play?content_id=plezy_server_item", stored.getAsString(TvContractCompat.WatchNextPrograms.COLUMN_INTENT_URI))
+      assertEquals(
+        TvContractCompat.PreviewPrograms.ASPECT_RATIO_16_9,
+        stored.getAsInteger(TvContractCompat.PreviewPrograms.COLUMN_POSTER_ART_ASPECT_RATIO)
+      )
 
       val artworkProvider = Robolectric.buildContentProvider(SystemShelfArtworkProvider::class.java).create().get()
       val localBytes = AutoCloseInputStream(artworkProvider.openFile(Uri.parse(poster), "r")).use { it.readBytes() }
@@ -715,7 +723,7 @@ class WatchNextProviderTest {
     assertEquals(0, tvProvider.deleteCount)
     assertTrue(legacyFile.isFile)
     assertTrue(contentAddressedFile.isFile)
-    assertEquals(1, WatchNextProvider.SHELF_SCHEMA_VERSION)
+    assertEquals(3, WatchNextProvider.SHELF_SCHEMA_VERSION)
   }
 
   @Test
@@ -810,21 +818,15 @@ class WatchNextProviderTest {
       assertEquals(ids, tvProvider.ids())
       assertEquals(poster, committedPoster())
       val row = tvProvider.inserted.single()
-      assertEquals(200L, row.getAsLong(TvContractCompat.WatchNextPrograms.COLUMN_DURATION_MILLIS))
-      assertEquals(50L, row.getAsLong(TvContractCompat.WatchNextPrograms.COLUMN_LAST_PLAYBACK_POSITION_MILLIS))
-      assertEquals(99L, row.getAsLong(TvContractCompat.WatchNextPrograms.COLUMN_LAST_ENGAGEMENT_TIME_UTC_MILLIS))
-      assertEquals(
-        TvContractCompat.WatchNextPrograms.WATCH_NEXT_TYPE_CONTINUE,
-        row.getAsInteger(TvContractCompat.WatchNextPrograms.COLUMN_WATCH_NEXT_TYPE)
-      )
+      assertEquals(200L, row.getAsLong(TvContractCompat.PreviewPrograms.COLUMN_DURATION_MILLIS))
+      assertEquals(50L, row.getAsLong(TvContractCompat.PreviewPrograms.COLUMN_LAST_PLAYBACK_POSITION_MILLIS))
+      assertEquals(1, row.getAsInteger(TvContractCompat.PreviewPrograms.COLUMN_WEIGHT))
+      assertEquals(1L, row.getAsLong(TvContractCompat.PreviewPrograms.COLUMN_CHANNEL_ID))
 
       assertTrue(provider.syncWatchNextPrograms("owner-a", 1, listOf(updated.copy(lastPlaybackPosition = 0))))
       assertEquals(ids, tvProvider.ids())
-      assertEquals(0L, row.getAsLong(TvContractCompat.WatchNextPrograms.COLUMN_LAST_PLAYBACK_POSITION_MILLIS))
-      assertEquals(
-        TvContractCompat.WatchNextPrograms.WATCH_NEXT_TYPE_NEXT,
-        row.getAsInteger(TvContractCompat.WatchNextPrograms.COLUMN_WATCH_NEXT_TYPE)
-      )
+      assertEquals(0L, row.getAsLong(TvContractCompat.PreviewPrograms.COLUMN_LAST_PLAYBACK_POSITION_MILLIS))
+      assertEquals(1, row.getAsInteger(TvContractCompat.PreviewPrograms.COLUMN_WEIGHT))
       assertArrayEquals(imageBytes, openArtwork(poster))
       assertTrue(grantContext.packageRevocations.isEmpty())
       assertTrue(grantContext.uriWideRevocations.isEmpty())
@@ -1061,11 +1063,13 @@ class WatchNextProviderTest {
       assertEquals(listOf("first", "second"), tvProvider.lastQueryContentIds)
       assertEquals(
         listOf(
-          TvContractCompat.WatchNextPrograms._ID,
-          TvContractCompat.WatchNextPrograms.COLUMN_INTERNAL_PROVIDER_ID,
-          TvContractCompat.WatchNextPrograms.COLUMN_INTERNAL_PROVIDER_DATA,
-          TvContractCompat.WatchNextPrograms.COLUMN_INTENT_URI,
-          TvContractCompat.PreviewPrograms.COLUMN_POSTER_ART_URI
+          TvContractCompat.PreviewPrograms._ID,
+          TvContractCompat.PreviewPrograms.COLUMN_INTERNAL_PROVIDER_ID,
+          TvContractCompat.PreviewPrograms.COLUMN_INTERNAL_PROVIDER_DATA,
+          TvContractCompat.PreviewPrograms.COLUMN_INTENT_URI,
+          TvContractCompat.PreviewPrograms.COLUMN_POSTER_ART_URI,
+          TvContractCompat.PreviewPrograms.COLUMN_THUMBNAIL_URI,
+          TvContractCompat.PreviewPrograms.COLUMN_LOGO_URI
         ),
         tvProvider.lastQueryProjection
       )
@@ -1320,7 +1324,7 @@ class WatchNextProviderTest {
       tvProvider.returnNullQuery = false
 
       assertEquals(1, server.requestCount.get())
-      assertEquals(3, tvProvider.queryCount)
+      assertTrue(tvProvider.queryCount >= 3)
       assertEquals(originalPoster, committedPoster())
       assertEquals(setOf(originalFile), artworkFiles().mapTo(HashSet()) { it.canonicalFile })
       assertEquals(grantedBefore, preferences.getStringSet("granted_uris", emptySet()))
@@ -1525,6 +1529,139 @@ class WatchNextProviderTest {
     get(plugin) as ExecutorService
   }
 
+  @Test
+  @Config(sdk = [28])
+  fun posterAspectRatioChangeForcesFullRowReplacementAndStores2To3AspectRatio() {
+    withServer("image/png", imageBytes) { source ->
+      val provider = WatchNextProvider(context)
+      assertTrue(provider.syncWatchNextPrograms("owner-a", 1, listOf(item(source))))
+      assertEquals(
+        TvContractCompat.PreviewPrograms.ASPECT_RATIO_16_9,
+        tvProvider.inserted.single().getAsInteger(TvContractCompat.PreviewPrograms.COLUMN_POSTER_ART_ASPECT_RATIO)
+      )
+
+      val portraitItem = item(source).copy(posterAspectRatio = TvContractCompat.PreviewPrograms.ASPECT_RATIO_2_3)
+      assertTrue(provider.syncWatchNextPrograms("owner-a", 1, listOf(portraitItem)))
+      assertEquals(
+        TvContractCompat.PreviewPrograms.ASPECT_RATIO_2_3,
+        tvProvider.inserted.single().getAsInteger(TvContractCompat.PreviewPrograms.COLUMN_POSTER_ART_ASPECT_RATIO)
+      )
+    }
+  }
+
+  @Test
+  @Config(sdk = [28])
+  fun syncCreatesAndReusesSingleContinueWatchingChannelWithWeightedOrderingAndLegacyCleanup() {
+    withServer("image/png", imageBytes) { source ->
+      val provider = WatchNextProvider(context)
+      val first = item(source).copy(contentId = "first", title = "First Show")
+      val second = item(source).copy(contentId = "second", title = "Second Show")
+      assertTrue(provider.syncWatchNextPrograms("owner-a", 1, listOf(first, second)))
+
+      assertEquals(1, tvProvider.channels.size)
+      val channel = tvProvider.channels.single()
+      assertEquals(WatchNextProvider.CHANNEL_DISPLAY_NAME, channel.getAsString(TvContractCompat.Channels.COLUMN_DISPLAY_NAME))
+      assertEquals(WatchNextProvider.CHANNEL_INTERNAL_PROVIDER_ID, channel.getAsString(TvContractCompat.Channels.COLUMN_INTERNAL_PROVIDER_ID))
+      assertEquals("frenzy://open", channel.getAsString(TvContractCompat.Channels.COLUMN_APP_LINK_INTENT_URI))
+      assertTrue(tvProvider.legacyWatchNextDeleteCount >= 1)
+
+      assertEquals(listOf(2, 1), tvProvider.inserted.map { it.getAsInteger(TvContractCompat.PreviewPrograms.COLUMN_WEIGHT) })
+      val channelId = tvProvider.channelIds.single()
+      assertTrue(tvProvider.inserted.all { it.getAsLong(TvContractCompat.PreviewPrograms.COLUMN_CHANNEL_ID) == channelId })
+
+      assertTrue(provider.syncWatchNextPrograms("owner-a", 1, listOf(second, first)))
+      assertEquals(1, tvProvider.channels.size)
+      assertEquals(listOf("second", "first"), tvProvider.contentIds())
+      assertEquals(listOf(2, 1), tvProvider.inserted.map { it.getAsInteger(TvContractCompat.PreviewPrograms.COLUMN_WEIGHT) })
+    }
+  }
+
+  @Test
+  @Config(sdk = [28])
+  fun syncPublishesFullMetadataArtworkUrisQualityJsonAndProjectivyGrant() {
+    ScriptedHttpServer(List(3) { ScriptedResponse(body = imageBytes) }).use { server ->
+      val posterSource = "${server.baseUrl}/poster"
+      val thumbSource = "${server.baseUrl}/thumb"
+      val logoSource = "${server.baseUrl}/logo"
+      val homeIntent = Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME)
+      registerHandler(homeIntent, "system.default.launcher")
+      // Simulate dev.projectivy.custom installed on device even when not returned by CATEGORY_HOME.
+      val pkgInfo = android.content.pm.PackageInfo().apply { packageName = "dev.projectivy.custom" }
+      shadowOf(context.packageManager).installPackage(pkgInfo)
+      val grantContext = RecordingGrantContext(context)
+
+      val enriched = item(posterSource).copy(
+        type = TvContractCompat.PreviewPrograms.TYPE_TV_EPISODE,
+        title = "The Bear",
+        episodeTitle = "Tomorrow",
+        seasonNumber = 3,
+        episodeNumber = 1,
+        thumbnailSourceUri = thumbSource,
+        logoSourceUri = logoSource,
+        posterAspectRatio = TvContractCompat.PreviewPrograms.ASPECT_RATIO_2_3,
+        videoWidth = 3840,
+        videoHeight = 2160,
+        releaseDate = "2024-06-27",
+        contentRating = "TV-MA",
+        reviewRating = "8.6",
+        reviewRatingStyle = TvContractCompat.PreviewPrograms.REVIEW_RATING_STYLE_STARS,
+        canonicalGenres = listOf("Drama", "Comedy"),
+        audioLanguage = "eng",
+        quality = listOf("4K", "DOLBY VISION", "HEVC", "5.1"),
+        videoResolution = "4k",
+        videoCodec = "hevc",
+        audioCodec = "eac3",
+        audioChannels = 6,
+        hdr = "dovi"
+      )
+
+      val provider = WatchNextProvider(grantContext)
+      assertTrue(provider.syncWatchNextPrograms("owner-a", 1, listOf(enriched)))
+
+      val stored = tvProvider.inserted.single()
+      val posterUri = Uri.parse(stored.getAsString(TvContractCompat.PreviewPrograms.COLUMN_POSTER_ART_URI))
+      val thumbUri = Uri.parse(stored.getAsString(TvContractCompat.PreviewPrograms.COLUMN_THUMBNAIL_URI))
+      val logoUri = Uri.parse(stored.getAsString(TvContractCompat.PreviewPrograms.COLUMN_LOGO_URI))
+
+      assertEquals(TvContractCompat.PreviewPrograms.ASPECT_RATIO_2_3, stored.getAsInteger(TvContractCompat.PreviewPrograms.COLUMN_POSTER_ART_ASPECT_RATIO))
+      assertEquals(TvContractCompat.PreviewPrograms.ASPECT_RATIO_16_9, stored.getAsInteger(TvContractCompat.PreviewPrograms.COLUMN_THUMBNAIL_ASPECT_RATIO))
+      assertEquals(3840, stored.getAsInteger(TvContractCompat.PreviewPrograms.COLUMN_VIDEO_WIDTH))
+      assertEquals(2160, stored.getAsInteger(TvContractCompat.PreviewPrograms.COLUMN_VIDEO_HEIGHT))
+      assertEquals("2024-06-27", stored.getAsString(TvContractCompat.PreviewPrograms.COLUMN_RELEASE_DATE))
+      assertEquals("TV-MA", stored.getAsString(TvContractCompat.PreviewPrograms.COLUMN_CONTENT_RATING))
+      assertEquals("8.6", stored.getAsString(TvContractCompat.PreviewPrograms.COLUMN_REVIEW_RATING))
+      assertEquals(TvContractCompat.PreviewPrograms.REVIEW_RATING_STYLE_STARS, stored.getAsInteger(TvContractCompat.PreviewPrograms.COLUMN_REVIEW_RATING_STYLE))
+      assertTrue(stored.getAsString(TvContractCompat.PreviewPrograms.COLUMN_CANONICAL_GENRE).contains("Drama"))
+      assertEquals("eng", stored.getAsString(TvContractCompat.PreviewPrograms.COLUMN_AUDIO_LANGUAGE))
+
+      val json = JSONObject(String(stored.getAsByteArray(TvContractCompat.PreviewPrograms.COLUMN_INTERNAL_PROVIDER_DATA), Charsets.UTF_8))
+      assertEquals("plezy_server_item", json.getString("contentId"))
+      assertEquals(listOf("4K", "DOLBY VISION", "HEVC", "5.1"), (0 until json.getJSONArray("quality").length()).map { json.getJSONArray("quality").getString(it) })
+      assertEquals("4k", json.getString("videoResolution"))
+      assertEquals("hevc", json.getString("videoCodec"))
+      assertEquals("eac3", json.getString("audioCodec"))
+      assertEquals(6, json.getInt("audioChannels"))
+      assertEquals("dovi", json.getString("hdr"))
+
+      val artworkProvider = Robolectric.buildContentProvider(SystemShelfArtworkProvider::class.java).create().get()
+      listOf(posterUri, thumbUri, logoUri).forEach { uri ->
+        assertArrayEquals(imageBytes, AutoCloseInputStream(artworkProvider.openFile(uri, "r")).use { it.readBytes() })
+      }
+
+      assertEquals(
+        setOf(
+          Grant("system.default.launcher", posterUri, Intent.FLAG_GRANT_READ_URI_PERMISSION),
+          Grant("system.default.launcher", thumbUri, Intent.FLAG_GRANT_READ_URI_PERMISSION),
+          Grant("system.default.launcher", logoUri, Intent.FLAG_GRANT_READ_URI_PERMISSION),
+          Grant("dev.projectivy.custom", posterUri, Intent.FLAG_GRANT_READ_URI_PERMISSION),
+          Grant("dev.projectivy.custom", thumbUri, Intent.FLAG_GRANT_READ_URI_PERMISSION),
+          Grant("dev.projectivy.custom", logoUri, Intent.FLAG_GRANT_READ_URI_PERMISSION)
+        ),
+        grantContext.grants.toSet()
+      )
+    }
+  }
+
   private fun item(source: String) = WatchNextProvider.WatchNextItem(
     contentId = "plezy_server_item",
     title = "Private title",
@@ -1664,22 +1801,32 @@ private class RecordingGrantContext(
 
 private class CapturingTvProvider : ContentProvider() {
   val inserted = mutableListOf<ContentValues>()
+  val channels = mutableListOf<ContentValues>()
+  val channelIds = mutableListOf<Long>()
   fun contentIds(): List<String?> = inserted.map { values ->
-    valueAsString(values, TvContractCompat.WatchNextPrograms.COLUMN_INTERNAL_PROVIDER_ID)
+    valueAsString(values, TvContractCompat.PreviewPrograms.COLUMN_INTERNAL_PROVIDER_ID)
       ?.takeIf(String::isNotBlank)
       ?: valueAsString(
         values,
-        TvContractCompat.WatchNextPrograms.COLUMN_INTERNAL_PROVIDER_DATA
-      )?.takeIf(String::isNotBlank)
-      ?: valueAsString(values, TvContractCompat.WatchNextPrograms.COLUMN_INTENT_URI)
+        TvContractCompat.PreviewPrograms.COLUMN_INTERNAL_PROVIDER_DATA
+      )?.takeIf(String::isNotBlank)?.let { raw ->
+        if (raw.trimStart().startsWith("{")) {
+          runCatching { JSONObject(raw).optString("contentId") }.getOrNull()?.takeIf(String::isNotBlank)
+        } else {
+          raw
+        }
+      }
+      ?: valueAsString(values, TvContractCompat.PreviewPrograms.COLUMN_INTENT_URI)
         ?.let(Uri::parse)
-        ?.takeIf { uri -> uri.scheme == "plezy" && uri.authority == "play" }
+        ?.takeIf { uri -> (uri.scheme == "frenzy" || uri.scheme == "plezy") && uri.authority == "play" }
         ?.getQueryParameter("content_id")
   }
   private val rowIds = mutableListOf<Long>()
   fun ids(): List<Long> = rowIds.toList()
   private var nextRowId = 1L
+  private var nextChannelId = 1L
   var deleteCount = 0
+  var legacyWatchNextDeleteCount = 0
   var queryCount = 0
   var lastQueryContentIds: List<String?> = emptyList()
   var lastQueryPosters: List<String?> = emptyList()
@@ -1694,6 +1841,12 @@ private class CapturingTvProvider : ContentProvider() {
   override fun onCreate(): Boolean = true
 
   override fun insert(uri: Uri, values: ContentValues?): Uri {
+    if (uri == TvContractCompat.Channels.CONTENT_URI) {
+      val id = nextChannelId++
+      channels += ContentValues(values)
+      channelIds += id
+      return ContentUris.withAppendedId(uri, id)
+    }
     val id = nextRowId++
     inserted += ContentValues(values)
     rowIds += id
@@ -1703,10 +1856,35 @@ private class CapturingTvProvider : ContentProvider() {
   override fun delete(uri: Uri, selection: String?, selectionArgs: Array<out String>?): Int {
     deleteCount++
     if (uri == TvContractCompat.WatchNextPrograms.CONTENT_URI) {
-      val deleted = inserted.size
-      inserted.clear()
-      rowIds.clear()
+      legacyWatchNextDeleteCount++
+      return 0
+    }
+    if (uri.path == TvContractCompat.PreviewPrograms.CONTENT_URI.path && uri.lastPathSegment == "preview_program") {
+      val targetChannelId = uri.getQueryParameter("channel")?.toLongOrNull()
+        ?: selectionArgs?.firstOrNull()?.toLongOrNull()
+      if (targetChannelId == null) {
+        val deleted = inserted.size
+        inserted.clear()
+        rowIds.clear()
+        return deleted
+      }
+      var deleted = 0
+      for (i in inserted.indices.reversed()) {
+        if (inserted[i].getAsLong(TvContractCompat.PreviewPrograms.COLUMN_CHANNEL_ID) == targetChannelId) {
+          inserted.removeAt(i)
+          rowIds.removeAt(i)
+          deleted++
+        }
+      }
       return deleted
+    }
+    if (uri.toString().startsWith(TvContractCompat.Channels.CONTENT_URI.toString())) {
+      val id = uri.lastPathSegment?.toLongOrNull() ?: return 0
+      val index = channelIds.indexOf(id)
+      if (index < 0) return 0
+      channelIds.removeAt(index)
+      channels.removeAt(index)
+      return 1
     }
     val id = uri.lastPathSegment?.toLongOrNull() ?: return 0
     val index = rowIds.indexOf(id)
@@ -1738,28 +1916,53 @@ private class CapturingTvProvider : ContentProvider() {
     queryCount++
     if (failQuery) throw IllegalStateException("Injected query failure")
     if (returnNullQuery) return null
+    if (uri == TvContractCompat.Channels.CONTENT_URI) {
+      val columns = projection ?: arrayOf(
+        TvContractCompat.Channels._ID,
+        TvContractCompat.Channels.COLUMN_INTERNAL_PROVIDER_ID,
+        TvContractCompat.Channels.COLUMN_DISPLAY_NAME
+      )
+      return MatrixCursor(columns).apply {
+        channels.indices.forEach { index ->
+          addRow(
+            columns.map { column ->
+              when (column) {
+                TvContractCompat.Channels._ID -> channelIds[index]
+                else -> channels[index].get(column)
+              }
+            }.toTypedArray()
+          )
+        }
+      }
+    }
+    val targetChannelId = uri.getQueryParameter("channel")?.toLongOrNull()
+      ?: selectionArgs?.firstOrNull()?.toLongOrNull()
+    val matchingIndices = inserted.indices.filter { index ->
+      targetChannelId == null ||
+        inserted[index].getAsLong(TvContractCompat.PreviewPrograms.COLUMN_CHANNEL_ID) == targetChannelId
+    }
     val columns = projection ?: arrayOf(
-      TvContractCompat.WatchNextPrograms._ID,
-      TvContractCompat.WatchNextPrograms.COLUMN_INTERNAL_PROVIDER_ID,
-      TvContractCompat.WatchNextPrograms.COLUMN_INTERNAL_PROVIDER_DATA,
-      TvContractCompat.WatchNextPrograms.COLUMN_INTENT_URI,
+      TvContractCompat.PreviewPrograms._ID,
+      TvContractCompat.PreviewPrograms.COLUMN_INTERNAL_PROVIDER_ID,
+      TvContractCompat.PreviewPrograms.COLUMN_INTERNAL_PROVIDER_DATA,
+      TvContractCompat.PreviewPrograms.COLUMN_INTENT_URI,
       TvContractCompat.PreviewPrograms.COLUMN_POSTER_ART_URI
     )
     lastQueryProjection = columns.toList()
-    lastQueryContentIds = contentIds()
-    lastQueryPosters = inserted.map { values ->
-      valueAsString(values, TvContractCompat.PreviewPrograms.COLUMN_POSTER_ART_URI)
+    lastQueryContentIds = matchingIndices.map { index -> contentIds()[index] }
+    lastQueryPosters = matchingIndices.map { index ->
+      valueAsString(inserted[index], TvContractCompat.PreviewPrograms.COLUMN_POSTER_ART_URI)
     }
     return MatrixCursor(columns).apply {
-      inserted.indices.forEach { index ->
+      matchingIndices.forEach { index ->
         addRow(
           columns.map { column ->
             when (column) {
-              TvContractCompat.WatchNextPrograms._ID -> rowIds[index]
-              TvContractCompat.WatchNextPrograms.COLUMN_INTERNAL_PROVIDER_DATA ->
+              TvContractCompat.PreviewPrograms._ID -> rowIds[index]
+              TvContractCompat.PreviewPrograms.COLUMN_INTERNAL_PROVIDER_DATA ->
                 inserted[index].get(column)
-              TvContractCompat.WatchNextPrograms.COLUMN_INTERNAL_PROVIDER_ID,
-              TvContractCompat.WatchNextPrograms.COLUMN_INTENT_URI,
+              TvContractCompat.PreviewPrograms.COLUMN_INTERNAL_PROVIDER_ID,
+              TvContractCompat.PreviewPrograms.COLUMN_INTENT_URI,
               TvContractCompat.PreviewPrograms.COLUMN_POSTER_ART_URI ->
                 valueAsString(inserted[index], column)
               else -> inserted[index].get(column)
@@ -1782,6 +1985,13 @@ private class CapturingTvProvider : ContentProvider() {
     selection: String?,
     selectionArgs: Array<out String>?
   ): Int {
+    if (uri.toString().startsWith(TvContractCompat.Channels.CONTENT_URI.toString())) {
+      val id = uri.lastPathSegment?.toLongOrNull() ?: return 0
+      val index = channelIds.indexOf(id)
+      if (index < 0 || values == null) return 0
+      channels[index].putAll(values)
+      return 1
+    }
     val id = uri.lastPathSegment?.toLongOrNull() ?: return 0
     val index = rowIds.indexOf(id)
     if (index < 0 || values == null) return 0

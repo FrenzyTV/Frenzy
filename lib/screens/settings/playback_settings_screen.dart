@@ -608,7 +608,7 @@ class PlaybackSettingsScreen extends StatelessWidget {
     pref: SettingsService.disableDolbyVision,
     icon: Symbols.hdr_on_rounded,
     title: 'Prioritize HDR over Dolby Vision',
-    subtitle: 'Force hybrid Dolby Vision files to play in HDR10/HLG instead of DV (Profile 5 stays DV)',
+    subtitle: 'Force hybrid Dolby Vision files to play in HDR10/HLG instead of DV (falls back to DV if no HDR layer)',
   );
 
   Widget _dvConversionModeTile() => SettingSelectionTile<DvConversionModePreference>(

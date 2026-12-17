@@ -20,19 +20,26 @@ import java.util.concurrent.Executors
 import java.util.concurrent.ScheduledExecutorService
 import java.util.concurrent.TimeUnit
 
+import com.edde746.plezy.PlezyEngineManager
+
 class SystemShelfArtworkProvider : ContentProvider() {
   companion object {
     const val AUTHORITY = "com.frenzytv.frenzy.systemshelf.artwork"
   }
 
-  override fun onCreate(): Boolean = context != null
+  override fun onCreate(): Boolean {
+    val ctx = context ?: return false
+    // When TV launchers open the Continue Watching channel artwork, pre-warm Frenzy's
+    // FlutterEngine and server connections in the background before any card is clicked.
+    PlezyEngineManager.prewarmInBackground(ctx)
+    return true
+  }
 
   /**
-   * The provider is not exported, so the framework admits a cross-process caller only when it
-   * holds a read grant for this exact URI. Grants are issued by [WatchNextProvider] to the
-   * packages that declare a HOME activity; do not re-derive the consumer here, because a device
-   * whose HOME launcher is not the resolved default (Fire OS, or any device with several
-   * launchers and no default) has no single package to compare against.
+   * The provider requires `android.permission.READ_TV_LISTINGS` or an explicit URI read grant
+   * issued by [WatchNextProvider] to packages declaring a HOME activity. Keeping `READ_TV_LISTINGS`
+   * allows TV launchers like Projectivy to load artwork even across launcher restarts or reboots
+   * before volatile URI grants are refreshed.
    */
   override fun openFile(uri: Uri, mode: String): ParcelFileDescriptor {
     if (mode != "r") throw FileNotFoundException("Read-only artwork")
@@ -77,9 +84,9 @@ internal class SystemShelfSyncSession(
 internal class SystemShelfArtworkStore(private val cacheDir: File) {
   companion object {
     const val MAX_IMAGE_BYTES = 2 * 1024 * 1024
-    const val MAX_SYNC_BYTES = 8 * 1024 * 1024
+    const val MAX_SYNC_BYTES = 24 * 1024 * 1024
     const val MAX_ITEMS = 20
-    const val MAX_SYNC_DURATION_MS = 10_000L
+    const val MAX_SYNC_DURATION_MS = 25_000L
     const val CONNECT_TIMEOUT_MS = 2_500
     const val READ_TIMEOUT_MS = 2_500
     private val opaquePart = Regex("^[a-f0-9]{64}$")

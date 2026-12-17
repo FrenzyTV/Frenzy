@@ -186,19 +186,52 @@ class WatchNextPlugin() :
       "episode" -> TvContractCompat.WatchNextPrograms.TYPE_TV_EPISODE
       else -> TvContractCompat.WatchNextPrograms.TYPE_MOVIE
     }
+    val posterAspectRatio = when ((data["posterAspectRatio"] as? String)?.trim()) {
+      "2:3" -> TvContractCompat.PreviewPrograms.ASPECT_RATIO_2_3
+      else -> TvContractCompat.PreviewPrograms.ASPECT_RATIO_16_9
+    }
+    val reviewRatingStyle = when ((data["reviewRatingStyle"] as? String)?.lowercase()) {
+      "percentage" -> TvContractCompat.PreviewPrograms.REVIEW_RATING_STYLE_PERCENTAGE
+      "thumbs_up_down" -> TvContractCompat.PreviewPrograms.REVIEW_RATING_STYLE_THUMBS_UP_DOWN
+      else -> TvContractCompat.PreviewPrograms.REVIEW_RATING_STYLE_STARS
+    }
+    val canonicalGenres = (data["canonicalGenres"] as? List<*>)
+      ?.mapNotNull { (it as? String)?.trim()?.takeIf(String::isNotBlank) }
+      .orEmpty()
+    val quality = (data["quality"] as? List<*>)
+      ?.mapNotNull { (it as? String)?.trim()?.takeIf(String::isNotBlank) }
+      .orEmpty()
+
     return WatchNextProvider.WatchNextItem(
       contentId = contentId,
       title = title,
       episodeTitle = data["episodeTitle"] as? String,
       description = data["description"] as? String,
       posterSourceUri = data["posterSourceUri"] as? String,
+      thumbnailSourceUri = (data["thumbnailSourceUri"] as? String)?.trim()?.takeIf(String::isNotBlank),
+      logoSourceUri = (data["logoSourceUri"] as? String)?.trim()?.takeIf(String::isNotBlank),
       type = type,
       duration = (data["duration"] as? Number)?.toLong() ?: 0L,
       lastPlaybackPosition = (data["lastPlaybackPosition"] as? Number)?.toLong() ?: 0L,
       lastEngagementTime = (data["lastEngagementTime"] as? Number)?.toLong() ?: System.currentTimeMillis(),
       seriesTitle = data["seriesTitle"] as? String,
       seasonNumber = (data["seasonNumber"] as? Number)?.toInt(),
-      episodeNumber = (data["episodeNumber"] as? Number)?.toInt()
+      episodeNumber = (data["episodeNumber"] as? Number)?.toInt(),
+      posterAspectRatio = posterAspectRatio,
+      videoWidth = (data["videoWidth"] as? Number)?.toInt()?.takeIf { it > 0 },
+      videoHeight = (data["videoHeight"] as? Number)?.toInt()?.takeIf { it > 0 },
+      releaseDate = (data["releaseDate"] as? String)?.trim()?.takeIf(String::isNotBlank),
+      contentRating = (data["contentRating"] as? String)?.trim()?.takeIf(String::isNotBlank),
+      reviewRating = (data["reviewRating"] as? String)?.trim()?.takeIf(String::isNotBlank),
+      reviewRatingStyle = reviewRatingStyle,
+      canonicalGenres = canonicalGenres,
+      audioLanguage = (data["audioLanguage"] as? String)?.trim()?.takeIf(String::isNotBlank),
+      quality = quality,
+      videoResolution = (data["videoResolution"] as? String)?.trim()?.takeIf(String::isNotBlank),
+      videoCodec = (data["videoCodec"] as? String)?.trim()?.takeIf(String::isNotBlank),
+      audioCodec = (data["audioCodec"] as? String)?.trim()?.takeIf(String::isNotBlank),
+      audioChannels = (data["audioChannels"] as? Number)?.toInt()?.takeIf { it > 0 },
+      hdr = (data["hdr"] as? String)?.trim()?.takeIf(String::isNotBlank)
     )
   }
 }

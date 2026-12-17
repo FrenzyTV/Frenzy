@@ -85,7 +85,8 @@ class DoviConvertingTrackOutput(
       val codecs = format.codecs
       val hybridProfile = hybridDvProfile(codecs)
       val activeMode = effectiveMode
-      val shouldProcess = (forceHdrOverDv && hybridProfile != null) ||
+      val canStripToHdr = hybridProfile != null && hasHdrBaseLayer(format, hybridProfile)
+      val shouldProcess = (forceHdrOverDv && canStripToHdr) ||
         (activeMode != DvConversionMode.DISABLED && hybridProfile == 7)
       if (shouldProcess && hybridProfile != null) {
         val codecString = codecs ?: ""
@@ -597,6 +598,16 @@ class DoviConvertingTrackOutput(
       normalized.startsWith("dvhe.08") || normalized.startsWith("dvh1.08") -> 8
       else -> null
     }
+  }
+
+  private fun hasHdrBaseLayer(format: Format, profile: Int): Boolean {
+    // Profile 7 always carries an HDR10 base layer.
+    if (profile == 7) return true
+    val transfer = format.colorInfo?.colorTransfer ?: Format.NO_VALUE
+    // If transfer is unknown (Format.NO_VALUE), assume Profile 8.1 HDR10 unless
+    // explicitly tagged as SDR/non-HDR so MKVs without Colour tags still honour HDR priority.
+    if (transfer == Format.NO_VALUE) return true
+    return transfer == C.COLOR_TRANSFER_ST2084 || transfer == C.COLOR_TRANSFER_HLG
   }
 
   private fun classifyNal(data: ByteArray, offset: Int, len: Int, convertRpu: Boolean): NalAction {

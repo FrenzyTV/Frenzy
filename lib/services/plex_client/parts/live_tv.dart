@@ -217,6 +217,7 @@ mixin _PlexLiveTvClientMethods on _PlexClientInternals implements LiveTvSupport,
       ).where((ch) => ch.key.isNotEmpty).toList();
     }
 
+    await _ensureMediaProvidersInitialized();
     final allChannels = <LiveTvChannel>[];
     for (final provider in _epgProvidersForLineup(lineup)) {
       final isCloudGuide = provider.identifier.startsWith('tv.plex.providers.epg');
@@ -250,6 +251,7 @@ mixin _PlexLiveTvClientMethods on _PlexClientInternals implements LiveTvSupport,
 
   /// Return EPG providers (already parsed from /media/providers during initialization)
   Future<List<PlexEpgProvider>> _discoverEpgProviders() async {
+    await _ensureMediaProvidersInitialized();
     return _providerEpg;
   }
 

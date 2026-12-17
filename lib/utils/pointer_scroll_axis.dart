@@ -1,6 +1,11 @@
+import 'dart:async';
+import 'dart:io' show Platform;
+
 import 'package:flutter/gestures.dart';
+import 'package:flutter/scheduler.dart';
 import 'package:flutter/widgets.dart';
 
+import '../services/activity_attachment_service.dart';
 import 'memory_pressure_breadcrumbs.dart';
 import 'semantics_tree_gate.dart';
 
@@ -55,10 +60,78 @@ mixin PointerScrollAxisLock on GestureBinding {
   }
 }
 
-/// The app's binding: installs [PointerScrollAxisLock], [SemanticsTreeGate] and
-/// [MemoryPressureBreadcrumbs].
+/// Pumps scheduled frames via [PlatformDispatcher.scheduleWarmUpFrame] when
+/// Android launches the FlutterEngine headlessly without an attached Activity
+/// or VSync surface, stopping as soon as [ActivityAttachmentService.isAttached]
+/// becomes true.
+mixin HeadlessFramePump on SchedulerBinding {
+  Timer? _headlessFrameTimer;
+  bool _headlessDirty = false;
+
+  @override
+  void initInstances() {
+    super.initInstances();
+    ActivityAttachmentService.instance.addListener(_onActivityAttachmentChanged);
+  }
+
+  void _onActivityAttachmentChanged() {
+    if (ActivityAttachmentService.instance.isAttached) {
+      _headlessFrameTimer?.cancel();
+      _headlessFrameTimer = null;
+      _headlessDirty = false;
+      return;
+    }
+    if (_headlessDirty) {
+      _armHeadlessFrameTimer();
+    }
+  }
+
+  void _armHeadlessFrameTimer() {
+    if (_headlessFrameTimer != null) return;
+    _headlessFrameTimer = Timer(const Duration(milliseconds: 16), () {
+      _headlessFrameTimer = null;
+      if (!Platform.isAndroid || ActivityAttachmentService.instance.isAttached) {
+        _headlessDirty = false;
+        return;
+      }
+      if (!_headlessDirty || schedulerPhase != SchedulerPhase.idle) return;
+      _headlessDirty = false;
+      platformDispatcher.scheduleWarmUpFrame(
+        beginFrame: () {
+          if (schedulerPhase == SchedulerPhase.idle) {
+            handleBeginFrame(null);
+          }
+        },
+        drawFrame: () {
+          if (schedulerPhase == SchedulerPhase.midFrameMicrotasks) {
+            handleDrawFrame();
+          }
+          resetEpoch();
+        },
+      );
+    });
+  }
+
+  @override
+  void scheduleFrame() {
+    super.scheduleFrame();
+    if (!Platform.isAndroid) return;
+    // Before an Activity/Surface exists, WidgetsBinding.framesEnabled is false
+    // (`_readyToProduceFrames == false`), so super.scheduleFrame() is a no-op.
+    // Track dirty frames and pump them via Flutter's warm-up frame path until attached.
+    if (!ActivityAttachmentService.instance.isAttached) {
+      _headlessDirty = true;
+      _armHeadlessFrameTimer();
+    } else if (!framesEnabled) {
+      _headlessDirty = true;
+    }
+  }
+}
+
+/// The app's binding: installs [PointerScrollAxisLock], [SemanticsTreeGate],
+/// [MemoryPressureBreadcrumbs] and [HeadlessFramePump].
 class PlezyWidgetsBinding extends WidgetsFlutterBinding
-    with PointerScrollAxisLock, SemanticsTreeGate, MemoryPressureBreadcrumbs {
+    with PointerScrollAxisLock, SemanticsTreeGate, MemoryPressureBreadcrumbs, HeadlessFramePump {
   static bool _initialized = false;
 
   /// Creates the binding on first call and returns it afterwards, mirroring

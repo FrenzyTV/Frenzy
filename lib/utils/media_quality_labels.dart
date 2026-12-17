@@ -6,21 +6,21 @@ import 'resolution_label.dart';
 import 'formatters.dart';
 
 List<String> buildMediaQualityLabels(MediaItem item, {int versionIndex = 0}) {
-  final version = _selectedVersion(item.mediaVersions, versionIndex);
+  final version = selectedMediaVersion(item.mediaVersions, versionIndex: versionIndex);
   if (version == null) return const [];
 
   final labels = <String>[];
   final resolution = _formatResolution(version);
   if (resolution != null) labels.add(resolution);
 
-  final video = _firstStreamOfKind(version, MediaStreamKind.video);
+  final video = firstMediaStreamOfKind(version, MediaStreamKind.video);
   if (video?.dolbyVision == true) {
     labels.add(_formatDolbyVision(video!));
   } else if (video?.hdr == true) {
     labels.add('HDR');
   }
 
-  final audio = _selectedAudioStream(version);
+  final audio = selectedAudioMediaStream(version);
   final audioLabel = _formatAudio(audio);
   if (audioLabel != null) labels.add(audioLabel);
 
@@ -30,14 +30,14 @@ List<String> buildMediaQualityLabels(MediaItem item, {int versionIndex = 0}) {
 /// Resolution, video codec, and dynamic range — the picture half of
 /// [buildMediaQualityLabels], for a line that names the audio track separately.
 List<String> buildMediaVideoLabels(MediaItem item, {int versionIndex = 0, int? partIndex}) {
-  final version = _selectedVersion(item.mediaVersions, versionIndex);
+  final version = selectedMediaVersion(item.mediaVersions, versionIndex: versionIndex);
   if (version == null) return const [];
 
   final labels = <String>[];
   final resolution = _formatResolution(version);
   if (resolution != null) labels.add(resolution);
 
-  final video = _firstStreamOfKind(version, MediaStreamKind.video, partIndex: partIndex);
+  final video = firstMediaStreamOfKind(version, MediaStreamKind.video, partIndex: partIndex);
   final codec = (video?.codec ?? version.videoCodec)?.trim();
   if (codec != null && codec.isNotEmpty) labels.add(CodecUtils.formatVideoCodec(codec));
 
@@ -51,7 +51,7 @@ List<String> buildMediaVideoLabels(MediaItem item, {int versionIndex = 0, int? p
 }
 
 String? buildMediaSizeLabel(MediaItem item, {int versionIndex = 0}) {
-  final version = _selectedVersion(item.mediaVersions, versionIndex);
+  final version = selectedMediaVersion(item.mediaVersions, versionIndex: versionIndex);
   if (version == null || version.parts.isEmpty) return null;
 
   var totalBytes = 0;
@@ -69,7 +69,7 @@ String _formatDolbyVision(MediaStream stream) {
   return profile == null || profile <= 0 ? 'DV' : 'DV P$profile';
 }
 
-MediaVersion? _selectedVersion(List<MediaVersion>? versions, int versionIndex) {
+MediaVersion? selectedMediaVersion(List<MediaVersion>? versions, {int versionIndex = 0}) {
   if (versions == null || versions.isEmpty) return null;
   if (versionIndex >= 0 && versionIndex < versions.length) {
     return versions[versionIndex];
@@ -85,7 +85,7 @@ String? _formatResolution(MediaVersion version) {
   return fallback == null ? null : resolutionDisplayLabel(fallback);
 }
 
-MediaStream? _firstStreamOfKind(MediaVersion version, MediaStreamKind kind, {int? partIndex}) {
+MediaStream? firstMediaStreamOfKind(MediaVersion version, MediaStreamKind kind, {int? partIndex}) {
   if (partIndex != null && partIndex >= 0 && partIndex < version.parts.length) {
     for (final stream in version.parts[partIndex].streams) {
       if (stream.kind == kind) return stream;
@@ -100,7 +100,7 @@ MediaStream? _firstStreamOfKind(MediaVersion version, MediaStreamKind kind, {int
   return null;
 }
 
-MediaStream? _selectedAudioStream(MediaVersion version) {
+MediaStream? selectedAudioMediaStream(MediaVersion version) {
   MediaStream? first;
   MediaStream? containerDefault;
   for (final part in version.parts) {
@@ -121,7 +121,7 @@ String? _formatAudio(MediaStream? stream) {
   final codec = stream.codec?.trim();
   if (codec != null && codec.isNotEmpty) parts.add(_formatAudioCodec(codec));
 
-  if (_isAtmos(stream)) {
+  if (isAtmosAudioStream(stream)) {
     parts.add('Atmos');
   } else {
     final channels = CodecUtils.formatAudioChannels(stream.channels);
@@ -139,7 +139,7 @@ String _formatAudioCodec(String codec) {
   };
 }
 
-bool _isAtmos(MediaStream stream) {
+bool isAtmosAudioStream(MediaStream stream) {
   return [
     stream.codec,
     stream.title,

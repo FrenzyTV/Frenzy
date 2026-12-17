@@ -29,18 +29,28 @@ const deepLinkServerWait = Duration(seconds: 20);
 
 /// Acts on [link] inside the active profile session, replacing whatever is
 /// playing. The link's profile has already been applied.
-Future<void> launchDeepLink(BuildContext context, DeepLink link, {required bool isOffline}) async {
+Future<void> launchDeepLink(
+  BuildContext context,
+  DeepLink link, {
+  required bool isOffline,
+  bool awaitPlayerExit = false,
+}) async {
   switch (link) {
     case OpenLink() || ExternalPlayerReturnLink():
       return;
     case PlayLink():
-      await _launchPlayLink(context, link, isOffline: isOffline);
+      await _launchPlayLink(context, link, isOffline: isOffline, awaitPlayerExit: awaitPlayerExit);
     case LiveLink():
-      await _launchLiveLink(context, link, isOffline: isOffline);
+      await _launchLiveLink(context, link, isOffline: isOffline, awaitPlayerExit: awaitPlayerExit);
   }
 }
 
-Future<void> _launchPlayLink(BuildContext context, PlayLink link, {required bool isOffline}) async {
+Future<void> _launchPlayLink(
+  BuildContext context,
+  PlayLink link, {
+  required bool isOffline,
+  bool awaitPlayerExit = false,
+}) async {
   final multiServer = context.read<MultiServerProvider>();
   final downloads = context.read<DownloadProvider>();
   final plexCatalog = context
@@ -83,10 +93,20 @@ Future<void> _launchPlayLink(BuildContext context, PlayLink link, {required bool
       });
     case PlayLinkItem(:final item, :final offline):
       // Completes when the player closes. An open player is replaced.
-      unawaited(navigateToVideoPlayer(context, metadata: item, isOffline: offline));
+      final push = navigateToVideoPlayer(context, metadata: item, isOffline: offline);
+      if (awaitPlayerExit) {
+        await push;
+      } else {
+        unawaited(push);
+      }
     case PlayLinkShuffle(:final item):
       // Reports its own failures.
-      unawaited(MediaListPlaybackLauncher.forItem(context, item).launchShuffledShow(metadata: item));
+      final shuffle = MediaListPlaybackLauncher.forItem(context, item).launchShuffledShow(metadata: item);
+      if (awaitPlayerExit) {
+        await shuffle;
+      } else {
+        unawaited(shuffle);
+      }
   }
 }
 
@@ -358,7 +378,12 @@ MediaItem _onServer(MediaItem item, ServerId serverId) =>
 T _watchedLast<T>(List<T> entries, MediaItem Function(T entry) item) =>
     entries.reduce((a, b) => (item(b).lastViewedAt ?? 0) > (item(a).lastViewedAt ?? 0) ? b : a);
 
-Future<void> _launchLiveLink(BuildContext context, LiveLink link, {required bool isOffline}) async {
+Future<void> _launchLiveLink(
+  BuildContext context,
+  LiveLink link, {
+  required bool isOffline,
+  bool awaitPlayerExit = false,
+}) async {
   final multiServer = context.read<MultiServerProvider>();
   List<LiveTvServerInfo> sources() => multiServer.liveTvServers
       .where((source) => link.serverId == null || source.serverId == link.serverId)
@@ -404,13 +429,16 @@ Future<void> _launchLiveLink(BuildContext context, LiveLink link, {required bool
     showMainSnackBar(t.deepLinks.channelNotFound(channel: link.channel));
     return;
   }
-  unawaited(
-    navigateToLiveTv(
-      context,
-      multiServer: multiServer,
-      channel: match,
-      channels: channels,
-      startPosition: link.startPosition,
-    ),
+  final push = navigateToLiveTv(
+    context,
+    multiServer: multiServer,
+    channel: match,
+    channels: channels,
+    startPosition: link.startPosition,
   );
+  if (awaitPlayerExit) {
+    await push;
+  } else {
+    unawaited(push);
+  }
 }

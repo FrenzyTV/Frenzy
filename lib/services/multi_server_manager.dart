@@ -15,6 +15,7 @@ import 'connectivity_probe.dart';
 import 'jellyfin_client.dart';
 import 'jellyfin_endpoint_discovery.dart';
 import 'plex_client.dart';
+import 'deep_links/deep_link_service.dart';
 import '../models/plex/plex_config.dart';
 import '../utils/app_logger.dart';
 import '../utils/media_server_timeouts.dart';
@@ -538,20 +539,38 @@ class MultiServerManager {
       languageCode: _currentPlexLanguageCode,
     );
 
-    final client = await _plexClientFactory(
-      config,
-      serverId: ServerId(serverId),
-      profileScopeId: profileScopeId,
-      serverName: server.name,
-      prioritizedEndpoints: prioritizedEndpoints,
-      onEndpointChanged: (newUrl) async {
-        appLogger.i('Endpoint changed for ${server.name} after failover: $newUrl');
-        await _savePreferredEndpoint(ServerId(serverId), storage, newUrl, capturedServer: server);
-        _syncRelayEscape(ServerId(serverId));
-      },
-      onAllEndpointsExhausted: () => _onServerEndpointsExhausted(ServerId(serverId)),
-      seedTranscoderVideoSupport: observedTranscoderVideo,
-    );
+    Future<void> handleEndpointChanged(String newUrl) async {
+      appLogger.i('Endpoint changed for ${server.name} after failover: $newUrl');
+      await _savePreferredEndpoint(ServerId(serverId), storage, newUrl, capturedServer: server);
+      _syncRelayEscape(ServerId(serverId));
+    }
+
+    void handleEndpointsExhausted() => _onServerEndpointsExhausted(ServerId(serverId));
+
+    final deferMediaProviders =
+        identical(_plexClientFactory, PlexClient.create) && DeepLinkService.instance.hasPendingPlaybackLink;
+    final client = deferMediaProviders
+        ? await PlexClient.create(
+            config,
+            serverId: ServerId(serverId),
+            profileScopeId: profileScopeId,
+            serverName: server.name,
+            prioritizedEndpoints: prioritizedEndpoints,
+            onEndpointChanged: handleEndpointChanged,
+            onAllEndpointsExhausted: handleEndpointsExhausted,
+            seedTranscoderVideoSupport: observedTranscoderVideo,
+            deferMediaProviders: true,
+          )
+        : await _plexClientFactory(
+            config,
+            serverId: ServerId(serverId),
+            profileScopeId: profileScopeId,
+            serverName: server.name,
+            prioritizedEndpoints: prioritizedEndpoints,
+            onEndpointChanged: handleEndpointChanged,
+            onAllEndpointsExhausted: handleEndpointsExhausted,
+            seedTranscoderVideoSupport: observedTranscoderVideo,
+          );
     final account = _plexAccountByServer[serverId];
     client
       ..plexAccountId = account?.id

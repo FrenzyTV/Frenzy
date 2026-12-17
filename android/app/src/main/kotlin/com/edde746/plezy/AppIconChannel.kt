@@ -175,9 +175,17 @@ internal class AppIconChannel(private val activity: Activity) {
   }
 
   private var userLeaving = false
+  private var channel: MethodChannel? = null
 
   fun attach(messenger: BinaryMessenger) {
-    MethodChannel(messenger, CHANNEL).setMethodCallHandler(::onMethodCall)
+    channel = MethodChannel(messenger, CHANNEL).also {
+      it.setMethodCallHandler(::onMethodCall)
+    }
+  }
+
+  fun dispose() {
+    channel?.setMethodCallHandler(null)
+    channel = null
   }
 
   fun onStart() {

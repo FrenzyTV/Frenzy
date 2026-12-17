@@ -136,6 +136,7 @@ List<MediaStream> _mediaStreamsFromPlexPart(Object? raw, {Map<String, dynamic>? 
         hdr: isHdr,
         dolbyVision: isDolbyVision,
         dolbyVisionProfile: doviProfile,
+        colorTrc: stream['colorTrc']?.toString(),
         forced: flexibleBool(stream['forced']),
         sidecarPath: kind == MediaStreamKind.subtitle ? stream['key']?.toString() : null,
       ),
@@ -163,6 +164,14 @@ List<MediaStream> _fallbackStreamsFromPlexMedia(Map<String, dynamic>? media, Map
       displayHints.contains('hlg');
 
   if (hasHdr || hasDolbyVision) {
+    final fallbackColorTrc = media['colorTrc']?.toString() ??
+        (hasDolbyVision
+            ? null
+            : displayHints.contains('hlg')
+            ? 'arib-std-b67'
+            : (displayHints.contains('hdr10') || displayHints.contains('hdr10plus'))
+            ? 'smpte2084'
+            : null);
     result.add(
       MediaStream(
         id: '${media['id'] ?? 'video'}:video',
@@ -170,6 +179,7 @@ List<MediaStream> _fallbackStreamsFromPlexMedia(Map<String, dynamic>? media, Map
         codec: media['videoCodec']?.toString(),
         hdr: hasHdr,
         dolbyVision: hasDolbyVision,
+        colorTrc: fallbackColorTrc,
       ),
     );
   }

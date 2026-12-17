@@ -9,6 +9,8 @@ import java.util.concurrent.Executor
 import java.util.concurrent.ExecutorService
 import java.util.concurrent.Executors
 
+import com.edde746.plezy.PlezyEngineManager
+
 /** Migrates versioned shelf state after updates and restores volatile launcher grants after boot. */
 class SystemShelfUpdateReceiver private constructor(
   private val executor: Executor,
@@ -43,6 +45,7 @@ class SystemShelfUpdateReceiver private constructor(
         } else {
           provider.restoreReadGrants()
         }
+        PlezyEngineManager.prewarmInBackground(context.applicationContext)
       } finally {
         pending?.finish()
         if (ownsExecutor) (executor as ExecutorService).shutdown()

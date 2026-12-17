@@ -590,12 +590,25 @@ class JellyfinMappers {
           hdr: isVideo && jellyfinVideoStreamIsHdr(source ?? const <String, dynamic>{}, s),
           dolbyVision: isDolbyVision,
           dolbyVisionProfile: isDolbyVision ? jellyfinDolbyVisionProfile(s) : null,
+          colorTrc: isVideo ? _jellyfinColorTrc(s, isDolbyVision: isDolbyVision) : null,
           forced: f.isForced,
           sidecarPath: f.isExternalFile ? f.deliveryUrl : null,
         ),
       );
     }
     return result;
+  }
+
+  static String? _jellyfinColorTrc(Map<String, dynamic> stream, {required bool isDolbyVision}) {
+    final explicit = stream['ColorTransfer']?.toString().trim();
+    if (explicit != null && explicit.isNotEmpty) return explicit.toLowerCase();
+    if (isDolbyVision) return null;
+    final rangeType = stream['VideoRangeType']?.toString().trim().toLowerCase();
+    return switch (rangeType) {
+      'hdr10' || 'hdr10plus' => 'smpte2084',
+      'hlg' => 'arib-std-b67',
+      _ => null,
+    };
   }
 
   static bool _jellyfinStreamSelected(

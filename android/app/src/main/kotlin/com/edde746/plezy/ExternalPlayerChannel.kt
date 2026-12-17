@@ -56,10 +56,13 @@ internal class ExternalPlayerChannel(private val activity: Activity) {
     private val durationExtras = arrayOf(API_MX_RESULT_DURATION, API_VLC_RESULT_DURATION)
   }
 
+  private var channel: MethodChannel? = null
   private var pendingResult: MethodChannel.Result? = null
 
   fun attach(messenger: BinaryMessenger) {
-    MethodChannel(messenger, CHANNEL).setMethodCallHandler(::onMethodCall)
+    channel = MethodChannel(messenger, CHANNEL).also {
+      it.setMethodCallHandler(::onMethodCall)
+    }
   }
 
   fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?): Boolean {
@@ -75,6 +78,8 @@ internal class ExternalPlayerChannel(private val activity: Activity) {
   }
 
   fun dispose() {
+    channel?.setMethodCallHandler(null)
+    channel = null
     pendingResult?.error("ACTIVITY_DESTROYED", "Activity was destroyed while external player was active", null)
     pendingResult = null
   }

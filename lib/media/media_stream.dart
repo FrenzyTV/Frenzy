@@ -30,6 +30,7 @@ class MediaStream {
   final bool hdr;
   final bool dolbyVision;
   final int? dolbyVisionProfile;
+  final String? colorTrc;
 
   // Subtitle
   final bool forced;
@@ -55,6 +56,7 @@ class MediaStream {
     this.hdr = false,
     this.dolbyVision = false,
     this.dolbyVisionProfile,
+    this.colorTrc,
     this.forced = false,
     this.sidecarPath,
   });

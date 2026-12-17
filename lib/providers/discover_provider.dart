@@ -139,6 +139,9 @@ class DiscoverProvider extends ChangeNotifier with DisposableChangeNotifierMixin
     );
     _libraryEventSubscription = LibraryContentNotifier().stream.listen(_onLibraryContentChanged);
     _shelfPublicationSubscription = SystemShelfService().publicationResumed.listen(_onShelfPublicationResumed);
+    if (SettingsService.instanceOrNull case final settings?) {
+      _bindShelfSettingsListener(settings);
+    }
   }
 
   final MultiServerProvider _multiServer;
@@ -169,6 +172,7 @@ class DiscoverProvider extends ChangeNotifier with DisposableChangeNotifierMixin
   static bool _neverBlocked() => false;
   StreamSubscription<LibraryChangeEvent>? _libraryEventSubscription;
   StreamSubscription<String>? _shelfPublicationSubscription;
+  Listenable? _shelfSettingsListenable;
   late final RefreshPacer _libraryEventPacer;
 
   /// Authoritative fetches tell the store which items the server re-observed,
@@ -306,7 +310,9 @@ class DiscoverProvider extends ChangeNotifier with DisposableChangeNotifierMixin
   /// Once a full pass has loaded, only the genuinely new servers are fetched
   /// and merged in; already-loaded servers are not refetched.
   Future<void> syncToOnlineServers(Set<String> onlineServerIds) {
-    if (isDisposed || onlineServerIds.isEmpty || isProfileBinding()) return Future<void>.value();
+    if (isDisposed || onlineServerIds.isEmpty || isProfileBinding() || _isRefreshBlocked()) {
+      return Future<void>.value();
+    }
     if (_onDeckState == DiscoverLoadState.loaded &&
         _hubsState == DiscoverLoadState.loaded &&
         _fullyLoadedServerIds.containsAll(onlineServerIds)) {
@@ -1092,6 +1098,7 @@ class DiscoverProvider extends ChangeNotifier with DisposableChangeNotifierMixin
       return;
     }
     _lastSeenHiddenKeys = Set.of(currentKeys);
+    if (_isRefreshBlocked()) return;
     unawaited(load());
   }
 
@@ -1168,6 +1175,7 @@ class DiscoverProvider extends ChangeNotifier with DisposableChangeNotifierMixin
           }
           final settings = await SettingsService.getInstance();
           if (isDisposed) return;
+          _bindShelfSettingsListener(settings);
           final syncableOnDeck = onDeck
               .where((item) {
                 final serverId = item.serverId;
@@ -1188,6 +1196,21 @@ class DiscoverProvider extends ChangeNotifier with DisposableChangeNotifierMixin
     } finally {
       if (!isDisposed) _systemShelfSyncFuture = null;
     }
+  }
+
+  void _bindShelfSettingsListener(SettingsService settings) {
+    if (_shelfSettingsListenable != null) return;
+    final listenable = settings.listenableOfAll(const [
+      SettingsService.episodePosterMode,
+      SettingsService.hideSpoilers,
+    ]);
+    listenable.addListener(_onShelfSettingsChanged);
+    _shelfSettingsListenable = listenable;
+  }
+
+  void _onShelfSettingsChanged() {
+    if (isDisposed || _onDeck.isEmpty) return;
+    unawaited(_syncSystemShelf(_onDeck));
   }
 
   MediaServerClient _clientForShelfItem(ServerId serverId) {
@@ -1212,6 +1235,8 @@ class DiscoverProvider extends ChangeNotifier with DisposableChangeNotifierMixin
     _libraryEventSubscription = null;
     _shelfPublicationSubscription?.cancel();
     _shelfPublicationSubscription = null;
+    _shelfSettingsListenable?.removeListener(_onShelfSettingsChanged);
+    _shelfSettingsListenable = null;
     _libraryEventPacer.dispose();
     _loadCoordinator.dispose();
     _pendingSystemShelfItems = null;

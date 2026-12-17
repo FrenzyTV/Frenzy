@@ -7,11 +7,18 @@ import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.database.Cursor
+import android.graphics.Canvas
+import android.graphics.Bitmap
+import android.graphics.drawable.BitmapDrawable
 import android.net.Uri
 import android.os.Build
 import android.util.Log
+import androidx.tvprovider.media.tv.Channel
+import androidx.tvprovider.media.tv.ChannelLogoUtils
+import androidx.tvprovider.media.tv.PreviewProgram
 import androidx.tvprovider.media.tv.TvContractCompat
-import androidx.tvprovider.media.tv.WatchNextProgram
+import org.json.JSONArray
+import org.json.JSONObject
 
 internal object SystemShelfLifecycle {
   data class Lease internal constructor(internal val token: Long)
@@ -85,7 +92,7 @@ internal object SystemShelfLifecycle {
   fun <T> exclusive(block: () -> T): T = synchronized(operationLock, block)
 }
 
-/** Owns Plezy's durable Android TV Watch Next rows and their local artwork. */
+/** Owns Plezy's durable Android TV Channel rows and their local artwork. */
 class WatchNextProvider internal constructor(
   private val context: Context,
   private val lifecycleLease: SystemShelfLifecycle.Lease?,
@@ -97,23 +104,47 @@ class WatchNextProvider internal constructor(
     private const val PREFS = "system_shelf_state"
     private const val GRANTED_URIS = "granted_uris"
     private const val GRANTED_PACKAGES = "granted_packages"
-    internal const val SHELF_SCHEMA_VERSION = 1
+    internal const val CHANNEL_INTERNAL_PROVIDER_ID = "continue_watching"
+    internal const val CHANNEL_DISPLAY_NAME = "Continue Watching"
+    private const val CHANNEL_ID_KEY = "continue_watching_channel_id"
+    internal const val SHELF_SCHEMA_VERSION = 3
     private const val SHELF_SCHEMA_VERSION_KEY = "shelf_schema_version"
+    private const val ARTWORK_SLOT_POSTER = "poster"
+    private const val ARTWORK_SLOT_THUMBNAIL = "thumbnail"
+    private const val ARTWORK_SLOT_LOGO = "logo"
+    private const val PROJECTIVY_CUSTOM_PACKAGE = "dev.projectivy.custom"
+    private val CHANNEL_COLUMNS = arrayOf(
+      TvContractCompat.Channels._ID,
+      TvContractCompat.Channels.COLUMN_INTERNAL_PROVIDER_ID,
+      TvContractCompat.Channels.COLUMN_DISPLAY_NAME
+    )
     private val ROW_COLUMNS = arrayOf(
-      TvContractCompat.WatchNextPrograms._ID,
-      TvContractCompat.WatchNextPrograms.COLUMN_INTERNAL_PROVIDER_ID,
-      TvContractCompat.WatchNextPrograms.COLUMN_INTERNAL_PROVIDER_DATA,
-      TvContractCompat.WatchNextPrograms.COLUMN_INTENT_URI,
-      TvContractCompat.PreviewPrograms.COLUMN_POSTER_ART_URI
+      TvContractCompat.PreviewPrograms._ID,
+      TvContractCompat.PreviewPrograms.COLUMN_INTERNAL_PROVIDER_ID,
+      TvContractCompat.PreviewPrograms.COLUMN_INTERNAL_PROVIDER_DATA,
+      TvContractCompat.PreviewPrograms.COLUMN_INTENT_URI,
+      TvContractCompat.PreviewPrograms.COLUMN_POSTER_ART_URI,
+      TvContractCompat.PreviewPrograms.COLUMN_THUMBNAIL_URI,
+      TvContractCompat.PreviewPrograms.COLUMN_LOGO_URI
     )
     private val METADATA_COLUMNS = arrayOf(
-      TvContractCompat.WatchNextPrograms.COLUMN_TYPE,
-      TvContractCompat.WatchNextPrograms.COLUMN_TITLE,
-      TvContractCompat.WatchNextPrograms.COLUMN_SHORT_DESCRIPTION,
-      TvContractCompat.WatchNextPrograms.COLUMN_EPISODE_TITLE,
-      TvContractCompat.WatchNextPrograms.COLUMN_SEASON_DISPLAY_NUMBER,
-      TvContractCompat.WatchNextPrograms.COLUMN_EPISODE_DISPLAY_NUMBER,
-      TvContractCompat.PreviewPrograms.COLUMN_POSTER_ART_ASPECT_RATIO
+      TvContractCompat.PreviewPrograms.COLUMN_TYPE,
+      TvContractCompat.PreviewPrograms.COLUMN_TITLE,
+      TvContractCompat.PreviewPrograms.COLUMN_SHORT_DESCRIPTION,
+      TvContractCompat.PreviewPrograms.COLUMN_EPISODE_TITLE,
+      TvContractCompat.PreviewPrograms.COLUMN_SEASON_DISPLAY_NUMBER,
+      TvContractCompat.PreviewPrograms.COLUMN_EPISODE_DISPLAY_NUMBER,
+      TvContractCompat.PreviewPrograms.COLUMN_POSTER_ART_ASPECT_RATIO,
+      TvContractCompat.PreviewPrograms.COLUMN_THUMBNAIL_ASPECT_RATIO,
+      TvContractCompat.PreviewPrograms.COLUMN_VIDEO_WIDTH,
+      TvContractCompat.PreviewPrograms.COLUMN_VIDEO_HEIGHT,
+      TvContractCompat.PreviewPrograms.COLUMN_RELEASE_DATE,
+      TvContractCompat.PreviewPrograms.COLUMN_CONTENT_RATING,
+      TvContractCompat.PreviewPrograms.COLUMN_REVIEW_RATING,
+      TvContractCompat.PreviewPrograms.COLUMN_REVIEW_RATING_STYLE,
+      TvContractCompat.PreviewPrograms.COLUMN_CANONICAL_GENRE,
+      TvContractCompat.PreviewPrograms.COLUMN_AUDIO_LANGUAGE,
+      TvContractCompat.PreviewPrograms.COLUMN_WEIGHT
     )
 
     internal fun forMaintenance(context: Context) = WatchNextProvider(context, null)
@@ -131,17 +162,45 @@ class WatchNextProvider internal constructor(
     val lastEngagementTime: Long,
     val seriesTitle: String?,
     val seasonNumber: Int?,
-    val episodeNumber: Int?
+    val episodeNumber: Int?,
+    val posterAspectRatio: Int = TvContractCompat.PreviewPrograms.ASPECT_RATIO_16_9,
+    val thumbnailSourceUri: String? = null,
+    val logoSourceUri: String? = null,
+    val videoWidth: Int? = null,
+    val videoHeight: Int? = null,
+    val releaseDate: String? = null,
+    val contentRating: String? = null,
+    val reviewRating: String? = null,
+    val reviewRatingStyle: Int = TvContractCompat.PreviewPrograms.REVIEW_RATING_STYLE_STARS,
+    val canonicalGenres: List<String> = emptyList(),
+    val audioLanguage: String? = null,
+    val quality: List<String> = emptyList(),
+    val videoResolution: String? = null,
+    val videoCodec: String? = null,
+    val audioCodec: String? = null,
+    val audioChannels: Int? = null,
+    val hdr: String? = null
   )
 
-  internal data class PreparedWatchNextItem(val metadata: WatchNextItem, val localPosterUri: Uri?)
+  internal data class PreparedWatchNextItem(
+    val metadata: WatchNextItem,
+    val localPosterUri: Uri?,
+    val localThumbnailUri: Uri? = null,
+    val localLogoUri: Uri? = null
+  ) {
+    fun artworkUris(): List<Uri> = listOfNotNull(localPosterUri, localThumbnailUri, localLogoUri)
+  }
 
   private data class CommittedRow(
     val id: Long,
     val contentId: String,
     val posterUri: Uri?,
+    val thumbnailUri: Uri? = null,
+    val logoUri: Uri? = null,
     val metadata: List<String?> = emptyList()
-  )
+  ) {
+    fun artworkUris(): Set<Uri> = listOfNotNull(posterUri, thumbnailUri, logoUri).toSet()
+  }
 
   private val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
   private val artwork = SystemShelfArtworkStore(context.cacheDir)
@@ -185,24 +244,28 @@ class WatchNextProvider internal constructor(
     val preparedArtwork = LinkedHashSet<SystemShelfArtworkStore.Prepared>()
     val preparedBySource = HashMap<String, SystemShelfArtworkStore.Prepared?>()
     try {
-      val preparedItems = items.map { item ->
-        val source = item.posterSourceUri
-        val localArtwork = if (source == null) {
-          null
+      fun resolveArtworkUri(contentId: String, slot: String, source: String?): Uri? {
+        if (source == null) return null
+        val candidate = if (preparedBySource.containsKey(source)) {
+          preparedBySource[source]
         } else {
-          val candidate = if (preparedBySource.containsKey(source)) {
-            preparedBySource[source]
-          } else {
-            artwork.prepare(ownerId, source, session).also { prepared ->
-              preparedBySource[source] = prepared
-              prepared?.let(preparedArtwork::add)
-            }
+          artwork.prepare(ownerId, source, session).also { prepared ->
+            preparedBySource[source] = prepared
+            prepared?.let(preparedArtwork::add)
           }
-          candidate?.materialized ?: previousArtwork[item.contentId]
         }
-        PreparedWatchNextItem(item, localArtwork?.uri)
+        return (candidate?.materialized ?: previousArtwork[contentId to slot])?.uri
       }
-      val newUris = preparedItems.mapNotNullTo(LinkedHashSet()) { it.localPosterUri }
+
+      val preparedItems = items.map { item ->
+        PreparedWatchNextItem(
+          metadata = item,
+          localPosterUri = resolveArtworkUri(item.contentId, ARTWORK_SLOT_POSTER, item.posterSourceUri),
+          localThumbnailUri = resolveArtworkUri(item.contentId, ARTWORK_SLOT_THUMBNAIL, item.thumbnailSourceUri),
+          localLogoUri = resolveArtworkUri(item.contentId, ARTWORK_SLOT_LOGO, item.logoSourceUri)
+        )
+      }
+      val newUris = preparedItems.flatMapTo(LinkedHashSet()) { it.artworkUris() }
       val newPackages = consumerPackages()
       if (!isOperationActive() || !session.isActive()) return false
 
@@ -221,16 +284,17 @@ class WatchNextProvider internal constructor(
         val referencedFiles = LinkedHashSet<java.io.File>()
         val artworkIdentities = LinkedHashMap<Uri, SystemShelfArtworkStore.FileIdentity>()
         preparedItems.forEach { item ->
-          val posterUri = item.localPosterUri ?: return@forEach
-          val beforeValidation = artwork.fileIdentity(posterUri)
-          val file = artwork.resolveOwned(ownerId, posterUri)
-          if (file == null) {
-            artwork.delete(publishedFiles)
-            return@whileCurrent false
-          }
-          referencedFiles += file
-          if (beforeValidation != null && beforeValidation == artwork.fileIdentity(posterUri)) {
-            artworkIdentities[posterUri] = beforeValidation
+          item.artworkUris().forEach { artworkUri ->
+            val beforeValidation = artwork.fileIdentity(artworkUri)
+            val file = artwork.resolveOwned(ownerId, artworkUri)
+            if (file == null) {
+              artwork.delete(publishedFiles)
+              return@whileCurrent false
+            }
+            referencedFiles += file
+            if (beforeValidation != null && beforeValidation == artwork.fileIdentity(artworkUri)) {
+              artworkIdentities[artworkUri] = beforeValidation
+            }
           }
         }
         if (session.isExpired()) {
@@ -284,7 +348,9 @@ class WatchNextProvider internal constructor(
             rows.size == preparedItems.size &&
             rows.indices.all { index ->
               rows[index].contentId == preparedItems[index].metadata.contentId &&
-                rows[index].posterUri == preparedItems[index].localPosterUri
+                rows[index].posterUri == preparedItems[index].localPosterUri &&
+                rows[index].thumbnailUri == preparedItems[index].localThumbnailUri &&
+                rows[index].logoUri == preparedItems[index].localLogoUri
             }
           ) {
             lastPublication = CommittedPublication(
@@ -367,41 +433,140 @@ class WatchNextProvider internal constructor(
 
   private fun snapshotCommittedArtwork(
     ownerId: String
-  ): Map<String, SystemShelfArtworkStore.Materialized>? {
+  ): Map<Pair<String, String>, SystemShelfArtworkStore.Materialized>? {
     val rows = queryCommittedRows() ?: return null
-    val snapshot = LinkedHashMap<String, SystemShelfArtworkStore.Materialized>()
+    val snapshot = LinkedHashMap<Pair<String, String>, SystemShelfArtworkStore.Materialized>()
+    fun record(contentId: String, slot: String, uri: Uri?) {
+      if (uri == null) return
+      val key = contentId to slot
+      if (key in snapshot) return
+      val file = artwork.resolveOwned(ownerId, uri) ?: return
+      snapshot[key] = SystemShelfArtworkStore.Materialized(uri, file)
+    }
     rows.forEach { row ->
-      val uri = row.posterUri ?: return@forEach
-      val file = artwork.resolveOwned(ownerId, uri) ?: return@forEach
-      if (row.contentId !in snapshot) {
-        snapshot[row.contentId] = SystemShelfArtworkStore.Materialized(uri, file)
-      }
+      record(row.contentId, ARTWORK_SLOT_POSTER, row.posterUri)
+      record(row.contentId, ARTWORK_SLOT_THUMBNAIL, row.thumbnailUri)
+      record(row.contentId, ARTWORK_SLOT_LOGO, row.logoUri)
     }
     return snapshot
   }
 
+  private fun queryContinueWatchingChannelIds(): List<Long>? = try {
+    val cursor = context.contentResolver.query(
+      TvContractCompat.Channels.CONTENT_URI,
+      CHANNEL_COLUMNS,
+      null,
+      null,
+      "${TvContractCompat.Channels._ID} ASC"
+    ) ?: return null
+    cursor.use {
+      val idIndex = it.getColumnIndex(TvContractCompat.Channels._ID)
+      val providerIdIndex = it.getColumnIndex(TvContractCompat.Channels.COLUMN_INTERNAL_PROVIDER_ID)
+      val displayNameIndex = it.getColumnIndex(TvContractCompat.Channels.COLUMN_DISPLAY_NAME)
+      if (idIndex < 0) return null
+      val matches = ArrayList<Long>()
+      while (it.moveToNext()) {
+        val providerId = if (providerIdIndex >= 0) cursorString(it, providerIdIndex) else null
+        val displayName = if (displayNameIndex >= 0) cursorString(it, displayNameIndex) else null
+        if (providerId == CHANNEL_INTERNAL_PROVIDER_ID || displayName == CHANNEL_DISPLAY_NAME) {
+          matches += it.getLong(idIndex)
+        }
+      }
+      matches
+    }
+  } catch (_: Exception) {
+    Log.e(TAG, "Failed to query Continue Watching TV channels")
+    null
+  }
+
+  private fun ensureContinueWatchingChannelId(): Long? {
+    val existingIds = queryContinueWatchingChannelIds() ?: return null
+    val appLinkUri = Uri.Builder().scheme("frenzy").authority("open").build()
+    val channelValues = Channel.Builder()
+      .setType(TvContractCompat.Channels.TYPE_PREVIEW)
+      .setDisplayName(CHANNEL_DISPLAY_NAME)
+      .setInternalProviderId(CHANNEL_INTERNAL_PROVIDER_ID)
+      .setAppLinkIntentUri(appLinkUri)
+      .build()
+      .toContentValues()
+    return try {
+      val channelId = if (existingIds.isNotEmpty()) {
+        val primaryId = existingIds.first()
+        val channelUri = ContentUris.withAppendedId(TvContractCompat.Channels.CONTENT_URI, primaryId)
+        context.contentResolver.update(channelUri, channelValues, null, null)
+        existingIds.drop(1).forEach { duplicateId ->
+          val dupUri = ContentUris.withAppendedId(TvContractCompat.Channels.CONTENT_URI, duplicateId)
+          context.contentResolver.delete(
+            TvContractCompat.buildPreviewProgramsUriForChannel(duplicateId),
+            null,
+            null
+          )
+          context.contentResolver.delete(dupUri, null, null)
+        }
+        primaryId
+      } else {
+        val insertedUri = context.contentResolver.insert(
+          TvContractCompat.Channels.CONTENT_URI,
+          channelValues
+        ) ?: return null
+        val createdId = ContentUris.parseId(insertedUri)
+        if (createdId <= 0L) return null
+        storeAppChannelLogo(createdId)
+        runCatching { TvContractCompat.requestChannelBrowsable(context, createdId) }
+        createdId
+      }
+      prefs.edit().putLong(CHANNEL_ID_KEY, channelId).commit()
+      channelId
+    } catch (_: Exception) {
+      Log.e(TAG, "Failed to ensure Continue Watching TV channel")
+      null
+    }
+  }
+
+  private fun storeAppChannelLogo(channelId: Long) {
+    runCatching {
+      val drawable = context.packageManager.getApplicationIcon(context.packageName)
+      val bitmap = if (drawable is BitmapDrawable && drawable.bitmap != null) {
+        drawable.bitmap
+      } else {
+        val width = drawable.intrinsicWidth.coerceAtLeast(1)
+        val height = drawable.intrinsicHeight.coerceAtLeast(1)
+        Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888).also { bmp ->
+          val canvas = Canvas(bmp)
+          drawable.setBounds(0, 0, canvas.width, canvas.height)
+          drawable.draw(canvas)
+        }
+      }
+      ChannelLogoUtils.storeChannelLogo(context, channelId, bitmap)
+    }
+  }
+
   private fun queryCommittedRows(includeMetadata: Boolean = false): List<CommittedRow>? {
     return try {
+      val channelIds = queryContinueWatchingChannelIds() ?: return null
+      val channelId = channelIds.firstOrNull() ?: return emptyList()
       val projection = if (includeMetadata) ROW_COLUMNS + METADATA_COLUMNS else ROW_COLUMNS
       val cursor = context.contentResolver.query(
-        TvContractCompat.WatchNextPrograms.CONTENT_URI,
+        TvContractCompat.buildPreviewProgramsUriForChannel(channelId),
         projection,
         null,
         null,
-        if (includeMetadata) "${TvContractCompat.WatchNextPrograms._ID} ASC" else null
+        if (includeMetadata) "${TvContractCompat.PreviewPrograms._ID} ASC" else null
       ) ?: return null
       cursor.use {
-        val idIndex = it.getColumnIndex(TvContractCompat.WatchNextPrograms._ID)
+        val idIndex = it.getColumnIndex(TvContractCompat.PreviewPrograms._ID)
         val providerIdIndex = it.getColumnIndex(
-          TvContractCompat.WatchNextPrograms.COLUMN_INTERNAL_PROVIDER_ID
+          TvContractCompat.PreviewPrograms.COLUMN_INTERNAL_PROVIDER_ID
         )
         val providerDataIndex = it.getColumnIndex(
-          TvContractCompat.WatchNextPrograms.COLUMN_INTERNAL_PROVIDER_DATA
+          TvContractCompat.PreviewPrograms.COLUMN_INTERNAL_PROVIDER_DATA
         )
         val intentIndex = it.getColumnIndex(
-          TvContractCompat.WatchNextPrograms.COLUMN_INTENT_URI
+          TvContractCompat.PreviewPrograms.COLUMN_INTENT_URI
         )
         val posterIndex = it.getColumnIndex(TvContractCompat.PreviewPrograms.COLUMN_POSTER_ART_URI)
+        val thumbIndex = it.getColumnIndex(TvContractCompat.PreviewPrograms.COLUMN_THUMBNAIL_URI)
+        val logoIndex = it.getColumnIndex(TvContractCompat.PreviewPrograms.COLUMN_LOGO_URI)
         if (
           idIndex < 0 ||
           posterIndex < 0 ||
@@ -424,24 +589,34 @@ class WatchNextProvider internal constructor(
             ?.takeIf(String::isNotBlank)
           val providerData = cursorString(it, providerDataIndex)
             ?.takeIf(String::isNotBlank)
-          val contentId = providerId
-            ?: providerData
-            ?: contentIdFromIntent(cursorString(it, intentIndex))
+          val contentId = extractContentId(providerId, providerData, cursorString(it, intentIndex))
             ?: if (includeMetadata) return null else continue
           val posterUri = it.getString(posterIndex)
             ?.takeIf(String::isNotBlank)
             ?.let(Uri::parse)
+          val thumbnailUri = if (thumbIndex >= 0) {
+            cursorString(it, thumbIndex)?.takeIf(String::isNotBlank)?.let(Uri::parse)
+          } else {
+            null
+          }
+          val logoUri = if (logoIndex >= 0) {
+            cursorString(it, logoIndex)?.takeIf(String::isNotBlank)?.let(Uri::parse)
+          } else {
+            null
+          }
           rows += CommittedRow(
             it.getLong(idIndex),
             contentId,
             posterUri,
+            thumbnailUri,
+            logoUri,
             metadataIndices.map { index -> cursorString(it, index) }
           )
         }
         rows
       }
-    } catch (_: Exception) {
-      Log.e(TAG, "Failed to query committed Watch Next programs")
+    } catch (e: Exception) {
+      Log.e(TAG, "Failed to query committed channel programs", e)
       null
     }
   }
@@ -455,9 +630,22 @@ class WatchNextProvider internal constructor(
     }
   }
 
+  private fun extractContentId(providerId: String?, providerData: String?, intentUri: String?): String? {
+    if (!providerId.isNullOrBlank()) return providerId
+    if (!providerData.isNullOrBlank()) {
+      if (providerData.trimStart().startsWith("{")) {
+        val jsonId = runCatching { JSONObject(providerData).optString("contentId") }.getOrNull()
+        if (!jsonId.isNullOrBlank()) return jsonId
+      } else {
+        return providerData
+      }
+    }
+    return contentIdFromIntent(intentUri)
+  }
+
   private fun contentIdFromIntent(value: String?): String? {
     val uri = value?.let { runCatching { Uri.parse(it) }.getOrNull() } ?: return null
-    if (uri.scheme != "plezy" || uri.authority != "play") return null
+    if ((uri.scheme != "frenzy" && uri.scheme != "plezy") || uri.authority != "play") return null
     return uri.getQueryParameter("content_id")?.takeIf(String::isNotBlank)
   }
 
@@ -481,42 +669,50 @@ class WatchNextProvider internal constructor(
       val rows = queryCommittedRows() ?: return false
       val target = rows.firstOrNull { it.contentId == contentId } ?: return false
       val deleteUri = ContentUris.withAppendedId(
-        TvContractCompat.WatchNextPrograms.CONTENT_URI,
+        TvContractCompat.PreviewPrograms.CONTENT_URI,
         target.id
       )
       if (context.contentResolver.delete(deleteUri, null, null) <= 0) return false
 
-      val poster = target.posterUri ?: return true
-      if (rows.any { it.id != target.id && it.posterUri == poster }) return true
-      revokeReadAccess(setOf(poster))
-      val remaining = prefs.getStringSet(GRANTED_URIS, emptySet()).orEmpty() - poster.toString()
+      val stillReferenced = rows.asSequence()
+        .filter { it.id != target.id }
+        .flatMap { it.artworkUris().asSequence() }
+        .toSet()
+      val unreferenced = target.artworkUris() - stillReferenced
+      if (unreferenced.isEmpty()) return true
+      revokeReadAccess(unreferenced)
+      val removedStrings = unreferenced.mapTo(HashSet(), Uri::toString)
+      val remaining = prefs.getStringSet(GRANTED_URIS, emptySet()).orEmpty() - removedStrings
       prefs.edit().putStringSet(GRANTED_URIS, remaining).commit()
-      artwork.resolveOwned(ownerId, poster)?.let { artwork.delete(setOf(it)) }
+      unreferenced.mapNotNullTo(LinkedHashSet()) { artwork.resolveOwned(ownerId, it) }
+        .takeIf { it.isNotEmpty() }
+        ?.let { artwork.delete(it) }
       true
     } catch (_: Exception) {
-      Log.e(TAG, "Failed to remove Watch Next item")
+      Log.e(TAG, "Failed to remove channel item")
       false
     }
   }
 
   private fun replaceRows(items: List<PreparedWatchNextItem>): Boolean = try {
-    val operations = ArrayList<ContentProviderOperation>(items.size + 1)
+    val channelId = ensureContinueWatchingChannelId() ?: return false
+    val operations = ArrayList<ContentProviderOperation>(items.size + 2)
+    operations += ContentProviderOperation.newDelete(
+      TvContractCompat.buildPreviewProgramsUriForChannel(channelId)
+    ).build()
+    // Remove any legacy Watch Next entries so Frenzy renders strictly via its dedicated Channel.
     operations += ContentProviderOperation.newDelete(TvContractCompat.WatchNextPrograms.CONTENT_URI).build()
-    items.forEach { item ->
-      val values = buildProgram(item).toContentValues().apply {
-        put(
-          TvContractCompat.WatchNextPrograms.COLUMN_INTERNAL_PROVIDER_DATA,
-          item.metadata.contentId.toByteArray(Charsets.UTF_8)
-        )
-      }
-      operations += ContentProviderOperation.newInsert(TvContractCompat.WatchNextPrograms.CONTENT_URI)
+    items.forEachIndexed { index, item ->
+      val weight = items.size - index
+      val values = buildProgramValues(channelId, item, weight)
+      operations += ContentProviderOperation.newInsert(TvContractCompat.PreviewPrograms.CONTENT_URI)
         .withValues(values)
         .build()
     }
     context.contentResolver.applyBatch(TvContractCompat.AUTHORITY, operations)
     true
-  } catch (_: Exception) {
-    Log.e(TAG, "Failed to sync Watch Next programs")
+  } catch (e: Exception) {
+    Log.e(TAG, "Failed to sync channel programs", e)
     false
   }
 
@@ -569,49 +765,66 @@ class WatchNextProvider internal constructor(
     previous.episodeTitle == current.episodeTitle &&
     previous.description == current.description &&
     previous.posterSourceUri == current.posterSourceUri &&
+    previous.thumbnailSourceUri == current.thumbnailSourceUri &&
+    previous.logoSourceUri == current.logoSourceUri &&
     previous.type == current.type &&
     previous.seriesTitle == current.seriesTitle &&
     previous.seasonNumber == current.seasonNumber &&
-    previous.episodeNumber == current.episodeNumber
+    previous.episodeNumber == current.episodeNumber &&
+    previous.posterAspectRatio == current.posterAspectRatio &&
+    previous.videoWidth == current.videoWidth &&
+    previous.videoHeight == current.videoHeight &&
+    previous.releaseDate == current.releaseDate &&
+    previous.contentRating == current.contentRating &&
+    previous.reviewRating == current.reviewRating &&
+    previous.reviewRatingStyle == current.reviewRatingStyle &&
+    previous.canonicalGenres == current.canonicalGenres &&
+    previous.audioLanguage == current.audioLanguage &&
+    previous.quality == current.quality &&
+    previous.videoResolution == current.videoResolution &&
+    previous.videoCodec == current.videoCodec &&
+    previous.audioCodec == current.audioCodec &&
+    previous.audioChannels == current.audioChannels &&
+    previous.hdr == current.hdr
 
   private fun updateProgressRows(items: List<WatchNextItem>, rows: List<CommittedRow>): Boolean = try {
     val operations = ArrayList<ContentProviderOperation>(items.size)
     items.forEachIndexed { index, item ->
-      val values = ContentValues(4).apply {
+      val values = ContentValues(3).apply {
+        put(TvContractCompat.PreviewPrograms.COLUMN_WEIGHT, items.size - index)
         put(
-          TvContractCompat.WatchNextPrograms.COLUMN_WATCH_NEXT_TYPE,
-          if (item.lastPlaybackPosition > 0) {
-            TvContractCompat.WatchNextPrograms.WATCH_NEXT_TYPE_CONTINUE
-          } else {
-            TvContractCompat.WatchNextPrograms.WATCH_NEXT_TYPE_NEXT
-          }
-        )
-        put(TvContractCompat.WatchNextPrograms.COLUMN_LAST_ENGAGEMENT_TIME_UTC_MILLIS, item.lastEngagementTime)
-        put(
-          TvContractCompat.WatchNextPrograms.COLUMN_DURATION_MILLIS,
+          TvContractCompat.PreviewPrograms.COLUMN_DURATION_MILLIS,
           item.duration.coerceIn(0, Int.MAX_VALUE.toLong()).toInt()
         )
         put(
-          TvContractCompat.WatchNextPrograms.COLUMN_LAST_PLAYBACK_POSITION_MILLIS,
+          TvContractCompat.PreviewPrograms.COLUMN_LAST_PLAYBACK_POSITION_MILLIS,
           if (item.duration > 0) item.lastPlaybackPosition.coerceIn(0, Int.MAX_VALUE.toLong()).toInt() else 0
         )
       }
       operations += ContentProviderOperation.newUpdate(
-        ContentUris.withAppendedId(TvContractCompat.WatchNextPrograms.CONTENT_URI, rows[index].id)
+        ContentUris.withAppendedId(TvContractCompat.PreviewPrograms.CONTENT_URI, rows[index].id)
       ).withValues(values).withExpectedCount(1).build()
     }
     context.contentResolver.applyBatch(TvContractCompat.AUTHORITY, operations)
     true
   } catch (_: Exception) {
-    Log.e(TAG, "Failed to update Watch Next progress")
+    Log.e(TAG, "Failed to update channel progress")
     false
   }
 
   private fun deleteRows(): Boolean = try {
+    val channelIds = queryContinueWatchingChannelIds() ?: return false
+    channelIds.forEach { channelId ->
+      context.contentResolver.delete(
+        TvContractCompat.buildPreviewProgramsUriForChannel(channelId),
+        null,
+        null
+      )
+    }
     context.contentResolver.delete(TvContractCompat.WatchNextPrograms.CONTENT_URI, null, null)
     true
   } catch (_: Exception) {
-    Log.e(TAG, "Failed to clear Watch Next entries")
+    Log.e(TAG, "Failed to clear channel entries")
     false
   }
 
@@ -623,11 +836,15 @@ class WatchNextProvider internal constructor(
    */
   internal fun consumerPackages(): Set<String> {
     val homeIntent = Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME)
-    return context.packageManager
+    val packages = context.packageManager
       .queryIntentActivities(homeIntent, PackageManager.MATCH_ALL)
       .mapNotNullTo(LinkedHashSet()) { candidate ->
         candidate.activityInfo?.packageName?.takeIf(String::isNotBlank)
       }
+    if (runCatching { context.packageManager.getPackageInfo(PROJECTIVY_CUSTOM_PACKAGE, 0) }.isSuccess) {
+      packages.add(PROJECTIVY_CUSTOM_PACKAGE)
+    }
+    return packages
   }
 
   private fun reconcileReadAccess(
@@ -709,24 +926,42 @@ class WatchNextProvider internal constructor(
 
   private fun storedPackages(): Set<String> = prefs.getStringSet(GRANTED_PACKAGES, emptySet()).orEmpty()
 
-  internal fun buildProgram(item: PreparedWatchNextItem): WatchNextProgram {
+  internal fun buildProgram(
+    channelId: Long,
+    item: PreparedWatchNextItem,
+    weight: Int = 1
+  ): PreviewProgram {
     val metadata = item.metadata
-    val watchNextType = if (metadata.lastPlaybackPosition > 0) {
-      TvContractCompat.WatchNextPrograms.WATCH_NEXT_TYPE_CONTINUE
-    } else {
-      TvContractCompat.WatchNextPrograms.WATCH_NEXT_TYPE_NEXT
-    }
-    val builder = WatchNextProgram.Builder()
+    val builder = PreviewProgram.Builder()
+      .setChannelId(channelId)
       .setType(metadata.type)
-      .setWatchNextType(watchNextType)
       .setTitle(metadata.title)
       .setInternalProviderId(metadata.contentId)
-      .setLastEngagementTimeUtcMillis(metadata.lastEngagementTime)
+      .setInternalProviderData(buildInternalProviderDataJson(metadata))
+      .setWeight(weight)
 
     metadata.description?.let(builder::setDescription)
     item.localPosterUri?.let { uri ->
       builder.setPosterArtUri(uri)
-      builder.setPosterArtAspectRatio(TvContractCompat.PreviewPrograms.ASPECT_RATIO_16_9)
+      builder.setPosterArtAspectRatio(metadata.posterAspectRatio)
+    }
+    item.localThumbnailUri?.let { uri ->
+      builder.setThumbnailUri(uri)
+      builder.setThumbnailAspectRatio(TvContractCompat.PreviewPrograms.ASPECT_RATIO_16_9)
+    }
+    item.localLogoUri?.let(builder::setLogoUri)
+    metadata.videoWidth?.takeIf { it > 0 }?.let(builder::setVideoWidth)
+    metadata.videoHeight?.takeIf { it > 0 }?.let(builder::setVideoHeight)
+    metadata.releaseDate?.takeIf(String::isNotBlank)?.let(builder::setReleaseDate)
+    metadata.reviewRating?.takeIf(String::isNotBlank)?.let { rating ->
+      builder.setReviewRating(rating)
+      builder.setReviewRatingStyle(metadata.reviewRatingStyle)
+    }
+    if (metadata.canonicalGenres.isNotEmpty()) {
+      builder.setCanonicalGenres(metadata.canonicalGenres.toTypedArray())
+    }
+    metadata.audioLanguage?.takeIf(String::isNotBlank)?.let { language ->
+      builder.setAudioLanguages(arrayOf(language))
     }
     if (metadata.duration > 0) {
       builder.setDurationMillis(metadata.duration.coerceAtMost(Int.MAX_VALUE.toLong()).toInt())
@@ -734,15 +969,47 @@ class WatchNextProvider internal constructor(
         builder.setLastPlaybackPositionMillis(metadata.lastPlaybackPosition.coerceAtMost(Int.MAX_VALUE.toLong()).toInt())
       }
     }
-    if (metadata.type == TvContractCompat.WatchNextPrograms.TYPE_TV_EPISODE) {
+    if (metadata.type == TvContractCompat.PreviewPrograms.TYPE_TV_EPISODE) {
       metadata.episodeTitle?.let(builder::setEpisodeTitle)
       metadata.seasonNumber?.let(builder::setSeasonNumber)
       metadata.episodeNumber?.let(builder::setEpisodeNumber)
     }
     builder.setIntentUri(
-      Uri.Builder().scheme("plezy").authority("play")
+      Uri.Builder().scheme("frenzy").authority("play")
         .appendQueryParameter("content_id", metadata.contentId).build()
     )
     return builder.build()
+  }
+
+  internal fun buildProgramValues(
+    channelId: Long,
+    item: PreparedWatchNextItem,
+    weight: Int = 1
+  ): ContentValues {
+    val metadata = item.metadata
+    return buildProgram(channelId, item, weight).toContentValues().apply {
+      put(TvContractCompat.PreviewPrograms.COLUMN_CHANNEL_ID, channelId)
+      put(TvContractCompat.PreviewPrograms.COLUMN_WEIGHT, weight)
+      put(
+        TvContractCompat.PreviewPrograms.COLUMN_INTERNAL_PROVIDER_DATA,
+        buildInternalProviderDataJson(metadata)
+      )
+      metadata.contentRating?.takeIf(String::isNotBlank)?.let { rating ->
+        put(TvContractCompat.PreviewPrograms.COLUMN_CONTENT_RATING, rating)
+      }
+    }
+  }
+
+  internal fun buildInternalProviderDataJson(metadata: WatchNextItem): ByteArray {
+    val json = JSONObject().put("contentId", metadata.contentId)
+    if (metadata.quality.isNotEmpty()) {
+      json.put("quality", JSONArray(metadata.quality))
+    }
+    metadata.videoResolution?.takeIf(String::isNotBlank)?.let { json.put("videoResolution", it) }
+    metadata.videoCodec?.takeIf(String::isNotBlank)?.let { json.put("videoCodec", it) }
+    metadata.audioCodec?.takeIf(String::isNotBlank)?.let { json.put("audioCodec", it) }
+    metadata.audioChannels?.takeIf { it > 0 }?.let { json.put("audioChannels", it) }
+    metadata.hdr?.takeIf(String::isNotBlank)?.let { json.put("hdr", it) }
+    return json.toString().toByteArray(Charsets.UTF_8)
   }
 }

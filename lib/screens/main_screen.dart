@@ -17,6 +17,7 @@ import 'package:provider/provider.dart';
 import '../providers/dynamic_theme_provider.dart';
 import 'package:window_manager/window_manager.dart';
 import '../i18n/strings.g.dart';
+import '../services/activity_attachment_service.dart';
 import '../services/app_exit_service.dart';
 import '../services/tvos_system_navigation_service.dart';
 import '../services/update_service.dart';
@@ -528,6 +529,8 @@ class _MainScreenState extends State<MainScreen>
   VoidCallback? _bindingSettleListener;
   bool _startupServicesPrimed = false;
   Timer? _startupSettleTimeout;
+  bool _deferredStartupForDeepLink = false;
+  bool _deferredLaunchDispatched = false;
 
   /// Hard ceiling on how long we wait for [ActiveProfileBinder] to settle
   /// before priming libraries, watch sync, and downloads anyway. The binder
@@ -579,18 +582,20 @@ class _MainScreenState extends State<MainScreen>
     _pendingStartupTab = (!_isOffline && preferredStartup != null && preferredStartup != _currentTab)
         ? preferredStartup
         : null;
-    _mountedTabs.add(_currentTab);
+    _deferredStartupForDeepLink =
+        DeepLinkService.instance.hasPendingPlaybackLink ||
+        (Platform.isAndroid && !ActivityAttachmentService.instance.isAttached);
+    ActivityAttachmentService.instance.addListener(_onActivityAttachmentChanged);
+    if (!_deferredStartupForDeepLink) {
+      _mountedTabs.add(_currentTab);
+    }
     _screens = _buildScreens(_isOffline);
 
     // Warm the TV keyboard's text-layout caches off the first real open
     // (measured ~315ms first-open frame on low-end boxes, mostly cold font
     // shaping). Delayed past the startup burst; no-op off TV.
-    if (PlatformDetector.isTV()) {
-      WidgetsBinding.instance.addPostFrameCallback((_) {
-        Future.delayed(const Duration(seconds: 3), () {
-          if (mounted) warmUpTvVirtualKeyboardText(context);
-        });
-      });
+    if (PlatformDetector.isTV() && !_deferredStartupForDeepLink) {
+      _scheduleTvKeyboardWarmup();
     }
 
     // Set up Watch Together callbacks immediately (must be synchronous to catch early messages)
@@ -612,19 +617,42 @@ class _MainScreenState extends State<MainScreen>
       _hadProfiles = activeProfile.profiles.isNotEmpty;
       activeProfile.addListener(_onActiveProfileChanged);
       _plexHomeService = context.read<PlexHomeService>();
+      final manager = context.read<MultiServerProvider>().serverManager;
+      final binder = context.read<ActiveProfileBinder>();
+      binder.start();
+
+      if (_deferredStartupForDeepLink) {
+        if (!_isOffline) {
+          unawaited(context.read<AccountPreferencesController>().ensureActiveLoaded());
+          if (!Platform.isAndroid || ActivityAttachmentService.instance.isAttached) {
+            final cachedSettings = SettingsService.instanceOrNull;
+            final needsInitialPrompt =
+                !widget.initialPromptHandled &&
+                (activeProfile.active == null ||
+                    cachedSettings == null ||
+                    activeProfile.requiresSelectionOnOpen(cachedSettings));
+            if (needsInitialPrompt) {
+              await _promptForInitialProfileSelection();
+              if (!mounted) return;
+            }
+          }
+        }
+        // Go straight to launching the playback deep link without first loading
+        // Discover hubs, libraries, images, or startup update checks.
+        _attachDeepLinks();
+        return;
+      }
+
       // `start()` is the live/network entry point: it installs the connection
       // watch, the refresh timer and an initial `_refreshAll()`. The root app
       // state already hydrated it when it created the service, so an offline launch
       // keeps its cached Plex Home users without reaching the network.
       // `_handleOfflineStatusChanged` starts it if we come online later.
       if (!_isOffline) unawaited(_plexHomeService!.start());
-      final manager = context.read<MultiServerProvider>().serverManager;
       // Read the binder so the Provider's `lazy: false` create has fired for
       // sure. `start()` is idempotent; SetupScreen normally started it already,
       // and the offline shell needs it running too so a server that connects
       // later brings the app online.
-      final binder = context.read<ActiveProfileBinder>();
-      binder.start();
       _runStartupOnFirstOnlineServer(manager);
 
       if (!_isOffline) {
@@ -659,6 +687,51 @@ class _MainScreenState extends State<MainScreen>
       // Check for updates on startup
       unawaited(_checkForUpdatesOnStartup());
     });
+  }
+
+  void _scheduleTvKeyboardWarmup() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      Future.delayed(const Duration(seconds: 3), () {
+        if (mounted) warmUpTvVirtualKeyboardText(context);
+      });
+    });
+  }
+
+  void _onActivityAttachmentChanged() {
+    if (!mounted || !_deferredStartupForDeepLink) return;
+    final attachment = ActivityAttachmentService.instance;
+    if (!attachment.isAttached) return;
+    if (!attachment.hasLaunchDeepLink &&
+        !_deferredLaunchDispatched &&
+        !DeepLinkService.instance.isLaunchingPlayback) {
+      _resumeDeferredStartup();
+    }
+  }
+
+  void _resumeDeferredStartup() {
+    if (!_deferredStartupForDeepLink || !mounted) return;
+    _deferredStartupForDeepLink = false;
+    setState(() {
+      if (_mountedTabs.add(_currentTab)) {
+        _screens = _buildScreens(_isOffline);
+      }
+    });
+    if (PlatformDetector.isTV()) {
+      _scheduleTvKeyboardWarmup();
+    }
+    if (!_isOffline) {
+      unawaited(_plexHomeService?.start());
+    }
+    final manager = context.read<MultiServerProvider>().serverManager;
+    _runStartupOnFirstOnlineServer(manager);
+    if (!_isOffline && _companionRemoteSetup) {
+      unawaited(_autoStartCompanionRemoteServer());
+    }
+    if (!_isSidebarFocused && !_isShowingProfileSelection) {
+      CoveredRouteFocusBoundary.requestInitialFocus(context, _contentFocusScope);
+    }
+    _updateTvosMenuPassthrough();
+    unawaited(_checkForUpdatesOnStartup());
   }
 
   /// Run startup tasks that depend on having at least one online server:
@@ -878,10 +951,31 @@ class _MainScreenState extends State<MainScreen>
     final session = _deepLinkSession ??= DeepLinkSession(
       profileId: context.read<ActiveProfileProvider>().activeId,
       launch: (link) async {
-        if (mounted) await launchDeepLink(context, link, isOffline: _isOffline);
+        _deferredLaunchDispatched = true;
+        try {
+          if (mounted) {
+            await launchDeepLink(
+              context,
+              link,
+              isOffline: _isOffline,
+              awaitPlayerExit: _deferredStartupForDeepLink,
+            );
+          }
+        } finally {
+          if (mounted) _resumeDeferredStartup();
+        }
       },
     );
     DeepLinkService.instance.attach(session);
+    final activityReadyForHome =
+        !Platform.isAndroid ||
+        (ActivityAttachmentService.instance.isAttached && !ActivityAttachmentService.instance.hasLaunchDeepLink);
+    if (_deferredStartupForDeepLink &&
+        !_deferredLaunchDispatched &&
+        !DeepLinkService.instance.hasPendingPlaybackLink &&
+        activityReadyForHome) {
+      _resumeDeferredStartup();
+    }
   }
 
   void _detachDeepLinks() {
@@ -1102,6 +1196,7 @@ class _MainScreenState extends State<MainScreen>
     }
     // A replacement MainScreen may already have attached its session.
     _detachDeepLinks();
+    ActivityAttachmentService.instance.removeListener(_onActivityAttachmentChanged);
 
     super.dispose();
   }
@@ -1192,6 +1287,7 @@ class _MainScreenState extends State<MainScreen>
   void _refreshContentAfterStaleResume() {
     if (_isOffline || !_startupServicesPrimed || !mounted) return;
     if (VideoPlayerScreenState.activeGlobalKey != null) return;
+    if (DeepLinkService.instance.isLaunchingPlayback) return;
     if (!context.read<MultiServerProvider>().hasConnectedServers) return;
     appLogger.d('Refreshing content tabs after stale resume');
     unawaited(context.read<LibrariesProvider>().refresh());
@@ -1226,6 +1322,9 @@ class _MainScreenState extends State<MainScreen>
   /// IndexedStack that disables tickers for offscreen children to prevent
   /// animation controllers on non-visible tabs from scheduling frames.
   Widget _buildTickerAwareStack() {
+    if (_deferredStartupForDeepLink && !_mountedTabs.contains(_currentTab)) {
+      return const SizedBox.expand();
+    }
     return Column(
       children: [
         const AuthErrorBanner(),
@@ -2084,6 +2183,9 @@ class _MainScreenState extends State<MainScreen>
   }
 
   Widget _buildContent(BuildContext context, bool useSideNav) {
+    if (_deferredStartupForDeepLink && !_mountedTabs.contains(_currentTab)) {
+      return ColoredBox(color: Theme.of(context).scaffoldBackgroundColor);
+    }
     if (useSideNav) {
       return SettingValueBuilder<bool>(
         pref: SettingsService.alwaysKeepSidebarOpen,

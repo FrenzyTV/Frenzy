@@ -15,7 +15,8 @@ import org.w3c.dom.Element
 class SystemShelfArtworkManifestTest {
   private companion object {
     const val ANDROID_NAMESPACE = "http://schemas.android.com/apk/res/android"
-    const val AUTHORITY = "com.edde746.plezy.systemshelf.artwork"
+    const val AUTHORITY = "\${applicationId}.systemshelf.artwork"
+    const val READ_PERMISSION = "android.permission.READ_TV_LISTINGS"
     val MANIFEST_CANDIDATES = listOf(
       "src/main/AndroidManifest.xml",
       "app/src/main/AndroidManifest.xml",
@@ -24,11 +25,30 @@ class SystemShelfArtworkManifestTest {
   }
 
   @Test
-  fun artworkProviderIsReachableOnlyThroughUriGrants() {
+  fun artworkProviderIsGatedByTvListingsPermissionAndUriGrants() {
     val provider = artworkProvider()
 
-    assertEquals("false", provider.getAttributeNS(ANDROID_NAMESPACE, "exported"))
+    assertEquals("true", provider.getAttributeNS(ANDROID_NAMESPACE, "exported"))
+    assertEquals(READ_PERMISSION, provider.getAttributeNS(ANDROID_NAMESPACE, "readPermission"))
     assertEquals("true", provider.getAttributeNS(ANDROID_NAMESPACE, "grantUriPermissions"))
+  }
+
+  @Test
+  fun manifestQueriesHomeLaunchersAndProjectivyCustom() {
+    val manifest = DocumentBuilderFactory.newInstance()
+      .apply { isNamespaceAware = true }
+      .newDocumentBuilder()
+      .parse(manifestFile())
+    val packages = manifest.getElementsByTagName("package")
+    var hasProjectivyCustom = false
+    for (index in 0 until packages.length) {
+      val pkg = packages.item(index) as Element
+      if (pkg.getAttributeNS(ANDROID_NAMESPACE, "name") == "dev.projectivy.custom") {
+        hasProjectivyCustom = true
+        break
+      }
+    }
+    org.junit.Assert.assertTrue("Expected <package android:name=\"dev.projectivy.custom\" /> in <queries>", hasProjectivyCustom)
   }
 
   private fun artworkProvider(): Element {

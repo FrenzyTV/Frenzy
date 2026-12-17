@@ -55,7 +55,7 @@ class DeepLinkPluginTest {
 
   @Test
   fun schemeMatchIgnoresCaseAndKeepsTheUrlUnchanged() {
-    for (link in listOf("PLEZY://open", "Plezy://play?server=srv-1&id=42")) {
+    for (link in listOf("FRENZY://open", "Frenzy://play?server=srv-1&id=42")) {
       assertEquals(link, DeepLinkPlugin.linkFrom(viewIntent(link)))
     }
   }
@@ -64,7 +64,7 @@ class DeepLinkPluginTest {
   fun intentsWithoutAPlezyLinkAreIgnored() {
     assertNull(DeepLinkPlugin.linkFrom(null))
     assertNull(DeepLinkPlugin.linkFrom(Intent(Intent.ACTION_MAIN)))
-    for (link in listOf("https://plezy.app/play?server=srv-1&id=42", "plezyx://open", "content://plezy/open", "play?id=42")) {
+    for (link in listOf("https://plezy.app/play?server=srv-1&id=42", "frenzyx://open", "plezy://open", "content://frenzy/open", "play?id=42")) {
       assertNull(link, DeepLinkPlugin.linkFrom(viewIntent(link)))
     }
   }

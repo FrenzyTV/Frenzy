@@ -27,16 +27,9 @@ import android.view.inputmethod.InputConnection
 import android.view.inputmethod.InputMethodManager
 import android.widget.FrameLayout
 import androidx.annotation.RequiresApi
-import com.edde746.mpv.MediaCodecQuery
-import com.edde746.plezy.car.CarRestrictionsMonitor
 import com.edde746.plezy.deeplink.DeepLinkPlugin
 import com.edde746.plezy.exoplayer.ExoPlayerPlugin
-import com.edde746.plezy.mpv.MpvAudioPlayerPlugin
-import com.edde746.plezy.mpv.MpvPlayerPlugin
-import com.edde746.plezy.shared.AssistiveTechnologyMonitor
-import com.edde746.plezy.shared.DeviceQuirks
 import com.edde746.plezy.shared.ThemeHelper
-import com.edde746.plezy.watchnext.WatchNextPlugin
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.android.FlutterTextureView
 import io.flutter.embedding.android.RenderMode
@@ -44,9 +37,6 @@ import io.flutter.embedding.android.TransparencyMode
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.embedding.engine.FlutterShellArgs
 import io.flutter.plugin.common.MethodChannel
-import java.util.concurrent.Executors
-import java.util.concurrent.RejectedExecutionException
-import java.util.concurrent.atomic.AtomicBoolean
 import kotlin.math.roundToInt
 
 /**
@@ -67,25 +57,6 @@ class PlezyActivity : FlutterActivity() {
     // another mid-bind.
     private const val IME_LEAK_RESTART_BUDGET = 2
     private const val IME_LEAK_RESTART_MIN_INTERVAL_MS = 1000L
-    private const val EXIT_DIAGNOSTICS_PREFS = "plezy_exit_diagnostics"
-    private const val LAST_EXIT_DEDUPE_KEY = "last_reported_exit"
-    private const val LAST_STARTUP_PHASE_KEY = "last_startup_phase"
-    private val startupPhaseLock = Any()
-
-    @Volatile private var startupPhaseInitializationAttempted = false
-
-    @Volatile private var startupPhaseStore: StartupPhaseStore? = null
-
-    @Volatile private var previousRuntimeDiagnostics = RuntimeDiagnosticSnapshot()
-    private val exitDiagnosticsExecutor by lazy {
-      Executors.newSingleThreadExecutor { runnable ->
-        Thread(runnable, "plezy-exit-diagnostics").apply { isDaemon = true }
-      }
-    }
-
-    // Mirrors DevicePerformance._lowMemThresholdBytes (2252 MiB): nominal
-    // "2GB" devices report totalMem slightly above 2 GiB after carve-outs.
-    private const val LOW_MEM_THRESHOLD_BYTES = 2252L shl 20
 
     // Configuration bits only a fold/unfold or display switch flips (a
     // subset of the android:configChanges set that keeps this activity alive
@@ -100,26 +71,17 @@ class PlezyActivity : FlutterActivity() {
     // (275 ms), so the hide lands as a fresh transition the window manager
     // acts on rather than a cancellation of the show it never finished.
     private const val SYSTEM_BARS_SETTLE_MS = 400L
-
-    private var selectedFlutterRenderer = FlutterRenderer.IMPELLER
   }
 
   private val PIP_CHANNEL = "com.plezy/pip"
-  private val THEME_CHANNEL = "com.plezy/theme"
-  private val DEVICE_CHANNEL = "com.plezy/device"
   private val DEVICE_ADJUSTMENT_CHANNEL = "com.plezy/device_adjustment"
   private val TEXT_INPUT_CHANNEL = "com.plezy/text_input"
   private val APP_EXIT_CHANNEL = "com.plezy/app_exit"
-  private val CAR_RESTRICTIONS_CHANNEL = "com.plezy/car_restrictions"
-  private val ASSISTIVE_TECHNOLOGY_CHANNEL = "com.plezy/assistive_technology"
 
-  // Created with the activity rather than in configureFlutterEngine, so a link
-  // handled before the engine attaches still lands in the retained slot.
-  private val deepLinkPlugin = DeepLinkPlugin()
-  private var carRestrictions: CarRestrictionsMonitor? = null
-  private var carRestrictionsChannel: MethodChannel? = null
-  private var assistiveTechnology: AssistiveTechnologyMonitor? = null
-  private var assistiveTechnologyChannel: MethodChannel? = null
+  private var deviceAdjustmentChannel: MethodChannel? = null
+  private var textInputChannel: MethodChannel? = null
+  private var appExitChannel: MethodChannel? = null
+  private var pipChannel: MethodChannel? = null
   private var nativeTextInputFocused = false
   private var imeLeakRestartBudget = 0
   private var lastImeLeakRestartUptime = 0L
@@ -132,10 +94,8 @@ class PlezyActivity : FlutterActivity() {
   private var flutterSurfaceReconnectPending = false
   private var activityStarted = false
   private val externalPlayerChannel = ExternalPlayerChannel(this)
-  private val userCertificateChannel = UserCertificateChannel()
   private val appIconChannel = AppIconChannel(this)
   private val appUpdaterChannel = AppUpdaterChannel(this)
-  private val exitDiagnosticsRequested = AtomicBoolean(false)
 
   private inline fun logTextInputDiag(message: () -> String) {
     if (TEXT_INPUT_DIAGNOSTICS_ENABLED) {
@@ -147,7 +107,7 @@ class PlezyActivity : FlutterActivity() {
   private var autoPipWidth: Int = 16
   private var autoPipHeight: Int = 9
 
-  private fun isAndroidTvDevice(): Boolean = getAndroidTvDetection()["isTv"] as Boolean
+  private fun isAndroidTvDevice(): Boolean = TvDetection.isTv(this)
 
   private fun isPipSupportedDevice(): Boolean = !isAndroidTvDevice() && packageManager.hasSystemFeature(PackageManager.FEATURE_PICTURE_IN_PICTURE)
 
@@ -291,215 +251,14 @@ class PlezyActivity : FlutterActivity() {
     return true
   }
 
-  private fun getAndroidTvDetection(): Map<String, Any> {
-    val pm = packageManager
-    val uiModeType = resources.configuration.uiMode and Configuration.UI_MODE_TYPE_MASK
-    val isTelevisionUiMode = uiModeType == Configuration.UI_MODE_TYPE_TELEVISION
+  override fun provideFlutterEngine(context: Context): FlutterEngine = PlezyEngineManager.getOrCreateEngine(context)
 
-    @Suppress("DEPRECATION")
-    val hasTelevisionFeature = pm.hasSystemFeature(PackageManager.FEATURE_TELEVISION)
-    val hasLeanback = pm.hasSystemFeature(PackageManager.FEATURE_LEANBACK)
-    val hasFireTvFeature = pm.hasSystemFeature("amazon.hardware.fire_tv")
-    val hasTouchscreen = pm.hasSystemFeature(PackageManager.FEATURE_TOUCHSCREEN)
-    val hasFakeTouch = pm.hasSystemFeature(PackageManager.FEATURE_FAKETOUCH)
-    val isAutomotive = pm.hasSystemFeature(PackageManager.FEATURE_AUTOMOTIVE)
-
-    val reasons = mutableListOf<String>()
-    if (isTelevisionUiMode) reasons.add("ui_mode_television")
-    if (hasTelevisionFeature) reasons.add("television_feature")
-    if (hasLeanback) reasons.add("leanback")
-    if (hasFireTvFeature) reasons.add("fire_tv")
-    if (!hasTouchscreen) reasons.add("no_touchscreen")
-
-    return mapOf(
-      // A car is never a TV: rotary-only head units report no touchscreen, and
-      // an OEM image can carry a stray leanback flag. Keep the raw reasons for
-      // diagnostics, but never let them promote a vehicle to the TV experience.
-      "isTv" to (!isAutomotive && reasons.isNotEmpty()),
-      "isAutomotive" to isAutomotive,
-      "reasons" to reasons,
-      "isTelevisionUiMode" to isTelevisionUiMode,
-      "hasTelevisionFeature" to hasTelevisionFeature,
-      "hasLeanback" to hasLeanback,
-      "hasFireTvFeature" to hasFireTvFeature,
-      "hasTouchscreen" to hasTouchscreen,
-      "hasFakeTouch" to hasFakeTouch,
-      "manufacturer" to Build.MANUFACTURER,
-      "model" to Build.MODEL
-    )
-  }
-
-  /** Hardware capability signals used by Dart to pick the visual-effects tier. */
-  private fun getPerformanceSignals(): Map<String, Any> {
-    val activityManager = getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager
-    val memoryInfo = ActivityManager.MemoryInfo()
-    activityManager.getMemoryInfo(memoryInfo)
-    return mapOf(
-      // Actual process bitness: low-end TV boxes often run 32-bit userspace.
-      "is64Bit" to Process.is64Bit(),
-      "isLowRamDevice" to activityManager.isLowRamDevice,
-      "totalMemBytes" to memoryInfo.totalMem
-    )
-  }
-
-  private fun initializeStartupPhaseStore() {
-    var shouldMarkNativeOnCreate = false
-    synchronized(startupPhaseLock) {
-      if (startupPhaseInitializationAttempted) return
-      startupPhaseInitializationAttempted = true
-      try {
-        previousRuntimeDiagnostics = AndroidRuntimeDiagnostics.read(this)
-        val preferences = getSharedPreferences(EXIT_DIAGNOSTICS_PREFS, Context.MODE_PRIVATE)
-        startupPhaseStore = StartupPhaseStore(
-          readPhase = { preferences.getString(LAST_STARTUP_PHASE_KEY, null) },
-          persistPhase = { phase ->
-            preferences.edit().putString(LAST_STARTUP_PHASE_KEY, phase).commit()
-          }
-        )
-        shouldMarkNativeOnCreate = true
-      } catch (_: Throwable) {
-        Log.w(TAG, "Startup phase persistence unavailable")
-      }
-    }
-    if (shouldMarkNativeOnCreate) {
-      queueStartupPhase(AndroidStartupPhases.NATIVE_ON_CREATE)
-    }
-  }
-
-  private fun queueStartupPhase(raw: String?, result: MethodChannel.Result? = null) {
-    val phase = AndroidStartupPhases.sanitize(raw)
-    if (phase == null) {
-      result?.let { completeStartupPhase(it, false) }
-      return
-    }
-    AndroidRuntimeDiagnostics.update(this, uiState = uiStateForStartupPhase(phase))
-    try {
-      exitDiagnosticsExecutor.execute {
-        val persisted = try {
-          startupPhaseStore?.mark(phase) == true
-        } catch (_: Throwable) {
-          Log.w(TAG, "Startup phase update failed")
-          false
-        }
-        result?.let { reply ->
-          runOnUiThread { completeStartupPhase(reply, persisted) }
-        }
-      }
-    } catch (_: Throwable) {
-      Log.w(TAG, "Startup phase update could not start")
-      result?.let { completeStartupPhase(it, false) }
-    }
-  }
-
-  private fun uiStateForStartupPhase(phase: String): String = when (phase) {
-    "credentials_loaded", "binding_started", "binding_settled" -> AndroidRuntimeDiagnostics.UI_AUTHENTICATION
-    "main_screen" -> AndroidRuntimeDiagnostics.UI_MAIN_SCREEN
-    else -> AndroidRuntimeDiagnostics.UI_STARTUP
-  }
-
-  private fun completeStartupPhase(result: MethodChannel.Result, persisted: Boolean) {
-    try {
-      result.success(persisted)
-    } catch (_: Throwable) {
-      Log.w(TAG, "Startup phase reply failed")
-    }
-  }
-
-  private fun handlePreviousExit(result: MethodChannel.Result) {
-    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R) {
-      completePreviousExit(result, null)
-      return
-    }
-    if (!exitDiagnosticsRequested.compareAndSet(false, true)) {
-      completePreviousExit(result, null)
-      return
-    }
-
-    try {
-      exitDiagnosticsExecutor.execute {
-        val report = try {
-          readPreviousExit()
-        } catch (_: Throwable) {
-          Log.w(TAG, "Previous exit diagnostics failed")
-          null
-        }
-        runOnUiThread { completePreviousExit(result, report) }
-      }
-    } catch (_: RejectedExecutionException) {
-      completePreviousExit(result, null)
-    } catch (_: Throwable) {
-      Log.w(TAG, "Previous exit diagnostics could not start")
-      completePreviousExit(result, null)
-    }
-  }
-
-  private fun completePreviousExit(result: MethodChannel.Result, report: Map<String, Any>?) {
-    try {
-      result.success(report)
-    } catch (_: Throwable) {
-      Log.w(TAG, "Previous exit diagnostics reply failed")
-    }
-  }
-
-  @RequiresApi(Build.VERSION_CODES.R)
-  private fun readPreviousExit(): Map<String, Any>? {
-    val activityManager = getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager
-    val exitInfo = activityManager
-      .getHistoricalProcessExitReasons(packageName, 0, 1)
-      .firstOrNull()
-      ?: return null
-    val report = AndroidExitReportMapper.map(
-      record = HistoricalExitRecord(
-        reason = exitInfo.reason,
-        status = exitInfo.status,
-        importance = exitInfo.importance,
-        timestamp = exitInfo.timestamp,
-        description = exitInfo.description,
-        pssKb = exitInfo.pss,
-        rssKb = exitInfo.rss
-      ),
-      deviceModel = Build.MODEL,
-      apiLevel = Build.VERSION.SDK_INT,
-      abi = Build.SUPPORTED_ABIS.firstOrNull() ?: "unknown",
-      lowRam = activityManager.isLowRamDevice,
-      startupPhase = startupPhaseStore?.previousPhase,
-      runtime = previousRuntimeDiagnostics
-    )
-    val preferences = getSharedPreferences(EXIT_DIAGNOSTICS_PREFS, Context.MODE_PRIVATE)
-    return PreviousExitReportStore(
-      readDedupeKey = { preferences.getString(LAST_EXIT_DEDUPE_KEY, null) },
-      persistDedupeKey = { key ->
-        preferences.edit().putString(LAST_EXIT_DEDUPE_KEY, key).commit()
-      }
-    ).takeIfNew(report)
-  }
-
-  /**
-   * Same triple DevicePerformance uses for the reduced tier on the Dart
-   * side — keep the two in sync. Evaluated here too because engine shell
-   * args must be decided before Dart runs.
-   */
-  private fun isLowRamClass(): Boolean {
-    val activityManager = getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager
-    val memoryInfo = ActivityManager.MemoryInfo()
-    activityManager.getMemoryInfo(memoryInfo)
-    return !Process.is64Bit() || activityManager.isLowRamDevice || memoryInfo.totalMem <= LOW_MEM_THRESHOLD_BYTES
-  }
-
-  /** User-assigned device name (Settings > About > Device name), or null. */
-  private fun getDeviceName(): String? {
-    // The name the user gave the device; also used by Cast/Nearby.
-    val name = Settings.Global.getString(contentResolver, Settings.Global.DEVICE_NAME)
-    if (!name.isNullOrBlank()) return name
-    // Fallback: the Bluetooth name usually mirrors the device name. Reading the
-    // settings string needs no BLUETOOTH permission (unlike BluetoothAdapter).
-    val bt = Settings.Secure.getString(contentResolver, "bluetooth_name")
-    return if (!bt.isNullOrBlank()) bt else null
-  }
+  override fun shouldDestroyEngineWithHost(): Boolean = false
 
   override fun onCreate(savedInstanceState: Bundle?) {
     // Snapshot the previous process phase before this launch can overwrite it.
-    initializeStartupPhaseStore()
+    PlezyEngineManager.initializeStartupPhaseStore(this)
+    PlezyEngineManager.markActivityAttached(this)
     // Apply persisted theme color to the window background before anything
     // else renders.  This prevents a white flash between the native splash
     // screen and Flutter's first frame for non-default themes (e.g. OLED).
@@ -591,13 +350,17 @@ class PlezyActivity : FlutterActivity() {
     // relaunch from Recents carries the original launch intent, whose link was
     // already handled; replaying it would act on it again.
     val launchedFromHistory = (intent?.flags ?: 0) and Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY != 0
-    if (savedInstanceState == null && !launchedFromHistory) {
+    val hasLaunchDeepLink = if (savedInstanceState == null && !launchedFromHistory) {
       handleDeepLinkIntent(intent)
+    } else {
+      false
     }
+    PlezyEngineManager.notifyActivityAttached(hasLaunchDeepLink = hasLaunchDeepLink)
   }
 
   override fun onNewIntent(intent: Intent) {
     super.onNewIntent(intent)
+    setIntent(intent)
     handleDeepLinkIntent(intent)
   }
 
@@ -625,93 +388,24 @@ class PlezyActivity : FlutterActivity() {
 
   override fun onDestroy() {
     externalPlayerChannel.dispose()
+    appIconChannel.dispose()
     appUpdaterChannel.dispose()
     systemBarsInsetsHost?.setOnApplyWindowInsetsListener(null)
     systemBarsInsetsHost = null
     cancelPendingSystemBarsHide()
-    carRestrictions?.release()
-    carRestrictions = null
-    carRestrictionsChannel = null
-    assistiveTechnology?.release()
-    assistiveTechnology = null
-    assistiveTechnologyChannel = null
     activityStarted = false
     flutterSurfaceReconnectPending = false
     flutterTextureView = null
     super.onDestroy()
   }
 
-  private fun handleDeepLinkIntent(intent: Intent?) {
-    DeepLinkPlugin.linkFrom(intent)?.let(deepLinkPlugin::notifyLink)
+  private fun handleDeepLinkIntent(intent: Intent?): Boolean {
+    val url = DeepLinkPlugin.linkFrom(intent) ?: return false
+    PlezyEngineManager.deepLinkPlugin.notifyLink(url)
+    return true
   }
 
-  // Connects the car UX-restriction monitor on first use, retrying while the platform signal is
-  // unavailable: a car service that was not ready during startup can still answer later, and on a
-  // phone every attempt fails cheaply on the FEATURE_AUTOMOTIVE check. The connect itself never
-  // blocks, so this is safe on the main thread; readiness arrives through the callback below.
-  private fun startCarRestrictionsIfNeeded() {
-    val existing = carRestrictions
-    if (existing?.supported == true) return
-    val monitor = existing ?: CarRestrictionsMonitor(applicationContext).also { carRestrictions = it }
-    monitor.start { restricted ->
-      runOnUiThread {
-        // `supported` rides along because it can go false again when the car service dies, and Dart
-        // must then fall back to lifecycle gating rather than read a stale verdict.
-        carRestrictionsChannel?.invokeMethod(
-          "onChanged",
-          mapOf(
-            "supported" to monitor.supported,
-            "requiresDistractionOptimization" to restricted
-          )
-        )
-      }
-    }
-  }
-
-  override fun getFlutterShellArgs(): FlutterShellArgs {
-    val args = super.getFlutterShellArgs()
-    selectedFlutterRenderer = selectFlutterRenderer()
-    selectedFlutterRenderer.shellArgument?.let { args.add(it) }
-    // FlutterLoader appends its own defaults after these args and the engine
-    // keeps the last value of a flag. The manifest's OldGenHeapSize meta-data
-    // suppresses the loader's old-gen default, so the value set here is the
-    // one that sticks. Skia's resource cache threshold has no such opt-out;
-    // Dart caps that cache over the flutter/skia channel (DevicePerformance).
-    if (isLowRamClass()) {
-      // The Dart old gen defaults to half of physical RAM, which drives LMK
-      // kills on 2GB boxes (#1349).
-      args.add("--old-gen-heap-size=256")
-      Log.i(
-        TAG,
-        "Low-RAM device: capped engine caches " +
-          "(renderer=${selectedFlutterRenderer.diagnosticName}, oldGen=256MB)"
-      )
-    } else {
-      args.add("--old-gen-heap-size=${defaultOldGenHeapSizeMegabytes()}")
-    }
-    return args
-  }
-
-  /** FlutterLoader's own default (half of physical RAM), which the manifest meta-data turns off. */
-  private fun defaultOldGenHeapSizeMegabytes(): Int {
-    val activityManager = getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager
-    val memoryInfo = ActivityManager.MemoryInfo()
-    activityManager.getMemoryInfo(memoryInfo)
-    return (memoryInfo.totalMem / 1e6 / 2).toInt()
-  }
-
-  private fun selectFlutterRenderer(): FlutterRenderer {
-    val isAndroidTv = isAndroidTvDevice()
-    val vulkan11 = 0x401000 // FEATURE_VULKAN_HARDWARE_VERSION encodes 1.1.0 as 0x401000
-    return FlutterRendererPolicy.select(
-      isEWaste = DeviceQuirks.isEWaste,
-      manufacturer = Build.MANUFACTURER,
-      isAndroidTv = isAndroidTv,
-      sdkInt = Build.VERSION.SDK_INT,
-      supportsVulkan11 = packageManager.hasSystemFeature(PackageManager.FEATURE_VULKAN_HARDWARE_VERSION, vulkan11),
-      is64Bit = Process.is64Bit()
-    )
-  }
+  override fun getFlutterShellArgs(): FlutterShellArgs = PlezyEngineManager.computeFlutterShellArgs(this).first
 
   override fun getRenderMode(): RenderMode {
     // Keep Flutter in the normal View hierarchy so video/subtitle SurfaceViews
@@ -876,204 +570,131 @@ class PlezyActivity : FlutterActivity() {
 
   override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
     super.configureFlutterEngine(flutterEngine)
-    flutterEngine.plugins.add(MpvPlayerPlugin())
-    flutterEngine.plugins.add(ExoPlayerPlugin())
-    flutterEngine.plugins.add(MpvAudioPlayerPlugin())
+    val messenger = flutterEngine.dartExecutor.binaryMessenger
 
-    MethodChannel(flutterEngine.dartExecutor.binaryMessenger, DEVICE_CHANNEL).setMethodCallHandler { call, result ->
-      when (call.method) {
-        "getTvDetection" -> result.success(getAndroidTvDetection())
-        "getDeviceName" -> result.success(getDeviceName())
-        "getPerformanceSignals" -> result.success(getPerformanceSignals())
-        "getVideoDecodeCapabilities" -> result.success(MediaCodecQuery.hardwareVideoDecodeSupport())
-        "getBackgroundWorkSignals" -> result.success(
-          BackgroundWorkClassifier.toMap(BackgroundWorkDiagnostics.read(this))
-        )
-        "openBackgroundSettings" -> {
-          val target = BackgroundSettingsTarget.fromId(call.arguments as? String)
-          result.success(target != null && BackgroundWorkDiagnostics.openSettings(this, target))
-        }
-        "getPreviousExit" -> handlePreviousExit(result)
-        "setStartupPhase" -> queueStartupPhase(call.arguments as? String, result)
-        "setRuntimeUiState" -> {
-          val uiState = AndroidRuntimeDiagnostics.sanitizeUiState(call.arguments as? String)
-          if (uiState == null) {
-            result.success(false)
-          } else {
-            AndroidRuntimeDiagnostics.update(this, uiState = uiState)
-            result.success(true)
-          }
-        }
-        else -> result.notImplemented()
+    deviceAdjustmentChannel = MethodChannel(messenger, DEVICE_ADJUSTMENT_CHANNEL).also { ch ->
+      ch.setMethodCallHandler { call, result ->
+        handleDeviceAdjustmentCall(call.method, call.arguments, result)
       }
     }
 
-    val carChannel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, CAR_RESTRICTIONS_CHANNEL)
-    carRestrictionsChannel = carChannel
-    carChannel.setMethodCallHandler { call, result ->
-      when (call.method) {
-        "getState" -> {
-          startCarRestrictionsIfNeeded()
-          val monitor = carRestrictions
-          val supported = monitor?.supported == true
-          result.success(
-            mapOf(
-              "supported" to supported,
-              // Tells Dart the difference between "this device has no car service" and "the verdict
-              // is coming": only the latter is worth waiting for.
-              "pending" to (monitor?.pending == true),
-              "requiresDistractionOptimization" to (supported && monitor.requiresDistractionOptimization)
-            )
-          )
-        }
-        else -> result.notImplemented()
-      }
-    }
-
-    val assistiveChannel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, ASSISTIVE_TECHNOLOGY_CHANNEL)
-    assistiveTechnologyChannel = assistiveChannel
-    val assistiveMonitor = assistiveTechnology ?: AssistiveTechnologyMonitor(applicationContext).also {
-      assistiveTechnology = it
-    }
-    assistiveMonitor.start { runOnUiThread { assistiveTechnologyChannel?.invokeMethod("onChanged", null) } }
-    assistiveChannel.setMethodCallHandler { call, result ->
-      when (call.method) {
-        "getSignals" -> result.success(assistiveMonitor.signals())
-        else -> result.notImplemented()
-      }
-    }
-
-    MethodChannel(flutterEngine.dartExecutor.binaryMessenger, DEVICE_ADJUSTMENT_CHANNEL).setMethodCallHandler { call, result ->
-      handleDeviceAdjustmentCall(call.method, call.arguments, result)
-    }
-
-    MethodChannel(flutterEngine.dartExecutor.binaryMessenger, TEXT_INPUT_CHANNEL).setMethodCallHandler { call, result ->
-      when (call.method) {
-        "setNativeTextInputFocused" -> {
-          val oldValue = nativeTextInputFocused
-          nativeTextInputFocused = call.arguments as? Boolean ?: false
-          logTextInputDiag {
-            "methodChannel setNativeTextInputFocused old=$oldValue new=$nativeTextInputFocused ${describeImeState()}"
-          }
-          if (nativeTextInputFocused && !oldValue) {
-            imeLeakRestartBudget = IME_LEAK_RESTART_BUDGET
-          }
-          result.success(null)
-        }
-        else -> result.notImplemented()
-      }
-    }
-
-    MethodChannel(flutterEngine.dartExecutor.binaryMessenger, APP_EXIT_CHANNEL).setMethodCallHandler { call, result ->
-      when (call.method) {
-        "requestExit" -> {
-          result.success(true)
-          window.decorView.post {
-            finishAndRemoveTask()
-          }
-        }
-        else -> result.notImplemented()
-      }
-    }
-
-    externalPlayerChannel.attach(flutterEngine.dartExecutor.binaryMessenger)
-    userCertificateChannel.attach(flutterEngine.dartExecutor.binaryMessenger)
-    appIconChannel.attach(flutterEngine.dartExecutor.binaryMessenger)
-    appUpdaterChannel.attach(flutterEngine.dartExecutor.binaryMessenger)
-
-    // Splash screen theme: persist user's chosen theme for next launch (API 31+)
-    MethodChannel(flutterEngine.dartExecutor.binaryMessenger, THEME_CHANNEL).setMethodCallHandler { call, result ->
-      when (call.method) {
-        "getRenderer" -> result.success(selectedFlutterRenderer.diagnosticName)
-        "setSplashTheme" -> {
-          val mode = call.argument<String>("mode")
-
-          // Persist for next cold start & update window background now
-          getSharedPreferences("plezy_prefs", Context.MODE_PRIVATE)
-            .edit().putString("splash_theme", mode).apply()
-          ThemeHelper.themeColor(mode)?.let { window.decorView.setBackgroundColor(it) }
-
-          if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-            val themeId = when (mode) {
-              "dark" -> R.style.SplashTheme_Dark
-              "oled" -> R.style.SplashTheme_Oled
-              "light" -> R.style.SplashTheme_Light
-              "system" -> android.content.res.Resources.ID_NULL
-              else -> android.content.res.Resources.ID_NULL
+    textInputChannel = MethodChannel(messenger, TEXT_INPUT_CHANNEL).also { ch ->
+      ch.setMethodCallHandler { call, result ->
+        when (call.method) {
+          "setNativeTextInputFocused" -> {
+            val oldValue = nativeTextInputFocused
+            nativeTextInputFocused = call.arguments as? Boolean ?: false
+            logTextInputDiag {
+              "methodChannel setNativeTextInputFocused old=$oldValue new=$nativeTextInputFocused ${describeImeState()}"
             }
-            splashScreen.setSplashScreenTheme(themeId)
+            if (nativeTextInputFocused && !oldValue) {
+              imeLeakRestartBudget = IME_LEAK_RESTART_BUDGET
+            }
+            result.success(null)
           }
-          result.success(true)
+          else -> result.notImplemented()
         }
-        else -> result.notImplemented()
       }
     }
 
-    flutterEngine.plugins.add(WatchNextPlugin())
-    flutterEngine.plugins.add(deepLinkPlugin)
-
-    MethodChannel(flutterEngine.dartExecutor.binaryMessenger, PIP_CHANNEL).setMethodCallHandler { call, result ->
-      when (call.method) {
-        "isSupported" -> {
-          result.success(Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && isPipSupportedDevice())
-        }
-        "enter" -> {
-          if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) {
-            result.success(mapOf("success" to false, "errorCode" to "android_version"))
-            return@setMethodCallHandler
-          }
-
-          if (!isPipSupportedDevice()) {
-            result.success(mapOf("success" to false, "errorCode" to "not_supported"))
-            return@setMethodCallHandler
-          }
-
-          if (!isPipPermissionGranted()) {
-            result.success(mapOf("success" to false, "errorCode" to "permission_disabled"))
-            return@setMethodCallHandler
-          }
-
-          try {
-            val width = call.argument<Int>("width") ?: 16
-            val height = call.argument<Int>("height") ?: 9
-            val params = buildPipParams(width, height)
-            val success = enterPictureInPictureMode(params)
-            if (success) {
-              result.success(mapOf("success" to true))
-            } else {
-              result.success(mapOf("success" to false, "errorCode" to "failed"))
-            }
-          } catch (e: IllegalStateException) {
-            result.success(mapOf("success" to false, "errorCode" to "not_supported"))
-          } catch (e: Exception) {
-            Log.w(TAG, "Failed to enter PiP", e)
-            result.success(mapOf("success" to false, "errorCode" to "unknown", "errorMessage" to e.message))
-          }
-        }
-        "setAutoPipReady" -> {
-          if (!isPipSupportedDevice()) {
-            autoPipReady = false
+    appExitChannel = MethodChannel(messenger, APP_EXIT_CHANNEL).also { ch ->
+      ch.setMethodCallHandler { call, result ->
+        when (call.method) {
+          "requestExit" -> {
             result.success(true)
-            return@setMethodCallHandler
+            window.decorView.post {
+              finishAndRemoveTask()
+            }
           }
+          else -> result.notImplemented()
+        }
+      }
+    }
 
-          autoPipReady = call.argument<Boolean>("ready") ?: false
-          autoPipWidth = call.argument<Int>("width") ?: 16
-          autoPipHeight = call.argument<Int>("height") ?: 9
+    externalPlayerChannel.attach(messenger)
+    appIconChannel.attach(messenger)
+    appUpdaterChannel.attach(messenger)
 
-          if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+    pipChannel = MethodChannel(messenger, PIP_CHANNEL).also { ch ->
+      ch.setMethodCallHandler { call, result ->
+        when (call.method) {
+          "isSupported" -> {
+            result.success(Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && isPipSupportedDevice())
+          }
+          "enter" -> {
+            if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) {
+              result.success(mapOf("success" to false, "errorCode" to "android_version"))
+              return@setMethodCallHandler
+            }
+
+            if (!isPipSupportedDevice()) {
+              result.success(mapOf("success" to false, "errorCode" to "not_supported"))
+              return@setMethodCallHandler
+            }
+
+            if (!isPipPermissionGranted()) {
+              result.success(mapOf("success" to false, "errorCode" to "permission_disabled"))
+              return@setMethodCallHandler
+            }
+
             try {
-              val params = buildPipParams(autoPipWidth, autoPipHeight, autoEnterEnabled = autoPipReady)
-              setPictureInPictureParams(params)
+              val width = call.argument<Int>("width") ?: 16
+              val height = call.argument<Int>("height") ?: 9
+              val params = buildPipParams(width, height)
+              val success = enterPictureInPictureMode(params)
+              if (success) {
+                result.success(mapOf("success" to true))
+              } else {
+                result.success(mapOf("success" to false, "errorCode" to "failed"))
+              }
+            } catch (e: IllegalStateException) {
+              result.success(mapOf("success" to false, "errorCode" to "not_supported"))
             } catch (e: Exception) {
-              Log.w(TAG, "Failed to set auto-PiP params", e)
+              Log.w(TAG, "Failed to enter PiP", e)
+              result.success(mapOf("success" to false, "errorCode" to "unknown", "errorMessage" to e.message))
             }
           }
-          result.success(true)
+          "setAutoPipReady" -> {
+            if (!isPipSupportedDevice()) {
+              autoPipReady = false
+              result.success(true)
+              return@setMethodCallHandler
+            }
+
+            autoPipReady = call.argument<Boolean>("ready") ?: false
+            autoPipWidth = call.argument<Int>("width") ?: 16
+            autoPipHeight = call.argument<Int>("height") ?: 9
+
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+              try {
+                val params = buildPipParams(autoPipWidth, autoPipHeight, autoEnterEnabled = autoPipReady)
+                setPictureInPictureParams(params)
+              } catch (e: Exception) {
+                Log.w(TAG, "Failed to set auto-PiP params", e)
+              }
+            }
+            result.success(true)
+          }
+          else -> result.notImplemented()
         }
-        else -> result.notImplemented()
       }
     }
+  }
+
+  override fun cleanUpFlutterEngine(flutterEngine: FlutterEngine) {
+    deviceAdjustmentChannel?.setMethodCallHandler(null)
+    deviceAdjustmentChannel = null
+    textInputChannel?.setMethodCallHandler(null)
+    textInputChannel = null
+    appExitChannel?.setMethodCallHandler(null)
+    appExitChannel = null
+    pipChannel?.setMethodCallHandler(null)
+    pipChannel = null
+    externalPlayerChannel.dispose()
+    appIconChannel.dispose()
+    appUpdaterChannel.dispose()
+    PlezyEngineManager.markActivityDetached(this)
+    super.cleanUpFlutterEngine(flutterEngine)
   }
 
   private fun handleDeviceAdjustmentCall(method: String, arguments: Any?, result: MethodChannel.Result) {

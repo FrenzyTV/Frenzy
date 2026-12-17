@@ -1010,6 +1010,7 @@ class MpvPlayerCore private constructor(
       currentDvConversionMode = "auto"
       dvOutputAllowed = true
       pendingDvProfile = null
+      pendingDvTrackGamma = null
       hdrSurfaceDecided = false
       hdrDisplayActive = false
       displayHdrSupported = false
@@ -1684,7 +1685,8 @@ class MpvPlayerCore private constructor(
   private suspend fun applyDvReshapePolicy(p: MpvPlayer, track: org.json.JSONObject?) {
     val profile = track?.takeIf { it.has("dolby-vision-profile") }?.getInt("dolby-vision-profile")
     pendingDvProfile = profile
-    val routing = dvRouting()
+    pendingDvTrackGamma = track?.optString("gamma")?.takeIf { it.isNotEmpty() }
+    val routing = dvRouting(profile, pendingDvTrackGamma)
     val mode = routing.conversionMode
     val p5Decoder = GpuVoPolicy.nativeDvDecoder(dvDecoderCandidates, 5)
     val needs = GpuVoPolicy.needsDvReshaping(
@@ -1727,8 +1729,26 @@ class MpvPlayerCore private constructor(
 
   /** The session's DV routing inputs: the user's conversion mode and the
    * display's Dolby Vision support, both overridden while the user has
-   * Dolby Vision disabled ([GpuVoPolicy.dvRouting]). */
-  private fun dvRouting(): GpuVoPolicy.DvRouting = GpuVoPolicy.dvRouting(currentDvConversionMode, displayDvSupported, dvOutputAllowed)
+   * Dolby Vision disabled ([GpuVoPolicy.dvRouting]), except when the file
+   * has no HDR10/HLG base layer (e.g. Profile 5 or SDR-base Profile 8.2),
+   * in which case it falls back to Dolby Vision. */
+  @Volatile private var pendingDvTrackGamma: String? = null
+
+  private fun trackHasHdrBaseLayer(profile: Int?, gamma: String?): Boolean {
+    if (profile == null) return true
+    if (profile == 7) return true
+    if (profile == 5 || profile == 4) return false
+    val normalizedGamma = gamma?.trim()?.lowercase()
+    if (!normalizedGamma.isNullOrEmpty()) {
+      return normalizedGamma == "pq" || normalizedGamma == "hlg"
+    }
+    return true
+  }
+
+  private fun dvRouting(profile: Int? = pendingDvProfile, gamma: String? = pendingDvTrackGamma): GpuVoPolicy.DvRouting {
+    val effectiveDvAllowed = dvOutputAllowed || !trackHasHdrBaseLayer(profile, gamma)
+    return GpuVoPolicy.dvRouting(currentDvConversionMode, displayDvSupported, effectiveDvAllowed)
+  }
 
   /**
    * Software-session counterpart of [applyDvReshapePolicy]: nothing here
@@ -1740,7 +1760,8 @@ class MpvPlayerCore private constructor(
   private suspend fun applySoftwareDvReshapeOutput(track: org.json.JSONObject?) {
     val profile = track?.takeIf { it.has("dolby-vision-profile") }?.getInt("dolby-vision-profile")
     pendingDvProfile = profile
-    val mode = dvRouting().conversionMode
+    pendingDvTrackGamma = track?.optString("gamma")?.takeIf { it.isNotEmpty() }
+    val mode = dvRouting(profile, pendingDvTrackGamma).conversionMode
     val needs = GpuVoPolicy.needsDvReshaping(profile, mode, nativeP5Decoder = false, softwareDecode = true)
     val output = if (needs) "gpu-next" else initialVideoOutput(hardwareDecoding = false)
     if (output == softwareVideoOutput) return
