@@ -39,7 +39,7 @@ void main() {
 
   setUp(() async {
     tempDir = await Directory.systemTemp.createTemp('linked_svc_test_');
-    mediaDir = Directory(p.join(tempDir.path, 'Media Frenzy'))..createSync();
+    mediaDir = Directory(p.join(tempDir.path, 'MediaLibrary'))..createSync();
     previousPathProvider = PathProviderPlatform.instance;
     PathProviderPlatform.instance = _TestPathProvider(p.join(tempDir.path, 'app'));
     DownloadStorageService.resetForTesting();
@@ -59,12 +59,12 @@ void main() {
   });
 
   test('indexes movies & shows, fetches metadata + artwork, and never deletes disk files on unlink', () async {
-    final movieFile = File(p.join(mediaDir.path, 'Movies', 'Blade Runner (1982)', 'Blade Runner (1982).mkv'))
+    final movieFile = File(p.join(mediaDir.path, 'Movies', 'Sample Movie (1999)', 'Sample Movie (1999).mkv'))
       ..createSync(recursive: true)
       ..writeAsBytesSync(List<int>.filled(64, 1));
 
     final epFile = File(
-      p.join(mediaDir.path, 'TV Shows', 'Severance (2022)', 'Season 01', 'S01E01 - Good News About Hell [11223344].mkv'),
+      p.join(mediaDir.path, 'TV Shows', 'Example Show (2022)', 'Season 01', 'S01E01 - Pilot Episode [11223344].mkv'),
     )
       ..createSync(recursive: true)
       ..writeAsBytesSync(List<int>.filled(128, 2));
@@ -78,14 +78,14 @@ void main() {
           jsonEncode({
             'results': [
               {
-                'trackName': 'Blade Runner',
-                'releaseDate': '1982-06-25T07:00:00Z',
-                'longDescription': 'A blade runner must pursue replicants.',
+                'trackName': 'Sample Movie',
+                'releaseDate': '1999-06-25T07:00:00Z',
+                'longDescription': 'An example movie description.',
                 'primaryGenreName': 'Sci-Fi',
                 'contentAdvisoryRating': 'R',
                 'trackTimeMillis': 7020000,
-                'artistName': 'Ridley Scott',
-                'artworkUrl100': 'https://img.example.com/br_100x100bb.jpg',
+                'artistName': 'Jane Doe',
+                'artworkUrl100': 'https://img.example.com/sm_100x100bb.jpg',
               },
             ],
           }),
@@ -97,7 +97,7 @@ void main() {
           jsonEncode([
             {
               'score': 1.0,
-              'show': {'id': 44933, 'name': 'Severance', 'premiered': '2022-02-18'},
+              'show': {'id': 44933, 'name': 'Example Show', 'premiered': '2022-02-18'},
             },
           ]),
           200,
@@ -107,22 +107,22 @@ void main() {
         return http.Response(
           jsonEncode({
             'id': 44933,
-            'name': 'Severance',
+            'name': 'Example Show',
             'premiered': '2022-02-18',
-            'summary': '<p>Mark leads a team whose memories are severed.</p>',
+            'summary': '<p>Example series summary.</p>',
             'genres': ['Drama', 'Sci-Fi'],
             'rating': {'average': 8.7},
-            'image': {'original': 'https://img.example.com/sev_poster.jpg'},
+            'image': {'original': 'https://img.example.com/es_poster.jpg'},
             '_embedded': {
               'episodes': [
                 {
                   'season': 1,
                   'number': 1,
-                  'name': 'Good News About Hell',
-                  'summary': '<p>Mark is promoted at Lumon.</p>',
+                  'name': 'Pilot Episode',
+                  'summary': '<p>First episode summary.</p>',
                   'airdate': '2022-02-18',
                   'runtime': 57,
-                  'image': {'medium': 'https://img.example.com/sev_s1e1.jpg'},
+                  'image': {'medium': 'https://img.example.com/es_s1e1.jpg'},
                 },
               ],
             },
@@ -160,18 +160,18 @@ void main() {
       cacheServerIds: {ServerId(localFolderServerId)},
     );
     final movieMeta = pinned.values.singleWhere((m) => m.isMovie);
-    expect(movieMeta.title, 'Blade Runner');
-    expect(movieMeta.year, 1982);
-    expect(movieMeta.summary, 'A blade runner must pursue replicants.');
-    expect(movieMeta.libraryTitle, 'Media Frenzy');
+    expect(movieMeta.title, 'Sample Movie');
+    expect(movieMeta.year, 1999);
+    expect(movieMeta.summary, 'An example movie description.');
+    expect(movieMeta.libraryTitle, 'MediaLibrary');
 
     final showMeta = pinned.values.singleWhere((m) => m.isShow);
-    expect(showMeta.title, 'Severance');
-    expect(showMeta.summary, 'Mark leads a team whose memories are severed.');
+    expect(showMeta.title, 'Example Show');
+    expect(showMeta.summary, 'Example series summary.');
 
     final epMeta = pinned.values.singleWhere((m) => m.isEpisode);
-    expect(epMeta.title, 'Good News About Hell');
-    expect(epMeta.summary, 'Mark is promoted at Lumon.');
+    expect(epMeta.title, 'Pilot Episode');
+    expect(epMeta.summary, 'First episode summary.');
     expect(epMeta.grandparentId, showMeta.id);
 
     // Verify local artwork file actually exists in artwork dir
@@ -198,5 +198,82 @@ void main() {
     expect(await db.select(db.downloadedMedia).get(), isEmpty);
     expect(movieFile.existsSync(), isTrue);
     expect(epFile.existsSync(), isTrue);
+  });
+
+  test('falls back to IMDb Suggest + Wikipedia when iTunes has no match', () async {
+    final movieFile = File(
+      p.join(
+        mediaDir.path,
+        'Movies',
+        'Future.Odyssey.2026.2160p.UHD.BluRay.x265-GROUP',
+        'future.odyssey.2026.2160p.uhd.bluray.x265-group.mkv',
+      ),
+    )
+      ..createSync(recursive: true)
+      ..writeAsBytesSync(List<int>.filled(64, 3));
+
+    final fakePosterBytes = [0xFF, 0xD8, 0xFF, 0xE0, 0x00, 0x10, 0x4A, 0x46, 0x49, 0x46];
+
+    final mockHttp = MockClient((request) async {
+      if (request.url.host == 'itunes.apple.com') {
+        return http.Response(jsonEncode({'resultCount': 0, 'results': []}), 200);
+      }
+      if (request.url.host == 'v3.sg.media-imdb.com') {
+        return http.Response(
+          jsonEncode({
+            'd': [
+              {
+                'id': 'tt9999999',
+                'l': 'Future Odyssey',
+                'y': 2026,
+                'qid': 'movie',
+                's': 'Actor One, Actor Two',
+                'i': {'imageUrl': 'https://img.example.com/future_odyssey.jpg'},
+              },
+            ],
+          }),
+          200,
+        );
+      }
+      if (request.url.host == 'en.wikipedia.org') {
+        return http.Response(
+          jsonEncode({
+            'query': {
+              'pages': {
+                '123': {
+                  'title': 'Future Odyssey (film)',
+                  'extract': 'A 2026 sci-fi film plot summary.',
+                },
+              },
+            },
+          }),
+          200,
+        );
+      }
+      if (request.url.host == 'img.example.com') {
+        return http.Response.bytes(fakePosterBytes, 200);
+      }
+      return http.Response('Not Found', 404);
+    });
+
+    final service = LinkedMediaFolderService(
+      database: db,
+      storageService: DownloadStorageService.instance,
+      httpClient: mockHttp,
+    );
+
+    final result = await service.syncFolders([mediaDir.path]);
+    expect(result.moviesIndexed, 1);
+    expect(result.enrichedCount, 1);
+    expect(movieFile.existsSync(), isTrue);
+
+    final pinned = await PlexApiCache.instance.getAllPinnedMetadata(
+      cacheServerIds: {ServerId(localFolderServerId)},
+    );
+    final movie = pinned.values.single;
+    expect(movie.title, 'Future Odyssey');
+    expect(movie.year, 2026);
+    expect(movie.summary, 'A 2026 sci-fi film plot summary.');
+    expect(movie.roles?.map((r) => r.tag), containsAll(['Actor One', 'Actor Two']));
   });
 }

@@ -9,43 +9,43 @@ void main() {
   group('parseMediaFromRelativeSegments', () {
     test('parses Plezy movie layout with year and companion poster', () {
       final parsed = parseMediaFromRelativeSegments(
-        dirSegments: const ['Movies', 'Blade Runner (1982)'],
-        fileStem: 'Blade Runner (1982)',
-        filePath: r'D:\Media Frenzy\Movies\Blade Runner (1982)\Blade Runner (1982).mkv',
-        rootPath: r'D:\Media Frenzy',
+        dirSegments: const ['Movies', 'Sample Movie (1999)'],
+        fileStem: 'Sample Movie (1999)',
+        filePath: r'C:\MediaLibrary\Movies\Sample Movie (1999)\Sample Movie (1999).mkv',
+        rootPath: r'C:\MediaLibrary',
         libraryId: 'lib1',
-        libraryTitle: 'Media Frenzy',
+        libraryTitle: 'MediaLibrary',
         fileSizeBytes: 123456,
         modifiedAtMs: 1000,
-        dirImages: const {'poster': r'D:\Media Frenzy\Movies\Blade Runner (1982)\poster.jpg'},
+        dirImages: const {'poster': r'C:\MediaLibrary\Movies\Sample Movie (1999)\poster.jpg'},
       );
 
       expect(parsed.kind, MediaKind.movie);
-      expect(parsed.title, 'Blade Runner');
-      expect(parsed.year, 1982);
-      expect(parsed.libraryTitle, 'Media Frenzy');
-      expect(parsed.localPosterPath, r'D:\Media Frenzy\Movies\Blade Runner (1982)\poster.jpg');
+      expect(parsed.title, 'Sample Movie');
+      expect(parsed.year, 1999);
+      expect(parsed.libraryTitle, 'MediaLibrary');
+      expect(parsed.localPosterPath, r'C:\MediaLibrary\Movies\Sample Movie (1999)\poster.jpg');
       expect(parsed.globalKey, startsWith('$localFolderServerId:lf_m_'));
     });
 
     test('parses Plezy TV show layout with hash tag', () {
       final parsed = parseMediaFromRelativeSegments(
-        dirSegments: const ['TV Shows', 'Severance (2022)', 'Season 01'],
-        fileStem: 'S01E01 - Good News About Hell [a1b2c3d4]',
-        filePath: r'D:\Media Frenzy\TV Shows\Severance (2022)\Season 01\S01E01 - Good News About Hell [a1b2c3d4].mkv',
-        rootPath: r'D:\Media Frenzy',
+        dirSegments: const ['TV Shows', 'Example Show (2022)', 'Season 01'],
+        fileStem: 'S01E01 - Pilot Episode [a1b2c3d4]',
+        filePath: r'C:\MediaLibrary\TV Shows\Example Show (2022)\Season 01\S01E01 - Pilot Episode [a1b2c3d4].mkv',
+        rootPath: r'C:\MediaLibrary',
         libraryId: 'lib1',
-        libraryTitle: 'Media Frenzy',
+        libraryTitle: 'MediaLibrary',
         fileSizeBytes: 987654,
         modifiedAtMs: 2000,
       );
 
       expect(parsed.kind, MediaKind.episode);
-      expect(parsed.showTitle, 'Severance');
+      expect(parsed.showTitle, 'Example Show');
       expect(parsed.showYear, 2022);
       expect(parsed.seasonNumber, 1);
       expect(parsed.episodeNumber, 1);
-      expect(parsed.title, 'Good News About Hell');
+      expect(parsed.title, 'Pilot Episode');
       expect(parsed.showRatingKey, startsWith('lf_s_'));
       expect(parsed.seasonRatingKey, startsWith('lf_n_'));
       expect(parsed.ratingKey, startsWith('lf_e_'));
@@ -100,6 +100,9 @@ void main() {
       final showDir = Directory(p.join(tempDir.path, 'TV Shows', 'Silo (2023)', 'Season 01'))
         ..createSync(recursive: true);
       final epFile = File(p.join(showDir.path, 'S01E01 - Freedom Day [abcd1234].mkv'))..writeAsBytesSync([5, 6, 7, 8]);
+      final sampleDir = Directory(p.join(movieDir.path, 'Sample'))..createSync();
+      File(p.join(sampleDir.path, 'dune.2021.sample.mkv')).writeAsBytesSync([9, 10]);
+      File(p.join(movieDir.path, 'Dune.2021.sample.mkv')).writeAsBytesSync([11, 12]);
 
       final result = await scanLinkedMediaFolder(tempDir.path);
       expect(emptyFile.existsSync(), isTrue);

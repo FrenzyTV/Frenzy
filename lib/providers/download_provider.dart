@@ -1,6 +1,8 @@
 import 'dart:async';
+import 'dart:io';
 import '../media/ids.dart';
 import 'package:flutter/foundation.dart';
+import 'package:path/path.dart' as p;
 import '../i18n/strings.g.dart';
 import '../media/media_backend.dart';
 import '../media/media_item.dart';
@@ -129,6 +131,12 @@ class DownloadProvider extends ChangeNotifier with DisposableChangeNotifierMixin
   LinkedFolderScanProgress? _linkedFolderScanProgress;
   bool get isSyncingLinkedFolders => _isSyncingLinkedFolders;
   LinkedFolderScanProgress? get linkedFolderScanProgress => _linkedFolderScanProgress;
+
+  MultiServerManager? _linkedServerManager;
+  LinkedDiscoverSessionSupplier? _linkedDiscoverSupplier;
+  final Map<String, StreamSubscription<FileSystemEvent>> _linkedFolderWatchers = {};
+  Timer? _linkedWatcherDebounce;
+  DateTime? _lastLinkedSyncAt;
 
   _QueueOwnership _captureQueueOwnership() => (profileId: _requireActiveProfileId(), generation: _profileGeneration);
 
@@ -640,6 +648,7 @@ class DownloadProvider extends ChangeNotifier with DisposableChangeNotifierMixin
 
   @override
   void dispose() {
+    _stopLinkedFolderWatchers();
     BackgroundWorkDiagnosticsService.instance.unbindActivitySource(downloadActivitySnapshot);
     _offlineSource?.removeListener(_onOfflineSourceChanged);
     _progressSubscription?.cancel();
@@ -2130,13 +2139,108 @@ class DownloadProvider extends ChangeNotifier with DisposableChangeNotifierMixin
   /// deletion. Ownership checks read the mutable active-profile view, so a
   /// profile switch during an await aborts the rest of the operation rather
   /// than continuing under the new profile's identity.
+  void configureLinkedFolderSources({
+    MultiServerManager? serverManager,
+    LinkedDiscoverSessionSupplier? discoverSessionSupplier,
+  }) {
+    if (serverManager != null) _linkedServerManager = serverManager;
+    if (discoverSessionSupplier != null) _linkedDiscoverSupplier = discoverSessionSupplier;
+  }
+
+  Future<void> ensureLinkedFolderWatchers([List<String>? folderPaths]) async {
+    if (isDisposed) return;
+    final paths = folderPaths ?? await LinkedMediaFolderService.readLinkedFolders();
+    if (isDisposed) return;
+    _refreshLinkedFolderWatchers(paths);
+  }
+
+  void _stopLinkedFolderWatchers() {
+    _linkedWatcherDebounce?.cancel();
+    _linkedWatcherDebounce = null;
+    for (final sub in _linkedFolderWatchers.values) {
+      unawaited(sub.cancel());
+    }
+    _linkedFolderWatchers.clear();
+  }
+
+  void _refreshLinkedFolderWatchers(List<String> folderPaths) {
+    final desired = <String, String>{
+      for (final raw in folderPaths)
+        if (raw.trim().isNotEmpty) normalizeLinkedPath(raw): raw.trim(),
+    };
+
+    for (final existingKey in _linkedFolderWatchers.keys.toList()) {
+      if (!desired.containsKey(existingKey)) {
+        unawaited(_linkedFolderWatchers.remove(existingKey)?.cancel());
+      }
+    }
+
+    if (kIsWeb) return;
+    for (final entry in desired.entries) {
+      if (_linkedFolderWatchers.containsKey(entry.key)) continue;
+      try {
+        final dir = Directory(entry.value);
+        if (!dir.existsSync()) continue;
+        final sub = dir.watch(recursive: true).listen(
+          (event) {
+            if (isDisposed) return;
+            final ext = p.extension(event.path.toLowerCase());
+            if (!supportedLinkedVideoExtensions.contains(ext) &&
+                event.type != FileSystemEvent.create &&
+                event.type != FileSystemEvent.move &&
+                event.type != FileSystemEvent.delete) {
+              return;
+            }
+            _linkedWatcherDebounce?.cancel();
+            _linkedWatcherDebounce = Timer(const Duration(seconds: 3), () {
+              if (!isDisposed && !_isSyncingLinkedFolders) {
+                unawaited(syncLinkedFolders());
+              }
+            });
+          },
+          onError: (Object e) {
+            appLogger.d('Linked folder watch error for ${entry.value}', error: e);
+          },
+        );
+        _linkedFolderWatchers[entry.key] = sub;
+      } catch (e) {
+        appLogger.d('Unable to watch linked folder ${entry.value}', error: e);
+      }
+    }
+  }
+
+  Future<LinkedFolderSyncResult?> syncLinkedFoldersIfNeeded({
+    MultiServerManager? serverManager,
+    LinkedDiscoverSessionSupplier? discoverSessionSupplier,
+    Duration minInterval = const Duration(seconds: 15),
+  }) async {
+    configureLinkedFolderSources(
+      serverManager: serverManager,
+      discoverSessionSupplier: discoverSessionSupplier,
+    );
+    if (_isSyncingLinkedFolders) return null;
+    final last = _lastLinkedSyncAt;
+    if (last != null && DateTime.now().difference(last) < minInterval) return null;
+    final folders = await LinkedMediaFolderService.readLinkedFolders();
+    if (folders.isEmpty) {
+      _refreshLinkedFolderWatchers(const []);
+      return null;
+    }
+    return syncLinkedFolders(folderPathsOverride: folders);
+  }
+
   Future<LinkedFolderSyncResult> syncLinkedFolders({
     MultiServerManager? serverManager,
     LinkedDiscoverSessionSupplier? discoverSessionSupplier,
     bool forceRefreshMetadata = false,
     List<String>? folderPathsOverride,
   }) async {
+    configureLinkedFolderSources(
+      serverManager: serverManager,
+      discoverSessionSupplier: discoverSessionSupplier,
+    );
     final folderPaths = folderPathsOverride ?? await LinkedMediaFolderService.readLinkedFolders();
+    _refreshLinkedFolderWatchers(folderPaths);
     _isSyncingLinkedFolders = true;
     _linkedFolderScanProgress = null;
     safeNotifyListeners();
@@ -2144,8 +2248,8 @@ class DownloadProvider extends ChangeNotifier with DisposableChangeNotifierMixin
     final service = LinkedMediaFolderService(
       database: _database,
       storageService: DownloadStorageService.instance,
-      serverManager: serverManager,
-      discoverSessionSupplier: discoverSessionSupplier,
+      serverManager: serverManager ?? _linkedServerManager,
+      discoverSessionSupplier: discoverSessionSupplier ?? _linkedDiscoverSupplier,
     );
     try {
       final result = await service.syncFolders(
@@ -2157,6 +2261,7 @@ class DownloadProvider extends ChangeNotifier with DisposableChangeNotifierMixin
           safeNotifyListeners();
         },
       );
+      _lastLinkedSyncAt = DateTime.now();
       await _loadPersistedDownloads();
       return result;
     } finally {

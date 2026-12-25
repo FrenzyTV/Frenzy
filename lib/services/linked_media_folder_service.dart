@@ -14,6 +14,7 @@ import '../media/media_kind.dart';
 import '../media/media_server_client.dart';
 import '../models/download_models.dart';
 import '../utils/app_logger.dart';
+import '../utils/external_ids.dart';
 import 'download_artwork_helpers.dart';
 import 'download_artwork_service.dart';
 import 'download_storage_service.dart';
@@ -137,7 +138,7 @@ class _ResolvedShowMetadata {
   });
 }
 
-/// Scans user-linked local folders (e.g. `D:\Media Frenzy`), resolves rich
+/// Scans user-linked local folders (e.g. `D:\Media`), resolves rich
 /// metadata and artwork from connected servers / Plex Discover / public
 /// catalogs (with offline local fallback), and indexes items into Frenzy's
 /// Downloads library without ever copying or deleting the user's media files.
@@ -298,32 +299,64 @@ class LinkedMediaFolderService {
     var enrichedCount = 0;
     final total = scannedVideos.length;
 
-    // 1. Index Movies
+    // 1. Index Movies — check which ones are unchanged first, then resolve missing concurrently.
+    final pendingMovieResolve = <ParsedLocalVideo>[];
     for (final video in movieVideos) {
-      processed++;
-      onProgress?.call(LinkedFolderScanProgress(totalFiles: total, processedFiles: processed, currentLabel: video.title));
-
       final existingMeta = !forceRefreshMetadata
           ? await PlexApiCache.instance.getMetadata(ServerId(localFolderServerId), video.ratingKey)
           : null;
       final existingRow = existingRowMap[video.globalKey];
-      final hasArtwork = existingRow?.thumbPath != null &&
-          await _artworkFileExists(existingRow!.thumbPath!);
+      final hasArtwork =
+          existingRow?.thumbPath != null && await _artworkFileExists(existingRow!.thumbPath!);
 
-      _ResolvedMovieMetadata? resolved;
-      if (existingMeta == null || !hasArtwork || forceRefreshMetadata) {
-        resolved = await _resolveMovieMetadata(video, discoverClient: discoverClient);
-      } else {
-        resolved = await _movieFromCached(existingMeta, existingRow.thumbPath);
+      if (existingMeta != null &&
+          existingRow != null &&
+          hasArtwork &&
+          existingRow.totalBytes == video.fileSizeBytes &&
+          !forceRefreshMetadata) {
+        processed++;
+        onProgress?.call(
+          LinkedFolderScanProgress(totalFiles: total, processedFiles: processed, currentLabel: existingMeta.title ?? video.title),
+        );
+        if ((existingMeta.summary?.isNotEmpty ?? false) || (existingRow.thumbPath?.isNotEmpty ?? false)) {
+          enrichedCount++;
+        }
+        if (activeProfileId != null && activeProfileId.isNotEmpty) {
+          await database.addDownloadOwner(
+            profileId: activeProfileId,
+            globalKey: video.globalKey,
+            backendId: 'plex',
+            clientScopeId: null,
+          );
+        }
+        continue;
       }
+      pendingMovieResolve.add(video);
+    }
 
-      if (resolved.enriched) enrichedCount++;
-
-      await _persistMovie(
-        video: video,
-        resolved: resolved,
-        activeProfileId: activeProfileId,
+    const batchSize = 4;
+    for (var i = 0; i < pendingMovieResolve.length; i += batchSize) {
+      final batch = pendingMovieResolve.sublist(
+        i,
+        (i + batchSize) > pendingMovieResolve.length ? pendingMovieResolve.length : (i + batchSize),
       );
+      final resolvedBatch = await Future.wait(
+        batch.map((video) => _resolveMovieMetadata(video, discoverClient: discoverClient)),
+      );
+      for (var j = 0; j < batch.length; j++) {
+        final video = batch[j];
+        final resolved = resolvedBatch[j];
+        processed++;
+        onProgress?.call(
+          LinkedFolderScanProgress(totalFiles: total, processedFiles: processed, currentLabel: resolved.title),
+        );
+        if (resolved.enriched) enrichedCount++;
+        await _persistMovie(
+          video: video,
+          resolved: resolved,
+          activeProfileId: activeProfileId,
+        );
+      }
     }
 
     // 2. Index TV Shows, Seasons, Episodes
@@ -341,20 +374,39 @@ class LinkedMediaFolderService {
       var needsResolve = forceRefreshMetadata || existingShowMeta == null || !showHasArt;
       if (!needsResolve) {
         for (final ep in showEpisodes) {
+          final existingRow = existingRowMap[ep.globalKey];
           final epMeta = await PlexApiCache.instance.getMetadata(ServerId(localFolderServerId), ep.ratingKey);
-          if (epMeta == null) {
+          if (epMeta == null || existingRow == null || existingRow.totalBytes != ep.fileSizeBytes) {
             needsResolve = true;
             break;
           }
         }
       }
 
-      final _ResolvedShowMetadata showMeta;
-      if (needsResolve) {
-        showMeta = await _resolveShowMetadata(showEpisodes, discoverClient: discoverClient);
-      } else {
-        showMeta = await _showFromCached(existingShowMeta!, showEpisodes, existingRowMap);
+      if (!needsResolve) {
+        for (final ep in showEpisodes) {
+          processed++;
+          onProgress?.call(
+            LinkedFolderScanProgress(
+              totalFiles: total,
+              processedFiles: processed,
+              currentLabel: '${existingShowMeta!.title ?? ep.showTitle ?? ''} - S${(ep.seasonNumber ?? 1).toString().padLeft(2, '0')}E${(ep.episodeNumber ?? 1).toString().padLeft(2, '0')}',
+            ),
+          );
+          if (activeProfileId != null && activeProfileId.isNotEmpty) {
+            await database.addDownloadOwner(
+              profileId: activeProfileId,
+              globalKey: ep.globalKey,
+              backendId: 'plex',
+              clientScopeId: null,
+            );
+          }
+        }
+        enrichedCount++;
+        continue;
       }
+
+      final showMeta = await _resolveShowMetadata(showEpisodes, discoverClient: discoverClient);
 
       if (showMeta.enriched) enrichedCount++;
 
@@ -405,67 +457,6 @@ class LinkedMediaFolderService {
       artworkStorageKey(thumbKey),
     );
     return DownloadArtworkService.isUsableArtworkFile(File(filePath));
-  }
-
-  Future<_ResolvedMovieMetadata> _movieFromCached(MediaItem item, String? thumbPath) async {
-    return _ResolvedMovieMetadata(
-      title: item.title ?? 'Unknown Movie',
-      year: item.year,
-      summary: item.summary,
-      contentRating: item.contentRating,
-      rating: item.rating,
-      durationMs: item.durationMs,
-      originallyAvailableAt: item.originallyAvailableAt,
-      genres: item.genres ?? const [],
-      directors: item.directors ?? const [],
-      cast: item.roles?.map((r) => r.tag).toList() ?? const [],
-      thumbKey: thumbPath ?? item.thumbPath,
-      artKey: item.artPath,
-      enriched: (item.summary?.isNotEmpty ?? false) || (item.thumbPath?.isNotEmpty ?? false),
-    );
-  }
-
-  Future<_ResolvedShowMetadata> _showFromCached(
-    MediaItem showItem,
-    List<ParsedLocalVideo> episodes,
-    Map<String, DownloadedMediaItem> rowMap,
-  ) async {
-    final seasonThumbs = <int, String>{};
-    final epMap = <(int, int), _ResolvedEpisodeMetadata>{};
-    for (final ep in episodes) {
-      final sNum = ep.seasonNumber ?? 1;
-      final eNum = ep.episodeNumber ?? 1;
-      if (ep.seasonRatingKey != null && !seasonThumbs.containsKey(sNum)) {
-        final sItem = await PlexApiCache.instance.getMetadata(ServerId(localFolderServerId), ep.seasonRatingKey!);
-        if (sItem?.thumbPath != null) seasonThumbs[sNum] = sItem!.thumbPath!;
-      }
-      final eItem = await PlexApiCache.instance.getMetadata(ServerId(localFolderServerId), ep.ratingKey);
-      if (eItem != null) {
-        epMap[(sNum, eNum)] = _ResolvedEpisodeMetadata(
-          title: eItem.title ?? ep.title,
-          summary: eItem.summary,
-          durationMs: eItem.durationMs,
-          originallyAvailableAt: eItem.originallyAvailableAt,
-          rating: eItem.rating,
-          thumbKey: rowMap[ep.globalKey]?.thumbPath ?? eItem.thumbPath,
-          enriched: true,
-        );
-      }
-    }
-    return _ResolvedShowMetadata(
-      title: showItem.title ?? episodes.first.showTitle ?? 'Unknown Show',
-      year: showItem.year,
-      summary: showItem.summary,
-      contentRating: showItem.contentRating,
-      rating: showItem.rating,
-      genres: showItem.genres ?? const [],
-      cast: showItem.roles?.map((r) => r.tag).toList() ?? const [],
-      thumbKey: showItem.thumbPath,
-      artKey: showItem.artPath,
-      seasonThumbKeys: seasonThumbs,
-      episodes: epMap,
-      enriched: (showItem.summary?.isNotEmpty ?? false) || (showItem.thumbPath?.isNotEmpty ?? false),
-    );
   }
 
   Future<_ResolvedMovieMetadata> _resolveMovieMetadata(
@@ -595,7 +586,78 @@ class LinkedMediaFolderService {
       appLogger.d('Public movie lookup failed for "${video.title}"', error: e);
     }
 
-    // 4. Local-only fallback
+    // 4. IMDb Suggest + Plex Discover match / Wikipedia fallback (covers new/upcoming titles absent from iTunes)
+    try {
+      final imdbMatch = await _lookupImdbMovieSuggestion(video.title, year: video.year);
+      if (imdbMatch != null) {
+        final imdbId = imdbMatch['id']?.toString();
+        final suggestedTitle = _nonEmpty(imdbMatch['l']?.toString()) ?? video.title;
+        final suggestedYear = _toInt(imdbMatch['y']) ?? video.year;
+        final castRaw = _nonEmpty(imdbMatch['s']?.toString());
+        final castList = castRaw == null
+            ? const <String>[]
+            : [for (final c in castRaw.split(',')) if (c.trim().isNotEmpty) c.trim()];
+        final imageMap = imdbMatch['i'] as Map<String, dynamic>?;
+        final imdbPosterUrl = _nonEmpty(imageMap?['imageUrl']?.toString());
+
+        if (discoverClient != null && imdbId != null && imdbId.startsWith('tt')) {
+          try {
+            final matched = await discoverClient
+                .match(ExternalIds(imdb: imdbId), kind: MediaKind.movie)
+                .timeout(const Duration(seconds: 6));
+            if (matched != null) {
+              final thumbKey = await _cacheHttpArtwork(
+                matched['thumb']?.toString() ?? imdbPosterUrl,
+                '/linked-art/${video.ratingKey}_thumb',
+              );
+              final artKey = await _cacheHttpArtwork(
+                matched['art']?.toString(),
+                '/linked-art/${video.ratingKey}_art',
+              );
+              return _ResolvedMovieMetadata(
+                title: matched['title']?.toString() ?? suggestedTitle,
+                year: _toInt(matched['year']) ?? suggestedYear,
+                summary: _nonEmpty(matched['summary']?.toString()),
+                contentRating: _nonEmpty(matched['contentRating']?.toString()),
+                rating: _toDouble(matched['rating'] ?? matched['audienceRating']),
+                durationMs: _toInt(matched['duration']),
+                originallyAvailableAt: _nonEmpty(matched['originallyAvailableAt']?.toString()),
+                genres: _extractDiscoverTags(matched['Genre']),
+                directors: _extractDiscoverTags(matched['Director']),
+                cast: _extractDiscoverTags(matched['Role']).isNotEmpty
+                    ? _extractDiscoverTags(matched['Role'])
+                    : castList,
+                thumbKey: thumbKey ??
+                    await _cacheLocalFileArtwork(video.localPosterPath, '/linked-art/${video.ratingKey}_thumb'),
+                artKey: artKey ??
+                    await _cacheLocalFileArtwork(video.localArtPath, '/linked-art/${video.ratingKey}_art'),
+                enriched: true,
+              );
+            }
+          } catch (e) {
+            appLogger.d('Discover IMDb match failed for "$suggestedTitle" ($imdbId)', error: e);
+          }
+        }
+
+        final wikiSummary = await _fetchWikipediaFilmSummary(suggestedTitle, year: suggestedYear);
+        final thumbKey = await _cacheHttpArtwork(imdbPosterUrl, '/linked-art/${video.ratingKey}_thumb');
+        final localArt = await _cacheLocalFileArtwork(video.localArtPath, '/linked-art/${video.ratingKey}_art');
+        return _ResolvedMovieMetadata(
+          title: suggestedTitle,
+          year: suggestedYear,
+          summary: wikiSummary,
+          cast: castList,
+          thumbKey: thumbKey ??
+              await _cacheLocalFileArtwork(video.localPosterPath, '/linked-art/${video.ratingKey}_thumb'),
+          artKey: localArt,
+          enriched: imdbPosterUrl != null || wikiSummary != null,
+        );
+      }
+    } catch (e) {
+      appLogger.d('IMDb/Wikipedia fallback failed for "${video.title}"', error: e);
+    }
+
+    // 5. Local-only fallback
     return _ResolvedMovieMetadata(
       title: video.title,
       year: video.year,
@@ -1107,6 +1169,78 @@ class LinkedMediaFolderService {
       return normalizedKey;
     } catch (e) {
       appLogger.d('Failed to copy local artwork $sourceFilePath', error: e);
+      return null;
+    }
+  }
+
+  Future<Map<String, dynamic>?> _lookupImdbMovieSuggestion(String title, {int? year}) async {
+    final normQuery = _normTitle(title);
+    if (normQuery.isEmpty) return null;
+    final firstChar = normQuery.substring(0, 1);
+    final slug = normQuery.replaceAll(' ', '_');
+    final uri = Uri.https('v3.sg.media-imdb.com', '/suggestion/$firstChar/$slug.json');
+    final resp = await _http.get(uri, headers: const {'User-Agent': 'Frenzy/2.26'}).timeout(const Duration(seconds: 8));
+    if (resp.statusCode != 200) return null;
+
+    final decoded = jsonDecode(resp.body) as Map<String, dynamic>;
+    final entries = (decoded['d'] as List?)?.whereType<Map<String, dynamic>>().toList() ?? const [];
+
+    Map<String, dynamic>? best;
+    var bestScore = -1;
+    for (final item in entries) {
+      final qid = item['qid']?.toString().toLowerCase();
+      if (qid != 'movie' && qid != 'tvmovie' && qid != 'video') continue;
+      final candTitle = item['l']?.toString() ?? '';
+      final candNorm = _normTitle(candTitle);
+      var score = 0;
+      if (candNorm == normQuery) {
+        score += 100;
+      } else if (candNorm.contains(normQuery) || normQuery.contains(candNorm)) {
+        score += 45;
+      } else {
+        continue;
+      }
+      if (qid == 'movie') score += 10;
+      final candYear = _toInt(item['y']);
+      if (year != null && candYear != null) {
+        if (candYear == year) {
+          score += 40;
+        } else if ((candYear - year).abs() <= 1) {
+          score += 15;
+        }
+      }
+      if (score > bestScore) {
+        bestScore = score;
+        best = item;
+      }
+    }
+    return best;
+  }
+
+  Future<String?> _fetchWikipediaFilmSummary(String title, {int? year}) async {
+    try {
+      final query = year != null ? '$title $year film' : '$title film';
+      final uri = Uri.https('en.wikipedia.org', '/w/api.php', {
+        'action': 'query',
+        'prop': 'extracts',
+        'exintro': '1',
+        'explaintext': '1',
+        'generator': 'search',
+        'gsrsearch': query,
+        'gsrlimit': '1',
+        'format': 'json',
+      });
+      final resp = await _http.get(uri, headers: const {'User-Agent': 'Frenzy/2.26'}).timeout(const Duration(seconds: 6));
+      if (resp.statusCode != 200) return null;
+      final decoded = jsonDecode(resp.body) as Map<String, dynamic>;
+      final queryMap = decoded['query'] as Map<String, dynamic>?;
+      final pages = queryMap?['pages'] as Map<String, dynamic>?;
+      if (pages == null || pages.isEmpty) return null;
+      final firstPage = pages.values.first as Map<String, dynamic>;
+      final pageTitle = firstPage['title']?.toString() ?? '';
+      if (!_normTitle(pageTitle).contains(_normTitle(title))) return null;
+      return _nonEmpty(firstPage['extract']?.toString());
+    } catch (_) {
       return null;
     }
   }

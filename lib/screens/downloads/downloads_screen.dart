@@ -71,6 +71,11 @@ class DownloadsScreenState extends State<DownloadsScreen>
   void initState() {
     super.initState();
     initTabNavigation();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      final serverManager = context.read<MultiServerProvider>().serverManager;
+      unawaited(context.read<DownloadProvider>().syncLinkedFoldersIfNeeded(serverManager: serverManager));
+    });
   }
 
   @override

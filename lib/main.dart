@@ -1734,6 +1734,10 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
             await _serverManager.reoptimizeDemotedServers(reason: 'resume');
           }());
         }
+        final navCtx = rootNavigatorKey.currentContext;
+        if (navCtx != null && navCtx.mounted) {
+          unawaited(navCtx.read<DownloadProvider>().syncLinkedFoldersIfNeeded());
+        }
       case AppLifecycleState.paused:
       case AppLifecycleState.detached:
         // Backgrounded: drop the library push sockets — they are
@@ -1847,23 +1851,27 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
         // Download provider. Downloads are shared, but sync rules are scoped to
         // the active profile and reload when the profile changes.
         ChangeNotifierProxyProvider<ActiveProfileProvider, DownloadProvider>(
+          lazy: false,
           create: (context) {
             final provider = DownloadProvider(downloadManager: _downloadManager, database: _appDatabase);
             final folders = SettingsService.instanceOrNull?.read(SettingsService.linkedMediaFolders) ?? const <String>[];
+            provider.configureLinkedFolderSources(
+              serverManager: _serverManager,
+              discoverSessionSupplier: () {
+                final activeProfile = _activeProfile;
+                if (activeProfile == null) return Future.value(null);
+                return resolvePlexDiscoverSession(
+                  activeProfile: activeProfile,
+                  connections: _connections,
+                  profileConnections: _profileConnections,
+                );
+              },
+            );
             if (folders.isNotEmpty) {
               unawaited(
                 provider.ensureInitialized().then((_) async {
-                  final activeProfile = _activeProfile;
-                  await provider.syncLinkedFolders(
-                    serverManager: _serverManager,
-                    discoverSessionSupplier: activeProfile == null
-                        ? null
-                        : () => resolvePlexDiscoverSession(
-                            activeProfile: activeProfile,
-                            connections: _connections,
-                            profileConnections: _profileConnections,
-                          ),
-                  );
+                  await DownloadStorageService.instance.initialize(widget.settings);
+                  await provider.syncLinkedFolders(folderPathsOverride: folders);
                 }),
               );
             }

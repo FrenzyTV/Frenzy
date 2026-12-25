@@ -167,6 +167,12 @@ class DownloadStorageService {
   Future<Directory> getDownloadsDirectory() async {
     if (_baseDownloadsDir != null) return _baseDownloadsDir!;
 
+    if (_settingsService == null && SettingsService.instanceOrNull != null) {
+      _settingsService = SettingsService.instanceOrNull;
+      _customDownloadPath = _settingsService!.read(SettingsService.customDownloadPath);
+      _customPathType = _settingsService!.read(SettingsService.customDownloadPathType) ?? 'file';
+    }
+
     if (_customDownloadPath != null && _customPathType == 'file') {
       final customDir = Directory(_customDownloadPath!);
       if (await isDirectoryWritable(customDir)) {
@@ -186,6 +192,11 @@ class DownloadStorageService {
   /// Get centralized artwork directory for offline artwork caching
   /// This directory stores artwork files with hashed filenames for deduplication
   Future<Directory> getArtworkDirectory() async {
+    if (_settingsService == null && SettingsService.instanceOrNull != null) {
+      _settingsService = SettingsService.instanceOrNull;
+      _customDownloadPath = _settingsService!.read(SettingsService.customDownloadPath);
+      _customPathType = _settingsService!.read(SettingsService.customDownloadPathType) ?? 'file';
+    }
     // If custom download path is set, put artwork alongside downloads
     if (_customDownloadPath != null && _customPathType == 'file') {
       final customDir = Directory(_customDownloadPath!);

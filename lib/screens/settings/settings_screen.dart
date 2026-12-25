@@ -449,7 +449,7 @@ class _SettingsScreenState extends State<SettingsScreen> with FocusableTab, Moun
           builder: (context) {
             final linkedFolders = settings.SettingsService.instance.read(settings.SettingsService.linkedMediaFolders);
             final subtitle = linkedFolders.isEmpty
-                ? r'Link existing local movie & TV folders (e.g. D:\Media Frenzy)'
+                ? r'Link existing local movie & TV folders (e.g. D:\Media)'
                 : '${linkedFolders.length} folder${linkedFolders.length == 1 ? '' : 's'} linked • ${linkedFolders.join(', ')}';
             return FocusableListTile(
               focusNode: _focusTracker.get(_kLinkedMediaFolders),

@@ -39,6 +39,7 @@ const Set<String> _ignoredDirectoryNames = {
   'featurettes',
   'behind the scenes',
   'deleted scenes',
+  'sample',
   'samples',
   '.git',
   '@eadir',
@@ -186,6 +187,10 @@ Future<List<ParsedLocalVideo>> scanLinkedMediaFolder(String folderPath) async {
         if (_imageExtensions.contains(ext)) {
           dirImages[p.basenameWithoutExtension(name).toLowerCase()] = entity.path;
         } else if (supportedLinkedVideoExtensions.contains(ext)) {
+          final lowerStem = p.basenameWithoutExtension(name).toLowerCase();
+          if (lowerStem.endsWith('.sample') || lowerStem.endsWith('-sample')) {
+            continue;
+          }
           files.add(entity);
         }
       }
@@ -386,8 +391,11 @@ ParsedLocalVideo parseMediaFromRelativeSegments({
     if (parentLower != 'movies' && parentLower != 'films') {
       final parentParsed = _extractTitleAndYear(parentSeg);
       final fileParsed = _extractTitleAndYear(cleanedStem);
-      // Prefer parent folder when file name has noisy release tags or parent carries year.
-      if (parentParsed.year != null && (fileParsed.year == null || cleanedStem.length > parentSeg.length)) {
+      // Prefer parent folder when file name has noisy release tags, lowercase
+      // scene naming, or parent carries year.
+      final stemIsLowercase = cleanedStem == cleanedStem.toLowerCase() && parentSeg != parentSeg.toLowerCase();
+      if (parentParsed.year != null &&
+          (fileParsed.year == null || stemIsLowercase || cleanedStem.length >= parentSeg.length)) {
         rawMovieSource = parentSeg;
       } else if (parentParsed.title.isNotEmpty && _looksLikeReleaseName(cleanedStem)) {
         rawMovieSource = parentSeg;

@@ -21,7 +21,7 @@ import 'app_icon.dart';
 import 'dialog_action_button.dart';
 
 /// Opens the Linked Media Folders dialog where users can link local folders
-/// (e.g. `D:\Media Frenzy`), browse or type a folder path, scan for video
+/// (e.g. `D:\Media`), browse or type a folder path, scan for video
 /// files & metadata, and unlink folders without deleting files on disk.
 Future<void> showLinkedFoldersDialog(BuildContext context) async {
   await showScopedDialog<void>(
@@ -91,7 +91,7 @@ class _LinkedFoldersDialogState extends State<_LinkedFoldersDialog> {
   Future<void> _linkEnteredFolder() async {
     final raw = _pathController.text.trim();
     if (raw.isEmpty) {
-      setState(() => _errorText = 'Enter or browse to a folder path (e.g. D:\\Media Frenzy)');
+      setState(() => _errorText = 'Enter or browse to a folder path (e.g. D:\\Media)');
       return;
     }
 
@@ -183,7 +183,7 @@ class _LinkedFoldersDialogState extends State<_LinkedFoldersDialog> {
             crossAxisAlignment: .start,
             children: [
               Text(
-                'Link folders containing movies or TV shows on your device (for example D:\\Media Frenzy). '
+                'Link folders containing movies or TV shows on your device (for example D:\\Media). '
                 'Frenzy scans videos inside them, fetches metadata & posters, and shows them in Downloads without moving or deleting files.',
                 style: theme.textTheme.bodySmall?.copyWith(color: tk.textMuted),
               ),
@@ -198,7 +198,7 @@ class _LinkedFoldersDialogState extends State<_LinkedFoldersDialog> {
                       autofocus: _folders.isEmpty,
                       decoration: InputDecoration(
                         labelText: 'Folder Path',
-                        hintText: Platform.isWindows ? r'D:\Media Frenzy' : '/path/to/Media Frenzy',
+                        hintText: Platform.isWindows ? r'D:\Media' : '/path/to/media',
                         errorText: _errorText,
                         border: const OutlineInputBorder(),
                         isDense: true,
