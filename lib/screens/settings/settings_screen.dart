@@ -44,6 +44,7 @@ import '../../widgets/desktop_app_bar.dart';
 import '../../widgets/dialog_action_button.dart';
 import '../../widgets/focusable_list_tile.dart';
 import '../../widgets/library_management_sheet.dart';
+import '../../widgets/linked_folders_dialog.dart';
 import '../../widgets/overlay_sheet.dart';
 import '../../widgets/setting_tile.dart';
 import '../../widgets/settings_builder.dart';
@@ -105,6 +106,7 @@ class _SettingsScreenState extends State<SettingsScreen> with FocusableTab, Moun
   static const _kManageLibraries = 'manage_libraries';
   static const _kServices = 'services';
   static const _kDownloadLocation = 'download_location';
+  static const _kLinkedMediaFolders = 'linked_media_folders';
   static const _kDownloadOnWifiOnly = 'download_on_wifi_only';
   static const _kAutoRemoveWatchedDownloads = 'auto_remove_watched_downloads';
   static const _kBackgroundDownloads = 'background_downloads';
@@ -442,6 +444,23 @@ class _SettingsScreenState extends State<SettingsScreen> with FocusableTab, Moun
               );
             },
           ),
+        SettingsBuilder(
+          prefs: const [settings.SettingsService.linkedMediaFolders],
+          builder: (context) {
+            final linkedFolders = settings.SettingsService.instance.read(settings.SettingsService.linkedMediaFolders);
+            final subtitle = linkedFolders.isEmpty
+                ? r'Link existing local movie & TV folders (e.g. D:\Media Frenzy)'
+                : '${linkedFolders.length} folder${linkedFolders.length == 1 ? '' : 's'} linked • ${linkedFolders.join(', ')}';
+            return FocusableListTile(
+              focusNode: _focusTracker.get(_kLinkedMediaFolders),
+              leading: const AppIcon(Symbols.create_new_folder_rounded, fill: 1),
+              title: const Text('Linked Media Folders'),
+              subtitle: Text(subtitle, maxLines: 2, overflow: .ellipsis),
+              trailing: const AppIcon(Symbols.chevron_right_rounded, fill: 1),
+              onTap: () => showLinkedFoldersDialog(context),
+            );
+          },
+        ),
         SettingSwitchTile(
           focusNode: _focusTracker.get(_kDownloadOnWifiOnly),
           pref: settings.SettingsService.downloadOnWifiOnly,

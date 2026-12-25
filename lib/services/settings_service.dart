@@ -967,6 +967,7 @@ class SettingsService extends BaseSharedPreferencesService {
   static const appLocale = _AppLocalePref();
   static const autoPip = _AutoPipPref();
   static const customDownloadPath = NullableStringPref('custom_download_path');
+  static const linkedMediaFolders = StringListPref('linked_media_folders');
 
   /// A self-hosted Open Watch Party relay's base URL; null for the public
   /// relays.
@@ -1708,6 +1709,7 @@ class SettingsService extends BaseSharedPreferencesService {
     mediaVersionPreferences,
     localLastPlayedAt,
     customDownloadPath,
+    linkedMediaFolders,
     mpvConfigText,
     mpvPresets,
     customShaderPresets,

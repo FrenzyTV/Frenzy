@@ -321,6 +321,38 @@ class PlaybackInitializationService {
       }
     }
 
+    // Also pick up standalone sidecars placed right next to local videos
+    // (e.g. Movie.srt / Movie.en.srt / Movie.vtt).
+    if (!videoPath.startsWith('content://')) {
+      const subExts = {'.srt', '.vtt', '.ass', '.ssa', '.sub'};
+      final seenUris = {for (final s in subtitles) s.track.uri};
+      final videoFile = File(videoPath);
+      final parentDir = videoFile.parent;
+      final videoStem = p.basenameWithoutExtension(videoPath).toLowerCase();
+      if (await parentDir.exists()) {
+        await for (final entity in parentDir.list(followLinks: false)) {
+          if (entity is! File) continue;
+          final ext = p.extension(entity.path).toLowerCase();
+          if (!subExts.contains(ext)) continue;
+          final base = p.basenameWithoutExtension(entity.path);
+          if (base.toLowerCase() != videoStem && !base.toLowerCase().startsWith('$videoStem.')) continue;
+          final uri = Uri.file(entity.path).toString();
+          if (!seenUris.add(uri)) continue;
+          subtitles.add(
+            PlaybackSubtitleSidecar(
+              sourceStreamId: null,
+              preload: true,
+              track: SubtitleTrack.uri(
+                uri,
+                title: t.videoControls.subtitleFile(name: base),
+                codec: ext.substring(1),
+              ),
+            ),
+          );
+        }
+      }
+    }
+
     return subtitles;
   }
 

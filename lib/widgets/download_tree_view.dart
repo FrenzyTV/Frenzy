@@ -58,6 +58,7 @@ class DownloadTreeView extends StatefulWidget {
   final void Function(List<String> globalKeys)? onRetryAll;
   final void Function(String globalKey)? onCancel;
   final void Function(String globalKey)? onDelete;
+  final VoidCallback? onLinkFolder;
   final VoidCallback? onNavigateLeft;
   final VoidCallback? onBack;
   final bool suppressAutoFocus;
@@ -72,6 +73,7 @@ class DownloadTreeView extends StatefulWidget {
     this.onRetryAll,
     this.onCancel,
     this.onDelete,
+    this.onLinkFolder,
     this.onNavigateLeft,
     this.onBack,
     this.suppressAutoFocus = false,
@@ -96,7 +98,22 @@ class _DownloadTreeViewState extends State<DownloadTreeView> with UnsuppressFocu
     final flattenedNodes = _flattenTree(tree);
 
     if (flattenedNodes.isEmpty) {
-      return Center(child: Text(t.downloads.noDownloadsTree));
+      return Center(
+        child: Column(
+          mainAxisSize: .min,
+          children: [
+            Text(t.downloads.noDownloadsTree),
+            if (widget.onLinkFolder != null) ...[
+              const SizedBox(height: 16),
+              FilledButton.icon(
+                onPressed: widget.onLinkFolder,
+                icon: const AppIcon(Symbols.create_new_folder_rounded, fill: 1),
+                label: const Text('Link Media Folder'),
+              ),
+            ],
+          ],
+        ),
+      );
     }
 
     return ListView.builder(

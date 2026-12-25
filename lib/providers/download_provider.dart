@@ -21,6 +21,8 @@ import '../services/api_cache.dart';
 import '../services/download_artwork_service.dart';
 import '../services/download_storage_service.dart';
 import '../services/downloaded_video_source.dart';
+import '../services/linked_media_folder_parser.dart';
+import '../services/linked_media_folder_service.dart';
 import '../services/multi_server_manager.dart';
 import '../services/offline_mode_source.dart';
 import '../services/watch_state_resolver.dart';
@@ -122,6 +124,11 @@ class DownloadProvider extends ChangeNotifier with DisposableChangeNotifierMixin
   String? _activeProfileId;
   int _profileGeneration = 0;
   Future<void>? _profileScopedReloadFuture;
+
+  bool _isSyncingLinkedFolders = false;
+  LinkedFolderScanProgress? _linkedFolderScanProgress;
+  bool get isSyncingLinkedFolders => _isSyncingLinkedFolders;
+  LinkedFolderScanProgress? get linkedFolderScanProgress => _linkedFolderScanProgress;
 
   _QueueOwnership _captureQueueOwnership() => (profileId: _requireActiveProfileId(), generation: _profileGeneration);
 
@@ -225,7 +232,7 @@ class DownloadProvider extends ChangeNotifier with DisposableChangeNotifierMixin
     return profileId;
   }
 
-  bool _ownsDownloadKey(String globalKey) => _ownedDownloadKeys.contains(globalKey);
+  bool _ownsDownloadKey(String globalKey) => _ownedDownloadKeys.contains(globalKey) || isLocalFolderGlobalKey(globalKey);
 
   bool _ownsProgressEntry(MapEntry<String, DownloadProgress> entry) => _ownsDownloadKey(entry.key);
 
@@ -2123,6 +2130,61 @@ class DownloadProvider extends ChangeNotifier with DisposableChangeNotifierMixin
   /// deletion. Ownership checks read the mutable active-profile view, so a
   /// profile switch during an await aborts the rest of the operation rather
   /// than continuing under the new profile's identity.
+  Future<LinkedFolderSyncResult> syncLinkedFolders({
+    MultiServerManager? serverManager,
+    LinkedDiscoverSessionSupplier? discoverSessionSupplier,
+    bool forceRefreshMetadata = false,
+    List<String>? folderPathsOverride,
+  }) async {
+    final folderPaths = folderPathsOverride ?? await LinkedMediaFolderService.readLinkedFolders();
+    _isSyncingLinkedFolders = true;
+    _linkedFolderScanProgress = null;
+    safeNotifyListeners();
+
+    final service = LinkedMediaFolderService(
+      database: _database,
+      storageService: DownloadStorageService.instance,
+      serverManager: serverManager,
+      discoverSessionSupplier: discoverSessionSupplier,
+    );
+    try {
+      final result = await service.syncFolders(
+        folderPaths,
+        activeProfileId: _activeProfileId,
+        forceRefreshMetadata: forceRefreshMetadata,
+        onProgress: (progress) {
+          _linkedFolderScanProgress = progress;
+          safeNotifyListeners();
+        },
+      );
+      await _loadPersistedDownloads();
+      return result;
+    } finally {
+      service.dispose();
+      _isSyncingLinkedFolders = false;
+      _linkedFolderScanProgress = null;
+      safeNotifyListeners();
+    }
+  }
+
+  Future<LinkedFolderSyncResult> linkMediaFolder(
+    String folderPath, {
+    MultiServerManager? serverManager,
+    LinkedDiscoverSessionSupplier? discoverSessionSupplier,
+  }) async {
+    final folders = await LinkedMediaFolderService.addLinkedFolder(folderPath);
+    return syncLinkedFolders(
+      serverManager: serverManager,
+      discoverSessionSupplier: discoverSessionSupplier,
+      folderPathsOverride: folders,
+    );
+  }
+
+  Future<LinkedFolderSyncResult> unlinkMediaFolder(String folderPath) async {
+    final folders = await LinkedMediaFolderService.removeLinkedFolder(folderPath);
+    return syncLinkedFolders(folderPathsOverride: folders);
+  }
+
   Future<void> _deleteDownload(String globalKey, {required bool notify, required int profileGeneration}) async {
     if (profileGeneration != _profileGeneration) return;
     try {
@@ -2130,6 +2192,22 @@ class DownloadProvider extends ChangeNotifier with DisposableChangeNotifierMixin
       if (meta != null &&
           (meta.isShow || meta.isSeason || meta.kind == MediaKind.album || meta.kind == MediaKind.artist)) {
         await _deleteOwnedContainerDownloads(globalKey, meta, profileGeneration);
+        return;
+      }
+      if (isLocalFolderGlobalKey(globalKey)) {
+        final profileId = _activeProfileId;
+        await _downloadManager.deleteDownload(globalKey);
+        if (profileId != null && profileId.isNotEmpty) {
+          await _releaseDownloadForProfile(globalKey, profileId);
+        }
+        _downloads.remove(globalKey);
+        _metadata.remove(globalKey);
+        _artworkPaths.remove(globalKey);
+        _downloadLibraries.remove(globalKey);
+        if (notify && meta != null) {
+          DeletionNotifier().notifyDeletedItem(item: meta, isDownloadOnly: true);
+        }
+        if (notify) safeNotifyListeners();
         return;
       }
       if (!_ownsDownloadKey(globalKey)) {

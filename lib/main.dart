@@ -60,6 +60,7 @@ import 'services/playback_coordinator.dart';
 import 'services/activity_attachment_service.dart';
 import 'services/deep_links/deep_link_service.dart';
 import 'providers/account_preferences_controller.dart';
+import 'providers/catalog_sources_provider.dart' show resolvePlexDiscoverSession;
 import 'services/account_preferences_repository.dart';
 import 'providers/multi_server_provider.dart';
 import 'providers/dynamic_theme_provider.dart';
@@ -1367,6 +1368,7 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
   late final ConnectionRegistry _connections;
   late final ProfileConnectionRegistry _profileConnections;
   late final PlexHomeService _plexHomeService;
+  ActiveProfileProvider? _activeProfile;
   late final AppLifecycleListener _appLifecycleListener;
   StreamSubscription<WatchStateEvent>? _watchStateSubscription;
 
@@ -1649,6 +1651,19 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
     final run = _autoDeleteRun = Completer<void>();
     try {
       await downloadProvider.refreshMetadataFromCache();
+      if (SettingsService.instanceOrNull?.read(SettingsService.linkedMediaFolders).isNotEmpty ?? false) {
+        final activeProfile = _activeProfile;
+        await downloadProvider.syncLinkedFolders(
+          serverManager: _serverManager,
+          discoverSessionSupplier: activeProfile == null
+              ? null
+              : () => resolvePlexDiscoverSession(
+                  activeProfile: activeProfile,
+                  connections: _connections,
+                  profileConnections: _profileConnections,
+                ),
+        );
+      }
       final activeGlobalKey = VideoPlayerScreenState.activeGlobalKey;
       final settings = SettingsService.instanceOrNull;
       if (settings != null && settings.read(SettingsService.autoRemoveWatchedDownloads)) {
@@ -1773,6 +1788,7 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
               profileConnections: context.read<ProfileConnectionRegistry>(),
               storage: context.read<StorageService>(),
             );
+            _activeProfile = provider;
             unawaited(provider.initialize());
             return provider;
           },
@@ -1831,7 +1847,28 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
         // Download provider. Downloads are shared, but sync rules are scoped to
         // the active profile and reload when the profile changes.
         ChangeNotifierProxyProvider<ActiveProfileProvider, DownloadProvider>(
-          create: (context) => DownloadProvider(downloadManager: _downloadManager, database: _appDatabase),
+          create: (context) {
+            final provider = DownloadProvider(downloadManager: _downloadManager, database: _appDatabase);
+            final folders = SettingsService.instanceOrNull?.read(SettingsService.linkedMediaFolders) ?? const <String>[];
+            if (folders.isNotEmpty) {
+              unawaited(
+                provider.ensureInitialized().then((_) async {
+                  final activeProfile = _activeProfile;
+                  await provider.syncLinkedFolders(
+                    serverManager: _serverManager,
+                    discoverSessionSupplier: activeProfile == null
+                        ? null
+                        : () => resolvePlexDiscoverSession(
+                            activeProfile: activeProfile,
+                            connections: _connections,
+                            profileConnections: _profileConnections,
+                          ),
+                  );
+                }),
+              );
+            }
+            return provider;
+          },
           update: (context, activeProfile, previous) {
             final provider = previous!;
             provider.setActiveProfileId(activeProfile.activeId);

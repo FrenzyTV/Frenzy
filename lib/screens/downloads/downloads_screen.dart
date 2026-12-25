@@ -29,6 +29,7 @@ import '../../utils/media_image_helper.dart';
 import '../../utils/platform_detector.dart';
 import '../../widgets/desktop_app_bar.dart';
 import '../../widgets/focusable_media_card.dart';
+import '../../widgets/linked_folders_dialog.dart';
 import '../../widgets/media_card_sliver_layout.dart';
 import '../../widgets/download_tree_view.dart';
 import '../libraries/library_browse_grouping.dart';
@@ -204,6 +205,12 @@ class DownloadsScreenState extends State<DownloadsScreen>
                           onPressed: () => _retryDownloads(context.read<DownloadProvider>().failedDownloadKeys),
                         ),
                       FocusableAction(
+                        icon: Symbols.create_new_folder_rounded,
+                        tooltip: 'Link Media Folder',
+                        debugLabel: 'downloads_link_folder',
+                        onPressed: () => showLinkedFoldersDialog(context),
+                      ),
+                      FocusableAction(
                         icon: Symbols.rule_settings_rounded,
                         tooltip: t.downloads.activeSyncRules,
                         debugLabel: 'downloads_sync_rules',
@@ -287,6 +294,7 @@ class DownloadsScreenState extends State<DownloadsScreen>
                               onRetryAll: _retryDownloads,
                               onCancel: downloadProvider.cancelDownload,
                               onDelete: downloadProvider.deleteDownload,
+                              onLinkFolder: () => showLinkedFoldersDialog(context),
                               onNavigateLeft: () => MainScreenFocusScope.focusSidebarOf(context),
                               onBack: focusTabBar,
                               suppressAutoFocus: suppressAutoFocus,
@@ -542,6 +550,13 @@ class _DownloadsGridContentState extends State<_DownloadsGridContent>
         subtitle: t.downloads.noDownloadsDescription,
         icon: Symbols.download_rounded,
         iconSize: 80,
+        onAction: () => showLinkedFoldersDialog(context),
+        actionLabel: 'Link Media Folder',
+        actionIcon: Symbols.create_new_folder_rounded,
+        actionFocusNode: firstItemFocusNode,
+        onActionNavigateUp: navigateToChips,
+        onActionNavigateLeft: navigateToSidebar,
+        onActionBack: widget.onBack,
       ),
     );
   }

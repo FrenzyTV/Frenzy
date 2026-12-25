@@ -30,6 +30,7 @@ import 'package:saf_util/saf_util_platform_interface.dart' show SafDocumentFile;
 import '../models/download_models.dart';
 import '../services/offline_mode_source.dart';
 import '../services/download_storage_service.dart';
+import 'linked_media_folder_parser.dart';
 import '../i18n/strings.g.dart';
 import '../utils/app_logger.dart';
 import '../utils/serial_future_queue.dart';
@@ -577,6 +578,9 @@ class DownloadManagerService {
   }
 
   Future<String?> _profileScopeIdForBackend(MediaBackend backend, ServerId serverId, String activeProfileId) async {
+    if (isLocalFolderServerId(serverId.value)) {
+      return serverId.value;
+    }
     if (backend.usesMediaBrowserApi) {
       final persisted = await JellyfinCacheResolver(_database).findProfileScopeId(serverId, activeProfileId);
       return persisted ?? activeClientScopeIdForServer(serverId);
@@ -614,13 +618,24 @@ class DownloadManagerService {
   Future<({Map<String, MediaItem> items, Map<String, String?> scopesByServer})> getAllPinnedMetadata({
     String? activeProfileId,
   }) async {
+    final allRows = await getAllDownloads();
+    final hasLocalFolderRows = allRows.any((row) => isLocalFolderServerId(row.serverId));
     if (activeProfileId == null || activeProfileId.isEmpty) {
-      return (items: const <String, MediaItem>{}, scopesByServer: const <String, String?>{});
+      if (!hasLocalFolderRows) {
+        return (items: const <String, MediaItem>{}, scopesByServer: const <String, String?>{});
+      }
+      final localItems = await ApiCache.forBackend(
+        MediaBackend.plex,
+      ).getAllPinnedMetadata(cacheServerIds: {ServerId(localFolderServerId)});
+      return (
+        items: localItems,
+        scopesByServer: {localFolderServerId: localFolderServerId},
+      );
     }
     final ownerKeys = await _database.getDownloadOwnerKeysForProfile(activeProfileId);
     final serverIds = <String>{
-      for (final row in await getAllDownloads())
-        if (ownerKeys.contains(row.globalKey)) row.serverId,
+      for (final row in allRows)
+        if (ownerKeys.contains(row.globalKey) || isLocalFolderServerId(row.serverId)) row.serverId,
     };
     final scopes = await _profileScopesForServers(serverIds, activeProfileId);
     final allowedByBackend = <MediaBackend, Set<ServerId>>{
@@ -707,6 +722,7 @@ class DownloadManagerService {
   /// `${serverMachineId}/$userId` MediaBrowser connection ids without treating
   /// `_` or `%` as wildcards.
   Future<MediaBackend?> _backendForServer(ServerId serverId) async {
+    if (isLocalFolderServerId(serverId.value)) return MediaBackend.plex;
     // Prefer a live client — `MediaServerClient.backend` is in memory.
     final live = _getClient(serverId);
     if (live != null) return live.backend;
@@ -767,6 +783,7 @@ class DownloadManagerService {
     final rows = await getAllDownloads();
     final cache = PlexApiCache.instance;
     for (final row in rows) {
+      if (isLocalFolderServerId(row.serverId)) continue;
       final publicServerId = ServerId(row.serverId);
       final owners = await _database.getValidDownloadOwnersForKey(row.globalKey);
       final rowScope = PlexProfileScopeId.tryParse(row.clientScopeId ?? '');
@@ -885,6 +902,7 @@ class DownloadManagerService {
     String? backendId,
     String? clientScopeId,
   }) async {
+    if (isLocalFolderServerId(serverId.value)) return;
     final scopeId = clientScopeId?.trim();
     if (scopeId != null && scopeId.isNotEmpty && backendId != null) {
       if (await _database.hasDownloadOwnerForCacheScope(globalKey, backendId: backendId, clientScopeId: scopeId)) {
@@ -3709,6 +3727,10 @@ class DownloadManagerService {
     required MediaItem? metadata,
     List<DownloadedMediaItem>? children,
   }) async {
+    if (isLocalFolderServerId(serverId.value)) {
+      // Never delete user-owned media files inside a linked folder on disk.
+      return;
+    }
     try {
       final scopeId = downloadRecord?.clientScopeId;
 
