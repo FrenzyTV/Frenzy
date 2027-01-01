@@ -66,26 +66,26 @@ void main() {
   // Elliptical radiating glow behind the main "Frenzy" lettering.
   vec2 dMain = aspectDelta(imgUv, frenzyCenter, aspect);
   dMain.x *= 0.62;
-  float rMain = length(dMain);
-  float glowMain = exp(-rMain * rMain * 14.0) * (0.28 + 0.14 * breathe) * flicker;
-  float haloWide = exp(-rMain * rMain * 3.4) * (0.11 + 0.06 * breathe);
+  float rMain2 = dot(dMain, dMain);
+  float glowMain = rMain2 < 0.48 ? exp(-rMain2 * 14.0) * (0.28 + 0.14 * breathe) * flicker : 0.0;
+  float haloWide = rMain2 < 1.95 ? exp(-rMain2 * 3.4) * (0.11 + 0.06 * breathe) : 0.0;
 
   // Electric cyan core radiance around the "re" neon accent.
   vec2 dCyan = aspectDelta(imgUv, cyanLetter, aspect);
-  float rCyan = length(dCyan);
-  float glowCyan = exp(-rCyan * rCyan * 22.0) * (0.22 + 0.12 * sweep) * flicker;
+  float rCyan2 = dot(dCyan, dCyan);
+  float glowCyan = rCyan2 < 0.30 ? exp(-rCyan2 * 22.0) * (0.22 + 0.12 * sweep) * flicker : 0.0;
 
   // Toxic green radiance from the mascot horns & smoke tubes.
   vec2 dGreen = aspectDelta(imgUv, greenCenter, aspect);
   dGreen.x *= 0.68;
-  float rGreen = length(dGreen);
-  float glowGreen = exp(-rGreen * rGreen * 20.0) * (0.18 + 0.10 * (1.0 - breathe));
+  float rGreen2 = dot(dGreen, dGreen);
+  float glowGreen = rGreen2 < 0.33 ? exp(-rGreen2 * 20.0) * (0.18 + 0.10 * (1.0 - breathe)) : 0.0;
 
   // Warm red-crimson radiance from "<< OPEN 24/7 >>".
   vec2 dOpen = aspectDelta(imgUv, openCenter, aspect);
   dOpen.x *= 0.55;
-  float rOpen = length(dOpen);
-  float glowOpen = exp(-rOpen * rOpen * 26.0) * 0.20 * openPulse;
+  float rOpen2 = dot(dOpen, dOpen);
+  float glowOpen = rOpen2 < 0.25 ? exp(-rOpen2 * 26.0) * 0.20 * openPulse : 0.0;
 
   vec3 openRed = vec3(1.0, 0.20, 0.16);
   vec3 neonRad = uColorA * (glowMain + haloWide * 0.75)
@@ -104,8 +104,11 @@ void main() {
   // raindrops on the dark left skyline catch cool night-sky moonlight.
   vec3 nightRain = vec3(0.62, 0.76, 0.96);
   float signLight = clamp((glowMain + glowCyan + glowGreen + glowOpen) * 3.8, 0.0, 1.0);
-  vec3 neonRainTint = normalize(neonRad + vec3(0.001));
-  vec3 rainColor = mix(nightRain * 0.42, neonRainTint * 1.15 + nightRain * 0.25, signLight);
+  vec3 rainColor = nightRain * 0.42;
+  if (rain > 0.001 && signLight > 0.001) {
+    vec3 neonRainTint = neonRad * inversesqrt(max(dot(neonRad, neonRad), 1e-6));
+    rainColor = mix(rainColor, neonRainTint * 1.15 + nightRain * 0.25, signLight);
+  }
 
   // Subtle wet atmospheric mist shimmer near the bottom street/alleyway.
   float mistMask = smoothstep(0.68, 1.0, imgUv.y);

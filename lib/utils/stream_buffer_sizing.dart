@@ -70,8 +70,8 @@ const matroskaFamilyContainers = {'mkv', 'matroska', 'webm'};
 const _highBitrateMatroskaThresholdKbps = 40 * 1000;
 
 const minStreamRingBytes = 16 * 1024 * 1024;
-const maxStreamRingBytes = 224 * 1024 * 1024;
-const _highBitrateAvailableRamThresholdMB = 600;
+const maxStreamRingBytes = 128 * 1024 * 1024;
+const _lowAvailableRamThresholdMB = 600;
 
 /// Ring for QuickTime-family content whose bitrate the backend didn't report.
 const unknownBitrateStreamRingBytes = 64 * 1024 * 1024;
@@ -95,11 +95,21 @@ int nextPowerOfTwo(int value) {
 /// ExoPlayer-fallback engine there, which is exactly where low-RAM TV boxes
 /// land.
 int androidStreamRingCapBytes(int heapMB, {int availableMB = 0}) {
-  if (availableMB > _highBitrateAvailableRamThresholdMB) return maxStreamRingBytes;
-  if (heapMB <= 0) return unknownBitrateStreamRingBytes;
-  if (heapMB <= 256) return 32 * 1024 * 1024;
-  if (heapMB <= 512) return 64 * 1024 * 1024;
-  return maxStreamRingBytes;
+  final int heapCap;
+  if (heapMB <= 0) {
+    heapCap = unknownBitrateStreamRingBytes;
+  } else if (heapMB <= 256) {
+    heapCap = 32 * 1024 * 1024;
+  } else if (heapMB <= 512) {
+    heapCap = 64 * 1024 * 1024;
+  } else {
+    heapCap = maxStreamRingBytes;
+  }
+  // Only cap down under memory pressure; never exceed the device's heap tier.
+  if (availableMB > 0 && availableMB <= _lowAvailableRamThresholdMB) {
+    return min(heapCap, 32 * 1024 * 1024);
+  }
+  return heapCap;
 }
 
 /// mpv `stream-buffer-size` for a network direct play of [container] at

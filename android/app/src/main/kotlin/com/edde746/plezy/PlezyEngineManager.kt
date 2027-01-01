@@ -143,9 +143,10 @@ internal object PlezyEngineManager {
     appContext = ctx
     if (FlutterEngineCache.getInstance().get(ENGINE_ID) != null) return
     if (isActivityAttached || attachedActivityRef?.get() != null) return
-    // Only pre-warm in the background on Android TV boxes/sticks where launcher channels
-    // wake the process directly before playback clicks.
-    if (!TvDetection.isTv(ctx)) return
+    // Only pre-warm in the background on higher-RAM Android TV boxes; keeping a
+    // full FlutterEngine resident on low-RAM Fire Sticks wastes 150-300MB and
+    // triggers LMK kills.
+    if (!TvDetection.isTv(ctx) || isLowRamClass(ctx)) return
     if (isPrewarmScheduledOrRunning) return
     isPrewarmScheduledOrRunning = true
 
@@ -212,6 +213,8 @@ internal object PlezyEngineManager {
       )
     )
   }
+
+  fun isCurrentActivity(activity: PlezyActivity): Boolean = attachedActivityRef?.get() === activity
 
   fun markActivityDetached(activity: PlezyActivity) {
     if (attachedActivityRef?.get() === activity) {

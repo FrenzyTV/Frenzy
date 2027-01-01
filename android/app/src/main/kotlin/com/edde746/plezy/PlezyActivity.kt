@@ -387,9 +387,11 @@ class PlezyActivity : FlutterActivity() {
   }
 
   override fun onDestroy() {
-    externalPlayerChannel.dispose()
-    appIconChannel.dispose()
-    appUpdaterChannel.dispose()
+    if (PlezyEngineManager.isCurrentActivity(this)) {
+      externalPlayerChannel.dispose()
+      appIconChannel.dispose()
+      appUpdaterChannel.dispose()
+    }
     systemBarsInsetsHost?.setOnApplyWindowInsetsListener(null)
     systemBarsInsetsHost = null
     cancelPendingSystemBarsHide()
@@ -682,17 +684,19 @@ class PlezyActivity : FlutterActivity() {
   }
 
   override fun cleanUpFlutterEngine(flutterEngine: FlutterEngine) {
-    deviceAdjustmentChannel?.setMethodCallHandler(null)
+    if (PlezyEngineManager.isCurrentActivity(this)) {
+      deviceAdjustmentChannel?.setMethodCallHandler(null)
+      textInputChannel?.setMethodCallHandler(null)
+      appExitChannel?.setMethodCallHandler(null)
+      pipChannel?.setMethodCallHandler(null)
+      externalPlayerChannel.dispose()
+      appIconChannel.dispose()
+      appUpdaterChannel.dispose()
+    }
     deviceAdjustmentChannel = null
-    textInputChannel?.setMethodCallHandler(null)
     textInputChannel = null
-    appExitChannel?.setMethodCallHandler(null)
     appExitChannel = null
-    pipChannel?.setMethodCallHandler(null)
     pipChannel = null
-    externalPlayerChannel.dispose()
-    appIconChannel.dispose()
-    appUpdaterChannel.dispose()
     PlezyEngineManager.markActivityDetached(this)
     super.cleanUpFlutterEngine(flutterEngine)
   }

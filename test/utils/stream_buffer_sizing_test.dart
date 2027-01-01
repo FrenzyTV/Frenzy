@@ -174,6 +174,8 @@ void main() {
       expect(androidStreamRingCapBytes(256), 32 * 1024 * 1024);
       expect(androidStreamRingCapBytes(512), 64 * 1024 * 1024);
       expect(androidStreamRingCapBytes(1024), 128 * 1024 * 1024);
+      expect(androidStreamRingCapBytes(256, availableMB: 1024), 32 * 1024 * 1024);
+      expect(androidStreamRingCapBytes(1024, availableMB: 512), 32 * 1024 * 1024);
     });
   });
 }

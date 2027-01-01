@@ -20,20 +20,12 @@ import java.util.concurrent.Executors
 import java.util.concurrent.ScheduledExecutorService
 import java.util.concurrent.TimeUnit
 
-import com.edde746.plezy.PlezyEngineManager
-
 class SystemShelfArtworkProvider : ContentProvider() {
   companion object {
     const val AUTHORITY = "com.frenzytv.frenzy.systemshelf.artwork"
   }
 
-  override fun onCreate(): Boolean {
-    val ctx = context ?: return false
-    // When TV launchers open the Continue Watching channel artwork, pre-warm Frenzy's
-    // FlutterEngine and server connections in the background before any card is clicked.
-    PlezyEngineManager.prewarmInBackground(ctx)
-    return true
-  }
+  override fun onCreate(): Boolean = context != null
 
   /**
    * The provider requires `android.permission.READ_TV_LISTINGS` or an explicit URI read grant
@@ -84,9 +76,9 @@ internal class SystemShelfSyncSession(
 internal class SystemShelfArtworkStore(private val cacheDir: File) {
   companion object {
     const val MAX_IMAGE_BYTES = 2 * 1024 * 1024
-    const val MAX_SYNC_BYTES = 24 * 1024 * 1024
+    const val MAX_SYNC_BYTES = 12 * 1024 * 1024
     const val MAX_ITEMS = 20
-    const val MAX_SYNC_DURATION_MS = 25_000L
+    const val MAX_SYNC_DURATION_MS = 15_000L
     const val CONNECT_TIMEOUT_MS = 2_500
     const val READ_TIMEOUT_MS = 2_500
     private val opaquePart = Regex("^[a-f0-9]{64}$")

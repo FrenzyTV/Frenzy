@@ -110,13 +110,23 @@ class _SharedHaloRotation extends ChangeNotifier {
 
   void _ensureTickerStarted() {
     if (_cycleDuration == Duration.zero) return;
+    // Skip continuous 60fps gradient spinning on low-end / 32-bit Fire TV
+    // sticks so focused poster cards & text aren't repainted continuously.
+    if (DevicePerformance.isLowEndHardware || DevicePerformance.isReduced) {
+      _ticker?.stop();
+      _lastElapsedUs = 0;
+      return;
+    }
+    final minIntervalUs = PlatformDetector.isTV() ? 33000 : 16000;
     _ticker ??= Ticker((elapsed) {
       final elapsedUs = elapsed.inMicroseconds;
       if (_lastElapsedUs == 0) {
         _lastElapsedUs = elapsedUs;
         return;
       }
-      final dtUs = (elapsedUs - _lastElapsedUs).clamp(0, 100000);
+      final rawDtUs = elapsedUs - _lastElapsedUs;
+      if (rawDtUs < minIntervalUs) return;
+      final dtUs = rawDtUs.clamp(0, 100000);
       _lastElapsedUs = elapsedUs;
       final cycleUs = _cycleDuration.inMicroseconds;
       if (cycleUs <= 0) return;
@@ -209,6 +219,10 @@ class _FocusHaloState extends State<FocusHalo> with SingleTickerProviderStateMix
   bool _rotationAttached = false;
   bool _registeredInline = false;
   bool _listeningToVariant = false;
+  bool _pendingSideEffectSync = false;
+  bool _desiredListenVariant = false;
+  bool _desiredInline = false;
+  bool _desiredRotate = false;
   ValueNotifier<int>? _reportedAncestorCounter;
 
   Duration get _effectiveDuration => DevicePerformance.isReduced ? Duration.zero : widget.duration;
@@ -317,6 +331,30 @@ class _FocusHaloState extends State<FocusHalo> with SingleTickerProviderStateMix
     });
   }
 
+  void _scheduleSideEffectSync({
+    required bool listenVariant,
+    required bool registerInline,
+    required bool rotate,
+  }) {
+    _desiredListenVariant = listenVariant;
+    _desiredInline = registerInline;
+    _desiredRotate = rotate;
+    if (_listeningToVariant == listenVariant &&
+        _registeredInline == registerInline &&
+        _rotationAttached == rotate) {
+      return;
+    }
+    if (_pendingSideEffectSync) return;
+    _pendingSideEffectSync = true;
+    SchedulerBinding.instance.addPostFrameCallback((_) {
+      _pendingSideEffectSync = false;
+      if (!mounted) return;
+      _syncVariantListener(_desiredListenVariant);
+      _syncInlineRegistration(_desiredInline);
+      _syncRotation(_desiredRotate);
+    });
+  }
+
   void _syncInlineRegistration(bool active) {
     if (active && !_registeredInline) {
       _registeredInline = true;
@@ -373,9 +411,7 @@ class _FocusHaloState extends State<FocusHalo> with SingleTickerProviderStateMix
     final isActive = widget.isFocused || (controller != null && !controller.isDismissed);
 
     if (!isActive) {
-      _syncVariantListener(false);
-      _syncRotation(false);
-      _syncInlineRegistration(false);
+      _scheduleSideEffectSync(listenVariant: false, registerInline: false, rotate: false);
       return _FocusHaloRenderObjectWidget(
         progressAnimation: null,
         rotationListenable: null,
@@ -389,11 +425,9 @@ class _FocusHaloState extends State<FocusHalo> with SingleTickerProviderStateMix
       );
     }
 
-    _syncVariantListener(true);
     final tokens = _resolveTokens(context);
     if (tokens == null) {
-      _syncRotation(false);
-      _syncInlineRegistration(false);
+      _scheduleSideEffectSync(listenVariant: true, registerInline: false, rotate: false);
       return _FocusHaloRenderObjectWidget(
         progressAnimation: null,
         rotationListenable: null,
@@ -407,9 +441,13 @@ class _FocusHaloState extends State<FocusHalo> with SingleTickerProviderStateMix
       );
     }
 
-    _syncInlineRegistration(widget.isFocused);
-    final shouldRotate = widget.isFocused && tokens.isGradient;
-    _syncRotation(shouldRotate);
+    final allowContinuousRotation = !DevicePerformance.isLowEndHardware && !DevicePerformance.isReduced;
+    final shouldRotate = widget.isFocused && tokens.isGradient && allowContinuousRotation;
+    _scheduleSideEffectSync(
+      listenVariant: true,
+      registerInline: widget.isFocused,
+      rotate: shouldRotate,
+    );
 
     final textDirection = Directionality.maybeOf(context) ?? TextDirection.ltr;
     // Skip expensive MaskFilter.blur on TV / low-tier hardware; use crisp dual

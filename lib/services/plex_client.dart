@@ -3586,7 +3586,7 @@ class PlexClient
       }
       // Shared/restricted user tokens or reverse-proxied roots may omit
       // machineIdentifier or fail on `/`; fall back to `/media/providers`
-      // (authenticated) before `/identity`.
+      // (authenticated) rather than unauthenticated `/identity`.
       if (machineIdentifier == null || machineIdentifier.isEmpty) {
         final providersResponse = await _getWithFailover(
           '/media/providers',
@@ -3596,16 +3596,6 @@ class PlexClient
         throwIfHttpError(providersResponse);
         identityResponse ??= providersResponse;
         machineIdentifier = _getMediaContainer(providersResponse)?['machineIdentifier']?.toString();
-      }
-      if (machineIdentifier == null || machineIdentifier.isEmpty) {
-        final fallbackResponse = await _getWithFailover(
-          '/identity',
-          headers: candidateHeaders,
-          timeout: MediaServerTimeouts.plexProbe,
-        );
-        throwIfHttpError(fallbackResponse);
-        identityResponse = fallbackResponse;
-        machineIdentifier = _getMediaContainer(fallbackResponse)?['machineIdentifier']?.toString();
       }
       if (machineIdentifier != serverId) {
         appLogger.w(

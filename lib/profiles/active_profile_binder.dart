@@ -1187,11 +1187,10 @@ class ActiveProfileBinder {
     // Same membership: rotate tokens/URIs in place and retry anything that is
     // offline. Newly-online expected servers are promoted into the visibility
     // filter by MultiServerProvider when the status emission this triggers
-    // lands.
+    // lands. Do NOT call scheduleOfflineReconnectRetries() here: a failed
+    // reconnect triggers _refreshPlexServerList -> _applyResourceRefresh, which
+    // would renew the retry burst forever.
     await serverManager.refreshTokensForProfile(account.copyWith(servers: fresh), profileId: profileId);
-    if (_isCurrentBind(profileId, generation)) {
-      serverManager.scheduleOfflineReconnectRetries();
-    }
   }
 
   Future<_ProfileBindResult> _bindMediaBrowser(

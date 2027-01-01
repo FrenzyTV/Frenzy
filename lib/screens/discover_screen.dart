@@ -9,6 +9,7 @@ import '../widgets/server_activities_button.dart';
 import 'package:material_symbols_icons/symbols.dart';
 import 'package:provider/provider.dart';
 import '../providers/dynamic_theme_provider.dart';
+import '../services/device_performance.dart';
 import '../focus/covered_route_focus_boundary.dart';
 import '../focus/focusable_action_bar.dart';
 import '../focus/hub_vertical_navigation.dart';
@@ -1412,7 +1413,9 @@ class _DiscoverScreenState extends State<DiscoverScreen>
                     ),
                   );
 
-                  if (!isDynamic) return artwork;
+                  if (!isDynamic || DevicePerformance.isLowEndHardware || DevicePerformance.isReduced) {
+                    return artwork;
+                  }
 
                   return ShaderMask(
                     blendMode: BlendMode.dstIn,
@@ -1422,7 +1425,7 @@ class _DiscoverScreenState extends State<DiscoverScreen>
                       colors: [Colors.white, Color(0xCCFFFFFF), Colors.transparent],
                       stops: [0.0, 0.55, 1.0],
                     ).createShader(bounds),
-                    child: artwork,
+                    child: RepaintBoundary(child: artwork),
                   );
                 },
               ),

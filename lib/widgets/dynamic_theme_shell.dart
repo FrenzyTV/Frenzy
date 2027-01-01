@@ -38,9 +38,13 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
   ui.FragmentProgram? _neonRainProgram;
   ui.FragmentShader? _neonRainShader;
   bool _loadingNeonRainShader = false;
+  final GlobalKey _childKey = GlobalKey(debugLabel: 'DynamicThemeShell.child');
   double _speedMultiplier = 1.0;
   int _minFrameIntervalUs = 16000;
   Duration _lastTick = Duration.zero;
+  bool _pendingTickerSync = false;
+  bool _desiredAnimate = false;
+  bool _videoActive = false;
 
   @override
   void initState() {
@@ -108,10 +112,18 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
     }
   }
 
-  void _syncTicker(DynamicThemeProvider dynamicTheme, {bool videoActive = false}) {
+  void _scheduleTickerSync(DynamicThemeProvider dynamicTheme, {bool videoActive = false}) {
     final disableAnims = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+    final lowEnd = DevicePerformance.isLowEndHardware || DevicePerformance.isReduced;
+    // Skip continuous full-screen shader/gradient ticking on low-end / 32-bit
+    // Fire TV sticks so the UI stays responsive at 60fps; still renders a crisp
+    // static frame of the active theme and shader glow.
     final shouldAnimate =
-        dynamicTheme.enabled && dynamicTheme.speed != DynamicThemeSpeed.off && !disableAnims && !videoActive;
+        dynamicTheme.enabled &&
+        dynamicTheme.speed != DynamicThemeSpeed.off &&
+        !disableAnims &&
+        !videoActive &&
+        !lowEnd;
 
     _speedMultiplier = switch (dynamicTheme.speed) {
       DynamicThemeSpeed.off => 0.0,
@@ -120,29 +132,33 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
       DynamicThemeSpeed.hyper => 1.85,
     };
 
-    // Throttle GPU background redraws so low-end Firestick/Android TV devices
-    // keep plenty of headroom for crisp D-pad navigation & smooth scrolling.
-    final lowEnd = DevicePerformance.isLowEndHardware || DevicePerformance.isReduced;
+    // Throttle GPU background redraws so Android TV devices keep plenty of
+    // headroom for crisp D-pad navigation & smooth scrolling.
     if (!dynamicTheme.activeSpec.isStoner420) {
-      _minFrameIntervalUs = lowEnd ? 66000 : 50000; // ~15-20fps for slow gradient drift
-    } else if (lowEnd) {
-      _minFrameIntervalUs = 50000; // 20fps on low-end / 32-bit Android sticks
+      _minFrameIntervalUs = PlatformDetector.isTV() ? 66000 : 50000; // ~15-20fps
     } else if (PlatformDetector.isTV()) {
-      _minFrameIntervalUs = 33000; // 30fps on higher-tier TVs
+      _minFrameIntervalUs = 50000; // 20fps on higher-tier TVs
     } else {
       _minFrameIntervalUs = 16000;
     }
 
-    if (shouldAnimate) {
-      if (!_ticker.isActive) {
-        _lastTick = Duration.zero;
-        _ticker.start();
-      }
-    } else {
-      if (_ticker.isActive) {
+    _desiredAnimate = shouldAnimate;
+    _videoActive = videoActive;
+    if (_ticker.isActive == shouldAnimate || _pendingTickerSync) return;
+    _pendingTickerSync = true;
+    SchedulerBinding.instance.addPostFrameCallback((_) {
+      _pendingTickerSync = false;
+      if (!mounted) return;
+      final animate = _desiredAnimate && !_videoActive;
+      if (animate) {
+        if (!_ticker.isActive) {
+          _lastTick = Duration.zero;
+          _ticker.start();
+        }
+      } else if (_ticker.isActive) {
         _ticker.stop();
       }
-    }
+    });
   }
 
   @override
@@ -150,8 +166,8 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
     final dynamicTheme = context.watch<DynamicThemeProvider>();
 
     if (!dynamicTheme.enabled) {
-      _syncTicker(dynamicTheme);
-      return widget.child;
+      _scheduleTickerSync(dynamicTheme);
+      return KeyedSubtree(key: _childKey, child: widget.child);
     }
 
     final spec = dynamicTheme.activeSpec;
@@ -164,99 +180,103 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
     final activeTheme = dynamicTheme.themeAt(0.0);
     final colors = dynamicTheme.resolvedColors;
     final lowEnd = DevicePerformance.isLowEndHardware || DevicePerformance.isReduced || PlatformDetector.isTV();
+    final animateBackground = dynamicTheme.speed != DynamicThemeSpeed.off && !DevicePerformance.isLowEndHardware && !DevicePerformance.isReduced;
 
     return Theme(
       data: activeTheme,
       child: ValueListenableBuilder<int>(
         valueListenable: DynamicThemeProvider.activeVideoCount,
         builder: (context, videoCount, child) {
-          _syncTicker(dynamicTheme, videoActive: videoCount > 0);
-          if (videoCount > 0) {
-            return child!;
-          }
+          final videoActive = videoCount > 0;
+          _scheduleTickerSync(dynamicTheme, videoActive: videoActive);
+          // Always keep `child` in the same Stack slot with a GlobalKey so
+          // starting/stopping video playback never tears down and remounts
+          // CyberpunkFocusHaloOverlay, ScaffoldMessenger, or Navigator.
           return Stack(
             fit: StackFit.expand,
             children: [
-              // Static backdrop lives in its own cached RepaintBoundary so animated
-              // smoke ticks never re-composite the background image or full screen.
-              Positioned.fill(
-                child: IgnorePointer(
-                  child: RepaintBoundary(
-                    // Paint the opaque base color in its own ColoredBox: Flutter's
-                    // BoxDecoration ignores `color` whenever `gradient != null`,
-                    // which left Wayland's transparent FlView alpha < 1.0.
-                    child: Stack(
-                      fit: StackFit.expand,
-                      children: [
-                        ColoredBox(color: activeTheme.scaffoldBackgroundColor),
-                        DecoratedBox(
-                          decoration: BoxDecoration(
-                            gradient: colors.length >= 3
-                                ? LinearGradient(
-                                    begin: Alignment.topLeft,
-                                    end: Alignment.bottomRight,
-                                    colors: [
-                                      colors[0].withValues(alpha: spec.isStoner420 ? 0.065 : 0.10),
-                                      Colors.transparent,
-                                      colors[1].withValues(alpha: spec.isStoner420 ? 0.085 : 0.12),
-                                    ],
-                                    stops: const [0.0, 0.5, 1.0],
+              if (!videoActive) ...[
+                // Static backdrop lives in its own cached RepaintBoundary so animated
+                // ticks never re-composite the background image or full screen.
+                Positioned.fill(
+                  child: IgnorePointer(
+                    child: RepaintBoundary(
+                      // Paint the opaque base color in its own ColoredBox: Flutter's
+                      // BoxDecoration ignores `color` whenever `gradient != null`,
+                      // which left Wayland's transparent FlView alpha < 1.0.
+                      child: Stack(
+                        fit: StackFit.expand,
+                        children: [
+                          ColoredBox(color: activeTheme.scaffoldBackgroundColor),
+                          DecoratedBox(
+                            decoration: BoxDecoration(
+                              gradient: colors.length >= 3
+                                  ? LinearGradient(
+                                      begin: Alignment.topLeft,
+                                      end: Alignment.bottomRight,
+                                      colors: [
+                                        colors[0].withValues(alpha: spec.isStoner420 ? 0.065 : 0.10),
+                                        Colors.transparent,
+                                        colors[1].withValues(alpha: spec.isStoner420 ? 0.085 : 0.12),
+                                      ],
+                                      stops: const [0.0, 0.5, 1.0],
+                                    )
+                                  : null,
+                            ),
+                            child: spec.backgroundAsset != null
+                                ? Opacity(
+                                    opacity: spec.isStoner420 ? 0.62 : 0.68,
+                                    child: Image.asset(
+                                      spec.backgroundAsset!,
+                                      fit: BoxFit.cover,
+                                      alignment: Alignment.centerRight,
+                                      cacheWidth: lowEnd ? 720 : (PlatformDetector.isTV() ? 960 : 1920),
+                                      filterQuality: PlatformDetector.isDesktopOS()
+                                          ? FilterQuality.medium
+                                          : FilterQuality.low,
+                                    ),
                                   )
-                                : null,
+                                : const SizedBox.expand(),
                           ),
-                          child: spec.backgroundAsset != null
-                              ? Opacity(
-                                  opacity: spec.isStoner420 ? 0.62 : 0.68,
-                                  child: Image.asset(
-                                    spec.backgroundAsset!,
-                                    fit: BoxFit.cover,
-                                    alignment: Alignment.centerRight,
-                                    cacheWidth: lowEnd ? 720 : (PlatformDetector.isTV() ? 960 : 1920),
-                                    filterQuality: PlatformDetector.isDesktopOS()
-                                        ? FilterQuality.medium
-                                        : FilterQuality.low,
-                                  ),
-                                )
-                              : const SizedBox.expand(),
-                        ),
-                      ],
+                        ],
+                      ),
                     ),
                   ),
                 ),
-              ),
-              // Dynamic shader layer (smoke for 420 Pepe Haze, rain+neon radiation for Frenzy Neon 24/7).
-              Positioned.fill(
-                child: IgnorePointer(
-                  child: spec.isStoner420
-                      ? _Pepe420SmokeLayer(
-                          elapsedSeconds: _elapsedSeconds,
-                          colors: colors,
-                          smokeShader: _smokeShader,
-                          animated: dynamicTheme.speed != DynamicThemeSpeed.off,
-                        )
-                      : spec.hasNeonRainShader
-                      ? _NeonRainLayer(
-                          elapsedSeconds: _elapsedSeconds,
-                          colors: colors,
-                          neonRainShader: _neonRainShader,
-                          animated: dynamicTheme.speed != DynamicThemeSpeed.off,
-                        )
-                      : RepaintBoundary(
-                          child: ValueListenableBuilder<double>(
-                            valueListenable: _elapsedSeconds,
-                            builder: (context, elapsed, _) => CustomPaint(
-                              willChange: dynamicTheme.speed != DynamicThemeSpeed.off,
-                              painter: _AmbientTintPainter(elapsed: elapsed, colors: colors),
+                // Dynamic shader layer (smoke for 420 Pepe Haze, rain+neon radiation for Frenzy Neon 24/7).
+                Positioned.fill(
+                  child: IgnorePointer(
+                    child: spec.isStoner420
+                        ? _Pepe420SmokeLayer(
+                            elapsedSeconds: _elapsedSeconds,
+                            colors: colors,
+                            smokeShader: _smokeShader,
+                            animated: animateBackground,
+                          )
+                        : spec.hasNeonRainShader
+                        ? _NeonRainLayer(
+                            elapsedSeconds: _elapsedSeconds,
+                            colors: colors,
+                            neonRainShader: _neonRainShader,
+                            animated: animateBackground,
+                          )
+                        : RepaintBoundary(
+                            child: ValueListenableBuilder<double>(
+                              valueListenable: _elapsedSeconds,
+                              builder: (context, elapsed, _) => CustomPaint(
+                                willChange: animateBackground,
+                                painter: _AmbientTintPainter(elapsed: elapsed, colors: colors),
+                              ),
                             ),
                           ),
-                        ),
+                  ),
                 ),
-              ),
+              ],
               child!,
             ],
           );
         },
-        child: widget.child,
+        child: KeyedSubtree(key: _childKey, child: widget.child),
       ),
     );
   }

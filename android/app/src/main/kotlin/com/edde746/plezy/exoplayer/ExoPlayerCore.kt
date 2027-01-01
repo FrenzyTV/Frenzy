@@ -142,6 +142,19 @@ class ExoPlayerCore(private val activity: Activity) :
     // Codec capability caches — codec support doesn't change at runtime
     private val hwAudioDecoderCache = HashMap<String, Boolean>()
     private val tunneledPlaybackCache = HashMap<String, Boolean>()
+
+    // Shared OkHttpClient so playbacks reuse TLS sessions, HTTP/2 connections,
+    // and the connection pool instead of leaking a new pool/dispatcher per open.
+    private val sharedOkHttpClient: OkHttpClient by lazy {
+      OkHttpClient.Builder()
+        .connectTimeout(15, TimeUnit.SECONDS)
+        .readTimeout(15, TimeUnit.SECONDS)
+        .writeTimeout(15, TimeUnit.SECONDS)
+        .followRedirects(true)
+        .followSslRedirects(true)
+        .connectionPool(ConnectionPool(5, 5, TimeUnit.MINUTES))
+        .build()
+    }
   }
 
   private var surfaceView: SurfaceView? = null
@@ -679,17 +692,9 @@ class ExoPlayerCore(private val activity: Activity) :
       this.renderersFactory = renderersFactory
       updateAudioDecoderPolicy("initialize")
 
-      // Use OkHttpDataSource (matching Wholphin) for buffered Okio I/O, HTTP/2, and fast TLS reuse.
+      // Use a shared OkHttpDataSource client for buffered Okio I/O, HTTP/2, and TLS reuse.
       val dataSourceLabel = "OkHttp"
-      val okHttpClient = OkHttpClient.Builder()
-        .connectTimeout(15, TimeUnit.SECONDS)
-        .readTimeout(30, TimeUnit.SECONDS)
-        .writeTimeout(15, TimeUnit.SECONDS)
-        .followRedirects(true)
-        .followSslRedirects(true)
-        .connectionPool(ConnectionPool(5, 5, TimeUnit.MINUTES))
-        .build()
-      val httpFactory: HttpDataSource.Factory = OkHttpDataSource.Factory(okHttpClient)
+      val httpFactory: HttpDataSource.Factory = OkHttpDataSource.Factory(sharedOkHttpClient)
       httpDataSourceFactory = httpFactory
       dataSourceFactory = DefaultDataSource.Factory(activity, httpFactory)
       val extractorsFactory = DefaultExtractorsFactory()
@@ -1695,7 +1700,7 @@ class ExoPlayerCore(private val activity: Activity) :
     val fallbackDecision = DoviBridge.getDv7FallbackDecision(activity)
     val newMode = fallbackDecision.mode
     if (newMode == DvConversionMode.DISABLED) {
-      emitLog("info", "dv-fallback", "${fallbackDecision.logMessage()}; skipping reload (HEVC_STRIP disabled)")
+      emitLog("info", "dv-fallback", "${fallbackDecision.logMessage()}; skipping reload")
       return false
     }
     dvMode = newMode
@@ -2636,14 +2641,6 @@ class ExoPlayerCore(private val activity: Activity) :
     if (audioOverride != null) {
       builder.setOverrideForType(audioOverride)
       selectorChanged = true
-    } else {
-      val canPassthroughTrueHd = audioPassthroughEnabled && !evaluateTrueHdDirectOutput(null).blockDirectOutput
-      val canPassthroughDtsHd = audioPassthroughEnabled && routeCanBitstreamDts(MimeTypes.AUDIO_DTS_HD)
-      if (!canPassthroughTrueHd && !canPassthroughDtsHd) {
-        builder.setPreferredAudioMimeTypes(MimeTypes.AUDIO_E_AC3_JOC, MimeTypes.AUDIO_E_AC3, MimeTypes.AUDIO_AC3)
-      } else {
-        builder.setPreferredAudioMimeTypes()
-      }
     }
     if (textOverride != null) {
       builder.setOverrideForType(textOverride)

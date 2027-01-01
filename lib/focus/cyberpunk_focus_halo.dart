@@ -497,7 +497,12 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
   }
 
   void _syncRotationTicker(bool shouldRotate) {
-    if (shouldRotate && _haloCycleDuration > Duration.zero) {
+    final allowRotation =
+        shouldRotate &&
+        _haloCycleDuration > Duration.zero &&
+        !DevicePerformance.isLowEndHardware &&
+        !DevicePerformance.isReduced;
+    if (allowRotation) {
       if (_rotationController.duration != _haloCycleDuration) {
         final wasAnimating = _rotationController.isAnimating;
         _rotationController.duration = _haloCycleDuration;
@@ -573,7 +578,9 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
         final nextCycle = speed.haloCycleDuration;
         if (_haloCycleDuration != nextCycle) {
           _haloCycleDuration = nextCycle;
-          _syncRotationTicker(_targetRect != null && _currentTokensAreGradient);
+          SchedulerBinding.instance.addPostFrameCallback((_) {
+            if (mounted) _syncRotationTicker(_targetRect != null && _currentTokensAreGradient);
+          });
         }
         return ValueListenableBuilder<FocusHaloVariant>(
           valueListenable: settings.listenable(SettingsService.focusHaloVariant),
@@ -593,6 +600,7 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
           _scheduleSync();
         }
 
+        final allowRotation = tokens.isGradient && !DevicePerformance.isLowEndHardware && !DevicePerformance.isReduced;
         final activeRect = _targetRect ?? _lastVisibleRect;
         return Stack(
           children: [
@@ -608,48 +616,56 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
                 child: IgnorePointer(
                   child: RepaintBoundary(
                     child: AnimatedBuilder(
-                      animation: Listenable.merge([_visibilityAnimation, if (tokens.isGradient) _rotationController]),
+                      animation: Listenable.merge([_visibilityAnimation, if (allowRotation) _rotationController]),
                       builder: (context, _) {
-                        // Re-measure live target geometry each animation tick so
-                        // route transitions, sidebar slides, card scale animations,
-                        // and scroll glides stay aligned pixel-for-pixel.
-                        final liveCtx = _targetContext;
-                        Rect? paintRect;
-                        double paintRadius = _targetRadius;
-                        if (liveCtx != null && liveCtx.mounted && _isOnCurrentRoute(liveCtx)) {
-                          final screenSize = _overlayViewportSize();
-                          paintRect = _resolveTargetRect(
-                            liveCtx,
-                            screenSize,
-                            rectBuilder: _targetRectBuilder,
-                            strictLeafSize: _targetStrictLeafSize,
-                          );
-                          if (paintRect != null) {
-                            _lastVisibleRect = paintRect;
-                            if (_targetStrictLeafSize) {
-                              paintRadius = _resolveTargetRadius(liveCtx, paintRect);
+                        // Only re-measure geometry during visibility transitions;
+                        // scroll/focus/layout changes trigger _scheduleSync(), so
+                        // rotation ticks stay free of element-tree walks.
+                        Rect? paintRect = _targetRect ?? _lastVisibleRect;
+                        final double paintRadius = _targetRadius;
+                        if (_visibilityController.isAnimating) {
+                          final liveCtx = _targetContext;
+                          if (liveCtx != null && liveCtx.mounted && _isOnCurrentRoute(liveCtx)) {
+                            final screenSize = _overlayViewportSize();
+                            final measured = _resolveTargetRect(
+                              liveCtx,
+                              screenSize,
+                              rectBuilder: _targetRectBuilder,
+                              strictLeafSize: _targetStrictLeafSize,
+                            );
+                            if (measured != null) {
+                              paintRect = measured;
+                              _lastVisibleRect = measured;
                             }
                           }
-                        } else if (_targetRect == null) {
-                          paintRect = _lastVisibleRect;
                         }
                         final progress = _visibilityAnimation.value;
                         if (paintRect == null || progress <= 0.0) {
                           return const SizedBox.shrink();
                         }
-                        return CustomPaint(
-                          isComplex: true,
-                          willChange: tokens.isGradient || _visibilityController.isAnimating,
-                          painter: _CyberpunkHaloPainter(
-                            cache: _paintCache,
-                            rect: paintRect,
-                            borderRadius: paintRadius,
-                            tokens: tokens,
-                            progress: progress,
-                            reducedEffects: DevicePerformance.isReduced || PlatformDetector.isTV(),
-                            // Positive angle rotates the SweepGradient clockwise.
-                            angle: tokens.isGradient ? _rotationController.value * 2 * math.pi : 0.0,
-                          ),
+                        final pad = tokens.glowRadius + tokens.strokeWidth * 2.0 + 4.0;
+                        final bounds = paintRect.inflate(pad);
+                        final localRect = paintRect.shift(-bounds.topLeft);
+                        return Stack(
+                          children: [
+                            Positioned.fromRect(
+                              rect: bounds,
+                              child: CustomPaint(
+                                isComplex: true,
+                                willChange: allowRotation || _visibilityController.isAnimating,
+                                painter: _CyberpunkHaloPainter(
+                                  cache: _paintCache,
+                                  rect: localRect,
+                                  borderRadius: paintRadius,
+                                  tokens: tokens,
+                                  progress: progress,
+                                  reducedEffects: DevicePerformance.isReduced || PlatformDetector.isTV(),
+                                  // Positive angle rotates the SweepGradient clockwise.
+                                  angle: allowRotation ? _rotationController.value * 2 * math.pi : 0.0,
+                                ),
+                              ),
+                            ),
+                          ],
                         );
                       },
                     ),
