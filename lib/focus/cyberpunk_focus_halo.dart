@@ -497,12 +497,7 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
   }
 
   void _syncRotationTicker(bool shouldRotate) {
-    final allowRotation =
-        shouldRotate &&
-        _haloCycleDuration > Duration.zero &&
-        !DevicePerformance.isLowEndHardware &&
-        !DevicePerformance.isReduced;
-    if (allowRotation) {
+    if (shouldRotate && _haloCycleDuration > Duration.zero) {
       if (_rotationController.duration != _haloCycleDuration) {
         final wasAnimating = _rotationController.isAnimating;
         _rotationController.duration = _haloCycleDuration;
@@ -600,7 +595,7 @@ class _CyberpunkFocusHaloOverlayState extends State<CyberpunkFocusHaloOverlay> w
           _scheduleSync();
         }
 
-        final allowRotation = tokens.isGradient && !DevicePerformance.isLowEndHardware && !DevicePerformance.isReduced;
+        final allowRotation = tokens.isGradient;
         final activeRect = _targetRect ?? _lastVisibleRect;
         return Stack(
           children: [

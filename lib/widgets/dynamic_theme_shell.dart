@@ -115,15 +115,8 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
   void _scheduleTickerSync(DynamicThemeProvider dynamicTheme, {bool videoActive = false}) {
     final disableAnims = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
     final lowEnd = DevicePerformance.isLowEndHardware || DevicePerformance.isReduced;
-    // Skip continuous full-screen shader/gradient ticking on low-end / 32-bit
-    // Fire TV sticks so the UI stays responsive at 60fps; still renders a crisp
-    // static frame of the active theme and shader glow.
     final shouldAnimate =
-        dynamicTheme.enabled &&
-        dynamicTheme.speed != DynamicThemeSpeed.off &&
-        !disableAnims &&
-        !videoActive &&
-        !lowEnd;
+        dynamicTheme.enabled && dynamicTheme.speed != DynamicThemeSpeed.off && !disableAnims && !videoActive;
 
     _speedMultiplier = switch (dynamicTheme.speed) {
       DynamicThemeSpeed.off => 0.0,
@@ -132,12 +125,14 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
       DynamicThemeSpeed.hyper => 1.85,
     };
 
-    // Throttle GPU background redraws so Android TV devices keep plenty of
-    // headroom for crisp D-pad navigation & smooth scrolling.
+    // Throttle GPU background redraws so Android TV / low-end Fire TV sticks
+    // keep smooth animations without starving D-pad navigation & scrolling.
     if (!dynamicTheme.activeSpec.isStoner420) {
-      _minFrameIntervalUs = PlatformDetector.isTV() ? 66000 : 50000; // ~15-20fps
+      _minFrameIntervalUs = lowEnd ? 66000 : 50000; // ~15-20fps
+    } else if (lowEnd) {
+      _minFrameIntervalUs = 50000; // 20fps on low-end / 32-bit Android sticks
     } else if (PlatformDetector.isTV()) {
-      _minFrameIntervalUs = 50000; // 20fps on higher-tier TVs
+      _minFrameIntervalUs = 33000; // 30fps on higher-tier TVs
     } else {
       _minFrameIntervalUs = 16000;
     }
@@ -180,7 +175,7 @@ class _DynamicThemeShellState extends State<DynamicThemeShell> with SingleTicker
     final activeTheme = dynamicTheme.themeAt(0.0);
     final colors = dynamicTheme.resolvedColors;
     final lowEnd = DevicePerformance.isLowEndHardware || DevicePerformance.isReduced || PlatformDetector.isTV();
-    final animateBackground = dynamicTheme.speed != DynamicThemeSpeed.off && !DevicePerformance.isLowEndHardware && !DevicePerformance.isReduced;
+    final animateBackground = dynamicTheme.speed != DynamicThemeSpeed.off;
 
     return Theme(
       data: activeTheme,

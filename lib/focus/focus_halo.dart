@@ -110,14 +110,10 @@ class _SharedHaloRotation extends ChangeNotifier {
 
   void _ensureTickerStarted() {
     if (_cycleDuration == Duration.zero) return;
-    // Skip continuous 60fps gradient spinning on low-end / 32-bit Fire TV
-    // sticks so focused poster cards & text aren't repainted continuously.
-    if (DevicePerformance.isLowEndHardware || DevicePerformance.isReduced) {
-      _ticker?.stop();
-      _lastElapsedUs = 0;
-      return;
-    }
-    final minIntervalUs = PlatformDetector.isTV() ? 33000 : 16000;
+    final lowEnd = DevicePerformance.isLowEndHardware || DevicePerformance.isReduced;
+    // Throttle halo rotation on low-end/TV hardware so animations stay smooth
+    // without saturating the GPU with 60fps card repaints.
+    final minIntervalUs = lowEnd ? 50000 : (PlatformDetector.isTV() ? 33000 : 16000);
     _ticker ??= Ticker((elapsed) {
       final elapsedUs = elapsed.inMicroseconds;
       if (_lastElapsedUs == 0) {
@@ -441,8 +437,7 @@ class _FocusHaloState extends State<FocusHalo> with SingleTickerProviderStateMix
       );
     }
 
-    final allowContinuousRotation = !DevicePerformance.isLowEndHardware && !DevicePerformance.isReduced;
-    final shouldRotate = widget.isFocused && tokens.isGradient && allowContinuousRotation;
+    final shouldRotate = widget.isFocused && tokens.isGradient;
     _scheduleSideEffectSync(
       listenVariant: true,
       registerInline: widget.isFocused,
