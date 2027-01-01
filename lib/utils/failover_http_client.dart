@@ -113,10 +113,12 @@ class FailoverHttpClient extends MediaServerHttpClient {
     AbortController? abort,
     bool allowEndpointFailover = true,
     bool retryTimeoutInPlace = false,
+    bool failoverOnServerError = true,
   }) => _sendWithFailover(
     verb: 'GET',
     allowEndpointFailover: allowEndpointFailover,
     retryTimeoutInPlace: retryTimeoutInPlace,
+    failoverOnServerError: failoverOnServerError,
     abort: abort,
     send: () => super.get(path, queryParameters: queryParameters, headers: headers, timeout: timeout, abort: abort),
   );
@@ -151,6 +153,7 @@ class FailoverHttpClient extends MediaServerHttpClient {
     required bool allowEndpointFailover,
     required Future<MediaServerResponse> Function() send,
     bool retryTimeoutInPlace = false,
+    bool failoverOnServerError = true,
     AbortController? abort,
   }) async {
     final generation = _endpointManager?.generation;
@@ -158,7 +161,9 @@ class FailoverHttpClient extends MediaServerHttpClient {
     try {
       response = await send();
     } on MediaServerHttpException catch (e) {
-      if (!allowEndpointFailover || !_shouldAttemptFailover(exception: e) || !_canFailover(generation)) {
+      if (!allowEndpointFailover ||
+          !_shouldAttemptFailover(exception: e, failoverOnServerError: failoverOnServerError) ||
+          !_canFailover(generation)) {
         rethrow;
       }
       final retried = await _failoverOnce(
@@ -172,7 +177,7 @@ class FailoverHttpClient extends MediaServerHttpClient {
       return retried;
     }
     if (!allowEndpointFailover ||
-        !_shouldAttemptFailover(statusCode: response.statusCode) ||
+        !_shouldAttemptFailover(statusCode: response.statusCode, failoverOnServerError: failoverOnServerError) ||
         !_canFailover(generation)) {
       return response;
     }
@@ -184,12 +189,16 @@ class FailoverHttpClient extends MediaServerHttpClient {
     return manager != null && !_failoverSwitching && requestGeneration == manager.generation;
   }
 
-  bool _shouldAttemptFailover({MediaServerHttpException? exception, int? statusCode}) {
+  bool _shouldAttemptFailover({
+    MediaServerHttpException? exception,
+    int? statusCode,
+    bool failoverOnServerError = true,
+  }) {
     if (exception != null) {
       if (exception.isTransient) return true;
       statusCode = exception.statusCode;
     }
-    return statusCode != null && statusCode >= 500 && statusCode <= 599;
+    return failoverOnServerError && statusCode != null && statusCode >= 500 && statusCode <= 599;
   }
 
   /// One failover step, run under the [_failoverSwitching] guard so concurrent

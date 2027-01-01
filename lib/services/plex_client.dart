@@ -361,6 +361,8 @@ mixin _PlexClientInternals on MediaServerCacheMixin {
     Duration? timeout,
     AbortController? abort,
     bool allowEndpointFailover = true,
+    // ignore: unused_element_parameter
+    bool failoverOnServerError = true,
   });
 
   Future<MediaServerResponse> _postWithFailover(String path, {Map<String, dynamic>? queryParameters});
@@ -656,6 +658,7 @@ class PlexClient
     Duration? timeout,
     AbortController? abort,
     bool allowEndpointFailover = true,
+    bool failoverOnServerError = true,
   }) async {
     final response = await _http.get(
       path,
@@ -664,6 +667,7 @@ class PlexClient
       timeout: timeout,
       abort: abort,
       allowEndpointFailover: allowEndpointFailover,
+      failoverOnServerError: failoverOnServerError,
     );
     throwIfHttpError(response);
     return response;
@@ -814,6 +818,34 @@ class PlexClient
     }
   }
 
+  /// Whether a failed `/` root probe looks like a reverse-proxied/redirected
+  /// root (e.g. nginx redirecting `/` to `/web` -> 3xx/404/405/5xx) rather than
+  /// an auth refusal or unreachable host.
+  static bool _isRootProbeFallbackStatus(int statusCode) =>
+      (statusCode >= 300 && statusCode < 400) || statusCode == 404 || statusCode == 405 || statusCode >= 500;
+
+  static bool _isRootProbeFallbackError(MediaServerHttpException e) {
+    final statusCode = e.statusCode;
+    if (statusCode != null) return _isRootProbeFallbackStatus(statusCode);
+    // Body decode errors (e.g. HTML from a redirected `/web` page) and
+    // redirect-loop/header failures surface with type `unknown` and no status.
+    return e.type == MediaServerHttpErrorType.unknown;
+  }
+
+  static Map<String, dynamic>? _extractMediaContainerMap(MediaServerResponse response) {
+    final data = response.data;
+    if (data is Map && data['MediaContainer'] is Map) {
+      return Map<String, dynamic>.from(data['MediaContainer'] as Map);
+    }
+    return null;
+  }
+
+  static bool? _parseTranscoderVideoFromResponse(MediaServerResponse response) {
+    final container = _extractMediaContainerMap(response);
+    if (container == null) return null;
+    return _parsePlexTranscoderVideoCapability(container['transcoderVideo']);
+  }
+
   /// Test connection to a specific URL with token and measure latency
   static Future<ConnectionTestResult> testConnectionWithLatency(
     String baseUrl,
@@ -836,22 +868,58 @@ class PlexClient
         headers['X-Plex-Device-Name'] = sanitizeHeaderValue(identity.deviceName) ?? 'Frenzy';
       }
 
-      final response = await client.get('/', headers: headers, timeout: timeout);
+      MediaServerResponse? response;
+      MediaServerHttpException? rootError;
+      var shouldFallback = false;
+
+      try {
+        response = await client.get('/', headers: headers, timeout: timeout);
+        if (response.statusCode == 200) {
+          if (_extractMediaContainerMap(response) == null) {
+            shouldFallback = true;
+          }
+        } else if (_isRootProbeFallbackStatus(response.statusCode)) {
+          shouldFallback = true;
+        }
+      } on MediaServerHttpException catch (e) {
+        if (!_isRootProbeFallbackError(e)) rethrow;
+        rootError = e;
+        shouldFallback = true;
+      }
+
+      if (shouldFallback) {
+        final remaining = timeout - stopwatch.elapsed;
+        final fallbackTimeout = remaining > const Duration(seconds: 1) ? remaining : const Duration(seconds: 2);
+        try {
+          final fallbackResponse = await client.get('/media/providers', headers: headers, timeout: fallbackTimeout);
+          if (fallbackResponse.statusCode == 200 && _extractMediaContainerMap(fallbackResponse) != null) {
+            response = fallbackResponse;
+            rootError = null;
+          } else if (fallbackResponse.statusCode == 401 || fallbackResponse.statusCode == 403) {
+            response = fallbackResponse;
+            rootError = null;
+          } else if (response == null || response.statusCode != 200) {
+            response = fallbackResponse;
+            rootError = null;
+          }
+        } on MediaServerHttpException catch (fallbackError) {
+          if (rootError != null) throw rootError;
+          if (response == null || response.statusCode != 200) rethrow;
+          appLogger.d('Plex /media/providers probe fallback failed', error: fallbackError);
+        }
+      }
+
+      if (rootError != null) throw rootError;
+      final finalResponse = response!;
 
       stopwatch.stop();
-      final success = response.statusCode == 200;
-
-      bool? transcoderVideo;
-      if (success && response.data is Map && response.data['MediaContainer'] is Map) {
-        transcoderVideo = _parsePlexTranscoderVideoCapability(
-          (response.data['MediaContainer'] as Map)['transcoderVideo'],
-        );
-      }
+      final success = finalResponse.statusCode == 200;
+      final transcoderVideo = success ? _parseTranscoderVideoFromResponse(finalResponse) : null;
 
       return ConnectionTestResult(
         success: success,
         latencyMs: stopwatch.elapsedMilliseconds,
-        error: success ? null : 'HTTP ${response.statusCode}',
+        error: success ? null : 'HTTP ${finalResponse.statusCode}',
         transcoderVideo: transcoderVideo,
       );
     } on MediaServerHttpException catch (e) {
@@ -1084,8 +1152,38 @@ class PlexClient
     try {
       // A dead pooled socket after an Apple TV sleep times out silently; the
       // in-place retry keeps that from flipping a reachable server offline.
-      final response = await _http.get('/', timeout: MediaServerTimeouts.plexProbe, retryTimeoutInPlace: true);
-      throwIfHttpError(response);
+      MediaServerResponse? response;
+      var shouldFallback = false;
+      try {
+        response = await _http.get(
+          '/',
+          timeout: MediaServerTimeouts.plexProbe,
+          retryTimeoutInPlace: true,
+          allowEndpointFailover: true,
+          failoverOnServerError: false,
+        );
+        if (response.statusCode == 200) {
+          shouldFallback = _extractMediaContainerMap(response) == null;
+        } else {
+          shouldFallback = _isRootProbeFallbackStatus(response.statusCode);
+        }
+      } on MediaServerHttpException catch (e) {
+        if (!_isRootProbeFallbackError(e)) rethrow;
+        shouldFallback = true;
+      }
+
+      if (shouldFallback) {
+        final fallback = await _http.get(
+          '/media/providers',
+          timeout: MediaServerTimeouts.plexProbe,
+          retryTimeoutInPlace: true,
+          allowEndpointFailover: true,
+        );
+        throwIfHttpError(fallback);
+        return fallback.statusCode == 200 ? HealthStatus.online : HealthStatus.offline;
+      }
+
+      throwIfHttpError(response!);
       return response.statusCode == 200 ? HealthStatus.online : HealthStatus.offline;
     } on MediaServerHttpException catch (e) {
       return switch (e.statusCode) {
@@ -1238,10 +1336,21 @@ class PlexClient
   @override
   Future<String?> getMachineIdentifier() async {
     try {
-      final response = await _getWithFailover('/');
-      final container = _getMediaContainer(response);
-      if (container == null) return null;
-      return container['machineIdentifier'] as String?;
+      String? machineId;
+      var shouldFallback = false;
+      try {
+        final response = await _getWithFailover('/', failoverOnServerError: false);
+        machineId = _getMediaContainer(response)?['machineIdentifier']?.toString();
+        shouldFallback = machineId == null || machineId.isEmpty;
+      } on MediaServerHttpException catch (e) {
+        if (!_isRootProbeFallbackError(e)) rethrow;
+        shouldFallback = true;
+      }
+      if (shouldFallback) {
+        final fallback = await _getWithFailover('/identity');
+        machineId = _getMediaContainer(fallback)?['machineIdentifier']?.toString();
+      }
+      return machineId;
     } catch (e) {
       appLogger.e('Failed to get machine identifier', error: e);
       return null;
@@ -2904,8 +3013,22 @@ class PlexClient
       // Tight timeout: `/` returns a tiny MediaContainer — any responsive
       // server answers in well under a second. Inheriting the default 120 s
       // receive timeout would keep a hung server from ever resolving.
-      final response = await _http.get('/', timeout: const Duration(seconds: 5));
-      final container = _getMediaContainer(response);
+      Map<String, dynamic>? container;
+      try {
+        final response = await _http.get('/', timeout: const Duration(seconds: 5), failoverOnServerError: false);
+        if (response.statusCode == 200) {
+          container = _getMediaContainer(response);
+        } else if (!_isRootProbeFallbackStatus(response.statusCode)) {
+          _serverTranscoderCached = true;
+          return true;
+        }
+      } on MediaServerHttpException catch (e) {
+        if (!_isRootProbeFallbackError(e)) rethrow;
+      }
+      if (container == null) {
+        final fallback = await _http.get('/media/providers', timeout: const Duration(seconds: 5));
+        container = _getMediaContainer(fallback);
+      }
       final value = container?['transcoderVideo'];
       final supported = _parsePlexTranscoderVideoCapability(value) ?? true;
       _serverTranscoderCached = supported;
@@ -3444,29 +3567,53 @@ class PlexClient
     final generation = ++_profileUpdateGeneration;
     final candidateHeaders = Map<String, String>.unmodifiable(config.copyWith(token: newToken).headers);
     try {
-      final identityResponse = await _getWithFailover(
-        '/',
-        headers: candidateHeaders,
-        timeout: MediaServerTimeouts.plexProbe,
-      );
-      var machineIdentifier = _getMediaContainer(identityResponse)?['machineIdentifier']?.toString();
+      MediaServerResponse? identityResponse;
+      String? machineIdentifier;
+      try {
+        identityResponse = await _getWithFailover(
+          '/',
+          headers: candidateHeaders,
+          timeout: MediaServerTimeouts.plexProbe,
+          failoverOnServerError: false,
+        );
+        if (identityResponse.statusCode == 200) {
+          machineIdentifier = _getMediaContainer(identityResponse)?['machineIdentifier']?.toString();
+        } else if (!_isRootProbeFallbackStatus(identityResponse.statusCode)) {
+          throwIfHttpError(identityResponse);
+        }
+      } on MediaServerHttpException catch (e) {
+        if (!_isRootProbeFallbackError(e)) rethrow;
+      }
       // Shared/restricted user tokens or reverse-proxied roots may omit
-      // machineIdentifier on `/`; fall back to `/identity` before rejecting.
+      // machineIdentifier or fail on `/`; fall back to `/media/providers`
+      // (authenticated) before `/identity`.
+      if (machineIdentifier == null || machineIdentifier.isEmpty) {
+        final providersResponse = await _getWithFailover(
+          '/media/providers',
+          headers: candidateHeaders,
+          timeout: MediaServerTimeouts.plexProbe,
+        );
+        throwIfHttpError(providersResponse);
+        identityResponse ??= providersResponse;
+        machineIdentifier = _getMediaContainer(providersResponse)?['machineIdentifier']?.toString();
+      }
       if (machineIdentifier == null || machineIdentifier.isEmpty) {
         final fallbackResponse = await _getWithFailover(
           '/identity',
           headers: candidateHeaders,
           timeout: MediaServerTimeouts.plexProbe,
         );
+        throwIfHttpError(fallbackResponse);
+        identityResponse = fallbackResponse;
         machineIdentifier = _getMediaContainer(fallbackResponse)?['machineIdentifier']?.toString();
       }
       if (machineIdentifier != serverId) {
         appLogger.w(
           'applyProfileUpdate identity mismatch for $serverId',
           error: {
-            'statusCode': identityResponse.statusCode,
-            'dataType': identityResponse.data.runtimeType.toString(),
-            'containerKeys': _getMediaContainer(identityResponse)?.keys.toList(),
+            'statusCode': identityResponse?.statusCode,
+            'dataType': identityResponse?.data.runtimeType.toString(),
+            'containerKeys': identityResponse == null ? null : _getMediaContainer(identityResponse)?.keys.toList(),
             'receivedMachineIdentifier': machineIdentifier,
           },
         );
