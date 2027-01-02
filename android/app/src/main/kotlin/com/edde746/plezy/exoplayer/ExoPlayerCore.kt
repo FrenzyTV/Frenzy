@@ -15,6 +15,7 @@ import android.net.Uri
 import android.os.Build
 import android.os.Handler
 import android.os.Looper
+import android.os.SystemClock
 import android.util.Log
 import android.view.Gravity
 import android.view.SurfaceView
@@ -114,6 +115,9 @@ class ExoPlayerCore(private val activity: Activity) :
     private const val WATCHDOG_TIMEOUT_MS = 8000L
     private const val DECODER_HANG_TIMEOUT_MS = 5000L
     private const val MAX_AUDIO_RECOVERY_ATTEMPTS = 2
+    private const val MAX_NETWORK_RECONNECT_ATTEMPTS = 2
+    private const val LONG_PAUSE_RECONNECT_MS = 2 * 60 * 1000L
+    private const val STARVED_RECONNECT_TIMEOUT_MS = 20_000L
     private const val MIN_PLAYBACK_SPEED = 0.25f
     private const val MAX_PLAYBACK_SPEED = 8f
     private const val FPS_SAMPLE_COUNT = 8
@@ -150,6 +154,8 @@ class ExoPlayerCore(private val activity: Activity) :
         .connectTimeout(15, TimeUnit.SECONDS)
         .readTimeout(15, TimeUnit.SECONDS)
         .writeTimeout(15, TimeUnit.SECONDS)
+        .pingInterval(30, TimeUnit.SECONDS)
+        .retryOnConnectionFailure(true)
         .followRedirects(true)
         .followSslRedirects(true)
         .connectionPool(ConnectionPool(5, 5, TimeUnit.MINUTES))
@@ -266,6 +272,9 @@ class ExoPlayerCore(private val activity: Activity) :
   private var bufferingStallRunnable: Runnable? = null
   private var bufferingStallSinceMs = 0L
   private var bufferingStallBaselinePositionMs = 0L
+  private var starvedSinceElapsedMs = 0L
+  private var pausedAtElapsedMs = 0L
+  private var networkReconnectAttempts = 0
 
   /**
    * The live load control, so the buffering watchdog can ask whether media3 itself considers the
@@ -1117,7 +1126,12 @@ class ExoPlayerCore(private val activity: Activity) :
     // looper is stalled. Reset here so paused wall time can never make the
     // first post-resume poll look like an eight-second render stall.
     frameWatchdogStartTime = System.currentTimeMillis()
-    if (isPlaying) pendingPlayWhenReady = null
+    if (isPlaying) {
+      pendingPlayWhenReady = null
+      pausedAtElapsedMs = 0L
+    } else if (exoPlayer?.playWhenReady == false && pausedAtElapsedMs == 0L) {
+      pausedAtElapsedMs = SystemClock.elapsedRealtime()
+    }
     if (isPlaying) armResumeStallWatchdog() else cancelResumeStallWatchdog()
     delegate?.onPropertyChange("pause", !isPlaying)
   }
@@ -1294,6 +1308,18 @@ class ExoPlayerCore(private val activity: Activity) :
     if (handleEndOfStreamStall(error, mediaGeneration)) return
 
     if (retryAfterAudioTrackError(error, causeChain)) return
+
+    if (isTransientNetworkError(error, httpStatus) && networkReconnectAttempts < MAX_NETWORK_RECONNECT_ATTEMPTS) {
+      networkReconnectAttempts++
+      if (
+        reconnectCurrentMediaInPlace(
+          reason = "network error ${PlaybackException.getErrorCodeName(error.errorCode)} " +
+            "($networkReconnectAttempts/$MAX_NETWORK_RECONNECT_ATTEMPTS)"
+        )
+      ) {
+        return
+      }
+    }
 
     val rendererFormat = (error as? ExoPlaybackException)?.rendererFormat
     val isVideoRenderer = rendererFormat?.sampleMimeType?.startsWith("video/") == true
@@ -3265,6 +3291,7 @@ class ExoPlayerCore(private val activity: Activity) :
     val player = exoPlayer ?: return
     bufferingStallSinceMs = System.currentTimeMillis()
     bufferingStallBaselinePositionMs = player.currentPosition
+    starvedSinceElapsedMs = SystemClock.elapsedRealtime()
     // Fresh window: do not judge it on a verdict media3 gave for the previous one.
     observingLoadControl?.reset()
     val mediaGeneration = currentMediaGeneration
@@ -3279,10 +3306,12 @@ class ExoPlayerCore(private val activity: Activity) :
         }
 
         val now = System.currentTimeMillis()
+        val elapsedRealtime = SystemClock.elapsedRealtime()
         // Paused mid-buffer: nothing is meant to progress, so the clock does not run.
         if (!current.playWhenReady) {
           bufferingStallSinceMs = now
           bufferingStallBaselinePositionMs = current.currentPosition
+          starvedSinceElapsedMs = elapsedRealtime
           handler.postDelayed(this, BufferingStallPolicy.CHECK_INTERVAL_MS)
           return
         }
@@ -3307,6 +3336,31 @@ class ExoPlayerCore(private val activity: Activity) :
           cancelBufferingStallWatchdog()
           recoverFromBufferingStall(current, mediaGeneration, elapsedMs)
           return
+        }
+        // Starved with no progress past the socket timeout (e.g. a dead TCP
+        // connection after a long pause where media3 absorbed the stall): reopen
+        // the HTTP source in place with a fresh connection.
+        if (verdict == BufferingStallPolicy.Verdict.STARVED) {
+          val starvedElapsedMs = elapsedRealtime - starvedSinceElapsedMs
+          if (
+            starvedElapsedMs >= STARVED_RECONNECT_TIMEOUT_MS &&
+            !currentMediaIsLive &&
+            isHttpStream(currentMediaUri) &&
+            networkReconnectAttempts < MAX_NETWORK_RECONNECT_ATTEMPTS
+          ) {
+            networkReconnectAttempts++
+            cancelBufferingStallWatchdog()
+            reconnectCurrentMediaInPlace(
+              reason = "starved buffering stall (${starvedElapsedMs}ms, " +
+                "$networkReconnectAttempts/$MAX_NETWORK_RECONNECT_ATTEMPTS)"
+            )
+            return
+          }
+        } else {
+          starvedSinceElapsedMs = elapsedRealtime
+          if (verdict == BufferingStallPolicy.Verdict.HEALTHY) {
+            networkReconnectAttempts = 0
+          }
         }
         // Moving again, or still short of the load control's play-start threshold: either way the
         // clock was not measuring a stall this watchdog owns, so it restarts.
@@ -3406,6 +3460,9 @@ class ExoPlayerCore(private val activity: Activity) :
     lastAudioRecoveryReason = null
     directAudioOutputBlockedAfterFailure.clear()
     loggedDirectAudioRecoveryBlocks.clear()
+    pausedAtElapsedMs = 0L
+    networkReconnectAttempts = 0
+    starvedSinceElapsedMs = 0L
     currentVideoFormat = null
     firstFrameRendered = false
     hasRenderedVideoFrameForMedia = false
@@ -3771,13 +3828,78 @@ class ExoPlayerCore(private val activity: Activity) :
     return true
   }
 
+  private fun isHttpStream(uri: String?): Boolean =
+    uri != null && (uri.startsWith("http://", ignoreCase = true) || uri.startsWith("https://", ignoreCase = true))
+
+  private fun isTransientNetworkError(error: PlaybackException, httpStatus: Int?): Boolean {
+    if (httpStatus != null) return false
+    if (!isHttpStream(currentMediaUri) || currentMediaIsLive) return false
+    return when (error.errorCode) {
+      PlaybackException.ERROR_CODE_IO_NETWORK_CONNECTION_FAILED,
+      PlaybackException.ERROR_CODE_IO_NETWORK_CONNECTION_TIMEOUT,
+      PlaybackException.ERROR_CODE_IO_UNSPECIFIED -> true
+      else -> false
+    }
+  }
+
+  private fun reconnectCurrentMediaInPlace(reason: String, playWhenReadyOverride: Boolean? = null): Boolean {
+    val player = exoPlayer ?: return false
+    val uri = currentMediaUri ?: return false
+    if (currentMediaIsLive || !isHttpStream(uri)) return false
+
+    val savedPosition = maxOf(player.currentPosition, effectivePosition)
+    val savedPlayWhenReady = playWhenReadyOverride ?: player.playWhenReady
+    pendingTrackRestore = pendingTrackRestore ?: captureTrackRestore()?.also { restore ->
+      emitLog(
+        "info",
+        "track-restore",
+        "Saved selection before reconnect: audio=${restore.audio?.describe() ?: "none"}, " +
+          "subtitle=${restore.subtitle?.describe() ?: if (restore.subtitleDisabled) "off" else "none"}"
+      )
+    }
+
+    pendingStartPositionMs = savedPosition
+    pendingPlayWhenReady = savedPlayWhenReady
+    firstFrameRendered = false
+    stopFrameWatchdog()
+    cancelDecoderHangCheck()
+    cancelResumeStallWatchdog()
+    cancelBufferingStallWatchdog()
+
+    // Drop any dead/half-open idle TCP sockets before reopening.
+    sharedOkHttpClient.connectionPool.evictAll()
+    emitLog("info", "network-reconnect", "Reconnecting stream at ${savedPosition}ms ($reason)")
+
+    setCurrentMediaSource(player, uri, savedPosition)
+    player.prepare()
+    player.playWhenReady = savedPlayWhenReady
+    armBufferingStallWatchdog()
+    return true
+  }
+
   fun play() {
     pendingPlayWhenReady = null
+    val pausedMs = if (pausedAtElapsedMs > 0L) SystemClock.elapsedRealtime() - pausedAtElapsedMs else 0L
+    pausedAtElapsedMs = 0L
+    if (pausedMs >= LONG_PAUSE_RECONNECT_MS && !currentMediaIsLive && isHttpStream(currentMediaUri)) {
+      networkReconnectAttempts = 0
+      if (
+        reconnectCurrentMediaInPlace(
+          reason = "long pause resume (${pausedMs / 1000}s)",
+          playWhenReadyOverride = true
+        )
+      ) {
+        return
+      }
+    }
     exoPlayer?.play()
   }
 
   fun pause() {
     pendingPlayWhenReady = null
+    if (pausedAtElapsedMs == 0L) {
+      pausedAtElapsedMs = SystemClock.elapsedRealtime()
+    }
     exoPlayer?.pause()
   }
 
@@ -3786,6 +3908,9 @@ class ExoPlayerCore(private val activity: Activity) :
     cancelDecoderHangCheck()
     cancelResumeStallWatchdog()
     cancelBufferingStallWatchdog()
+    pausedAtElapsedMs = 0L
+    networkReconnectAttempts = 0
+    starvedSinceElapsedMs = 0L
     exoPlayer?.stop()
     emitSeekable(false, force = true)
     setVisible(false)
@@ -3813,6 +3938,7 @@ class ExoPlayerCore(private val activity: Activity) :
     if (bufferingStallRunnable != null) {
       bufferingStallSinceMs = System.currentTimeMillis()
       bufferingStallBaselinePositionMs = clampedPositionMs
+      starvedSinceElapsedMs = SystemClock.elapsedRealtime()
       // The load control's recorded verdict belongs to the buffer this seek just discarded, and the
       // policy prefers it over the live loader state, so a stale answer would decide the new window.
       observingLoadControl?.reset()
@@ -4366,6 +4492,9 @@ class ExoPlayerCore(private val activity: Activity) :
     currentTunneledPlayback = false
     pendingStartPositionMs = 0L
     pendingPlayWhenReady = null
+    pausedAtElapsedMs = 0L
+    networkReconnectAttempts = 0
+    starvedSinceElapsedMs = 0L
     currentMediaIsLive = false
     currentVisible = false
     emitSeekable(false, force = true)
